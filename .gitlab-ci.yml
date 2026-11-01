@@ -50,6 +50,10 @@ dotnet:
   cache:
     key: nuget
     paths: [.nuget/]
+  before_script:
+    # The test projects target net8.0 but the SDK image ships only the 10.0 runtime; install the 8.0 runtime beside it.
+    - curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
+    - bash /tmp/dotnet-install.sh --runtime dotnet --channel 8.0 --install-dir /usr/share/dotnet
   script:
     - dotnet build dotnet/SocialDanceTaggingStandard.slnx -c Release
     - dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes --no-restore
