@@ -52,6 +52,13 @@ flowchart LR
 > [discussion](https://github.com/rokbjc/SocialDanceTaggingStandard/discussions). The NuGet packages are **not published yet**;
 > they will be if the standard finds an audience. Until then, build from source.
 
+## 💬 Tell us how you tag
+
+The standard improves with real practice. If you DJ or teach social dance, tell us which properties you
+tag, which values you use, and what you cannot say yet: start a thread in
+[**How do you tag?**](https://github.com/rokbjc/SocialDanceTaggingStandard/discussions/categories/how-do-you-tag).
+A missing dance, mood or field can also go in as an [issue](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new/choose).
+
 ## Two layers (a binding model)
 
 1. **Taxonomy (format-neutral)** — what dances and per-track dimensions exist, and the rules for them.
