@@ -3,7 +3,7 @@ using Xunit;
 
 namespace SocialDanceTaggingStandard.Tests;
 
-/// <summary>Concurrent <see cref="SocialDanceVocabulary.SaveOverlay"/> writers. Two player instances can
+/// <summary>Concurrent <see cref="SocialDanceVocabulary.SaveOverlayAsync"/> writers. Two player instances can
 /// share one workspace, so this is reachable in production, not only under a test suite: a shared scratch
 /// file let one writer publish another's half-written bytes with no error on either side.</summary>
 public sealed class OverlayConcurrentWriteTests : IDisposable
@@ -26,20 +26,21 @@ public sealed class OverlayConcurrentWriteTests : IDisposable
         new VocabularyOverlay().AddAlias(DimensionIds.Mood, "Joyful", $"Writer{writer}");
 
     [Fact]
-    public void ConcurrentWriters_PublishOneCompleteDocument_NeverASplice()
+    public async Task ConcurrentWriters_PublishOneCompleteDocument_NeverASplice()
     {
         var file = new FileInfo(Path.Combine(_dir.FullName, $"race{SdvoFormat.Extension}"));
         const int writers = 4;
         const int rounds = 3;
+        var ct = CancellationToken.None;
 
         for (var round = 0; round < rounds; round++)
         {
             var failures = new System.Collections.Concurrent.ConcurrentBag<Exception>();
-            Parallel.For(0, writers, i =>
+            await Parallel.ForAsync(0, writers, ct, async (i, token) =>
             {
                 try
                 {
-                    SocialDanceVocabulary.SaveOverlay(OverlayFor(i), file);
+                    await SocialDanceVocabulary.SaveOverlayAsync(OverlayFor(i), file, token);
                 }
                 // Only the contention failures are collected and asserted on. Anything else is a bug in
                 // the writer, not a race, and should surface as a test error rather than a count.
@@ -62,11 +63,12 @@ public sealed class OverlayConcurrentWriteTests : IDisposable
     }
 
     [Fact]
-    public void ConcurrentWriters_LeaveNoScratchFilesBehind()
+    public async Task ConcurrentWriters_LeaveNoScratchFilesBehind()
     {
         var file = new FileInfo(Path.Combine(_dir.FullName, $"leftovers{SdvoFormat.Extension}"));
 
-        Parallel.For(0, 4, i => SocialDanceVocabulary.SaveOverlay(OverlayFor(i), file));
+        await Parallel.ForAsync(0, 4, CancellationToken.None,
+            async (i, token) => await SocialDanceVocabulary.SaveOverlayAsync(OverlayFor(i), file, token));
 
         // Scratch names embed a per-write counter, so a sweep must DISCOVER them by pattern rather than
         // appending a literal ".tmp" — assert the successful path leaves none to discover.
@@ -75,14 +77,15 @@ public sealed class OverlayConcurrentWriteTests : IDisposable
     }
 
     [Fact]
-    public void ScratchFileIsRemoved_WhenTheWriteFails()
+    public async Task ScratchFileIsRemoved_WhenTheWriteFails()
     {
         // A directory where the target name is taken by a DIRECTORY: serialization succeeds, the publish
         // cannot. The scratch must not survive - nothing else knows its name.
         var file = new FileInfo(Path.Combine(_dir.FullName, $"blocked{SdvoFormat.Extension}"));
         Directory.CreateDirectory(file.FullName);
 
-        Assert.ThrowsAny<Exception>(() => SocialDanceVocabulary.SaveOverlay(OverlayFor(0), file));
+        await Assert.ThrowsAnyAsync<Exception>(
+            () => SocialDanceVocabulary.SaveOverlayAsync(OverlayFor(0), file, CancellationToken.None));
 
         Assert.Empty(_dir.GetFiles($"{file.Name}.tmp*"));
     }
