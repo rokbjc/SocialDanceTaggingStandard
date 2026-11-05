@@ -231,18 +231,20 @@ public sealed class SocialDanceVocabulary
     /// </remarks>
     /// <exception cref="SdtsVocabularyException">The overlay could not be serialized, or the write could
     /// not be published because another writer held the target for the whole retry budget.</exception>
-    public static void SaveOverlay(VocabularyOverlay overlay, FileInfo file)
+    /// <exception cref="OperationCanceledException"><paramref name="ct"/> was cancelled; the scratch file is removed
+    /// and the target is left as it was.</exception>
+    public static Task SaveOverlayAsync(VocabularyOverlay overlay, FileInfo file, CancellationToken ct)
     {
         ArgumentNullException.ThrowIfNull(overlay);
         ArgumentNullException.ThrowIfNull(file);
-        SaveMap(OverlayToMap(overlay), file);
+        return SaveMapAsync(OverlayToMap(overlay), file, ct);
     }
 
     // ── Personal profile (.sdvo) : the overlay PLUS the read-time rule sections ──────────────────────
 
     /// <summary>Load a full <see cref="PersonalProfile"/> from a <c>.sdvo.yaml</c> file — the vocabulary
     /// overlay AND the cross-dimension / colour / from-path rule sections. Older overlay-only files load
-    /// as a profile whose rule sections are empty; the write counterpart is <see cref="SaveProfile(PersonalProfile, FileInfo)"/>.</summary>
+    /// as a profile whose rule sections are empty; the write counterpart is <see cref="SaveProfileAsync(PersonalProfile, FileInfo, CancellationToken)"/>.</summary>
     /// <exception cref="SdtsVocabularyException">The file could not be read or is a newer schemaVersion.</exception>
     public static PersonalProfile LoadProfile(FileInfo file)
     {
@@ -287,13 +289,14 @@ public sealed class SocialDanceVocabulary
     }
 
     /// <summary>Persist a <see cref="PersonalProfile"/> to a <c>.sdvo.yaml</c> file (atomic replace, same
-    /// scratch discipline as <see cref="SaveOverlay(VocabularyOverlay, FileInfo)"/>).</summary>
+    /// scratch discipline as <see cref="SaveOverlayAsync(VocabularyOverlay, FileInfo, CancellationToken)"/>).</summary>
     /// <exception cref="SdtsVocabularyException">The profile could not be serialized or published.</exception>
-    public static void SaveProfile(PersonalProfile profile, FileInfo file)
+    /// <exception cref="OperationCanceledException"><paramref name="ct"/> was cancelled; the target is left as it was.</exception>
+    public static Task SaveProfileAsync(PersonalProfile profile, FileInfo file, CancellationToken ct)
     {
         ArgumentNullException.ThrowIfNull(profile);
         ArgumentNullException.ThrowIfNull(file);
-        SaveMap(ProfileToMap(profile), file);
+        return SaveMapAsync(ProfileToMap(profile), file, ct);
     }
 
     private static PersonalProfile ReadProfile(TextReader reader, string source)
@@ -315,8 +318,8 @@ public sealed class SocialDanceVocabulary
 
     // A concurrent replace of the same target is contention, not failure — retake it briefly before
     // conceding. The budget is deliberately small: a writer that cannot publish in ~45 ms is contending
-    // with something structural, and a personal profile save must not hang a UI thread.
-    private static void Publish(FileInfo scratch, FileInfo target)
+    // with something structural, and a personal profile save must not hold its caller.
+    private static async Task PublishAsync(FileInfo scratch, FileInfo target, CancellationToken ct)
     {
         const int attempts = 3;
         for (var attempt = 1; ; attempt++)
@@ -328,7 +331,7 @@ public sealed class SocialDanceVocabulary
             }
             catch (Exception ex) when (attempt < attempts && ex is IOException or UnauthorizedAccessException)
             {
-                Thread.Sleep(15 * attempt);
+                await Task.Delay(TimeSpan.FromMilliseconds(15 * attempt), ct).ConfigureAwait(false);
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
             {
@@ -369,6 +372,11 @@ public sealed class SocialDanceVocabulary
     private static void WriteDocument(Dictionary<string, object?> doc, TextWriter writer, string target)
     {
         ArgumentNullException.ThrowIfNull(writer);
+        writer.Write(SerializeDocument(doc, target));
+    }
+
+    private static string SerializeDocument(Dictionary<string, object?> doc, string target)
+    {
         string text;
         try
         {
@@ -381,23 +389,22 @@ public sealed class SocialDanceVocabulary
         {
             throw new SdtsVocabularyException($"Could not serialize the vocabulary overlay to {target}.", ex);
         }
-        writer.Write(text);
+        return text;
     }
 
     // Atomic publish of a ready-built document map: write to a per-writer scratch file, then replace the
     // target. A crash mid-write cannot corrupt an existing file, and — because the scratch name embeds the
     // process id and a per-write counter — two writers of the same target cannot splice each other's bytes.
     // A scratch left by a killed process is inert (nothing commits it) but discoverable as <name>.tmp*.
-    private static void SaveMap(Dictionary<string, object?> doc, FileInfo file)
+    private static async Task SaveMapAsync(Dictionary<string, object?> doc, FileInfo file, CancellationToken ct)
     {
         file.Directory?.Create();
         var tmp = new FileInfo(
             $"{file.FullName}.tmp{Environment.ProcessId}-{Interlocked.Increment(ref _scratchCounter)}");
         try
         {
-            using (var writer = tmp.CreateText())
-                WriteDocument(doc, writer, file.FullName);
-            Publish(tmp, file);
+            await File.WriteAllTextAsync(tmp.FullName, SerializeDocument(doc, file.FullName), ct).ConfigureAwait(false);
+            await PublishAsync(tmp, file, ct).ConfigureAwait(false);
         }
         catch
         {
