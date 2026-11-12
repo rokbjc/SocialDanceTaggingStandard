@@ -6,6 +6,11 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- **Source link.** The standard field id `source_link` is the web page a file's audio was obtained from, stored in
+  the standard ID3 frame `WOAS` (no `SDTS_*` copy): one absolute https URL in canonical form, at most one per
+  file. `FieldIds.SourceLink`, `Id3Frames.WOAS`.
+
 ## [0.1.0-beta.1] - 2026-11-01
 
 ### Added

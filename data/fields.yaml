@@ -859,6 +859,10 @@ standard_fields:
     display_name: "Year"
     frame: "TDRC"
     description: "Release year (numeric) — standard library metadata (ID3 TDRC)."
+  - id: "source_link"
+    display_name: "Source Link"
+    frame: "WOAS"
+    description: "The web page this recording's audio was obtained from, as one absolute https URL — standard library metadata (ID3 WOAS)."
 
 standard_frames:
   - frame: "TIT2"
@@ -917,6 +921,12 @@ standard_frames:
     examples:
       - "1938"
       - "1938-08-16"
+  - frame: "WOAS"
+    field: "Source Link"
+    description: "The official audio source web page of THIS file: the page the audio was obtained from, such as the video or release page it was extracted from. ID3v2.4 URL link frame (ISO-8859-1, no encoding byte). SDTS reads and writes it under the field id `source_link` and defines no `SDTS_*` copy, because a real standard frame exists (see the Conformance rule on standard frames). Cardinality 1: a writer emits at most one WOAS, a reader takes the first."
+    when_to_use: "Set when a tool creates the file from a web source, so another tool can tie the file back to that source. The value is one absolute https URL in canonical form: lowercase scheme and host, no fragment and no tracking parameters, and for a video page only the parameters that identify the video. Leave EMPTY when the file did not come from a web page; never write a search or playlist URL. Not the artist's website (WOAR) and not the file's own location."
+    examples:
+      - "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   - frame: "TIPL"
     field: "Involved People List"
     description: "Production / technical credits as a flat list of (function, person) pairs — producer, engineer, arranger, and the like. A PAIRED-list frame (ID3v2.4): each entry is a role token followed by the person who filled it, not a single text value. The container surfaces it as raw (role, name) pairs and imposes no role vocabulary — typed resolution is a semantic-layer concern. SDTS defines an OPEN baseline `credit_role` vocabulary for that resolution: a known role gains a code + description, an unknown role passes through carrying its raw string."

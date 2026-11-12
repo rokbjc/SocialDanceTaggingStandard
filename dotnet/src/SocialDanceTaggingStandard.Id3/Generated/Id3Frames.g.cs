@@ -34,6 +34,8 @@ public static class Id3Frames
     public static readonly Id3FrameId TOAL = new("TOAL");
     /// <summary>ID3 standard frame <c>TDOR</c> — Original Release Date.</summary>
     public static readonly Id3FrameId TDOR = new("TDOR");
+    /// <summary>ID3 standard frame <c>WOAS</c> — Source Link.</summary>
+    public static readonly Id3FrameId WOAS = new("WOAS");
     /// <summary>ID3 standard frame <c>TIPL</c> — Involved People List.</summary>
     public static readonly Id3FrameId TIPL = new("TIPL");
     /// <summary>ID3 standard frame <c>TMCL</c> — Musician Credits List.</summary>

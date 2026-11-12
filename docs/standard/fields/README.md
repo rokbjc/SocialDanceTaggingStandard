@@ -100,5 +100,6 @@ Universal frames SDTS does **not** redefine — title, artist, album, comment, g
 | `TOPE` | Original Artist | [id3/tope.md](id3/tope.md) |
 | `TOAL` | Original Album | [id3/toal.md](id3/toal.md) |
 | `TDOR` | Original Release Date | [id3/tdor.md](id3/tdor.md) |
+| `WOAS` | Source Link | [id3/woas.md](id3/woas.md) |
 | `TIPL` | Involved People List | [id3/tipl.md](id3/tipl.md) |
 | `TMCL` | Musician Credits List | [id3/tmcl.md](id3/tmcl.md) |

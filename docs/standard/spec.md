@@ -109,7 +109,7 @@ would survive on disk while silently no longer matching the field.
 ## Field catalog
 
 Each field has its own document, **split by origin** into `fields/id3/` (real ID3-standard frames — incl.
-the **Original-\*** frames `TOPE`/`TOAL`/`TDOR` for covers & reissues — plus the SDTS fields that bind to
+the **Original-\*** frames `TOPE`/`TOAL`/`TDOR` for covers & reissues and the source link `WOAS` — plus the SDTS fields that bind to
 one) and `fields/sdts/` (SDTS-defined fields). Generated from
 [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) (valid + invalid examples; counter-examples in
 `data/field-invalid-examples.yaml`):

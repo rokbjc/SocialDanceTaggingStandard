@@ -90,6 +90,8 @@ public static class FieldIds
     public static readonly FieldId Grouping = new("grouping");
     /// <summary>The <c>year</c> standard-library field — Year. Release year (numeric) — standard library metadata (ID3 TDRC).</summary>
     public static readonly FieldId Year = new("year");
+    /// <summary>The <c>source_link</c> standard-library field — Source Link. The web page this recording's audio was obtained from, as one absolute https URL — standard library metadata (ID3 WOAS).</summary>
+    public static readonly FieldId SourceLink = new("source_link");
 
     /// <summary>Every <see cref="FieldId"/> keyed by its raw <c>Value</c> (ordinal) — the canonical
     /// wire-token lookup (e.g. confirmation-gate key resolution); legacy/alias spellings resolve above it.</summary>
@@ -134,5 +136,6 @@ public static class FieldIds
         Key,
         Grouping,
         Year,
+        SourceLink,
     }.ToFrozenDictionary(id => id.Value, StringComparer.Ordinal);
 }

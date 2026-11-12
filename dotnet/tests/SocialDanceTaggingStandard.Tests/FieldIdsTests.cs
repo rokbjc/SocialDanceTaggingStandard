@@ -16,6 +16,7 @@ public sealed class FieldIdsTests
     [InlineData("grouping")]
     [InlineData("valence")]
     [InlineData("year")]
+    [InlineData("source_link")]
     public void StandardLibraryField_resolves_by_token(string id)
     {
         Assert.True(FieldIds.ByValue.TryGetValue(id, out var field), $"FieldIds.ByValue missing '{id}'");
@@ -28,5 +29,6 @@ public sealed class FieldIdsTests
         Assert.Equal("title", FieldIds.Title.Value);
         Assert.Equal("valence", FieldIds.Valence.Value);
         Assert.Equal("year", FieldIds.Year.Value);
+        Assert.Equal("source_link", FieldIds.SourceLink.Value);
     }
 }
