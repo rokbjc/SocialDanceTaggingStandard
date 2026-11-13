@@ -41,7 +41,7 @@ public sealed class VocabularyCustomizationTests
     }
 
     [Fact]
-    public void SaveOverlay_PersistsCustomValue_AndSurvivesLoadOverlay()
+    public async Task SaveOverlay_PersistsCustomValue_AndSurvivesLoadOverlay()
     {
         // The WRITE counterpart to LoadOverlay: a custom value (+ alias) added to an overlay, saved, then
         // reloaded, is present — the persistence a per-DJ personal-value registry builds on.
@@ -53,7 +53,7 @@ public sealed class VocabularyCustomizationTests
         var file = new FileInfo(Path.Combine(Path.GetTempPath(), $"sdts-overlay-{Guid.NewGuid():N}.yaml"));
         try
         {
-            SocialDanceVocabulary.SaveOverlay(overlay, file);
+            await SocialDanceVocabulary.SaveOverlayAsync(overlay, file, CancellationToken.None);
             var custom = Vocab.With(SocialDanceVocabulary.LoadOverlay(file));
 
             Assert.Equal("Balkan Brass", custom.Dimension(DimensionIds.Genre)!.Resolve("Balkan Brass")!.Canonical);

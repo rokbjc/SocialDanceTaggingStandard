@@ -8,4 +8,15 @@
     <Description>Reference model for the Social-Dance Tagging Standard (SDTS): a format-neutral taxonomy and per-track tag fields for social/partner-dance DJ libraries (swing, blues, and beyond). Serialization lives in binding packages such as SocialDanceTaggingStandard.Id3.</Description>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Update="Meziantou.Analyzer" Version="3.0.320">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Update="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
 </Project>
