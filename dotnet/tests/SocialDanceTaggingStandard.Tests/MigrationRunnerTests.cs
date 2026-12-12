@@ -13,9 +13,9 @@ public sealed class MigrationRunnerTests
         src.Set(new TagKey("SB-Beats"), "[1,2,3]");
 
         IReadOnlyList<MigrationResult> results =
-            MigrationRunner.Apply(src, [new FrameMigration(new TagKey("SB-Beats"), new TagKey("SG_Beats"))]);
+            MigrationRunner.Apply(src, [new FrameMigration(new TagKey("SB-Beats"), new TagKey("FS_BEATS"))]);
 
-        Assert.Equal("[1,2,3]", src.Get(new TagKey("SG_Beats")));
+        Assert.Equal("[1,2,3]", src.Get(new TagKey("FS_BEATS")));
         Assert.Null(src.Get(new TagKey("SB-Beats")));
         Assert.Equal(MigrationOutcome.Moved, results[0].Outcome);
     }
@@ -24,13 +24,13 @@ public sealed class MigrationRunnerTests
     public void Idempotent_SkipsWhenTargetAlreadyPresent()
     {
         var src = new InMemoryTagSource();
-        src.Set(new TagKey("SG_Beats"), "already-here");
+        src.Set(new TagKey("FS_BEATS"), "already-here");
         src.Set(new TagKey("SB-Beats"), "stale"); // should be left untouched, not clobber the target
 
         IReadOnlyList<MigrationResult> results =
-            MigrationRunner.Apply(src, [new FrameMigration(new TagKey("SB-Beats"), new TagKey("SG_Beats"))]);
+            MigrationRunner.Apply(src, [new FrameMigration(new TagKey("SB-Beats"), new TagKey("FS_BEATS"))]);
 
-        Assert.Equal("already-here", src.Get(new TagKey("SG_Beats")));
+        Assert.Equal("already-here", src.Get(new TagKey("FS_BEATS")));
         Assert.Equal("stale", src.Get(new TagKey("SB-Beats")));
         Assert.Equal(MigrationOutcome.SkippedTargetPresent, results[0].Outcome);
     }
@@ -41,9 +41,9 @@ public sealed class MigrationRunnerTests
         var src = new InMemoryTagSource();
 
         IReadOnlyList<MigrationResult> results =
-            MigrationRunner.Apply(src, [new FrameMigration(new TagKey("SB-Beats"), new TagKey("SG_Beats"))]);
+            MigrationRunner.Apply(src, [new FrameMigration(new TagKey("SB-Beats"), new TagKey("FS_BEATS"))]);
 
-        Assert.Null(src.Get(new TagKey("SG_Beats")));
+        Assert.Null(src.Get(new TagKey("FS_BEATS")));
         Assert.Equal(MigrationOutcome.SkippedEmpty, results[0].Outcome);
     }
 

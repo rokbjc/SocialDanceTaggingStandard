@@ -1,3 +1,5 @@
+using System.Collections.Immutable;
+
 namespace SocialDanceTaggingStandard;
 
 /// <summary>
@@ -24,4 +26,14 @@ public sealed record FieldMetadata(
     string? DjUse,
     string Group,
     string Layer,
-    string? BackingDimension);
+    string? BackingDimension)
+{
+    /// <summary>One description per step, lowest first; empty for a field whose steps the standard does not describe.</summary>
+    public ImmutableArray<ScaleStep> Scale { get; init; } = [];
+
+    /// <summary>What to rate on <see cref="Scale"/> and where the choice stays a judgement; null when the scale is empty.</summary>
+    public string? ScaleNote { get; init; }
+}
+
+/// <summary>One step of an integer scale and what a listener hears at it.</summary>
+public sealed record ScaleStep(int Value, string Description);

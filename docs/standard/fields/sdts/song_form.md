@@ -13,7 +13,7 @@
 
 The harmonic/structural form of a single chorus (12-bar blues, 32-bar AABA, multi-strain ragtime, etc.). This is the repeating chord-and-section template only — it does not capture where individual breaks or phrases land in this particular recording, nor any positional beat-by-beat annotation; those positional details are a separate, private concern.
 
-**Values.** Single harmonic-form value (cardinality single; the '—' delimiter is irrelevant here as no multi-value lists are stored). Must be a canonical form name resolved against the vocabulary, which carries each value's bar count, section pattern, and implied meter; an 'Irregular' sentinel flags irregular phrasing. Harmonic form only — macro phrasing/breaks and section-by-section beat annotations live in the private SB-SongForm/SB-Beatinfos caches, not here. Value set: SDTS baseline vocabulary -> Song Forms (not enumerated here).
+**Values.** Single harmonic-form value (cardinality single; the '—' delimiter is irrelevant here as no multi-value lists are stored). Must be a canonical form name resolved against the vocabulary, which carries each value's bar count, section pattern, and implied meter; an 'Irregular' sentinel flags irregular phrasing. Harmonic form only — macro phrasing/breaks and section-by-section beat annotations live in the reference implementation's private FS_BEAT_INFOS frame, not here. Value set: SDTS baseline vocabulary -> Song Forms (not enumerated here).
 
 **Examples.** ✓ `12-bar Blues` · `AABA` · `ABAC` · `Ragtime` · `Rhythm Changes`
 

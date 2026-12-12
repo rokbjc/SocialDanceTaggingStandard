@@ -23,7 +23,7 @@ public static class RecordProbe
         var duration = file.Container.Duration;         // audio prop (TimeSpan)
         var _ = file.Container.AudioBitrate;
 
-        file.Set(new TagKey("SG_ENERGY"), "7");          // arbitrary TXXX by key
+        file.Set(new TagKey("FS_ENERGY"), "7");          // arbitrary TXXX by key
         file.Save();
     }
 }

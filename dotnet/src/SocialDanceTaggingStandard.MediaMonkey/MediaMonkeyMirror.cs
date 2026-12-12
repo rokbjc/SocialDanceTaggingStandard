@@ -26,7 +26,7 @@ public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
     /// <param name="ownsFile">When true, <see cref="Dispose"/> also disposes <paramref name="file"/>.</param>
     /// <param name="additionalFields">
     /// Optional downstream/private field mappings appended to the standard MediaMonkey map (e.g. a
-    /// consumer's own <c>SB-*</c> fields). Merged via <see cref="MirrorMap.Compose"/>, which rejects
+    /// consumer's own <c>FS_*</c> fields). Merged via <see cref="MirrorMap.Compose"/>, which rejects
     /// any colliding field id / canonical key / mirror key.
     /// </param>
     public MediaMonkeyMirror(

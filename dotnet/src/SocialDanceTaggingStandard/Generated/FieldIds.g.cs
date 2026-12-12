@@ -45,7 +45,7 @@ public static class FieldIds
     public static readonly FieldId Energy = new("energy");
     /// <summary>The <c>valence</c> field — Valence. A standalone 1-10 brightness rating — the valence half of the energy × valence pair, carried as its own field exactly as energy is.</summary>
     public static readonly FieldId Valence = new("valence");
-    /// <summary>The <c>tempo_stability</c> field — Tempo Stability. A one-word summary of how steady the pulse is across the track, derived from the variance of the SB-Beats inter-beat intervals.</summary>
+    /// <summary>The <c>tempo_stability</c> field — Tempo Stability. A one-word summary of how steady the pulse is across the track, derived from the variance of the FS_BEATS inter-beat intervals.</summary>
     public static readonly FieldId TempoStability = new("tempo_stability");
     /// <summary>The <c>meter</c> field — Meter. The meter of the track — either the full time signature OR just the beats-per-bar grouping (2/3/4) when you do not know or do not care about the denominator.</summary>
     public static readonly FieldId Meter = new("meter");

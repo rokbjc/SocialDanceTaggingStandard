@@ -29,8 +29,13 @@ satisfies all of the following:
 - **Multi-value encoding.** A multi-value field MUST be encoded as a single `; ` (semicolon-space) delimited
   string; readers MUST split on `; ` and SHOULD tolerate stray surrounding whitespace.
 - **Time unit.** Every time-valued field MUST be an integer number of milliseconds.
-- **Frozen frames.** An implementation MUST NOT rename the frozen on-disk frames (`SB-*`, `COMM:Songs-DB_*`)
-  on existing files; it reads and writes them under their existing names.
+- **Frozen frames.** An implementation MUST NOT rename a frame it does not own: the `COMM:Songs-DB_*` columns
+  and any private frame of another tool. It reads and writes them under their existing names.
+- **Private frames.** The owner of a private prefix MAY rename its own frames. Its reader MUST accept the new
+  name and every older name; the first non-empty frame wins, newest name first. Its writer MUST write the new
+  name and remove every older name of that frame in the same save. When two names hold different non-empty
+  values, the implementation SHOULD report the value it drops. A frame that records applied migrations is the
+  exception: the writer MUST store the union of the tokens of all names.
 - **Version stamp.** A writer that normalizes a file MUST set `sdts_version` (`TXXX:SDTS_VERSION`) to the SDTS
   **spec version** it normalized under — a SemVer string equal to the `version` in
   [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml). A reader MUST
@@ -58,9 +63,9 @@ over **`active`** fields only:
 Conformance is about the SDTS fields and the standard frames — **not** any one implementation's internals. A
 conforming implementation is NOT required to produce or understand:
 
-- the reference implementation's private `SB-*` analysis caches (Appendix B) — the **Frozen frames** rule
-  above only means you MUST NOT *rename* an `SB-*` or `COMM:Songs-DB_*` frame you find on a file, **not** that
-  you must write one;
+- the reference implementation's private `FS_*` frames (Appendix B) — the **Frozen frames** rule above only
+  means you MUST NOT *rename* such a frame or a `COMM:Songs-DB_*` frame you find on a file, **not** that you
+  must write one;
 - the `Sync/` baseline `SyncState` codec, the MediaMonkey `COMM:Songs-DB_*` mirror map, or any .NET API surface
   — these are how the reference library is built, not what the standard mandates.
 
@@ -73,7 +78,7 @@ that does not break a conforming implementation; removing or renaming one is bre
 Each field's own document (see the catalog below) carries these facets:
 
 - **Status** — `active` (used today, stored in a frozen on-disk frame) · `proposed` (new SDTS field, not yet written) · `frozen-legacy`.
-- **ID3 (now → proposed)** — the current frozen frame, then the portable `TXXX:SDTS_*` target. Frozen frames (`SB-*`, `COMM:Songs-DB_*`) are NOT renamed on existing files; where a real standard frame exists it stays canonical and `SDTS_*` is only a mirror (see [Conformance](#conformance)).
+- **ID3 (now → proposed)** — the current frozen frame, then the portable `TXXX:SDTS_*` target. Frozen frames (`COMM:Songs-DB_*`) are NOT renamed on existing files; where a real standard frame exists it stays canonical and `SDTS_*` is only a mirror (see [Conformance](#conformance)).
 - **Other tools** — how the concept maps across other taggers/players, and whether SDTS aligns with a de-facto name or is SDTS-specific. Full matrix in [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
 - **Authority** — the SDTS baseline vocabulary owns values · `sdts` owns schema/binding · `both` where they meet.
 
@@ -133,7 +138,7 @@ SDTS therefore notates a tempo-changing track as:
 
 1. **`bpm`** = the single dominant / main-section tempo — the value every tool and every sort relies on. Never a list or range inside `TBPM` (e.g. '120; 180' breaks every reader).
 2. **`tempo_stability`** = `tempo-change` (or `accelerando` / `drift`) — the explicit flag that the tempo varies. This is the heads-up a DJ needs before cueing it.
-3. **Full fidelity** lives in the **beat grid** (`SB-Beats` / `SB-Beatinfos`) — the complete tempo map; the instantaneous BPM at any point is derivable from beat spacing. This is exactly what DJ tools do with their proprietary grids; SDTS already carries its own.
+3. **Full fidelity** lives in the **beat grid** (`FS_BEATS` / `FS_BEAT_INFOS`) — the complete tempo map; the instantaneous BPM at any point is derivable from beat spacing. This is exactly what DJ tools do with their proprietary grids; SDTS already carries its own.
 4. *(optional, if you want it queryable)* **`bpm_min` / `bpm_max`** — a coarse range to find or avoid wide-span tracks. Net-new (no standard for it); not yet a field — add only if the query need is real.
 
 Do **not** rely on `SYTC`/`MLLT` for interop (the single-value `TBPM` rule is normative under [Conformance](#conformance)).
@@ -178,6 +183,11 @@ standard star rating, while `energy`, `valence` and `danceability` are a plain 1
 - **Orientation** differs by field and is part of each field's contract: `energy` and `danceability` run
   1 = lowest → 10 = highest, while `valence` runs 1 = darkest → 10 = brightest — an *unsigned* axis, not a
   quality score, so a low valence is a dark record and not a bad one.
+- **Steps.** A field MAY describe every step of its scale (`scale` in
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml), shown
+  on the field's page). A step names something a person can check by listening, so two tagging sessions give
+  the same number; `scale_note` says what to rate and where the choice stays a judgement. No step refers to
+  BPM or to another scale.
 - **`energy` and `valence` are the two halves of one grid** and share the substrate of the mood vocabulary's
   own `energy`/`valence` axes, so a track's tagged coordinate and its moods' coordinates compare without
   rescaling. They stay **separate fields** rather than one packed value: a DJ tags, searches and sorts on
@@ -198,4 +208,4 @@ recognised dance families (and where it deliberately diverges).
 ## Frame appendices
 
 **→ [Frame appendices](spec-frames.md)** — Appendix A (standard music frames passed through unchanged) and
-Appendix B (the reference-implementation–private `SB-*` frames a tagged file also carries).
+Appendix B (the reference-implementation–private `FS_*` frames a tagged file also carries).

@@ -79,7 +79,7 @@ mirror.Flush();   // persists the TXXX:SDTS_MM5_SYNC baseline + saves the file
 in step. Confirmed BPM/genre survive untouched (outside the map). Conflicts are parked, not guessed.
 
 **Gaps.** `bpm`/`genre` are not in the map → `mirror.WriteCanonical("bpm", …)` throws; gate enforcement is
-the owner app's policy code, not the library's; private `SB-*` caches don't fit `additionalFields` (a
+the owner app's policy code, not the library's; private `FS_*` caches don't fit `additionalFields` (a
 `FieldMirror` needs a `COMM` mirror key) — write them straight onto the shared `Id3File` via
 `Id3UserTextSource`.
 
@@ -344,7 +344,7 @@ merger.
 ## 10. How a consumer app consumes SDTS
 
 **Who / trigger.** A consumer app depends on every SDTS package and keeps its own audio
-analysis (`SB-*`) in a private audio-tools library. SDTS ships dependency-light and value-agnostic on purpose, so
+analysis (`FS_*`) in a private audio-tools library. SDTS ships dependency-light and value-agnostic on purpose, so
 the integration work is **filling the seams the library leaves open** — on every track through the consumer's
 pipeline. Scenarios 1–9 are tasks; this is the composition view.
 
@@ -354,17 +354,17 @@ pipeline. Scenarios 1–9 are tasks; this is the composition view.
   `SocialDanceVocabulary`); wire it into a binding's `translator` and `#LH` ⇄ `Lindy Hop` is resolved
   *inside* sync — closing the manual canonicalize step from scenario 1. (`IdentityValueTranslator` stays
   the pass-through default.)
-- **Private `SB-*` caches on the same file** (the beat grid, and any JSON blob — e.g. a consumer's
-  choreography `SB-Choreography` / `SB-DanceSteps`) — read/written through the same `Id3UserTextSource`;
+- **Private `FS_*` caches on the same file** (the beat grid, and any JSON blob — e.g. a consumer's
+  choreography `FS_CHOREOGRAPHY` / `FS_DANCE_STEPS`) — read/written through the same `Id3UserTextSource`;
   the engine never touches them because they are not in the field map.
 - **Extra private mirrored fields** via `additionalFields` (`MirrorMap.Compose`), plus the gate-enforcement
   policy (read the ledger, refuse the overwrite).
 
 ```csharp
 // The taxonomy translator ships in …Taxonomy. Wire it (+ a private mirrored field) into the bridge;
-// the private SB-* caches ride the same file, untouched by sync (they are not in the field map).
+// the private FS_* caches ride the same file, untouched by sync (they are not in the field map).
 var vocab = SocialDanceVocabulary.LoadDefault();
-var extra = new[] { new FieldMirror("sb_energy", "SB-Energy", "Songs-DB_Custom2") };
+var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
 using var mm = MediaMonkeyMirror.Open(path, MirrorSyncOptions.Default,
     translator: new TaxonomyValueTranslator(vocab, "; ", "swing", "blues"),
     additionalFields: extra);
@@ -373,11 +373,11 @@ mm.Flush();
 ```
 
 **Outcome.** One engine, now value-aware: the legacy `#LH; Bal` imports as `Lindy Hop; Balboa` automatically;
-the private `sb_energy` reconciles and `SB-Beats` sits untouched, exactly as mapped; gated fields are
+the private `fs_energy` reconciles and `FS_BEATS` sits untouched, exactly as mapped; gated fields are
 protected by the consumer's policy. SDTS supplies the mechanism (and now the translator); the consumer wires
-it and adds its own private storage (`SB-*`), extra mappings (`additionalFields`), and gate policy.
+it and adds its own private storage (`FS_*`), extra mappings (`additionalFields`), and gate policy.
 
-**Gaps.** Gate enforcement is consumer policy (no enforcer ships); `SB-*` stay private (never portable).
+**Gaps.** Gate enforcement is consumer policy (no enforcer ships); `FS_*` stay private (never portable).
 The whole-record read/write itself is now covered by the `SdtsFile` gateway.
 
 ---
@@ -486,7 +486,7 @@ building on SDTS — and they point at what is next:
 
 SDTS is a **vendor-neutral standard** — any tool can read and write the tags; the rest of the docs stay tool-neutral.
 
-**Reference implementation.** The `SocialDanceTaggingStandard.*` packages in this repository, together with a DJ library manager for swing/blues, exercise the whole standard: portable `TXXX:SDTS_*` tag I/O with the legacy `COMM:Songs-DB_*` mirror kept in step (the `MediaMonkeyMirror` bridge); private `SB-*` audio-analysis caches that are **not** part of the portable standard (catalogued in [field rationale](field-rationale.md)); the confirmation-gate trust boundary; and the hand-maintained baseline vocabulary (`data/vocabulary/`) as the source of truth for values. Scenario 10 above is the composition view of how a consumer wires the packages together.
+**Reference implementation.** The `SocialDanceTaggingStandard.*` packages in this repository, together with a DJ library manager for swing/blues, exercise the whole standard: portable `TXXX:SDTS_*` tag I/O with the legacy `COMM:Songs-DB_*` mirror kept in step (the `MediaMonkeyMirror` bridge); private `FS_*` audio-analysis caches that are **not** part of the portable standard (catalogued in [field rationale](field-rationale.md)); the confirmation-gate trust boundary; and the hand-maintained baseline vocabulary (`data/vocabulary/`) as the source of truth for values. Scenario 10 above is the composition view of how a consumer wires the packages together.
 
 **Writing your own.** SDTS needs nothing from the reference implementation. Build a conformant implementation in any language from the [spec](spec.md), the [field reference](fields/README.md), and the public-domain (CC0) [conformance vectors](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/conformance). Scenario 5 above is the re-implementer walkthrough (StableHash + validator parity).
 

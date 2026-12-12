@@ -63,6 +63,7 @@ nav:
       - Overview: standard/spec.md
       - Vocabulary alignment: standard/spec-alignment.md
       - Frame appendices: standard/spec-frames.md
+      - Private frames: standard/fields/private-frames.md
       - Personal Profile (optional): standard/profile.md
 
 markdown_extensions:

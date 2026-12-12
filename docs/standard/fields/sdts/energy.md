@@ -17,6 +17,21 @@ A standalone 1-10 floor-drive rating, independent of both BPM and the mood's val
 
 **Examples.** ✓ `3` · `5` · `8`
 
+**Scale.** Rate how hard the record is played over most of its length; a short intro or ending does not count. Where normal playing becomes hard playing stays a judgement, above all on old recordings: judge the playing, not the loudness of the transfer.
+
+| Step | Meaning |
+|---|---|
+| 1 | Soft throughout; one or two parts, with gaps of silence. |
+| 2 | Soft throughout; several parts, no gaps. |
+| 3 | Held back throughout; no accent stands out. |
+| 4 | Held back, with a few gentle accents or one small lift. |
+| 5 | Normal force throughout; no section rises above the rest. |
+| 6 | Normal force, with one or two sections clearly above the rest. |
+| 7 | Hard playing for about half of the track. |
+| 8 | Hard playing for most of the track, with short rests. |
+| 9 | Hard playing throughout, and it keeps building. |
+| 10 | Full force from the first bars to the last; no section could be played harder. |
+
 **Avoid.**
 - `0` or `11` — out of range; energy is 1–10
 - `200` — don't copy POPM's 0–255 byte; store the plain integer

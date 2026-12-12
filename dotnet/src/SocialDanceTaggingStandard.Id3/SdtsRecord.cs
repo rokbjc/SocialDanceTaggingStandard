@@ -9,7 +9,7 @@ namespace SocialDanceTaggingStandard.Id3;
 /// <c>SdtsRecordAccessors.g.cs</c>) over a backing <see cref="ISdtsSource"/> (the SDTS_* TXXX region).
 /// Container-less: standard frames (genre/mood/bpm/rating), audio, and <c>Save</c> live on the
 /// file-backed <see cref="SdtsFile"/> subtype. Non-sealed so a consumer can derive (e.g. a downstream
-/// <c>SgdtsRecord : SdtsRecord</c>) and add typed accessors over extra <c>TXXX:SG_*</c> keys through the
+/// <c>SgdtsRecord : SdtsRecord</c>) and add typed accessors over extra <c>TXXX:FS_*</c> keys through the
 /// inherited backend.
 /// </summary>
 public partial class SdtsRecord : ISdtsSource
@@ -32,7 +32,7 @@ public partial class SdtsRecord : ISdtsSource
     /// <summary>Writes a field by its <see cref="FieldId"/>.</summary>
     public void SetField(FieldId id, string? value) { if (FieldFrames.TryGetValue(id, out var d)) Source.Set(new TagKey(d.Value), value); }
 
-    // ── reusable typed primitives (base uses them; subclasses reuse for SG_* keys) ──
+    // ── reusable typed primitives (base uses them; subclasses reuse for FS_* keys) ──
     /// <summary>Reads a "; "-joined multi-value field.</summary>
     protected IReadOnlyList<string> GetMulti(Id3UserTextDescription key)
     {

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
-| **Values** | milliseconds — length of the outro/tail after the last groove (derived from SB-Beats/segments, human-confirmable) |
+| **Values** | milliseconds — length of the outro/tail after the last groove (derived from FS_BEATS/segments, human-confirmable) |
 | **Tag** | `TXXX:SDTS_OUTRO_DURATION` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | proposed · Structure & cueing · SDTS-defined |
 

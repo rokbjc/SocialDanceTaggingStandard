@@ -113,12 +113,12 @@ A downstream library (the reference implementation does this) can build on these
 
 - **Private values in any frame** — read/write your own `TXXX` / `COMM` keys directly through
   `Id3UserTextSource` / `Id3CommentSource`. The standard owns the `SDTS_*` namespace and the mapped
-  `Songs-DB_*` frames; keep private tags under your own prefix (the reference implementation uses `SB-*`).
+  `Songs-DB_*` frames; keep private tags under your own prefix (the reference implementation uses `FS_*`).
   The engine only ever touches fields you map — unknown frames are never disturbed.
 - **Private mirrored fields** — extend the MediaMonkey bridge with extra `FieldMirror` entries:
 
   ```csharp
-  var extra = new[] { new FieldMirror("sb_energy", "SB-Energy", "Songs-DB_Custom2") };
+  var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
   using var mm = MediaMonkeyMirror.Open(path, additionalFields: extra);
   mm.Sync();   // the private field reconciles alongside the standard SDTS fields
   ```
@@ -201,7 +201,7 @@ future port must satisfy.
 
 **Out of portable scope (deliberately):** DJ cue points / beat grids and library play-statistics (tool-DB
 territory, not file tags); per-scene tags (the field *shapes* generalize; values are owned by the SDTS baseline vocabulary per dance);
-the private `SB-*` audio-analysis caches (they live in the reference implementation, not the standard).
+the private `FS_*` audio-analysis caches (they live in the reference implementation, not the standard).
 
 **Roadmap:** `.Vorbis` / `.Mp4` bindings via the cross-format triangle · the `niche`
 dance pack (built when a consumer needs it) · promoting `proposed` fields to `active` as they are

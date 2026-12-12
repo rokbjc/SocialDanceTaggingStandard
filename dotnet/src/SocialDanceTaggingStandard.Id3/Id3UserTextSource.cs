@@ -40,8 +40,10 @@ public sealed class Id3UserTextSource : ISdtsSource
     {
         if (string.IsNullOrEmpty(value))
         {
-            var existing = UserTextInformationFrame.Get(_tag, key.Value, create: false);
-            if (existing is not null) _tag.RemoveFrame(existing);
+            while (UserTextInformationFrame.Get(_tag, key.Value, create: false) is { } existing)
+            {
+                _tag.RemoveFrame(existing);
+            }
 
             return;
         }

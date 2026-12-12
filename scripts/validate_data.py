@@ -353,6 +353,30 @@ def grouping_errors(manifest: dict) -> list[str]:
     return errors
 
 
+def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
+    """Report every field whose `scale` does not describe each step from its constraint's min to its max, in order."""
+    errors = []
+    for field in fields:
+        if "scale" not in field:
+            continue
+        constraint = constraints.get(field["id"]) or {}
+        if "min" not in constraint or "max" not in constraint:
+            errors.append(f"fields.yaml: '{field['id']}' has a scale but no min and max in field-constraints.yaml")
+            continue
+        expected = list(range(constraint["min"], constraint["max"] + 1))
+        described = [step.get("value") for step in field["scale"]]
+        if described != expected:
+            errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected {expected}")
+    return errors
+
+
+def private_frame_errors(frames: list[dict]) -> list[str]:
+    """Report every private frame name, current or older, that is listed more than once."""
+    names = [name for frame in frames for name in [frame.get("frame"), *(frame.get("legacy") or [])] if name]
+    return [f"fields.yaml: reference_impl_private lists '{name}' more than once"
+            for name in sorted({name for name in names if names.count(name) > 1})]
+
+
 def main():
     errors = []
 
@@ -404,6 +428,8 @@ def main():
             errors.append(f"sdvo.schema.json @ {rel}:{loc}: {err.message}")
 
     # Cross-checks the schema alone can't express.
+    errors += scale_errors(fields_doc.get("fields", []), constraints_doc)
+    errors += private_frame_errors(fields_doc.get("reference_impl_private", []))
     ids = [f["id"] for f in fields_doc.get("fields", [])]
     seen = set()
     for fid in ids:

@@ -10,7 +10,7 @@ namespace SocialDanceTaggingStandard.Id3;
 /// </summary>
 public interface ISdtsContainer : IDisposable
 {
-    /// <summary>The TXXX-by-description region (home of <c>SDTS_*</c> and private <c>SG_*</c> keys).</summary>
+    /// <summary>The TXXX-by-description region (home of <c>SDTS_*</c> and private <c>FS_*</c> keys).</summary>
     ISdtsSource UserText { get; }
 
     /// <summary>The COMM-by-description region (the legacy MediaMonkey mirror keys).</summary>

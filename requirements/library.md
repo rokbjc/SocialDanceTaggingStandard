@@ -25,7 +25,7 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 | LIB-F-04 | MUST | The `.Id3` binding reads and writes the portable surface — genres (TCON), moods (TMOO), the canonical user comment, and `TXXX:SDTS_*` descriptions — via typed accessors. | `Id3TaxonomyExtensions` read/write round-trip tests. |
 | LIB-F-05 | MUST | The `.MediaMonkey` bridge imports/exports/3-way-syncs the SDTS fields against the legacy `COMM:Songs-DB_*` columns, preserving values MediaMonkey wrote. | `.MediaMonkey` accessor + mirror tests; the consumer's `Audio.Tests` round-trip. |
 | LIB-F-06 | MUST | The Sync engine performs a value-agnostic 3-way reconcile with per-field baseline change-detection and configurable conflict resolution (`ReportOnly` / `PreferCanonical` / `PreferMirror`) and direction/write-through policy. | `TagMirror` / `MirrorSyncEngine` tests covering each conflict mode + baseline change-detection. |
-| LIB-F-07 | MUST | A downstream consumer can add its **own private fields** (extra `FieldMirror` rows via `MirrorMap.Compose`) and supply a custom `IValueTranslator`, and the engine never disturbs frames it was not mapped to. | `MirrorMap.Compose` rejects colliding id/key; an unmapped-frame-untouched test; the consumer's `SB-*` private tags survive a sync. |
+| LIB-F-07 | MUST | A downstream consumer can add its **own private fields** (extra `FieldMirror` rows via `MirrorMap.Compose`) and supply a custom `IValueTranslator`, and the engine never disturbs frames it was not mapped to. | `MirrorMap.Compose` rejects colliding id/key; an unmapped-frame-untouched test; the consumer's `FS_*` private tags survive a sync. |
 | LIB-F-08 | MUST | The typed id/value members and the per-dimension term catalogs are **generated from the YAML** sources (`data/fields.yaml`, `data/vocabulary/`); no hand-maintained mirror of that data exists. | `scripts/gen_ids.py` + `gen_vocab_docs.py` regenerate byte-identically; the CI in-sync gate diffs `dotnet/src/*/Generated`. |
 | LIB-F-09 | MUST | The reference library reproduces the standard's conformance vectors. | The test suite consumes `conformance/vectors/` and asserts the expected output. |
 | LIB-F-10 | MUST NOT | The portable `.Id3` package contains no MediaMonkey/MM5-specific identifiers in executable code (those live in `.MediaMonkey`). | `git grep` of `.Id3` finds `Songs-DB_`/`MusicMatch_`/MM5 frames only in doc-comments. *(code-review gate)* |
@@ -52,7 +52,7 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 
 These do not apply to an offline reference library and are excluded so the document is not padded:
 
-- **Audio analysis / beat-grid / key detection / playback** — the private `SB-*` analysis caches stay in
+- **Audio analysis / beat-grid / key detection / playback** — the private `FS_*` analysis caches stay in
   the consumer; the library moves tags, it does not analyse audio.
 - **UI / rendering** — the docs site is separate; the library is headless.
 - **Server, multi-tenancy, authentication/authorization, high-availability/uptime SLAs, horizontal

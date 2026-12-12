@@ -11,7 +11,7 @@ edit the data and re-run:
 Layout: docs are split by ORIGIN into two folders the user asked for —
     docs/standard/fields/id3/    ID3-standard frames + the SDTS fields that bind to one
     docs/standard/fields/sdts/   SDTS-defined fields (TXXX:SDTS_* / reused Songs-DB_* slots)
-plus docs/standard/fields/README.md (grouped catalog index).
+plus docs/standard/fields/README.md (grouped catalog index) and private-frames.md (frames that are not SDTS).
 
 Rationale: keeps human docs in sync with the registry with zero drift
 (the repo rule is "as few redundancies as possible").
@@ -221,6 +221,9 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         "",
         ("**Examples.** ✓ " + valid) if valid else "**Examples.** —",
     ]
+    if f.get("scale"):
+        lines += ["", f"**Scale.** {f['scale_note'].strip()}", "", "| Step | Meaning |", "|---|---|"]
+        lines += [f"| {step['value']} | {cell(step['description'])} |" for step in f["scale"]]
     invs = invalid.get(fid, [])
     if invs:
         lines += ["", "**Avoid.**"] + [f"- {it}" for it in invs]
@@ -273,6 +276,31 @@ def frame_doc(sf: dict, invalid: dict) -> str:
         "",
     ]
     return "\n".join(lines)
+
+
+def private_frames_doc(frames: list[dict]) -> str:
+    """The reference implementation's private frames with their older names (spec Appendix B)."""
+    out = [
+        "# Private frames",
+        "",
+        "Frames of the reference implementation that a tagged file may carry. They are **not part of SDTS**; the "
+        "[spec](../spec.md#conformance) says how their owner renames them. Older names are listed newest first.",
+        "",
+        "| Frame | Older names | Purpose |",
+        "|---|---|---|",
+    ]
+    for frame in frames:
+        older = " · ".join(f"`{cell(name)}`" for name in frame.get("legacy", [])) or "none"
+        retired = " _Retired: read, never written._" if frame.get("retired") else ""
+        out.append(f"| `{cell(frame['frame'])}` | {older} | {cell(frame['purpose'])}{retired} |")
+    out += [
+        "",
+        "---",
+        f"_Generated from [`data/fields.yaml`]({NAV['registry']}) by "
+        "`scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._",
+        "",
+    ]
+    return "\n".join(out)
 
 
 def index_doc(fields: list, std_frames: list, by_id: dict) -> str:
@@ -358,6 +386,8 @@ def main() -> None:
         (OUT_DIR / "id3" / f"{frame_slug(sf['frame'])}.md").write_text(frame_doc(sf, invalid), encoding="utf-8", newline="\n")
 
     (OUT_DIR / "README.md").write_text(index_doc(fields, std_frames, by_id), encoding="utf-8", newline="\n")
+    (OUT_DIR / "private-frames.md").write_text(
+        private_frames_doc(data.get("reference_impl_private", [])), encoding="utf-8", newline="\n")
     print(f"Wrote {written} field docs + {len(std_frames)} standard-frame docs + README.md")
     print(f"  id3/: {len(list((OUT_DIR/'id3').glob('*.md')))}  sdts/: {len(list((OUT_DIR/'sdts').glob('*.md')))}")
     print(f"Skipped (derived, no doc): {', '.join(sorted(SKIP_DOCS))}")

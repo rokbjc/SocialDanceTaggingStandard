@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
-| **Values** | milliseconds from the file start (absent or 0 = play from the beginning); optionally a beat index via the SB-Beats grid |
+| **Values** | milliseconds from the file start (absent or 0 = play from the beginning); optionally a beat index via the FS_BEATS grid |
 | **Tag** | `TXXX:SDTS_PLAYBACK_START` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | proposed · Structure & cueing · SDTS-defined |
 

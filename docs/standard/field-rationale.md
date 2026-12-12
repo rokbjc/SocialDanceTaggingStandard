@@ -35,8 +35,8 @@ Every tag has one of three origins: a plain **standard ID3** frame, an **SDTS-de
 Active fields squat in frozen `COMM:Songs-DB_*` slots today; the portable target is `TXXX:SDTS_*`. **Every value in those slots is SDTS / source-catalog defined** — the slot is just generic storage. Gotchas the generated index does not flag:
 
 - **`dance`** — `SDTS_DANCES` is the **canonical** home (no standard ID3 frame exists for dances), *not* a mirror of a vendor frame. `COMM:Songs-DB_Occasion` is a legacy MediaMonkey mirror only ("Occasion" is a misnomer for dances).
-- **`recording_quality_era`** — stored ad-hoc in `TXXX:Quality` (frozen-legacy). It is a recording-**era** enum, **not** a fidelity grade, and conceptually collides with the reference-implementation–private `TXXX:SB-Quality` analyzer JSON (out of scope).
-- **`song_form`** — the `Songs-DB_Custom6` allocation is **contested** (an earlier allocation also assigned `Custom6` to the private `SB-Quality` JSON); verify the live allocation before migrating.
+- **`recording_quality_era`** — stored ad-hoc in `TXXX:Quality` (frozen-legacy). It is a recording-**era** enum, **not** a fidelity grade, and conceptually collides with the reference-implementation–private `TXXX:FS_QUALITY` analyzer JSON (out of scope).
+- **`song_form`** — the `Songs-DB_Custom6` allocation is **contested** (an earlier allocation also assigned `Custom6` to the private `FS_QUALITY` JSON); verify the live allocation before migrating.
 - **`confirmation_gates`** — reference-implementation–owned confirmed-state + tamper mechanism, not a catalog taxonomy value, so it has no legacy column to preserve.
 
 #### MediaMonkey reused slots
@@ -59,13 +59,13 @@ The reference implementation mirrors some `active` fields into MediaMonkey's fro
 
 \* The `Custom3`/`Custom4` column numbers are inferred from the uniform N+1 rule; they are not separately recorded in the source.
 † `instrument_led` previously lived in Grouping/`TIT1` (pre-2026-04-28; migrated out).
-‡ `Custom6` is contested (an earlier allocation also assigned it to the private `SB-Quality` JSON) — verify the live allocation before migrating `song_form`.
+‡ `Custom6` is contested (an earlier allocation also assigned it to the private `FS_QUALITY` JSON) — verify the live allocation before migrating `song_form`.
 
 To mirror an SDTS field into a sortable MM5 column, write the value into the matching `Songs-DB_Custom*` frame (`COMM`, lang `XXX`) in addition to `TXXX:SDTS_*` — see [tool comparison → making SDTS fields visible](../sync/tool-comparison.md#making-sdts-fields-visible-in-each-tool).
 
-### Reference-implementation–private (SB-\*) — not portable
+### Reference-implementation–private (FS_\*) — not portable
 
-The reference implementation also carries private `SB-*` analysis caches (beat grid, downbeats, stems, chroma, fingerprints, quality, lyrics, choreography, …). They are present on tagged files but are **not** part of the portable standard, and are catalogued in [Appendix B of the frame appendices](spec-frames.md). A few (dance steps, choreography, markers) are candidates to graduate into portable SDTS fields later.
+The reference implementation also carries private `FS_*` analysis caches (beat grid, downbeats, stems, chroma, fingerprints, quality, lyrics, choreography, …). They are present on tagged files but are **not** part of the portable standard, and are catalogued in [Appendix B of the frame appendices](spec-frames.md). A few (dance steps, choreography, markers) are candidates to graduate into portable SDTS fields later.
 
 Design convention: timestamped datapoints live in *typed lanes* (the dense machine beat grid, the scalar cue-in/out, the structural sections, and human point annotations each stay separate) rather than one merged tag; a unified timeline is assembled at read-time, not stored merged.
 

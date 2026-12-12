@@ -257,7 +257,7 @@ fields:
     cardinality: "single"
     value_source: "SDTS baseline vocabulary -> Recording Quality (canonical names; each value carries era_start/era_end + technology + frequency_range + character)"
     allowed_values: "Single enum value (cardinality 1, no delimiter). The value is a canonical recording-technology era name; each vocabulary value carries era_start/era_end, technology, frequency_range, and character attributes. Captures source-fidelity character, independent of release year (a modern reissue keeps its original-era character) and of recording_context. Value set: SDTS baseline vocabulary -> Recording Quality (not enumerated here)."
-    id3_current: "TXXX:Quality (ad-hoc, frozen-legacy; vocabulary field name 'Quality'). NB: collides conceptually with the reference-implementation–private TXXX:SB-Quality (audio quality analyzer JSON, out of scope)."
+    id3_current: "TXXX:Quality (ad-hoc, frozen-legacy; vocabulary field name 'Quality'). NB: collides conceptually with the reference-implementation–private TXXX:FS_QUALITY (audio quality analyzer JSON, out of scope)."
     id3_proposed: "TXXX:SDTS_RECORDING_QUALITY_ERA"
     vorbis: "SDTS_RECORDING_QUALITY_ERA"
     mp4: "----:com.apple.iTunes:SDTS_RECORDING_QUALITY_ERA"
@@ -282,8 +282,8 @@ fields:
     data_type: "enum"
     cardinality: "single"
     value_source: "SDTS baseline vocabulary -> Song Forms (canonical names; each value carries bars/pattern/meter/tier)"
-    allowed_values: "Single harmonic-form value (cardinality single; the '—' delimiter is irrelevant here as no multi-value lists are stored). Must be a canonical form name resolved against the vocabulary, which carries each value's bar count, section pattern, and implied meter; an 'Irregular' sentinel flags irregular phrasing. Harmonic form only — macro phrasing/breaks and section-by-section beat annotations live in the private SB-SongForm/SB-Beatinfos caches, not here. Value set: SDTS baseline vocabulary -> Song Forms (not enumerated here)."
-    id3_current: "COMM:Songs-DB_Custom6 (lang XXX) per the song-form vocabulary. CONFLICT: docs/id3-tag-standards.md assigns Custom6 to SB-Quality JSON and binds harmonic form to the private TXXX:SB-SongForm cache — verify the live Custom6 allocation before migration."
+    allowed_values: "Single harmonic-form value (cardinality single; the '—' delimiter is irrelevant here as no multi-value lists are stored). Must be a canonical form name resolved against the vocabulary, which carries each value's bar count, section pattern, and implied meter; an 'Irregular' sentinel flags irregular phrasing. Harmonic form only — macro phrasing/breaks and section-by-section beat annotations live in the reference implementation's private FS_BEAT_INFOS frame, not here. Value set: SDTS baseline vocabulary -> Song Forms (not enumerated here)."
+    id3_current: "COMM:Songs-DB_Custom6 (lang XXX) per the song-form vocabulary. CONFLICT: docs/id3-tag-standards.md assigns Custom6 to FS_QUALITY JSON and binds harmonic form to a private structural-form cache — verify the live Custom6 allocation before migration."
     id3_proposed: "TXXX:SDTS_SONG_FORM"
     vorbis: "SDTS_SONG_FORM"
     mm5_mirror: true
@@ -316,7 +316,7 @@ fields:
     mp4: "tmpo (native MP4 integer atom) — freeform ----:com.apple.iTunes:BPM only as fallback"
     delimiter: "— (single value, no delimiter)"
     authority: "reference-impl"
-    description: "The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives — half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the SB-Beats cache; once a user confirms it the BPM confirmation gate (Custom10) protects it."
+    description: "The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives — half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the FS_BEATS cache; once a user confirms it the BPM confirmation gate (Custom10) protects it."
     rationale: "Tempo is the first filter a social-dance DJ applies — each dance has a workable band (Lindy ~120-240, Balboa ~180-300, Blues ~50-120, Slow Drag ~40-70). Raw BPM must stay un-rewritten so confirmed half-time fixes (e.g. Ella 'Rug Cutter' at 250) survive every re-analysis pass; that is exactly why it is gate-protected."
     type: "int (BPM, integer)"
     dj_use: "The primary set-building filter — find tracks inside the dance's tempo window."
@@ -388,11 +388,11 @@ fields:
     mp4: "----:com.apple.iTunes:SDTS_VERSION"
     delimiter: "—"
     authority: "reference-impl"
-    description: "The SDTS schema version the file was last written / normalized under. On load the toolkit compares it to the current version: older -> run the relevant migrations and re-normalize; equal -> skip. Makes normalization cheap and idempotent. Distinct from SB-Migrations (one-shot per-migration tokens) — this is the single 'where is this file at' watermark."
+    description: "The SDTS schema version the file was last written / normalized under. On load the toolkit compares it to the current version: older -> run the relevant migrations and re-normalize; equal -> skip. Makes normalization cheap and idempotent. Distinct from FS_MIGRATIONS (one-shot per-migration tokens) — this is the single 'where is this file at' watermark."
     rationale: "Turns normalization into a one-line version check instead of re-running every heuristic on every load — standard schema-versioning practice; makes library-wide migrations safe and resumable."
     type: "string"
     dj_use: "Skip files already at the current standard and migrate only older ones — fast, idempotent normalization."
-    other_tools: "No tagger has a per-file schema-version watermark; the closest is the reference implementation's own SB-Migrations one-shot tokens. MusicBrainz/Discogs have nothing comparable. SDTS-specific — analogous to a database schema_version row."
+    other_tools: "No tagger has a per-file schema-version watermark; the closest is the reference implementation's own FS_MIGRATIONS one-shot tokens. MusicBrainz/Discogs have nothing comparable. SDTS-specific — analogous to a database schema_version row."
     examples:
       - "0.1.0"
       - "0.2.0"
@@ -405,6 +405,28 @@ fields:
     cardinality: "single"
     value_source: "numeric range (1-10); human-set, optionally seeded from audio energy estimate"
     allowed_values: "discrete integer 1-10 (1 = lowest floor-drive, 10 = peak; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY — NOT a 0-255 byte."
+    scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Where normal playing becomes hard playing stays a judgement, above all on old recordings: judge the playing, not the loudness of the transfer."
+    scale:
+      - value: 1
+        description: "Soft throughout; one or two parts, with gaps of silence."
+      - value: 2
+        description: "Soft throughout; several parts, no gaps."
+      - value: 3
+        description: "Held back throughout; no accent stands out."
+      - value: 4
+        description: "Held back, with a few gentle accents or one small lift."
+      - value: 5
+        description: "Normal force throughout; no section rises above the rest."
+      - value: 6
+        description: "Normal force, with one or two sections clearly above the rest."
+      - value: 7
+        description: "Hard playing for about half of the track."
+      - value: 8
+        description: "Hard playing for most of the track, with short rests."
+      - value: 9
+        description: "Hard playing throughout, and it keeps building."
+      - value: 10
+        description: "Full force from the first bars to the last; no section could be played harder."
     id3_current: "n/a (new field) — today only implicit in TMOO via the mood's energy axis"
     id3_proposed: "TXXX:SDTS_ENERGY (docs previously floated TXXX:SB_ENERGY to avoid the contested bare ENERGYLEVEL; SDTS uses SDTS_ENERGY)"
     vorbis: "SDTS_ENERGY"
@@ -451,16 +473,16 @@ fields:
     status: "proposed"
     data_type: "enum"
     cardinality: "single"
-    value_source: "derived-from-audio (variance of SB-Beats inter-beat intervals) then human-confirmed"
+    value_source: "derived-from-audio (variance of FS_BEATS inter-beat intervals) then human-confirmed"
     allowed_values: "stable | drift | rubato | accelerando | tempo-change (closed enum). stable = tight grid; drift = slow human wander; rubato = expressive free time; accelerando = sustained speed-up; tempo-change = one or more abrupt section tempo shifts."
-    id3_current: "n/a (new field) — today only implicit in the SB-Beats grid, never summarized"
+    id3_current: "n/a (new field) — today only implicit in the FS_BEATS grid, never summarized"
     id3_proposed: "TXXX:SDTS_TEMPO_STABILITY"
     vorbis: "SDTS_TEMPO_STABILITY"
     mp4: "----:com.apple.iTunes:SDTS_TEMPO_STABILITY"
     delimiter: "— (single value)"
     authority: "reference-impl"
-    description: "A one-word summary of how steady the pulse is across the track, derived from the variance of the SB-Beats inter-beat intervals. 'stable' tracks are safe for back-to-back mixing; 'rubato'/'accelerando'/'tempo-change' warn the DJ of a moving target that may strand dancers or break a transition."
-    rationale: "DJs actively avoid abrupt tempo changes mid-set; a flat BPM number hides them entirely. Because SB-Beats already exists, this is machine-computable (beat-interval variance) and only needs human confirmation on edge cases. Overlaps conceptually with the legacy #C 'Challenging' marker but is a measured, specific axis rather than a catch-all difficulty flag."
+    description: "A one-word summary of how steady the pulse is across the track, derived from the variance of the FS_BEATS inter-beat intervals. 'stable' tracks are safe for back-to-back mixing; 'rubato'/'accelerando'/'tempo-change' warn the DJ of a moving target that may strand dancers or break a transition."
+    rationale: "DJs actively avoid abrupt tempo changes mid-set; a flat BPM number hides them entirely. Because FS_BEATS already exists, this is machine-computable (beat-interval variance) and only needs human confirmation on edge cases. Overlaps conceptually with the legacy #C 'Challenging' marker but is a measured, specific axis rather than a catch-all difficulty flag."
     type: "enum"
     dj_use: "Avoid rubato / tempo-change tracks when you need a steady, beatmatchable floor."
     other_tools: "No tempo-stability tag anywhere. FALSE FRIEND: MusicBee/MusicMatch have a 'Tempo' field, but it is a slow/medium/fast SPEED bucket, not stability. Analysis tools give beat positions (drift derivable) and DJ apps have warp/dynamic beatgrids, but neither persists a stable/drift/rubato/tempo-change label. SDTS-specific."
@@ -500,7 +522,7 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "milliseconds — length of the intro before the groove lands (derived from SB-Beats/segments, human-confirmable)"
+    value_source: "milliseconds — length of the intro before the groove lands (derived from FS_BEATS/segments, human-confirmable)"
     allowed_values: "non-negative integer milliseconds — how long until the danceable groove starts. 0 = drops straight in. The player MAY flag an 'uncomfortably long' intro above a threshold."
     id3_current: "n/a (new field)"
     id3_proposed: "TXXX:SDTS_INTRO_DURATION"
@@ -524,7 +546,7 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "milliseconds — length of the outro/tail after the last groove (derived from SB-Beats/segments, human-confirmable)"
+    value_source: "milliseconds — length of the outro/tail after the last groove (derived from FS_BEATS/segments, human-confirmable)"
     allowed_values: "non-negative integer milliseconds — how long the outro/tail runs. 0 = ends on the groove. The player MAY flag a long fade / applause tail above a threshold."
     id3_current: "n/a (new field)"
     id3_proposed: "TXXX:SDTS_OUTRO_DURATION"
@@ -572,7 +594,7 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "milliseconds from the file start (absent or 0 = play from the beginning); optionally a beat index via the SB-Beats grid"
+    value_source: "milliseconds from the file start (absent or 0 = play from the beginning); optionally a beat index via the FS_BEATS grid"
     allowed_values: "non-negative integer milliseconds; must be < playback_stop and < track length. Absent/0 = start at 0:00."
     id3_current: "n/a (new field) — no tool writes a playback start to the file; JRiver [Playback Range] and iTunes Start Time are library-DB-only"
     id3_proposed: "TXXX:SDTS_PLAYBACK_START"
@@ -596,7 +618,7 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "milliseconds from the file start (absent = play to the end); optionally a beat index via the SB-Beats grid"
+    value_source: "milliseconds from the file start (absent = play to the end); optionally a beat index via the FS_BEATS grid"
     allowed_values: "positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end."
     id3_current: "n/a (new field) — JRiver [Playback Range] / iTunes Stop Time are library-DB-only"
     id3_proposed: "TXXX:SDTS_PLAYBACK_STOP"
@@ -691,16 +713,38 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range 1–10; human-set, optionally seeded from beat-clarity in SB-Beats analysis then human-confirmed"
+    value_source: "numeric range 1–10; human-set, optionally seeded from beat-clarity in FS_BEATS analysis then human-confirmed"
     allowed_values: "discrete integer 1-10 (1 = barely danceable / listening-only, 10 = irresistible floor track). Part of the 1-10 rating-scale family. Plain integer in TXXX:SDTS_DANCEABILITY."
+    scale_note: "Rate how easily a dancer finds the beat and stays with it over most of the track; a short intro or ending does not count. Steps 1 to 7 can be checked by stepping to the track; 8 to 10 stay a judgement."
+    scale:
+      - value: 1
+        description: "No steady pulse to step to."
+      - value: 2
+        description: "A pulse in some passages only; most of the track cannot be stepped to."
+      - value: 3
+        description: "A pulse is there, but it takes several bars to find and gets lost again."
+      - value: 4
+        description: "The beat is easy to find, but stops, tempo changes or long passages without rhythm interrupt it."
+      - value: 5
+        description: "A clear beat from start to end, with some irregular phrases or breaks that catch a dancer out."
+      - value: 6
+        description: "A clear beat and regular phrases; an experienced dancer predicts every change."
+      - value: 7
+        description: "As 6, and a beginner keeps the beat without help."
+      - value: 8
+        description: "As 7, and the groove holds and pulls you along throughout."
+      - value: 9
+        description: "As 8, and the breaks and accents invite a dancer to play with them."
+      - value: 10
+        description: "As 9, and people get up to dance within the first phrase."
     id3_current: "n/a (new field)"
     id3_proposed: "TXXX:SDTS_DANCEABILITY"
     vorbis: "SDTS_DANCEABILITY"
     mp4: "----:com.apple.iTunes:SDTS_DANCEABILITY"
     delimiter: "—"
     authority: "reference-impl"
-    description: "A 1–10 beat-clarity / floor-readiness score answering \"is this danceable, or is it a listening track?\" — the single dimension DJ guides rank above genre and BPM. It decouples \"good music\" from \"good FLOOR music\": a beloved torch ballad can be a 2, an average jump tune a 5. Auto-derivable as a first pass from beat-grid pulse strength in the SB-Beats cache, then human-confirmed (gate-able)."
-    rationale: "Per handoff section B (medium priority): \"DJ guides rank danceability above genre/BPM.\" The current taxonomy has no way to flag a track as listening-only versus floor-filling; energy and BPM both miss it (high-energy listening pieces exist). A confirmable numeric makes \"pull me only the 4s and 5s\" possible."
+    description: "A 1–10 beat-clarity / floor-readiness score answering \"is this danceable, or is it a listening track?\" — the single dimension DJ guides rank above genre and BPM. It decouples \"good music\" from \"good FLOOR music\": a beloved torch ballad can be a 2, an average jump tune a 7. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
+    rationale: "Per handoff section B (medium priority): \"DJ guides rank danceability above genre/BPM.\" The current taxonomy has no way to flag a track as listening-only versus floor-filling; energy and BPM both miss it (high-energy listening pieces exist). A confirmable numeric makes \"pull me only 8 and up\" possible."
     type: "rating"
     dj_use: "Separate genuine floor tracks from listening-only music."
     other_tools: "No native tag field in any tagger; exists only as a computed value (Echo Nest 0-1 / Essentia / Spotify Audio Features), stored ad-hoc in TXXX or a DB. SDTS defines TXXX:SDTS_DANCEABILITY as the human-confirmed 1-10 analogue; Spotify deprecated its audio-features endpoint for new apps on 2024-11-27, so the open computed source is Essentia/AcousticBrainz."
@@ -942,45 +986,74 @@ standard_frames:
       - "Piano / Count Basie"
       - "Clarinet / Benny Goodman"
 
-# Reference-implementation–private / derived frames: the reference implementation's private cache frames, NOT portable SDTS (frozen SB- prefix)
+# Reference-implementation–private frames: NOT portable SDTS. `legacy` lists the older names of the same frame,
+# newest first; docs/standard/spec.md (Private frames) defines how a reader and a writer treat them.
 reference_impl_private:
-  - frame: "TXXX:SB-Beats"
+  - frame: "TXXX:FS_BEATS"
+    legacy: ["TXXX:SG_BEATS", "TXXX:SB-Beats"]
     purpose: "Beat positions (ms array) — the beat grid."
-  - frame: "TXXX:SB-Beatinfos"
+  - frame: "TXXX:FS_BEAT_INFOS"
+    legacy: ["TXXX:SG_BEAT_INFOS", "TXXX:SB-Beatinfos"]
     purpose: "Per-beat annotations (BeatInfoDto; tuple-row JSON)."
-  - frame: "TXXX:SB-BeatLocks"
+  - frame: "TXXX:FS_BEAT_LOCKS"
+    legacy: ["TXXX:SG_BEAT_LOCKS", "TXXX:SB-BeatLocks"]
     purpose: "Beat indices the user manually verified (anchors for shift / redistribute)."
-  - frame: "TXXX:SB-Downbeats"
+  - frame: "TXXX:FS_DOWNBEATS"
+    legacy: ["TXXX:SG_DOWNBEATS", "TXXX:SB-Downbeats"]
     purpose: "Downbeat positions (ms array)."
   - frame: "TXXX:SB-SongForm"
-    purpose: "Structural form (AABA / 12-bar Blues / bar count) — this is the storage for the portable song_form field."
-  - frame: "TXXX:SB-Verified"
+    retired: true
+    purpose: "Structural form, read-only; the portable home is TXXX:SDTS_SONG_FORM."
+  - frame: "TXXX:FS_VERIFIED"
+    legacy: ["TXXX:SG_VERIFIED", "TXXX:SB-Verified"]
     purpose: "Per-category verification booleans (JSON object)."
-  - frame: "TXXX:SB-Stems"
+  - frame: "TXXX:FS_STEMS"
+    legacy: ["TXXX:SG_STEMS", "TXXX:SB-Stems"]
     purpose: "Demucs per-section / per-bar RMS profile + fingerprint (tuple-row JSON v1)."
-  - frame: "TXXX:SB-WordByWordLyrics"
+  - frame: "TXXX:FS_WORD_BY_WORD_LYRICS"
+    legacy: ["TXXX:SG_WORD_BY_WORD_LYRICS", "TXXX:SB-WordByWordLyrics"]
     purpose: "Whisper word-by-word timings + language + segment boundaries (JSON v1)."
-  - frame: "TXXX:SB-Quality"
+  - frame: "TXXX:FS_QUALITY"
+    legacy: ["TXXX:SG_QUALITY", "TXXX:SB-Quality"]
     purpose: "Audio-quality analysis JSON (score / cutoff / DR14 / source). Distinct from the recording_quality_era enum."
-  - frame: "TXXX:SB-Migrations"
+  - frame: "TXXX:FS_MIGRATIONS"
+    legacy: ["TXXX:SG_MIGRATIONS", "TXXX:SB-Migrations"]
     purpose: "Applied one-shot migration tokens ('; '-joined) so a track is not re-migrated each load."
-  - frame: "TXXX:SB-DanceSteps"
+  - frame: "TXXX:FS_DANCE_STEPS"
+    legacy: ["TXXX:SG_DANCE_STEPS", "TXXX:SB-DanceSteps"]
     purpose: "Choreography step list (tuple-row JSON v1). Candidate to graduate into a portable SDTS field."
-  - frame: "TXXX:SB-Choreography"
+  - frame: "TXXX:FS_CHOREOGRAPHY"
+    legacy: ["TXXX:SG_CHOREOGRAPHY", "TXXX:SB-Choreography"]
     purpose: "Track-level choreography metadata: name / era / formation (JSON). Candidate to graduate."
-  - frame: "TXXX:SB-EssentiaResult"
+  - frame: "TXXX:FS_ESSENTIA_RESULT"
+    legacy: ["TXXX:SG_ESSENTIA_RESULT", "TXXX:SB-EssentiaResult"]
     purpose: "Cached Essentia high-level analysis (genres / moods / danceability / tempo / instruments) + schema version."
-  - frame: "TXXX:SB-Chroma"
+  - frame: "TXXX:FS_CHROMA"
+    legacy: ["TXXX:SG_CHROMA", "TXXX:SB-Chroma"]
     purpose: "Cached per-beat 12-bin chroma vectors, pinned to the beat-grid fingerprint."
-  - frame: "TXXX:SB-Warnings"
+  - frame: "TXXX:FS_WARNINGS"
+    legacy: ["TXXX:SG_WARNINGS", "TXXX:SB-Warnings"]
     purpose: "User-flagged unusual moments (odd ending / break / genre shift; tuple-row JSON). Candidate to graduate."
-  - frame: "TXXX:SB-Chromaprint"
+  - frame: "TXXX:FS_CHROMAPRINT"
+    legacy: ["TXXX:SG_CHROMAPRINT", "TXXX:SB-Chromaprint"]
     purpose: "fpcalc acoustic fingerprint (base64url) for duplicate detection / AcoustID."
-  - frame: "TXXX:SB-ChromaprintDuration"
+  - frame: "TXXX:FS_CHROMAPRINT_DURATION"
+    legacy: ["TXXX:SG_CHROMAPRINT_DURATION", "TXXX:SB-ChromaprintDuration"]
     purpose: "fpcalc-measured duration (s, float), paired with the fingerprint for AcoustID."
-  - frame: "TXXX:SB-Instruments"
+  - frame: "TXXX:FS_INSTRUMENTS"
+    legacy: ["TXXX:SG_INSTRUMENTS", "TXXX:SB-Instruments"]
     purpose: "Hand-set instrument overrides (JSON object)."
   - frame: "PRIV:Moodbar Cache"
     purpose: "Binary moodbar (PNG / WAV) cache."
-  - frame: "TXXX:SB-BaseStructureSize, TXXX:SB-BarSize"
-    purpose: "Legacy — superseded by SB-SongForm; kept read-only for migration."
+  - frame: "TXXX:SB-BaseStructureSize"
+    retired: true
+    purpose: "Superseded by the song form; read-only."
+  - frame: "TXXX:SB-BarSize"
+    retired: true
+    purpose: "Superseded by the song form; read-only."
+  - frame: "TXXX:FS_COLOR"
+    legacy: ["TXXX:SG_COLOR"]
+    purpose: "Colour flag the DJ paints on a track (a lowercase palette token)."
+  - frame: "TXXX:FS_MANUAL_GAIN"
+    legacy: ["TXXX:SG_MANUAL_GAIN"]
+    purpose: "Playback gain trim the DJ sets for a track, in dB; separate from the measured ReplayGain."

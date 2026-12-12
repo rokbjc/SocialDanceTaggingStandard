@@ -61,8 +61,10 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
   defines no `SDTS_*` copy for it.
 - Legacy on-disk frames are never renamed: `COMM:Songs-DB_*` and `TXXX:Quality`
   (`dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated/MmColumns.g.cs`), `MusicMatch_Situation` and the sync-state key
-  `SDTS_MM5_SYNC` (`dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyFrames.cs`), `SB-*` (private analysis caches of
-  consumers, listed in `data/fields.yaml` under `reference_impl_private`; this repository does not write them).
+  `SDTS_MM5_SYNC` (`dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyFrames.cs`).
+- `FS_*` are private frames of the consumers, listed with their older names (`SG_*`, `SB-*`) in `data/fields.yaml`
+  under `reference_impl_private`; this repository does not write them. Their owner may rename them by the
+  Private frames rule (`docs/standard/spec.md` §Conformance).
 - The multi-value delimiter is `"; "`. A time value is an integer number of milliseconds.
 - A writer must not emit a field whose `status` is `proposed` (`docs/standard/spec.md` §Conformance levels).
 - Two independent version streams (`docs/standard/versioning.md`): the spec version is `version` in

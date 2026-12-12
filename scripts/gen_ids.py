@@ -159,7 +159,12 @@ def emit_field_catalog(fields) -> int:
             f"{cs_string(dj) if dj else 'null'}, "
             f"{cs_string(f.get('group', ''))}, "
             f"{cs_string(f.get('layer', ''))}, "
-            f"{cs_string(backing) if backing else 'null'}),\n")
+            f"{cs_string(backing) if backing else 'null'})")
+        if f.get("scale"):
+            body.append(f"\n        {{\n            ScaleNote = {cs_string(f['scale_note'])},\n            Scale =\n            [\n")
+            body += [f"                new ScaleStep({step['value']}, {cs_string(step['description'])}),\n" for step in f["scale"]]
+            body.append("            ],\n        }")
+        body.append(",\n")
     body.append("    }.ToFrozenDictionary(m => m.Id);\n\n")
     body.append('    /// <summary>The <see cref="FieldMetadata"/> for <paramref name="field"/>, or null if it\n')
     body.append("    /// is not an SDTS field (e.g. a standard-library FieldId such as title/artist).</summary>\n")

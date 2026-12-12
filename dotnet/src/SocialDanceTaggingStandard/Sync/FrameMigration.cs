@@ -9,12 +9,21 @@ namespace SocialDanceTaggingStandard.Sync;
 /// corrupt the new canonical field.
 /// </summary>
 /// <param name="FromKey">The legacy key to move from (e.g. <c>SB-Beats</c> or the ad-hoc <c>Quality</c>).</param>
-/// <param name="ToKey">The new key to move to (e.g. <c>SG_Beats</c> or <c>SDTS_RECORDING_QUALITY_ERA</c>).</param>
+/// <param name="ToKey">The new key to move to (e.g. <c>FS_BEATS</c> or <c>SDTS_RECORDING_QUALITY_ERA</c>).</param>
 /// <param name="Accept">
 /// Optional value gate: when supplied, the value is moved only if <c>Accept(value)</c> is true; otherwise
 /// it is left under <see cref="FromKey"/> and reported as <see cref="MigrationOutcome.SkippedRejectedValue"/>.
 /// </param>
-public sealed record FrameMigration(TagKey FromKey, TagKey ToKey, Func<string, bool>? Accept = null);
+public sealed record FrameMigration(TagKey FromKey, TagKey ToKey, Func<string, bool>? Accept = null)
+{
+    /// <summary>
+    /// True when <see cref="FromKey"/> is an older name of the same field: a populated <see cref="ToKey"/> then wins
+    /// and the older value is removed, reported as <see cref="MigrationOutcome.RemovedTargetPresent"/>. False keeps it.
+    /// List the older names newest first, because the first one with a value fills the target. Do not set it for a key
+    /// whose values must be merged, such as a list of applied migrations: the older entries would be lost.
+    /// </summary>
+    public bool RemoveWhenTargetPresent { get; init; }
+}
 
 /// <summary>Per-migration result, for logging what moved and what was deliberately left behind.</summary>
 public sealed record MigrationResult(TagKey FromKey, TagKey ToKey, MigrationOutcome Outcome, string? Value);
@@ -33,4 +42,7 @@ public enum MigrationOutcome
 
     /// <summary>An <see cref="FrameMigration.Accept"/> guard rejected the value — left in the source key.</summary>
     SkippedRejectedValue,
+
+    /// <summary>Target key already had a value, so the older value (in the result) was removed from the source key.</summary>
+    RemovedTargetPresent,
 }

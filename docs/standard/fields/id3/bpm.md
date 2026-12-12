@@ -11,7 +11,7 @@
 | **Tag** | `TBPM` (ID3 standard frame — canonical home) |
 | **Status** | active · Tempo & groove · ID3 standard |
 
-The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives — half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the SB-Beats cache; once a user confirms it the BPM confirmation gate (Custom10) protects it.
+The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives — half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the FS_BEATS cache; once a user confirms it the BPM confirmation gate (Custom10) protects it.
 
 **Values.** positive integer, ~40-330 (covers Slow Drag floor ~40 to St. Louis Shag / Bebop ceiling ~300-320 per ontology tempo_range bands); stored as a whole number
 

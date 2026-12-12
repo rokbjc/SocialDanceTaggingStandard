@@ -11,7 +11,7 @@
 | **Tag** | `TXXX:SDTS_VERSION` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | active · Workflow & trust · SDTS-defined |
 
-The SDTS schema version the file was last written / normalized under. On load the toolkit compares it to the current version: older -> run the relevant migrations and re-normalize; equal -> skip. Makes normalization cheap and idempotent. Distinct from SB-Migrations (one-shot per-migration tokens) — this is the single 'where is this file at' watermark.
+The SDTS schema version the file was last written / normalized under. On load the toolkit compares it to the current version: older -> run the relevant migrations and re-normalize; equal -> skip. Makes normalization cheap and idempotent. Distinct from FS_MIGRATIONS (one-shot per-migration tokens) — this is the single 'where is this file at' watermark.
 
 **Values.** semver string (e.g. '0.1.0'); compared on load to decide whether to migrate / re-normalize
 

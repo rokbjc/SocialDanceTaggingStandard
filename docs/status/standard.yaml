@@ -81,14 +81,15 @@
 
 - id: STD-F-08
   kind: requirement
-  title: The frozen on-disk frames (SB-*, COMM:Songs-DB_*) are never renamed
+  title: A frame is renamed only by its owner (COMM:Songs-DB_* never; private frames by the private-frame rule)
   status: met
   evidence: >-
-    docs/standard/spec.md §Conformance "Frozen frames"; literal descriptions in
+    docs/standard/spec.md §Conformance "Frozen frames" and "Private frames"; older names in data/fields.yaml
+    reference_impl_private.legacy; PrivateFrameMigrationTests; literal descriptions in
     dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated/MmColumns.g.cs. Not "proven": no test pins the frame names.
     MediaMonkeyFramesTests.MirrorKeys_AreSongsDbFrames asserts only the "Songs-DB_" prefix, so a rename to
     another Songs-DB_* name passes; one literal is pinned (DancesMapping_IsTheOccasionFrame,
-    "Songs-DB_Occasion"); no test in dotnet/tests asserts an SB-* frame name.
+    "Songs-DB_Occasion").
   source: requirements/standard.md
 
 - id: STD-F-09
@@ -179,7 +180,7 @@
 
 - id: STD-N-03
   kind: requirement
-  title: The SDTS_* namespace and the frozen Songs-DB_*/SB-* frames never collide with private tags
+  title: The SDTS_* namespace and the frozen Songs-DB_* and private FS_* frames never collide with private tags
   status: proven
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard/Sync/MirrorMap.cs (Validate); MirrorMapTests.Validate_StandardMediaMonkeyMap_Passes,

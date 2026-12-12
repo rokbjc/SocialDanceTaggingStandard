@@ -16,7 +16,7 @@
 | **Standard frames** | `TCON TMOO TBPM POPM TLAN COMM TIT1` | everyone | universal, use as-is |
 | **Portable SDTS** | `TXXX:SDTS_*` | JRiver, Picard, foobar2000, Mp3tag, Kid3, MusicBee | the canonical SDTS fields |
 | **MM5 mirror** | `COMM:Songs-DB_*` (lang `XXX`) | MediaMonkey columns | optional projection for MM5 sort/filter |
-| *(SB-\* private)* | `TXXX:SB-*`, `PRIV` | the reference implementation only | analysis cache — **not synced** |
+| *(FS_\* private)* | `TXXX:FS_*`, `PRIV` | the reference implementation only | analysis cache — **not synced** |
 
 ## Per-tool sync recipe
 
@@ -57,7 +57,7 @@ On load:
 
 ## What does NOT sync (accept as one-way / lossy)
 
-- **DJ-tool cues / beatgrid / loops** — proprietary, DB-side; the reference implementation's `SB-Beats` will not appear in Serato/Rekordbox, and theirs won't appear in it. No portable bridge exists.
+- **DJ-tool cues / beatgrid / loops** — proprietary, DB-side; the reference implementation's `FS_BEATS` will not appear in Serato/Rekordbox, and theirs won't appear in it. No portable bridge exists.
 - **Library statistics** (play count, last-played, date-added) — app-DB-side everywhere; the consumer's session log keeps its own as-played/per-venue memory (not a portable tag).
 - **Fixed-reader apps** (Apple Music, Plex, Emby, WMP) — will not surface `SDTS_*`; only the standard-frame projection shows.
 
