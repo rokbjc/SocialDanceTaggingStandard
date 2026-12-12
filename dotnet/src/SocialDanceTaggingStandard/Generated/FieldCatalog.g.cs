@@ -47,7 +47,23 @@ public static class FieldCatalog
                 new ScaleStep(10, "Full force from the first bars to the last; no section could be played harder."),
             ],
         },
-        new FieldMetadata(FieldIds.Valence, "Valence", "A standalone 1-10 brightness rating — the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged.", "Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records.", "proposed-tempo-structure", "measured", null),
+        new FieldMetadata(FieldIds.Valence, "Valence", "A standalone 1-10 brightness rating — the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged.", "Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records.", "proposed-tempo-structure", "measured", null)
+        {
+            ScaleNote = "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count. The border between 4 and 6, and step 9, stay a judgement.",
+            Scale =
+            [
+                new ScaleStep(1, "Bleak throughout; nothing in the melody, harmony or voice brightens it."),
+                new ScaleStep(2, "Dark throughout, with one or two brief lighter moments."),
+                new ScaleStep(3, "Dark for most of the track; a minor or heavy blues colour prevails and lighter passages are short."),
+                new ScaleStep(4, "More dark than bright; lighter passages are clear, but the music keeps returning to the dark."),
+                new ScaleStep(5, "Neither dark nor bright; neither side prevails."),
+                new ScaleStep(6, "Slightly more bright than dark; a wistful or blue colour returns in places."),
+                new ScaleStep(7, "Bright for most of the track; darker passages are short."),
+                new ScaleStep(8, "Bright throughout and warm; no passage turns dark."),
+                new ScaleStep(9, "Bright throughout and cheerful; the voice or the soloists sound as if they smile."),
+                new ScaleStep(10, "Openly joyful from the first bars to the last; nothing could sound brighter."),
+            ],
+        },
         new FieldMetadata(FieldIds.TempoStability, "Tempo Stability", "A one-word summary of how steady the pulse is across the track, derived from the variance of the FS_BEATS inter-beat intervals. 'stable' tracks are safe for back-to-back mixing; 'rubato'/'accelerando'/'tempo-change' warn the DJ of a moving target that may strand dancers or break a transition.", "Avoid rubato / tempo-change tracks when you need a steady, beatmatchable floor.", "proposed-tempo-structure", "derived", null),
         new FieldMetadata(FieldIds.Meter, "Meter", "The meter of the track — either the full time signature OR just the beats-per-bar grouping (2/3/4) when you do not know or do not care about the denominator. Makes it a hard gate: only a 3-feel (3, 3/4, 3/8) qualifies for Waltz (#WLZ) / Tango-Vals (#TGW); the rest is a 2- or 4-feel. Triplet vs straight (e.g. 12/8 vs 4/4) is rhythmic_feel's job.", "Gate 3/4 waltz-family material apart from 4/4.", "proposed-tempo-structure", "taxonomy", null),
         new FieldMetadata(FieldIds.IntroDuration, "Intro Duration", "How long the intro runs before the danceable groove lands, in ms. DESCRIPTIVE — not a trim instruction (that is playback_start) — so the editor/player can flag a long talky/rubato/count-in intro. Auto-derivable from the beat grid (time to the first strong downbeat).", "Spot tracks with an uncomfortably long intro before the groove.", "proposed-tempo-structure", "derived", null),

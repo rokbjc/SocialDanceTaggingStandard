@@ -17,6 +17,21 @@ A standalone 1-10 brightness rating — the valence half of the energy × valenc
 
 **Examples.** ✓ `3` · `6` · `9`
 
+**Scale.** Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count. The border between 4 and 6, and step 9, stay a judgement.
+
+| Step | Meaning |
+|---|---|
+| 1 | Bleak throughout; nothing in the melody, harmony or voice brightens it. |
+| 2 | Dark throughout, with one or two brief lighter moments. |
+| 3 | Dark for most of the track; a minor or heavy blues colour prevails and lighter passages are short. |
+| 4 | More dark than bright; lighter passages are clear, but the music keeps returning to the dark. |
+| 5 | Neither dark nor bright; neither side prevails. |
+| 6 | Slightly more bright than dark; a wistful or blue colour returns in places. |
+| 7 | Bright for most of the track; darker passages are short. |
+| 8 | Bright throughout and warm; no passage turns dark. |
+| 9 | Bright throughout and cheerful; the voice or the soloists sound as if they smile. |
+| 10 | Openly joyful from the first bars to the last; nothing could sound brighter. |
+
 **Avoid.**
 - `0` or `11` — out of range; valence is 1–10
 - `bright` — it's a number; the named affect lives in mood

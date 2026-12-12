@@ -6,11 +6,13 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.1.0-beta.2] - 2026-12-12
+
 ### Added
 - **Source link.** The standard field id `source_link` is the web page a file's audio was obtained from, stored in
   the standard ID3 frame `WOAS` (no `SDTS_*` copy): one absolute https URL in canonical form, at most one per
   file. `FieldIds.SourceLink`, `Id3Frames.WOAS`.
-- **Scale steps.** `energy` and `danceability` describe every step 1 to 10 by something a listener can check, plus
+- **Scale steps.** `energy`, `valence` and `danceability` describe every step 1 to 10 by something a listener can check, plus
   a note on what to rate (`scale`, `scale_note` in `data/fields.yaml`, shown on the field pages).
   `FieldMetadata.Scale` (`ScaleStep`) and `FieldMetadata.ScaleNote` give them to a UI.
 - **`FrameMigration.RemoveWhenTargetPresent`** removes the older name of a frame when the new one already has a

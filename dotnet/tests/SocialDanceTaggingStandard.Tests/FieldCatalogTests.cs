@@ -57,6 +57,7 @@ public sealed class FieldCatalogTests
 
     [Theory]
     [InlineData("energy")]
+    [InlineData("valence")]
     [InlineData("danceability")]
     public void Scale_DescribesEveryStepFrom1To10(string fieldId)
     {

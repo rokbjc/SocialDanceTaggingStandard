@@ -451,6 +451,28 @@ fields:
     cardinality: "single"
     value_source: "numeric range (1-10); human-set, optionally seeded from the track's moods or an audio valence estimate"
     allowed_values: "discrete integer 1-10 (1 = darkest, 10 = brightest; ~5-6 typical). Part of the 1-10 rating-scale family, and the same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE — NOT a 0-255 byte."
+    scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count. The border between 4 and 6, and step 9, stay a judgement."
+    scale:
+      - value: 1
+        description: "Bleak throughout; nothing in the melody, harmony or voice brightens it."
+      - value: 2
+        description: "Dark throughout, with one or two brief lighter moments."
+      - value: 3
+        description: "Dark for most of the track; a minor or heavy blues colour prevails and lighter passages are short."
+      - value: 4
+        description: "More dark than bright; lighter passages are clear, but the music keeps returning to the dark."
+      - value: 5
+        description: "Neither dark nor bright; neither side prevails."
+      - value: 6
+        description: "Slightly more bright than dark; a wistful or blue colour returns in places."
+      - value: 7
+        description: "Bright for most of the track; darker passages are short."
+      - value: 8
+        description: "Bright throughout and warm; no passage turns dark."
+      - value: 9
+        description: "Bright throughout and cheerful; the voice or the soloists sound as if they smile."
+      - value: 10
+        description: "Openly joyful from the first bars to the last; nothing could sound brighter."
     id3_current: "n/a (new field) — today only implicit in TMOO via the mood's valence axis"
     id3_proposed: "TXXX:SDTS_VALENCE"
     vorbis: "SDTS_VALENCE"
