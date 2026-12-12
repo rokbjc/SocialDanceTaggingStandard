@@ -52,7 +52,7 @@ Removing a field or term breaks files already tagged with it, so SDTS **deprecat
 - A release is cut by moving `[Unreleased]` into a dated `[x.y.z]` section and tagging the commit with an
   **annotated git tag** (`vX.Y.Z` for a package release). The spec version in `data/fields.yaml` is bumped only
   when the standard itself changes.
-- No release is tagged yet — the project is pre-publication at spec `0.1.0-draft`.
+- Only pre-releases (`v0.1.0-beta.N`) are tagged so far; the spec is at `0.1.0-draft`.
 
 ## Conformance
 
