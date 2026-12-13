@@ -2,7 +2,7 @@
 
 SDTS describes a track along a handful of axes a social-dance DJ actually reasons about — not by
 file format. The **values** for each axis come from the [vocabulary](vocabulary/README.md); *how*
-they are stored in a file is a separate concern (see [Build with it](../README.md#build-with-it)).
+they are stored in a file is a separate concern (see [usage scenarios](../standard/usage-scenarios.md)).
 
 ## The axes
 
@@ -40,4 +40,4 @@ flowchart LR
 
 - **[Vocabulary](vocabulary/README.md)** — the actual values: every dance with its tempo band, the mood grid, the genres.
 - **[Field reference](../standard/fields/README.md)** — one page per field (meaning, values, examples).
-- **[Build with it](../README.md#build-with-it)** — for developers: how the tags are stored, synced, and validated.
+- **[Usage scenarios](../standard/usage-scenarios.md)** — for developers: how the tags are stored, synced, and validated.

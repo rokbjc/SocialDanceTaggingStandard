@@ -69,6 +69,8 @@ nav:
 
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - tables
   - pymdownx.superfences:
       custom_fences:
@@ -82,6 +84,10 @@ markdown_extensions:
 # (raw GitHub keeps the link). See docs/javascripts/sdt-audio.js.
 extra_javascript:
   - javascripts/sdt-audio.js
+  - javascripts/sdts-details.js
+
+extra_css:
+  - stylesheets/sdts.css
 
 # Strict build: broken links / missing nav fail the build (the docs CI gate). Docs that reference
 # out-of-docs sources (data/, conformance/) link via absolute GitHub URLs so they resolve in both the

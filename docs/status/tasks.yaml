@@ -6,6 +6,7 @@
   title: Clean up the instructions for coding agents
   status: gap
   release: backlog
+  issue: 2
   goal: >-
     The shared rules and the private rules of this repository were split as an interim solution. Give each rule one
     home, remove what is out of date and keep the published file free of private references.

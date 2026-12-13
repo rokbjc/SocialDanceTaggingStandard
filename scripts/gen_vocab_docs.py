@@ -16,9 +16,11 @@ self-contained ENTRY — an H3 heading (emoji + name + code), a `·`-joined axis
 description with its "Distinguishing trait:" clause bolded, an optional audio line, and an aliases
 line — grouped under H2 sections (family / tier / size). Short dimensions (vocality, theme,
 recording_context, recording_quality_era) keep a compact table. The chip line is the scan layer;
-the paragraph is the read layer — the two registers never share a cell, row, or bullet.
+the paragraph is the read layer — the two registers never share a cell, row, or bullet. The genre page
+starts with overview tables and keeps its entries closed (<details>).
 """
 from __future__ import annotations
+import html
 import pathlib
 import re
 import shutil
@@ -207,7 +209,7 @@ def review_banner(subject: str) -> list[str]:
 
 
 def review_note(dim: str) -> list[str]:
-    """The page-level flag for a dimension's review-pending attributes; each flagged line links back here."""
+    """The page-level flag for a dimension's review-pending attributes."""
     label_for = {key: label for key, label, _ in TYPICAL_LINKS}
     names = [f"**{label_for.get(key, humanize(key))}**" for key in sorted(review_pending(dim))]
     if not names:
@@ -287,8 +289,12 @@ def value_entry(v: dict, dim: str) -> list[str]:
         head += " ⚠"
     # Stable anchor (slug of the canonical) so other pages can deep-link to this value — e.g. a genre's
     # "typical feels" linking to the feel's entry. Same slug is used on the link side.
-    out = [f'<a id="{slug(v.get("canonical") or v.get("id") or "")}"></a>', "", head, ""]
+    return [f'<a id="{slug(v.get("canonical") or v.get("id") or "")}"></a>', "", head, "", *entry_body(v, dim)]
 
+
+def entry_body(v: dict, dim: str) -> list[str]:
+    """A value's entry without its heading."""
+    out: list[str] = []
     chips = [c for c in (chip_md(v, dim, k) for k in CHIP_AXES.get(dim, [])) if c]
     if chips:
         out += [" · ".join(chips), ""]
@@ -316,8 +322,7 @@ def value_entry(v: dict, dim: str) -> list[str]:
     for key, label, target in TYPICAL_LINKS:
         references = v.get(key) or []
         if references:
-            flag = f' [⚠](#{slug(REVIEW_PENDING)} "Expert review pending")' if key in review_pending(dim) else ""
-            out += [f"**{label}:**{flag} "
+            out += [f"**{label}:** "
                     + " · ".join(f"[{cell(x)}]({target}.md#{slug(x)})" for x in references), ""]
 
     audio = v.get("audio")
@@ -605,37 +610,72 @@ def genre_scenes() -> dict:
     return _GENRE_SCENES
 
 
-def genre_by_scene(values: list) -> list[str]:
-    """Group genres by dance scene — each under the scene(s) it is danced to (full entry under its
-    primary scene, a back-reference elsewhere); listening/crossover genres gather at the end."""
-    gs = genre_scenes()
-    byid = {v["id"]: v for v in values}
+GENRE_COLUMNS = (("era", "Era"), ("bpm_range", "BPM"), ("family", "Family"), ("dance_relevance", "Danced"))
+DESCRIPTIONS = "Descriptions"
+BPM_SCALE = (40, 320)
 
-    def by_rel(vid: str) -> tuple:
-        v = byid[vid]
-        return (_DR_RANK.get(v.get("dance_relevance"), 4), v.get("canonical", ""))
+
+def tempo_bar(v: dict) -> str:
+    """The BPM range as text, with the bar positions for the site's style sheet."""
+    text = col_cell(v, "bpm_range")
+    if not text:
+        return ""
+    low, high = v["bpm_range"]
+    scale_low, scale_high = BPM_SCALE
+    if not scale_low <= low <= high <= scale_high:
+        sys.exit(f"genre {v['id']}: bpm_range {low}-{high} is outside the scale {scale_low}-{scale_high}")
+
+    def percent(bpm: int) -> int:
+        return round(100 * (bpm - scale_low) / (scale_high - scale_low))
+
+    return f'<span class="sdts-range" style="--from:{percent(low)}%;--to:{percent(high)}%">{text}</span>'
+
+
+def genre_table(genres: list[dict]) -> list[str]:
+    out = ["| Genre | Code | " + " | ".join(label for _, label in GENRE_COLUMNS) + " |",
+           "|---|---|" + "---|" * len(GENRE_COLUMNS)]
+    for v in genres:
+        name = cell(v["canonical"]) + (" (deprecated)" if v.get("deprecated") else "")
+        cells = " | ".join(tempo_bar(v) if key == "bpm_range" else col_cell(v, key) for key, _ in GENRE_COLUMNS)
+        out.append(f"| [{name}](#{slug(v['canonical'])}) | {code(v)} | {cells} |")
+    return [*out, ""]
+
+
+def genre_details(v: dict) -> list[str]:
+    """The genre's entry, closed until the reader opens it. The heading inside the summary lets the site search
+    find the genre by name."""
+    emoji = (v.get("display") or {}).get("emoji")
+    title = html.escape(f"{emoji} {v['canonical']}" if emoji else v["canonical"])
+    return ['<details class="sdts-term" markdown="1">',
+            f'<summary markdown="0"><h3 id="{slug(v["canonical"])}">{title}</h3></summary>', "",
+            *entry_body(v, "genre"),
+            "</details>", ""]
+
+
+def genre_by_scene(values: list) -> list[str]:
+    """One overview table per dance scene, then the closed descriptions of all genres in alphabetical order."""
+    scenes = genre_scenes()
+
+    def scenes_of(v: dict) -> list[str]:
+        return (scenes.get(v["id"]) or {}).get("scenes") or []
+
+    def by_relevance(v: dict) -> tuple:
+        return (_DR_RANK.get(v.get("dance_relevance"), 4), v["canonical"])
 
     out: list[str] = []
     for scene in SCENE_ORDER:
-        members = [vid for vid, info in gs.items() if vid in byid and scene in (info.get("scenes") or [])]
-        if not members:
-            continue
-        out += [f"## {SCENE_TITLE.get(scene, humanize(scene))}", ""]
-        for vid in sorted([m for m in members if gs[m].get("primary") == scene], key=by_rel):
-            out += [f'<a id="genre-{vid}"></a>', ""] + value_entry(byid[vid], "genre")
-        sec = sorted([m for m in members if gs[m].get("primary") != scene], key=by_rel)
-        if sec:
-            links = ", ".join(f"**{cell(byid[v].get('canonical'))}** "
-                              f"([{SCENE_TITLE.get(gs[v]['primary'], gs[v]['primary'])}](#genre-{v}))" for v in sec)
-            out += [f"_Also danced here:_ {links}", ""]
-    extra = sorted((v for v in values if not (gs.get(v["id"], {}).get("scenes"))),
-                   key=lambda v: (v.get("family", "~"), _DR_RANK.get(v.get("dance_relevance"), 4), v.get("canonical", "")))
+        members = sorted((v for v in values if scene in scenes_of(v)), key=by_relevance)
+        if members:
+            # Its own anchor: the heading "Swing" and the genre "Swing" share the slug.
+            out += [f'<a id="scene-{scene}"></a>', "", f"## {SCENE_TITLE.get(scene, humanize(scene))}", "",
+                    *genre_table(members)]
+    extra = sorted((v for v in values if not scenes_of(v)), key=lambda v: (v.get("family", "~"), by_relevance(v)))
     if extra:
-        out += ["## Cross-genre & listening", "",
-                "Genres a DJ may tag but that anchor no social-dance floor of their own — listening, "
-                "crossover and adjacent styles, ordered by musical family.", ""]
-        for v in extra:
-            out += [f'<a id="genre-{v["id"]}"></a>', ""] + value_entry(v, "genre")
+        out += ["## Cross-genre & listening", "", "Genres that belong to no dance scene, ordered by family.", "",
+                *genre_table(extra)]
+    out += [f"## {DESCRIPTIONS}", "", "Select a genre to open it.", ""]
+    for v in sorted(values, key=lambda v: v["canonical"].casefold()):
+        out += genre_details(v)
     return out
 
 
@@ -664,16 +704,20 @@ def dimension_page(dim: str, doc: dict) -> str:
     layout = layout_for(dim, doc)
     group_key = GROUP_BY.get(dim)
     ref = field_ref(dim)
+    intro = (f"{len(values)} genres, listed by the dance scene they belong to. Select a name to read its description. "
+             f"The bar under a tempo shows the range on a scale from {BPM_SCALE[0]} to {BPM_SCALE[1]} BPM."
+             if dim == "genre" else
+             f"The **{name.lower()}** vocabulary — each value's canonical name (what is stored), the "
+             f"aliases that resolve to it, and the axes that make it queryable.")
     out = [f"# {name}",
            "",
-           f"The **{name.lower()}** vocabulary — each value's canonical name (what is stored), the "
-           f"aliases that resolve to it, and the axes that make it queryable.",
+           intro,
            "",
            "→ " + (f"Field reference: [{name}]({ref}) · " if ref else "")
            + "[all dimensions](README.md) · [dances](dances.md)",
            ""]
     axes = doc.get("axes") or []
-    if axes:
+    if axes and dim != "genre":   # the genre tables show the axes as columns
         g = gloss().get("axes", {})
         parts = []
         for a in axes:
@@ -704,10 +748,9 @@ def dimension_page(dim: str, doc: dict) -> str:
     if dim == "genre":   # grouped by dance scene (the de-swing rework), not by a swing-biased family order
         gs = genre_scenes()
         present = [s for s in SCENE_ORDER if any(s in (gs.get(v["id"], {}).get("scenes") or []) for v in values)]
-        jump = " · ".join(f"[{SCENE_TITLE[s]}](#{slug(SCENE_TITLE[s])})" for s in present)
-        out += ["Grouped by **dance scene** — each genre appears under the scene(s) it is danced to; "
-                "listening and crossover genres gather under Cross-genre at the end.", "",
-                f"{jump} · [Cross-genre & listening](#{slug('Cross-genre & listening')})", ""]
+        jump = " · ".join(f"[{SCENE_TITLE[s]}](#scene-{s})" for s in present)
+        out += [f"{jump} · [Cross-genre & listening](#{slug('Cross-genre & listening')}) · "
+                f"[{DESCRIPTIONS}](#{slug(DESCRIPTIONS)})", ""]
         out += genre_by_scene(values)
         out += family_reference(values)
         out += axis_reference(dim)
