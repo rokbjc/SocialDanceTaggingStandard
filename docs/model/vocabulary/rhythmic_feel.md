@@ -1,12 +1,12 @@
 # Rhythmic Feel
 
-The **rhythmic feel** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
+The **rhythmic feel** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
 A track stores them in the field [Rhythmic Feel](../../standard/fields/sdts/rhythmic_feel.md).
 
-Axes — **pulse** ([2](#ax-pulse-2), [3](#ax-pulse-3), [4](#ax-pulse-4), [mixed](#ax-pulse-mixed)); **subdivision** ([straight](#ax-subdivision-straight), [triplet](#ax-subdivision-triplet), [bass-feel](#ax-subdivision-bass-feel), [mixed](#ax-subdivision-mixed)); **accent** ([on-beat](#ax-accent-on-beat), [off-beat](#ax-accent-off-beat), [backbeat](#ax-accent-backbeat), [clave](#ax-accent-clave), [none](#ax-accent-none)); **cluster** (swing, bass-line, shuffle, compound-triplet, straight, waltz, latin, brazilian, march, tango).
+Axes, **pulse** ([2](#ax-pulse-2), [3](#ax-pulse-3), [4](#ax-pulse-4), [mixed](#ax-pulse-mixed)); **subdivision** ([straight](#ax-subdivision-straight), [triplet](#ax-subdivision-triplet), [bass-feel](#ax-subdivision-bass-feel), [mixed](#ax-subdivision-mixed)); **accent** ([on-beat](#ax-accent-on-beat), [off-beat](#ax-accent-off-beat), [backbeat](#ax-accent-backbeat), [clave](#ax-accent-clave), [none](#ax-accent-none)); **cluster** (swing, bass-line, shuffle, compound-triplet, straight, waltz, latin, brazilian, march, tango).
 
-Grouped by **dance scene** — each feel appears under the scene(s) whose dances use it, anchor feels first; importance is scene-relative, so there is no global tier.
+Grouped by **dance scene**, each feel appears under the scene(s) whose dances use it, anchor feels first; importance is scene-relative, so there is no global tier.
 
 ## Swing
 
@@ -20,7 +20,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock & roll, R&B and soul feel.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -72,7 +72,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&B (Wynonie Harris, Big Joe Turner).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -93,7 +93,7 @@ pulse: [2](#ax-pulse-2) · subdiv: [bass-feel](#ax-subdivision-bass-feel) · acc
 
 A pre-swing 'oom-pah' feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -113,7 +113,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [bass-feel](#ax-subdivision-bass-feel) · acc
 
 A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -133,7 +133,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 The gypsy-jazz 'la pompe' rhythm-guitar technique: two or more rhythm guitars strum all four beats with an alternating down-up chop and more weight on 2 and 4, to create nonstop drive without drums.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -153,7 +153,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -172,7 +172,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -192,7 +192,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [bass-feel](#ax-subdivision-bass-feel) · acc
 
 A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 ('oom-pah-oom-pah'), rooted in the Harlem stride tradition.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -212,7 +212,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A fast swung-triplet feel with off-beat accents and a light ride-cymbal pulse, the agile small-group jazz feel of 1940s bebop (Charlie Parker, Dizzy Gillespie).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -233,7 +233,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A swung-triplet feel with off-beat accents carrying a heavier blues-and-gospel groove, the soulful 1950s-60s development of bebop (Art Blakey, Horace Silver).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -269,7 +269,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -320,7 +320,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [mixed](#ax-subdivision-mixed) · accent: [ba
 
 A shuffle with a mixed straight/triplet feel and a firm backbeat, blending a soul/R&B horn-and-organ sensibility into the groove (1960s-70s soul).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -329,7 +329,7 @@ A shuffle with a mixed straight/triplet feel and a firm backbeat, blending a sou
 
 🔊 [Hear and see Soul Shuffle](../feels/soul-shuffle.md)
 
-- **Jazz Swing 8ths** `SW8` — also danced here; see [Swing](#feel-jazz-swing-8ths).
+- **Jazz Swing 8ths** `SW8`, also danced here; see [Swing](#feel-jazz-swing-8ths).
 
 <a id="feel-nola-shuffle"></a>
 
@@ -341,7 +341,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [mixed](#ax-subdivision-mixed) · accent: [ba
 
 A New Orleans shuffle with a backbeat and 8ths between straight and triplet, carrying a loose, syncopated street-parade lilt rooted in the city's piano-and-drums tradition (Professor Longhair, Fats Domino).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -362,7 +362,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A triplet shuffle with a strong backbeat in the classic rhythm-and-blues mold, vocal-forward with horns and a danceable mid-tempo bounce.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -397,7 +397,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A triplet shuffle in the Mississippi Delta acoustic-blues tradition, raw and often loosely metered around a droning slide or fingerpicked guitar (Son House, Robert Johnson lineage).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -415,7 +415,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [mixed](#ax-subdivision-mixed) · accent: [cl
 
 A New Orleans groove with a mixed feel built over a clave/habanera-derived accent, the 'rhumba-boogie' that grafts a Latin tinge onto a rolling NO beat (Professor Longhair).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -436,7 +436,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A triplet shuffle tied to the East Coast Piedmont blues tradition, built around fingerpicked acoustic guitar with an alternating-bass ragtime lilt (Blind Boy Fuller, Rev. Gary Davis).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -454,7 +454,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 An uptempo triplet shuffle with a heavy backbeat driven by electric guitar and a rock band, the blues-rock shuffle of acts like ZZ Top and Stevie Ray Vaughan.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -473,7 +473,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 A slow, greasy triplet shuffle with a backbeat from the Louisiana swamp-blues tradition, sparse and laid-back with a heavy lazy pocket (Slim Harpo, Lightnin' Slim).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -494,7 +494,7 @@ pulse: [2](#ax-pulse-2) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the 'Spanish tinge' that fed early New Orleans jazz, blues and Argentine tango.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -530,7 +530,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 The driving 4/4 pulse marking every beat ('marcato in 4') with more weight on 1 and 3, the rhythmic backbone of D'Arienzo-style Golden-Age tango.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -550,7 +550,7 @@ pulse: [3](#ax-pulse-3) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -570,7 +570,7 @@ pulse: [2](#ax-pulse-2) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D'Arienzo, Biagi).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -580,7 +580,7 @@ The sharp syncopated tango accent displacing weight onto the off-beat over a 2-f
 
 <sub>Aliases: Síncopa</sub>
 
-- **Waltz** `WLZ` — also danced here; see [Ballroom (International)](#feel-waltz).
+- **Waltz** `WLZ`, also danced here; see [Ballroom (International)](#feel-waltz).
 
 ## Ballroom (International)
 
@@ -594,7 +594,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -615,7 +615,7 @@ pulse: [2](#ax-pulse-2) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A Spanish 2/4 military-march feel (the 'España cañí' cadence) for the ballroom Paso Doble.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -633,11 +633,11 @@ pulse: [3](#ax-pulse-3) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
-| **Waltz** | the felt unit is the whole bar, not the individual beat — you swing once per measure, not three times. |
+| **Waltz** | the felt unit is the whole bar, not the individual beat, you swing once per measure, not three times. |
 
 🔊 [Hear and see Viennese Waltz](../feels/viennese-waltz.md)
 
@@ -659,25 +659,25 @@ A 3-beats-per-bar pulse ('ONE-two-three') with a strong downbeat, drawn from Eur
 
 <sub>Aliases: 3/4 · Slow Waltz</sub>
 
-- **Backbeat** `BKB` — also danced here; see [Swing](#feel-backbeat).
+- **Backbeat** `BKB`, also danced here; see [Swing](#feel-backbeat).
 
-- **Cha-Cha-Chá** `CHA` — also danced here; see [Street Latin](#feel-cha-cha-cha).
+- **Cha-Cha-Chá** `CHA`, also danced here; see [Street Latin](#feel-cha-cha-cha).
 
-- **Habanera** `HAB` — also danced here; see [Tango (Argentine)](#feel-habanera).
+- **Habanera** `HAB`, also danced here; see [Tango (Argentine)](#feel-habanera).
 
-- **Jazz Swing 8ths** `SW8` — also danced here; see [Swing](#feel-jazz-swing-8ths).
+- **Jazz Swing 8ths** `SW8`, also danced here; see [Swing](#feel-jazz-swing-8ths).
 
-- **Jump Shuffle** `JMP` — also danced here; see [Swing](#feel-jump-shuffle).
+- **Jump Shuffle** `JMP`, also danced here; see [Swing](#feel-jump-shuffle).
 
-- **Latin Clave** `CLV` — also danced here; see [Street Latin](#feel-latin-clave).
+- **Latin Clave** `CLV`, also danced here; see [Street Latin](#feel-latin-clave).
 
-- **Samba (Batucada)** `SMB` — also danced here; see [Street Latin](#feel-samba-batucada).
+- **Samba (Batucada)** `SMB`, also danced here; see [Street Latin](#feel-samba-batucada).
 
-- **Tango Marcato** `TGM` — also danced here; see [Tango (Argentine)](#feel-tango-marcato).
+- **Tango Marcato** `TGM`, also danced here; see [Tango (Argentine)](#feel-tango-marcato).
 
-- **Two-Beat** `2BT` — also danced here; see [Swing](#feel-two-beat).
+- **Two-Beat** `2BT`, also danced here; see [Swing](#feel-two-beat).
 
-- **Walking 4** `WLK` — also danced here; see [Swing](#feel-walking-4).
+- **Walking 4** `WLK`, also danced here; see [Swing](#feel-walking-4).
 
 <a id="feel-bossa-nova"></a>
 
@@ -689,7 +689,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A Brazilian feel derived from samba crossed with cool jazz: a syncopated guitar chord pattern and a light rim click over a steady, quiet bass.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -712,7 +712,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers' tap on beat 4.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -732,7 +732,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A square Cuban 4/4 carried by the güiro and a small bell, under the dancers' triple step on 4-and-1.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -750,9 +750,9 @@ A square Cuban 4/4 carried by the güiro and a small bell, under the dancers' tr
 
 pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accent: [on-beat](#ax-accent-on-beat)
 
-A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk — a smooth, grounded pulse emphasising connection over subdivision.
+A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -772,7 +772,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -790,9 +790,9 @@ An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) t
 
 pulse: [2](#ax-pulse-2) · subdiv: [straight](#ax-subdivision-straight) · accent: [on-beat](#ax-accent-on-beat)
 
-A fast Dominican 2/4 march built on the tambora drum and güira scrape — an even, driving two-step with a drum roll into the next bar.
+A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even, driving two-step with a drum roll into the next bar.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -810,9 +810,9 @@ A fast Dominican 2/4 march built on the tambora drum and güira scrape — an ev
 
 pulse: [2](#ax-pulse-2) · subdiv: [straight](#ax-subdivision-straight) · accent: [off-beat](#ax-accent-off-beat)
 
-A Brazilian 2/4 surdo-and-tamborim battery with a strong 'two' and busy 16th-note off-beats — the engine of street and ballroom samba.
+A Brazilian 2/4 surdo-and-tamborim battery with a strong 'two' and busy 16th-note off-beats, the engine of street and ballroom samba.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -832,7 +832,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -842,13 +842,13 @@ A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar
 
 <sub>Aliases: Brazilian Zouk Feel</sub>
 
-- **Bolero-Rumba** `BLR` — also danced here; see [Ballroom (International)](#feel-bolero-rumba).
+- **Bolero-Rumba** `BLR`, also danced here; see [Ballroom (International)](#feel-bolero-rumba).
 
-- **Habanera** `HAB` — also danced here; see [Tango (Argentine)](#feel-habanera).
+- **Habanera** `HAB`, also danced here; see [Tango (Argentine)](#feel-habanera).
 
 ## Cross-genre & listening (no anchoring dance)
 
-Feels with no social dance in the current packs — a flavour or listening groove, not a floor feel.
+Feels with no social dance in the current packs, a flavour or listening groove, not a floor feel.
 
 <a id="feel-shuffle"></a>
 
@@ -876,7 +876,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [mixed](#ax-subdivision-mixed) · accent: [ba
 
 The specific New Orleans brass-band parade/procession drum feel: kick on 1 and 3 with a syncopated street-beat snare and dominant bass drum, played by a brass ensemble.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -896,7 +896,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accen
 
 A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.
 
-**Distinguishing trait** — musically close to Two-Beat but set apart by its even 8ths and its country instrumentation (fiddle, steel guitar, country vocals)
+**Distinguishing trait**, musically close to Two-Beat but set apart by its even 8ths and its country instrumentation (fiddle, steel guitar, country vocals)
 
 | vs | how it differs |
 |---|---|
@@ -916,7 +916,7 @@ pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent:
 
 An uptempo triplet shuffle with a backbeat from the western-swing tradition, swung jazz feel played on fiddle and steel guitar with a country accent (Bob Wills and the Texas Playboys).
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -931,24 +931,24 @@ An uptempo triplet shuffle with a backbeat from the western-swing tradition, swu
 
 **Pulse**
 
-- <a id="ax-pulse-2"></a>`2` — Two felt beats per bar — a duple, marching ONE-two pulse (polka, two-beat, habanera).
-- <a id="ax-pulse-3"></a>`3` — Three felt beats per bar — the waltz pulse, ONE-two-three.
-- <a id="ax-pulse-4"></a>`4` — Four felt beats per bar — the default social-dance pulse, counted in fours.
-- <a id="ax-pulse-mixed"></a>`mixed` — The felt pulse shifts or layers across the track — count by the felt beat, not a fixed bar.
+- <a id="ax-pulse-2"></a>`2`, Two felt beats per bar, a duple, marching ONE-two pulse (polka, two-beat, habanera).
+- <a id="ax-pulse-3"></a>`3`, Three felt beats per bar, the waltz pulse, ONE-two-three.
+- <a id="ax-pulse-4"></a>`4`, Four felt beats per bar, the default social-dance pulse, counted in fours.
+- <a id="ax-pulse-mixed"></a>`mixed`, The felt pulse shifts or layers across the track, count by the felt beat, not a fixed bar.
 
 **Subdivision**
 
-- <a id="ax-subdivision-straight"></a>`straight` — Each beat divides into even halves — un-swung 8th notes (da-da-da-da).
-- <a id="ax-subdivision-triplet"></a>`triplet` — Each beat divides into three — the swung/shuffle lilt where paired 8ths fall long-short.
-- <a id="ax-subdivision-bass-feel"></a>`bass-feel` — The motion is carried by a bass line walking or striding on the beats, not by a hi-hat subdivision.
-- <a id="ax-subdivision-mixed"></a>`mixed` — A blend of straight and triplet within the track (e.g. a straight bass under a swung top line).
+- <a id="ax-subdivision-straight"></a>`straight`, Each beat divides into even halves, un-swung 8th notes (da-da-da-da).
+- <a id="ax-subdivision-triplet"></a>`triplet`, Each beat divides into three, the swung/shuffle lilt where paired 8ths fall long-short.
+- <a id="ax-subdivision-bass-feel"></a>`bass-feel`, The motion is carried by a bass line walking or striding on the beats, not by a hi-hat subdivision.
+- <a id="ax-subdivision-mixed"></a>`mixed`, A blend of straight and triplet within the track (e.g. a straight bass under a swung top line).
 
 **Accent**
 
-- <a id="ax-accent-on-beat"></a>`on-beat` — Emphasis on the main beats / downbeats — a grounded, even feel.
-- <a id="ax-accent-off-beat"></a>`off-beat` — Emphasis on the 'and' between beats — the lifting swing of jazz ride playing.
-- <a id="ax-accent-backbeat"></a>`backbeat` — Emphasis on beats 2 and 4 — the snare-driven feel of blues, R&B, rock'n'roll and rockabilly.
-- <a id="ax-accent-clave"></a>`clave` — Emphasis follows the Afro-Cuban/Brazilian clave — a fixed five-stroke, two-bar key pattern the band locks to.
-- <a id="ax-accent-none"></a>`none` — No fixed accent pattern — emphasis is even or left to the players.
+- <a id="ax-accent-on-beat"></a>`on-beat`, Emphasis on the main beats / downbeats, a grounded, even feel.
+- <a id="ax-accent-off-beat"></a>`off-beat`, Emphasis on the 'and' between beats, the lifting swing of jazz ride playing.
+- <a id="ax-accent-backbeat"></a>`backbeat`, Emphasis on beats 2 and 4, the snare-driven feel of blues, R&B, rock'n'roll and rockabilly.
+- <a id="ax-accent-clave"></a>`clave`, Emphasis follows the Afro-Cuban/Brazilian clave, a fixed five-stroke, two-bar key pattern the band locks to.
+- <a id="ax-accent-none"></a>`none`, No fixed accent pattern, emphasis is even or left to the players.
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

@@ -48,7 +48,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+Typical genres: [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 Recordings that show what dancers look for:
 

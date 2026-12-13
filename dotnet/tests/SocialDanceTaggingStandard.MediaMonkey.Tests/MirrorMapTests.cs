@@ -51,7 +51,7 @@ public sealed class MirrorMapTests
     [Fact]
     public void Validate_StandardMediaMonkeyMap_Passes()
     {
-        // Should not throw — the shipped map must be internally consistent.
+        // Should not throw: the shipped map must be internally consistent.
         MirrorMap.Validate(MediaMonkeyFrames.Map);
     }
 }

@@ -96,6 +96,8 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 
 ## Code rules
 
+- No em dash (U+2014) in a tracked file, generated output included: use a comma, a colon or a new sentence. A CI step
+  greps for it. The only exception is the root `.editorconfig`, a copy of a shared file.
 - Each kind of id has its own type (`FieldId`, `TagKey`, `Id3FrameId`, `Id3UserTextDescription`,
   `Id3CommentDescription`, `DimensionId`, `PackId`); a `FieldId` is not assignable where an `Id3FrameId` is
   expected. A bare literal such as `"COMM"` or `"Songs-DB_Custom7"` at a call site is a defect.

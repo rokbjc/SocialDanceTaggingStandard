@@ -5,7 +5,7 @@ using Id3v2Tag = TagLib.Id3v2.Tag;
 namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
-/// Owns a TagLib# file and its ID3v2 tag — the ID3 implementation of <see cref="ISdtsContainer"/>.
+/// Owns a TagLib# file and its ID3v2 tag: the ID3 implementation of <see cref="ISdtsContainer"/>.
 /// Writes ID3v2.4 on save (the SDTS on-disk convention) by setting the version on this file's own tag; the
 /// process-wide TagLib defaults (<c>DefaultVersion</c>, <c>ForceDefaultVersion</c>) are never touched, so a
 /// host that also writes through TagLib keeps its own version. Mutations are in memory until <see cref="Save"/>.
@@ -30,7 +30,7 @@ public sealed class Id3File : ISdtsContainer
         Tag = (Id3v2Tag)_file.GetTag(TagTypes.Id3v2, create: true);
     }
 
-    /// <summary>The mutable ID3v2 tag — an advanced escape hatch. The portable, TagLib-free surface is
+    /// <summary>The mutable ID3v2 tag: an advanced escape hatch. The portable, TagLib-free surface is
     /// this container's members (and the <c>SdtsFile</c> gateway); reach for <c>Tag</c> only for frames
     /// SDTS does not model. Requires the consumer to reference TagLibSharp.</summary>
     public Id3v2Tag Tag { get; }

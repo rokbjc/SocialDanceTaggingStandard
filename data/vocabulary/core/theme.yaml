@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -22,7 +22,7 @@ values:
   - Xmas
   - Holiday-Christmas
   category: seasonal
-  description: December holiday season — Christmas songs.
+  description: December holiday season, Christmas songs.
   display:
     code: XMS
     emoji: 🎄
@@ -32,7 +32,7 @@ values:
   canonical: Summer
   aliases: []
   category: seasonal
-  description: Summer vibes — beach, warm weather, summer events.
+  description: Summer vibes, beach, warm weather, summer events.
   display:
     code: SUM
     emoji: 🏖️
@@ -42,7 +42,7 @@ values:
   canonical: Winter
   aliases: []
   category: seasonal
-  description: Winter mood (excluding Christmas — see the Christmas value).
+  description: Winter mood (excluding Christmas, see the Christmas value).
   display:
     code: WIN
     emoji: ❄️
@@ -74,7 +74,7 @@ values:
   aliases:
   - Vacation
   category: seasonal
-  description: Generic holiday season — not Christmas-specific.
+  description: Generic holiday season, not Christmas-specific.
   display:
     code: HOL
     emoji: 🏝️
@@ -85,7 +85,7 @@ values:
   aliases:
   - Spooky
   category: seasonal
-  description: Halloween season — spooky/haunting repertoire (October). Analogous to Christmas.
+  description: Halloween season, spooky/haunting repertoire (October). Analogous to Christmas.
   display:
     code: HAL
     emoji: 🎃
@@ -135,9 +135,9 @@ values:
   - Lost Love
   - Torch
   category: context
-  description: Heartbreak / breakup / lost-love lyric topic. The complement of the Love theme (happy love)
-    — Heartbreak is sad/lost love. Typical of blues sets. Distinct from Mood 'Melancholic' (emotional
-    fingerprint) — Heartbreak is about lyric content.
+  description: Heartbreak / breakup / lost-love lyric topic. The complement of the Love theme (happy love),
+    Heartbreak is sad/lost love. Typical of blues sets. Distinct from Mood 'Melancholic' (emotional
+    fingerprint), Heartbreak is about lyric content.
   display:
     code: HRT
     emoji: 💔
@@ -150,7 +150,7 @@ values:
   - Lounge Mood
   category: context
   description: Relaxation listening context (background, cocktail hour, lounge). Distinct from Mood 'Cool'
-    (restrained jazz feel) — the Chillout theme is about the atmospheric setting, not the mood.
+    (restrained jazz feel), the Chillout theme is about the atmospheric setting, not the mood.
   display:
     code: CHL
     emoji: 🧊
@@ -164,7 +164,7 @@ values:
   - Travel
   category: context
   description: In-car / road-trip listening context. Distinct from Mood 'Driving' (high/dark relentless
-    motor) — Theme=Driving is about the listening situation (driving in a car); Mood=Driving is about
+    motor), Theme=Driving is about the listening situation (driving in a car); Mood=Driving is about
     the rhythmic feel.
   display:
     code: DRV
@@ -191,7 +191,7 @@ values:
   - Lounge
   - Aperitif
   category: event
-  description: Cocktail-hour ambient — pre-event background.
+  description: Cocktail-hour ambient, pre-event background.
   display:
     code: CKT
     emoji: 🍸
@@ -203,7 +203,7 @@ values:
   - Late-Night
   - After Hours
   category: context
-  description: Late-night listening — intimate, low-energy, smoky.
+  description: Late-night listening, intimate, low-energy, smoky.
   display:
     code: LTE
     emoji: 🌙

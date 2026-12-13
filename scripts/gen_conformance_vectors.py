@@ -3,7 +3,7 @@
 
 Emits conformance/vectors/validation/fields.json: per field, the machine constraints + a list of cases
 (valid cases from the registry `examples`; invalid cases from each constraint's `bad_examples`). Consumed
-by both the Python and .NET validators. Generated artifact — do not hand-edit; re-run after editing
+by both the Python and .NET validators. Generated artifact: do not hand-edit; re-run after editing
 data/field-constraints.yaml. Usage: python scripts/gen_conformance_vectors.py
 """
 import copy

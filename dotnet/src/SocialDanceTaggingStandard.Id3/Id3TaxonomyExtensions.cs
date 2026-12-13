@@ -9,7 +9,7 @@ namespace SocialDanceTaggingStandard.Id3;
 /// Portable ID3v2 tag accessors for the SDTS standard-frame surface, as extension members on the TagLib#
 /// <c>Tag</c>: the multi-value text frames, the credits and the canonical user comment (the empty-description COMM slot).
 /// MediaMonkey-specific columns (<c>COMM:Songs-DB_*</c>) live in <c>SocialDanceTaggingStandard.MediaMonkey</c>
-/// (the generated mirror map) — this layer carries no MM5 knowledge.
+/// (the generated mirror map), this layer carries no MM5 knowledge.
 /// </summary>
 public static class Id3TaxonomyExtensions
 {
@@ -19,7 +19,7 @@ public static class Id3TaxonomyExtensions
     extension(Tag tag)
     {
         /// <summary>
-        /// Reads the canonical user-comment COMM frame (description = "" or null — TagLib treats both as the
+        /// Reads the canonical user-comment COMM frame (description = "" or null: TagLib treats both as the
         /// "no description" canonical slot). Use this instead of <see cref="TagLib.Tag.Comment"/> when the file
         /// might carry custom COMM frames, because TagLib's default getter falls back to "first available COMM
         /// frame" and can surface a custom frame's text. Different texts of several canonical frames (one per
@@ -58,7 +58,7 @@ public static class Id3TaxonomyExtensions
         }
 
         /// <summary>
-        /// Adds a note to the canonical user comment without rewriting what is there — the SDTS convention for
+        /// Adds a note to the canonical user comment without rewriting what is there: the SDTS convention for
         /// any tool that writes into the user's comment. An empty comment becomes the note; otherwise the note is
         /// appended after <c>"; "</c>. The existing text is kept verbatim (never reordered, trimmed or
         /// de-duplicated): it is the user's prose and may itself contain <c>"; "</c>. A blank note, or one already
@@ -166,7 +166,7 @@ public static class Id3TaxonomyExtensions
             WriteJoinedValue(tag, Id3Frames.TPUB, values);
         }
 
-        /// <summary>BPM from the standard TBPM frame; null when unset (0). Bypasses no numeric-genre quirk —
+        /// <summary>BPM from the standard TBPM frame; null when unset (0). Bypasses no numeric-genre quirk:
         /// TBPM is a plain integer frame.</summary>
         public int? GetBpm()
             => tag.BeatsPerMinute == 0 ? null : (int)tag.BeatsPerMinute;
@@ -256,7 +256,7 @@ public static class Id3TaxonomyExtensions
         WriteValues(tag, frameId, MultiValueText.JoinOrNull([.. values]) is { } joined ? [joined] : []);
 
     // Alternating "paired text" frames (ID3v2.4 §4.2.2): [label0, name0, label1, name1, ...].
-    // TagLib 2.3.0 has no typed TIPL/TMCL class — they are generic TextInformationFrame by 4-char id.
+    // TagLib 2.3.0 has no typed TIPL/TMCL class: they are generic TextInformationFrame by 4-char id.
     private static IReadOnlyList<KeyValuePair<string, string>> ReadPairs(Tag tag, Id3FrameId frameId)
     {
         var frame = TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, false);

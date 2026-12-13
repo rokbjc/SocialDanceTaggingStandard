@@ -1,15 +1,15 @@
 # Governance
 
 How decisions get made in SocialDanceTaggingStandard. This is deliberately lightweight: the project is small
-and currently has **one maintainer**. This document describes how it works today and how that scales — so the
+and currently has **one maintainer**. This document describes how it works today and how that scales, so the
 process is legible even while it is small.
 
 ## Roles
 
-- **Maintainer** — currently [@rokbjc](https://github.com/rokbjc). Reviews and merges changes, cuts releases,
+- **Maintainer**: currently [@rokbjc](https://github.com/rokbjc). Reviews and merges changes, cuts releases,
   and has the final say on the normative standard. Additional maintainers may be added (see
   [Becoming a maintainer](#becoming-a-maintainer)).
-- **Contributors** — anyone who opens an issue or PR. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- **Contributors**: anyone who opens an issue or PR. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## How decisions are made
 
@@ -22,11 +22,11 @@ changes (see below) SHOULD start as an issue before a PR, so the design is discu
 
 The [taxonomy packaging model](data/vocabulary/README.md) splits authority, and governance follows that split:
 
-1. **The schema and binding rules** — `data/fields.yaml`, `docs/standard/`, `schemas/`, `conformance/`. This is
+1. **The schema and binding rules**: `data/fields.yaml`, `docs/standard/`, `schemas/`, `conformance/`. This is
    the standard proper; the maintainer owns it.
-2. **The vocabulary values** — which dances, genres, moods, … exist. These are **hand-maintained** in
+2. **The vocabulary values**, which dances, genres, moods, … exist. These are **hand-maintained** in
    `data/vocabulary/` (the normative value sets); add or change a value by editing those files directly via
-   pull request — see **Track B** in [`CONTRIBUTING.md`](CONTRIBUTING.md) and
+   pull request, see **Track B** in [`CONTRIBUTING.md`](CONTRIBUTING.md) and
    [`data/vocabulary/README.md`](data/vocabulary/README.md).
 
 ## Field lifecycle (`proposed` → `active` → `deprecated`)
@@ -34,19 +34,19 @@ The [taxonomy packaging model](data/vocabulary/README.md) splits authority, and 
 Every field in `data/fields.yaml` carries a `status`. Promotion is a governance decision, not an accident of
 implementation:
 
-- **`proposed`** — designed and documented, but **not yet written to disk**. A conforming writer MUST NOT emit
+- **`proposed`**: designed and documented, but **not yet written to disk**. A conforming writer MUST NOT emit
   a `proposed` field; a reader SHOULD tolerate one it does not recognise. Proposed fields may change or be
   dropped without a major bump.
-- **`active`** — promoted once (a) its shape is stable, (b) it has conformance vectors under
+- **`active`**: promoted once (a) its shape is stable, (b) it has conformance vectors under
   `conformance/vectors/`, and (c) there is a real consumer writing it. Active fields are covered by the
   compatibility rules in [versioning](docs/standard/versioning.md).
-- **`deprecated`** — kept resolving for at least one major cycle before removal (mark, don't delete). See
+- **`deprecated`**: kept resolving for at least one major cycle before removal (mark, don't delete). See
   [versioning](docs/standard/versioning.md).
 
 ## Breaking changes, versioning, and releases
 
 What counts as additive vs breaking, the deprecate-don't-delete rule, and how releases are cut and tagged are
-all defined in **[`docs/standard/versioning.md`](docs/standard/versioning.md)** — the single source of truth
+all defined in **[`docs/standard/versioning.md`](docs/standard/versioning.md)**: the single source of truth
 for version policy. The spec version (in `data/fields.yaml`) and the reference-implementation package versions
 move independently.
 

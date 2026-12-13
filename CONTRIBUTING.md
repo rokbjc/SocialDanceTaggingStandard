@@ -6,8 +6,8 @@ This repo holds three kinds of thing, with **different contribution rules**:
 
 | You want to… | Track | See |
 |---|---|---|
-| Fix a typo, a field doc, the spec, the sync notes, code | **A — minimal fix** | [below](#track-a--minimal-fix) |
-| Add or change a **dance / genre / mood / value** | **B — taxonomy** | [below](#track-b--taxonomy) |
+| Fix a typo, a field doc, the spec, the sync notes, code | **A: minimal fix** | [below](#track-a-minimal-fix) |
+| Add or change a **dance / genre / mood / value** | **B: taxonomy** | [below](#track-b-taxonomy) |
 | Add or change **library code** (.NET, future Python/TS) | **A** + tests | [below](#code-changes) |
 
 > **The golden rule: never hand-edit generated files.** Several files are *generated* from a
@@ -21,26 +21,26 @@ This repo holds three kinds of thing, with **different contribution rules**:
 | `data/vocabulary/**` (see Track B) | `docs/model/**`, the value lists in `docs/standard/fields/**`, the marked parts of `docs/README.md`, the compiled C# baseline | `python scripts/gen_vocab_docs.py`, `gen_field_docs.py`, `gen_start_page.py`, `gen_dance_pages.py`, `gen_feel_pages.py` |
 | `data/dance-pages.yaml`, `data/dance-links.yaml`, `data/example-tracks.yaml` | `docs/model/dances/**`, `docs/model/typical-tracks.md`, the marked parts of `docs/README.md` | `python scripts/gen_start_page.py`, `gen_dance_pages.py` |
 | `data/feel-pages.yaml` | `docs/model/feels/**`, `docs/images/feels/**` | `python scripts/gen_feel_pages.py` |
-| `docs/standard/spec.md`, `docs/sync/**`, `README.md` | — (edit directly) | — |
+| `docs/standard/spec.md`, `docs/sync/**`, `README.md` |: (edit directly) | - |
 
-Every generated file carries an `AUTO-GENERATED — DO NOT EDIT` header. If you see one, find its source above.
+Every generated file carries an `AUTO-GENERATED: DO NOT EDIT` header. If you see one, find its source above.
 
-## Track A — minimal fix
+## Track A: minimal fix
 
 1. Edit the **source** file (see the table).
 2. If you touched `data/fields.yaml` or `data/field-invalid-examples.yaml`, run
    `python scripts/gen_field_docs.py` and commit the regenerated `docs/standard/fields/**` too.
 3. Run the local checks (below) and open a PR.
 
-## Track B — taxonomy
+## Track B: taxonomy
 
 Taxonomy **values** (which dances, genres, moods, … exist) are **hand-maintained** in
-[`data/vocabulary/`](data/vocabulary/) — the normative value sets. Add or change a value by editing those
+[`data/vocabulary/`](data/vocabulary/): the normative value sets. Add or change a value by editing those
 files directly:
 
 1. Edit the relevant file: `data/vocabulary/core/<dimension>.yaml` for a shared music dimension
    (genre, mood, feel, …), or `data/vocabulary/packs/<pack>/dances.yaml` for a dance. Match the shape of
-   the surrounding terms — `id`, `canonical`, `aliases`, the dimension-specific attributes — and include a
+   the surrounding terms (`id`, `canonical`, `aliases`, the dimension-specific attributes) and include a
    **`source:` citation**. See [`data/vocabulary/README.md`](data/vocabulary/README.md) for the model.
 2. A new dance also needs an entry in `data/dance-pages.yaml` (introduction, videos, what to listen for), its Wikipedia
    article in `data/dance-links.yaml` and a line in the menu of `mkdocs.yml`.
@@ -58,7 +58,7 @@ files directly:
 
 - .NET lives under `dotnet/`. Add or update tests in `dotnet/tests/SocialDanceTaggingStandard.Tests`.
 - Cross-language behaviour (validation rules, the sync engine, `StableHash`) is pinned by the
-  language-neutral vectors under `conformance/` — if you change behaviour, update the vectors so every
+  language-neutral vectors under `conformance/`, if you change behaviour, update the vectors so every
   language stays in lock-step.
 
 ## Local checks (what CI runs)
@@ -91,5 +91,5 @@ This repo is **dual-licensed** (see [`README.md`](README.md#license)):
 - Code under `dotnet/`, `scripts/` (and future `js/`) is **Apache-2.0** ([`LICENSE`](LICENSE)).
 
 By contributing you agree your contribution is provided under the license of the path you change, and
-you certify the [Developer Certificate of Origin](https://developercertificate.org/) — commit with
+you certify the [Developer Certificate of Origin](https://developercertificate.org/): commit with
 `git commit -s` (a `Signed-off-by:` line).

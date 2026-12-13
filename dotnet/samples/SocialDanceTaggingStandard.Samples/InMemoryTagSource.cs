@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Samples;
 /// <summary>
 /// A dictionary-backed <see cref="ISdtsSource"/> so the sync / taxonomy / validation samples run
 /// without touching a real MP3. The file-based scenarios use <c>Id3File</c> /
-/// <c>MediaMonkeyMirror.Open</c> instead — see each scenario's <c>RunWithFile</c>.
+/// <c>MediaMonkeyMirror.Open</c> instead, see each scenario's <c>RunWithFile</c>.
 /// Same null/empty == absent semantics as the real ID3 sources.
 /// </summary>
 internal sealed class InMemoryTagSource : ISdtsSource

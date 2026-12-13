@@ -7,7 +7,7 @@ using SocialDanceTaggingStandard.Taxonomy;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 10 — how a consumer app consumes SDTS. The library ships dependency-light; the
+/// Scenario 10: how a consumer app consumes SDTS. The library ships dependency-light; the
 /// consumer composes it: wire the shipped <see cref="TaxonomyValueTranslator"/> (so #LH ⇄ Lindy Hop is
 /// resolved inside sync), keep its own private FS_* caches on the same file (which the engine never touches
 /// because they are not mapped), and add extra private mirrored fields via additionalFields.
@@ -28,7 +28,7 @@ internal static class ConsumerIntegration
             ["Songs-DB_Occasion"] = "#LH; Bal",   // legacy MM shorthand
             ["Songs-DB_Custom4"] = "Shuffle",     // rhythmic_feel
         });
-        canonical.Set(new TagKey("FS_BEATS"), "[120,540,960]");   // private analysis cache — NOT an SDTS field
+        canonical.Set(new TagKey("FS_BEATS"), "[120,540,960]");   // private analysis cache, NOT an SDTS field
         var state = new SyncState();
 
         // Same engine, now value-aware via the taxonomy translator instead of identity.

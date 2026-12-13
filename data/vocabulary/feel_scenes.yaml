@@ -1,4 +1,4 @@
-# HAND-MAINTAINED — scene-relative feel ranking, from the dance->genre->feel walk (not swing-biased).
+# HAND-MAINTAINED: scene-relative feel ranking, from the dance->genre->feel walk (not swing-biased).
 # Replaces the single global rhythmic_feel `tier`: each feel lists the scene(s) whose dances use it and
 # its tier WITHIN that scene (1 = anchor/core … 3 = niche). A feel with no scenes is unanchored (a
 # cross-genre/listening flavor with no social dance). `anchors` = the dances the feel is core to.

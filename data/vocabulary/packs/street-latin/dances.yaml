@@ -1,9 +1,9 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 # Icons chosen via the Iconify search API; tempos are research-backed (WDSF/WDC official
 # competition tempos for ballroom; tango/street-latin community + corpus conventions) with a
-# per-dance tempo_note for provenance — still pending expert sign-off.
+# per-dance tempo_note for provenance: still pending expert sign-off.
 #
 pack: street-latin
 dimension: dances
@@ -164,7 +164,7 @@ values:
     salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong
     beat) and subtle hip and shoulder movement. Distinguishing trait: syncopated contratiempo stepping
     with little turning (vs. the turn-heavy modern Salsa).'
-  disambiguation: The Cuban son — root of salsa; danced socially. Not the ballroom Rumba.
+  disambiguation: The Cuban son, root of salsa; danced socially. Not the ballroom Rumba.
   display:
     code: SON
     emoji: 🪘
@@ -192,7 +192,7 @@ values:
     partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven
     arrangements of Pérez Prado, Machito and Tito Puente. Distinguishing trait: flashy On2 footwork and
     shines of the Palladium big-band era (vs. the later Salsa that absorbed it).'
-  disambiguation: Palladium-era big-band mambo (Prado/Machito/Puente) — the 1940s-50s ancestor that salsa
+  disambiguation: Palladium-era big-band mambo (Prado/Machito/Puente), the 1940s-50s ancestor that salsa
     later absorbed; same 4/4 clave/tumbao lineage as Salsa and Son, not separable by tempo. Danced On2
     (breaks on 2 and 6). NOT the ballroom American Rhythm Mambo (a competition construct, ~47 mpm).
   display:
@@ -202,7 +202,7 @@ values:
     color: '#669F72'
   tempo_note: Stored in the street-latin social-BPM convention (like Salsa/Son). Raw quarter-note pulse
     of real recordings is ~90-115 (songbpm Tito Puente 'Mambo Diablo' = 97, flagged double-time 194);
-    the felt/ballroom rate is 188-204 (47-51 mpm x 4). Same music as Salsa On2 — distinguish by era/genre,
+    the felt/ballroom rate is 188-204 (47-51 mpm x 4). Same music as Salsa On2, distinguish by era/genre,
     not tempo.
 - id: cha-cha
   canonical: Cha-Cha-Cha

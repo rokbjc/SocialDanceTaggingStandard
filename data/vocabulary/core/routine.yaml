@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # SDTS-authored (no catalog source): the choreographed line and group ROUTINES a recording can serve
 # (field `routine`). Deliberate exception to the music/dance fault line: a routine names a choreography,
 # but the field states which RECORDING it is danced to; values point at dances via typical_dances.

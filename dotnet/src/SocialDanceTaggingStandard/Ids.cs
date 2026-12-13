@@ -1,12 +1,12 @@
 namespace SocialDanceTaggingStandard;
 
 // Strongly-typed identifier kinds (CLAUDE.md coding guideline 1): each id KIND is its own type so the
-// compiler — not a code review — rejects passing one where another is expected. No implicit string
+// compiler, not a code review, rejects passing one where another is expected. No implicit string
 // conversion (that would defeat the purpose); unwrap explicitly via .Value at the binding edge only.
 // The literal VALUES are defined once, generated from YAML where a YAML source exists (guideline 2).
 
 /// <summary>
-/// A Social-Dance Tagging Standard field id — the stable, format-neutral identifier from
+/// A Social-Dance Tagging Standard field id: the stable, format-neutral identifier from
 /// <c>data/fields.yaml</c> (<c>fields[].id</c>, e.g. <c>dance</c>, <c>genre</c>, <c>bpm</c>). It is the
 /// lingua franca every binding reaches a field THROUGH; a <see cref="FieldId"/> is intentionally not
 /// assignable where an <c>Id3FrameId</c>, a frame description, or a vocabulary code is expected.
@@ -19,7 +19,7 @@ public readonly record struct FieldId(string Value)
 }
 
 /// <summary>
-/// An opaque key for one value in a tag container — an ID3 <c>TXXX</c>/<c>COMM</c> description, a Vorbis
+/// An opaque key for one value in a tag container: an ID3 <c>TXXX</c>/<c>COMM</c> description, a Vorbis
 /// field name, an MP4 atom, or a sync-state slot. Format-neutral: the <c>Sync</c> engine moves these
 /// without interpreting them (what a key means is the binding's concern). Its own type so a
 /// <see cref="TagKey"/> can't be passed where a <see cref="FieldId"/> is expected, and vice-versa.

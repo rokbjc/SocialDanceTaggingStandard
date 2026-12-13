@@ -8,7 +8,7 @@ public static class ProfileExtensions
 {
     /// <summary>
     /// Build a <see cref="CustomizedVocabulary"/> from a profile: validate it, apply the overlay (the
-    /// baseline is never mutated — <see cref="SocialDanceVocabulary.With"/> returns a new instance), apply
+    /// baseline is never mutated, <see cref="SocialDanceVocabulary.With"/> returns a new instance), apply
     /// the color / short-label overrides, and construct the read-time <see cref="IngestMapper"/> over the
     /// cross-dimension rules whose target resolves (a dangling rule is dropped and reported as a warning).
     /// </summary>
@@ -27,7 +27,7 @@ public static class ProfileExtensions
     }
 
     /// <summary>
-    /// Builds a <see cref="GateKeyResolver"/> from the profile's <see cref="PersonalProfile.GateAliases"/> — an
+    /// Builds a <see cref="GateKeyResolver"/> from the profile's <see cref="PersonalProfile.GateAliases"/>: an
     /// ordinal wire-token ⇒ <see cref="FieldId"/> lookup for <c>ConfirmationGates.Parse</c>. A token with no
     /// alias yields null, so the parser falls through to the canonical field id (then preserve-and-flag). An
     /// empty profile yields a resolver that recognizes nothing (canonical-only parsing).
@@ -45,7 +45,7 @@ public static class ProfileExtensions
     {
         if (string.Equals(r.FromDimension, r.ToDimension, StringComparison.OrdinalIgnoreCase))
         {
-            return false; // same-dimension remap is an error — use an alias
+            return false; // same-dimension remap is an error: use an alias
         }
         var dim = ProfileValidator.DimensionFor(vocab, new DimensionId(r.ToDimension));
         return dim is null || dim.Resolve(r.ToValue) is not null;   // non-vocabulary field target accepted as-is

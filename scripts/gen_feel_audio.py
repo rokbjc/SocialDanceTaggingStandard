@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate a MIDI + rendered MP3 per Rhythmic Feel, voiced with real (General MIDI) instruments.
 
-Each feel gets a short, looping arrangement built from the instruments that actually define it — a
+Each feel gets a short, looping arrangement built from the instruments that actually define it: a
 solo piano for stride, an upright bass + ride for walking swing, a gypsy guitar 'la pompe' for
 manouche, clave + congas + tumbao for Latin, and a distinct drum-kit + lead per blues/jazz shuffle so
 they no longer all sound the same. The MIDI is the editable source (open it in any DAW / soundfont);
@@ -11,7 +11,7 @@ the MP3 is the in-doc preview, rendered through a GM soundfont via fluidsynth.
     python scripts/gen_feel_audio.py shuffle    # one feel
     python scripts/gen_feel_audio.py --retrim   # trim existing MP3s to their loop length (ffmpeg only)
 
-Toolchain (not committed — a build dependency, like ffmpeg): fluidsynth on PATH + a GM soundfont at
+Toolchain (not committed: a build dependency, like ffmpeg): fluidsynth on PATH + a GM soundfont at
 $SDT_SOUNDFONT (default ~/.sdt-audio-tools/gm.sf3). Outputs: docs/audio/rhythmic_feel/<id>.mid + .mp3.
 """
 from __future__ import annotations
@@ -151,7 +151,7 @@ def piano_boogie(bars: int = BARS) -> tuple:
         for i in range(8):
             ev.append((0, fig[i], bar * 4 + i * 0.5, 0.45, 82 if i % 2 == 0 else 68))
         ev += [(0, n, bar * 4 + 1, 0.5, 70) for n in (67, 70)]                 # right-hand blues stab
-    ev.append((DRUMS, CHH, 0, 0.1, 0))  # (no kit — keep it pure piano; placeholder removed below)
+    ev.append((DRUMS, CHH, 0, 0.1, 0))  # (no kit, keep it pure piano; placeholder removed below)
     ev = [e for e in ev if e[0] != DRUMS]
     return ev, prog
 
@@ -446,7 +446,7 @@ PROFILE = {
     "straight-4": (straight_kit, {"lead": TSAX}),
     "backbeat": (straight_kit, {"lead": ODGT}),
     "two-step": (straight_kit, {"lead": VIOLIN}),
-    # blues/jazz shuffles — same groove, DISTINCT lead instrument so they no longer sound identical:
+    # blues/jazz shuffles, same groove, DISTINCT lead instrument so they no longer sound identical:
     "shuffle": (shuffle_kit, {}),
     "chicago-shuffle": (shuffle_kit, {"lead": HARMONICA}),
     "blues-shuffle": (shuffle_kit, {"lead": CLEANGT}),
@@ -460,7 +460,7 @@ PROFILE = {
     "jump-shuffle": (shuffle_kit, {"lead": TSAX, "drive": True, "energy": 1.05}),
     "western-swing-shuffle": (shuffle_kit, {"lead": VIOLIN}),
     "rockabilly": (shuffle_kit, {"lead": CLEANGT, "drive": True}),
-    # tango / ballroom / street-latin — voiced with each scene's signature instruments:
+    # tango / ballroom / street-latin, voiced with each scene's signature instruments:
     "tango-marcato": (tango, {}),
     "tango-sincopa": (tango, {"sincopa": True}),
     "tango-vals": (tango_vals, {}),
@@ -493,7 +493,7 @@ def select_builder(vid: str, pulse: int, subdivision: str, accent: str) -> tuple
 
 
 def loop_seconds(vid: str, builder) -> float:
-    """The exact length of the BARS-bar groove at the MIDI's quantized tempo — the seamless loop point.
+    """The exact length of the BARS-bar groove at the MIDI's quantized tempo, the seamless loop point.
     Cutting the render here drops the reverb/decode tail, so the looping player has wall-to-wall rhythm
     instead of music-then-silence. Meter is 3 for the waltz builders, 4 otherwise."""
     bpm = TEMPO.get(vid, 120)
@@ -524,7 +524,7 @@ def render(vid: str, pulse: int, subdivision: str, accent: str) -> None:
 
 def retrim() -> int:
     """Trim the dead tail off the already-rendered MP3s in place, cutting each to its exact loop length.
-    ffmpeg only — no fluidsynth/soundfont — so it fixes the committed clips without a full re-render
+    ffmpeg only, no fluidsynth/soundfont, so it fixes the committed clips without a full re-render
     (and keeps their existing timbre). Returns the number of clips retrimmed."""
     doc = yaml.safe_load(FEELS.read_text(encoding="utf-8"))
     n = 0
@@ -554,7 +554,7 @@ def main() -> None:
         print(f"retrimmed {retrim()} feel clips to their exact loop length in {OUT.relative_to(ROOT)}")
         return
     if not SOUNDFONT.is_file():
-        sys.exit(f"GM soundfont not found at {SOUNDFONT} — set $SDT_SOUNDFONT (see module docstring).")
+        sys.exit(f"GM soundfont not found at {SOUNDFONT}, set $SDT_SOUNDFONT (see module docstring).")
     doc = yaml.safe_load(FEELS.read_text(encoding="utf-8"))
     wanted = set(args)
     OUT.mkdir(parents=True, exist_ok=True)

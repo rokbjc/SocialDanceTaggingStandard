@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -9,7 +9,7 @@ values:
   canonical: Instrumental
   aliases:
   - No Vocal
-  description: No vocals. Pure instrumental — no one sings through the track.
+  description: No vocals. Pure instrumental, no one sings through the track.
   examples:
   - Sing Sing Sing (Goodman)
   - Take the A Train (Ellington instr)
@@ -30,7 +30,7 @@ values:
   - Male Vocal
   - Male Lead
   - Vocal M
-  description: Male vocal-led — a male singer is the main voice through most of the track.
+  description: Male vocal-led, a male singer is the main voice through most of the track.
   examples:
   - Sinatra
   - Elvis
@@ -51,7 +51,7 @@ values:
   - Female Vocal
   - Female Lead
   - Vocal F
-  description: Female vocal-led — a female singer is the lead.
+  description: Female vocal-led, a female singer is the lead.
   examples:
   - Ella Fitzgerald
   - Billie Holiday
@@ -91,7 +91,7 @@ values:
   parent: vocal-generic
   aliases:
   - Vocal Duet
-  description: Two singers — M+F, M+M, or F+F — both equal vocal leads.
+  description: Two singers (M+F, M+M, or F+F) both equal vocal leads.
   examples:
   - Ella + Louis Armstrong duets
   - Baby It's Cold Outside
@@ -159,7 +159,7 @@ values:
 - id: vocal-generic
   canonical: Vocal
   aliases: []
-  description: Generic vocal — use when the specific form (Male/Female/Group/Feature/Scat/Spoken) is unknown
+  description: Generic vocal, use when the specific form (Male/Female/Group/Feature/Scat/Spoken) is unknown
     or unspecified, or when vocality is mixed/uncertain.
   examples:
   - Multi-vocal pieces with mixed M/F

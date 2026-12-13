@@ -68,7 +68,7 @@
     "customTerm": {
       "type": "object",
       "additionalProperties": true,
-      "description": "a new DJ-owned term; additionalProperties is intentional — a term may carry dimension attributes (family, tempo_min, …) that are preserved but not schema-validated",
+      "description": "a new DJ-owned term; additionalProperties is intentional, a term may carry dimension attributes (family, tempo_min, …) that are preserved but not schema-validated",
       "required": ["id", "canonical"],
       "properties": {
         "id": {
@@ -130,7 +130,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["from_dimension", "from_value", "to_dimension", "to_value"],
-      "description": "to_dimension MUST differ from from_dimension (a same-dimension remap is an alias, not a cross-rule) — enforced by the validator/conformance, not expressible in JSON Schema.",
+      "description": "to_dimension MUST differ from from_dimension (a same-dimension remap is an alias, not a cross-rule), enforced by the validator/conformance, not expressible in JSON Schema.",
       "properties": {
         "from_dimension": { "type": "string" },
         "from_value": { "type": "string" },

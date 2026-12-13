@@ -6,21 +6,21 @@
 |---|---|
 | **Type** | `int (ms)` · single |
 | **Values** | milliseconds from the file start (absent = play to the end) |
-| **Tag** | `TXXX:SDTS_PLAYBACK_STOP` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
+| **Tag** | `TXXX:SDTS_PLAYBACK_STOP`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | active · Structure & cueing · SDTS-defined |
 
-The point (ms) where playback should stop — the cue-out. Cuts a long fade-out, an applause tail, or hidden-track silence so the next track comes in cleanly. Absent means play to the end. Pairs with playback_start as the portable equivalent of JRiver [Playback Range] / iTunes Stop Time.
+The point (ms) where playback should stop, the cue-out. Cuts a long fade-out, an applause tail, or hidden-track silence so the next track comes in cleanly. Absent means play to the end. Pairs with playback_start as the portable equivalent of JRiver [Playback Range] / iTunes Stop Time.
 
 **Rules.** positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end. Valid without playback_start.
 
 **Examples.** ✓ `195000` · `201500`
 
 **Avoid.**
-- `195` — that's seconds; use ms (`195000`)
-- a value ≤ playback_start — the cue-out must come after the cue-in
-- using it as a resume/bookmark — it's a fixed cue-out, not a moving position
+- `195`: that's seconds; use ms (`195000`)
+- a value ≤ playback_start: the cue-out must come after the cue-in
+- using it as a resume/bookmark: it's a fixed cue-out, not a moving position
 
 **Related.** [Playback Start (cue-in)](playback_start.md) · [Fade-out](fade_out_duration.md) · [Outro Duration](outro_duration.md)
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

@@ -22,4 +22,4 @@ A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md)
 | <a id="dance-piedmont-triple"></a>**[Piedmont Triple](../../dances/piedmont-triple.md)** | `PDT` |  | Blues |  | Piedmont Blues |
 | <a id="dance-funky-butt"></a>**[Funky Butt](../../dances/funky-butt.md)** | `FKB` |  | Blues |  | Chicago Blues, West Coast Blues, Jump Blues, Funk |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

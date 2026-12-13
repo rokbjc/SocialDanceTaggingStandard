@@ -4,7 +4,7 @@ namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
 /// A media-tag container: the standard frames + audio properties + save, plus access to its raw string
-/// regions (TXXX / COMM). The storage axis of the SDTS gateway — ID3 is the first implementation
+/// regions (TXXX / COMM). The storage axis of the SDTS gateway: ID3 is the first implementation
 /// (<see cref="Id3File"/>). Standard frames are the portable subset SDTS needs; ID3-idiosyncratic bits
 /// beyond this (raw <c>Tag</c>) stay on the concrete implementation.
 /// </summary>
@@ -33,7 +33,7 @@ public interface ISdtsContainer : IDisposable
     IReadOnlyList<string> LyricLanguages { get; set; }
     /// <summary>Record label(s) (TPUB).</summary>
     IReadOnlyList<string> Labels { get; set; }
-    /// <summary>Genre values (TCON, plain text — never ID3v1 numeric codes).</summary>
+    /// <summary>Genre values (TCON, plain text, never ID3v1 numeric codes).</summary>
     IReadOnlyList<string> Genres { get; set; }
     /// <summary>Mood values (TMOO).</summary>
     IReadOnlyList<string> Moods { get; set; }

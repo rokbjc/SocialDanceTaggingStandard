@@ -4,7 +4,7 @@
 
 The project is pre-1.0. While the version is `0.x`, **only the latest published release** of each stream
 (the spec version in [`data/fields.yaml`](data/fields.yaml) and the .NET packages built from `dotnet/`) receives
-security fixes. There is no back-porting to older `0.x` releases — upgrade to the latest.
+security fixes. There is no back-porting to older `0.x` releases: upgrade to the latest.
 
 ## What is in scope
 
@@ -29,11 +29,11 @@ anything outside this repository.
 2. Include the affected version, a minimal reproduction (a crafted file is ideal), and the impact.
 
 If private reporting is unavailable to you, contact the maintainer (`@rokbjc`) through GitHub and ask for a
-private channel — do **not** post details publicly first.
+private channel: do **not** post details publicly first.
 
 ## What to expect
 
-This is a small, single-maintainer project — response is best-effort, not contractual:
+This is a small, single-maintainer project: response is best-effort, not contractual:
 
 - **Acknowledgement:** within ~7 days.
 - **Assessment + fix plan:** shared with you as it develops; we coordinate a disclosure date.

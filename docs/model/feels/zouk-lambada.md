@@ -22,7 +22,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 ## Not the same as
 
-- [Kizomba](kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk — a smooth, grounded pulse emphasising connection over subdivision."): a bass drum on every beat keeps the walk even and grounded
+- [Kizomba](kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision."): a bass drum on every beat keeps the walk even and grounded
 - [Habanera](habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango."): four notes in the bass, not a drum with two clicks
 
 ## Where you meet it

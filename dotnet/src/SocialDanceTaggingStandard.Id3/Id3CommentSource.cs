@@ -5,16 +5,16 @@ using Id3v2Tag = TagLib.Id3v2.Tag;
 namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
-/// An <see cref="ISdtsSource"/> over ID3v2 <c>COMM</c> (comment) frames keyed by description —
+/// An <see cref="ISdtsSource"/> over ID3v2 <c>COMM</c> (comment) frames keyed by description:
 /// the home of the legacy MediaMonkey <c>Songs-DB_*</c> columns (e.g. key <c>Songs-DB_Occasion</c>).
 /// <para>
 /// A preferred language is matched first (MediaMonkey writes these columns under <c>"XXX"</c>). But
-/// other tools — and other MediaMonkey installs — write the same description under a REAL language code
+/// other tools, and other MediaMonkey installs, write the same description under a REAL language code
 /// (<c>eng</c>, …). A description-only frame is then invisible to a strict-language match, so the sync
 /// reads nothing where a value plainly exists (silent non-convergence) and a write mints a duplicate.
 /// This source therefore falls back to the description across languages: it reads the sole other-language
-/// frame when the preferred one is absent, and on write reuses that frame in place — normalising its
-/// language to the preferred code — rather than minting a second frame. It never guesses when TWO or more
+/// frame when the preferred one is absent, and on write reuses that frame in place (normalising its
+/// language to the preferred code) rather than minting a second frame. It never guesses when TWO or more
 /// same-description frames exist under different languages; that stays a report-path conflict for a human.
 /// </para>
 /// Wraps a live <see cref="Id3v2Tag"/> so a caller that already owns an open tag (e.g. inside its
@@ -26,7 +26,7 @@ public sealed class Id3CommentSource : ISdtsSource
     private readonly string _language;
 
     /// <summary>Creates the source over an already-open ID3v2 tag for the given preferred COMM language
-    /// (defaults to <see cref="Id3Language.Unspecified"/> — the "XXX" code MediaMonkey writes under).</summary>
+    /// (defaults to <see cref="Id3Language.Unspecified"/>: the "XXX" code MediaMonkey writes under).</summary>
     public Id3CommentSource(Id3v2Tag tag, Id3Language? language = null)
     {
         _tag = tag ?? throw new ArgumentNullException(nameof(tag));
@@ -44,7 +44,7 @@ public sealed class Id3CommentSource : ISdtsSource
     {
         var matches = Candidates(key);
         // Preferred language wins; failing that, a single other-language frame is the value. Two or more
-        // under different languages is ambiguous — read nothing rather than guess which one is authoritative.
+        // under different languages is ambiguous: read nothing rather than guess which one is authoritative.
         CommentsFrame? frame = Preferred(matches) ?? Sole(matches);
         string? text = frame?.Text;
         return string.IsNullOrEmpty(text) ? null : text;
@@ -76,8 +76,8 @@ public sealed class Id3CommentSource : ISdtsSource
             return;
         }
 
-        // No preferred-language frame. Reuse the sole other-language frame in place — normalise its language
-        // so a strict reader (MediaMonkey) sees it — rather than mint a second same-description frame.
+        // No preferred-language frame. Reuse the sole other-language frame in place, normalise its language
+        // so a strict reader (MediaMonkey) sees it, rather than mint a second same-description frame.
         CommentsFrame? reuse = Sole(matches);
         if (reuse is not null)
         {

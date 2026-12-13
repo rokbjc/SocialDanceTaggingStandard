@@ -48,14 +48,14 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Tango](../../model/vocabulary/genre.md#tango "Argentine tango — passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")
+Typical genres: [Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")
 
 A recording that shows what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/riKHEFFO6AY?start=0" title="Francisco Canaro: El pollito" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Francisco Canaro: El pollito**<br>A plain, strongly marked beat in the early tango style suits low steps with bent knees in a very close hold. A tango teaching site includes this recording in its music sets for canyengue.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango — passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
+<figcaption markdown="span">**Francisco Canaro: El pollito**<br>A plain, strongly marked beat in the early tango style suits low steps with bent knees in a very close hold. A tango teaching site includes this recording in its music sets for canyengue.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
 </figure>
 </div>
 

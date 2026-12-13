@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <!-- Pin LangVersion (NOT `latest`) so a newer SDK can't silently change the compiled language
-         version — reproducible builds (csharp/standards.md §Required Project Settings). -->
+         version: reproducible builds (csharp/standards.md §Required Project Settings). -->
     <LangVersion>14.0</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -49,8 +49,8 @@
 
   <!-- Consumer output redirection. A sibling repo that builds SDTS from source through a ProjectReference
        (e.g. a consumer whose parallel worktrees share ONE SDTS checkout via a junction) passes
-       -p:SdtsArtifactsPath=<dir> to send EVERY SDTS output — bin AND the obj intermediate, incl. ref
-       assemblies — under <dir>, so parallel lanes stop racing for the same dotnet/src/*/{bin,obj}. Unset
+       -p:SdtsArtifactsPath=<dir> to send EVERY SDTS output, bin AND the obj intermediate, incl. ref
+       assemblies: under <dir>, so parallel lanes stop racing for the same dotnet/src/*/{bin,obj}. Unset
        (SDTS's own build and CI): nothing changes, the legacy per-project bin/obj layout stays. One property
        moves both, because UseArtifactsOutput relocates bin and obj together. -->
   <PropertyGroup Condition="'$(SdtsArtifactsPath)' != ''">

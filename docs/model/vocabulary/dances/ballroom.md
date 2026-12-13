@@ -1,12 +1,12 @@
 # Ballroom (International) dances
 
-International DanceSport ballroom dances — Standard (Waltz, Tango, Viennese, Foxtrot, Quickstep) and Latin (Cha-Cha, Samba, Rumba, Paso Doble, Jive), per WDSF/WDC.
+International DanceSport ballroom dances, Standard (Waltz, Tango, Viennese, Foxtrot, Quickstep) and Latin (Cha-Cha, Samba, Rumba, Paso Doble, Jive), per WDSF/WDC.
 
 A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 <a id="expert-review-pending"></a>
 
-> ⚠ **Expert review pending** — the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
+> ⚠ **Expert review pending**: the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
 
 ## Groups
 
@@ -35,4 +35,4 @@ The name of a group is a tag value too, but not a dance with steps of its own. W
 | <a id="dance-paso-doble"></a>**[Paso Doble](../../dances/paso-doble.md)** | `PD` | `Pasodoble` | Ballroom Latin | 120–124 |  |
 | <a id="dance-jive-ballroom"></a>**[Jive (Ballroom)](../../dances/jive-ballroom.md)** | `JVB` | `International Jive` | Ballroom Latin | 168–184 |  |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

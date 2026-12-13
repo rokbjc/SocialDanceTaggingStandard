@@ -1,12 +1,12 @@
 # Street Latin dances
 
-Social / street Latin dances — Salsa, Bachata, Merengue, Kizomba, Zouk, Son Cubano, Mambo, Cha-Cha-Cha. Distinct from the ballroom pack's codified International Latin.
+Social / street Latin dances, Salsa, Bachata, Merengue, Kizomba, Zouk, Son Cubano, Mambo, Cha-Cha-Cha. Distinct from the ballroom pack's codified International Latin.
 
 A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 <a id="expert-review-pending"></a>
 
-> ⚠ **Expert review pending** — the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
+> ⚠ **Expert review pending**: the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
 
 ## Groups
 
@@ -27,4 +27,4 @@ The name of a group is a tag value too, but not a dance with steps of its own. W
 | <a id="dance-mambo"></a>**[Mambo](../../dances/mambo.md)** | `MMB` | `Mambo (On2)` · `Mambo On2` · `Palladium Mambo` · `Big-Band Mambo` | Street Latin | 160–210 | Mambo, Latin |
 | <a id="dance-cha-cha-cha"></a>**[Cha-Cha-Cha](../../dances/cha-cha-cha.md)** | `CC` | `Cha Cha` · `Cha-Cha` · `ChaChaCha` · `Cha-Cha-Chá` · `Chachachá` · `Cuban Cha-Cha-Chá` · `Latin Cha Cha` | Street Latin | 110–130 | Cha-Cha-Chá, Latin |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

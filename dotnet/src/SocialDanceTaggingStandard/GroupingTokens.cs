@@ -5,7 +5,7 @@ namespace SocialDanceTaggingStandard;
 /// MM5 COMM fields that share the convention). Splits on the canonical
 /// semicolon plus the legacy comma delimiter (pre-2026 writers used commas),
 /// trimming whitespace and dropping empty entries. Token comparison is
-/// case-insensitive — casing in legacy files is inconsistent until a
+/// case-insensitive: casing in legacy files is inconsistent until a
 /// migration normalizes it.
 /// </summary>
 public static class GroupingTokens

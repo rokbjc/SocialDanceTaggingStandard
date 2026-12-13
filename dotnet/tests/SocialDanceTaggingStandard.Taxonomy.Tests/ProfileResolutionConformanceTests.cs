@@ -9,7 +9,7 @@ namespace SocialDanceTaggingStandard.Tests;
 
 /// <summary>
 /// Runs the language-neutral Personal Profile resolution vectors under
-/// <c>conformance/vectors/profile/resolution.json</c> — the one normative obligation of the optional
+/// <c>conformance/vectors/profile/resolution.json</c>: the one normative obligation of the optional
 /// profile layer (profile.md §9): alias / cross-dimension projection, hash-safety, and import governance.
 /// </summary>
 public sealed class ProfileResolutionConformanceTests

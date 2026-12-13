@@ -49,7 +49,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+Typical genres: [Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 Recordings that show what dancers look for:
 

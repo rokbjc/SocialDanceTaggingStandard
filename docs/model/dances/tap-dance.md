@@ -46,7 +46,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass — the pre-jazz parlour style of Scott Joplin.")
+Typical genres: [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.")
 
 A recording that shows what dancers look for:
 

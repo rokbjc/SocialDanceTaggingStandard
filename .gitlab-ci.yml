@@ -24,6 +24,11 @@ data:
         exit 1
       fi
     - |
+      if git grep -nI "$(printf '\342\200\224')" -- . ':!.editorconfig' ; then
+        echo "use a comma, a colon or a new sentence in place of the em dash"
+        exit 1
+      fi
+    - |
       if git grep -nI -E 'TagLib' -- 'dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe/*.cs' ; then
         echo "the consumer probe names a TagLib type - the SdtsFile gateway is leaking"
         exit 1

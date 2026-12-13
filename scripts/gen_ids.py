@@ -42,7 +42,7 @@ MM_COLUMN_PREFIX = "Songs-DB_"
 # Fields absent here use the default: single enum -> string?, multi enum -> IReadOnlyList<string>.
 # `distinct` writes a repeated value once.
 # `member` renames just the C# property: a field id is singular (it names its dimension; cardinality is
-# declared, not spelled), while a collection property reads plural — hence dance -> Dances, as with mood.
+# declared, not spelled), while a collection property reads plural, hence dance -> Dances, as with mood.
 ACCESSOR_OVERRIDE = {
     "genre":  {"kind": "container", "member": "Genres", "type": "IReadOnlyList<string>"},
     "mood":   {"kind": "container", "member": "Moods",  "type": "IReadOnlyList<string>"},
@@ -83,14 +83,14 @@ def emit_standard_version(data) -> str:
         header("gen_ids.py"),
         "namespace SocialDanceTaggingStandard;\n\n",
         "/// <summary>The version of the Social-Dance Tagging Standard this library implements\n",
-        "/// (data/fields.yaml <c>version</c>) — the one value every consumer stamps into the\n",
+        "/// (data/fields.yaml <c>version</c>): the one value every consumer stamps into the\n",
         "/// <c>sdts_version</c> field and compares on load.</summary>\n",
         "public static class SdtsStandard\n{\n",
         "    /// <summary>The current standard version string (semver, from data/fields.yaml <c>version</c>).\n",
         "    /// Stamp it into the <c>sdts_version</c> field on write; compare a file's stamped value on load.</summary>\n",
         f"    public const string Version = {cs_string(version)};\n\n",
         "    /// <summary>The compare-on-load contract: a file is current iff its stamped <c>sdts_version</c>\n",
-        "    /// EQUALS <see cref=\"Version\"/> (ordinal). Any other value — including none — means the file was\n",
+        "    /// EQUALS <see cref=\"Version\"/> (ordinal). Any other value, including none, means the file was\n",
         "    /// normalised to a different standard version and the consumer SHOULD re-normalise / migrate it.\n",
         "    /// Exact-match, not semver ordering: the standard names one authoritative string and a file either\n",
         "    /// carries it or does not.</summary>\n",
@@ -114,7 +114,7 @@ def emit_field_ids(fields, std_fields) -> int:
         name = pascal_case(f["id"])
         dn = xml_escape(f.get("display_name", f["id"]))
         sent = xml_escape(first_sentence(f.get("description", "")).rstrip())
-        summary = f"The <c>{xml_escape(f['id'])}</c> field — {dn}." + (f" {sent}" if sent else "")
+        summary = f"The <c>{xml_escape(f['id'])}</c> field, {dn}." + (f" {sent}" if sent else "")
         body.append(xmldoc(summary))
         body.append(f"    public static readonly FieldId {name} = new({cs_string(f['id'])});\n")
     # Standard music-library metadata fields (data/fields.yaml `standard_fields`): context-independent
@@ -126,14 +126,14 @@ def emit_field_ids(fields, std_fields) -> int:
             name = pascal_case(f["id"])
             dn = xml_escape(f.get("display_name", f["id"]))
             sent = xml_escape(first_sentence(f.get("description", "")).rstrip())
-            summary = f"The <c>{xml_escape(f['id'])}</c> standard-library field — {dn}." + (f" {sent}" if sent else "")
+            summary = f"The <c>{xml_escape(f['id'])}</c> standard-library field, {dn}." + (f" {sent}" if sent else "")
             body.append(xmldoc(summary))
             body.append(f"    public static readonly FieldId {name} = new({cs_string(f['id'])});\n")
     # A by-value lookup so a raw field-id token (e.g. a confirmation-gate wire key) resolves to its
     # FieldId without re-spelling any literal. Ordinal: only the exact canonical id matches; legacy/alias
     # spellings are a caller/profile concern, resolved above this map.
     body.append(
-        '\n    /// <summary>Every <see cref="FieldId"/> keyed by its raw <c>Value</c> (ordinal) — the canonical\n'
+        '\n    /// <summary>Every <see cref="FieldId"/> keyed by its raw <c>Value</c> (ordinal): the canonical\n'
         "    /// wire-token lookup (e.g. confirmation-gate key resolution); legacy/alias spellings resolve above it.</summary>\n"
         "    public static readonly FrozenDictionary<string, FieldId> ByValue = new[]\n    {\n"
     )
@@ -147,15 +147,15 @@ def emit_field_ids(fields, std_fields) -> int:
 
 def emit_field_catalog(fields) -> int:
     """Generate SocialDanceTaggingStandard/Generated/FieldCatalog.g.cs: the RUNTIME field-metadata catalog (namespace
-    SocialDanceTaggingStandard). Same source and shape as the FieldIds doc comments — display name, description, dj_use,
-    group, layer, and the vocabulary dimension a field is backed by — but reachable at runtime through a
+    SocialDanceTaggingStandard). Same source and shape as the FieldIds doc comments (display name, description, dj_use,
+    group, layer, and the vocabulary dimension a field is backed by) but reachable at runtime through a
     FieldId, for a consumer that shows "what SDTS says a field is" without reading the YAML."""
     body = [
         header("gen_ids.py"),
         "using System.Collections.Frozen;\n\n",
         "namespace SocialDanceTaggingStandard;\n\n",
         '/// <summary>Runtime <see cref="FieldMetadata"/> for every SDTS field (data/fields.yaml), keyed by\n',
-        '/// <see cref="FieldId"/> — the display name and prose the spec attaches to a field, without parsing YAML.</summary>\n',
+        '/// <see cref="FieldId"/>: the display name and prose the spec attaches to a field, without parsing YAML.</summary>\n',
         "public static class FieldCatalog\n{\n",
         '    /// <summary>Every field\'s <see cref="FieldMetadata"/>, in data/fields.yaml document order.</summary>\n',
         "    public static readonly FrozenDictionary<FieldId, FieldMetadata> All = new[]\n    {\n",
@@ -203,7 +203,7 @@ def emit_id3_frames(fields, std_frames) -> int:
     body = [
         header("gen_ids.py"),
         "namespace SocialDanceTaggingStandard.Id3;\n\n",
-        "/// <summary>Standard ID3v2 frame ids SDTS binds (data/fields.yaml). Portable per guideline 3 —\n",
+        "/// <summary>Standard ID3v2 frame ids SDTS binds (data/fields.yaml). Portable per guideline 3:\n",
         "/// MediaMonkey COMM columns live in SocialDanceTaggingStandard.MediaMonkey, never here.</summary>\n",
         "public static class Id3Frames\n{\n",
     ]
@@ -217,13 +217,13 @@ def emit_id3_frames(fields, std_frames) -> int:
     for frame in rows:
         bound = frame_field.get(frame)
         if bound:
-            summary = (f"ID3 standard frame <c>{frame}</c> — canonical home for the "
+            summary = (f"ID3 standard frame <c>{frame}</c>, canonical home for the "
                        f'<see cref="SocialDanceTaggingStandard.FieldIds.{pascal_case(bound["id"])}"/> field '
                        f"({xml_escape(bound.get('display_name', bound['id']))}).")
         else:
             sf = std_by_frame.get(frame)
             concept = xml_escape(sf.get("field", "")) if sf else ""
-            summary = f"ID3 standard frame <c>{frame}</c>" + (f" — {concept}." if concept else ".")
+            summary = f"ID3 standard frame <c>{frame}</c>" + (f", {concept}." if concept else ".")
         body.append(xmldoc(summary))
         body.append(f"    public static readonly Id3FrameId {frame} = new({cs_string(frame)});\n")
     body.append("}\n")
@@ -235,7 +235,7 @@ def emit_sdt(fields) -> int:
     body = [
         header("gen_ids.py"),
         "namespace SocialDanceTaggingStandard.Id3;\n\n",
-        "/// <summary>Portable SDTS TXXX:SDTS_* descriptions (data/fields.yaml `vorbis`) — the proposed\n",
+        "/// <summary>Portable SDTS TXXX:SDTS_* descriptions (data/fields.yaml `vorbis`), the proposed\n",
         "/// format-neutral home for each field. Legacy MM columns are in .MediaMonkey.</summary>\n",
         "public static class SdtsFrames\n{\n",
     ]
@@ -244,7 +244,7 @@ def emit_sdt(fields) -> int:
         v = clean_frame(f.get("vorbis", ""))
         if v.startswith("SDTS_"):
             name = pascal_case(f["id"])
-            summary = (f"<c>TXXX:{v}</c> — the portable SDTS home for the "
+            summary = (f"<c>TXXX:{v}</c>, the portable SDTS home for the "
                        f'<see cref="SocialDanceTaggingStandard.FieldIds.{name}"/> field '
                        f"({xml_escape(f.get('display_name', f['id']))}).")
             body.append(xmldoc(summary))
@@ -271,21 +271,21 @@ def emit_mm_columns(fields) -> int:
         header("gen_ids.py"),
         "using SocialDanceTaggingStandard.Id3;\n\n",
         "namespace SocialDanceTaggingStandard.MediaMonkey;\n\n",
-        "/// <summary>MediaMonkey 5 legacy frame descriptions (data/fields.yaml id3_current) — the MM5-specific\n",
+        "/// <summary>MediaMonkey 5 legacy frame descriptions (data/fields.yaml id3_current), the MM5-specific\n",
         "/// COMM:Songs-DB_* / TXXX:Quality columns that guideline 3 keeps OUT of the portable .Id3 binding.</summary>\n",
         "public static class MmColumns\n{\n",
     ]
     # The property is named after the COLUMN it IS (Songs-DB_Custom3 → SongsDBCustom3), not the field it
-    # currently holds — this is a column registry; the field↔column assignment is the mapping
+    # currently holds, this is a column registry; the field↔column assignment is the mapping
     # (MediaMonkeyMirrorMap + data/fields.yaml). The field stays in the doc + the <see cref>.
     for name, desc, dn in comm:
-        summary = (f"MM5 legacy column <c>COMM:{desc}</c> — holds the "
+        summary = (f"MM5 legacy column <c>COMM:{desc}</c>, holds the "
                    f'<see cref="SocialDanceTaggingStandard.FieldIds.{name}"/> field '
                    f"({xml_escape(dn)}) on existing files.")
         body.append(xmldoc(summary))
         body.append(f"    public static readonly Id3CommentDescription {pascal_case(desc)} = new({cs_string(desc)});\n")
     for name, desc, dn in txxx:
-        summary = (f"MM5 native <c>TXXX:{desc}</c> — holds the "
+        summary = (f"MM5 native <c>TXXX:{desc}</c>, holds the "
                    f'<see cref="SocialDanceTaggingStandard.FieldIds.{name}"/> field ({xml_escape(dn)}).')
         body.append(xmldoc(summary))
         body.append(f"    public static readonly Id3UserTextDescription {pascal_case(desc)} = new({cs_string(desc)});\n")
@@ -313,7 +313,7 @@ def mm_mirrored_columns(fields: list[dict]) -> list[tuple[str, str]]:
 def emit_mm_mirror_map(fields) -> int:
     """The canonical SDTS_* (TXXX) <-> MM5 COMM:Songs-DB_* key map (MediaMonkeyFrames.Map), built from the
     typed FieldIds/Sdts/MmColumns constants for every field flagged `mm5_mirror: true`. The only hand-decided
-    datum is the subset itself, and it lives in data/fields.yaml — never the frame literals (guidelines 1 + 2)."""
+    datum is the subset itself, and it lives in data/fields.yaml, never the frame literals (guidelines 1 + 2)."""
     rows = [(name, pascal_case(column)) for name, column in mm_mirrored_columns(fields)]
     body = [
         header("gen_ids.py"),
@@ -544,36 +544,36 @@ def emit_record_accessors(fields) -> int:
         if kind == "container":
             continue  # container-backed → SdtsFile (emit_file_accessors)
         if kind == "timespan":
-            body.append(xmldoc(f"{dn} — millisecond scalar surfaced as a <see cref=\"System.TimeSpan\"/>."))
+            body.append(xmldoc(f"{dn}, millisecond scalar surfaced as a <see cref=\"System.TimeSpan\"/>."))
             body.append(
                 f"    public System.TimeSpan? {member} {{ get => GetMs(SdtsFrames.{name}); "
                 f"set => SetMs(SdtsFrames.{name}, value); }}\n")
         elif kind == "enum":
             enum = ov["enum"]
-            body.append(xmldoc(f"{dn} — closed <see cref=\"SocialDanceTaggingStandard.{enum}\"/> field."))
+            body.append(xmldoc(f"{dn}, closed <see cref=\"SocialDanceTaggingStandard.{enum}\"/> field."))
             body.append(
                 f"    public SocialDanceTaggingStandard.{enum}? {member} {{ "
                 f"get => SocialDanceTaggingStandard.{enum}Tokens.Parse(GetScalar(SdtsFrames.{name})); "
                 f"set => SetScalar(SdtsFrames.{name}, value?.ToToken()); }}\n")
         elif kind == "gates":
-            body.append(xmldoc(f"{dn} — the confirmation-gate ledger (keyed by field id; see SocialDanceTaggingStandard.Gates)."))
+            body.append(xmldoc(f"{dn}, the confirmation-gate ledger (keyed by field id; see SocialDanceTaggingStandard.Gates)."))
             body.append(
                 f"    public SocialDanceTaggingStandard.Gates.ConfirmationGates Gates {{ get => GetGates(SdtsFrames.{name}); "
                 f"set => SetGates(SdtsFrames.{name}, value); }}\n")
         elif kind == "int":
-            body.append(xmldoc(f"{dn} — integer scalar."))
+            body.append(xmldoc(f"{dn}, integer scalar."))
             body.append(
                 f"    public int? {member} {{ get => GetInt(SdtsFrames.{name}); "
                 f"set => SetInt(SdtsFrames.{name}, value); }}\n")
         elif kind != "custom" and vorbis.startswith("SDTS_"):
             if f.get("cardinality") == "multi":
                 setter = "SetDistinct" if ov.get("distinct") else "SetMulti"
-                body.append(xmldoc(f"{dn} — multi-value SDTS_* field (\"; \"-joined)."))
+                body.append(xmldoc(f"{dn}, multi-value SDTS_* field (\"; \"-joined)."))
                 body.append(
                     f"    public IReadOnlyList<string> {member} {{ get => GetMulti(SdtsFrames.{name}); "
                     f"set => {setter}(SdtsFrames.{name}, value); }}\n")
             else:
-                body.append(xmldoc(f"{dn} — single-value SDTS_* string field."))
+                body.append(xmldoc(f"{dn}, single-value SDTS_* string field."))
                 body.append(
                     f"    public string? {member} {{ get => GetScalar(SdtsFrames.{name}); "
                     f"set => SetScalar(SdtsFrames.{name}, value); }}\n")
@@ -593,7 +593,7 @@ def emit_record_accessors(fields) -> int:
 
 def emit_file_accessors(fields) -> int:
     """Generate SocialDanceTaggingStandard.Id3/Generated/SdtsFileAccessors.g.cs: the container-backed accessors of the
-    file-backed SdtsFile gateway (a `public partial class SdtsFile`) — genre/mood/bpm/rating/lyric_language, each
+    file-backed SdtsFile gateway (a `public partial class SdtsFile`), genre/mood/bpm/rating/lyric_language, each
     delegating to the non-null ISdtsContainer. Every SDTS_-backed accessor lives on SdtsRecord."""
     body = [
         header("gen_ids.py"),
@@ -609,7 +609,7 @@ def emit_file_accessors(fields) -> int:
             continue
         name = pascal_case(f["id"])
         dn = xml_escape(f.get("display_name", f["id"]))
-        summary = (f"{dn} — delegates to the standard-frame container "
+        summary = (f"{dn}, delegates to the standard-frame container "
                    f'(<see cref="ISdtsContainer.{ov["member"]}"/>).')
         body.append(xmldoc(summary))
         body.append(

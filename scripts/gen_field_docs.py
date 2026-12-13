@@ -3,12 +3,12 @@
 
 Single source of truth = data/fields.yaml (field registry) + data/standard-frames
 (inside the same file) + data/field-invalid-examples.yaml (doc-only counter-examples).
-The markdown under docs/standard/fields/ is a DERIVED ARTIFACT — do not hand-edit;
+The markdown under docs/standard/fields/ is a DERIVED ARTIFACT: do not hand-edit;
 edit the data and re-run:
 
     python scripts/gen_field_docs.py
 
-Layout: docs are split by ORIGIN into two folders the user asked for —
+Layout: docs are split by ORIGIN into two folders the user asked for:
     docs/standard/fields/id3/    ID3-standard frames + the SDTS fields that bind to one
     docs/standard/fields/sdts/   SDTS-defined fields (TXXX:SDTS_* / reused Songs-DB_* slots)
 plus docs/standard/fields/README.md (grouped catalog index) and private-frames.md (frames that are not SDTS).
@@ -35,7 +35,7 @@ FIELDS_YAML = ROOT / "data" / "fields.yaml"
 INVALID_YAML = ROOT / "data" / "field-invalid-examples.yaml"
 OUT_DIR = ROOT / "docs" / "standard" / "fields"
 
-# Derived fields the user marked "won't be saved" — listed in the index, no detail doc.
+# Derived fields the user marked "won't be saved": listed in the index, no detail doc.
 SKIP_DOCS = set()
 
 # The SDTS fields whose canonical home IS a real standard ID3 frame (→ id3/ folder).
@@ -43,17 +43,17 @@ SKIP_DOCS = set()
 ID3_STANDARD_FIELDS = {"genre", "mood", "bpm", "rating", "lyric_language"}
 
 CATEGORIES = [
-    ("taxonomy-core-a", "Taxonomy — core (A)"),
-    ("taxonomy-core-b", "Taxonomy — core (B)"),
+    ("taxonomy-core-a", "Taxonomy: core (A)"),
+    ("taxonomy-core-b", "Taxonomy, core (B)"),
     ("measured-confirmation", "Measured & confirmation"),
     ("tempo-structure", "Tempo & structure"),
-    ("proposed-dance-semantic", "Proposed — dance semantics"),
-    ("proposed-content-provenance", "Proposed — content & provenance"),
+    ("proposed-dance-semantic", "Proposed, dance semantics"),
+    ("proposed-content-provenance", "Proposed, content & provenance"),
 ]
 CAT_DISPLAY = dict(CATEGORIES)
 
 # Reader-facing grouping: by the musical/dance QUESTION a field answers, not by storage origin.
-# This is the index's spine — a DJ/dancer scans by question; the frame is a per-field detail.
+# This is the index's spine: a DJ/dancer scans by question; the frame is a per-field detail.
 QUESTION_GROUPS = [
     ("Which dance, and when", ["dance", "theme", "routine"]),
     ("Tempo & groove", ["bpm", "rhythmic_feel", "meter", "tempo_stability"]),
@@ -144,7 +144,7 @@ def folder_for(fid: str) -> str:
 
 def clean_frame(s) -> str:
     s = str(s or "")
-    for sep in (" (", " —", " →", " --"):
+    for sep in (" (", ": ", " →", " --"):
         i = s.find(sep)
         if i > 0:
             s = s[:i]
@@ -182,15 +182,15 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
     my_folder = folder_for(fid)
 
     if is_std:
-        tag = f"`{clean_frame(f.get('id3_current',''))}` (ID3 standard frame — canonical home)"
+        tag = f"`{clean_frame(f.get('id3_current',''))}` (ID3 standard frame, canonical home)"
     else:
-        tag = (f"`{clean_frame(f.get('id3_proposed',''))}` — same `SDTS_` name "
+        tag = (f"`{clean_frame(f.get('id3_proposed',''))}`, same `SDTS_` name "
                "across ID3 TXXX · Vorbis · MP4")
 
     legacy = f.get("id3_current", "")
     legacy_note = ""
     if not is_std and legacy and not legacy.strip().lower().startswith("n/a"):
-        legacy_note = (f"Legacy on-disk mirror `{clean_frame(legacy)}` — kept for backward "
+        legacy_note = (f"Legacy on-disk mirror `{clean_frame(legacy)}`, kept for backward "
                        f"compatibility (see [Part 2 sync]({NAV['sync']})); NOT the canonical home.")
 
     rel = []
@@ -206,7 +206,7 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
     card = cell(f.get("cardinality", ""))
     delim = cell(f.get("delimiter", ""))
     type_cell = f"`{cell(f.get('type', f.get('data_type','')))}` · {card}"
-    if card == "multi" and delim and delim not in ("—", "-"):
+    if card == "multi" and delim and delim not in ("-",):
         type_cell += f" · delimiter `{delim}`"
 
     lines = [
@@ -226,7 +226,7 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         *value_list(fid),
         f"**Rules.** {f.get('allowed_values','').strip()}",
         "",
-        ("**Examples.** ✓ " + valid) if valid else "**Examples.** —",
+        ("**Examples.** ✓ " + valid) if valid else "**Examples.** none",
     ]
     if f.get("scale"):
         lines += ["", f"**Scale.** {f['scale_note'].strip()}", "", "| Step | Meaning |", "|---|---|"]
@@ -242,7 +242,7 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         "",
         "---",
         f"_Generated from [`data/fields.yaml`]({NAV['registry']}) by "
-        "`scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._",
+        "`scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._",
         "",
     ]
     return "\n".join(lines)
@@ -276,7 +276,7 @@ def frame_doc(sf: dict, invalid: dict) -> str:
         "",
         "---",
         f"_Generated from [`data/fields.yaml`]({NAV['registry']}) by "
-        "`scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._",
+        "`scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._",
         "",
     ]
     return "\n".join(lines)
@@ -301,7 +301,7 @@ def private_frames_doc(frames: list[dict]) -> str:
         "",
         "---",
         f"_Generated from [`data/fields.yaml`]({NAV['registry']}) by "
-        "`scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._",
+        "`scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._",
         "",
     ]
     return "\n".join(out)
@@ -315,7 +315,7 @@ def index_doc(fields: list, std_frames: list, by_id: dict) -> str:
         "Each row links to a one-page detail (meaning, values, examples, binding). The actual value "
         "sets live in the [vocabulary](../../model/vocabulary/README.md); this is about the fields.",
         "",
-        "Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) — the single source of truth. "
+        "Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml): the single source of truth. "
         "Conceptual spec: [`../spec.md`](../spec.md). Cross-tool interop: "
         "[`../../sync/tool-comparison.md`](../../sync/tool-comparison.md).",
         "",
@@ -326,7 +326,7 @@ def index_doc(fields: list, std_frames: list, by_id: dict) -> str:
         name = f.get("display_name", fid)
         summary = cell(first_sentence(f.get("dj_use", "") or f.get("description", "")))
         status = cell(f.get("status", ""))
-        tag = "_derived — not stored_" if fid in SKIP_DOCS else f"`{cell(canonical_tag(f))}`"
+        tag = "_derived, not stored_" if fid in SKIP_DOCS else f"`{cell(canonical_tag(f))}`"
         link = name if fid in SKIP_DOCS else f"[{name}]({folder_for(fid)}/{fid}.md)"
         flag = " · _proposed_" if status == "proposed" else ""
         return f"| {link} `{fid}` | {tag} | {summary}{flag} |"
@@ -352,7 +352,7 @@ def index_doc(fields: list, std_frames: list, by_id: dict) -> str:
     out += [
         "## Identity, origin & credit frames (ID3 pass-through)",
         "",
-        "Universal frames SDTS does **not** redefine — title, artist, album, comment, grouping, the "
+        "Universal frames SDTS does **not** redefine: title, artist, album, comment, grouping, the "
         "**Original-\\*** frames (`TOPE`/`TOAL`/`TDOR`) for covers & reissues, and the paired credit-list "
         "frames (`TIPL`/`TMCL`).",
         "",

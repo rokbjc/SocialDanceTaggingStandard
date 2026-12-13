@@ -1,12 +1,12 @@
 # Artist Country &nbsp;·&nbsp; `artist_country`
 
-> Pull a country / region set — 'only French', 'US-only' — for geographic theming.
+> Pull a country / region set, 'only French', 'US-only', for geographic theming.
 
 | | |
 |---|---|
 | **Type** | `enum[] (ISO 3166-1 alpha-2)` · multi · delimiter `;` |
 | **Values** | ISO 3166-1 alpha-2 country codes (external standard, not an SDTS vocabulary) |
-| **Tag** | `TXXX:SDTS_ARTIST_COUNTRY` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
+| **Tag** | `TXXX:SDTS_ARTIST_COUNTRY`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | active · Recording character · SDTS-defined |
 
 The country or countries the performers of this recording come from (FR for Django Reinhardt, US for Count Basie), so a DJ can build country-themed sets. A collaboration of artists from several countries lists each country once, and a search for one country finds it. The field does not say which artist comes from which country. It is about the performers of this recording: not the composer, not where a release was issued and not where the track was recorded.
@@ -16,12 +16,12 @@ The country or countries the performers of this recording come from (FR for Djan
 **Examples.** ✓ `FR` · `US` · `SI; HR`
 
 **Avoid.**
-- `France` or `French` — use the ISO code `FR`
-- `US; US` for two American artists — each country once
-- `US; CU; PR` for one New York band with members from three countries — a band has the country it is based in: `US`
-- the country where the release was published, or the composer's country — this field is about the performers
+- `France` or `French`: use the ISO code `FR`
+- `US; US` for two American artists: each country once
+- `US; CU; PR` for one New York band with members from three countries: a band has the country it is based in: `US`
+- the country where the release was published, or the composer's country: this field is about the performers
 
 **Related.** [Recording Origin](recording_origin.md)
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

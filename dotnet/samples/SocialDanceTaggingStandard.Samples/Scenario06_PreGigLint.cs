@@ -4,7 +4,7 @@ using SocialDanceTaggingStandard.Validation;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 6 — a pre-gig lint pass. FieldValidator catches malformed SHAPE (out-of-range bpm, bad
+/// Scenario 6: a pre-gig lint pass. FieldValidator catches malformed SHAPE (out-of-range bpm, bad
 /// inline grade, malformed gates); it deliberately does NOT check vocabulary membership for open enum
 /// fields, so a second pass through the taxonomy canonicalizes DJ shorthand and flags values that no
 /// alias resolves.

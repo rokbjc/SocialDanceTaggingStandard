@@ -12,7 +12,7 @@ public static class TagNormalizer
     /// <summary>
     /// Splits a multi-value field on <c>;</c> or <c>,</c> (legacy hand-edits often used
     /// comma), trims whitespace, drops empties. Slash <c>/</c> is intentionally NOT a
-    /// separator — slash inside a value is meaningful (e.g. "12/8" time signature).
+    /// separator: slash inside a value is meaningful (e.g. "12/8" time signature).
     /// Convert pre-existing slash-delimited fields with <see cref="NormalizeMulti"/>
     /// before passing here.
     /// </summary>
@@ -37,7 +37,7 @@ public static class TagNormalizer
 
     /// <summary>
     /// Normalizes a single multi-value field's wire form. Splits on any of <c>; , /</c>
-    /// (yes, slash here — this is the migration path for legacy slash-delimited fields
+    /// (yes, slash here: this is the migration path for legacy slash-delimited fields
     /// like genre <c>"Hot Jazz / Stride"</c>), trims, dedupes case-insensitively while
     /// preserving first-seen casing, rejoins with <c>"; "</c>.
     ///
@@ -62,7 +62,7 @@ public static class TagNormalizer
     }
 
     /// <summary>
-    /// Normalizes an array of values (assume already split by caller) — trims, dedupes
+    /// Normalizes an array of values (assume already split by caller): trims, dedupes
     /// case-insensitively keeping first-seen casing. Returns the cleaned values; caller
     /// can <see cref="Join"/> them when writing.
     /// </summary>

@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary index — hand-maintained (edit data/vocabulary/ directly).
+# SDTS baseline vocabulary index: hand-maintained (edit data/vocabulary/ directly).
 # Bindings in data/fields.yaml; field docs in docs/standard/fields/.
 # Regenerate derived artifacts: python scripts/gen_vocab_docs.py
 #

@@ -7,7 +7,7 @@ namespace SocialDanceTaggingStandard.Tests;
 /// <summary>
 /// Drift-gate for the generated per-dimension term catalogs. Each catalog (<see cref="Genres"/>,
 /// <see cref="Moods"/>, … <see cref="Dances"/>) is a compile-time typed view of the same
-/// <c>data/vocabulary/</c> the runtime <see cref="SocialDanceVocabulary"/> loads — so the two can only
+/// <c>data/vocabulary/</c> the runtime <see cref="SocialDanceVocabulary"/> loads, so the two can only
 /// diverge through a generator bug. Every term must match value-for-value (code, canonical, aliases,
 /// description), which keeps the typed catalog honest without it becoming a hand-maintained mirror.
 /// </summary>
@@ -41,7 +41,7 @@ public sealed class GeneratedVocabularyCatalogTests
     }
 
     // The generated CatalogAttributeDrift.Check projects each typed catalog attribute back to its YAML
-    // token and yields any mismatch against the runtime Attributes bag — so the typed surface (enums,
+    // token and yields any mismatch against the runtime Attributes bag, so the typed surface (enums,
     // ints, lists, BpmRange, TermAudio) can only drift from the YAML through a generator bug.
     private static void AssertAttrs<T>(
         IReadOnlyList<T> generated,
@@ -92,7 +92,7 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void StreetLatinDances_MatchRuntime() => AssertCatalog(Dances.StreetLatin.All, PackDances(PackIds.StreetLatin), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
 
     // The widened mood axes: every catalog mood carries a 1–10 energy×valence coordinate and the level
-    // type orders ordinally. Guards the range + type contract only — placement is hand-owned and free to
+    // type orders ordinally. Guards the range + type contract only: placement is hand-owned and free to
     // re-tune (a moved value stays in range), so this deliberately does NOT lock specific coordinates.
     [Fact]
     public void Moods_carry_ordinal_1to10_coordinates()

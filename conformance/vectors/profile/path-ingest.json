@@ -1,5 +1,5 @@
 {
-  "description": "SDTS path/filename ingest — read-time projection. Each case: a relative path + the shared from_path rule, the expected projected SDTS fields, and the expected unmapped tail tokens. Language-neutral; synthetic paths only.",
+  "description": "SDTS path/filename ingest, read-time projection. Each case: a relative path + the shared from_path rule, the expected projected SDTS fields, and the expected unmapped tail tokens. Language-neutral; synthetic paths only.",
   "rule": {
     "match": "swing/!root/*.mp3",
     "mask": "%artist% - %title% <tail>",

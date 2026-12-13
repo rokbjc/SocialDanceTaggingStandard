@@ -49,7 +49,7 @@ public static class ValidationErrorExtensions
 /// <summary>
 /// The outcome of validating one stored value. Backed by a single nullable field: a <c>null</c>
 /// <see cref="Error"/> means valid. There is no separate validity flag, so no illegal state is
-/// representable — including <c>default</c>, which is <see cref="Valid"/>.
+/// representable, including <c>default</c>, which is <see cref="Valid"/>.
 /// </summary>
 public readonly record struct FieldValidationResult
 {

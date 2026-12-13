@@ -52,7 +52,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+Typical genres: [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 Recordings that show what dancers look for:
 

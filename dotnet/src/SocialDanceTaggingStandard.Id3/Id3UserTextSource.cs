@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
 /// An <see cref="ISdtsSource"/> over ID3v2 <c>TXXX</c> (user-text) frames, keyed by frame
-/// description — the home of the portable SDTS fields (e.g. key <c>SDTS_DANCES</c> →
+/// description: the home of the portable SDTS fields (e.g. key <c>SDTS_DANCES</c> →
 /// <c>TXXX:SDTS_DANCES</c>). Multi-values are kept as the SDTS <c>"; "</c>-joined string.
 /// Wraps a live <see cref="Id3v2Tag"/> so a caller that already owns an open tag (e.g. inside its
 /// own race-safe save wrapper) stays in control of file lifetime.

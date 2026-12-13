@@ -1,4 +1,4 @@
-# HAND-MAINTAINED overlay (SDTS-side) — genre -> dance scene(s).
+# HAND-MAINTAINED overlay (SDTS-side): genre -> dance scene(s).
 # Mirrors feel_scenes.yaml: places each genre under the scene(s) its dances use; genres absent here
 # are cross-genre/listening. 'primary' = the scene whose section carries the full entry (back-ref
 # elsewhere). Built from the genre-scene-rollout workflow (per-genre research + adversarial review).

@@ -2,7 +2,7 @@ using SocialDanceTaggingStandard.Sync;
 
 namespace SocialDanceTaggingStandard.TestKit;
 
-/// <summary>An in-memory <see cref="ISdtsSource"/> test double — no file involved.</summary>
+/// <summary>An in-memory <see cref="ISdtsSource"/> test double: no file involved.</summary>
 public sealed class InMemoryTagSource : ISdtsSource
 {
     private readonly Dictionary<string, string> _values = new(StringComparer.Ordinal);

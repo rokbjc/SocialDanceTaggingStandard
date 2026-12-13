@@ -17,7 +17,7 @@ The canonical user comment: the COMM frame with an EMPTY description, in any lan
 **Examples (valid).** `Great clarinet solo at 1:12` · `From the 1938 Carnegie Hall concert`
 
 **Invalid (don't do this).**
-- structured data (vocality / energy / dance tags) — those have dedicated fields now
+- structured data (vocality / energy / dance tags): those have dedicated fields now
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

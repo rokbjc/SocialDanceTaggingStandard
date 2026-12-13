@@ -23,7 +23,7 @@ Two bars (4 beats) are drawn, because the pattern of the small drum takes two ba
 ## Not the same as
 
 - [Bossa Nova](bossa-nova.md "A Brazilian feel derived from samba crossed with cool jazz: a syncopated guitar chord pattern and a light rim click over a steady, quiet bass."): the quiet child of samba, with a guitar instead of many drums
-- [Merengue](merengue.md "A fast Dominican 2/4 march built on the tambora drum and güira scrape — an even, driving two-step with a drum roll into the next bar."): also two quick beats, but square and without the heavy beat 2
+- [Merengue](merengue.md "A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even, driving two-step with a drum roll into the next bar."): also two quick beats, but square and without the heavy beat 2
 
 ## Where you meet it
 

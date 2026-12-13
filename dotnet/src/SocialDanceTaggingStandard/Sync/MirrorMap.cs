@@ -7,7 +7,7 @@ namespace SocialDanceTaggingStandard.Sync;
 /// </summary>
 public static class MirrorMap
 {
-    /// <summary>Concatenates two maps into one validated map — the standard set plus downstream extras.</summary>
+    /// <summary>Concatenates two maps into one validated map: the standard set plus downstream extras.</summary>
     public static IReadOnlyList<FieldMirror> Compose(
         IEnumerable<FieldMirror> first, IEnumerable<FieldMirror> second)
     {

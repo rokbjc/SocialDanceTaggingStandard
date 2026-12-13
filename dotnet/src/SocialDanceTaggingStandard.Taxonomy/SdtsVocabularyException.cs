@@ -3,7 +3,7 @@ namespace SocialDanceTaggingStandard.Taxonomy;
 /// <summary>
 /// The public failure contract of the taxonomy loader: a vocabulary YAML document (overlay or
 /// baseline) could not be parsed, serialized, or built. Consumers catch THIS instead of the
-/// YamlDotNet types they would otherwise have to reference — the loader translates its internal
+/// YamlDotNet types they would otherwise have to reference: the loader translates its internal
 /// parser exceptions at the module boundary.
 /// </summary>
 /// <remarks>
@@ -14,7 +14,7 @@ namespace SocialDanceTaggingStandard.Taxonomy;
 /// <c>TryLoad*</c> overloads, which report both as <c>false</c>.
 /// <para>
 /// The message names the failing artifact (file path or dimension) but never quotes the document's
-/// contents — a personal overlay is user data.
+/// contents: a personal overlay is user data.
 /// </para>
 /// </remarks>
 public sealed class SdtsVocabularyException : Exception

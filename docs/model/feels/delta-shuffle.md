@@ -31,7 +31,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice, and its long 
 
 **Dances:** [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") · [Slow Drag](../../model/dances/slow-drag.md "The oldest documented African-American blues partner dance: a very slow, intimate close embrace where partners &#x27;drag&#x27; across the floor with minimal travel.")
 
-**Genres:** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form — a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
+**Genres:** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
 
 ## In the tag
 

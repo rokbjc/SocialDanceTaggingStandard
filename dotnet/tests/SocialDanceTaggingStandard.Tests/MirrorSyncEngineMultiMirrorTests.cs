@@ -29,7 +29,7 @@ public sealed class MirrorSyncEngineMultiMirrorTests
         var canon = new InMemoryTagSource();
         var mirror = new InMemoryTagSource();
         var state = new SyncState();
-        mirror.Set(new TagKey("M1"), "Balboa"); // primary only — secondary stale/absent
+        mirror.Set(new TagKey("M1"), "Balboa"); // primary only: secondary stale/absent
 
         new MirrorSyncEngine().Reconcile(canon, mirror, state, DualMap, MirrorSyncOptions.Default);
 

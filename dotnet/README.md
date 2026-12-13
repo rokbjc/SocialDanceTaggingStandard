@@ -1,6 +1,6 @@
-# SocialDanceTaggingStandard — .NET reference implementation
+# SocialDanceTaggingStandard: .NET reference implementation
 
-.NET packages (not yet on NuGet; build from source) for the [**Social-Dance Tagging Standard (SDTS)**](https://github.com/rokbjc/SocialDanceTaggingStandard) —
+.NET packages (not yet on NuGet; build from source) for the [**Social-Dance Tagging Standard (SDTS)**](https://github.com/rokbjc/SocialDanceTaggingStandard):
 a portable tag standard for social/partner-dance DJ music libraries (swing and blues first, with room for the
 wider social-dance world).
 
@@ -29,7 +29,7 @@ dotnet add package SocialDanceTaggingStandard.Taxonomy
 ```csharp
 using SocialDanceTaggingStandard.Taxonomy;
 
-var vocab  = SocialDanceVocabulary.LoadDefault();   // compiled-in baseline vocabulary — no catalog or network
+var vocab  = SocialDanceVocabulary.LoadDefault();   // compiled-in baseline vocabulary: no catalog or network
 var dances = vocab.Dances("swing");                 // the swing pack's dance dimension
 var lindy  = dances.Resolve("#LH");                 // resolve an alias to its canonical term
 Console.WriteLine(lindy?.Canonical);                // → "Lindy Hop"

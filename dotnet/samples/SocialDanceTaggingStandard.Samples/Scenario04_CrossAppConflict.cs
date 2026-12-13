@@ -6,7 +6,7 @@ using SocialDanceTaggingStandard.Sync;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 4 — the same track's dances get edited in foobar2000 (canonical TXXX:SDTS_DANCES) AND in
+/// Scenario 4: the same track's dances get edited in foobar2000 (canonical TXXX:SDTS_DANCES) AND in
 /// MediaMonkey (mirror COMM:Songs-DB_Occasion) since the last sync. Both sides moved off the baseline,
 /// so it is a true 3-way conflict: ReportOnly surfaces it without clobbering; PreferCanonical lands it.
 /// A one-sided rhythmic_feel edit imports cleanly in the same run.

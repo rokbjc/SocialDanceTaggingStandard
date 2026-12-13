@@ -1,6 +1,6 @@
 # Recording Quality Era
 
-The **recording quality era** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
+The **recording quality era** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
 A track stores them in the field [Recording Quality Era](../../standard/fields/sdts/recording_quality_era.md).
 
@@ -12,4 +12,4 @@ A track stores them in the field [Recording Quality Era](../../standard/fields/s
 | <a id="stereo-era"></a>**Stereo Era** | `STE` | 1958–1980 | `Stereo` · `Stereo LP` · `Multi-Track Stereo` |  |
 | <a id="digital-era"></a>**Digital Era** | `DIG` | 1980– | `Digital` · `CD Era` · `Modern Digital` |  |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Validation;
 /// <summary>
 /// Validates a raw stored value against a field's <see cref="FieldConstraints"/>. The .NET side of the
 /// cross-language validator; behaviour is pinned by <c>conformance/vectors/validation/fields.json</c>
-/// (shared with the Python <c>validate</c>). Per-value only — absent/empty is valid (fields are optional);
+/// (shared with the Python <c>validate</c>). Per-value only: absent/empty is valid (fields are optional);
 /// catalog membership and cross-field invariants are out of scope.
 /// </summary>
 public static class FieldValidator

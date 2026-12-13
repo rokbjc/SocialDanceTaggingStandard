@@ -22,7 +22,7 @@ public sealed class TermDisplay
     /// <summary>A single unicode emoji, e.g. <c>"🎺"</c>.</summary>
     public string? Emoji { get; }
 
-    /// <summary>Iconify icon name as <c>prefix:name</c> (any set — <c>mdi:</c>, <c>game-icons:</c>, …;
+    /// <summary>Iconify icon name as <c>prefix:name</c> (any set: <c>mdi:</c>, <c>game-icons:</c>, …;
     /// verified to exist via the Iconify API). Render with an Iconify component/SVG.</summary>
     public string? Icon { get; }
 

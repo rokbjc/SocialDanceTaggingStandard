@@ -7,7 +7,7 @@
 #       min/max (int), values (closed intrinsic enum),
 #       grades (inline ':grade' set), allow_validation_marker (trailing '?'), pattern (full-match regex).
 # bad_examples (doc-only, stripped from the emitted constraints) seed the negative vectors.
-# Absent/empty value is always valid (fields are optional). An enum with no `values` is open here —
+# Absent/empty value is always valid (fields are optional). An enum with no `values` is open here:
 # its membership is owned by the taxonomy vocabulary layer, not checked by this per-value validator.
 
 # --- intrinsic numeric (1-10 rating family + raw bpm) ---
@@ -60,7 +60,7 @@ confirmation_gates: { type: composite, cardinality: multi, delimiter: "; ",
                                       { value: "bpm:1:ZZZZ", error: no_match } ] }
 # The trailing '(:[^;]*)?' is the reserved per-region source/confidence extension (data/fields.yaml
 # allowed_values): a forward-compatible reader must accept extra ':'-delimited fields, not reject them.
-# Ordering (start < end) is NOT checkable per value here — this validator sees one value's shape only.
+# Ordering (start < end) is NOT checkable per value here: this validator sees one value's shape only.
 regions:            { type: composite, cardinality: multi, delimiter: "; ",
                       pattern: "[0-9]+:[0-9]+:(silence|speech|music-boundary)(:[^;]*)?",
                       bad_examples: [ { value: "0:3200", error: no_match },

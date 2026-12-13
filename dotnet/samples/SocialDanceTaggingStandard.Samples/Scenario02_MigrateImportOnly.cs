@@ -5,7 +5,7 @@ using SocialDanceTaggingStandard.Sync;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 2 — a one-time, read-only first pass that lifts a MediaMonkey library's legacy
+/// Scenario 2: a one-time, read-only first pass that lifts a MediaMonkey library's legacy
 /// COMM:Songs-DB_* values into portable canonical TXXX:SDTS_* frames. ImportOnly never writes the
 /// mirror back and never produces a conflict; it is the right operation for a clean first migration.
 /// </summary>

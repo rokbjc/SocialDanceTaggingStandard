@@ -33,14 +33,14 @@ A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the
 
 ## Which music
 
-Typical genres: [Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues — the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows — powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels — a precursor to boogie woogie.")
+Typical genres: [Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels, a precursor to boogie woogie.")
 
 A recording that shows what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/Gj1JF52X6fg?start=0" title="Duke Ellington: Jeep&#x27;s Blues" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Duke Ellington: Jeep&#x27;s Blues**<br>The unhurried beat carries an upright walk in close hold: two slow steps, then two quick ones. One saxophone leads the melody, so dancers hear clearly where to place a turn or a dip.<br>[Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues — the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.")</figcaption>
+<figcaption markdown="span">**Duke Ellington: Jeep&#x27;s Blues**<br>The unhurried beat carries an upright walk in close hold: two slow steps, then two quick ones. One saxophone leads the melody, so dancers hear clearly where to place a turn or a dip.<br>[Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.")</figcaption>
 </figure>
 </div>
 

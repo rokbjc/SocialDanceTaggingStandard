@@ -17,13 +17,13 @@ public sealed class VocabularyCustomizationTests
             .Build();
 
         Assert.Equal("Swing", custom.Dimension(DimensionIds.Genre)!.Resolve("My Swing")!.Canonical);
-        // An overlay reaches PACK dance terms, not just core dimensions — what a DJ's personal '#' codes
+        // An overlay reaches PACK dance terms, not just core dimensions: what a DJ's personal '#' codes
         // depend on now that they are no longer baseline.
         Assert.Equal("Lindy Hop", custom.Packs[PackIds.Swing].Dances.Resolve("#LH")!.Canonical);
         Assert.Null(custom.Packs[PackIds.Swing].Dances.Resolve("Lindy"));         // removed
         Assert.NotNull(custom.Packs[PackIds.Swing].Dances.Resolve("Lindy Hop"));  // canonical still resolves
 
-        // The baseline is immutable — unaffected by the customization.
+        // The baseline is immutable: unaffected by the customization.
         Assert.Null(Vocab.Dimension(DimensionIds.Genre)!.Resolve("My Swing"));
         Assert.Null(Vocab.Packs[PackIds.Swing].Dances.Resolve("#LH"));            // '#' is not baseline
         Assert.NotNull(Vocab.Packs[PackIds.Swing].Dances.Resolve("Lindy"));
@@ -44,7 +44,7 @@ public sealed class VocabularyCustomizationTests
     public async Task SaveOverlay_PersistsCustomValue_AndSurvivesLoadOverlay()
     {
         // The WRITE counterpart to LoadOverlay: a custom value (+ alias) added to an overlay, saved, then
-        // reloaded, is present — the persistence a per-DJ personal-value registry builds on.
+        // reloaded, is present, the persistence a per-DJ personal-value registry builds on.
         var overlay = new VocabularyOverlay()
             .AddTerm(DimensionIds.Genre, new VocabularyTerm("balkan-brass", "Balkan Brass", ["Brass BG"],
                 false, new Dictionary<string, object?>()))

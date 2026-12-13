@@ -59,7 +59,7 @@ public sealed class ConfirmationGatesTests
 
         Assert.False(p.AllRecognized);
         Assert.Equal(["Beats"], p.UnrecognizedTokens);
-        // Preserved verbatim as an opaque field id — round-trips without loss (ordinal: 'B' < 'b').
+        // Preserved verbatim as an opaque field id: round-trips without loss (ordinal: 'B' < 'b').
         Assert.Equal(2, p.Gates.Get(new FieldId("Beats")));
         Assert.Equal("Beats:2; bpm:1", p.Gates.Serialize());
     }

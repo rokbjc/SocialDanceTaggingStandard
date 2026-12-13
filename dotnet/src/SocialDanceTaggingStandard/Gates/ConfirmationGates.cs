@@ -4,25 +4,25 @@ using System.Globalization;
 namespace SocialDanceTaggingStandard.Gates;
 
 /// <summary>
-/// Per-track confirmation-gate layer — which SDTS fields have been human-confirmed, at which pipeline
+/// Per-track confirmation-gate layer: which SDTS fields have been human-confirmed, at which pipeline
 /// version, and (optionally) the CRC of the confirmed content. Keyed by <see cref="FieldId"/> (like
 /// <c>Sync.SyncState</c>): a gate records a confirmation ON A FIELD. Serialized as a semicolon-separated
-/// "field:version" or "field:version:crc" string — the SDTS home is <c>TXXX:SDTS_CONFIRMATION_GATES</c>;
+/// "field:version" or "field:version:crc" string, the SDTS home is <c>TXXX:SDTS_CONFIRMATION_GATES</c>;
 /// the MM5 <c>COMM:Songs-DB_Custom10</c> mirror is legacy. Carrying the version makes outdated confirmations
 /// detectable after a pipeline version bump; the CRC makes external tampering detectable on load.
 ///
 /// <para>
-/// The gate vocabulary is OPEN — any field is gate-able (a core field or a consumer's extension field), so
+/// The gate vocabulary is OPEN: any field is gate-able (a core field or a consumer's extension field), so
 /// there is no fixed gate list. The wire token is the field's <see cref="FieldId.Value"/>; legacy or alias
 /// spellings (e.g. an MM5 catalog's <c>Genres</c> ⇒ <c>genre</c>, <c>Occasions</c> ⇒ <c>dance</c>) are
 /// resolved by a <see cref="GateKeyResolver"/> such as <see cref="LegacyGateTokens.Resolve"/>. A token that is
 /// neither aliased nor a canonical field id is preserved verbatim (no round-trip loss) and reported via
-/// <see cref="GateParse.UnrecognizedTokens"/>. Missing keys mean "not confirmed" — never write <c>field:0</c>.
+/// <see cref="GateParse.UnrecognizedTokens"/>. Missing keys mean "not confirmed", never write <c>field:0</c>.
 /// </para>
 /// </summary>
 public sealed record ConfirmationGates
 {
-    /// <summary>Empty — nothing confirmed.</summary>
+    /// <summary>Empty: nothing confirmed.</summary>
     public static ConfirmationGates Empty { get; } = new(ImmutableDictionary<FieldId, GateEntry>.Empty, []);
 
     private readonly ImmutableDictionary<FieldId, GateEntry> _entries;
@@ -50,7 +50,7 @@ public sealed record ConfirmationGates
 
     /// <summary>
     /// Returns a new instance with <paramref name="field"/> gated at <paramref name="version"/> and an optional
-    /// content CRC. Any field is gate-able; the only constraint is a well-formed wire token — the field id must
+    /// content CRC. Any field is gate-able; the only constraint is a well-formed wire token: the field id must
     /// not contain the reserved <c>;</c> / <c>:</c> delimiters.
     /// </summary>
     /// <param name="field">The field being confirmed.</param>
@@ -106,7 +106,7 @@ public sealed record ConfirmationGates
     /// <summary>
     /// Parse "field:version" or "field:version:crc" entries separated by semicolons, resolving each wire token
     /// to a <see cref="FieldId"/>: first via <paramref name="aliases"/> (legacy/extension spellings), then as a
-    /// canonical field id (<see cref="FieldIds.ByValue"/>), else preserved verbatim as an opaque field id — so
+    /// canonical field id (<see cref="FieldIds.ByValue"/>), else preserved verbatim as an opaque field id, so
     /// nothing is lost on round-trip, and reported in <see cref="GateParse.UnrecognizedTokens"/> so it can be
     /// remediated by adding a profile alias. Version must be a positive integer; an entry of a known field with
     /// another version is skipped, one of an unknown field is no confirmation but stays in <see cref="Serialize"/>.

@@ -2,7 +2,7 @@ using System.Globalization;
 
 namespace SocialDanceTaggingStandard.Id3;
 
-/// <summary>A typed on-disk region kind for the <c>SDTS_REGIONS</c> frame — a closed set. Wire tokens:
+/// <summary>A typed on-disk region kind for the <c>SDTS_REGIONS</c> frame: a closed set. Wire tokens:
 /// <c>silence</c> / <c>speech</c> / <c>music-boundary</c>.</summary>
 public enum RegionKind
 {
@@ -56,7 +56,7 @@ public partial class SdtsRecord
     private static bool TryParseRegion(string token, out Region region)
     {
         region = default;
-        var parts = token.Split(':');  // start:end:kind (extra trailing fields reserved — ignored for now)
+        var parts = token.Split(':');  // start:end:kind (extra trailing fields reserved, ignored for now)
         if (parts.Length < 3
             || !int.TryParse(parts[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out var start)
             || !int.TryParse(parts[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var end)

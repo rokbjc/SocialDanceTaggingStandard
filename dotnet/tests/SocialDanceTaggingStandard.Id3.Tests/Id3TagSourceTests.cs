@@ -62,7 +62,7 @@ public sealed class Id3TagSourceTests
         tag.AddFrame(new CommentsFrame("Songs-DB_Occasion", "eng") { Text = "#LH" });
         tag.AddFrame(new CommentsFrame("Songs-DB_Occasion", "deu") { Text = "#BAL" });
 
-        // Two same-description frames under different languages is ambiguous — that stays a report-path
+        // Two same-description frames under different languages is ambiguous: that stays a report-path
         // conflict for a human, not a coin-flip.
         Assert.Null(new Id3CommentSource(tag, Id3Language.Unspecified).Get(new TagKey("Songs-DB_Occasion")));
     }

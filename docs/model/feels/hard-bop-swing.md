@@ -29,7 +29,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Usual tempo:** 100–240 beats per minute
 
-**Genres:** [Hard Bop](../../model/vocabulary/genre.md#hard-bop "A late-1950s East Coast reaction to &#x27;too cool&#x27; jazz — a return to blues and gospel roots while keeping bebop&#x27;s complexity (Art Blakey&#x27;s Jazz Messengers).") · [Soul Jazz](../../model/vocabulary/genre.md#soul-jazz "Funky, groove-based jazz rooted in blues, gospel and R&amp;B, with the Hammond B-3 organ as its signature sound (Jimmy Smith).")
+**Genres:** [Hard Bop](../../model/vocabulary/genre.md#hard-bop "A late-1950s East Coast reaction to &#x27;too cool&#x27; jazz, a return to blues and gospel roots while keeping bebop&#x27;s complexity (Art Blakey&#x27;s Jazz Messengers).") · [Soul Jazz](../../model/vocabulary/genre.md#soul-jazz "Funky, groove-based jazz rooted in blues, gospel and R&amp;B, with the Hammond B-3 organ as its signature sound (Jimmy Smith).")
 
 ## In the tag
 

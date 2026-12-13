@@ -10,7 +10,7 @@ under dotnet/, python/, scripts/, and any future js/ directory is licensed separ
 Provenance: the vocabulary VALUES are curated by the maintainer (the project's own
 dataset, not a third party's). The English descriptions and the SDTS-authored dance packs were drafted
 with AI assistance from general musical/dance knowledge. To the maintainer's knowledge this is original
-work — no third-party copyrighted text is knowingly reproduced — and it is dedicated to the public domain
+work, no third-party copyrighted text is knowingly reproduced, and it is dedicated to the public domain
 under CC0 by the copyright owner (rokbjc). In any case the bare facts (genre/dance/instrument
 names, BPM ranges, axis labels) are not subject to copyright.
 

@@ -47,7 +47,7 @@ MergeGuardedByGates.Run();
 Header("10  How a consumer app consumes SDTS (integration view; wires the shipped translator)");
 ConsumerIntegration.Run();
 
-// (Scenario 11 — adding a dance — is a CLI/data flow, no .NET sample; see usage-scenarios.md.)
+// (Scenario 11, adding a dance, is a CLI/data flow, no .NET sample; see usage-scenarios.md.)
 Header("12  Customize the vocabulary for your deployment (overlay API; baseline immutable)");
 CustomizeVocabulary.Run();
 

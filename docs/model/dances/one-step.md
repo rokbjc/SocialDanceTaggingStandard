@@ -39,14 +39,14 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
 
 ## Which music
 
-Typical genres: [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass — the pre-jazz parlour style of Scott Joplin.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")
+Typical genres: [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")
 
 A recording that shows what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/83zMjQ3w7ZU?start=0" title="Europe&#x27;s Society Orchestra: Too Much Mustard" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Europe&#x27;s Society Orchestra: Too Much Mustard**<br>Dancers take one step on every beat, and this brisk, even two-beat keeps them walking without a pause. Vernon and Irene Castle used the tune to show their own version of that walk.<br>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass — the pre-jazz parlour style of Scott Joplin.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</figcaption>
+<figcaption markdown="span">**Europe&#x27;s Society Orchestra: Too Much Mustard**<br>Dancers take one step on every beat, and this brisk, even two-beat keeps them walking without a pause. Vernon and Irene Castle used the tune to show their own version of that walk.<br>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</figcaption>
 </figure>
 </div>
 

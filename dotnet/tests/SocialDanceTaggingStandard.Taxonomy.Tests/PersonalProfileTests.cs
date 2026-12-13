@@ -100,7 +100,7 @@ public sealed class PersonalProfileTests
     [Fact]
     public void DisplayLabelOverride_DoesNotChangeHashedCanonical()
     {
-        // a "rename" is only a display-label override — the canonical (the one hashed thing) never moves
+        // a "rename" is only a display-label override: the canonical (the one hashed thing) never moves
         var profile = new PersonalProfile(colors: [new ColorOverride("dances", "Balboa", Label: "Bal")]);
         var dances = Baseline.WithProfile(profile).Vocabulary.Dances(PackIds.Swing, PackIds.Blues);
         var term = dances.Resolve("Balboa")!;
@@ -240,7 +240,7 @@ public sealed class PersonalProfileTests
     [Fact]
     public void WithProfile_CustomTermWhoseAliasCollides_IsDropped_NotThrown()
     {
-        // The alias, not the canonical — the governance rules only check a custom term's canonical, so
+        // The alias, not the canonical: the governance rules only check a custom term's canonical, so
         // this is the case only the apply step can catch.
         var overlay = new VocabularyOverlay()
             .AddTerm(DimensionIds.Genre, new VocabularyTerm("user-my-swing", "My Swing", ["Swing"], false,

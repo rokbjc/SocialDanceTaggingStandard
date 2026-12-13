@@ -6,7 +6,7 @@
 |---|---|
 | **Type** | `enum[]` · multi · delimiter `;` |
 | **Values** | ISO 639-2 three-letter language codes (external standard, not an SDTS vocabulary) |
-| **Tag** | `TLAN` (ID3 standard frame — canonical home) |
+| **Tag** | `TLAN` (ID3 standard frame, canonical home) |
 | **Status** | proposed · Recording character · ID3 standard |
 
 The language(s) of the sung or spoken words, the lyric language a DJ screens for crowd comprehension and sing-along sets. This is the content language of the words themselves, not the language tagged on the recording's metadata. Where Vocality captures the presence and type of voice, this captures what tongue that voice is in.
@@ -16,11 +16,11 @@ The language(s) of the sung or spoken words, the lyric language a DJ screens for
 **Examples.** ✓ `eng` · `eng; fra` · `slv` · `zxx`
 
 **Avoid.**
-- `English` or `en` — use the ISO 639-2 code `eng`
-- `eng, fra` — wrong delimiter; `eng; fra`
-- `eng` on an instrumental — use `zxx` (and it must agree with Vocality=Instrumental)
+- `English` or `en`: use the ISO 639-2 code `eng`
+- `eng, fra`: wrong delimiter; `eng; fra`
+- `eng` on an instrumental: use `zxx` (and it must agree with Vocality=Instrumental)
 
 **Related.** [Vocality](../sdts/vocality.md)
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

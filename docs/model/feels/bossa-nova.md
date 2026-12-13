@@ -22,7 +22,7 @@ Two bars are drawn, because the orange pattern takes 8 beats: three strokes in t
 
 ## Not the same as
 
-- [Samba (Batucada)](samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats — the engine of street and ballroom samba."): its loud parent, played by many drums
+- [Samba (Batucada)](samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats, the engine of street and ballroom samba."): its loud parent, played by many drums
 - [Latin Clave](latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz."): Cuban, harder, and the last stroke comes earlier
 - [Straight 4](straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music."): even too, but without the repeating pattern of the guitar
 
@@ -30,7 +30,7 @@ Two bars are drawn, because the orange pattern takes 8 beats: three strokes in t
 
 **Usual tempo:** 100–160 beats per minute
 
-**Genres:** [Latin Jazz](../../model/vocabulary/genre.md#latin-jazz "The fusion of Afro-Cuban rhythms (clave, son, rumba) with jazz harmony and improvisation (Dizzy Gillespie with Chano Pozo, Machito).") · [Bossa Nova](../../model/vocabulary/genre.md#bossa-nova "A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, Antonio Carlos Jobim; &#x27;new trend&#x27; in Portuguese).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+**Genres:** [Latin Jazz](../../model/vocabulary/genre.md#latin-jazz "The fusion of Afro-Cuban rhythms (clave, son, rumba) with jazz harmony and improvisation (Dizzy Gillespie with Chano Pozo, Machito).") · [Bossa Nova](../../model/vocabulary/genre.md#bossa-nova "A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, Antonio Carlos Jobim; &#x27;new trend&#x27; in Portuguese).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 ## In the tag
 

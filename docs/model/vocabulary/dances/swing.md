@@ -35,7 +35,7 @@ The name of a group is a tag value too, but not a dance with steps of its own. W
 
 ## Beyond the partner floor
 
-These styles are valid and taggable but sit **outside the primary partner-dance scope** — they are mostly solo / rhythmic, so they are grouped here rather than as peers of the partner dances above.
+These styles are valid and taggable but sit **outside the primary partner-dance scope**, they are mostly solo / rhythmic, so they are grouped here rather than as peers of the partner dances above.
 
 ### Solo Rhythmic
 
@@ -45,4 +45,4 @@ These styles are valid and taggable but sit **outside the primary partner-dance 
 | <a id="dance-charleston"></a>**[Charleston](../../dances/charleston.md)** | `CH` |  | Swing | 140–240 | Hot Jazz, Stride Piano, Dixieland |
 | <a id="dance-tap-dance"></a>**[Tap Dance](../../dances/tap-dance.md)** | `TAP` |  |  | 80–220 | Swing, Big Band, Ragtime |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

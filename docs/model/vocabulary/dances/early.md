@@ -1,12 +1,12 @@
 # Early Social Dances dances
 
-The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors — One-Step, Polka and the social Fox Trot.
+The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors, One-Step, Polka and the social Fox Trot.
 
 A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 <a id="expert-review-pending"></a>
 
-> ⚠ **Expert review pending** — the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
+> ⚠ **Expert review pending**: the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
 
 ## Early Social
 
@@ -16,4 +16,4 @@ A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md)
 | <a id="dance-polka"></a>**[Polka](../../dances/polka.md)** | `PLK` |  |  |  | Folk |
 | <a id="dance-fox-trot"></a>**[Fox Trot](../../dances/fox-trot.md)** | `FXT` | `Foxtrot` · `Social Foxtrot` |  |  | Dixieland, Big Band, Swing |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

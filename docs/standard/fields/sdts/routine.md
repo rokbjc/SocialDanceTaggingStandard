@@ -6,10 +6,10 @@
 |---|---|
 | **Type** | `enum[]` · multi · delimiter `;` |
 | **Values** | SDTS baseline vocabulary -> Routines (canonical names + aliases) |
-| **Tag** | `TXXX:SDTS_ROUTINES` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
+| **Tag** | `TXXX:SDTS_ROUTINES`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | proposed · Which dance, and when · SDTS-defined |
 
-Names the choreographed line routines (Shim Sham, Tranky Doo, Big Apple, Jitterbug Stroll) that this exact recording serves, and how well it fits each. Genre, mood, BPM, and even the dance tag only say a track fits the style; this field says THIS specific recording is the one the routine is actually danced to — whether the original accompaniment, an accepted substitute, or an experimental stretch.
+Names the choreographed line routines (Shim Sham, Tranky Doo, Big Apple, Jitterbug Stroll) that this exact recording serves, and how well it fits each. Genre, mood, BPM, and even the dance tag only say a track fits the style; this field says THIS specific recording is the one the routine is actually danced to: whether the original accompaniment, an accepted substitute, or an experimental stretch.
 
 ## Values
 
@@ -22,12 +22,12 @@ Names the choreographed line routines (Shim Sham, Tranky Doo, Big Apple, Jitterb
 **Examples.** ✓ `Shim Sham:original` · `Shim Sham:alternative; Big Apple:experimental` · `Tranky Doo:original`
 
 **Avoid.**
-- `ShimSham:original` — write the canonical name WITH spaces: `Shim Sham:original` (spaceless / #-forms are aliases)
-- `Shim Sham:primary` — the tier is one of original|alternative|experimental (the old primary/alternate/caller vocab is gone)
-- `Shim Sham` — needs a fitness tier: `Shim Sham:original`
-- `#ShimSham` — that's the dance tag in SDTS_DANCES; this field declares THE recording (`Shim Sham:original`)
+- `ShimSham:original`, write the canonical name WITH spaces: `Shim Sham:original` (spaceless / #-forms are aliases)
+- `Shim Sham:primary`, the tier is one of original|alternative|experimental (the old primary/alternate/caller vocab is gone)
+- `Shim Sham`: needs a fitness tier: `Shim Sham:original`
+- `#ShimSham`: that's the dance tag in SDTS_DANCES; this field declares THE recording (`Shim Sham:original`)
 
 **Related.** [Dance](dance.md) · [Song Form](song_form.md)
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

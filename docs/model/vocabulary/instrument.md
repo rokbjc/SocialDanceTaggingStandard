@@ -1,10 +1,10 @@
 # Instrument
 
-The **instrument** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
+The **instrument** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
 A track stores them in the field [Instrument Led](../../standard/fields/sdts/instrument_led.md).
 
-Axes — **tier** (specific, generic).
+Axes, **tier** (specific, generic).
 
 Grouped by **tier**.
 
@@ -316,8 +316,8 @@ Generic catch-all family for less-common lead instruments: harmonica, organ, vib
 
 **Tier**
 
-- <a id="ax-tier-1"></a>`1` — Foundational and common — the everyday core values most tracks and most DJs will use.
-- <a id="ax-tier-2"></a>`2` — Extended and secondary — values that appear regularly but are less central than the foundational set.
-- <a id="ax-tier-3"></a>`3` — Niche and rare — specialist values that turn up only in uncommon tracks or edge cases.
+- <a id="ax-tier-1"></a>`1`, Foundational and common, the everyday core values most tracks and most DJs will use.
+- <a id="ax-tier-2"></a>`2`, Extended and secondary, values that appear regularly but are less central than the foundational set.
+- <a id="ax-tier-3"></a>`3`, Niche and rare, specialist values that turn up only in uncommon tracks or edge cases.
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

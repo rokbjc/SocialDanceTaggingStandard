@@ -5,13 +5,13 @@ Copyright 2026 rokbjc.
 Third-party attributions for the **Social-Dance Tagging Standard (SDTS)**.
 
 This project's own licensing is declared elsewhere:
-- **Source code** (`dotnet/`, `scripts/`) — Apache-2.0, see [`LICENSE`](LICENSE).
+- **Source code** (`dotnet/`, `scripts/`): Apache-2.0, see [`LICENSE`](LICENSE).
 - **The standard text, schema, conformance vectors, and vocabulary data** (`docs/`, `data/`, `conformance/`,
-  `schemas/`) — CC0-1.0, see [`LICENSE-SPEC`](LICENSE-SPEC). Vocabulary provenance: see
+  `schemas/`): CC0-1.0, see [`LICENSE-SPEC`](LICENSE-SPEC). Vocabulary provenance: see
   [`data/vocabulary/README.md`](data/vocabulary/README.md).
 
 The project's own content (vocabulary values, descriptions, the SDTS-authored dance packs) is original work of
-the maintainer — drafted with AI assistance from general knowledge — and is CC0-dedicated; see
+the maintainer, drafted with AI assistance from general knowledge, and is CC0-dedicated; see
 [`LICENSE-SPEC`](LICENSE-SPEC) for the provenance statement. The LGPL-2.1 TagLibSharp dependency is dynamically
 linked (NuGet), so it imposes no copyleft obligation on downstream consumers of these packages.
 
@@ -31,7 +31,7 @@ TagLibSharp is referenced as a dynamically-linked NuGet `PackageReference` by `S
 ## Icon sets (Iconify)
 
 Each term's `display.icon` in [`data/vocabulary/`](data/vocabulary/) references an icon **by name** from the Iconify
-sets below (e.g. `game-icons:clarinet`). The glyph artwork itself is **not redistributed in this repository** —
+sets below (e.g. `game-icons:clarinet`). The glyph artwork itself is **not redistributed in this repository**:
 it is fetched and rendered at display time by an Iconify component. Each set used is credited here with its
 author and license; set metadata was sourced from the Iconify collections API
 (https://api.iconify.design/collections).

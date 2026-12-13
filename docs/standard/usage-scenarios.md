@@ -1,30 +1,30 @@
 # Usage scenarios
 
 End-to-end scenarios for the SocialDanceTaggingStandard (SDTS) reference library, each grounded in the **actual
-public API** and the **real baseline vocabulary** — not invented surface. Every code block here has a
+public API** and the **real baseline vocabulary**, not invented surface. Every code block here has a
 runnable counterpart in
 [`dotnet/samples/SocialDanceTaggingStandard.Samples`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/dotnet/samples/SocialDanceTaggingStandard.Samples)
 (`dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples`).
 
 !!! warning "What the library does today (read this first)"
-    These scenarios are honest about the seams that are **not wired yet** — that boundary is the most
+    These scenarios are honest about the seams that are **not wired yet**: that boundary is the most
     useful thing to know before you build on SDTS.
 
     **Implemented and working:** the value-agnostic 3-way **sync engine** (`TagMirror` /
-    `MirrorSyncEngine`), the **whole-record ID3 gateway** (`SdtsFile` — typed per-field read/write of a
+    `MirrorSyncEngine`), the **whole-record ID3 gateway** (`SdtsFile`, typed per-field read/write of a
     complete SDTS record, resolved via `SdtsFile.OpenId3`), the same gateway over **MP4** (`SdtsFile.OpenMp4`), **Opus / Ogg**
     (`SdtsFile.OpenOgg`) and **FLAC** (`SdtsFile.OpenFlac`), **one call for all of them** (`SdtsFile.Open` of the package
     `SocialDanceTaggingStandard.Files`), the low-level **ID3 sources**
     (`Id3UserTextSource` over `TXXX`, `Id3CommentSource` over `COMM`), the **MediaMonkey bridge**
     (`MediaMonkeyMirror`), **value-level translation**
-    (`TaxonomyValueTranslator` resolves `#LH` ⇄ `Lindy Hop` inside sync — opt-in; the default is the
-    no-op `IdentityValueTranslator`), the **taxonomy** (`SocialDanceVocabulary` — alias→canonical
+    (`TaxonomyValueTranslator` resolves `#LH` ⇄ `Lindy Hop` inside sync, opt-in; the default is the
+    no-op `IdentityValueTranslator`), the **taxonomy** (`SocialDanceVocabulary`, alias→canonical
     resolution, validation, normalization), the per-value **`FieldValidator`**, and the normative
     **`StableHash`**.
 
     **Not wired yet:** the four recurring seams (the 7-field MediaMonkey map,
     `proposed` fields not yet on disk, shape-only validation, no gate enforcer) are summarized in the
-    [seam map](#recurring-gaps-the-seam-map) at the end — and each scenario flags the ones it hits in
+    [seam map](#recurring-gaps-the-seam-map) at the end, and each scenario flags the ones it hits in
     its **Gaps** note.
 
 The scenarios:
@@ -56,7 +56,7 @@ at 250) and genre. The command must lift the legacy columns into portable `TXXX:
 in step, and **not** clobber the confirmed BPM/genre.
 
 **Fields.** `dance`, `rhythmic_feel`, `instrumentation`, `song_form`, `instrument_led`, `theme`,
-`vocality` (the 7 mirrored fields) — `bpm`/`genre` are handled outside the mirror.
+`vocality` (the 7 mirrored fields): `bpm`/`genre` are handled outside the mirror.
 
 ```csharp
 var options = MirrorSyncOptions.Default with
@@ -83,7 +83,7 @@ in step. Confirmed BPM/genre survive untouched (outside the map). Conflicts are 
 
 **Gaps.** `bpm`/`genre` are not in the map → `mirror.WriteCanonical("bpm", …)` throws; gate enforcement is
 the owner app's policy code, not the library's; private `FS_*` caches don't fit `additionalFields` (a
-`FieldMirror` needs a `COMM` mirror key) — write them straight onto the shared `Id3File` via
+`FieldMirror` needs a `COMM` mirror key): write them straight onto the shared `Id3File` via
 `Id3UserTextSource`.
 
 ---
@@ -92,7 +92,7 @@ the owner app's policy code, not the library's; private `FS_*` caches don't fit 
 
 **Who / trigger.** A DJ with a 12,000-track MediaMonkey library (dances in the *Occasion* column for
 ~8 years) whose MediaMonkey install starts crashing. She wants a one-time, read-only pass that lifts the
-legacy `COMM:Songs-DB_*` values into portable `TXXX:SDTS_*` — without MediaMonkey running, without touching
+legacy `COMM:Songs-DB_*` values into portable `TXXX:SDTS_*`, without MediaMonkey running, without touching
 the originals.
 
 ```csharp
@@ -110,9 +110,9 @@ mirror.Flush();   // writes SDTS_* + the SDTS_MM5_SYNC baseline; Dispose() alone
 **Outcome.** The file ends up with **both** the frozen `COMM:Songs-DB_*` frames and the new portable
 `TXXX:SDTS_*` set, pinned to ID3v2.4 so the `"; "`-joined multi-value dances frame round-trips.
 
-**Gaps.** Ratings **do not** migrate through this bridge — `POPM` is already a portable standard frame and
+**Gaps.** Ratings **do not** migrate through this bridge: `POPM` is already a portable standard frame and
 is not in the map. `Import()` never produces a conflict (use `Sync()` for that). The map's outcome for a
-field absent on both sides is unspecified — treat `report.Changed` as a spot-check signal. No batch driver
+field absent on both sides is unspecified: treat `report.Changed` as a spot-check signal. No batch driver
 or threading: you enumerate the 12,000 files yourself.
 
 ---
@@ -136,7 +136,7 @@ using var file = SdtsFile.OpenId3(path);
 var dances = danceDim.Normalize(file.Dances);
 bool blues = dances.Any(d => d.Id is "blues-dancing" or "slow-drag");        // "#BLS; #SD" resolves here
 
-int bpm = file.Bpm ?? 0;   // bpm is the standard TBPM frame — the gateway surfaces it as file.Bpm
+int bpm = file.Bpm ?? 0;   // bpm is the standard TBPM frame: the gateway surfaces it as file.Bpm
 if (blues && /* vocality is instrumental && feel is slow-drag && */ bpm is >= 60 and <= 100) { /* class pool */ }
 ```
 
@@ -145,7 +145,7 @@ if (blues && /* vocality is instrumental && feel is slow-drag && */ bpm is >= 60
 term attributes (`Blues` 50–120, `Slow Drag` 40–70). The opener→peak→cooldown arc is what the
 1–10 `energy` field is for.
 
-**Gaps.** **BPM now reads through the gateway** — `file.Bpm` surfaces the standard `TBPM` frame, so no
+**Gaps.** **BPM now reads through the gateway**: `file.Bpm` surfaces the standard `TBPM` frame, so no
 consumer has to reach around to `file.Tag.BeatsPerMinute` (TagLib#) any more; the whole record is resolved
 via `SdtsFile.OpenId3`. `energy` is not filled in on most files yet → the arc falls back to the mood term's energy axis.
 Reading `SDTS_*` assumes files are already migrated (scenario 2); otherwise the data is still in the
@@ -178,9 +178,9 @@ engine.Reconcile(canonical, mirror, state, MediaMonkeyFrames.Map,
 sync until a human decides; the one-sided edit still imports in the same run. `PreferCanonical` lands the
 DJ's call. After `Flush()`, MediaMonkey and foobar read identical dances.
 
-**Gaps.** `mood`/`genre`/`rating` aren't in the map (out of this mirror's scope). Identity translation only
-— a `#LH`-coded mirror value would compare byte-for-byte as different from `Lindy Hop` and surface a
-spurious conflict. There is no separate read-only conflict-inspection API — the report comes from a real
+**Gaps.** `mood`/`genre`/`rating` aren't in the map (out of this mirror's scope). Identity translation only:
+a `#LH`-coded mirror value would compare byte-for-byte as different from `Lindy Hop` and surface a
+spurious conflict. There is no separate read-only conflict-inspection API: the report comes from a real
 `Sync()` (which also performs the one-sided imports/exports).
 
 ---
@@ -210,20 +210,20 @@ fn stable_hash(value: Option<&str>) -> String {        // MUST match .NET Stable
 //   "Lindy Hop" -> 41379818 | "Lindy Hop; Balboa" -> 9e33e3a8 | "Café" -> cfc290a9 | "120" -> 733864ae
 ```
 
-The normative byte-level definition is [StableHash](stable-hash.md); the .NET side of the same proof —
-`StableHash.Of` against the vectors, plus `FieldValidator` against the `dance`/`bpm` constraints — is the
+The normative byte-level definition is [StableHash](stable-hash.md); the .NET side of the same proof,
+`StableHash.Of` against the vectors, plus `FieldValidator` against the `dance`/`bpm` constraints, is the
 runnable
 [`Scenario05_Conformance`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/dotnet/samples/SocialDanceTaggingStandard.Samples/Scenario05_Conformance.cs).
 
 **Why this is SDTS-specific.** The sync baseline *is* a `StableHash` and the engine compares only by that
-hash, so a one-bit divergence across ports doesn't corrupt data — it silently mis-fires the DJ's
+hash, so a one-bit divergence across ports doesn't corrupt data: it silently mis-fires the DJ's
 MediaMonkey↔SDTS sync. The test values carry SDTS's own notation (the `:core`/`:edge`/`:fusion` purity
 grade and trailing `?` needs-validation marker on the `dance` field). The **CC0** license on the
 spec + vectors is what makes an independent port legally possible (library code stays Apache-2.0).
 
-**Gaps.** Catalog membership is unportable today — it lives only in the YamlDotNet-embedded
+**Gaps.** Catalog membership is unportable today: it lives only in the YamlDotNet-embedded
 `SocialDanceTaggingStandard.Taxonomy` (no Python/Rust port), so a port can prove **shape**, not membership. There is no
-conformance vector for `Dimension.Resolve`/`Normalize` (alias collapse, hierarchy dedup) — only
+conformance vector for `Dimension.Resolve`/`Normalize` (alias collapse, hierarchy dedup), only
 `hash.json`, `validation/fields.json`, and `sync/reconcile.json` exist. A `' 5 '` (whitespace-padded int)
 diverges between Python `int()` and .NET `int.TryParse`, uncovered by any vector.
 
@@ -241,11 +241,11 @@ var bpm    = new IntConstraint { Min = 1, Max = 330 };
 var dances = new EnumConstraint { Cardinality = "multi",
                                   Grades = ["core", "edge", "fusion"], AllowValidationMarker = true };
 
-// Pass 1 — shape (machine-readable codes: not_integer / out_of_range / not_in_enum / bad_grade / no_match / duplicate)
+// Pass 1: shape (machine-readable codes: not_integer / out_of_range / not_in_enum / bad_grade / no_match / duplicate)
 FieldValidationResult r = FieldValidator.Validate("400", bpm);   // r.IsValid == false, r.Error?.ToWireCode() == "out_of_range"
 FieldValidator.Validate("Lindy Hop; Blues:traditional", dances); // -> bad_grade
 
-// Pass 2 — vocabulary/alias (FieldValidator does NOT check membership for open enums)
+// Pass 2: vocabulary/alias (FieldValidator does NOT check membership for open enums)
 var dim = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
 dim.Resolve("#LH")?.Canonical;       // "Lindy Hop"  (alias -> canonical)
 dim.Resolve("Lindyhop");             // null         (no fuzzy match -> needs_manual_fix)
@@ -255,7 +255,7 @@ dim.Resolve("Lindyhop");             // null         (no fuzzy match -> needs_ma
 for open enum fields, so canonicalizing DJ shorthand (`#LH` → `Lindy Hop`, `Bal` → `Balboa`,
 `#BLS` → `Blues`) requires the separate taxonomy package and its alias-aware `Dimension.Resolve`.
 
-**Gaps.** No `FieldConstraints` loader/registry — you hand-build constraints (or deserialize the conformance
+**Gaps.** No `FieldConstraints` loader/registry: you hand-build constraints (or deserialize the conformance
 vectors). No whole-record validator. `FieldConstraints.Delimiter` is dead config (`"; "` is hardcoded).
 `meter`/`tempo_stability` are proposed.
 
@@ -279,9 +279,9 @@ SdtsFile.Edit(path, file =>
 });
 ```
 
-**Outcome.** The cue-in, cue-out and fade travel *with the file* as plain `TXXX` scalars — readable by
+**Outcome.** The cue-in, cue-out and fade travel *with the file* as plain `TXXX` scalars: readable by
 any SDTS-aware player on any machine, unlike the DB-only equivalents in JRiver/iTunes. The `SdtsFile` gateway
-surfaces them as typed `TimeSpan?` accessors — no raw `SDTS_*` descriptions in consumer code.
+surfaces them as typed `TimeSpan?` accessors: no raw `SDTS_*` descriptions in consumer code.
 
 **Gaps.** `outro_duration`, `ending_type` and `fade_in_duration` are `proposed` in
 [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml):
@@ -293,7 +293,7 @@ a conforming writer does not write them yet.
 
 **Who / trigger.** The reference implementation's audio pipeline derives measured fields from the beat grid
 (`tempo_stability`, `intro_duration`, …) and the DJ hand-confirms BPM (the "Rug Cutter" half-time fix at
-250). Every later re-analysis pass must **refuse** to overwrite a field the DJ confirmed — otherwise the
+250). Every later re-analysis pass must **refuse** to overwrite a field the DJ confirmed: otherwise the
 confirmed half-time BPM gets re-doubled on the next run.
 
 ```csharp
@@ -303,23 +303,23 @@ txxx.Set("SDTS_CONFIRMATION_GATES", $"bpm:1:{crc}; key:1");
 
 // A re-analysis mis-locks on the half-time subdivision and proposes 125:
 var gates = ParseGates(txxx.Get("SDTS_CONFIRMATION_GATES"));
-if (gates.ContainsKey("bpm")) { /* REFUSE the overwrite — keep the confirmed 250 */ }
+if (gates.ContainsKey("bpm")) { /* REFUSE the overwrite, keep the confirmed 250 */ }
 ```
 
 **Why this is SDTS-specific.** No mainstream tagger has a per-field "verified" ledger. The gate string
-round-trips with an optional CRC (`bpm:1:a3f2`) for tamper detection — the trust boundary that makes
+round-trips with an optional CRC (`bpm:1:a3f2`) for tamper detection, the trust boundary that makes
 automated enrichment safe on a hand-curated library.
 
 **Gaps.** **There is no gate enforcer in any SDTS package.** SDTS round-trips the gate string, and
-`FieldValidator` can shape-check it (`composite` pattern), but *honoring* the gate — and computing the CRC
-— is 100% consumer policy. (`StableHash` is the natural primitive; the 4-hex CRC convention shown here is
+`FieldValidator` can shape-check it (`composite` pattern), but *honoring* the gate, and computing the CRC,
+is 100% consumer policy. (`StableHash` is the natural primitive; the 4-hex CRC convention shown here is
 the consumer's choice.)
 
 ---
 
 ## 9. Cross-source duplicate merge
 
-**Who / trigger.** The same track arrives from two sources — a 320 kbps vinyl rip and a 128 kbps YouTube
+**Who / trigger.** The same track arrives from two sources: a 320 kbps vinyl rip and a 128 kbps YouTube
 Music rip. The reference implementation picks a primary, fills the primary's **empty** fields from the secondary, and never
 overwrites a present or gated field; the gate ledger flags which copy's confirmed values to keep.
 
@@ -339,7 +339,7 @@ foreach (var (key, value) in secondary.Tags)
 `dance` is canonicalized the same way as a normalize pass.
 
 **What SDTS actually provides here.** The gate ledger + `StableHash` (for the content CRC) and the taxonomy
-canonicalization. The pick-primary heuristic and the merge policy are the consumer's — SDTS does not ship a
+canonicalization. The pick-primary heuristic and the merge policy are the consumer's: SDTS does not ship a
 merger.
 
 ---
@@ -348,17 +348,17 @@ merger.
 
 **Who / trigger.** A consumer app depends on every SDTS package and keeps its own audio
 analysis (`FS_*`) in a private audio-tools library. SDTS ships dependency-light and value-agnostic on purpose, so
-the integration work is **filling the seams the library leaves open** — on every track through the consumer's
+the integration work is **filling the seams the library leaves open**, on every track through the consumer's
 pipeline. Scenarios 1–9 are tasks; this is the composition view.
 
 **The three seams the consumer fills.**
 
 - **A taxonomy-backed `IValueTranslator`.** The library now ships `TaxonomyValueTranslator` (backed by
   `SocialDanceVocabulary`); wire it into a binding's `translator` and `#LH` ⇄ `Lindy Hop` is resolved
-  *inside* sync — closing the manual canonicalize step from scenario 1. (`IdentityValueTranslator` stays
+  *inside* sync: closing the manual canonicalize step from scenario 1. (`IdentityValueTranslator` stays
   the pass-through default.)
-- **Private `FS_*` caches on the same file** (the beat grid, and any JSON blob — e.g. a consumer's
-  choreography `FS_CHOREOGRAPHY` / `FS_DANCE_STEPS`) — read/written through the same `Id3UserTextSource`;
+- **Private `FS_*` caches on the same file** (the beat grid, and any JSON blob: e.g. a consumer's
+  choreography `FS_CHOREOGRAPHY` / `FS_DANCE_STEPS`): read/written through the same `Id3UserTextSource`;
   the engine never touches them because they are not in the field map.
 - **Extra private mirrored fields** via `additionalFields` (`MirrorMap.Compose`), plus the gate-enforcement
   policy (read the ledger, refuse the overwrite).
@@ -389,13 +389,13 @@ The whole-record read/write itself is now covered by the `SdtsFile` gateway.
 
 **Who / trigger.** A contributor wants to add a dance to the vocabulary as a small, reviewable PR.
 
-**The model.** `data/vocabulary/` is the **hand-maintained** source of truth for values — you edit it
+**The model.** `data/vocabulary/` is the **hand-maintained** source of truth for values: you edit it
 directly. A dance lives in its scene's pack, so add a term under `values:` in
 `data/vocabulary/packs/<pack>/dances.yaml`, matching the shape of the surrounding terms. (Shared music
 dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 
 ```yaml
-# data/vocabulary/packs/swing/dances.yaml — add an entry under `values:`
+# data/vocabulary/packs/swing/dances.yaml: add an entry under `values:`
 - id: collegiate-shag
   canonical: Collegiate Shag
   aliases: ['#CSH']
@@ -408,7 +408,7 @@ dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 
 ```bash
 python scripts/gen_vocab_docs.py    # compile the C# baseline + regenerate docs/model/vocabulary/ (browser lists it)
-python scripts/validate_data.py     # data validity + cross-checks — CI gate
+python scripts/validate_data.py     # data validity + cross-checks: CI gate
 cd dotnet && dotnet test            # the drift gate confirms the compiled baseline matches the YAML
 # LoadDefault().Dances("swing","blues").Resolve("Collegiate Shag") now resolves (canonical + #CSH)
 ```
@@ -421,7 +421,7 @@ new dance in `data/dance-pages.yaml` and run the other generators listed in `AGE
 **Distinctiveness.** A dance lives in its scene's pack (`packs/<pack>/dances.yaml`), not in shared `core/`;
 canonical is the prose form with the `#`-code demoted to an alias.
 
-**Gaps.** A brand-new *dance* cannot be added via the runtime overlay (scenario 12) — that path edits
+**Gaps.** A brand-new *dance* cannot be added via the runtime overlay (scenario 12): that path edits
 aliases/terms of existing dimensions; new dances are added here, or a whole new scene as a hand-authored
 `packs/<name>/` directory.
 
@@ -430,12 +430,12 @@ aliases/terms of existing dimensions; new dances are added here, or a whole new 
 ## 12. Customize the vocabulary for your deployment
 
 **Who / trigger.** A studio deploys SDTS but its DJs never use the legacy `#LH` codes and want a house alias for a
-genre — without forking the baseline data.
+genre, without forking the baseline data.
 
 **Two layers, routed deliberately.** *Value* customization (aliases, terms, the `#`-code opt-out) is an
 **immutable baseline + overlay** in the Taxonomy package; *field→frame mapping* customization (private fields,
 which frame a field uses) stays in the Sync layer (`additionalFields` / `MirrorMap.Compose`, scenario 10). The
-overlay never mutates the baseline — `With()` returns a NEW vocabulary; a `"dances"` key fans out to every pack.
+overlay never mutates the baseline: `With()` returns a NEW vocabulary; a `"dances"` key fans out to every pack.
 
 ```csharp
 // Fluent builder (runtime):
@@ -462,10 +462,10 @@ implement `IValueTranslator`. Display (code/icon/color) → edit the term's `dis
 
 **Distinctiveness.** Value/vocabulary edits are an immutable-baseline overlay (builder OR YAML, both → `With` → a
 new vocabulary, never a fork), while field→frame mapping is `additionalFields`/`MirrorMap.Compose`. The headline
-move — opting out of the `#`-codes per-deployment — needs no data fork because codes ship bare and `#LH` is only
+move (opting out of the `#`-codes per-deployment) needs no data fork because codes ship bare and `#LH` is only
 an alias.
 
-**Gaps.** `AddTerm` is **core-dimensions only** — a new *dance* is a data activity (scenario 11 / authored pack),
+**Gaps.** `AddTerm` is **core-dimensions only**: a new *dance* is a data activity (scenario 11 / authored pack),
 not a runtime term. Display customization is generate-time only (no runtime override). There is no
 `FieldConstraints` loader (hand-built in code).
 
@@ -520,7 +520,7 @@ ID3 tag at the start of a FLAC file is not read. Code that saves through TagLib#
 ## Recurring gaps (the seam map)
 
 The same "not wired yet" facts surface across the scenarios. They are the most useful thing to know before
-building on SDTS — and they point at what is next:
+building on SDTS, and they point at what is next:
 
 | Gap | Consequence | Where it bites |
 |-----|-------------|----------------|
@@ -533,7 +533,7 @@ building on SDTS — and they point at what is next:
 
 ## Implementations and writing your own
 
-SDTS is a **vendor-neutral standard** — any tool can read and write the tags; the rest of the docs stay tool-neutral.
+SDTS is a **vendor-neutral standard**: any tool can read and write the tags; the rest of the docs stay tool-neutral.
 
 **Reference implementation.** The `SocialDanceTaggingStandard.*` packages in this repository, together with a DJ library manager for swing/blues, exercise the whole standard: portable `TXXX:SDTS_*` tag I/O with the legacy `COMM:Songs-DB_*` mirror kept in step (the `MediaMonkeyMirror` bridge); private `FS_*` audio-analysis caches that are **not** part of the portable standard (catalogued in [field rationale](field-rationale.md)); the confirmation-gate trust boundary; and the hand-maintained baseline vocabulary (`data/vocabulary/`) as the source of truth for values. Scenario 10 above is the composition view of how a consumer wires the packages together.
 
@@ -555,4 +555,4 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples -- "path/
 Each runtime scenario is a self-contained class
 ([`Scenario01_…`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/dotnet/samples/SocialDanceTaggingStandard.Samples)
 through `Scenario13_…`); the in-memory demos run as-is and only the file-based variants need an MP3. Scenario 11
-(adding a dance) is a CLI/data flow — its steps are the shell commands above, not a .NET sample.
+(adding a dance) is a CLI/data flow: its steps are the shell commands above, not a .NET sample.

@@ -4,7 +4,7 @@ using SocialDanceTaggingStandard.TestKit;
 
 namespace SocialDanceTaggingStandard.Tests;
 
-/// <summary>An in-memory <see cref="ISdtsContainer"/> test double — standard frames + audio props with
+/// <summary>An in-memory <see cref="ISdtsContainer"/> test double: standard frames + audio props with
 /// no file and no TagLib. Standard frames are plain auto-properties; read-only audio props are seeded via
 /// the constructor.</summary>
 internal sealed class InMemoryContainer : ISdtsContainer

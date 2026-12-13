@@ -1,6 +1,6 @@
 # StableHash (normative)
 
-The mirror-sync baseline (how SDTS detects which side changed since the last sync — see
+The mirror-sync baseline (how SDTS detects which side changed since the last sync, see
 [`sync/sync-strategy.md`](../sync/sync-strategy.md)) stores a **content hash** per field, not the value.
 Every language implementation **MUST** compute this hash identically, or 3-way reconcile silently breaks
 across tools. This page is the normative definition; the conformance vectors are
@@ -10,7 +10,7 @@ across tools. This page is the normative definition; the conformance vectors are
 
 ## Algorithm
 
-`StableHash(value)` — **FNV-1a, 32-bit**, over the **UTF-8** bytes of `value`, rendered as **8 lowercase
+`StableHash(value)`: **FNV-1a, 32-bit**, over the **UTF-8** bytes of `value`, rendered as **8 lowercase
 hex digits**. Null and the empty string both map to the sentinel `00000000` (so "absent" round-trips and
 add/remove is detectable).
 
@@ -26,7 +26,7 @@ function StableHash(value):
 ```
 
 Notes that matter for interop:
-- It is **FNV-1a** (XOR the byte, *then* multiply) — not FNV-1.
+- It is **FNV-1a** (XOR the byte, *then* multiply), not FNV-1.
 - Arithmetic is **unsigned 32-bit with wraparound**. In languages without native u32, mask with
   `& 0xFFFFFFFF` after each multiply.
 - Hash the **UTF-8 bytes**, never UTF-16 code units or code points.

@@ -29,8 +29,8 @@ extra:
 nav:
   - Home: README.md
   - Help us get it right: contribute.md
-  - Understand the music:
-      - The model: model/index.md
+  - Dances and music:
+      - Overview: model/index.md
       - Field reference:
           - standard/fields/README.md
           - "Which dance, and when":
@@ -272,7 +272,7 @@ extra_css:
 strict: true
 
 # Internal brainstorming/plan scratch (the superpowers skill writes specs/plans under docs/superpowers/
-# by default) is dev-only — never part of the published standard. Excluded from the build so it can never
+# by default) is dev-only, never part of the published standard. Excluded from the build so it can never
 # ship even if the directory is recreated.
 exclude_docs: |
   superpowers/

@@ -1,10 +1,10 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
 pack: disco
 display_name: Disco
-description: The partner dances to disco and the club music that followed it — the New York Hustle and the European Discofox.
+description: The partner dances to disco and the club music that followed it, the New York Hustle and the European Discofox.
 extends: core
 source: SDTS-authored (researched 2026-12-13 and 2026-12-14; teacher and DJ sources in the tempo_note)
 validation: expert-review-pending

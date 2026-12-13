@@ -1,14 +1,14 @@
 # Song Form
 
-The **song form** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
+The **song form** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
 A track stores them in the field [Song Form](../../standard/fields/sdts/song_form.md).
 
-Axes — **bars** (8, 12, 16, 24, 28, 32, 48, 64); **tier** ([1](#ax-tier-1), [2](#ax-tier-2), [3](#ax-tier-3)); **meter** ([4/4](#ax-meter-4-4), [2/4](#ax-meter-2-4), [12/8](#ax-meter-12-8)).
+Axes, **bars** (8, 12, 16, 24, 28, 32, 48, 64); **tier** ([1](#ax-tier-1), [2](#ax-tier-2), [3](#ax-tier-3)); **meter** ([4/4](#ax-meter-4-4), [2/4](#ax-meter-2-4), [12/8](#ax-meter-12-8)).
 
 Grouped by **tier**.
 
-## Tier 1 — foundational
+## Tier 1, foundational
 
 <a id="12-bar-blues"></a>
 
@@ -70,7 +70,7 @@ A multi-strain march-derived form with several distinct 16-bar themes ('strains'
 
 <sub>Aliases: Multi-strain Ragtime · Multi-strain · Ragtime Multi-strain</sub>
 
-## Tier 2 — extended & variant
+## Tier 2, extended & variant
 
 <a id="8-bar-blues"></a>
 
@@ -118,7 +118,7 @@ A short 16-bar form of two contrasting 8-bar sections (A8+B8) with no recapitula
 
 bars: 32 · pattern: A8+A8+B8+B8 · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
-A 32-bar double-strain form (A8+A8+B8+B8): two themes, each repeated, with no bridge or recapitulation, rooted in marching-band, folk, Celtic and western-swing traditions. Distinguished from AABA by the absence of a contrasting bridge/return — the last section is the repeated B, not a return to A.
+A 32-bar double-strain form (A8+A8+B8+B8): two themes, each repeated, with no bridge or recapitulation, rooted in marching-band, folk, Celtic and western-swing traditions. Distinguished from AABA by the absence of a contrasting bridge/return: the last section is the repeated B, not a return to A.
 
 <sub>Aliases: 32-bar AABB · 32 Bar AABB</sub>
 
@@ -138,7 +138,7 @@ A variant of 32-bar AABA fixed to the harmony of Gershwin's 'I Got Rhythm' (I-vi
 
 bars: 48 · pattern: 16 verse + 32 AABA chorus · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
-An older Tin Pan Alley convention: a 16-bar narrative 'introductory verse' (often rubato, played only once) preceding a standard 32-bar AABA refrain, for roughly 48 bars total. Distinguished from plain AABA by that one-time sectional verse — not the repeating verse of modern pop, and not a mere band intro.
+An older Tin Pan Alley convention: a 16-bar narrative 'introductory verse' (often rubato, played only once) preceding a standard 32-bar AABA refrain, for roughly 48 bars total. Distinguished from plain AABA by that one-time sectional verse, not the repeating verse of modern pop, and not a mere band intro.
 
 <sub>Aliases: AABAWithVerse · AABA + Verse · AABA w/ Verse</sub>
 
@@ -152,7 +152,7 @@ A compound race-records form: a 16-bar introductory verse played once, followed 
 
 <sub>Aliases: BluesWithVerse · Blues + Verse · Verse Blues</sub>
 
-## Tier 3 — rare / edge-case
+## Tier 3, rare / edge-case
 
 <a id="24-bar-blues"></a>
 
@@ -180,7 +180,7 @@ A through-composed 32-bar form of four distinct, non-repeating 8-bar sections (A
 
 bars: 0 · pattern: varies · meter: varies · tier: [3](#ax-tier-3)
 
-A sentinel catch-all for songs that fit no standard pattern — odd chorus lengths (28, 36, 40 bars), through-composed structures, or odd meters like 5/4, 7/4 and 9/8 (e.g. 'Take Five', 'Blue Rondo a la Turk'). Use only after ruling out miscounting, extended variants of standard forms, compound forms and medleys; bars=0 means 'variable', not literally zero.
+A sentinel catch-all for songs that fit no standard pattern, odd chorus lengths (28, 36, 40 bars), through-composed structures, or odd meters like 5/4, 7/4 and 9/8 (e.g. 'Take Five', 'Blue Rondo a la Turk'). Use only after ruling out miscounting, extended variants of standard forms, compound forms and medleys; bars=0 means 'variable', not literally zero.
 
 <sub>Aliases: Non-standard · Custom Form · Through-composed</sub>
 
@@ -188,16 +188,16 @@ A sentinel catch-all for songs that fit no standard pattern — odd chorus lengt
 
 **Meter**
 
-- <a id="ax-meter-2-4"></a>`2/4` — Two beats per bar, each a quarter note — a tight, two-count grouping with a strong downbeat (polka, habanera, some tango).
-- <a id="ax-meter-3-4"></a>`3/4` — Three beats per bar, each a quarter note — the waltz grouping, with a clear strong-weak-weak lilt.
-- <a id="ax-meter-4-4"></a>`4/4` — Four beats per bar, each a quarter note — the most common social-dance meter, counted in even fours.
-- <a id="ax-meter-6-8"></a>`6/8` — Six eighth-notes per bar grouped into two big beats of three, giving a rolling compound-duple lilt.
-- <a id="ax-meter-12-8"></a>`12/8` — Twelve eighth-notes per bar grouped into four big beats of three — four main beats over an underlying triplet pulse.
+- <a id="ax-meter-2-4"></a>`2/4`, Two beats per bar, each a quarter note, a tight, two-count grouping with a strong downbeat (polka, habanera, some tango).
+- <a id="ax-meter-3-4"></a>`3/4`, Three beats per bar, each a quarter note, the waltz grouping, with a clear strong-weak-weak lilt.
+- <a id="ax-meter-4-4"></a>`4/4`, Four beats per bar, each a quarter note, the most common social-dance meter, counted in even fours.
+- <a id="ax-meter-6-8"></a>`6/8`, Six eighth-notes per bar grouped into two big beats of three, giving a rolling compound-duple lilt.
+- <a id="ax-meter-12-8"></a>`12/8`, Twelve eighth-notes per bar grouped into four big beats of three, four main beats over an underlying triplet pulse.
 
 **Tier**
 
-- <a id="ax-tier-1"></a>`1` — Foundational and common — the everyday core values most tracks and most DJs will use.
-- <a id="ax-tier-2"></a>`2` — Extended and secondary — values that appear regularly but are less central than the foundational set.
-- <a id="ax-tier-3"></a>`3` — Niche and rare — specialist values that turn up only in uncommon tracks or edge cases.
+- <a id="ax-tier-1"></a>`1`, Foundational and common, the everyday core values most tracks and most DJs will use.
+- <a id="ax-tier-2"></a>`2`, Extended and secondary, values that appear regularly but are less central than the foundational set.
+- <a id="ax-tier-3"></a>`3`, Niche and rare, specialist values that turn up only in uncommon tracks or edge cases.
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

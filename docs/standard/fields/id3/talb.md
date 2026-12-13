@@ -17,7 +17,7 @@ The title of the album this recording was released on. Existing files of the ref
 **Examples (valid).** `Ella and Louis`
 
 **Invalid (don't do this).**
-- the ORIGINAL album of a reissue — that goes in TOAL, not TALB
+- the ORIGINAL album of a reissue: that goes in TOAL, not TALB
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

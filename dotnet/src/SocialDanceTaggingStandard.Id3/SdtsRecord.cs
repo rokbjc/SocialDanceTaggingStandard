@@ -6,7 +6,7 @@ using SocialDanceTaggingStandard.Sync;
 namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
-/// The typed, storage-agnostic SDTS record — typed per-field accessors (generated in
+/// The typed, storage-agnostic SDTS record: typed per-field accessors (generated in
 /// <c>SdtsRecordAccessors.g.cs</c>) over a backing <see cref="ISdtsSource"/> (the SDTS_* TXXX region).
 /// Container-less: standard frames (genre/mood/bpm/rating), audio, and <c>Save</c> live on the
 /// file-backed <see cref="SdtsFile"/> subtype. Non-sealed so a consumer can derive (e.g. a downstream

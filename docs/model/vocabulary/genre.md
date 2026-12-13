@@ -6,7 +6,7 @@ A track stores them in the field [Genre](../../standard/fields/id3/genre.md).
 
 <a id="expert-review-pending"></a>
 
-> ⚠ **Expert review pending** — **Typical feels** and **Typical song forms** on this page are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
+> ⚠ **Expert review pending**: **Typical feels** and **Typical song forms** on this page are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
 
 [Swing](#scene-swing) · [Blues](#scene-blues) · [Tango (Argentine)](#scene-tango) · [Ballroom (International)](#scene-ballroom) · [Street Latin](#scene-street-latin) · [Cross-genre & listening](#cross-genre-listening) · [Descriptions](#descriptions)
 
@@ -208,7 +208,7 @@ Select a genre to open it.
 
 family: [pop](#fam-pop) · dance: [low](#ax-dance_relevance-low)
 
-Smooth, melodic mainstream pop aimed at adult listeners — soft ballads and mid-tempo hits with polished production.
+Smooth, melodic mainstream pop aimed at adult listeners, soft ballads and mid-tempo hits with polished production.
 
 **Distinguishing trait:** a softer, more mature radio-pop sub-set of Pop, mellower and less youth-oriented than mainstream chart pop.
 
@@ -219,7 +219,7 @@ Smooth, melodic mainstream pop aimed at adult listeners — soft ballads and mid
 
 family: [pop](#fam-pop) · era: 1940– · dance: [medium](#ax-dance_relevance-medium) · bpm: 60–180
 
-The Great American Songbook — the canon of classic American popular songs from the 1920s-60s that became enduring jazz standards (Porter, Gershwin, Berlin).
+The Great American Songbook, the canon of classic American popular songs from the 1920s-60s that became enduring jazz standards (Porter, Gershwin, Berlin).
 
 **Distinguishing trait:** as a tag it marks these songs regardless of performer or arrangement, typically in 32-bar AABA form with sophisticated lyrics and jazz harmony.
 
@@ -284,7 +284,7 @@ family: [latin](#fam-latin) · era: 1960– · dance: [high](#ax-dance_relevance
 
 Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as "música de amargue" before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -299,7 +299,7 @@ Dominican guitar-based dance music descended from bolero and son, defined by a l
 
 family: [blues](#fam-blues) · era: 1900–1935 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–180
 
-A raw, unpolished solo piano style from rough Southern bars ('barrelhouses') that sold whiskey from barrels — a precursor to boogie woogie.
+A raw, unpolished solo piano style from rough Southern bars ('barrelhouses') that sold whiskey from barrels, a precursor to boogie woogie.
 
 **Distinguishing trait:** a loose, 'free-form' repeating bass (vs. boogie woogie's strict 'eight-to-the-bar' ostinato; vs. the elegant virtuosity of stride and the precise composition of ragtime).
 
@@ -316,7 +316,7 @@ A raw, unpolished solo piano style from rough Southern bars ('barrelhouses') tha
 
 family: [rnb](#fam-rnb) · era: 1945– · dance: [low](#ax-dance_relevance-low) · bpm: 100–130
 
-A regional genre from the Carolinas — a curated selection of danceable, feel-good R&B, doo-wop and soul chosen for the Carolina Shag.
+A regional genre from the Carolinas, a curated selection of danceable, feel-good R&B, doo-wop and soul chosen for the Carolina Shag.
 
 **Distinguishing trait:** it is a curation of existing music (not a production genre), strongly mid-tempo and vocal-led to keep a steady shag groove rather than instrumental virtuosity.
 
@@ -333,7 +333,7 @@ A regional genre from the Carolinas — a curated selection of danceable, feel-g
 
 family: [jazz](#fam-jazz) · era: 1944–1955 · dance: [low](#ax-dance_relevance-low) · bpm: 180–320
 
-An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie) — very fast tempos, complex harmony and virtuosic improvisation, a reaction against commercial swing.
+An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), very fast tempos, complex harmony and virtuosic improvisation, a reaction against commercial swing.
 
 **Distinguishing trait:** a unison head, long open-ended solos and trading fours with no composed shout chorus; it turned jazz from dance music into listening art.
 
@@ -412,7 +412,7 @@ family: [latin](#fam-latin) · era: 1885– · dance: [high](#ax-dance_relevance
 
 A slow, romantic Latin-American ballad born in late-19th-century Santiago de Cuba and spread across the Hispanic world by the guitar trios romanticos and orchestral crooners. Set in 4/4 over a syncopated cinquillo-derived pulse, it foregrounds a lush, sentimental melody and lyrics of love and longing, sung over guitars or a string-and-rhythm orchestra at a languid tempo. As a slow Cuban partner-dance music it underlies the bolero social dance and the codified International and American ballroom Rumba.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -463,7 +463,7 @@ family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance
 
 The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav' and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -478,7 +478,7 @@ The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineag
 
 family: [swing](#fam-swing) · era: 1925–1945 · dance: [high](#ax-dance_relevance-high) · bpm: 110–200
 
-British dance orchestras of the 1920s-40s — the UK equivalent of American swing big bands but more polished and restrained, distributed via BBC radio and London hotels (Ambrose, Ray Noble).
+British dance orchestras of the 1920s-40s, the UK equivalent of American swing big bands but more polished and restrained, distributed via BBC radio and London hotels (Ambrose, Ray Noble).
 
 **Distinguishing trait:** more 'sweet', melodic and elegant with less improvisation than American swing, centered on a single vocal refrain chorus.
 
@@ -508,7 +508,7 @@ family: [jazz](#fam-jazz) · era: 1900– · dance: [low](#ax-dance_relevance-lo
 
 An intimate vocal-jazz performance style for small supper clubs before a seated audience, rooted in European cabaret and Tin Pan Alley.
 
-**Distinguishing trait:** it is primarily listening music focused on lyric interpretation and audience patter, keeping the narrative verse — not dance music (vs. dance-friendly vocal jazz).
+**Distinguishing trait:** it is primarily listening music focused on lyric interpretation and audience patter, keeping the narrative verse, not dance music (vs. dance-friendly vocal jazz).
 
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Waltz](rhythmic_feel.md#waltz)
 
@@ -523,7 +523,7 @@ family: [latin](#fam-latin) · era: 1953– · dance: [high](#ax-dance_relevance
 
 A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its onomatopoeic name comes from the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -538,7 +538,7 @@ A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a 
 
 family: [regional](#fam-regional) · dance: [low](#ax-dance_relevance-low)
 
-French chanson — lyric-driven French-language song where the words and the singer's delivery carry the piece (Edith Piaf, Jacques Brel).
+French chanson, lyric-driven French-language song where the words and the singer's delivery carry the piece (Edith Piaf, Jacques Brel).
 
 **Distinguishing trait:** a regional marker centered on French lyrical interpretation rather than a fixed musical form; not a social-dance floor genre.
 
@@ -572,7 +572,7 @@ The electrified evolution of Delta Blues, brought north during the Great Migrati
 
 family: [misc](#fam-misc) · dance: [low](#ax-dance_relevance-low)
 
-Songs written and produced for young children — simple melodies, sing-along structure and educational or playful lyrics.
+Songs written and produced for young children, simple melodies, sing-along structure and educational or playful lyrics.
 
 **Distinguishing trait:** a miscellaneous, audience-defined category (for kids) rather than a musical style.
 
@@ -585,7 +585,7 @@ Songs written and produced for young children — simple melodies, sing-along st
 
 family: [rock](#fam-rock) · era: 1965–1985 · dance: [low](#ax-dance_relevance-low) · bpm: 80–180
 
-1965-1985 era rock — the pivotal period when rock became album-based, mature and guitar-driven with longer compositions and concept albums (Beatles late, Stones, Zeppelin).
+1965-1985 era rock, the pivotal period when rock became album-based, mature and guitar-driven with longer compositions and concept albums (Beatles late, Stones, Zeppelin).
 
 **Distinguishing trait:** defined by its era and longer (5+ min) compositions (vs. Early Rock'n'Roll's simpler singles and post-1985 modern Rock).
 
@@ -596,7 +596,7 @@ family: [rock](#fam-rock) · era: 1965–1985 · dance: [low](#ax-dance_relevanc
 
 family: [blues](#fam-blues) · era: 1920–1935 · dance: [high](#ax-dance_relevance-high) · bpm: 60–130
 
-Stage blues from 1920s African-American vaudeville shows — powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.
+Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.
 
 **Distinguishing trait:** a theatrical 'shouting' vocal over a New Orleans-style band, the first commercially successful blues, opening with a Tin Pan Alley verse before the 12-bar choruses.
 
@@ -637,7 +637,7 @@ Recorded comedy and humorous spoken/musical performance whose purpose is to be f
 
 family: [jazz](#fam-jazz) · era: 1970– · dance: [low](#ax-dance_relevance-low) · bpm: 60–180
 
-Post-1970 modern mainstream jazz — the umbrella for jazz after the bebop/cool/hard-bop eras (Pat Metheny, Wynton Marsalis, ECM school).
+Post-1970 modern mainstream jazz, the umbrella for jazz after the bebop/cool/hard-bop eras (Pat Metheny, Wynton Marsalis, ECM school).
 
 **Distinguishing trait:** complex harmonies and longer (5-10 min) pieces absorbing world, classical and folk influences (vs. rock-influenced Jazz Fusion and the specific earlier eras).
 
@@ -652,7 +652,7 @@ Post-1970 modern mainstream jazz — the umbrella for jazz after the bebop/cool/
 
 family: [jazz](#fam-jazz) · era: 1948–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–160
 
-A restrained 1950s reaction to bebop's intensity — softer sound, relaxed rhythm, sophisticated arrangements (Miles Davis 'Birth of the Cool', West Coast scene).
+A restrained 1950s reaction to bebop's intensity, softer sound, relaxed rhythm, sophisticated arrangements (Miles Davis 'Birth of the Cool', West Coast scene).
 
 **Distinguishing trait:** contrapuntal arrangements with unusual instrumental colors (tuba, French horn) and classical influence, the 'less is more' antithesis of bebop.
 
@@ -725,7 +725,7 @@ Up-tempo pop engineered for the dance floor with a strong beat, hooks and club p
 
 family: [blues](#fam-blues) · era: 1920–1950 · dance: [medium](#ax-dance_relevance-medium) · bpm: 50–100
 
-The oldest, rawest blues form — a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.
+The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.
 
 **Distinguishing trait:** irregular, 'human' bar counts (13 or 11.5 bars instead of 12) and a moaning slide guitar that answers the voice (vs. the band-driven, predictable Chicago Blues).
 
@@ -772,7 +772,7 @@ The Chicago evolution of New Orleans Jazz, often played by white musicians, with
 
 family: [rnb](#fam-rnb) · era: 1953–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 60–130
 
-A 1950s vocal-group style — 4-5 part harmony singing with minimal accompaniment and nonsense syllables ('doo-wop', 'sha-la-la'), born from street-corner singing.
+A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment and nonsense syllables ('doo-wop', 'sha-la-la'), born from street-corner singing.
 
 **Distinguishing trait:** the vocal harmonies (including a bass voice that mimics drums) carry the song over '50s changes' (I-vi-IV-V), with a falsetto lead and tag ending.
 
@@ -789,7 +789,7 @@ A 1950s vocal-group style — 4-5 part harmony singing with minimal accompanimen
 
 family: [rock](#fam-rock) · era: 1954–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 110–180
 
-The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis) — relevant to swing in its pre-1960 form.
+The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.
 
 **Distinguishing trait:** boogie-woogie piano patterns transferred to guitar over a strong backbeat and 12-bar blues form, still retaining the shuffle feel it came from.
 
@@ -806,7 +806,7 @@ The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little 
 
 family: [pop](#fam-pop) · era: 1950–1980 · dance: [low](#ax-dance_relevance-low) · bpm: 60–130
 
-Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini) — polished arrangements for background listening.
+Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini), polished arrangements for background listening.
 
 **Distinguishing trait:** strings-dominant, largely instrumental and arranged (vs. the vocal Adult Standards of the same era, and vs. improvisational cool jazz).
 
@@ -836,7 +836,7 @@ Electronic music that samples or imitates 1920s-40s swing/jazz over a modern hou
 
 family: [electronic](#fam-electronic) · era: 1980– · dance: [low](#ax-dance_relevance-low) · bpm: 60–200
 
-An umbrella for post-1980 electronic music — DAW-produced, synth-driven, programmed beats spanning house, techno, trance and more.
+An umbrella for post-1980 electronic music, DAW-produced, synth-driven, programmed beats spanning house, techno, trance and more.
 
 **Distinguishing trait:** synthesized/programmed production rather than live performance; not a social-dance floor genre (use the Electro Swing canonical for the swing-relevant subset).
 
@@ -884,7 +884,7 @@ Rock that fuses acoustic folk songwriting and harmonies with an electric rock ba
 
 family: [jazz](#fam-jazz) · era: 1959– · dance: [none](#ax-dance_relevance-none)
 
-A radical 1960s abolition of rules — no fixed tempo, harmony, melody or structure (Ornette Coleman's 'Free Jazz', 1961).
+A radical 1960s abolition of rules, no fixed tempo, harmony, melody or structure (Ornette Coleman's 'Free Jazz', 1961).
 
 **Distinguishing trait:** collective free improvisation and 'energy music' using extended techniques, returning to the New Orleans collective principle but with no harmonic rules at all.
 
@@ -953,7 +953,7 @@ A uniquely European acoustic style created by Django Reinhardt in 1930s France, 
 
 family: [jazz](#fam-jazz) · era: 1953–1965 · dance: [low](#ax-dance_relevance-low) · bpm: 120–240
 
-A late-1950s East Coast reaction to 'too cool' jazz — a return to blues and gospel roots while keeping bebop's complexity (Art Blakey's Jazz Messengers).
+A late-1950s East Coast reaction to 'too cool' jazz, a return to blues and gospel roots while keeping bebop's complexity (Art Blakey's Jazz Messengers).
 
 **Distinguishing trait:** more emotional, groovy and funky than pure bebop ('bebop with soul'), with more blues forms, gospel harmonies and catchier themes.
 
@@ -1092,7 +1092,7 @@ Improvised African-American music born in New Orleans in the early 20th century 
 
 family: [blues](#fam-blues) · era: 1925– · dance: [high](#ax-dance_relevance-high) · bpm: 60–200
 
-A crossover classification for tunes that are simultaneously jazz and blues — the 12-bar form played with jazz harmony, improvisation, and swing feel.
+A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.
 
 **Distinguishing trait:** it works on both the swing and blues dance floors, sitting in the space between pure jazz (too much blues form/feel) and pure blues (too much jazz harmony).
 
@@ -1124,7 +1124,7 @@ The 1970s merging of jazz with rock, funk and electronics (Miles Davis 'Bitches 
 
 family: [blues](#fam-blues) · era: 1920–1935 · dance: [medium](#ax-dance_relevance-medium) · bpm: 100–180
 
-A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments — ceramic jug as bass, washboard, kazoo, harmonica, banjo.
+A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments, ceramic jug as bass, washboard, kazoo, harmonica, banjo.
 
 **Distinguishing trait:** rustic, playful party feel with solos taken on those improvised instruments, often with 'hokum' (sly/sexual) lyrics.
 
@@ -1139,7 +1139,7 @@ A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments 
 
 family: [blues](#fam-blues) · era: 1940–1955 · dance: [high](#ax-dance_relevance-high) · bpm: 130–200
 
-An energetic, rowdy late-1940s combo style — small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock'n'roll.
+An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock'n'roll.
 
 **Distinguishing trait:** a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus as the climax over the 12-bar form.
 
@@ -1175,7 +1175,7 @@ family: [world](#fam-world) · era: 1984– · dance: [high](#ax-dance_relevance
 
 An Angolan popular genre that emerged in the early 1980s, blending the local semba tradition with the smooth electronic production and rhythm of French-Caribbean zouk, sung mostly in Portuguese. It rides a slow, grounded 4/4 around 80-110 BPM with a soft, romantic groove built for the close-embrace partner dance of the same name. Its steady, unhurried pulse and warm synth-and-bass texture make it a central pillar of the street-latin social floor.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1188,7 +1188,7 @@ An Angolan popular genre that emerged in the early 1980s, blending the local sem
 
 family: [regional](#fam-regional) · dance: [medium](#ax-dance_relevance-medium)
 
-A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.
+A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.
 
 **Distinguishing trait:** a wide regional/stylistic umbrella usually paired with a more specific genre, broader than its sub-forms like Salsa or Latin Jazz.
 
@@ -1222,7 +1222,7 @@ The fusion of Afro-Cuban rhythms (clave, son, rumba) with jazz harmony and impro
 
 family: [misc](#fam-misc) · dance: [low](#ax-dance_relevance-low)
 
-Music with a deliberately low-fidelity, relaxed aesthetic — soft beats, vinyl crackle and warm imperfection, typically for study/chill listening.
+Music with a deliberately low-fidelity, relaxed aesthetic, soft beats, vinyl crackle and warm imperfection, typically for study/chill listening.
 
 **Distinguishing trait:** a miscellaneous category defined by its intentionally rough, mellow production aesthetic rather than a genre; not dance music.
 
@@ -1237,7 +1237,7 @@ family: [latin](#fam-latin) · era: 1940– · dance: [high](#ax-dance_relevance
 
 Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente). It locks a horn-section riff and montuno piano vamp over the clave and a tumbao bass, with punchy syncopated brass accents and call-and-response between sections driving the floor. As the dance that established the "on 2" break-step timing, it is the direct forerunner of New York salsa and a foundational genre of the mambo/salsa floor.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1252,9 +1252,9 @@ Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo
 
 family: [latin](#fam-latin) · era: 1850– · dance: [high](#ax-dance_relevance-high) · bpm: 120–170
 
-The national dance music of the Dominican Republic — a fast, driving 2/4 march built on the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
+The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1282,9 +1282,9 @@ Loud, heavy guitar rock with distorted riffs, aggressive vocals and powerful dru
 
 family: [regional](#fam-regional) · era: 1930– · dance: [high](#ax-dance_relevance-high) · bpm: 110–138
 
-The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4 — earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound and quarter-note tempo range with its tango sibling. Note: "milonga" also names the tango social event itself; here it denotes the music/dance genre.
+The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound and quarter-note tempo range with its tango sibling. Note: "milonga" also names the tango social event itself; here it denotes the music/dance genre.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1314,7 +1314,7 @@ A 1960s approach improvising over scales (modes) instead of complex chord progre
 
 family: [swing](#fam-swing) · era: 2005– · dance: [high](#ax-dance_relevance-high) · bpm: 100–220
 
-Contemporary (2000+) bands playing vintage-accurate swing built for Lindy Hop dancers, not rock festivals — the heart of today's scene.
+Contemporary (2000+) bands playing vintage-accurate swing built for Lindy Hop dancers, not rock festivals, the heart of today's scene.
 
 **Distinguishing trait:** small combos with traditional arrangements and a deliberate vintage/analog recording sound (it sounds like 1938 recorded in 2018), vs. the rock-infused Neo-Swing.
 
@@ -1348,7 +1348,7 @@ A 1990s-2000s retro swing revival started by ex-punk musicians in LA (Royal Crow
 
 family: [jazz](#fam-jazz) · era: 1910–1935 · dance: [high](#ax-dance_relevance-high) · bpm: 100–220
 
-The birthplace of jazz — collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat 'second line' feel.
+The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat 'second line' feel.
 
 **Distinguishing trait:** three-voice polyphony where the whole front line improvises at once toward an ensemble ride-out, rather than individual solos.
 
@@ -1421,7 +1421,7 @@ Comic or gimmick songs built around a humorous hook, sound effect or fad rather 
 
 family: [country](#fam-country) · dance: [low](#ax-dance_relevance-low)
 
-Pre-bluegrass American rural dance music — fiddle and clawhammer banjo playing repetitive tunes for square dances.
+Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive tunes for square dances.
 
 **Distinguishing trait:** a steady, ensemble-driven groove for dancing (no bluegrass-style solo breaks), an older Country-family style.
 
@@ -1451,7 +1451,7 @@ family: [regional](#fam-regional) · era: 1920– · dance: [high](#ax-dance_rel
 
 A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador's cape-and-charge in the arena (the near-universal competition tune is "España Cañí"). Built on a steady on-beat march cadence with flamenco-tinged melodies, brass fanfares, and theatrical accents and halts that cue the dancers' poses.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1494,7 +1494,7 @@ Post-1965 mainstream popular music with broad commercial appeal and vocal-led, h
 
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
-Rock with a strong pop sensibility — guitar-driven but built around catchy, radio-friendly hooks.
+Rock with a strong pop sensibility, guitar-driven but built around catchy, radio-friendly hooks.
 
 **Distinguishing trait:** lighter and more hook-focused than straight Rock while keeping a rock instrumentation; not a social-dance floor genre.
 
@@ -1550,7 +1550,7 @@ Fast, raw, stripped-down rock with aggressive vocals and a do-it-yourself ethos 
 
 family: [ragtime](#fam-ragtime) · era: 1895–1920 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–140
 
-Composed piano music with a syncopated right-hand melody over a steady march-like 'oom-pah' bass — the pre-jazz parlour style of Scott Joplin.
+Composed piano music with a syncopated right-hand melody over a steady march-like 'oom-pah' bass, the pre-jazz parlour style of Scott Joplin.
 
 **Distinguishing trait:** everything is written down with no improvisation, in a multi-strain AABBACCDD form (vs. the improvised swing of stride and jazz).
 
@@ -1567,7 +1567,7 @@ Composed piano music with a syncopated right-hand melody over a steady march-lik
 
 family: [urban](#fam-urban) · dance: [medium](#ax-dance_relevance-medium)
 
-Rhythmic spoken/chanted vocal delivery over a beat — the vocal element of hip-hop culture.
+Rhythmic spoken/chanted vocal delivery over a beat, the vocal element of hip-hop culture.
 
 **Distinguishing trait:** refers specifically to the rhymed vocal performance, where Hip Hop (its parent) names the broader genre and production; not a social-dance floor genre.
 
@@ -1608,7 +1608,7 @@ family: [rnb](#fam-rnb) · era: 1947–1965 · dance: [medium](#ax-dance_relevan
 
 An umbrella term coined by Billboard in 1949 (replacing 'race music') for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.
 
-**Distinguishing trait:** the bridge between jump blues and early rock'n'roll — essentially the same music that got a new name after 1949.
+**Distinguishing trait:** the bridge between jump blues and early rock'n'roll, essentially the same music that got a new name after 1949.
 
 **Typical feels:** [R&B Shuffle](rhythmic_feel.md#r-b-shuffle) · [Jump Shuffle](rhythmic_feel.md#jump-shuffle) · [Backbeat](rhythmic_feel.md#backbeat) · [Compound Triplet](rhythmic_feel.md#compound-triplet)
 
@@ -1653,7 +1653,7 @@ family: [latin](#fam-latin) · era: 1880– · dance: [medium](#ax-dance_relevan
 
 Secular Afro-Cuban folkloric music from the dockside solares of Havana and Matanzas, built entirely on layered congas/cajón, claves, palitos and call-and-response vocals with no melodic instruments. Its three sub-forms drive distinct dances: the flirtatious couple guaguancó, the slow elder yambú, and the acrobatic solo male columbia. Danced socially in rumba gatherings and as the percussive root feeding casino/Afro-Cuban movement.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1685,7 +1685,7 @@ family: [latin](#fam-latin) · era: 1916– · dance: [high](#ax-dance_relevance
 
 Brazil's signature Afro-Brazilian dance music, born in early-20th-century Rio de Janeiro and inseparable from Carnival, built on a fast 2/4 pulse driven by a surdo-and-tamborim percussion battery with a strong "two" and busy sixteenth-note syncopation. The buoyant, bouncing groove carries social samba no pé and partnered samba de gafieira on the street-latin floor and underpins the codified International Latin ballroom samba. Vocal and pandeiro-led variants (pagode, partido alto) and the percussion-only batucada all share its swinging, springy momentum.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1711,7 +1711,7 @@ The upbeat Jamaican forerunner of reggae, with a walking bassline, jazzy horns a
 
 family: [regional](#fam-regional) · dance: [medium](#ax-dance_relevance-medium)
 
-A regional context marker for songs by Slovenian artists or from Slovenia, not strictly a genre — it coexists with a genre tag.
+A regional context marker for songs by Slovenian artists or from Slovenia, not strictly a genre, it coexists with a genre tag.
 
 **Distinguishing trait:** it preserves regional/national-origin info for filtering and is almost always paired with another genre tag (a sub-set of the broader Yugo tag).
 
@@ -1750,7 +1750,7 @@ family: [latin](#fam-latin) · era: 1900– · dance: [high](#ax-dance_relevance
 
 The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is the trunk from which mambo, cha-cha-chá, and salsa all grew, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -1765,7 +1765,7 @@ The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son 
 
 family: [soul](#fam-soul) · era: 1960– · dance: [medium](#ax-dance_relevance-medium) · bpm: 70–160
 
-Mainstream soul music — gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).
+Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).
 
 **Distinguishing trait:** melismatic, emotional gospel-rooted vocals over a verse-chorus form that resolves into a vamp with ad-lib and fade-out (vs. rhythm-focused Funk).
 
@@ -1780,7 +1780,7 @@ Mainstream soul music — gospel-derived secular vocal expressiveness with a tig
 
 family: [blues](#fam-blues) · era: 1960– · dance: [high](#ax-dance_relevance-high) · bpm: 70–140
 
-A fusion of blues with gospel/soul vocals — more polished and melodic than raw Chicago Blues but deeper in the blues than general R&B (Bobby 'Blue' Bland, Z.Z. Hill).
+A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&B (Bobby 'Blue' Bland, Z.Z. Hill).
 
 **Distinguishing trait:** gospel vocal technique and horn-section polish, often climaxing in a vocal vamp build rather than an instrumental shout.
 
@@ -1799,7 +1799,7 @@ family: [jazz](#fam-jazz) · era: 1955– · dance: [medium](#ax-dance_relevance
 
 Funky, groove-based jazz rooted in blues, gospel and R&B, with the Hammond B-3 organ as its signature sound (Jimmy Smith).
 
-**Distinguishing trait:** emphasis on groove and feel over intellectual complexity — the most danceable post-swing jazz, attempting to bring jazz back to the dance floor that bebop abandoned.
+**Distinguishing trait:** emphasis on groove and feel over intellectual complexity, the most danceable post-swing jazz, attempting to bring jazz back to the dance floor that bebop abandoned.
 
 **Typical feels:** [Hard Bop Swing](rhythmic_feel.md#hard-bop-swing) · [Shuffle](rhythmic_feel.md#shuffle) · [Walking 4](rhythmic_feel.md#walking-4)
 
@@ -1812,7 +1812,7 @@ Funky, groove-based jazz rooted in blues, gospel and R&B, with the Hammond B-3 o
 
 family: [regional](#fam-regional) · dance: [medium](#ax-dance_relevance-medium)
 
-A regional umbrella for South/Latin American music — Brazilian (bossa nova, samba), Cuban (son, salsa, mambo), Argentinian (tango) and more.
+A regional umbrella for South/Latin American music, Brazilian (bossa nova, samba), Cuban (son, salsa, mambo), Argentinian (tango) and more.
 
 **Distinguishing trait:** a broad regional marker almost always paired with a genre tag, broader than its specific sub-genres like Latin Jazz or Bossa Nova.
 
@@ -1825,7 +1825,7 @@ A regional umbrella for South/Latin American music — Brazilian (bossa nova, sa
 
 family: [soul](#fam-soul) · era: 1962–1975 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–130
 
-Emotional, gospel-infused soul from Southern studios — Stax (Memphis), FAME (Muscle Shoals), Hi Records (Otis Redding, Aretha, Al Green).
+Emotional, gospel-infused soul from Southern studios, Stax (Memphis), FAME (Muscle Shoals), Hi Records (Otis Redding, Aretha, Al Green).
 
 **Distinguishing trait:** rawer, more blues-rooted and 'earthy' than Northern Motown pop-soul, with an organic 'live' studio feel, horn riffs, and a long 'preaching' vamp build.
 
@@ -1842,7 +1842,7 @@ Emotional, gospel-infused soul from Southern studios — Stax (Memphis), FAME (M
 
 family: [gospel](#fam-gospel) · dance: [low](#ax-dance_relevance-low)
 
-Older African-American religious folk songs that predate and feed into gospel — communal hymns from the slavery and post-emancipation eras.
+Older African-American religious folk songs that predate and feed into gospel, communal hymns from the slavery and post-emancipation eras.
 
 **Distinguishing trait:** traditional, often a-cappella communal sacred song (vs. the band-backed, performed style of its parent Gospel).
 
@@ -1861,7 +1861,7 @@ family: [jazz](#fam-jazz) · era: 1920–1940 · dance: [medium](#ax-dance_relev
 
 A Harlem evolution of ragtime where the left hand 'strides' between bass note and chord while the right hand improvises virtuosic melodies.
 
-**Distinguishing trait:** it added improvisation, faster tempos, and swing feel to ragtime's structure — these were among the first true jazz improvisers (vs. fully-composed ragtime).
+**Distinguishing trait:** it added improvisation, faster tempos, and swing feel to ragtime's structure, these were among the first true jazz improvisers (vs. fully-composed ragtime).
 
 **Typical feels:** [Stride](rhythmic_feel.md#stride) · [Two-Beat](rhythmic_feel.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
 
@@ -1895,7 +1895,7 @@ family: [swing](#fam-swing) · era: 1928–1948 · dance: [medium](#ax-dance_rel
 
 A romantic, smooth branch of 1920s-40s dance-band music (Guy Lombardo) set against the 'hot' swing of Goodman/Basie.
 
-**Distinguishing trait:** legato, polished, dance-friendly playing with little improvisation, more violins and crooner vocals — built for hotel ballrooms (vs. the punchy, solo-driven hot swing).
+**Distinguishing trait:** legato, polished, dance-friendly playing with little improvisation, more violins and crooner vocals, built for hotel ballrooms (vs. the punchy, solo-driven hot swing).
 
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Two-Beat](rhythmic_feel.md#two-beat) · [Waltz](rhythmic_feel.md#waltz)
 
@@ -1940,7 +1940,7 @@ Pop built primarily on synthesizers and drum machines, emerging in the early 198
 
 family: [regional](#fam-regional) · dance: [high](#ax-dance_relevance-high)
 
-Argentine tango — passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).
+Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).
 
 **Distinguishing trait:** built for the tango embrace with its characteristic marcato pulse and bandoneon lead, a specific dance form within the broader South America regional marker.
 
@@ -1957,7 +1957,7 @@ Argentine tango — passionate Rioplatense dance music marked by the bandoneon, 
 
 family: [swing](#fam-swing) · era: 1925–1955 · dance: [medium](#ax-dance_relevance-medium) · bpm: 100–200
 
-German dance orchestras of the 1920s-40s — the German equivalent of swing big bands, with a Central European sensibility and German-language vocals.
+German dance orchestras of the 1920s-40s, the German equivalent of swing big bands, with a Central European sensibility and German-language vocals.
 
 **Distinguishing trait:** more 'straight' and orderly than American swing (German precision), and notably played under Nazi-era pressure where jazz was banned as 'degenerate music'.
 
@@ -1985,7 +1985,7 @@ Polished, youth-marketed pop with catchy hooks and upbeat production aimed at a 
 
 family: [jazz](#fam-jazz) · era: 1925– · dance: [medium](#ax-dance_relevance-medium) · bpm: 50–100
 
-A slow, dramatic ballad of unrequited or lost love — a mood/performance category crossing jazz, blues and pop rather than a strict genre.
+A slow, dramatic ballad of unrequited or lost love, a mood/performance category crossing jazz, blues and pop rather than a strict genre.
 
 **Distinguishing trait:** the singer 'burns' with emotion over minimal accompaniment, with the climax in a final vocal swell rather than any ensemble section.
 
@@ -2017,9 +2017,9 @@ The British revival of New Orleans and Dixieland jazz that peaked in the late 19
 
 family: [regional](#fam-regional) · era: 1900– · dance: [high](#ax-dance_relevance-high) · bpm: 150–240
 
-The Rioplatense tango waltz — a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1. It is one of the three core tanda types spun at every milonga, ranging from lyrical Fresedo/De Angelis valses to fast, driving D'Arienzo/Biagi readings. Dancers cross-step and turn on the accented beats, gliding around the bar rather than marking each beat.
+The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1. It is one of the three core tanda types spun at every milonga, ranging from lyrical Fresedo/De Angelis valses to fast, driving D'Arienzo/Biagi readings. Dancers cross-step and turn on the accented beats, gliding around the bar rather than marking each beat.
 
-**Distinguishing trait**
+**Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
@@ -2034,7 +2034,7 @@ The Rioplatense tango waltz — a 3/4 tango-family form (vals criollo) played by
 
 family: [jazz](#fam-jazz) · era: 1930– · dance: [high](#ax-dance_relevance-high) · bpm: 60–200
 
-Vocal interpretation of the Great American Songbook — the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).
+Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).
 
 **Distinguishing trait:** a sung 32-bar AABA chorus, with improvisation pared to a half-chorus scat or instrumental solo, and the narrative verse often dropped.
 
@@ -2108,36 +2108,36 @@ A regional context marker for music of the former Yugoslavia (1945-1991), coveri
 
 What each `family` chip groups.
 
-- <a id="fam-blues"></a>**Blues** — The foundational African-American form built on the 12-bar cycle, blue notes and call-and-response, from acoustic Delta and Chicago electric to boogie-woogie and jump.
-- <a id="fam-classical"></a>**Classical** — Western art music in the orchestral and chamber tradition — through-composed, fully-notated works for orchestra or ensemble, from Baroque through Romantic and beyond.
-- <a id="fam-country"></a>**Country** — American roots music with European balladry and African-American influence, marked by twangy/nasal vocals, fiddle and steel guitar over storytelling lyrics.
-- <a id="fam-dance"></a>**Dance** — Floor-function music made for sustained dancing, mostly electronic-leaning and built on a four-on-the-floor pulse — house, disco and the broader dance umbrella.
-- <a id="fam-electro"></a>**Electro** — Electronically produced, synth-driven music with programmed beats, including the swing- and jazz-sampling electro-swing subset.
-- <a id="fam-electronic"></a>**Electronic** — DAW-produced, synth-driven music built from programmed beats and samples rather than live performance, spanning house, techno and related styles.
-- <a id="fam-folk"></a>**Folk** — Acoustic, vocal, narrative-driven music rooted in national traditions and the mid-century revival, typically guitar-led and song-centred.
-- <a id="fam-gospel"></a>**Gospel** — Sacred African-American church music marked by powerful choirs, melismatic shout vocals and call-and-response over a building vamp.
-- <a id="fam-jazz"></a>**Jazz** — Improvised African-American music built on swing feel and soloing, from New Orleans collective playing through bebop, cool, hard bop and beyond.
-- <a id="fam-latin"></a>**Latin** — Latin American and Afro-Caribbean dance music locked to clave-based rhythms — salsa, mambo, cha-cha, merengue and related styles.
-- <a id="fam-misc"></a>**Misc** — A catch-all for music that breaks with conventional form or doesn't fit any other family, including experimental and avant-garde work.
-- <a id="fam-novelty"></a>**Novelty** — Comedy, gimmick and one-off songs whose appeal is the joke, sound effect or stunt rather than a musical style.
-- <a id="fam-pop"></a>**Pop** — Vocal-led, hook-driven mainstream popular music in verse-chorus form, plus the orchestral easy-listening and standards canon aimed at broad appeal.
-- <a id="fam-r-and-b"></a>**R And B** — Rhythm-and-blues-derived groove music centred on a heavy, syncopated backbeat over melody, including funk and related dance-floor styles.
-- <a id="fam-ragtime"></a>**Ragtime** — Composed, fully-notated piano music with a syncopated right-hand melody over a steady march-like oom-pah bass — the pre-jazz parlour style.
-- <a id="fam-regional"></a>**Regional** — Origin-based context markers (such as Slovenian, ex-Yugoslav, South American or Argentine tango) that flag where music comes from and usually accompany a genre tag.
-- <a id="fam-rnb"></a>**Rnb** — Post-1947 African-American popular music joining blues, jazz and gospel with a strong backbeat and electric instruments — the bridge from jump blues toward soul and rock.
-- <a id="fam-rock"></a>**Rock** — Guitar-driven music in verse-chorus form built on a strong backbeat, from rockabilly and early rock'n'roll through classic, punk and alternative strains.
-- <a id="fam-soul"></a>**Soul** — Gospel-rooted secular vocal music with expressive, melismatic singing over a tight rhythm section and horn arrangements.
-- <a id="fam-swing"></a>**Swing** — Big-band and combo jazz with a four-beat lilting groove and section-based arrangements, plus its later revivals built for partner dancing.
-- <a id="fam-urban"></a>**Urban** — Beat-and-sample-based music built around rhythmic spoken vocals, covering hip-hop and rap.
-- <a id="fam-world"></a>**World** — Traditional and popular music from non-Western traditions outside the other families, chiefly the Jamaican lineage of reggae and ska.
+- <a id="fam-blues"></a>**Blues**, The foundational African-American form built on the 12-bar cycle, blue notes and call-and-response, from acoustic Delta and Chicago electric to boogie-woogie and jump.
+- <a id="fam-classical"></a>**Classical**, Western art music in the orchestral and chamber tradition, through-composed, fully-notated works for orchestra or ensemble, from Baroque through Romantic and beyond.
+- <a id="fam-country"></a>**Country**, American roots music with European balladry and African-American influence, marked by twangy/nasal vocals, fiddle and steel guitar over storytelling lyrics.
+- <a id="fam-dance"></a>**Dance**, Floor-function music made for sustained dancing, mostly electronic-leaning and built on a four-on-the-floor pulse, house, disco and the broader dance umbrella.
+- <a id="fam-electro"></a>**Electro**, Electronically produced, synth-driven music with programmed beats, including the swing- and jazz-sampling electro-swing subset.
+- <a id="fam-electronic"></a>**Electronic**, DAW-produced, synth-driven music built from programmed beats and samples rather than live performance, spanning house, techno and related styles.
+- <a id="fam-folk"></a>**Folk**, Acoustic, vocal, narrative-driven music rooted in national traditions and the mid-century revival, typically guitar-led and song-centred.
+- <a id="fam-gospel"></a>**Gospel**, Sacred African-American church music marked by powerful choirs, melismatic shout vocals and call-and-response over a building vamp.
+- <a id="fam-jazz"></a>**Jazz**, Improvised African-American music built on swing feel and soloing, from New Orleans collective playing through bebop, cool, hard bop and beyond.
+- <a id="fam-latin"></a>**Latin**, Latin American and Afro-Caribbean dance music locked to clave-based rhythms, salsa, mambo, cha-cha, merengue and related styles.
+- <a id="fam-misc"></a>**Misc**, A catch-all for music that breaks with conventional form or doesn't fit any other family, including experimental and avant-garde work.
+- <a id="fam-novelty"></a>**Novelty**, Comedy, gimmick and one-off songs whose appeal is the joke, sound effect or stunt rather than a musical style.
+- <a id="fam-pop"></a>**Pop**, Vocal-led, hook-driven mainstream popular music in verse-chorus form, plus the orchestral easy-listening and standards canon aimed at broad appeal.
+- <a id="fam-r-and-b"></a>**R And B**, Rhythm-and-blues-derived groove music centred on a heavy, syncopated backbeat over melody, including funk and related dance-floor styles.
+- <a id="fam-ragtime"></a>**Ragtime**, Composed, fully-notated piano music with a syncopated right-hand melody over a steady march-like oom-pah bass, the pre-jazz parlour style.
+- <a id="fam-regional"></a>**Regional**, Origin-based context markers (such as Slovenian, ex-Yugoslav, South American or Argentine tango) that flag where music comes from and usually accompany a genre tag.
+- <a id="fam-rnb"></a>**Rnb**, Post-1947 African-American popular music joining blues, jazz and gospel with a strong backbeat and electric instruments, the bridge from jump blues toward soul and rock.
+- <a id="fam-rock"></a>**Rock**, Guitar-driven music in verse-chorus form built on a strong backbeat, from rockabilly and early rock'n'roll through classic, punk and alternative strains.
+- <a id="fam-soul"></a>**Soul**, Gospel-rooted secular vocal music with expressive, melismatic singing over a tight rhythm section and horn arrangements.
+- <a id="fam-swing"></a>**Swing**, Big-band and combo jazz with a four-beat lilting groove and section-based arrangements, plus its later revivals built for partner dancing.
+- <a id="fam-urban"></a>**Urban**, Beat-and-sample-based music built around rhythmic spoken vocals, covering hip-hop and rap.
+- <a id="fam-world"></a>**World**, Traditional and popular music from non-Western traditions outside the other families, chiefly the Jamaican lineage of reggae and ska.
 
 ## Axis reference
 
 **Dance Relevance**
 
-- <a id="ax-dance_relevance-high"></a>`high` — Core social-dance floor music — central to at least one scene's repertoire.
-- <a id="ax-dance_relevance-medium"></a>`medium` — Danced regularly but secondary — fills a floor without being its backbone.
-- <a id="ax-dance_relevance-low"></a>`low` — Occasionally danced — fringe or special-case floor use.
-- <a id="ax-dance_relevance-none"></a>`none` — Listening music — not a social-dance floor genre in any scene.
+- <a id="ax-dance_relevance-high"></a>`high`, Core social-dance floor music, central to at least one scene's repertoire.
+- <a id="ax-dance_relevance-medium"></a>`medium`, Danced regularly but secondary, fills a floor without being its backbone.
+- <a id="ax-dance_relevance-low"></a>`low`, Occasionally danced, fringe or special-case floor use.
+- <a id="ax-dance_relevance-none"></a>`none`, Listening music, not a social-dance floor genre in any scene.
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

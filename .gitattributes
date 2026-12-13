@@ -4,7 +4,7 @@
 # across Windows / macOS / Linux instead of churning on CRLF.
 * text=auto eol=lf
 
-# Binary assets — never normalize (none tracked today; this protects future sample media,
+# Binary assets: never normalize (none tracked today; this protects future sample media,
 # theme images, and packed artifacts from corruption).
 *.mp3   binary
 *.wav   binary

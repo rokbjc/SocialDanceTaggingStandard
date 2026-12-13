@@ -2,7 +2,7 @@
 
 What a track can be tagged with, **grouped by the question each field answers** on the floor. Each row links to a one-page detail (meaning, values, examples, binding). The actual value sets live in the [vocabulary](../../model/vocabulary/README.md); this is about the fields.
 
-Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) — the single source of truth. Conceptual spec: [`../spec.md`](../spec.md). Cross-tool interop: [`../../sync/tool-comparison.md`](../../sync/tool-comparison.md).
+Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml): the single source of truth. Conceptual spec: [`../spec.md`](../spec.md). Cross-tool interop: [`../../sync/tool-comparison.md`](../../sync/tool-comparison.md).
 
 <a id="which-dance-and-when"></a>
 
@@ -10,7 +10,7 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 
 | Field | Tag | What it does |
 |---|---|---|
-| [Dance](sdts/dance.md) `dance` | `TXXX:SDTS_DANCES` | Filter the library into per-dance pools and build for the room in front of you — 'give me Lindy at 180', 'a blues set'. |
+| [Dance](sdts/dance.md) `dance` | `TXXX:SDTS_DANCES` | Filter the library into per-dance pools and build for the room in front of you, 'give me Lindy at 180', 'a blues set'. |
 | [Theme (Listening / Event Context)](sdts/theme.md) `theme` | `TXXX:SDTS_THEME` | Pull a holiday / Valentine / Halloween / event set on demand. |
 | [Routine](sdts/routine.md) `routine` | `TXXX:SDTS_ROUTINES` | Pull THE Shim Sham / Big Apple / Tranky Doo track (original), with vetted alternatives and experimental options behind it. · _proposed_ |
 
@@ -20,8 +20,8 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 
 | Field | Tag | What it does |
 |---|---|---|
-| [BPM (raw)](id3/bpm.md) `bpm` | `TBPM` | The primary set-building filter — find tracks inside the dance's tempo window. |
-| [Rhythmic Feel](sdts/rhythmic_feel.md) `rhythmic_feel` | `TXXX:SDTS_RHYTHMIC_FEEL` | Hold or deliberately switch the groove (shuffle vs straight vs slow-drag) — the main blues flow lever beyond tempo. |
+| [BPM (raw)](id3/bpm.md) `bpm` | `TBPM` | The primary set-building filter, find tracks inside the dance's tempo window. |
+| [Rhythmic Feel](sdts/rhythmic_feel.md) `rhythmic_feel` | `TXXX:SDTS_RHYTHMIC_FEEL` | Hold or deliberately switch the groove (shuffle vs straight vs slow-drag), the main blues flow lever beyond tempo. |
 | [Meter](sdts/meter.md) `meter` | `TXXX:SDTS_METER` | Gate 3/4 waltz-family material apart from 4/4. · _proposed_ |
 | [Tempo Stability](sdts/tempo_stability.md) `tempo_stability` | `TXXX:SDTS_TEMPO_STABILITY` | Avoid rubato / tempo-change tracks when you need a steady, beatmatchable floor. · _proposed_ |
 
@@ -31,9 +31,9 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 
 | Field | Tag | What it does |
 |---|---|---|
-| [Mood](id3/mood.md) `mood` | `TMOO` | Steer the room's affect — pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps. |
-| [Energy](sdts/energy.md) `energy` | `TXXX:SDTS_ENERGY` | Build the night's energy arc and contrast — pull an opener, a builder, a peak, a cool-down. |
-| [Valence](sdts/valence.md) `valence` | `TXXX:SDTS_VALENCE` | Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records. |
+| [Mood](id3/mood.md) `mood` | `TMOO` | Steer the room's affect, pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps. |
+| [Energy](sdts/energy.md) `energy` | `TXXX:SDTS_ENERGY` | Build the night's energy arc and contrast, pull an opener, a builder, a peak, a cool-down. |
+| [Valence](sdts/valence.md) `valence` | `TXXX:SDTS_VALENCE` | Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records. |
 | [Danceability](sdts/danceability.md) `danceability` | `TXXX:SDTS_DANCEABILITY` | Separate genuine floor tracks from listening-only music. · _proposed_ |
 
 <a id="sound-and-ensemble"></a>
@@ -55,10 +55,10 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 |---|---|---|
 | [Recording Context](sdts/recording_context.md) `recording_context` | `TXXX:SDTS_RECORDING_CONTEXT` | Avoid dropping a talky live/applause track where you need a tight transition; choose studio vs live deliberately. |
 | [Recording Quality Era](sdts/recording_quality_era.md) `recording_quality_era` | `TXXX:SDTS_RECORDING_QUALITY_ERA` | Rank duplicate versions and judge whether a lo-fi acoustic-era recording suits the room and PA. |
-| [Recording Origin](sdts/recording_origin.md) `recording_origin` | `TXXX:SDTS_RECORDING_ORIGIN` | Choose period-original vs revival/cover vs reissue — Herrang wants vintage, a modern crowd may prefer a clean revival. · _proposed_ |
-| [Original Title](sdts/original_title.md) `original_title` | `TXXX:SDTS_ORIGINAL_TITLE` | Group performances of one work — pull every version of 'Stormy Monday', or avoid programming the same work twice in a set. · _proposed_ |
+| [Recording Origin](sdts/recording_origin.md) `recording_origin` | `TXXX:SDTS_RECORDING_ORIGIN` | Choose period-original vs revival/cover vs reissue, Herrang wants vintage, a modern crowd may prefer a clean revival. · _proposed_ |
+| [Original Title](sdts/original_title.md) `original_title` | `TXXX:SDTS_ORIGINAL_TITLE` | Group performances of one work, pull every version of 'Stormy Monday', or avoid programming the same work twice in a set. · _proposed_ |
 | [Lyric Language](id3/lyric_language.md) `lyric_language` | `TLAN` | Filter by sung language for language-specific rooms or sing-along sets. · _proposed_ |
-| [Artist Country](sdts/artist_country.md) `artist_country` | `TXXX:SDTS_ARTIST_COUNTRY` | Pull a country / region set — 'only French', 'US-only' — for geographic theming. |
+| [Artist Country](sdts/artist_country.md) `artist_country` | `TXXX:SDTS_ARTIST_COUNTRY` | Pull a country / region set, 'only French', 'US-only', for geographic theming. |
 
 <a id="structure-and-cueing"></a>
 
@@ -74,7 +74,7 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | [Playback Stop (cue-out)](sdts/playback_stop.md) `playback_stop` | `TXXX:SDTS_PLAYBACK_STOP` | Cut a fade-out or applause tail so the next track comes in tight. |
 | [Fade-in](sdts/fade_in_duration.md) `fade_in_duration` | `TXXX:SDTS_FADE_IN_DURATION` | Ease a track in from its cue-in instead of a hard entry. · _proposed_ |
 | [Fade-out](sdts/fade_out_duration.md) `fade_out_duration` | `TXXX:SDTS_FADE_OUT_DURATION` | Tame a fade-ending or applause-tailed record with a clean fade. |
-| [Regions](sdts/regions.md) `regions` | `TXXX:SDTS_REGIONS` | Trim talky intros, mark silence gaps, flag music-vs-speech boundaries — durable across machines. · _proposed_ |
+| [Regions](sdts/regions.md) `regions` | `TXXX:SDTS_REGIONS` | Trim talky intros, mark silence gaps, flag music-vs-speech boundaries, durable across machines. · _proposed_ |
 
 <a id="workflow-and-trust"></a>
 
@@ -82,13 +82,13 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 
 | Field | Tag | What it does |
 |---|---|---|
-| [Rating](id3/rating.md) `rating` | `POPM with email/owner 'no@email'` | Your fastest trust signal mid-set — 'which of my 150-BPM tracks is actually a killer'. |
+| [Rating](id3/rating.md) `rating` | `POPM with email/owner 'no@email'` | Your fastest trust signal mid-set, 'which of my 150-BPM tracks is actually a killer'. |
 | [Confirmation gates (Custom10)](sdts/confirmation_gates.md) `confirmation_gates` | `TXXX:SDTS_CONFIRMATION_GATES` | Lock human-verified fields so auto-suggestions / re-analysis don't overwrite your confirmed calls. |
-| [SDTS schema version](sdts/sdts_version.md) `sdts_version` | `TXXX:SDTS_VERSION` | Skip files already at the current standard and migrate only older ones — fast, idempotent normalization. |
+| [SDTS schema version](sdts/sdts_version.md) `sdts_version` | `TXXX:SDTS_VERSION` | Skip files already at the current standard and migrate only older ones, fast, idempotent normalization. |
 
 ## Identity, origin & credit frames (ID3 pass-through)
 
-Universal frames SDTS does **not** redefine — title, artist, album, comment, grouping, the **Original-\*** frames (`TOPE`/`TOAL`/`TDOR`) for covers & reissues, and the paired credit-list frames (`TIPL`/`TMCL`).
+Universal frames SDTS does **not** redefine: title, artist, album, comment, grouping, the **Original-\*** frames (`TOPE`/`TOAL`/`TDOR`) for covers & reissues, and the paired credit-list frames (`TIPL`/`TMCL`).
 
 | Frame | Concept | Doc |
 |---|---|---|

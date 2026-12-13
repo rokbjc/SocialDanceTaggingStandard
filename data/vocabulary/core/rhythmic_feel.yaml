@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -1014,7 +1014,7 @@ values:
   pulse: 4
   subdivision: straight
   accent: on-beat
-  description: 'A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk — a smooth, grounded pulse emphasising
+  description: 'A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising
     connection over subdivision. Distinguishing trait: vs Zouk-Lambada it is more grounded with a steady pulse on
     every beat rather than lambada syncopation.'
   source: 'SDTS scene-completeness rework (2026-06): rhythm feel the scene''s dances are danced to, absent
@@ -1036,7 +1036,7 @@ values:
   pulse: 2
   subdivision: straight
   accent: on-beat
-  description: 'A fast Dominican 2/4 march built on the tambora drum and güira scrape — an even, driving two-step with
+  description: 'A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even, driving two-step with
     a drum roll into the next bar. Distinguishing trait: vs Two-Beat its tambora/güira instrumentation and clave-free
     straight march set it apart from the jazz oom-pah.'
   source: 'SDTS scene-completeness rework (2026-06): rhythm feel the scene''s dances are danced to, absent
@@ -1106,8 +1106,8 @@ values:
   pulse: 2
   subdivision: straight
   accent: off-beat
-  description: 'A Brazilian 2/4 surdo-and-tamborim battery with a strong ''two'' and busy 16th-note off-beats
-    — the engine of street and ballroom samba. Distinguishing trait: vs Bossa Nova it is a full high-energy
+  description: 'A Brazilian 2/4 surdo-and-tamborim battery with a strong ''two'' and busy 16th-note off-beats,
+    the engine of street and ballroom samba. Distinguishing trait: vs Bossa Nova it is a full high-energy
     percussion battery rather than bossa''s whispered guitar comp.'
   source: 'SDTS scene-completeness rework (2026-06): rhythm feel the scene''s dances are danced to, absent
     from the swing/blues-seeded catalog.'
@@ -1199,7 +1199,7 @@ values:
   - 174
   - 180
   description: 'A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.
-    Distinguishing trait: vs the Waltz the felt unit is the whole bar, not the individual beat — you swing
+    Distinguishing trait: vs the Waltz the felt unit is the whole bar, not the individual beat, you swing
     once per measure, not three times.'
   source: 'SDTS scene-completeness rework (2026-06): rhythm feel the scene''s dances are danced to, absent
     from the swing/blues-seeded catalog.'

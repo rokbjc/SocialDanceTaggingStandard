@@ -50,9 +50,9 @@ flowchart LR
 ```
 
 > [!NOTE]
-> **Early — seeking feedback.** SDTS is a **draft standard** (spec `0.1.0-draft`, pre-1.0) published for
+> **Early: seeking feedback.** SDTS is a **draft standard** (spec `0.1.0-draft`, pre-1.0) published for
 > review: the field set and vocabulary may still change before the first stable release. Feedback is very
-> welcome — open an [issue](https://github.com/rokbjc/SocialDanceTaggingStandard/issues) or start a
+> welcome: open an [issue](https://github.com/rokbjc/SocialDanceTaggingStandard/issues) or start a
 > [discussion](https://github.com/rokbjc/SocialDanceTaggingStandard/discussions). The NuGet packages are **not published yet**;
 > they will be if the standard finds an audience. Until then, build from source.
 
@@ -65,12 +65,12 @@ A missing dance, mood or field can also go in as an [issue](https://github.com/r
 
 ## Two layers (a binding model)
 
-1. **Taxonomy (format-neutral)** — what dances and per-track dimensions exist, and the rules for them.
+1. **Taxonomy (format-neutral)**: what dances and per-track dimensions exist, and the rules for them.
    Split across two dependency-light packages: the `SocialDanceTaggingStandard` core (the standard surface + the
    `Sync/` reconcile engine, no value data) and `SocialDanceTaggingStandard.Taxonomy` (the normative baseline
    vocabulary + loader + alias/value resolution). The values are hand-maintained in `data/vocabulary/`,
    edited directly via PR.
-2. **Serialization bindings** — how that taxonomy maps to a concrete tag container: **ID3v2.4** for MP3
+2. **Serialization bindings**: how that taxonomy maps to a concrete tag container: **ID3v2.4** for MP3
    (`SocialDanceTaggingStandard.Id3`), **MP4** for `.m4a` (`.Mp4`) and **Vorbis comments** for `.opus`, `.ogg` and
    `.flac` (`.Vorbis`); `.Files` opens any of them by file extension. The `SdtsFile` typed gateway reads/writes a whole SDTS record in one open→save cycle on each of
    them. The field names are the same in every container (`TXXX:X` = Vorbis `X` = MP4
@@ -88,7 +88,7 @@ dotnet add reference SocialDanceTaggingStandard/dotnet/src/SocialDanceTaggingSta
 ```csharp
 using SocialDanceTaggingStandard.Taxonomy;
 
-var vocab  = SocialDanceVocabulary.LoadDefault();   // compiled-in baseline vocabulary — no file I/O or network needed
+var vocab  = SocialDanceVocabulary.LoadDefault();   // compiled-in baseline vocabulary: no file I/O or network needed
 var dances = vocab.Dances("swing");                  // the swing pack's dance dimension
 var lindy  = dances.Resolve("#LH");                  // resolve an alias to its canonical term
 Console.WriteLine(lindy?.Canonical);                 // → "Lindy Hop"
@@ -100,14 +100,14 @@ sync against real files, see the [usage scenarios](docs/standard/usage-scenarios
 
 ## Layout & packages
 
-.NET lives under `dotnet/` — multi-language by design: future reference implementations go in
+.NET lives under `dotnet/`: multi-language by design: future reference implementations go in
 sibling `js/`, … folders, and the spec stays language-neutral. Folder, `.csproj`, assembly, namespace and package id all use the same name (`SocialDanceTaggingStandard.*`).
 
 | Package | Namespace | Role |
 |---|---|---|
 | `SocialDanceTaggingStandard` | `SocialDanceTaggingStandard` | format-neutral SDTS model + the `Sync/` reconcile engine. No taxonomy values, no container deps. |
 | `SocialDanceTaggingStandard.Taxonomy` | `SocialDanceTaggingStandard.Taxonomy` | the normative baseline vocabulary (value sets) + loader + alias/value resolution. The only package with a YAML dependency; load via `SocialDanceVocabulary.LoadDefault()`. |
-| `SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp). The `SdtsFile` typed gateway reads/writes a whole SDTS record — SDTS TXXX fields + standard frames + audio + arbitrary TXXX — without naming a TagLib type; low-level `ISdtsSource` frame sources remain for advanced use. |
+| `SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp). The `SdtsFile` typed gateway reads/writes a whole SDTS record (SDTS TXXX fields + standard frames + audio + arbitrary TXXX) without naming a TagLib type; low-level `ISdtsSource` frame sources remain for advanced use. |
 | `SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4` | MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`: `SdtsFile.OpenMp4`. Fragmented files are read-only. |
 | `SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus`, `.ogg` and `.flac`: `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`. |
 | `SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files` | opens any of these files without naming its format: `SdtsFile.Open`, `SdtsFile.Edit`, and `AudioFileFormats`, to which a consumer adds its own formats and record type. |
@@ -118,11 +118,11 @@ sibling `js/`, … folders, and the spec stays language-neutral. Folder, `.cspro
 A downstream library (the reference implementation does this) can build on these packages and add its
 **own private tags** while reusing every SDTS standard and the sync engine:
 
-- **Private values in any frame** — read/write your own `TXXX` / `COMM` keys directly through
+- **Private values in any frame**: read/write your own `TXXX` / `COMM` keys directly through
   `Id3UserTextSource` / `Id3CommentSource`. The standard owns the `SDTS_*` namespace and the mapped
   `Songs-DB_*` frames; keep private tags under your own prefix (the reference implementation uses `FS_*`).
-  The engine only ever touches fields you map — unknown frames are never disturbed.
-- **Private mirrored fields** — extend the MediaMonkey bridge with extra `FieldMirror` entries:
+  The engine only ever touches fields you map: unknown frames are never disturbed.
+- **Private mirrored fields**: extend the MediaMonkey bridge with extra `FieldMirror` entries:
 
   ```csharp
   var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
@@ -131,24 +131,24 @@ A downstream library (the reference implementation does this) can build on these
   ```
 
   `MirrorMap.Compose` merges your fields with the standard map and rejects any colliding id / key.
-- **Own formats and own record type** — `AudioFileFormats.Default.With([".wav"], …)` adds a container of yours, and
+- **Own formats and own record type**: `AudioFileFormats.Default.With([".wav"], …)` adds a container of yours, and
   `Open<TRecord>` / `Edit<TRecord>` open a file as your own class.
-- **Custom value mapping** — supply an `IValueTranslator` for per-field translation (the seam where a
+- **Custom value mapping**: supply an `IValueTranslator` for per-field translation (the seam where a
   taxonomy-backed translator plugs in).
 
 ## Documentation
 
-Two doors — full index in [`docs/README.md`](docs/README.md).
+Two doors: full index in [`docs/README.md`](docs/README.md).
 
-**Understand the music** (DJs, dancers, domain experts):
+**Dances and music** (DJs, dancers, domain experts):
 - [The music & dance model](docs/model/index.md): the axes a track is described by, in plain language.
 - [Vocabulary](docs/model/vocabulary/README.md): every value, from [dances](docs/model/vocabulary/dances.md) and [rhythmic feels](docs/model/vocabulary/rhythmic_feel.md) to moods and genres.
 - [Field reference](docs/standard/fields/README.md): one page per field, with its values.
 
 **Build with it** (developers):
-- [Usage scenarios](docs/standard/usage-scenarios.md) — end-to-end uses with runnable code.
-- [Sync strategy](docs/sync/sync-strategy.md) · [tool comparison](docs/sync/tool-comparison.md) — making the tags usable in, and synced with, other software.
-- [StableHash](docs/standard/stable-hash.md) · [field rationale](docs/standard/field-rationale.md) — why each field exists, its provenance and demand.
+- [Usage scenarios](docs/standard/usage-scenarios.md): end-to-end uses with runnable code.
+- [Sync strategy](docs/sync/sync-strategy.md) · [tool comparison](docs/sync/tool-comparison.md): making the tags usable in, and synced with, other software.
+- [StableHash](docs/standard/stable-hash.md) · [field rationale](docs/standard/field-rationale.md): why each field exists, its provenance and demand.
 
 **The definition:** [`docs/standard/spec.md`](docs/standard/spec.md) (the formal standard) · [`data/fields.yaml`](data/fields.yaml) (field registry) · [`data/vocabulary/`](data/vocabulary/README.md) (value sets).
 
@@ -163,7 +163,7 @@ python -m mkdocs serve
 ```
 
 Then open <http://127.0.0.1:8000>. The same build runs in CI as `python -m mkdocs build --strict`, which fails
-on broken links and orphaned pages — run it before opening a pull request.
+on broken links and orphaned pages: run it before opening a pull request.
 
 The field reference and the vocabulary pages are generated: edit `data/fields.yaml` or `data/vocabulary/`,
 then run `python scripts/gen_field_docs.py`, `python scripts/gen_vocab_docs.py`, `python scripts/gen_start_page.py`,
@@ -181,15 +181,15 @@ that MediaMonkey uses are read and synced, not renamed. The per-field mapping is
 ## Status
 
 **Working today:**
-- **Baseline vocabulary + loader** (`…Taxonomy`) — the value sets are compiled into C# (`BaselineVocabulary.g.cs`);
+- **Baseline vocabulary + loader** (`…Taxonomy`): the value sets are compiled into C# (`BaselineVocabulary.g.cs`);
   `SocialDanceVocabulary.LoadDefault()` builds them with alias/value resolution, validation, and per-term display metadata.
-- **Value translation** — `TaxonomyValueTranslator` (an `IValueTranslator`) maps mirror ⇄ canonical
+- **Value translation**: `TaxonomyValueTranslator` (an `IValueTranslator`) maps mirror ⇄ canonical
   (e.g. `#LH` ⇄ `Lindy Hop`), backed by that vocabulary. (`IdentityValueTranslator` remains the no-op default
   for consumers that want raw strings.)
-- **Sync core** (`SocialDanceTaggingStandard`, namespace `…Sync`) — a *value-agnostic* 3-way reconcile engine
+- **Sync core** (`SocialDanceTaggingStandard`, namespace `…Sync`): a *value-agnostic* 3-way reconcile engine
   (`MirrorSyncEngine` / `TagMirror`) with per-field baseline change-detection, conflict resolution
   (`ReportOnly` / `PreferCanonical` / `PreferMirror`), and direction / write-through policies.
-- **Whole-record ID3 binding** (`…Id3`, TagLibSharp) — the `SdtsFile` typed gateway reads/writes a
+- **Whole-record ID3 binding** (`…Id3`, TagLibSharp): the `SdtsFile` typed gateway reads/writes a
   complete SDTS record (SDTS `TXXX` fields + standard TCON/TMOO/TBPM/POPM frames + audio properties +
   arbitrary TXXX) in one open→save cycle, without a consumer naming any `TagLib` type; the low-level
   `ISdtsSource` frame sources (TXXX + COMM) remain for advanced use. Plus the **MediaMonkey bridge**
@@ -203,7 +203,7 @@ values by field id (`ITagMirror.GetCanonical`), run idempotent, value-validating
 (not just an `Id3File`) so its own save/locking machinery stays in control.
 
 All build on `net8.0` and are covered by .NET (xUnit) tests, including the
-language-neutral conformance vectors in [`conformance/`](conformance/) — the cross-language contract any
+language-neutral conformance vectors in [`conformance/`](conformance/): the cross-language contract any
 future port must satisfy.
 
 ## Non-goals & roadmap
@@ -219,9 +219,9 @@ validated and written to disk.
 
 **Dual-licensed:**
 - **Specification, value registry, schemas, and conformance vectors** (`docs/`, `data/`, `conformance/`,
-  `schemas/`) — public domain under [**CC0-1.0**](LICENSE-SPEC), so the standard can be embedded and
+  `schemas/`): public domain under [**CC0-1.0**](LICENSE-SPEC), so the standard can be embedded and
   re-implemented freely.
-- **Library code and build tooling** (`dotnet/`, `scripts/`, future ports) — [**Apache-2.0**](LICENSE).
+- **Library code and build tooling** (`dotnet/`, `scripts/`, future ports): [**Apache-2.0**](LICENSE).
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to propose changes (minimal fixes vs. taxonomy) and
 [`GOVERNANCE.md`](GOVERNANCE.md) for how decisions are made.

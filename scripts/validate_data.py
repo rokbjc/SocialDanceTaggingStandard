@@ -79,7 +79,7 @@ def resolution_token_errors(terms):
     codes through ONE case-insensitive lookup, and rejects a token two terms both claim. This holds
     the same line at the source and additionally rejects what the runtime cannot see: a term
     claiming one token twice, which resolves fine and is dead data. The single allowed repeat is a
-    display code equal to its own term's canonical (`Pop` / `POP`) — the term needs both, and the
+    display code equal to its own term's canonical (`Pop` / `POP`): the term needs both, and the
     lookup keeps it reachable either way.
     """
     claims = {}
@@ -100,10 +100,10 @@ def resolution_token_errors(terms):
         where = "; ".join(f"{c.source}:{c.term_id} {c.kind} '{c.token}'" for c in claimants)
         if len({c.term_id for c in claimants}) > 1:
             errors.append(f"{dimension}: '{claimants[0].token}' is claimed by {len(claimants)} terms "
-                          f"({where}) — resolution is case-insensitive, so only one of them is reachable")
+                          f"({where}), resolution is case-insensitive, so only one of them is reachable")
         elif sorted(c.kind for c in claimants) != ["canonical", "display code"]:
             errors.append(f"{dimension}: term '{claimants[0].term_id}' claims '{claimants[0].token}' "
-                          f"more than once ({where}) — only a display code may repeat its own canonical")
+                          f"more than once ({where}), only a display code may repeat its own canonical")
     return errors
 
 
@@ -143,7 +143,7 @@ def typical_reference_errors(terms: list[tuple[str, str, dict]]) -> list[str]:
                     continue
                 canonical = canonical_for.get(str(reference).casefold())
                 fix = f"use '{canonical}'" if canonical else f"it names no {dimension} in core/{dimension}.yaml"
-                errors.append(f"{where} '{reference}' is not a {dimension} canonical — {fix}")
+                errors.append(f"{where} '{reference}' is not a {dimension} canonical, {fix}")
             for repeated in sorted({str(r) for r in references if references.count(r) > 1}):
                 errors.append(f"{where} lists '{repeated}' more than once")
     return errors
@@ -163,10 +163,10 @@ def validation_marker_errors(terms: list[tuple[str, str, dict]], markers: dict[s
     for source, marks in markers.items():
         if source.endswith("/pack.yaml"):
             if marks not in REVIEW_STATUSES:
-                errors.append(f"{source}: validation '{marks}' — expected one of {', '.join(REVIEW_STATUSES)}")
+                errors.append(f"{source}: validation '{marks}', expected one of {', '.join(REVIEW_STATUSES)}")
             continue
         if not source.startswith("core/"):
-            errors.append(f"{source}: validation is rendered for core dimensions only — "
+            errors.append(f"{source}: validation is rendered for core dimensions only, "
                           f"a pack's review status belongs in its pack.yaml")
             continue
         if not isinstance(marks, dict):
@@ -177,7 +177,7 @@ def validation_marker_errors(terms: list[tuple[str, str, dict]], markers: dict[s
             if attribute not in carried:
                 errors.append(f"{source}: validation names '{attribute}', which no term in the file carries")
             if status not in REVIEW_STATUSES:
-                errors.append(f"{source}: validation '{attribute}' has status '{status}' — "
+                errors.append(f"{source}: validation '{attribute}' has status '{status}', "
                               f"expected one of {', '.join(REVIEW_STATUSES)}")
     return errors
 
@@ -439,7 +439,7 @@ def main():
             loc = "/".join(str(p) for p in err.absolute_path) or "(root)"
             errors.append(f"{schema_name} @ {loc}: {err.message}")
 
-    # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema — the shipped example and the
+    # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema: the shipped example and the
     # legacy-code fragment are what a DJ copies, so a broken one ships the mistake. Also assert the
     # yaml-language-server modeline on line 1 actually names the schema's $id (the reachability check
     # persisted-file-formats.md asks for: modeline -> shipped schema -> version).
@@ -447,7 +447,7 @@ def main():
     overlay_validator = Draft202012Validator(overlay_schema)
     overlays = sorted(ROOT.glob("**/*.sdvo.yaml"))
     if not overlays:
-        errors.append("no *.sdvo.yaml instances found — the shipped example should be one")
+        errors.append("no *.sdvo.yaml instances found, the shipped example should be one")
     for path in overlays:
         rel = path.relative_to(ROOT).as_posix()
         first = path.read_text(encoding="utf-8").splitlines()[0] if path.read_text(encoding="utf-8") else ""
@@ -471,7 +471,7 @@ def main():
         seen.add(fid)
 
     # Invalid-examples may be keyed by a field id OR by a standard-frame slug
-    # (the generator documents standard frames too — frame_slug = first token, lowercased).
+    # (the generator documents standard frames too: frame_slug = first token, lowercased).
     field_ids = set(ids)
     allowed_keys = set(field_ids)
     for sf in fields_doc.get("standard_frames", []):
@@ -488,7 +488,7 @@ def main():
             errors.append(f"field-constraints.yaml: '{key}' is not a field id in fields.yaml")
 
     # The authoritative SDTS spec version lives in fields.yaml `version`; every conformance vector's
-    # suite_version MUST equal it (single source of truth — see docs/standard/versioning.md).
+    # suite_version MUST equal it (single source of truth, see docs/standard/versioning.md).
     spec_version = fields_doc.get("version")
     for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json",
                 "vectors/reader/unknown-fields.json"):

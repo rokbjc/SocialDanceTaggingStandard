@@ -46,7 +46,7 @@ A recording that shows what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/GDNplfxG3-s?start=0" title="Alfred Hause: The Blue Danube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Alfred Hause: The Blue Danube**<br>A strong first beat in each fast bar gives the push for the next half turn around the floor. The tempo fits competition, but the music also has short pauses, so beginners may find it difficult.<br>[Easy Listening](../../model/vocabulary/genre.md#easy-listening "Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini) — polished arrangements for background listening.") · [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.")</figcaption>
+<figcaption markdown="span">**Alfred Hause: The Blue Danube**<br>A strong first beat in each fast bar gives the push for the next half turn around the floor. The tempo fits competition, but the music also has short pauses, so beginners may find it difficult.<br>[Easy Listening](../../model/vocabulary/genre.md#easy-listening "Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini), polished arrangements for background listening.") · [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.")</figcaption>
 </figure>
 </div>
 

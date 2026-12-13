@@ -36,7 +36,7 @@ public sealed class MirrorSyncAbsentAndSecondaryTests
 
         var report = engine.Reconcile(canon, mirror, state, SingleMap, MirrorSyncOptions.Default);
 
-        Assert.Null(canon.Get(new TagKey("C")));                       // canonical deleted — the reported loss
+        Assert.Null(canon.Get(new TagKey("C")));                       // canonical deleted: the reported loss
         Assert.Equal(FieldSyncOutcome.Imported, report.Fields[0].Outcome);
     }
 

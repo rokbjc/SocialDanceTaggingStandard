@@ -1,9 +1,9 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 # Icons chosen via the Iconify search API; tempos are research-backed (WDSF/WDC official
 # competition tempos for ballroom; tango/street-latin community + corpus conventions) with a
-# per-dance tempo_note for provenance — still pending expert sign-off.
+# per-dance tempo_note for provenance: still pending expert sign-off.
 #
 pack: ballroom
 dimension: dances
@@ -71,7 +71,7 @@ values:
     from the Argentine tango that reached Paris and London before the First World War. Distinguishing
     trait: staccato, march-like action with no rise and fall (vs. the improvised close-embrace Argentine
     tango).'
-  disambiguation: International Standard ballroom tango — staccato, codified. NOT Argentine social tango
+  disambiguation: International Standard ballroom tango, staccato, codified. NOT Argentine social tango
     (tango/tango-argentino).
   display:
     code: TGI
@@ -115,7 +115,7 @@ values:
     built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s
     England from the American social fox trot of the 1910s. Distinguishing trait: the unbroken, gliding
     slow-quick-quick flow (vs. the brisk, hopping Quickstep).'
-  disambiguation: International Standard slow foxtrot — related to but distinct from the early social
+  disambiguation: International Standard slow foxtrot, related to but distinct from the early social
     Fox Trot (early pack).
   display:
     code: SF
@@ -183,7 +183,7 @@ values:
     that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees)
     and figures such as voltas and bota fogos. Distinguishing trait: the continuous bounce action while
     travelling (vs. the stationary Rumba and Cha-Cha-Cha).'
-  disambiguation: International Latin ballroom samba — NOT the Brazilian dances samba no pé (danced solo)
+  disambiguation: International Latin ballroom samba, NOT the Brazilian dances samba no pé (danced solo)
     and samba de gafieira (a social partner dance).
   display:
     code: SB
@@ -206,7 +206,7 @@ values:
     with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted
     2-3-4-1), expressing a romantic interplay between the partners. Distinguishing trait: slow, sensual
     hip action with the step starting on 2 (vs. the syncopated Cha-Cha-Cha).'
-  disambiguation: International Latin rumba (slow, ~100–108 bpm) — distinct from the Cuban son and from
+  disambiguation: International Latin rumba (slow, ~100–108 bpm), distinct from the Cuban son and from
     the Cuban rumba (guaguancó, yambú, columbia). Social rumba in the American style uses faster music.
   display:
     code: RB
@@ -249,7 +249,7 @@ values:
     jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks
     and flicks under a strict competition technique. Distinguishing trait: sharp kicks and flicks under
     codified competition technique (vs. the social, improvised Rockabilly Jive).'
-  disambiguation: International Latin jive — the codified competition cousin of swing-era East Coast Swing
+  disambiguation: International Latin jive, the codified competition cousin of swing-era East Coast Swing
     (swing/east-coast-swing) and Rockabilly Jive (swing/rockabilly-jive).
   display:
     code: JVB

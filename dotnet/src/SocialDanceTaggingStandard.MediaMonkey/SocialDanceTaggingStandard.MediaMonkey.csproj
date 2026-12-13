@@ -5,7 +5,7 @@
     <RootNamespace>SocialDanceTaggingStandard.MediaMonkey</RootNamespace>
     <AssemblyName>SocialDanceTaggingStandard.MediaMonkey</AssemblyName>
     <PackageId>SocialDanceTaggingStandard.MediaMonkey</PackageId>
-    <Description>MediaMonkey 5 bridge for the Social-Dance Tagging Standard (SDTS): import / export / 3-way sync of the canonical SDTS fields against MediaMonkey's legacy COMM:Songs-DB_* frames, with change detection and conflict resolution. Structural mapping only — no value-level taxonomy translation yet.</Description>
+    <Description>MediaMonkey 5 bridge for the Social-Dance Tagging Standard (SDTS): import / export / 3-way sync of the canonical SDTS fields against MediaMonkey's legacy COMM:Songs-DB_* frames, with change detection and conflict resolution. Structural mapping only: no value-level taxonomy translation yet.</Description>
   </PropertyGroup>
 
   <ItemGroup>

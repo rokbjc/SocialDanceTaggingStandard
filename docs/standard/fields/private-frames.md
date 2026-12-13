@@ -5,7 +5,7 @@ Frames of the reference implementation that a tagged file may carry. They are **
 | Frame | Older names | Purpose |
 |---|---|---|
 | `TXXX:SDTS_MM5_SYNC` | none | Sync state of the MediaMonkey mirror: what each column held at the last sync. The name is frozen; it is the only SDTS_* name outside the field list. |
-| `TXXX:FS_BEATS` | `TXXX:SG_BEATS` · `TXXX:SB-Beats` | Beat positions (ms array) — the beat grid. |
+| `TXXX:FS_BEATS` | `TXXX:SG_BEATS` · `TXXX:SB-Beats` | Beat positions (ms array), the beat grid. |
 | `TXXX:FS_BEAT_INFOS` | `TXXX:SG_BEAT_INFOS` · `TXXX:SB-Beatinfos` | Per-beat annotations (BeatInfoDto; tuple-row JSON). |
 | `TXXX:FS_BEAT_LOCKS` | `TXXX:SG_BEAT_LOCKS` · `TXXX:SB-BeatLocks` | Beat indices the user manually verified (anchors for shift / redistribute). |
 | `TXXX:FS_DOWNBEATS` | `TXXX:SG_DOWNBEATS` · `TXXX:SB-Downbeats` | Downbeat positions (ms array). |
@@ -30,4 +30,4 @@ Frames of the reference implementation that a tagged file may carry. They are **
 | `TXXX:FS_MANUAL_GAIN` | `TXXX:SG_MANUAL_GAIN` | Playback gain trim the DJ sets for a track, in dB; separate from the measured ReplayGain. |
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

@@ -36,7 +36,7 @@ public sealed class FieldCatalogTests
     public void For_StandardLibraryFieldId_IsNull()
     {
         // A title/artist FieldId exists for keying a taxonomy-agnostic map, but it is not an SDTS field
-        // and carries no spec metadata — the catalog says so by returning null rather than a blank record.
+        // and carries no spec metadata: the catalog says so by returning null rather than a blank record.
         Assert.Null(FieldCatalog.For(FieldIds.Title));
         Assert.Null(FieldCatalog.For(FieldIds.Artist));
     }

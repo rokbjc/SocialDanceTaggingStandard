@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Tests;
 public sealed class FieldIdsTests
 {
     // The standard music-library fields (data/fields.yaml `standard_fields`) are generated as FieldIds
-    // and resolve via ByValue by their wire token — the taxonomy-agnostic field-map lookup a search UI
+    // and resolve via ByValue by their wire token: the taxonomy-agnostic field-map lookup a search UI
     // (e.g. a consumer's search query) keys on. Guards their presence without re-listing magic strings elsewhere.
     [Theory]
     [InlineData("title")]

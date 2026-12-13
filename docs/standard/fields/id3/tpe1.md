@@ -18,7 +18,7 @@ Lead performer(s) of THIS recording. For a cover or tribute this is the performe
 
 **Invalid (don't do this).**
 - `Various` on a single-artist track
-- the composer's name — that's TCOM, not the performer
+- the composer's name: that's TCOM, not the performer
 
 ---
-_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py` — do not hand-edit; edit the registry and re-run._
+_Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

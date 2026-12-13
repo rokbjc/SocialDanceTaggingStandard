@@ -46,14 +46,14 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form — a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals — more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.")
+Typical genres: [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.")
 
 A recording that shows what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/XRJt1LFEPVI?start=0" title="Alberta Hunter: Chirpin&#x27; the Blues" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Alberta Hunter: Chirpin&#x27; the Blues**<br>The slow beat with soft accents leaves a long time between steps. Partners stay in close hold, let their feet drag and hardly travel across the floor.<br>[Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows — powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.")</figcaption>
+<figcaption markdown="span">**Alberta Hunter: Chirpin&#x27; the Blues**<br>The slow beat with soft accents leaves a long time between steps. Partners stay in close hold, let their feet drag and hardly travel across the floor.<br>[Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.")</figcaption>
 </figure>
 </div>
 

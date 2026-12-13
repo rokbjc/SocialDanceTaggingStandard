@@ -1,10 +1,10 @@
 # SDTS baseline vocabulary
 
-The **normative value sets** for SDTS — the canonical dances, genres, moods, feels, … that make the
+The **normative value sets** for SDTS: the canonical dances, genres, moods, feels, … that make the
 standard self-contained. `data/fields.yaml` defines the field *schema* and bindings; this directory
 defines the *values* those fields may take.
 
-> **Hand-maintained.** These files are the source of truth for SDTS values — edit them directly via
+> **Hand-maintained.** These files are the source of truth for SDTS values: edit them directly via
 > pull request. After editing, run all the generators that `AGENTS.md` lists (they write the compiled C# baseline and
 > the docs), and validate with `python scripts/validate_data.py`. A new dance also needs an entry in
 > `data/dance-pages.yaml`, a new rhythmic feel one in `data/feel-pages.yaml`.
@@ -13,7 +13,7 @@ defines the *values* those fields may take.
 
 A value that describes the **music** (genre, mood, feel, meter, …) lives once in `core/` and is shared
 by every pack. A value that names a **dance** lives in a per-family **pack**. Swing and blues are *not*
-two separate vocabularies — they share all of `core/` and differ only in their dance lists.
+two separate vocabularies: they share all of `core/` and differ only in their dance lists.
 
 ```
 core/                       shared MUSIC dimensions (one set, every pack reuses)
@@ -33,16 +33,16 @@ values cross-reference dances through `typical_dances` rather than belonging to 
 `core/` because a pack carries a single `dances` dimension; a pack-level home would need the pack
 schema, loader and overlay schema extended for four values.
 
-Each term carries a `display:` block — a **bare** `code` (`LH`, not `#LH`), an emoji, a real Iconify
-icon (any set — `mdi:`, `game-icons:`, … — verified against the Iconify API), a `color`, and an optional
+Each term carries a `display:` block: a **bare** `code` (`LH`, not `#LH`), an emoji, a real Iconify
+icon (any set, `mdi:`, `game-icons:`, …, verified against the Iconify API), a `color`, and an optional
 `label` (a short chip caption distinct from `code`: `Chi-Blues` vs `ChB`). A colour follows the term's
 axes (mood by energy×valence, genre by family, recording era by ordinal, else a per-dimension hue; a
 dance takes its tradition's hue band but never repeats, see below); colours may repeat across
 categories. `instrument` code/emoji come from the reference
 implementation's instrument registry.
 
-Everything about a value — its description, `display:` block, demo `audio:`, and a genre's typical
-feels and song forms — is authored on the term, in these files; there is no second copy to keep in
+Everything about a value (its description, `display:` block, demo `audio:`, and a genre's typical
+feels and song forms) is authored on the term, in these files; there is no second copy to keep in
 sync. The `audio.youtube` link of a rhythmic feel is one recording (`https://www.youtube.com/watch?v=<id>`),
 because the page of the feel plays it; elsewhere it may be a YouTube search.
 
@@ -56,7 +56,7 @@ docs flag the pack's page and its line in the dances index. .NET exposes both as
 ## Packs
 
 A pack is a hand-authored dance set for a scene: `packs/<scene>/dances.yaml` (the dances) plus
-`pack.yaml` (its metadata — `display_name`, `description`, `extends: core`, dance `families`). To add a
+`pack.yaml` (its metadata, `display_name`, `description`, `extends: core`, dance `families`). To add a
 scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current packs: `swing`,
 `blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `disco`, `early`.
 
@@ -65,7 +65,7 @@ and `carolina-shag` are older than this rule and stay packs, because libraries l
 shows both dances under Swing, the group of their `parent`.
 
 Every dance family may ship as a pack, because a pack is opt-in: a library never sees a pack's values
-unless it enables that pack. What stays out of scope is scene *machinery* — scene-specific fields and
+unless it enables that pack. What stays out of scope is scene *machinery*: scene-specific fields and
 sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroom, MPM); see
 `docs/standard/field-rationale.md`.
 
@@ -97,19 +97,19 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
 - **Dances are prose-canonical.** `Lindy Hop` is the canonical value (the same model as genre); the
   bare code `LH` resolves too, via the term's `display.code`.
 - **No `#`-prefixed codes in the baseline.** `#LH`, `#BLB`, … are one DJ's personal shorthand, not part
-  of the standard — they leaked in because the vocabulary was seeded from a private catalog, and were
+  of the standard: they leaked in because the vocabulary was seeded from a private catalog, and were
   relocated to the personal-overlay layer in 2026-07. A deployment that wants them adds them back with
   `add_aliases` (see `vocabulary.local.example.sdvo.yaml`). Note the two namespaces are **not** parallel:
-  `#SLS` was Salsa, while bare `SLS` is St. Louis Shag — never migrate an on-disk value by stripping the
+  `#SLS` was Salsa, while bare `SLS` is St. Louis Shag, never migrate an on-disk value by stripping the
   `#`; resolve it through the vocabulary.
 - **No binding metadata here.** MM5/ID3 frame names, delimiters, and maintenance notes are not stored
-  in the vocabulary — bindings live in `data/fields.yaml`.
+  in the vocabulary: bindings live in `data/fields.yaml`.
 
 ## Consuming it
 
 The `SocialDanceTaggingStandard.Taxonomy` package compiles these files into generated C#
 (`BaselineVocabulary.g.cs`); `SocialDanceVocabulary.LoadDefault()` builds the vocabulary with no file I/O
-or YAML parsing (AOT/trim-safe). It is still the only package that pulls in YamlDotNet — now only for
+or YAML parsing (AOT/trim-safe). It is still the only package that pulls in YamlDotNet: now only for
 optional runtime overlays (`*.sdvo.yaml`) and the internal drift-gate oracle; the core model and
 tag bindings stay dependency-light:
 
@@ -128,19 +128,19 @@ lindy.Display.Code;   // "LH"    lindy.Display.Emoji;  // "🤸"
 lindy.Display.Icon;   // "mdi:dance-ballroom" (Iconify, any set)   lindy.Display.Color;  // "#E0A030"
 ```
 
-**Rich descriptions are canonical.** Each term's `description` is the authoritative prose for that value —
+**Rich descriptions are canonical.** Each term's `description` is the authoritative prose for that value:
 its meaning *and* how it differs from its siblings (the "Distinguishing trait: … vs X" clause). A consumer
-that needs per-value prose (e.g. an LLM-classifier ontology) sources it from the term `description` — via
+that needs per-value prose (e.g. an LLM-classifier ontology) sources it from the term `description`, via
 the `core/*.yaml` / `packs/*/dances.yaml` here, or the typed catalog's `.Description` (`Moods.All`,
-`Genres.All`, `Dances.All`) — not from any private catalog. Consumer-specific scaffolding (prompt wording,
+`Genres.All`, `Dances.All`), not from any private catalog. Consumer-specific scaffolding (prompt wording,
 model-tuned decision rules) stays on the consumer side; SDTS stays vendor-neutral.
 
 ## Customizing it (per-developer)
 
-The baseline is immutable; a deployment can layer its own edits on top — add/override aliases, add or
-remove terms, opt out of the legacy `#` codes — without forking the data. Two equivalent ways:
+The baseline is immutable; a deployment can layer its own edits on top (add/override aliases, add or
+remove terms, opt out of the legacy `#` codes) without forking the data. Two equivalent ways:
 
-**Data overlay** (`<name>.sdvo.yaml`, language-neutral — see `vocabulary.local.example.sdvo.yaml`, and
+**Data overlay** (`<name>.sdvo.yaml`, language-neutral: see `vocabulary.local.example.sdvo.yaml`, and
 `examples/legacy-hash-codes.sdvo.yaml` for the relocated personal `#` codes):
 ```csharp
 var vocab = SocialDanceVocabulary.LoadDefault(new FileInfo("my.sdvo.yaml"));

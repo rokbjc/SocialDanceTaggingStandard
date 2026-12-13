@@ -14,7 +14,7 @@ public enum MatchMode
 
 /// <summary>
 /// A per-DJ display override for one <c>(Dimension, Value)</c>: a chip <see cref="Color"/> and/or a
-/// short <see cref="Label"/>. Presentation only — never hashed and unreachable from the write path
+/// short <see cref="Label"/>. Presentation only, never hashed and unreachable from the write path
 /// (a "rename" is just a <see cref="Label"/> override; the canonical never moves).
 /// </summary>
 public sealed record ColorOverride(string Dimension, string Value, string? Color = null, string? Label = null);
@@ -23,7 +23,7 @@ public sealed record ColorOverride(string Dimension, string Value, string? Color
 /// A cross-dimension ingest rule: a value in <paramref name="FromDimension"/> means a value in
 /// <paramref name="ToDimension"/> (e.g. genre <c>"Slovenian"</c> → artist_country <c>"SI"</c>). Resolved
 /// strictly ABOVE the sync layer by <see cref="IngestMapper"/>, so it never alters a canonical that reaches
-/// the stable hash. Same-dimension remaps are NOT modelled here — they fold into the overlay's aliases.
+/// the stable hash. Same-dimension remaps are NOT modelled here: they fold into the overlay's aliases.
 /// </summary>
 public sealed record CrossDimensionRule(
     string FromDimension,

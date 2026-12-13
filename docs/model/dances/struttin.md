@@ -33,7 +33,7 @@ A blues dance from the small bars of Beale Street in Memphis, danced there from 
 
 ## Which music
 
-Typical genres: [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form — a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
+Typical genres: [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
 
 Recordings that show what dancers look for:
 

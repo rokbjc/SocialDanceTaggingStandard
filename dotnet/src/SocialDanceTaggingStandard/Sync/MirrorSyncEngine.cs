@@ -53,7 +53,7 @@ public sealed class MirrorSyncEngine
         bool canonicalChanged = baseline is null ? canonicalValue is not null : canonicalHash != baseline;
         bool mirrorChanged = baseline is null ? mirrorAsCanonical is not null : mirrorHash != baseline;
 
-        // Already consistent — record the agreed hash and move on.
+        // Already consistent: record the agreed hash and move on.
         if (canonicalHash == mirrorHash)
         {
             state.Set(m.Field, canonicalHash);
@@ -101,7 +101,7 @@ public sealed class MirrorSyncEngine
 
         canonical.Set(m.CanonicalKey, mirrorAsCanonical);
 
-        // Realign secondary mirror keys to the primary so duplicates never drift — unless the caller asked
+        // Realign secondary mirror keys to the primary so duplicates never drift, unless the caller asked
         // to leave them alone (a distinct legacy secondary frame must not be flattened onto the primary).
         if (options.SecondaryMirror == SecondaryMirrorPolicy.Realign)
         {

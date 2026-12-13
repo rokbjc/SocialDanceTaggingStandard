@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -8,11 +8,11 @@ axes:
 - name: energy
   range: [1, 10]
   orientation: "1 = lowest arousal, 10 = highest"
-  description: Arousal / activation — tempo, dynamics, rhythmic density, articulation.
+  description: Arousal / activation, tempo, dynamics, rhythmic density, articulation.
 - name: valence
   range: [1, 10]
   orientation: "1 = darkest, 10 = brightest"
-  description: Musical brightness — mode, timbre, harmonic complexity, emotional field. Correlates
+  description: Musical brightness, mode, timbre, harmonic complexity, emotional field. Correlates
     with, but is not identical to, affective pleasantness (a smoky-but-pleasant Sultry reads dark).
 values:
 - id: joyful
@@ -26,8 +26,8 @@ values:
   energy: 8
   valence: 10
   tags: []
-  description: 'Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony
-    — bright major-key high energy. Distinguishing trait: it gladdens rather than amuses (vs Playful,
+  description: 'Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony,
+    bright major-key high energy. Distinguishing trait: it gladdens rather than amuses (vs Playful,
     which has humor) and conveys joy rather than power (vs Confident).'
   display:
     code: JOY
@@ -62,7 +62,7 @@ values:
   energy: 8
   valence: 7
   tags: []
-  description: 'Sexy, high-energy, forward-leaning performance with an erotic charge — full-blooded, brassy,
+  description: 'Sexy, high-energy, forward-leaning performance with an erotic charge, full-blooded, brassy,
     ''I want you'' momentum at medium-to-fast tempo. Distinguishing trait: seductive forward intent rather
     than slow smoky sensuality (vs Sultry) or chaotic energy (vs Wild).'
   display:
@@ -79,7 +79,7 @@ values:
   energy: 7
   valence: 6
   tags: []
-  description: 'Cool, assured swagger and controlled power that makes you feel unbeatable — strutting
+  description: 'Cool, assured swagger and controlled power that makes you feel unbeatable, strutting
     tempo, in-the-pocket rhythm, authoritative delivery (Sinatra stepping onstage). Distinguishing trait:
     relaxed self-assured strength (''I know I''ll win''), not joy (Joyful) and not the strained, fighting
     power of Intense.'
@@ -97,7 +97,7 @@ values:
   energy: 9
   valence: 6
   tags: []
-  description: 'Technical brilliance on display — speed, harmonic complexity, and athletic musicianship
+  description: 'Technical brilliance on display, speed, harmonic complexity, and athletic musicianship
     (bebop runs, Art Tatum, Buddy Rich solos) that demands attention rather than serving the dance floor.
     Distinguishing trait: melodic/technical acrobatics rather than rhythmic repetition (vs Driving).'
   display:
@@ -116,7 +116,7 @@ values:
   energy: 10
   valence: 5
   tags: []
-  description: 'Untamed, raw, chaotic energy where unpredictability is the feature itself — manic, off-the-rails,
+  description: 'Untamed, raw, chaotic energy where unpredictability is the feature itself, manic, off-the-rails,
     full of shouts and sudden swells. Distinguishing trait: chaos and loss of control, versus the locked-in
     predictable motor of Driving or the controlled brilliance of Virtuosic.'
   display:
@@ -134,7 +134,7 @@ values:
   energy: 9
   valence: 3
   tags: []
-  description: 'Dramatic, fierce, high-tension music that grabs you by the throat — dark energy that builds
+  description: 'Dramatic, fierce, high-tension music that grabs you by the throat, dark energy that builds
     and explodes through big dynamic contrasts (minor-key swing, Ellington drama). Distinguishing trait:
     it builds and erupts via quiet-to-loud contrast, unlike Driving''s even, contrast-free force.'
   display:
@@ -150,7 +150,7 @@ values:
   energy: 8
   valence: 4
   tags: []
-  description: 'Unstoppable, relentless forward force from a repetitive motor-like rhythm — hypnotic,
+  description: 'Unstoppable, relentless forward force from a repetitive motor-like rhythm, hypnotic,
     earthy, in-the-pocket (boogie-woogie ostinato, one-chord Howlin'' Wolf riffs). Distinguishing trait:
     even, repetitive momentum without dynamic contrast, unlike Intense which builds and explodes.'
   display:
@@ -167,7 +167,7 @@ values:
   energy: 5
   valence: 8
   tags: []
-  description: 'A warm, kind, full-bodied feeling like a hug — bright but unenergetic, often crooner vocals
+  description: 'A warm, kind, full-bodied feeling like a hug, bright but unenergetic, often crooner vocals
     (Nat King Cole, Tony Bennett), suited to intimate and cozy moments. Distinguishing trait: robust emotional
     warmth, more full-bodied than fragile Tender and more feeling-focused than polished Smooth.'
   display:
@@ -184,7 +184,7 @@ values:
   valence: 7
   tags:
   - dance-oriented
-  description: 'Graceful, refined, sweet, formal-ballroom-appropriate music — sweet bands and society
+  description: 'Graceful, refined, sweet, formal-ballroom-appropriate music, sweet bands and society
     orchestras for hotel ballrooms and white-tie events; polished and dignified, not hot or wild. Distinguishing
     trait: social/aesthetic refinement for the dance floor, versus Sophisticated''s harmonic/melodic complexity
     for the listener.'
@@ -205,7 +205,7 @@ values:
   valence: 5
   tags:
   - jazz-specific
-  description: 'Restrained, understated, cerebral jazz feeling — the opposite of ''hot'': intellectual,
+  description: 'Restrained, understated, cerebral jazz feeling, the opposite of ''hot'': intellectual,
     lyrical, neither happy nor sad (Miles Davis ''Birth of the Cool'', Lester Young, Chet Baker). Distinguishing
     trait: emotional detachment (''reserved'', not ''sad''), distinct from Melancholic''s bitterness.'
   display:
@@ -224,7 +224,7 @@ values:
   valence: 6
   tags:
   - jazz-specific
-  description: 'Harmonically rich, culturally refined, grown-up feeling — Ellington-level composition,
+  description: 'Harmonically rich, culturally refined, grown-up feeling, Ellington-level composition,
     Sinatra''s Capitol period, cabaret elegance for cocktail-hour and black-tie listening. Distinguishing
     trait: fully expressed yet refined harmonic/melodic complexity, versus Cool''s restraint and detachment.'
   display:
@@ -243,7 +243,7 @@ values:
   valence: 6
   tags:
   - soul-specific
-  description: 'Gospel/church-influenced emotional expression — melisma, vocal cries, call-and-response,
+  description: 'Gospel/church-influenced emotional expression, melisma, vocal cries, call-and-response,
     building intensity (Ray Charles, Aretha Franklin, Otis Redding). Distinguishing trait: gospel uplift
     and church-style power, versus Bluesy''s secular sorrow and blues-scale roots.'
   display:
@@ -259,7 +259,7 @@ values:
   energy: 6
   valence: 6
   tags: []
-  description: 'A body-rhythm, locked-in ''in the pocket'' feel that immediately makes you sway — the
+  description: 'A body-rhythm, locked-in ''in the pocket'' feel that immediately makes you sway, the
     rhythm section is glued together with a strong backbeat. Distinguishing trait: body engagement rather
     than forward speed (vs Driving''s tempo-motor) and active involvement rather than restraint (vs Cool).'
   display:
@@ -278,7 +278,7 @@ values:
   valence: 3
   tags:
   - blues-specific
-  description: 'A blues-harmonic, mournful, soulful feeling marked by specific blues markers — blue notes,
+  description: 'A blues-harmonic, mournful, soulful feeling marked by specific blues markers, blue notes,
     blues scales, 12-bar feel, microtonal bending (Muddy Waters, BB King). Distinguishing trait: it is
     harmonic-technical (blues scales and bending) rather than purely emotional like Melancholic.'
   display:
@@ -294,7 +294,7 @@ values:
   energy: 4
   valence: 7
   tags: []
-  description: 'Elegant, sophisticated, ''cool'' polish — like a midnight cocktail in a jazz club; effortlessly,
+  description: 'Elegant, sophisticated, ''cool'' polish, like a midnight cocktail in a jazz club; effortlessly,
     confidently relaxed beauty. Distinguishing trait: it impresses rather than moves you (vs Tender),
     is low-energy passive elegance (vs high-energy active Confident), and is present rather than floating
     (vs Dreamy).'
@@ -312,7 +312,7 @@ values:
   energy: 3
   valence: 8
   tags: []
-  description: 'Romantic, gentle, loving music that touches the heart — warm, direct, sincere emotion
+  description: 'Romantic, gentle, loving music that touches the heart, warm, direct, sincere emotion
     without irony or distance (an honest love song). Distinguishing trait: it moves you and sings directly
     ''to you'' here and now, versus Smooth (impresses) and Dreamy (floats elsewhere).'
   display:
@@ -330,7 +330,7 @@ values:
   energy: 3
   valence: 6
   tags: []
-  description: 'Floating, starry-eyed music that carries you elsewhere — ambivalent, open ''floating''
+  description: 'Floating, starry-eyed music that carries you elsewhere, ambivalent, open ''floating''
     harmony evoking moon, stars, and memory; beautiful yet out of reach. Distinguishing trait: nostalgic
     beauty without pain (''postcard, not funeral''), versus Melancholic''s sorrow, and absent/floating
     versus Tender''s direct presence.'
@@ -349,7 +349,7 @@ values:
   energy: 3
   valence: 4
   tags: []
-  description: 'Sensual, smoky, seductive music — darkness that attracts rather than repels, like a dim
+  description: 'Sensual, smoky, seductive music, darkness that attracts rather than repels, like a dim
     club of cigarette smoke and whiskey; erotic tension that is dark but not sad. Distinguishing trait:
     dark attraction rather than dark pain (vs Melancholic), and physical ''in your ear'' closeness versus
     Smooth''s cool distance.'
@@ -368,7 +368,7 @@ values:
   energy: 1
   valence: 1
   tags: []
-  description: 'Sad, lonely, nostalgic music — pain expressed through beauty, conveying loss, longing,
+  description: 'Sad, lonely, nostalgic music, pain expressed through beauty, conveying loss, longing,
     and isolation; the darkest mood, with unresolved minor-key tension. Distinguishing trait: it saddens
     rather than attracts (vs Sultry) and carries real pain (vs Dreamy''s painless nostalgia).'
   display:
@@ -385,7 +385,7 @@ values:
   energy: 2
   valence: 2
   tags: []
-  description: 'Eerie, otherworldly music with lingering, unsettling emotional weight — drones, modal/suspended
+  description: 'Eerie, otherworldly music with lingering, unsettling emotional weight, drones, modal/suspended
     harmony, reverb and isolation that leave residue after the song ends (Robert Johnson, Skip James).
     Distinguishing trait: psychological/unsettling resonance rather than the plain emotional sadness of
     Melancholic.'
@@ -402,11 +402,11 @@ values:
   - Hostile
   energy: 9
   valence: 2
-  description: 'Hostile, aggressive, confrontational music — clenched, combative energy aimed outward.
+  description: 'Hostile, aggressive, confrontational music, clenched, combative energy aimed outward.
     Distinguishing trait: outward aggression and hostility, unlike Intense which builds and erupts through
     quiet-to-loud drama, and unlike Driving''s even, contrast-free motor.'
   source: 'SDTS mood-coverage review (2026-06): an everyday affect with no value on the catalog 21-mood
-    grid — nothing covers hostile/aggressive feel.'
+    grid, nothing covers hostile/aggressive feel.'
   display:
     code: ANG
     emoji: 😠
@@ -416,10 +416,10 @@ values:
   canonical: Bittersweet
   energy: 3
   valence: 4
-  description: 'Happiness and sadness at once — fond but aching, sweet but tinged with loss. Distinguishing
+  description: 'Happiness and sadness at once, fond but aching, sweet but tinged with loss. Distinguishing
     trait: the blend of sweet and sad in one feel, unlike Melancholic''s pure sorrow and Tender''s pure
     warmth.'
-  source: 'SDTS mood-coverage review (2026-06): everyday affect missing from the grid — no value captures
+  source: 'SDTS mood-coverage review (2026-06): everyday affect missing from the grid, no value captures
     the happy-sad mix.'
   display:
     code: BSW
@@ -434,10 +434,10 @@ values:
   - Restful
   energy: 2
   valence: 7
-  description: 'Peaceful, serene, settled music that puts the room at ease — unhurried and restful. Distinguishing
+  description: 'Peaceful, serene, settled music that puts the room at ease, unhurried and restful. Distinguishing
     trait: plain serenity, unlike Smooth''s polished cocktail elegance and Cool''s detached, cerebral
     restraint.'
-  source: 'SDTS mood-coverage review (2026-06): everyday affect missing from the grid — no value captures
+  source: 'SDTS mood-coverage review (2026-06): everyday affect missing from the grid, no value captures
     plain restful serenity.'
   display:
     code: CLM
@@ -451,10 +451,10 @@ values:
   - Uplifting
   energy: 6
   valence: 8
-  description: 'Optimistic, uplifting music that feels like things are looking up — a warm forward lift
+  description: 'Optimistic, uplifting music that feels like things are looking up, a warm forward lift
     toward something better. Distinguishing trait: rising optimism and anticipation, unlike Joyful''s
     in-the-moment, arc-free happiness.'
-  source: 'SDTS mood-coverage review (2026-06): everyday affect missing from the grid — Joyful covers
+  source: 'SDTS mood-coverage review (2026-06): everyday affect missing from the grid, Joyful covers
     present happiness, not forward-looking optimism.'
   display:
     code: HOP

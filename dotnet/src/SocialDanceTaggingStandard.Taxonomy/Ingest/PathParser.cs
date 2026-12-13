@@ -4,7 +4,7 @@ namespace SocialDanceTaggingStandard.Taxonomy.Ingest;
 
 /// <summary>
 /// The PARSE stage of path ingest: turns a relative path string into a captured field dictionary plus a
-/// list of unrecognised tail tokens. Pure — no file I/O, no vocabulary mutation, no sync object. The MAP
+/// list of unrecognised tail tokens. Pure: no file I/O, no vocabulary mutation, no sync object. The MAP
 /// stage (token → SDTS value) is the existing <see cref="IngestMapper"/>. See
 /// <c>docs/superpowers/specs/2026-06-25-path-filename-ingest-design.md</c>.
 /// </summary>
@@ -99,7 +99,7 @@ public static partial class PathParser
         }
     }
 
-    /// <summary>A heuristic for "this trailing token looks like a code worth auditing" — governs ONLY the
+    /// <summary>A heuristic for "this trailing token looks like a code worth auditing": governs ONLY the
     /// <see cref="PathCapture.Unmapped"/> list, never a dimension assignment.</summary>
     private static bool LooksLikeCode(string t)
         => t.Length <= 5 && (t.All(char.IsUpper) || t.Any(char.IsDigit) || (t.All(char.IsLower) && t.Length <= 3));

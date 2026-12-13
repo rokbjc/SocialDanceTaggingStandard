@@ -1,8 +1,8 @@
 namespace SocialDanceTaggingStandard.Taxonomy;
 
 /// <summary>
-/// A single canonical value in a taxonomy dimension — e.g. the genre <c>"Swing"</c> or the
-/// dance <c>"Lindy Hop"</c> — together with its aliases and dimension-specific attributes.
+/// A single canonical value in a taxonomy dimension: e.g. the genre <c>"Swing"</c> or the
+/// dance <c>"Lindy Hop"</c>: together with its aliases and dimension-specific attributes.
 /// </summary>
 public sealed class VocabularyTerm
 {
@@ -55,7 +55,7 @@ public sealed class VocabularyTerm
         => new VocabularyTerm(Id, Canonical, aliases, Deprecated, Attributes, Display);
 
     /// <summary>Returns a copy with replaced display metadata (used by personal-profile color/label
-    /// overrides). Presentation only — the canonical (the hashed value) is unchanged.</summary>
+    /// overrides). Presentation only: the canonical (the hashed value) is unchanged.</summary>
     public VocabularyTerm WithDisplay(TermDisplay? display)
         => new VocabularyTerm(Id, Canonical, Aliases, Deprecated, Attributes, display);
 
