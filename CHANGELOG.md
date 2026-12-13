@@ -6,6 +6,11 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Changed
+- **One MP4 home per field.** `rating` is the `rate` atom (0-100, 10 per half-star) and `bpm` is `tmpo`; the
+  alternatives `RATING` and `BPM` are gone from `data/fields.yaml`. The new **MP4 atoms** rule requires one `data`
+  atom per field, because MediaMonkey deletes every `data` atom after the first when it saves a file.
+
 ## [0.1.0-beta.2] - 2026-12-12
 
 ### Added

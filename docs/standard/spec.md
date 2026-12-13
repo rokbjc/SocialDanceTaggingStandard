@@ -28,6 +28,13 @@ satisfies all of the following:
   mirror, not an independent source of truth.
 - **Multi-value encoding.** A multi-value field MUST be encoded as a single `; ` (semicolon-space) delimited
   string; readers MUST split on `; ` and SHOULD tolerate stray surrounding whitespace.
+- **MP4 atoms.** In MP4, a field's home is the atom its `mp4` entry names in
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml); a writer
+  MUST NOT write the field to a second MP4 atom, except a mirror for a specific tool. A writer MUST store the
+  value in exactly one `data` atom, so a multi-value field is one `; ` delimited string there too, including in
+  `©gen` and `MOOD`. Some tools keep only the first `data` atom: MediaMonkey 2024 reads the first one and deletes
+  the others when it saves the file. A reader that finds several `data` atoms in a multi-value field SHOULD treat
+  each as a further value, in file order.
 - **Time unit.** Every time-valued field MUST be an integer number of milliseconds.
 - **Frozen frames.** An implementation MUST NOT rename a frame it does not own: the `COMM:Songs-DB_*` columns
   and any private frame of another tool. It reads and writes them under their existing names.
@@ -176,6 +183,7 @@ standard star rating, while `energy`, `valence` and `danceability` are a plain 1
   tag would shadow it and break every other tagger that reads `POPM`. Because a rating's value is a star
   count carried in `POPM` (not an SDTS field shape), `rating` is deliberately **not** in
   `data/field-constraints.yaml` or the validation vectors — the POPM-byte ↔ half-star mapping is its contract.
+  In MP4 the same rating is the `rate` atom: an integer 0-100 as text, 10 per half-star (3.5 stars = `70`).
 - **`energy` / `valence` / `danceability`** are plain integers **1-10** in `TXXX:SDTS_*` (~5-6 = typical). Do
   **not** copy POPM's 0-255 byte — that is a POPM serialization quirk (lossy, app-specific thresholds,
   over-granular). The free TXXX field stores the plain number (e.g. `7`), and the conformance vectors validate

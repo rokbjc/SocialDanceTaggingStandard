@@ -25,6 +25,7 @@
 | **JRiver** | yes | define a Library Field whose Name = the `SDTS_*` description | round-trips natively; no mirror needed |
 | **Picard / foobar2000 / Mp3tag / Kid3 / MusicBee** | yes | nothing — they read `TXXX` by description | read **case-insensitively** (Picard mixed-case vs Mp3tag UPPERCASE footgun) |
 | **MediaMonkey 5** | as an *Extended Tag* only (not a column) | for a sortable **column**, write the `Songs-DB_Custom*` mirror too | MM writes `COMM` lang `XXX`; force a re-read after write (`PublishTagsRefresh`) |
+| **MediaMonkey 5, MP4 files** | as an *Extended Tag* only (not a column) | mirror to `----:com.apple.iTunes:CUSTOM1`..`CUSTOM10` or `OCCASION` | the `Songs-DB_*` names do not reach a column in MP4; the rating column is the `rate` atom |
 | **Apple Music / WMP / Plex / Emby** | no (fixed standard-frame readers) | rely on the standard-frame projection (genre / comment / grouping); `SDTS_*` rides in the file but is invisible there | accept invisibility |
 | **DJ tools (Serato / Traktor / Rekordbox / Mixxx)** | no | reuse the shared standard frames (`TKEY`, `TBPM`, genre, comment) they already read | never treat their cue/grid DB as truth (it's proprietary + out-of-file) |
 

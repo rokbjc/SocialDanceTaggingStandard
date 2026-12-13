@@ -159,6 +159,16 @@
     does not read `unmapped`, so no vector exercises the report.
   source: requirements/standard.md
 
+- id: STD-F-15
+  kind: requirement
+  title: In MP4 a field has one home atom and its value is one data atom
+  status: met
+  evidence: >-
+    docs/standard/spec.md §Conformance "MP4 atoms"; the `mp4` entries of genre, mood, bpm and rating in
+    data/fields.yaml name one home atom each. A manual test on 2026-12-13 with MediaMonkey 2024.2.2.3223 showed
+    that it keeps only the first `data` atom on save. No conformance vector and no MP4 binding exercises the rule.
+  source: requirements/standard.md
+
 - id: STD-N-01
   kind: requirement
   title: Spec, field registry and vocabulary are mutually consistent, with no drift
