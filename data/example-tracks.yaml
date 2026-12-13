@@ -9,12 +9,12 @@ featured:
   ordinary:
     genre: Jazz
   tags:
-    genre: Big Band
     dance: Lindy Hop
     rhythmic_feel: Jazz Swing 8ths
-    song_form: AABA
-    vocality: Instrumental
+    genre: Big Band
     instrument_led: Trumpet
+    vocality: Instrumental
+    song_form: AABA
   # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
   sections:
   - {name: Intro, detail: piano, bars: 4, loudness: 14}

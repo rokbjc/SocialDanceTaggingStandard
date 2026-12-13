@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the marked parts of the start page (docs/README.md) and its picture (docs/images/track.svg).
+"""Generate the marked parts of the start page (docs/README.md) and its pictures (docs/images/).
 
 Sources: data/example-tracks.yaml, data/fields.yaml and data/vocabulary/. The text outside the marker
 comments is written by hand.
@@ -13,17 +13,25 @@ import sys
 
 import yaml
 from _field_dimensions import backing_dimension
-from _track_picture import track_picture
+from _track_picture import record_picture, track_picture
 from gen_field_docs import FIELDS_YAML, QUESTION_GROUPS, ROOT, first_sentence, folder_for
 from gen_field_docs import slug as group_slug
 from gen_vocab_docs import load
 from gen_vocab_docs import slug as term_slug
 
 START_PAGE = ROOT / "docs" / "README.md"
-TRACK_PICTURE = ROOT / "docs" / "images" / "track.svg"
+PICTURES = ROOT / "docs" / "images"
 EXAMPLES = ROOT / "data" / "example-tracks.yaml"
 TYPICAL_FIELDS = ("dance", "genre", "rhythmic_feel")
 
+FIELD_QUESTIONS = {
+    "dance": "Which dance is it for?",
+    "rhythmic_feel": "How does it move?",
+    "genre": "What is it?",
+    "instrument_led": "Who leads?",
+    "vocality": "Does anyone sing?",
+    "song_form": "How is it built?",
+}
 GROUP_QUESTIONS = {
     "Which dance, and when": "What do I play it for?",
     "Tempo & groove": "How fast is it, and how does it move?",
@@ -45,11 +53,18 @@ def link(text: str, target: str, tooltip: str) -> str:
     return f'[{text}]({target} "{title}")'
 
 
-def field_link(field_id: str) -> str:
+def field_page(field_id: str) -> str:
+    return f"standard/fields/{folder_for(field_id)}/{field_id}.md"
+
+
+def field_summary(field_id: str) -> str:
     field = fields()[field_id]
-    name = re.sub(r"\s*\(.*?\)", "", field["display_name"])
-    return link(name, f"standard/fields/{folder_for(field_id)}/{field_id}.md",
-                first_sentence(field.get("dj_use") or field["description"]))
+    return first_sentence(field.get("dj_use") or field["description"])
+
+
+def field_link(field_id: str) -> str:
+    name = re.sub(r"\s*\(.*?\)", "", fields()[field_id]["display_name"])
+    return link(name, field_page(field_id), field_summary(field_id))
 
 
 @functools.cache
@@ -76,10 +91,18 @@ def value_link(field_id: str, value: str) -> str:
 
 
 def featured_track(track: dict) -> str:
-    rows = [f"| {field_link(field_id)} | {track['ordinary'].get(field_id, '')} | {value_link(field_id, value)} |"
-            for field_id, value in track["tags"].items()]
-    return "\n".join([f"**[{track['artist']}: {track['title']}]({track['link']})** ({track['year']})", "",
-                      "| | Ordinary tags | With SDTS |", "|---|---|---|", *rows])
+    """The record beside the questions of a DJ and the answers in its tags."""
+    answers = []
+    for field_id, value in track["tags"].items():
+        question = link(FIELD_QUESTIONS[field_id], field_page(field_id), field_summary(field_id))
+        answers.append(f"- {question} **{value_link(field_id, value)}**")
+    return "\n".join(['<div class="sdts-hero" markdown="1">', '<div class="sdts-hero__record" markdown="1">', "",
+                      f"[![{track['artist']}: {html.escape(track['title'])} ({track['year']})](images/record.svg)]"
+                      f"({track['link']})", "",
+                      f"An ordinary tag only says: {track['ordinary']['genre']}", "",
+                      "</div>", '<div class="sdts-hero__answers" markdown="1">', "",
+                      *answers, "",
+                      "</div>", "</div>"])
 
 
 def typical_tracks(tracks: list[dict]) -> str:
@@ -117,9 +140,12 @@ def main() -> None:
                           ("typical-tracks", typical_tracks(examples["typical"]))):
         text = replace_part(text, name, content)
     START_PAGE.write_text(text, encoding="utf-8", newline="\n")
-    TRACK_PICTURE.parent.mkdir(exist_ok=True)
-    TRACK_PICTURE.write_text(track_picture(examples["featured"]["sections"]), encoding="utf-8", newline="\n")
-    print(f"Wrote the start page ({len(examples['typical'])} typical tracks) and {TRACK_PICTURE.name}")
+    featured = examples["featured"]
+    PICTURES.mkdir(exist_ok=True)
+    for name, picture in (("record.svg", record_picture(featured["artist"], featured["title"], featured["year"])),
+                          ("track.svg", track_picture(featured["sections"]))):
+        (PICTURES / name).write_text(picture, encoding="utf-8", newline="\n")
+    print(f"Wrote the start page ({len(examples['typical'])} typical tracks) and its pictures")
 
 
 if __name__ == "__main__":

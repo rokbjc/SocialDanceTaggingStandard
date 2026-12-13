@@ -1,6 +1,10 @@
-"""The picture on the start page: the sections of a track on a line of bars. The wave is drawn, not measured."""
+"""The pictures on the start page: a record, and the sections of a track on a line of bars.
+
+The wave is drawn, not measured.
+"""
 from __future__ import annotations
 
+import html
 from collections.abc import Iterator
 
 WIDTH, HEIGHT = 720, 226
@@ -15,6 +19,27 @@ COLOUR = {"A": "#4568b2", "B": "#c76a14"}
 
 def _text(x: float, y: int, text: str, *, anchor: str = "middle", attributes: str = "") -> str:
     return f'<text x="{x:.1f}" y="{y}" text-anchor="{anchor}"{attributes}>{text}</text>'
+
+
+def record_picture(artist: str, title: str, year: int) -> str:
+    artist, title = html.escape(artist), html.escape(title)
+    grooves = [f'<circle cx="120" cy="120" r="{r}" fill="none" stroke="#3a3a40" stroke-width="0.8"/>'
+               for r in range(58, 114, 5)]
+    return "\n".join([
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" '
+        'font-family="-apple-system,Segoe UI,sans-serif" text-anchor="middle">',
+        f"<title>{artist}: {title} ({year})</title>",
+        '<circle cx="120" cy="120" r="119" fill="#17171a" stroke="#4a4a52"/>',
+        *grooves,
+        # Two opposite wedges of reflected light.
+        '<path d="M120 120 L62 20 A116 116 0 0 1 92 8 Z M120 120 L178 220 A116 116 0 0 1 148 232 Z" '
+        'fill="#ffffff" opacity="0.09"/>',
+        '<circle cx="120" cy="120" r="54" fill="#c76a14"/>',
+        f'<text x="120" y="98" font-size="11" font-weight="600" fill="#ffffff">{title}</text>',
+        '<circle cx="120" cy="120" r="4" fill="#f7f7f5"/>',
+        f'<text x="120" y="142" font-size="10" fill="#ffffff">{artist}</text>',
+        f'<text x="120" y="156" font-size="10" fill="#ffffff">{year}</text>',
+        "</svg>", ""])
 
 
 def track_picture(sections: list[dict]) -> str:
