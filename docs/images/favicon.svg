@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 3.5 94 94" role="img" aria-label="SDTS">
+  <style>
+    .line { stroke: #20242e }
+    .head { fill: #20242e }
+    @media (prefers-color-scheme: dark) {
+      .line { stroke: #f2f2ee }
+      .head { fill: #f2f2ee }
+    }
+  </style>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#d9731a" stroke-width="10" d="M74 32 64 92"/>
+    <path class="line" stroke-width="10" d="M36 32 26 92"/>
+    <path class="line" stroke-width="8" d="M18 50h66M14 72h66"/>
+  </g>
+  <circle class="head" cx="39" cy="13" r="9"/>
+  <circle fill="#d9731a" cx="77" cy="13" r="9"/>
+</svg>
