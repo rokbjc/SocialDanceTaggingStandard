@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it once. Orange strokes
 
 ## On record
 
-**Professor Longhair: Tipitina (1953).** Follow the left hand of the piano. Its stuttering, uneven rhythm carries the song, while the right hand rolls freely over it.
+**Professor Longhair: Mardi Gras in New Orleans (1949).** Listen to the piano: an uneven Cuban rhythm comes back again and again under the blues. Try to clap the three uneven notes of the pattern along with it.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/uVX_H0qWi60?start=0" title="Professor Longhair: Tipitina (1953)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/_fZX9ZT5rP4?start=0" title="Professor Longhair: Mardi Gras in New Orleans (1949)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

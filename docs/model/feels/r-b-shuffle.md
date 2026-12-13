@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 ## On record
 
-**Wilbert Harrison: Kansas City (1959).** A relaxed, rolling beat at a middle tempo. Listen to the short notes before the beat and clap on 2 and 4.
+**The Dominoes: Sixty Minute Man (1951).** A favourite of Carolina Shag dancers. The low voice leads, and the strong 2 and 4 keep your triple steps in time.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/Oj5drFXNnEI?start=0" title="Wilbert Harrison: Kansas City (1959)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/09EarjR-UPU?start=0" title="The Dominoes: Sixty Minute Man (1951)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

@@ -16,9 +16,9 @@ Two bars (4 beats) are drawn, because the snare often rolls into a new bar. The 
 
 ## On record
 
-**Real Orquesta Sinfónica de Sevilla: España cañí (1998).** The best known paso doble on ballroom floors. After the dramatic opening, march in place: the strong first beats and the sudden accents show where dancers stamp or hold a pose.
+**Manolo Escobar: Y viva España (1973).** The party side of the paso doble, for couples at a Spanish festival. Listen to the plain march under the voice and put one step on every beat.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/XBkzLXlip6A?start=0" title="Real Orquesta Sinfónica de Sevilla: España cañí (1998)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/AbZSxiKVqmE?start=0" title="Manolo Escobar: Y viva España (1973)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

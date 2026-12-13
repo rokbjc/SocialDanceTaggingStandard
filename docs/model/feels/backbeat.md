@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 ## On record
 
-**Michael Jackson: Billie Jean (1982).** The song opens with the drums, and they play this very pattern: bass drum on 1 and 3, snare on 2 and 4, even hi-hat. The bass line is its own.
+**Wilson Pickett: In the Midnight Hour (1965).** After the short opening by the horns, wait for the snare on 2 and 4. It comes a tiny bit late, and this makes the beat feel heavy and relaxed.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/Kr4EQDVETuA?start=0" title="Michael Jackson: Billie Jean (1982)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/Il-usrZxGns?start=0" title="Wilson Pickett: In the Midnight Hour (1965)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

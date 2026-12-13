@@ -16,9 +16,9 @@ Two bars (4 beats) are drawn, because the pattern of the small drum takes two ba
 
 ## On record
 
-**Quinho &amp; Salgueiro: Peguei um Ita no Norte (1992).** The parade song of a samba school from Rio, with its whole drum group. When all the drums play, listen to the big drums answering each other below and the wall of small drums above.
+**Beth Carvalho: Vou Festejar (1978).** A carnival hit for a whole crowd to sing and dance, with players from a carnival group in Rio. Listen to the low drum for the two beats, and to the small drums and hand drums that fill the space between.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/Ic1bI1V5x10?start=0" title="Quinho &amp; Salgueiro: Peguei um Ita no Norte (1992)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/KGcn2rxWJAo?start=0" title="Beth Carvalho: Vou Festejar (1978)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

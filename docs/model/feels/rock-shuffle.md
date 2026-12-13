@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 ## On record
 
-**Eagles: Heartache Tonight (1979).** The drums and claps give you a plain, heavy shuffle. Clap on 2 and 4 and feel the short note before each beat.
+**Fleetwood Mac: Don&#x27;t Stop (1977).** Once the full band is in, the drums play a clean, steady shuffle. Listen to the long and short between the beats on 2 and 4.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/jBte_o5JpJA?start=0" title="Eagles: Heartache Tonight (1979)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/0hGhl7ki3HM?start=0" title="Fleetwood Mac: Don&#x27;t Stop (1977)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

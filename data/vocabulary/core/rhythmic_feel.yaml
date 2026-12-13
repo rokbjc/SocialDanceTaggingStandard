@@ -281,8 +281,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/backbeat.mp3
-    youtube: https://www.youtube.com/watch?v=Kr4EQDVETuA
-    youtube_label: 'Michael Jackson: Billie Jean (1982)'
+    youtube: https://www.youtube.com/watch?v=Il-usrZxGns
+    youtube_label: 'Wilson Pickett: In the Midnight Hour (1965)'
 - id: straight-4
   canonical: Straight 4
   cluster: straight
@@ -368,8 +368,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/two-beat.mp3
-    youtube: https://www.youtube.com/watch?v=cxsNMSL3d1k
-    youtube_label: 'Golden Gate Orchestra: Charleston (1925)'
+    youtube: https://www.youtube.com/watch?v=eDdCw6YldN4
+    youtube_label: 'Ansambel bratov Avsenik: Na Golici (1955)'
 - id: latin-clave
   canonical: Latin Clave
   cluster: latin
@@ -684,8 +684,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/rock-shuffle.mp3
-    youtube: https://www.youtube.com/watch?v=jBte_o5JpJA
-    youtube_label: 'Eagles: Heartache Tonight (1979)'
+    youtube: https://www.youtube.com/watch?v=0hGhl7ki3HM
+    youtube_label: 'Fleetwood Mac: Don''t Stop (1977)'
 - id: rb-shuffle
   canonical: R&B Shuffle
   cluster: shuffle
@@ -709,8 +709,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/rb-shuffle.mp3
-    youtube: https://www.youtube.com/watch?v=Oj5drFXNnEI
-    youtube_label: 'Wilbert Harrison: Kansas City (1959)'
+    youtube: https://www.youtube.com/watch?v=09EarjR-UPU
+    youtube_label: 'The Dominoes: Sixty Minute Man (1951)'
 - id: blues-shuffle
   canonical: Blues Shuffle
   cluster: shuffle
@@ -783,8 +783,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/delta-shuffle.mp3
-    youtube: https://www.youtube.com/watch?v=XKVz4mzvbLY
-    youtube_label: 'Robert Johnson: Sweet Home Chicago (1936)'
+    youtube: https://www.youtube.com/watch?v=LG95MseHfgA
+    youtube_label: 'Muddy Waters: I Can''t Be Satisfied (1948)'
 - id: western-swing-shuffle
   canonical: Western Swing Shuffle
   cluster: shuffle
@@ -862,8 +862,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/nola-rhumba.mp3
-    youtube: https://www.youtube.com/watch?v=uVX_H0qWi60
-    youtube_label: 'Professor Longhair: Tipitina (1953)'
+    youtube: https://www.youtube.com/watch?v=_fZX9ZT5rP4
+    youtube_label: 'Professor Longhair: Mardi Gras in New Orleans (1949)'
 - id: bebop
   canonical: Bebop
   cluster: swing
@@ -888,8 +888,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/bebop.mp3
-    youtube: https://www.youtube.com/watch?v=bVJ6Cckvh28
-    youtube_label: 'Dizzy Gillespie: Oop Bop Sh''Bam (1946)'
+    youtube: https://www.youtube.com/watch?v=OKQcgu8dbuw
+    youtube_label: 'Charlie Parker: Ornithology (1946)'
 - id: hard-bop
   canonical: Hard Bop Swing
   cluster: swing
@@ -1095,8 +1095,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/paso-doble-march.mp3
-    youtube: https://www.youtube.com/watch?v=XBkzLXlip6A
-    youtube_label: 'Real Orquesta Sinfónica de Sevilla: España cañí (1998)'
+    youtube: https://www.youtube.com/watch?v=AbZSxiKVqmE
+    youtube_label: 'Manolo Escobar: Y viva España (1973)'
 - id: samba-batucada
   canonical: Samba (Batucada)
   cluster: brazilian
@@ -1118,8 +1118,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/samba-batucada.mp3
-    youtube: https://www.youtube.com/watch?v=Ic1bI1V5x10
-    youtube_label: 'Quinho & Salgueiro: Peguei um Ita no Norte (1992)'
+    youtube: https://www.youtube.com/watch?v=KGcn2rxWJAo
+    youtube_label: 'Beth Carvalho: Vou Festejar (1978)'
 - id: tango-marcato
   canonical: Tango Marcato
   cluster: tango

@@ -16,9 +16,9 @@ Two bars (8 beats) are drawn. The cymbal pattern fits into them four times. The 
 
 ## On record
 
-**Dizzy Gillespie: Oop Bop Sh&#x27;Bam (1946).** Listen under the voice and the horns. The cymbal keeps running, while single drum strokes fall where you do not expect them.
+**Charlie Parker: Ornithology (1946).** Tap your foot to the even bass, then listen to the saxophone. Its quick lines often start and stop between your taps. Good for fast feet.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/bVJ6Cckvh28?start=0" title="Dizzy Gillespie: Oop Bop Sh&#x27;Bam (1946)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/OKQcgu8dbuw?start=0" title="Charlie Parker: Ornithology (1946)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

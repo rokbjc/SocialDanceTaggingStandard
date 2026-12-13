@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 ## On record
 
-**Golden Gate Orchestra: Charleston (1925).** Listen below the tune for the low notes on 1 and 3 and the short chords between them. They keep the bounce going while the melody plays the uneven Charleston rhythm.
+**Ansambel bratov Avsenik: Na Golici (1955).** A polka shows the pattern very plainly. Listen under the tune: the bass plays the low note and a short chord answers it.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/cxsNMSL3d1k?start=0" title="Golden Gate Orchestra: Charleston (1925)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/eDdCw6YldN4?start=0" title="Ansambel bratov Avsenik: Na Golici (1955)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

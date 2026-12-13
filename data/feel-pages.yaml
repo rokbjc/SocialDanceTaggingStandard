@@ -150,7 +150,7 @@
   - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: true, hits: "X. .. X. ..", words: ["boom"]}
   - {name: "Hi-hat", role: "even notes, two in each beat", voice: hat, key: false, hits: "xx xx xx xx"}
   - {name: "Bass", role: "a simple line, different in every song", voice: bass, key: false, hits: "X- .x X- x-", notes: [40, 40, 43, 45]}
-  record: "The song opens with the drums, and they play this very pattern: bass drum on 1 and 3, snare on 2 and 4, even hi-hat. The bass line is its own."
+  record: "After the short opening by the horns, wait for the snare on 2 and 4. It comes a tiny bit late, and this makes the beat feel heavy and relaxed."
 
 - feel: "Straight 4"
   bpm: 112
@@ -206,7 +206,7 @@
   - {name: "Banjo", role: "the short answer on 2 and 4", voice: guitar, key: true, hits: ".. X. .. X.", notes: [[60, 64, 67], [60, 64, 67]], words: ["pah"]}
   - {name: "Bass drum", role: "plays together with the bass", voice: kick, key: false, hits: "X. .. X. .."}
   - {name: "Woodblock", role: "a dry click together with the banjo", voice: woodblock, key: false, hits: ".. x. .. x."}
-  record: "Listen below the tune for the low notes on 1 and 3 and the short chords between them. They keep the bounce going while the melody plays the uneven Charleston rhythm."
+  record: "A polka shows the pattern very plainly. Listen under the tune: the bass plays the low note and a short chord answers it."
 
 - feel: "Latin Clave"
   bpm: 188
@@ -428,7 +428,7 @@
   - {name: "Bass drum", role: "1 and 3, with a push before each", voice: kick, key: true, hits: "X.. ..x X.. ..x"}
   - {name: "Hi-hat", role: "follows the guitar", voice: hat, key: false, hits: "X.x X.x X.x X.x"}
   - {name: "Bass guitar", role: "one low note, again and again", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [40, 40, 40, 40]}
-  record: "The drums and claps give you a plain, heavy shuffle. Clap on 2 and 4 and feel the short note before each beat."
+  record: "Once the full band is in, the drums play a clean, steady shuffle. Listen to the long and short between the beats on 2 and 4."
 
 - feel: "R&B Shuffle"
   bpm: 124
@@ -448,7 +448,7 @@
   - {name: "Piano", role: "short chords just before the beat", voice: piano, key: false, hits: "..x ..x ..x ..x", notes: [[59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67]]}
   - {name: "Double bass", role: "walks, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 52]}
   - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
-  record: "A relaxed, rolling beat at a middle tempo. Listen to the short notes before the beat and clap on 2 and 4."
+  record: "A favourite of Carolina Shag dancers. The low voice leads, and the strong 2 and 4 keep your triple steps in time."
 
 - feel: "Blues Shuffle"
   bpm: 100
@@ -502,7 +502,7 @@
   - {name: "Guitar, low strings", role: "the droning long and short", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47], [40, 47], [40, 49], [40, 49], [40, 47], [40, 47], [40, 49], [40, 49]], words: ["DUM", "da"]}
   - {name: "Foot", role: "stamps every beat", voice: kick, key: false, hits: "x.. x.. x.. x.."}
   - {name: "Guitar, high strings", role: "answers the voice, often with a slide", voice: guitar, key: false, hits: "... ... xxx X--", notes: [68, 68, 68, 71]}
-  record: "One man and one guitar. After the short opening, listen under the singing: the low strings rock between two sounds, long and short, and they are the whole rhythm section."
+  record: "Only a slide guitar, a double bass and a voice. Listen to the bass: the strings slap against the wood and make the shuffle without any drums, while the slide guitar whines above."
 
 - feel: "Western Swing Shuffle"
   bpm: 140
@@ -561,7 +561,7 @@
   - {name: "Piano, right hand", role: "rolling blues chords, different every time", voice: piano, key: false, hits: "x. xx .x x.", notes: [[72, 76], [72, 76], [70, 76], [72, 76], [67, 72]]}
   - {name: "Snare drum", role: "fills the gaps like in a street parade", voice: snare, key: false, hits: ".x .. x. .x"}
   - {name: "Bass drum", role: "pushes with the bass", voice: kick, key: false, hits: "X. .x .. x."}
-  record: "Follow the left hand of the piano. Its stuttering, uneven rhythm carries the song, while the right hand rolls freely over it."
+  record: "Listen to the piano: an uneven Cuban rhythm comes back again and again under the blues. Try to clap the three uneven notes of the pattern along with it."
 
 - feel: "Bebop"
   bpm: 220
@@ -580,7 +580,7 @@
   - {name: "Snare drum", role: "short comments from the left hand", voice: snare, key: true, hits: "... ..x ... ... ..x ... ... ..."}
   - {name: "Double bass", role: "walks quickly on every beat", voice: bass, key: false, hits: "X-- X-- X-- X-- X-- X-- X-- X--", notes: [43, 47, 50, 52, 48, 47, 45, 42]}
   - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: hat, key: false, hits: "... x.. ... x.. ... x.. ... x.."}
-  record: "Listen under the voice and the horns. The cymbal keeps running, while single drum strokes fall where you do not expect them."
+  record: "Tap your foot to the even bass, then listen to the saxophone. Its quick lines often start and stop between your taps. Good for fast feet."
 
 - feel: "Hard Bop Swing"
   bpm: 140
@@ -745,7 +745,7 @@
   - {name: "Snare drum", role: "crisp march strokes and a short roll, one typical version", voice: snare, key: true, hits: "X.xx x.x. X.xx xxxx"}
   - {name: "Tuba", role: "low notes on both beats", voice: bass, key: false, hits: "X-.. x-.. X-.. x-..", notes: [40, 47, 40, 47]}
   - {name: "Horns", role: "short chords between the beats", voice: piano, key: false, hits: "..x. ..x. ..x. ..x.", notes: [[59, 64, 68], [59, 64, 68], [59, 64, 68], [59, 64, 68]]}
-  record: "The best known paso doble on ballroom floors. After the dramatic opening, march in place: the strong first beats and the sudden accents show where dancers stamp or hold a pose."
+  record: "The party side of the paso doble, for couples at a Spanish festival. Listen to the plain march under the voice and put one step on every beat."
 
 - feel: "Samba (Batucada)"
   bpm: 112
@@ -762,7 +762,7 @@
   - {name: "Surdo (big drum)", role: "two beats, the second one heavy", voice: surdo, key: true, hits: "x... X... x... X...", words: ["tum", "TUM"]}
   - {name: "Tamborim (small high drum)", role: "dances around the beat", voice: bongo, key: true, hits: "X.X. XX.X .X.X .XX.", words: ["te", "te", "te", "le", "te", "te", "te", "te", "le"]}
   - {name: "Shaker (ganzá)", role: "never stops, four in each beat", voice: shaker, key: false, hits: "Xxxx Xxxx Xxxx Xxxx"}
-  record: "The parade song of a samba school from Rio, with its whole drum group. When all the drums play, listen to the big drums answering each other below and the wall of small drums above."
+  record: "A carnival hit for a whole crowd to sing and dance, with players from a carnival group in Rio. Listen to the low drum for the two beats, and to the small drums and hand drums that fill the space between."
 
 - feel: "Tango Marcato"
   bpm: 126

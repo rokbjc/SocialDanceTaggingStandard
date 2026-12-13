@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice, and its long 
 
 ## On record
 
-**Robert Johnson: Sweet Home Chicago (1936).** One man and one guitar. After the short opening, listen under the singing: the low strings rock between two sounds, long and short, and they are the whole rhythm section.
+**Muddy Waters: I Can&#x27;t Be Satisfied (1948).** Only a slide guitar, a double bass and a voice. Listen to the bass: the strings slap against the wood and make the shuffle without any drums, while the slide guitar whines above.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/XKVz4mzvbLY?start=0" title="Robert Johnson: Sweet Home Chicago (1936)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/LG95MseHfgA?start=0" title="Muddy Waters: I Can&#x27;t Be Satisfied (1948)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 
