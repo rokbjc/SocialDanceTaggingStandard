@@ -1,5 +1,6 @@
 # The hand-written part of a dance page; scripts/gen_dance_pages.py adds tempo, music and tracks from the vocabulary.
-# `videos`: `authentic` shows the dancers of the era, `modern` shows today's dancers. `spare` replaces `id` when the
+# `videos`: `authentic` shows the dancers of the era, `modern` shows today's dancers. Both show social
+# dancing that an ordinary couple can do: no aerials, no choreography, no contest. `spare` replaces `id` when the
 # video disappears. `start` is in seconds.
 
 - dance: Lindy Hop
@@ -8,19 +9,19 @@
     improvises to the band.
   videos:
     authentic:
-      id: dSAOV6XEjXA
-      spare: CV459PNdj2s
-      start: 38
-      title: Hellzapoppin'
-      year: 1941
-      caption: Whitey's Lindy Hoppers, with Frankie Manning and Norma Miller. A film scene, rehearsed and very fast.
-    modern:
-      id: e_tI30quxvQ
-      spare: xH9FUDqMT4A
+      id: CV459PNdj2s
+      spare: ByEzObz2BDw
       start: 8
-      title: International Lindy Hop Championships
-      year: 2023
-      caption: Frida Segerdahl and Skye Humphries, improvised to a live big band.
+      title: The Spirit Moves
+      year: 1950–51
+      caption: Dancers of the Savoy Ballroom, filmed by Mura Dehn. Mostly one couple at a time, with the others watching.
+    modern:
+      id: 1CyELFP2uLo
+      spare: FelMi3_D9m4
+      start: 401
+      title: A social night at Emerald Swing, Dublin
+      year: 2026
+      caption: A full floor and a live band. Some of the couples may be dancing Balboa.
   listen:
     - hear: A steady walk of four
       dance: Bass and drums mark every beat. The dancers' bounce goes down with each one.

@@ -4,12 +4,12 @@ A partner dance from Harlem's Savoy Ballroom. Partners swing away from each othe
 
 <div class="sdts-videos">
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/dSAOV6XEjXA?start=38" title="Hellzapoppin&#x27; (1941)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: Hellzapoppin&#x27; (1941)</strong><br>Whitey&#x27;s Lindy Hoppers, with Frankie Manning and Norma Miller. A film scene, rehearsed and very fast.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/CV459PNdj2s?start=8" title="The Spirit Moves (1950–51)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: The Spirit Moves (1950–51)</strong><br>Dancers of the Savoy Ballroom, filmed by Mura Dehn. Mostly one couple at a time, with the others watching.</figcaption>
 </figure>
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/e_tI30quxvQ?start=8" title="International Lindy Hop Championships (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: International Lindy Hop Championships (2023)</strong><br>Frida Segerdahl and Skye Humphries, improvised to a live big band.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/1CyELFP2uLo?start=401" title="A social night at Emerald Swing, Dublin (2026)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: A social night at Emerald Swing, Dublin (2026)</strong><br>A full floor and a live band. Some of the couples may be dancing Balboa.</figcaption>
 </figure>
 </div>
 
