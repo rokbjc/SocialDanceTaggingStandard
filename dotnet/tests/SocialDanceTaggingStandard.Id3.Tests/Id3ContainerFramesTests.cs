@@ -112,6 +112,46 @@ public sealed class Id3ContainerFramesTests
         Assert.Empty(tag.GetFrames("TMOO"));
     }
 
+    [Fact]
+    public void ALatin1Frame_TakesLettersLatin1Lacks()
+    {
+        var tag = new Id3v2Tag { Version = 4 };
+        tag.AddFrame(new TextInformationFrame("TPE1", TagLib.StringType.Latin1) { Text = ["Old"] });
+        tag.AddFrame(new UserTextInformationFrame("NOTE", TagLib.StringType.Latin1) { Text = ["Old"] });
+        tag.AddFrame(new CommentsFrame("Songs-DB_Custom1", "eng", TagLib.StringType.Latin1) { Text = "Old" });
+
+        tag.SetArtists(["Dvořák"]);
+        new Id3UserTextSource(tag).Set(new("NOTE"), "Dvořák");
+        new Id3CommentSource(tag, new Id3Language("eng")).Set(new("Songs-DB_Custom1"), "Dvořák");
+
+        var reparsed = new Id3v2Tag(tag.Render());
+        Assert.Equal(["Dvořák"], reparsed.GetArtists());
+        Assert.Equal("Dvořák", new Id3UserTextSource(reparsed).Get(new("NOTE")));
+        Assert.Equal("Dvořák", new Id3CommentSource(reparsed, new Id3Language("eng")).Get(new("Songs-DB_Custom1")));
+    }
+
+    [Fact]
+    public void AnEmptyArtist_RemovesTheFrame()
+    {
+        var tag = new Id3v2Tag();
+        tag.SetArtists(["A"]);
+
+        tag.SetArtists([""]);
+
+        Assert.Empty(tag.GetFrames("TPE1"));
+    }
+
+    [Fact]
+    public void InvolvedPeople_UseTheNamedRoles_AndKeepOthers()
+    {
+        var tag = new Id3v2Tag();
+
+        tag.SetInvolvedPeople([new("Mixer", "A"), new("DJMIXER", "B"), new("Mastering Engineer", "C")]);
+
+        Assert.Equal(["mix", "A", "DJ-mix", "B", "Mastering Engineer", "C"], TextOf(tag, "TIPL"));
+        Assert.Equal([new("mix", "A"), new("DJ-mix", "B"), new("Mastering Engineer", "C")], tag.GetInvolvedPeople());
+    }
+
     private static IReadOnlyList<string> Read(string frameId, params string[] text)
     {
         var tag = new Id3v2Tag();

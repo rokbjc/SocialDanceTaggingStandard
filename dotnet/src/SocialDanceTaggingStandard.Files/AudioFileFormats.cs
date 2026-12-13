@@ -90,7 +90,7 @@ public sealed class AudioFileFormats
     }
 
     /// <summary>Opens <paramref name="file"/> as the record type of the caller, applies <paramref name="mutate"/>, saves
-    /// and closes. Nothing is saved when <paramref name="mutate"/> throws.</summary>
+    /// the container and closes it and the record. Nothing is saved when <paramref name="mutate"/> throws.</summary>
     public void Edit<TRecord>(FileInfo file, Func<ISdtsContainer, TRecord> wrap, Action<TRecord> mutate)
         where TRecord : notnull
     {
@@ -98,7 +98,9 @@ public sealed class AudioFileFormats
         ArgumentNullException.ThrowIfNull(mutate);
 
         using ISdtsContainer container = Open(file);
-        mutate(wrap(container));
+        TRecord record = wrap(container);
+        using var ownedRecord = record as IDisposable;
+        mutate(record);
         container.Save();
     }
 }

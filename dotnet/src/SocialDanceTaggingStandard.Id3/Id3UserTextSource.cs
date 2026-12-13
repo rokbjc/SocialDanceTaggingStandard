@@ -49,6 +49,8 @@ public sealed class Id3UserTextSource : ISdtsSource
         }
 
         var frame = UserTextInformationFrame.Get(_tag, key.Value, create: true);
+        // An existing frame keeps its own encoding, and Latin-1 loses letters such as ř.
+        frame.TextEncoding = TagLib.StringType.UTF8;
         frame.Text = [value];
     }
 }

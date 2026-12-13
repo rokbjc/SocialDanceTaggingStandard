@@ -275,13 +275,13 @@ SdtsFile.Edit(path, file =>
 {
     file.PlaybackStart = TimeSpan.FromSeconds(8);            // skip an 8 s spoken intro
     file.PlaybackStop  = TimeSpan.FromMilliseconds(195000); // hard cut at 3:15
-    file.EndingType    = EndingType.Definitive;
+    file.FadeOutDuration = TimeSpan.FromSeconds(2);         // ends at the cue-out
 });
 ```
 
-**Outcome.** The cue-in/cue-out and ending type travel *with the file* as plain `TXXX` scalars — readable by
+**Outcome.** The cue-in, cue-out and fade travel *with the file* as plain `TXXX` scalars — readable by
 any SDTS-aware player on any machine, unlike the DB-only equivalents in JRiver/iTunes. The `SdtsFile` gateway
-surfaces them as typed `TimeSpan?` / `EndingType?` accessors — no raw `SDTS_*` descriptions in consumer code.
+surfaces them as typed `TimeSpan?` accessors — no raw `SDTS_*` descriptions in consumer code.
 
 **Gaps.** `outro_duration`, `ending_type` and `fade_in_duration` are `proposed` in
 [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml):

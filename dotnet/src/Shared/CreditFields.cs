@@ -13,8 +13,8 @@ internal sealed class CreditFields(
 {
     internal IReadOnlyList<InvolvedPerson> ReadInvolvedPeople() =>
     [
-        .. CreditTagNames.Roles.SelectMany(role => ReadValues(role.Name).Select(person => new InvolvedPerson(role.Role, person))),
-        .. ReadValues(CreditTagNames.OtherRoles).Select(CreditText.Parse).Select(credit => new InvolvedPerson(credit.Credit, credit.Person)),
+        .. CreditTagNames.Roles.SelectMany(role => MultiValueText.Split(read(role.Name)).Select(person => new InvolvedPerson(role.Role, person))),
+        .. CreditText.Split(read(CreditTagNames.OtherRoles)).Select(CreditText.Parse).Select(credit => new InvolvedPerson(credit.Credit, credit.Person)),
     ];
 
     internal void WriteInvolvedPeople(IEnumerable<InvolvedPerson> people)
@@ -25,22 +25,20 @@ internal sealed class CreditFields(
 
         foreach ((_, TagKey name) in CreditTagNames.Roles)
         {
-            write(name, [.. byName[name].Select(person => person.Name)]);
+            write(name, MultiValueText.Split(byName[name].Select(person => person.Name)));
         }
 
-        write(CreditTagNames.OtherRoles, [.. byName[CreditTagNames.OtherRoles].Select(person => CreditText.Format(person.Name, person.Role))]);
+        write(CreditTagNames.OtherRoles, [.. byName[CreditTagNames.OtherRoles].SelectMany(person => CreditText.FormatEach(person.Name, person.Role))]);
     }
 
     internal IReadOnlyList<MusicianCredit> ReadMusicians() =>
-        [.. ReadValues(CreditTagNames.Musicians).Select(CreditText.Parse).Select(credit => new MusicianCredit(credit.Credit, credit.Person))];
+        [.. CreditText.Split(read(CreditTagNames.Musicians)).Select(CreditText.Parse).Select(credit => new MusicianCredit(credit.Credit, credit.Person))];
 
     internal void WriteMusicians(IEnumerable<MusicianCredit> credits) =>
         write(CreditTagNames.Musicians,
         [
             .. credits
                 .Where(credit => !string.IsNullOrWhiteSpace(credit.Name))
-                .Select(credit => CreditText.Format(credit.Name, credit.Instrument)),
+                .SelectMany(credit => CreditText.FormatEach(credit.Name, credit.Instrument)),
         ]);
-
-    private IReadOnlyList<string> ReadValues(TagKey name) => MultiValueText.Split(read(name));
 }

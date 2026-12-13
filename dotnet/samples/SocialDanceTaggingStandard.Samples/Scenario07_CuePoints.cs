@@ -34,11 +34,11 @@ internal static class CuePoints
             SdtsFile.EditId3(file, f =>
             {
                 f.PlaybackStart = TimeSpan.FromSeconds(8);
-                f.EndingType = EndingType.Definitive;
+                f.FadeOutDuration = TimeSpan.FromSeconds(2);
             });
 
             using var sdts = SdtsFile.OpenId3(file);
-            Console.WriteLine($"  [{file.Name}] wrote PlaybackStart={sdts.PlaybackStart?.TotalMilliseconds} ms, EndingType={sdts.EndingType}");
+            Console.WriteLine($"  [{file.Name}] wrote PlaybackStart={sdts.PlaybackStart?.TotalMilliseconds} ms, FadeOutDuration={sdts.FadeOutDuration?.TotalMilliseconds} ms");
         }
         catch (Exception ex)
         {

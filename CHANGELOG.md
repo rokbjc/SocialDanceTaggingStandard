@@ -46,6 +46,7 @@ All notable changes are documented here. Format follows
 
 ### Fixed
 - Saving an MP3 file no longer deletes its musician credits (`TMCL`).
+- Writing to an existing Latin-1 ID3 frame (`TXXX`, `COMM`) no longer loses letters that Latin-1 lacks.
 
 ## [0.1.0-beta.2] - 2026-12-12
 

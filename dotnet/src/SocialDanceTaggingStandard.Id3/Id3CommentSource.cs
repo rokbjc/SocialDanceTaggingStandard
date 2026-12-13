@@ -70,7 +70,7 @@ public sealed class Id3CommentSource : ISdtsSource
 
         if (preferred is not null)
         {
-            preferred.Text = value;
+            WriteText(preferred, value);
             return;
         }
 
@@ -80,11 +80,18 @@ public sealed class Id3CommentSource : ISdtsSource
         if (reuse is not null)
         {
             reuse.Language = _language;
-            reuse.Text = value;
+            WriteText(reuse, value);
             return;
         }
 
         CommentsFrame frame = CommentsFrame.Get(_tag, key.Value, _language, create: true);
+        WriteText(frame, value);
+    }
+
+    private static void WriteText(CommentsFrame frame, string value)
+    {
+        // An existing frame keeps its own encoding, and Latin-1 loses letters such as ř.
+        frame.TextEncoding = TagLib.StringType.UTF8;
         frame.Text = value;
     }
 

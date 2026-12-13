@@ -91,14 +91,28 @@ public sealed class FlacFileTests : IDisposable
     [Fact]
     public void AnId3Tag_IsKeptWithItsCredits_AndFillsMissingVorbisComments()
     {
-        var id3 = new Id3v2Tag { Version = 4, Title = "From ID3" };
-        id3.SetMusicianCredits([new MusicianCredit("piano", "Count Basie")]);
+        var id3 = new Id3v2Tag
+        {
+            Version = 4,
+            Title = "From ID3",
+            BeatsPerMinute = 180,
+            Performers = ["Count Basie"],
+            PerformersRole = ["piano"],
+        };
+        id3.SetLabels(["Decca"]);
+        id3.SetMoods(["Happy", "Playful"]);
+        id3.SetRating(196);
         SyntheticFlac.WriteWithoutComments(_file, Picture);
         File.WriteAllBytes(_file.FullName, [.. id3.Render().Data, .. File.ReadAllBytes(_file.FullName)]);
 
         SdtsFile.EditFlac(_file, sdts =>
         {
             Assert.Equal("From ID3", sdts.Container.Title);
+            Assert.Equal(180, sdts.Bpm);
+            Assert.Equal(["Decca"], sdts.Container.Labels);
+            Assert.Equal(["Happy", "Playful"], sdts.Container.Moods);
+            Assert.Equal([new MusicianCredit("piano", "Count Basie")], sdts.Container.MusicianCredits);
+            Assert.NotNull(sdts.Rating);
             sdts.Dances = ["Balboa"];
         });
 
@@ -106,6 +120,9 @@ public sealed class FlacFileTests : IDisposable
         var kept = (Id3v2Tag)file.GetTag(TagLib.TagTypes.Id3v2);
         Assert.Equal("From ID3", kept.Title);
         Assert.Equal([new MusicianCredit("piano", "Count Basie")], kept.GetMusicianCredits());
-        Assert.Equal(["Balboa"], ((TagLib.Ogg.XiphComment)file.GetTag(TagLib.TagTypes.Xiph)).GetField("SDTS_DANCES"));
+        var comments = (TagLib.Ogg.XiphComment)file.GetTag(TagLib.TagTypes.Xiph);
+        Assert.Equal(["Balboa"], comments.GetField("SDTS_DANCES"));
+        Assert.Equal(["180"], comments.GetField("BPM"));
+        Assert.Empty(comments.GetField("TEMPO"));
     }
 }

@@ -61,7 +61,7 @@ satisfies all of the following:
 
   A role matches a row as a whole, ignoring case; `mixer` and `djmixer` also match. In Vorbis comments each credit is
   one repeated field, in MP4 all values of one name are one `; ` delimited atom; a reader MUST accept both forms. A
-  value without a trailing `(...)` after a space is a person without an instrument or role. A person's name that itself
+  `; ` inside the parentheses belongs to the instrument or role and does not split the value. A value without a trailing `(...)` after a space is a person without an instrument or role. A person's name that itself
   ends in `(...)` therefore reads back as a credit. Writers SHOULD NOT put instrument players in `TIPL`. MediaMonkey
   2024 deletes `PERFORMER` from `.opus` files when it saves them; in `.flac` files it joins the values into one field.
 - **Record label.** The label is stored in `TPUB` (Vorbis `LABEL`, MP4 `LABEL`). A writer MUST NOT put it in `TALB`,

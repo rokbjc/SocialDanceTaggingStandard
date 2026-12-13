@@ -199,6 +199,23 @@ public sealed class OggFileTests : IDisposable
             SyntheticOpus.ReadComments(_file).Order(StringComparer.Ordinal));
     }
 
+    [Fact]
+    public void ADelimiterInACredit_DoesNotBreakIt()
+    {
+        SyntheticOpus.Write(_file, "PERFORMER=A (piano; organ); B (bass)", "INVOLVEDPEOPLE=C (x; D");
+
+        using (var file = new OggFile(_file))
+        {
+            Assert.Equal([new("piano; organ", "A"), new("bass", "B")], file.MusicianCredits);
+            Assert.Equal([new("", "C (x"), new("", "D")], file.InvolvedPeople);
+        }
+
+        SdtsFile.EditOgg(_file, sdts => sdts.Container.MusicianCredits = [new("vocal", "E; F")]);
+
+        Assert.Equal(["PERFORMER=E (vocal)", "PERFORMER=F (vocal)"],
+            SyntheticOpus.ReadComments(_file).Where(comment => comment.StartsWith("PERFORMER", StringComparison.Ordinal)));
+    }
+
     [Theory]
     [InlineData("Count Basie (piano)", "Count Basie", "piano")]
     [InlineData("Count Basie", "Count Basie", "")]

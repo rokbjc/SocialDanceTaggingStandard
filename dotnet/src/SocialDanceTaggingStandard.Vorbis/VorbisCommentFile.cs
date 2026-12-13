@@ -213,6 +213,8 @@ public abstract class VorbisCommentFile : ISdtsContainer
         GC.SuppressFinalize(this);
     }
 
+    private protected TagLib.File TagFile => _file;
+
     private protected long AudioLength => _file.InvariantEndPosition - _file.InvariantStartPosition;
 
     internal IReadOnlyList<string> ReadField(VorbisFieldName name) =>

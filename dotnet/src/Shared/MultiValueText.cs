@@ -3,7 +3,7 @@ namespace SocialDanceTaggingStandard.Shared;
 /// <summary>The <c>"; "</c>-joined text form of a multi-value field.</summary>
 internal static class MultiValueText
 {
-    private const string Delimiter = "; ";
+    internal const string Delimiter = "; ";
 
     internal static string Join(IEnumerable<string> values) => string.Join(Delimiter, values);
 

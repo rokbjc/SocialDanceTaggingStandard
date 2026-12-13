@@ -55,6 +55,7 @@ public static class Id3TaxonomyExtensions
                 Id3CommentDescription.Canonical.Value,
                 Id3Language.Unspecified.Value,
                 true);
+            frame.TextEncoding = StringType.UTF8;
             frame.Text = value ?? "";
         }
 
@@ -189,21 +190,29 @@ public static class Id3TaxonomyExtensions
             frame.Rating = (byte)Math.Clamp(value.Value, 0, 255);
         }
 
-        /// <summary>Involved people (TIPL): raw (role, name) pairs from the frame's alternating string list.</summary>
+        /// <summary>Involved people (TIPL) as (role, name) pairs. Another spelling of a role that SDTS names
+        /// (<c>Mixer</c>) reads as that role (<c>mix</c>); any other role reads as it is stored.</summary>
         public IReadOnlyList<InvolvedPerson> GetInvolvedPeople()
-            => [.. ReadPairs(tag, Id3Frames.TIPL.Value).Select(p => new InvolvedPerson(p.Key, p.Value))];
+            => [.. ReadPairs(tag, Id3Frames.TIPL).Select(p => new InvolvedPerson(CreditRoles.Normalize(p.Key), p.Value))];
 
-        /// <summary>Writes involved people to TIPL as an alternating (role, name) string list.</summary>
+        /// <summary>Writes involved people to TIPL as an alternating (role, name) string list, with the same role
+        /// spelling as <see cref="GetInvolvedPeople"/> returns.</summary>
         public void SetInvolvedPeople(IReadOnlyList<InvolvedPerson> people)
-            => WritePairs(tag, Id3Frames.TIPL.Value, people.Select(p => (p.Role, p.Name)));
+        {
+            ArgumentNullException.ThrowIfNull(people);
+            WritePairs(tag, Id3Frames.TIPL, people.Select(p => (CreditRoles.Normalize(p.Role), p.Name)));
+        }
 
         /// <summary>Musician credits (TMCL): raw (instrument, name) pairs.</summary>
         public IReadOnlyList<MusicianCredit> GetMusicianCredits()
-            => [.. ReadPairs(tag, Id3Frames.TMCL.Value).Select(p => new MusicianCredit(p.Key, p.Value))];
+            => [.. ReadPairs(tag, Id3Frames.TMCL).Select(p => new MusicianCredit(p.Key, p.Value))];
 
         /// <summary>Writes musician credits to TMCL as an alternating (instrument, name) string list.</summary>
         public void SetMusicianCredits(IReadOnlyList<MusicianCredit> credits)
-            => WritePairs(tag, Id3Frames.TMCL.Value, credits.Select(c => (c.Instrument, c.Name)));
+        {
+            ArgumentNullException.ThrowIfNull(credits);
+            WritePairs(tag, Id3Frames.TMCL, credits.Select(c => (c.Instrument, c.Name)));
+        }
     }
 
     private static IReadOnlyList<string> ReadValues(Tag tag, Id3FrameId frameId) =>
@@ -211,14 +220,22 @@ public static class Id3TaxonomyExtensions
 
     private static void WriteValues(Tag tag, Id3FrameId frameId, IEnumerable<string> values)
     {
-        string[] text = [.. values];
+        string[] text = [.. values.Where(value => !string.IsNullOrEmpty(value))];
         if (text.Length == 0)
         {
             tag.RemoveFrames(frameId.Value);
             return;
         }
 
-        TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, create: true).Text = text;
+        WriteText(tag, frameId, text);
+    }
+
+    private static void WriteText(Tag tag, Id3FrameId frameId, string[] text)
+    {
+        TextInformationFrame frame = TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, create: true);
+        // An existing frame keeps its own encoding, and Latin-1 loses letters such as ř.
+        frame.TextEncoding = StringType.UTF8;
+        frame.Text = text;
     }
 
     private static void WriteJoinedValue(Tag tag, Id3FrameId frameId, IEnumerable<string> values) =>
@@ -226,17 +243,20 @@ public static class Id3TaxonomyExtensions
 
     // Alternating "paired text" frames (ID3v2.4 §4.2.2): [label0, name0, label1, name1, ...].
     // TagLib 2.3.0 has no typed TIPL/TMCL class — they are generic TextInformationFrame by 4-char id.
-    private static IReadOnlyList<KeyValuePair<string, string>> ReadPairs(Tag tag, string frameId)
+    private static IReadOnlyList<KeyValuePair<string, string>> ReadPairs(Tag tag, Id3FrameId frameId)
     {
-        var frame = TextInformationFrame.Get(tag, frameId, StringType.UTF8, false);
+        var frame = TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, false);
         string[] text = frame?.Text ?? [];
         var pairs = new List<KeyValuePair<string, string>>(text.Length / 2);
         for (int i = 0; i + 1 < text.Length; i += 2)
+        {
             pairs.Add(new(text[i], text[i + 1]));
+        }
+
         return pairs;
     }
 
-    private static void WritePairs(Tag tag, string frameId, IEnumerable<(string Label, string Name)> pairs)
+    private static void WritePairs(Tag tag, Id3FrameId frameId, IEnumerable<(string Label, string Name)> pairs)
     {
         var flat = new List<string>();
         foreach (var (label, name) in pairs)
@@ -247,11 +267,10 @@ public static class Id3TaxonomyExtensions
 
         if (flat.Count == 0)
         {
-            tag.RemoveFrames(frameId); // ByteVector implicit from the 4-char string
+            tag.RemoveFrames(frameId.Value);
             return;
         }
 
-        var frame = TextInformationFrame.Get(tag, frameId, StringType.UTF8, true);
-        frame.Text = [.. flat];
+        WriteText(tag, frameId, [.. flat]);
     }
 }
