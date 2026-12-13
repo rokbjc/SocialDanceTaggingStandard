@@ -111,6 +111,10 @@
   .md-typeset .sdts-hero__answers ul {
     grid-template-columns: 1fr 1fr;
   }
+
+  .md-typeset .sdts-hero__answers li > strong {
+    font-size: 0.95rem;
+  }
 }
 
 /* The start page: every dance as a word, coloured by its pack. */
@@ -151,3 +155,30 @@
 .sdts-cloud__5 { --word-hue: 185; }
 .sdts-cloud__6 { --word-hue: 50; }
 .sdts-cloud__7 { --word-hue: 320; }
+
+/* The start page: the other tags of the record, in small print. */
+.md-typeset .sdts-sheet {
+  columns: 4 10rem;
+  column-gap: 1.2rem;
+  font-size: 0.62rem;
+  line-height: 1.6;
+}
+
+.md-typeset .sdts-sheet p {
+  margin: 0 0 0.8rem;
+  break-inside: avoid;
+}
+
+.md-typeset .sdts-sheet a {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .sdts-sheet b,
+.md-typeset .sdts-sheet b a {
+  font-weight: normal;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .sdts-sheet strong a {
+  color: var(--md-typeset-a-color);
+}

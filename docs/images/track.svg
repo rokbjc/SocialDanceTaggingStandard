@@ -250,7 +250,7 @@
 <text x="584.0" y="182" text-anchor="middle" font-size="16" font-weight="600" fill="#4568b2">A</text>
 <line x1="606.4" y1="62" x2="606.4" y2="210" stroke="#33332f"/>
 <text x="651.2" y="26" text-anchor="middle" font-weight="600">Ending</text>
-<text x="651.2" y="45" text-anchor="middle">fades</text>
+<text x="651.2" y="45" text-anchor="middle">softer each time</text>
 <text x="651.2" y="208" text-anchor="middle" fill="#6b6a63">16 bars</text>
 <rect x="607.0" y="89" width="1.7" height="46" rx="0.8" fill="#4568b2"/>
 <rect x="609.8" y="95" width="1.7" height="34" rx="0.8" fill="#4568b2"/>

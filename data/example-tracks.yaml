@@ -17,6 +17,35 @@ featured:
     instrument_led: Trumpet
     vocality: Instrumental
     song_form: AABA
+  # The other fields, in small print on the start page; null: this track needs no value.
+  # Ratings, times and confirmations are examples, because they depend on the DJ and on the file.
+  more_tags:
+    theme: null
+    routine: null
+    bpm: 169
+    meter: "4/4"
+    tempo_stability: stable
+    mood: Joyful; Confident
+    energy: 6
+    valence: 8
+    danceability: 9
+    instrumentation: Big Band
+    recording_context: Studio
+    recording_quality_era: Electrical Mono
+    recording_origin: period-original
+    original_title: null
+    lyric_language: zxx
+    artist_country: US
+    intro_duration: 6100 ms
+    outro_duration: 3000 ms
+    ending_type: definitive
+    playback_start: 400 ms
+    playback_stop: 172000 ms
+    fade_in_duration: 0 ms
+    fade_out_duration: 2000 ms
+    regions: "0:400:silence"
+    rating: 5 stars
+    confirmation_gates: "dance:1; bpm:1"
   # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
   sections:
   - {name: Intro, detail: piano, bars: 4, loudness: 14}
@@ -24,7 +53,7 @@ featured:
   - {name: Chorus 2, detail: muted trumpet solo, bars: 32, loudness: 27, form: AABA}
   - {name: Key change, bars: 4, loudness: 36}
   - {name: Chorus 3, detail: open trumpet solo, bars: 32, loudness: 42, form: AABA}
-  - {name: Ending, detail: fades, bars: 16, loudness: 24, form: AA}
+  - {name: Ending, detail: softer each time, bars: 16, loudness: 24, form: AA}
 
 # A track belongs here when it passes both questions: dancers of this dance would name it as typical, and
 # a dancer who hears only the track would dance this dance to it. A dance without such a track is left out.
