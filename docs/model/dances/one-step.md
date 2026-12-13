@@ -6,12 +6,12 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
 
 <div class="sdts-videos">
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/Yd-C5zNotyY?start=8" title="Moderna Danser, a Swedish film (1915)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: Moderna Danser, a Swedish film (1915)</strong><br>One couple shows the walk and some popular figures of the time. Count one step on every beat.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/PRnD4W7chlg?start=1" title="The One-Step and the Castle Walk, a Norwegian film (1920)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: The One-Step and the Castle Walk, a Norwegian film (1920)</strong><br>A dance teacher and his partner show the walk, forward, back and in turns. Other couples join later.</figcaption>
 </figure>
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/8NLysBz30sY?start=20" title="A couple in period dress, Belarus (2021)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A couple in period dress, Belarus (2021)</strong><br>One couple walks and turns through a large hall with a parquet floor.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/HayRQMb1QJw?start=8" title="Marc Casslar and Martha Griffin, Vintage Dance Society (2016)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Marc Casslar and Martha Griffin, Vintage Dance Society (2016)</strong><br>One couple in period dress shows the dance in a bright room. Count one even step on every beat.</figcaption>
 </figure>
 </div>
 

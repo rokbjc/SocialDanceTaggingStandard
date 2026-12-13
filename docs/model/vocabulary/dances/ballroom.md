@@ -13,7 +13,7 @@ A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md)
 The name of a group is a tag value too, but not a dance with steps of its own. Write it when a track suits the whole group and not one dance in particular.
 
 - <a id="dance-ballroom-standard"></a>**Ballroom Standard** `BST`: [Slow Waltz](../../dances/slow-waltz.md), [Tango (International)](../../dances/tango-international.md), [Viennese Waltz](../../dances/viennese-waltz.md), [Slow Foxtrot](../../dances/slow-foxtrot.md), [Quickstep](../../dances/quickstep.md)
-- <a id="dance-ballroom-latin"></a>**Ballroom Latin** `BLT`: [Cha-Cha-Cha](../../dances/cha-cha-cha.md), [Samba (Ballroom)](../../dances/samba-ballroom.md), [Rumba (Ballroom)](../../dances/rumba-ballroom.md), [Paso Doble](../../dances/paso-doble.md), [Jive (Ballroom)](../../dances/jive-ballroom.md)
+- <a id="dance-ballroom-latin"></a>**Ballroom Latin** `BLT`: [Cha-Cha-Cha (Ballroom)](../../dances/cha-cha-cha-ballroom.md), [Samba (Ballroom)](../../dances/samba-ballroom.md), [Rumba (Ballroom)](../../dances/rumba-ballroom.md), [Paso Doble](../../dances/paso-doble.md), [Jive (Ballroom)](../../dances/jive-ballroom.md)
 
 ## Ballroom Standard
 
@@ -29,7 +29,7 @@ The name of a group is a tag value too, but not a dance with steps of its own. W
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
-| <a id="dance-cha-cha-cha"></a>**[Cha-Cha-Cha](../../dances/cha-cha-cha.md)** | `CC` | `Cha Cha` · `Cha-Cha` · `ChaChaCha` | Ballroom Latin | 120–128 |  |
+| <a id="dance-cha-cha-cha-ballroom"></a>**[Cha-Cha-Cha (Ballroom)](../../dances/cha-cha-cha-ballroom.md)** | `CCB` | `International Cha-Cha-Cha` · `International Cha Cha` · `Ballroom Cha-Cha-Cha` · `Ballroom Cha Cha` | Ballroom Latin | 120–128 |  |
 | <a id="dance-samba-ballroom"></a>**[Samba (Ballroom)](../../dances/samba-ballroom.md)** | `SB` | `International Samba` · `Ballroom Samba` | Ballroom Latin | 96–104 |  |
 | <a id="dance-rumba-ballroom"></a>**[Rumba (Ballroom)](../../dances/rumba-ballroom.md)** | `RB` | `International Rumba` · `Ballroom Rumba` | Ballroom Latin | 100–108 |  |
 | <a id="dance-paso-doble"></a>**[Paso Doble](../../dances/paso-doble.md)** | `PD` | `Pasodoble` | Ballroom Latin | 120–124 |  |

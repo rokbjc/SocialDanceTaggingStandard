@@ -128,7 +128,7 @@ nav:
               - Viennese Waltz: model/dances/viennese-waltz.md
               - Slow Foxtrot: model/dances/slow-foxtrot.md
               - Quickstep: model/dances/quickstep.md
-              - Cha-Cha-Cha: model/dances/cha-cha-cha.md
+              - Cha-Cha-Cha (Ballroom): model/dances/cha-cha-cha-ballroom.md
               - Samba (Ballroom): model/dances/samba-ballroom.md
               - Rumba (Ballroom): model/dances/rumba-ballroom.md
               - Paso Doble: model/dances/paso-doble.md
@@ -141,6 +141,7 @@ nav:
               - Kizomba: model/dances/kizomba.md
               - Zouk: model/dances/zouk.md
               - Son Cubano: model/dances/son-cubano.md
+              - Cha-Cha-Cha: model/dances/cha-cha-cha.md
               - Mambo: model/dances/mambo.md
           - West Coast Swing:
               - model/vocabulary/dances/west-coast-swing.md
@@ -151,6 +152,9 @@ nav:
           - Hustle:
               - model/vocabulary/dances/hustle.md
               - Hustle: model/dances/hustle.md
+          - Discofox:
+              - model/vocabulary/dances/discofox.md
+              - Discofox: model/dances/discofox.md
           - Early Social Dances:
               - model/vocabulary/dances/early.md
               - One-Step: model/dances/one-step.md

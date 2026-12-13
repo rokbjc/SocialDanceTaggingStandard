@@ -87,6 +87,7 @@ feels:
     anchors:
     - electro-swing-dance
     - hustle
+    - discofox
   blues-shuffle:
     scenes:
       blues: 1
@@ -226,6 +227,7 @@ feels:
       ballroom: 2
     anchors:
     - cha-cha
+    - cha-cha-ballroom
   bolero-rumba:
     scenes:
       ballroom: 1

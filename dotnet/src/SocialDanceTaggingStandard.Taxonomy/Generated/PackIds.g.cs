@@ -17,5 +17,6 @@ public static class PackIds
     public static readonly PackId WestCoastSwing = new("west-coast-swing");
     public static readonly PackId CarolinaShag = new("carolina-shag");
     public static readonly PackId Hustle = new("hustle");
+    public static readonly PackId Discofox = new("discofox");
     public static readonly PackId Early = new("early");
 }

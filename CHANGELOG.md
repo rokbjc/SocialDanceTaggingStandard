@@ -13,6 +13,10 @@ All notable changes are documented here. Format follows
   trail at the top of every page leads back, and a bar opens a comment form for readers who do not program.
 - **Pack `hustle`** with the dance `Hustle` (100–130 BPM), and the dance `Rockabilly Jive` (140–200 BPM, an estimate)
   in the pack `swing`. New ids: `PackIds.Hustle`, `DanceTradition.Hustle`, `Dances.Swing.RockabillyJive`.
+- **Pack `discofox`** with the dance `Discofox` (110–130 BPM), and the social `Cha-Cha-Cha` (110–130 BPM) in the pack
+  `street-latin`. New ids: `PackIds.Discofox`, `DanceTradition.Discofox`, `Dances.StreetLatin.ChaCha`.
+- **Rule for tempo bands.** The spec says how the two ends of a dance band are set: comfortable social dancing, the same
+  test for both ends, two independent sources.
 - **Artist country.** `artist_country` is `active` and holds several countries, one ISO 3166-1 alpha-2 code for each
   (`US; GB`), in the order of the artists. The new **Artist country** rule says how to tag bands and collaborations.
 - **Spec rules** for private fields, unknown content, tempo bands and the display of scales. The conformance vectors
@@ -23,6 +27,11 @@ All notable changes are documented here. Format follows
 - [Interop check](docs/sync/interop-check.md) with mutagen and FFmpeg.
 
 ### Changed
+- **Breaking:** the name `Cha-Cha-Cha` (id `cha-cha`, code `CC`) now means the social dance. The competition dance is
+  `Cha-Cha-Cha (Ballroom)` (id `cha-cha-ballroom`, code `CCB`, `Dances.Ballroom.ChaChaBallroom`), like the other ballroom
+  dances with a social relative. Retag files of the competition dance.
+- The tempo band of `Lindy Hop` is 120–200 BPM (it was 120–240).
+- `Fox Trot` is described as the social foxtrot from 1914 to today, not only as a dance of the 1910s.
 - **Breaking:** `SdtsRecord.ArtistCountry` (`string?`) is now `ArtistCountries` (`IReadOnlyList<string>`).
 - **Breaking:** `lyric_language` is stored in the standard frame `TLAN` (`LANGUAGE` in Vorbis comments and MP4) with
   ISO 639-2 codes (`eng`, `zxx` for a track without words). `ISdtsContainer` has the new member `LyricLanguages`, and

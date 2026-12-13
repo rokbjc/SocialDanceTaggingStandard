@@ -51,8 +51,8 @@ values:
   - Dixieland
   - Big Band
   - Swing
-  description: 'The 1910s American social couple dance of mixed slow and quick walking steps in 4/4, the ancestor of the International Standard Slow Foxtrot. Distinguishing trait: the relaxed, social walk of the era (vs. the codified, gliding Slow Foxtrot of ballroom competitions).'
-  disambiguation: 'The early American social fox trot. NOT the International Standard Slow Foxtrot (ballroom pack, Slow Foxtrot), which is its codified descendant.'
+  description: 'The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot. Distinguishing trait: the relaxed, social walk (vs. the codified, gliding Slow Foxtrot of ballroom competitions).'
+  disambiguation: 'The social foxtrot, from 1914 to today, also the Foxtrot of the American style. NOT the International Standard Slow Foxtrot (ballroom pack, Slow Foxtrot), which is its codified descendant.'
   display:
     code: FXT
     emoji: 🦊

@@ -210,7 +210,7 @@ Do **not** rely on `SYTC`/`MLLT` for interop (the single-value `TBPM` rule is no
 ## Tempo bands (genre & dance)
 
 Each genre carries a `bpm_range` and each dance a `tempo_min`/`tempo_max` in the baseline vocabulary
-(e.g. Lindy Hop 120–240, Balboa 180–300, the Blues genre 50–130). These are **advisory comfort bands** —
+(e.g. Lindy Hop 120–200, Balboa 180–300, the Blues genre 50–130). These are **advisory comfort bands** —
 the tempo range at which the genre/dance typically works on a social floor — **not** hard limits and
 **not** a corpus percentile. A `null` `bpm_range` means the genre is not floor music (tempo is not a
 meaningful axis for it).
@@ -218,12 +218,18 @@ meaningful axis for it).
 - A track whose `bpm` falls outside the union of its dances'/genres' bands is an outlier worth a human glance
   (e.g. a half/double-time detection), not an error: legitimate tracks (half/double-time, edge tempos, multi-genre) routinely
   sit outside a single band.
+- **How a dance band is set.** The band holds the tempos at which ordinary social dancers dance a whole song in
+  comfort at an ordinary social evening. One test sets both ends, so a band is never strict at one end and generous at
+  the other. Extremes exist for every dance and stay outside: shows, contests, jam circles, the one very fast song at
+  the end of a night, and slow practice music. Each end is the widest value that two independent sources (teachers, DJs,
+  dance associations) give for social dancing, rounded to 5 BPM; a range that a source calls extended, advanced or
+  exceptional does not count. The `tempo_note` names the sources, and says so when the band is an estimate.
 - A dance band is a **typical social-floor band**, one per dance. Where a competition body codifies the
   dance (the ballroom pack: WDSF/WDC), the band is that competition tempo, recorded in the dance's
   `tempo_note`, and is narrower than social practice (a social Quickstep at 196 BPM is outside the
   200–208 band and still a Quickstep). A dance band serves to rank or to warn (the rule is
-  in [Conformance](#conformance)). A second, social band is not defined: no source
-  states one, and adding a field later is non-breaking.
+  in [Conformance](#conformance)). A second, social band is not defined; adding
+  a field later is non-breaking.
 - The bands are guidance owned by the SDTS baseline vocabulary; a deployment that wants a tighter or looser band
   applies a [vocabulary customization](../model/vocabulary/README.md), not a spec change. The only hard
   tempo bound is the global `bpm` envelope (`min`/`max`) in `validation/fields.json`.

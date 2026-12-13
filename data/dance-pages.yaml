@@ -642,11 +642,11 @@
     - hear: A clear pulse under the tune
       dance: At this speed the couple needs a beat that is easy to find. It carries them in long runs across the floor.
 
-- dance: Cha-Cha-Cha
+- dance: Cha-Cha-Cha (Ballroom)
   intro: >-
-    A lively Latin dance that grew from the Cuban cha-cha-chá of the early 1950s. Partners stay mostly on the spot and
-    fit three quick steps into the end of each bar.
-  beside: [Rumba (Ballroom), Samba (Ballroom), Hustle, Mambo]
+    The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings. Partners stay mostly on the spot,
+    with sharp hip movement and three quick steps at the end of each bar.
+  beside: [Cha-Cha-Cha, Rumba (Ballroom), Samba (Ballroom), Hustle]
   videos:
     modern:
       id: ys0dUXfTR5I
@@ -660,16 +660,16 @@
       dance: The fourth beat is split in two and leads into the next bar. The three quick steps that gave the dance its name fall there.
     - hear: A scraping sound
       dance: It comes from the güiro, a hollow gourd rubbed with a stick. Many people hear the words "cha-cha-cha" in it, and in the shuffle of the dancers' feet.
-    - hear: Voices that sing together
-      dance: In the Cuban style the band sings one melody together, and it takes turns with flute and violins. Partners can take turns in the same way.
-    - hear: A beat that is easy to find
-      dance: The composer Enrique Jorrín used fewer off-beat accents because dancers had trouble with them. The two slower steps fall on clear beats.
+    - hear: A modern song with an even beat
+      dance: Ballroom evenings often use Latin pop or rock in place of Cuban music. Any song can fit if the beat is even and there is room for the three quick steps.
+    - hear: The same speed in every song
+      dance: Competition music stays between 120 and 128 beats a minute. Couples can use the steps they practised without a change of speed.
 
 - dance: Samba (Ballroom)
   intro: >-
     The ballroom form of a Brazilian dance. Couples travel around the floor, and a soft bend and stretch of the knees
     gives the dance its bounce.
-  beside: [Cha-Cha-Cha, Rumba (Ballroom), Paso Doble, Merengue]
+  beside: [Cha-Cha-Cha (Ballroom), Rumba (Ballroom), Paso Doble, Merengue]
   videos: {}
   listen:
     - hear: A deep drum on the second beat
@@ -685,7 +685,7 @@
   intro: >-
     A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in one place, and the hips move as the
     weight settles after each step.
-  beside: [Cha-Cha-Cha, Samba (Ballroom), Bachata, Son Cubano]
+  beside: [Cha-Cha-Cha (Ballroom), Samba (Ballroom), Bachata, Son Cubano]
   videos:
     modern:
       id: SFTOQg0u7Ec
@@ -708,7 +708,7 @@
   intro: >-
     A dance to Spanish march music that plays with the theatre of the bullfight. The leader acts the bullfighter, the
     follower usually his cape, and both hold themselves tall and proud.
-  beside: [Samba (Ballroom), Cha-Cha-Cha, Tango (International)]
+  beside: [Samba (Ballroom), Cha-Cha-Cha (Ballroom), Tango (International)]
   videos:
     modern:
       id: cPdj0EWMTSg
@@ -889,6 +889,29 @@
     - hear: One singer, then a choir
       dance: The song starts with a verse. Later a choir repeats one line and the singer makes up answers; this part is often faster, and the steps speed up with it.
 
+- dance: Cha-Cha-Cha
+  intro: >-
+    The social form of the Cuban cha-cha-chá, danced since the 1950s and often played at salsa parties today. Partners
+    take two slower steps and three quick ones in every four beats, with turns and solo steps known from salsa.
+  beside: [Salsa, Mambo, Son Cubano, Cha-Cha-Cha (Ballroom)]
+  videos:
+    modern:
+      id: HIJ96SlRLGY
+      spare: tuubabVjjks
+      start: '0'
+      title: A social night at the World Stars Salsa Festival, Bulgaria
+      year: 2025
+      caption: One couple dances in front, sometimes apart and sometimes close. Other couples share the floor behind them.
+  listen:
+    - hear: A small bell on every beat
+      dance: The drummer plays it evenly, one stroke for each beat. Dancers who are used to faster salsa can find the slower beat here.
+    - hear: Two beats, then three quick notes
+      dance: The three quick steps go with these notes. Most salsa dancers change direction on beat two and some on beat one, so partners need the same count.
+    - hear: A piano figure that repeats
+      dance: In "Oye Como Va" the piano plays the same short group of chords again and again. Partners can let go, dance alone over it and then come back together.
+    - hear: Several voices that sing one melody
+      dance: In the Cuban style the musicians sing the verse together, and the flute and violins play between the sung lines. Couples can keep the steps simple under the voices and save the turns for the flute.
+
 - dance: Mambo
   intro: >-
     The dance to Cuban-style big bands that filled New York's Palladium Ballroom in the 1940s and 1950s. Partners
@@ -988,6 +1011,29 @@
     - hear: A break
       dance: The melody stops and the drums go on alone. Many dancers use it for a long spin or a stop.
 
+- dance: Discofox
+  intro: >-
+    A partner dance from the discos of Europe in the 1970s, still danced at parties and weddings in Germany, Austria and
+    Switzerland. Partners stay mostly on the spot and turn under their joined hands.
+  beside: [Hustle, Slow Foxtrot, West Coast Swing, Cha-Cha-Cha]
+  videos:
+    modern:
+      id: WueLMzIuK5s
+      spare: PRPvoaPEz44
+      start: '8'
+      title: Daniel and Angela at the Flames Club, Memmingen
+      year: 2022
+      caption: One couple dances in front, with a full dance floor behind them.
+  listen:
+    - hear: A bass drum on every beat
+      dance: "The basic pattern is as plain as the drum: step, step, tap. Each part falls on one beat."
+    - hear: Bars of four under a pattern of three
+      dance: The tap moves to a different beat of the bar each time. After twelve beats the pattern and the bar start together again.
+    - hear: A chorus that everybody can sing
+      dance: The melody is simple and comes back often. Couples can save their favourite turns for it and dance the basic step in the verse.
+    - hear: The drum stops for a moment
+      dance: The voice or the keyboards go on alone. The couple can slow down in close hold and start to turn again when the drum returns.
+
 - dance: One-Step
   intro: >-
     A walking dance of the 1910s for couples, danced to ragtime. There is one step for every beat, and no fixed order
@@ -995,19 +1041,19 @@
   beside: []
   videos:
     authentic:
-      id: Yd-C5zNotyY
-      spare: PRnD4W7chlg
-      start: '8'
-      title: Moderna Danser, a Swedish film
-      year: 1915
-      caption: One couple shows the walk and some popular figures of the time. Count one step on every beat.
+      id: PRnD4W7chlg
+      spare: I77Zlvbvs-o
+      start: '1'
+      title: The One-Step and the Castle Walk, a Norwegian film
+      year: 1920
+      caption: A dance teacher and his partner show the walk, forward, back and in turns. Other couples join later.
     modern:
-      id: 8NLysBz30sY
-      spare: FJ28pjXSZSE
-      start: '20'
-      title: A couple in period dress, Belarus
-      year: 2021
-      caption: One couple walks and turns through a large hall with a parquet floor.
+      id: HayRQMb1QJw
+      spare: bClqlYMckew
+      start: '8'
+      title: Marc Casslar and Martha Griffin, Vintage Dance Society
+      year: 2016
+      caption: One couple in period dress shows the dance in a bright room. Count one even step on every beat.
   listen:
     - hear: A brisk march beat
       dance: Ragtime bands keep an even, marching pulse. Every beat is a step, so the couple moves forward almost at a fast walk.
@@ -1043,17 +1089,24 @@
 
 - dance: Fox Trot
   intro: >-
-    The American social dance of 1914 that mixes slow and quick walking steps. Couples walk and turn in a close hold,
-    in a relaxed way. The ballroom Slow Foxtrot came from it.
+    The American social dance of 1914 that mixes slow and quick walking steps, still danced at social evenings. Couples
+    walk and turn in a close hold, in a relaxed way. The ballroom Slow Foxtrot came from it.
   beside: []
   videos:
+    authentic:
+      id: B7i9RpbWkQM
+      spare: JhRkXBciRNE
+      start: '30'
+      title: A couple in a British Pathé film
+      year: 1924
+      caption: One couple shows the dance alone on the floor. The feet and the long walking steps are easy to see.
     modern:
-      id: 1t1DdKlOats
-      spare: vS0UqcSwakU
-      start: '40'
-      title: A couple in period dress, Belarus
-      year: 2021
-      caption: One couple moves calmly through a large hall, as people danced in the 1910s.
+      id: XalX7ByDn5E
+      spare: WRXIXIuC5MI
+      start: '3'
+      title: Two dance teachers in a studio
+      year: 2025
+      caption: One couple shows simple steps of the social foxtrot of today in a bright room.
   listen:
     - hear: Four calm beats
       dance: The music is slower than for the One-Step. There is time for a step that lasts two beats and for a step that lasts one.

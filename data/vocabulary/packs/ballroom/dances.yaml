@@ -143,12 +143,13 @@ values:
     icon: ph:high-heel
     color: '#E091FE'
   tempo_note: WDSF/WDC Quickstep 50-52 mpm x 4 beats (4/4) = 200-208 bpm
-- id: cha-cha
-  canonical: Cha-Cha-Cha
+- id: cha-cha-ballroom
+  canonical: Cha-Cha-Cha (Ballroom)
   aliases:
-  - Cha Cha
-  - Cha-Cha
-  - ChaChaCha
+  - International Cha-Cha-Cha
+  - International Cha Cha
+  - Ballroom Cha-Cha-Cha
+  - Ballroom Cha Cha
   tradition: ballroom-international-latin
   family: ballroom-latin
   parent: ballroom-latin
@@ -159,10 +160,10 @@ values:
     the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on
     hip action from straightening knees (Cuban motion). Distinguishing trait: the syncopated cha-cha-cha
     chassé (vs. the slower, sensual Rumba).'
-  disambiguation: International Latin cha-cha-cha (codified competition dance) — distinct from social/Cuban
-    cha-cha.
+  disambiguation: International Latin cha-cha-cha, the codified competition dance. NOT the social Cha-Cha-Cha
+    (street-latin/cha-cha) of Latin clubs and salsa parties.
   display:
-    code: CC
+    code: CCB
     emoji: 🕺
     icon: game-icons:high-heel
     color: '#F7AB8C'
@@ -182,7 +183,8 @@ values:
     that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees)
     and figures such as voltas and bota fogos. Distinguishing trait: the continuous bounce action while
     travelling (vs. the stationary Rumba and Cha-Cha-Cha).'
-  disambiguation: International Latin ballroom samba — NOT Brazilian street samba (samba no pé).
+  disambiguation: International Latin ballroom samba — NOT the Brazilian dances samba no pé (danced solo)
+    and samba de gafieira (a social partner dance).
   display:
     code: SB
     emoji: 🕺
@@ -204,7 +206,8 @@ values:
     with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted
     2-3-4-1), expressing a romantic interplay between the partners. Distinguishing trait: slow, sensual
     hip action with the step starting on 2 (vs. the syncopated Cha-Cha-Cha).'
-  disambiguation: International Latin rumba (slow, ~100–108 bpm) — distinct from Cuban son/guaguancó rumba.
+  disambiguation: International Latin rumba (slow, ~100–108 bpm) — distinct from the Cuban son and from
+    the Cuban rumba (guaguancó, yambú, columbia). Social rumba in the American style uses faster music.
   display:
     code: RB
     emoji: 🕺
@@ -223,7 +226,8 @@ values:
   meter: 2/4
   description: 'A dramatic International Latin dance modelled on the Spanish bullfight, in which the
     leader portrays the matador and the follower his cape, danced to march-like paso doble music with a
-    proud upright posture, heel-led progressive steps and stamping (appel) actions. Distinguishing
+    proud upright posture, heel-led progressive steps and stamping (appel) actions. In Spain and parts of
+    Latin America people also dance a free, social pasodoble to the same music. Distinguishing
     trait: the bullfight theatre and march-like heel leads (vs. the hip-driven Rumba and Cha-Cha-Cha).'
   display:
     code: PD

@@ -73,10 +73,25 @@ public sealed class DanceVocabularyGapsTests
     }
 
     [Theory]
-    [InlineData("Line Hustle")]
-    [InlineData("Discofox")]
-    public void DanceToTheSameMusic_IsNotResolvedToHustle(string token)
-        => Assert.Null(Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token));
+    [InlineData("DFX")]
+    [InlineData("Disco Fox")]
+    public void Discofox_IsItsOwnPack_AndNotHustle(string token)
+    {
+        Assert.Equal("Discofox", Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Canonical);
+        Assert.Null(Vocab.Packs[PackIds.Hustle].Dances.Resolve(token));
+    }
+
+    [Fact]
+    public void LineHustle_IsNotResolvedToThePartnerDance()
+        => Assert.Null(Vocab.Dances([.. Vocab.Packs.Keys]).Resolve("Line Hustle"));
+
+    [Theory]
+    [InlineData("Cha-Cha-Cha", "cha-cha")]
+    [InlineData("Cha Cha", "cha-cha")]
+    [InlineData("Cha-Cha-Cha (Ballroom)", "cha-cha-ballroom")]
+    [InlineData("International Cha Cha", "cha-cha-ballroom")]
+    public void EachChaCha_IsItsOwnDance(string token, string id)
+        => Assert.Equal(id, Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Id);
 
     [Theory]
     [InlineData("Jive", "jive")]

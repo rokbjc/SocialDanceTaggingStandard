@@ -58,7 +58,7 @@ docs flag the pack's page and its line in the dances index. .NET exposes both as
 A pack is a hand-authored dance set for a scene: `packs/<scene>/dances.yaml` (the dances) plus
 `pack.yaml` (its metadata — `display_name`, `description`, `extends: core`, dance `families`). To add a
 scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current packs: `swing`,
-`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `hustle`, `early`.
+`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `hustle`, `discofox`, `early`.
 
 Every dance family may ship as a pack, because a pack is opt-in: a library never sees a pack's values
 unless it enables that pack. What stays out of scope is scene *machinery* — scene-specific fields and
@@ -86,7 +86,7 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
   `feel_scenes.yaml` ranks them per dance scene; the validator requires every feel to have a tier or a
   scene.
 - **`Fox Trot` (early pack) and `Slow Foxtrot` (ballroom pack) are two dances.** The first is the
-  1910s social dance, the second the International Standard dance descended from it.
+  social dance, from 1914 to today, the second the International Standard dance descended from it.
 
 ## Data-model conventions
 

@@ -263,7 +263,7 @@ typical:
      genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
      why: "Fast, light swing keeps the couple bouncing through runs, hops and quick side steps at competition speed. Pauses in the music make it a better choice for experienced dancers than for a first quickstep.",
      links: ["https://www.youtube.com/watch?v=KsefOgWryjE"]}
-- dance: "Cha-Cha-Cha"
+- dance: "Cha-Cha-Cha (Ballroom)"
   start_page: true
   shows: "One song, two genres"
   tracks:
@@ -352,6 +352,20 @@ typical:
      genre: "Son Cubano", rhythmic_feel: "Latin Clave",
      why: "This is son at high speed: the clave, a repeating two-bar rhythm, pushes dancers to small, quick steps close to the floor. The long improvised part gives couples time to play with the rhythm.",
      links: ["https://www.youtube.com/watch?v=gaKKELQWhbs"]}
+- dance: "Cha-Cha-Cha"
+  tracks:
+  - {artist: "Orquesta Aragón", title: "El Bodeguero",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "This is the Cuban sound of the dance: flute, violins and voices over an even beat. It is much slower than salsa, so couples have time for all three quick steps.",
+     links: ["https://www.youtube.com/watch?v=GvUjeb7o4N4"]}
+  - {artist: "Tito Puente", title: "Oye Como Va",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "This is the New York sound of the dance, from a bandleader whose music salsa dancers also know. The piano figure hardly changes, so it is a good place to let go and dance solo steps.",
+     links: ["https://www.youtube.com/watch?v=BpAXzTpANNw"]}
+  - {artist: "Enrique Jorrín", title: "La Engañadora",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "Jorrín wrote this song for dancers who found the mambo rhythm too difficult. Its simpler beat makes the two slower steps and the three quick ones easier to place.",
+     links: ["https://www.youtube.com/watch?v=OW_Fv3qfqsE"]}
 - dance: "Mambo"
   tracks:
   - {artist: "Tito Puente", title: "Ran Kan Kan",
@@ -401,6 +415,20 @@ typical:
      genre: "Disco", rhythmic_feel: "Straight 4",
      why: "With a drum on all four beats and the fastest tempo of these three recordings, this one pushes the couple forward. Turns become quick, and the steps must stay small.",
      links: ["https://www.youtube.com/watch?v=rUdw7V-FC_Q"]}
+- dance: "Discofox"
+  tracks:
+  - {artist: "Boney M.", title: "Sunny",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "Disco from the decade in which the dance began. The drum marks every beat, so a couple can keep the three-beat pattern going without counting the bars.",
+     links: ["https://www.youtube.com/watch?v=ghGiv7YLC7Q"]}
+  - {artist: "Modern Talking", title: "Cheri, Cheri Lady",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "European disco of the 1980s with an even beat and a short melody that keeps coming back. The steps stay simple, so the couple can think about the turns.",
+     links: ["https://www.youtube.com/watch?v=lyWqQ4KzlzQ"]}
+  - {artist: "Helene Fischer", title: "Atemlos durch die Nacht",
+     genre: "Dance Pop", rhythmic_feel: "Straight 4",
+     why: "A German Schlager song with a rhythm that follows this dance. It is near the fast end, so the turns are quick and the steps small.",
+     links: ["https://www.youtube.com/watch?v=haECT-SerHk"]}
 - dance: "One-Step"
   tracks:
   - {artist: "Europe's Society Orchestra", title: "Too Much Mustard",

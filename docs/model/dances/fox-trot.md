@@ -1,13 +1,17 @@
 # Fox Trot
 
-The American social dance of 1914 that mixes slow and quick walking steps. Couples walk and turn in a close hold, in a relaxed way. The ballroom Slow Foxtrot came from it. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
+The American social dance of 1914 that mixes slow and quick walking steps, still danced at social evenings. Couples walk and turn in a close hold, in a relaxed way. The ballroom Slow Foxtrot came from it. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early.md#expert-review-pending)
 
 <div class="sdts-videos">
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/1t1DdKlOats?start=40" title="A couple in period dress, Belarus (2021)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A couple in period dress, Belarus (2021)</strong><br>One couple moves calmly through a large hall, as people danced in the 1910s.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/B7i9RpbWkQM?start=30" title="A couple in a British Pathé film (1924)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: A couple in a British Pathé film (1924)</strong><br>One couple shows the dance alone on the floor. The feet and the long walking steps are easy to see.</figcaption>
+</figure>
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/XalX7ByDn5E?start=3" title="Two dance teachers in a studio (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Two dance teachers in a studio (2025)</strong><br>One couple shows simple steps of the social foxtrot of today in a bright room.</figcaption>
 </figure>
 </div>
 

@@ -317,7 +317,7 @@ fields:
     delimiter: "— (single value, no delimiter)"
     authority: "reference-impl"
     description: "The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives — half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the FS_BEATS cache; once a user confirms it the BPM confirmation gate (Custom10) protects it."
-    rationale: "Tempo is the first filter a social-dance DJ applies — each dance has a workable band (Lindy ~120-240, Balboa ~180-300, Blues ~50-120, Slow Drag ~40-70). Raw BPM must stay un-rewritten so confirmed half-time fixes (e.g. Ella 'Rug Cutter' at 250) survive every re-analysis pass; that is exactly why it is gate-protected."
+    rationale: "Tempo is the first filter a social-dance DJ applies — each dance has a workable band (Lindy ~120-200, Balboa ~180-300, Blues ~50-120, Slow Drag ~40-70). Raw BPM must stay un-rewritten so confirmed half-time fixes (e.g. Ella 'Rug Cutter' at 250) survive every re-analysis pass; that is exactly why it is gate-protected."
     type: "int (BPM, integer)"
     dj_use: "The primary set-building filter — find tracks inside the dance's tempo window."
     other_tools: "Fully universal: TBPM (integer per spec) / MP4 tmpo / WM/BeatsPerMinute / Vorbis BPM. SDTS aligns with TBPM (fractional BPM is non-conformant in TBPM)."

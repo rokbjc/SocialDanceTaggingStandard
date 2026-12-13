@@ -35,14 +35,14 @@ The national dance of the Dominican Republic. Partners hold each other, step on 
 
 ## How fast
 
-Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha-Cha, the numbers are those in ballroom competitions.
+Beats per minute on a social floor, beside dances that share music or dancers with it.
 
 <div class="sdts-tempo" markdown="1">
 
 - [Merengue](../../model/dances/merengue.md "The national dance of the Dominican Republic: a simple partner dance in 2/4 with a marching step on every beat, hip motion from alternating knee bends and slowly turning figures, usually in closed hold.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:14.3%"></span></span> <span>120–160</span>
 - [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:24.3%;width:15.7%"></span></span> <span>108–152</span>
 - [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:35.7%"></span></span> <span>150–250</span>
-- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
 
 </div>
 

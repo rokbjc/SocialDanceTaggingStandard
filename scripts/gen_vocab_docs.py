@@ -1323,7 +1323,7 @@ ENUM_DEFS = {
                        ("BallroomInternationalStandard", "ballroom-international-standard"), ("BluesVernacular", "blues-vernacular"),
                        ("CarolinaShag", "carolina-shag"), ("EarlySocial", "early-social"), ("StreetLatin", "street-latin"),
                        ("SwingVernacular", "swing-vernacular"), ("WestCoastSwing", "west-coast-swing"),
-                       ("Hustle", "hustle")],
+                       ("Hustle", "hustle"), ("Discofox", "discofox")],
 }
 
 # ordinal 1..N axis levels (a data/vocabulary/ axis declared with `range: [lo, hi]` instead of `values`):

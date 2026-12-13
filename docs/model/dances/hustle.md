@@ -35,14 +35,14 @@ A partner dance that Puerto Rican teenagers started in the Bronx in the early 19
 
 ## How fast
 
-Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha-Cha, the numbers are those in ballroom competitions.
+Beats per minute on a social floor, beside dances that share music or dancers with it.
 
 <div class="sdts-tempo" markdown="1">
 
 - [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
 - [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.1%"></span></span> <span>80–128</span>
 - [Carolina Shag](../../model/dances/carolina-shag.md "A slotted partner dance from the 1940s Carolina coast, descended from the Carolina Jitterbug and the Little Apple and built on a six-count, eight-step basic (triple, triple, rock), danced to Carolina beach music; the official state dance of South Carolina (1984) and the official popular dance of North Carolina (2005).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:11.4%"></span></span> <span>100–132</span>
-- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
 
 </div>
 

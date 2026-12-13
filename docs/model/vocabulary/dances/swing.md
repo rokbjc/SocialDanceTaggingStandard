@@ -14,7 +14,7 @@ The name of a group is a tag value too, but not a dance with steps of its own. W
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
-| <a id="dance-lindy-hop"></a>**[Lindy Hop](../../dances/lindy-hop.md)** | `LH` | `Lindy` | Swing | 120–240 | Swing, Big Band, Jump Blues, Kansas City Jazz, Gypsy Jazz, Vocal Jazz |
+| <a id="dance-lindy-hop"></a>**[Lindy Hop](../../dances/lindy-hop.md)** | `LH` | `Lindy` | Swing | 120–200 | Swing, Big Band, Jump Blues, Kansas City Jazz, Gypsy Jazz, Vocal Jazz |
 | <a id="dance-balboa"></a>**[Balboa](../../dances/balboa.md)** | `BAL` | `BLB` · `Slow Bal` · `SBL` | Swing | 180–300 | Big Band, Swing, Gypsy Jazz |
 | <a id="dance-collegiate-shag"></a>**[Collegiate Shag](../../dances/collegiate-shag.md)** | `CSH` |  | Swing | 180–250 | Swing, Big Band |
 | <a id="dance-st-louis-shag"></a>**[St. Louis Shag](../../dances/st-louis-shag.md)** | `SLS` | `St Louis Shag` · `STLS` | Swing | 200–300 | Swing |

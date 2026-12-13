@@ -1,0 +1,36 @@
+# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
+#   python scripts/gen_vocab_docs.py
+#
+pack: discofox
+dimension: dances
+families:
+- discofox
+values:
+- id: discofox
+  canonical: Discofox
+  aliases:
+  - Disco Fox
+  - Disco-Fox
+  tradition: discofox
+  family: discofox
+  tempo_min: 110
+  tempo_max: 130
+  meter: 4/4
+  typical_genres:
+  - Disco
+  - Dance Pop
+  - Pop
+  description: 'A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and
+    Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot,
+    with turns and wrapped arm figures. Distinguishing trait: the plain step, step, tap on the beat (vs. the Hustle,
+    which fits an extra quick step into the same three beats).'
+  disambiguation: The European partner dance. NOT the Hustle, its American relative, NOT the Fox Trot or the Slow
+    Foxtrot, and NOT the music style that is also sold under the name Discofox.
+  display:
+    code: DFX
+    emoji: 🪩
+    icon: mdi:dance-ballroom
+    color: '#B98CFF'
+  tempo_note: The music is typically 112-128 BPM (melodigging.com, a music site); German Wikipedia gives about 120. The
+    fast form of contests (120-140, IDO rule book 2024) and the slow form (80-96, IDO) stay outside. Band 110-130.
