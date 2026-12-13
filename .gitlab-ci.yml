@@ -53,7 +53,7 @@ secrets:
   variables:
     GIT_DEPTH: "0"
   script:
-    - gitleaks git --redact --no-banner .
+    - gitleaks git --redact --verbose --no-banner --no-color .
 
 dotnet:
   stage: build
