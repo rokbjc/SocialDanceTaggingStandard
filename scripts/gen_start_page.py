@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Generate the marked parts of the start page (docs/README.md) and its pictures (docs/images/).
+"""Generate the marked parts of the start page (docs/README.md), its pictures (docs/images/) and the page
+of typical tracks (docs/model/typical-tracks.md).
 
-Sources: data/example-tracks.yaml, data/fields.yaml and data/vocabulary/. The text outside the marker
-comments is written by hand.
+Sources: data/example-tracks.yaml, data/fields.yaml and data/vocabulary/. The text of the start page outside
+the marker comments is written by hand.
 """
 from __future__ import annotations
 
 import functools
 import html
+import itertools
 import re
 import sys
+from urllib.parse import urlsplit
 
 import yaml
 from _field_dimensions import backing_dimension
@@ -22,7 +25,10 @@ from gen_vocab_docs import slug as term_slug
 START_PAGE = ROOT / "docs" / "README.md"
 PICTURES = ROOT / "docs" / "images"
 EXAMPLES = ROOT / "data" / "example-tracks.yaml"
-TYPICAL_FIELDS = ("dance", "genre", "rhythmic_feel")
+TRACKS_PAGE = ROOT / "docs" / "model" / "typical-tracks.md"
+# Site -> (name, attributes of the link); docs/javascripts/sdts-player.js opens the YouTube window.
+SITES = {"www.youtube.com": ("YouTube", 'target="sdts-youtube"'),
+         "adp.library.ucsb.edu": ("Discography", 'target="_blank" rel="noopener"')}
 
 FIELD_QUESTIONS = {
     "dance": "Which dance is it for?",
@@ -62,9 +68,21 @@ def field_summary(field_id: str) -> str:
     return first_sentence(field.get("dj_use") or field["description"])
 
 
-def field_link(field_id: str) -> str:
+def field_link(field_id: str, docs_root: str = "") -> str:
     name = re.sub(r"\s*\(.*?\)", "", fields()[field_id]["display_name"])
-    return link(name, field_page(field_id), field_summary(field_id))
+    return link(name, docs_root + field_page(field_id), field_summary(field_id))
+
+
+def listen_links(track: dict) -> str:
+    """One link per source, named after the site and opened outside the page."""
+    out = []
+    for url in track["links"]:
+        site = SITES.get(urlsplit(url).hostname)
+        if site is None:
+            sys.exit(f"{EXAMPLES.name}: no name for the site of {url}")
+        name, attributes = site
+        out.append(f'<a href="{html.escape(url)}" {attributes}>{name}&nbsp;↗</a>')
+    return " · ".join(out)
 
 
 @functools.cache
@@ -82,12 +100,12 @@ def terms(dimension: str) -> dict[str, tuple[str, str]]:
     return found
 
 
-def value_link(field_id: str, value: str) -> str:
+def value_link(field_id: str, value: str, docs_root: str = "") -> str:
     dimension = backing_dimension(field_id)
     if dimension is None or value not in terms(dimension):
         sys.exit(f"{EXAMPLES.name}: {value!r} is not a canonical value of the field {field_id}")
     page, description = terms(dimension)[value]
-    return link(value, f"model/vocabulary/{page}", first_sentence(description))
+    return link(value, f"{docs_root}model/vocabulary/{page}", first_sentence(description))
 
 
 def featured_track(track: dict) -> str:
@@ -97,20 +115,75 @@ def featured_track(track: dict) -> str:
         question = link(FIELD_QUESTIONS[field_id], field_page(field_id), field_summary(field_id))
         answers.append(f"- {question} **{value_link(field_id, value)}**")
     return "\n".join(['<div class="sdts-hero" markdown="1">', '<div class="sdts-hero__record" markdown="1">', "",
-                      f"[![{track['artist']}: {html.escape(track['title'])} ({track['year']})](images/record.svg)]"
-                      f"({track['link']})", "",
+                      f"![{track['artist']}: {html.escape(track['title'])} ({track['year']})](images/record.svg)", "",
+                      listen_links(track), "",
                       f"An ordinary tag only says: {track['ordinary']['genre']}", "",
                       "</div>", '<div class="sdts-hero__answers" markdown="1">', "",
                       *answers, "",
                       "</div>", "</div>"])
 
 
-def typical_tracks(tracks: list[dict]) -> str:
-    rows = [f"| [{t['artist']}: {t['title']}]({t['link']}) | "
-            + " | ".join(value_link(field_id, t["tags"][field_id]) for field_id in TYPICAL_FIELDS) + " |"
-            for t in tracks]
-    return "\n".join(["| Track | " + " | ".join(field_link(f) for f in TYPICAL_FIELDS) + " |",
-                      "|---|" + "---|" * len(TYPICAL_FIELDS), *rows])
+def dance_rows(example: dict, docs_root: str) -> list[str]:
+    """One row per genre and rhythmic feel that the example shows; only the first row names the dance."""
+    by_sound: dict[tuple[str, str], list[dict]] = {}
+    for track in example["tracks"]:
+        by_sound.setdefault((track["genre"], track["rhythmic_feel"]), []).append(track)
+    dance = value_link("dance", example["dance"], docs_root)
+    if "shows" in example:
+        dance += f"<br><small>{example['shows']}</small>"
+    rows = []
+    for (genre, feel), tracks in by_sound.items():
+        names = "<br>".join(f"{t['artist']}: {t['title']} {listen_links(t)}" for t in tracks)
+        rows.append(f"| {dance} | {value_link('genre', genre, docs_root)} "
+                    f"| {value_link('rhythmic_feel', feel, docs_root)} | {names} |")
+        dance = ""
+    return rows
+
+
+def dance_table(examples: list[dict], docs_root: str = "") -> str:
+    header = " | ".join(field_link(f, docs_root) for f in ("dance", "genre", "rhythmic_feel"))
+    return "\n".join([f"| {header} | Tracks |", "|---|---|---|---|",
+                      *(row for example in examples for row in dance_rows(example, docs_root))])
+
+
+@functools.cache
+def dances_by_pack() -> dict[str, list[str]]:
+    """The current dances of each pack: no group values and no deprecated ones."""
+    return {pack: [v["canonical"] for v in load(f"packs/{pack}/dances.yaml")["values"]
+                   if v.get("family") and not v.get("deprecated")]
+            for pack in load("manifest.yaml")["packs"]}
+
+
+def dance_cloud(large: set[str]) -> str:
+    """Every dance as a word: the colour is its pack, and the packs alternate so that the colours mix."""
+    words = []
+    for names in itertools.zip_longest(*dances_by_pack().values()):
+        for pack_index, name in enumerate(names):
+            if name is None:
+                continue
+            size = " sdts-cloud__large" if name in large else ""
+            words.append(f'<span class="sdts-cloud__{pack_index}{size}">{value_link("dance", name)}</span>')
+    return "\n".join(['<p class="sdts-cloud" markdown="1">', *words, "</p>"])
+
+
+def typical_tracks_page(examples: list[dict]) -> str:
+    """The examples in one table per dance pack, and the dances that have no example."""
+    by_dance = {e["dance"]: e for e in examples}
+    if len(by_dance) != len(examples):
+        sys.exit(f"{EXAMPLES.name}: a dance is listed more than once")
+    if unknown := by_dance.keys() - {name for names in dances_by_pack().values() for name in names}:
+        sys.exit(f"{EXAMPLES.name}: not a current dance with its own steps: {', '.join(sorted(unknown))}")
+    out = ["# Typical tracks", "",
+           "Recordings that dancers connect with a dance, and the tags they would carry.", ""]
+    missing = []
+    for pack, names in dances_by_pack().items():
+        missing += [name for name in names if name not in by_dance]
+        out += [f"## {load(f'packs/{pack}/pack.yaml')['display_name']}", "",
+                dance_table([by_dance[name] for name in names if name in by_dance], "../"), ""]
+    if missing:
+        out += ["Without an example: "
+                + ", ".join(value_link("dance", name, "../") for name in missing) + ".", ""]
+    return "\n".join([*out, "<!-- Generated by scripts/gen_start_page.py from data/example-tracks.yaml. -->", ""])
 
 
 def field_overview() -> str:
@@ -135,17 +208,20 @@ def replace_part(text: str, name: str, content: str) -> str:
 def main() -> None:
     examples = yaml.safe_load(EXAMPLES.read_text(encoding="utf-8"))
     text = START_PAGE.read_text(encoding="utf-8")
-    for name, content in (("featured-track", featured_track(examples["featured"])),
+    start_page_examples = [e for e in examples["typical"] if e.get("start_page")]
+    for name, content in (("dance-cloud", dance_cloud({e["dance"] for e in start_page_examples})),
+                          ("featured-track", featured_track(examples["featured"])),
                           ("field-overview", field_overview()),
-                          ("typical-tracks", typical_tracks(examples["typical"]))):
+                          ("typical-tracks", dance_table(start_page_examples))):
         text = replace_part(text, name, content)
     START_PAGE.write_text(text, encoding="utf-8", newline="\n")
+    TRACKS_PAGE.write_text(typical_tracks_page(examples["typical"]), encoding="utf-8", newline="\n")
     featured = examples["featured"]
     PICTURES.mkdir(exist_ok=True)
     for name, picture in (("record.svg", record_picture(featured["artist"], featured["title"], featured["year"])),
                           ("track.svg", track_picture(featured["sections"]))):
         (PICTURES / name).write_text(picture, encoding="utf-8", newline="\n")
-    print(f"Wrote the start page ({len(examples['typical'])} typical tracks) and its pictures")
+    print(f"Wrote the start page ({len(examples['typical'])} dances with typical tracks) and its pictures")
 
 
 if __name__ == "__main__":

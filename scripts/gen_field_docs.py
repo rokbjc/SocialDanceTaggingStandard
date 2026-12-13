@@ -143,8 +143,8 @@ def clean_frame(s) -> str:
 
 def first_sentence(s) -> str:
     s = str(s or "").strip()
-    i = s.find(". ")
-    return s[: i + 1] if i > 0 else s
+    end = re.search(r"(?<!\bSt)(?<!\bvs)\. ", s)
+    return s[: end.start() + 1] if end else s
 
 
 def canonical_tag(f: dict) -> str:

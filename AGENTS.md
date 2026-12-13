@@ -13,7 +13,7 @@ dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes
 python scripts/validate_data.py                  # data/ against schemas/ + vocabulary cross-checks
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/
 python scripts/gen_vocab_docs.py                 # data/vocabulary/ -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
-python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/
+python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
 python scripts/gen_overlay_schema.py             # schemas/sdvo.schema.json.in -> schemas/sdvo.schema.json + SdvoFormat.g.cs

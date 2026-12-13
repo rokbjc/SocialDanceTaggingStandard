@@ -37,7 +37,7 @@ data:
     - python scripts/gen_ids.py
     - python scripts/gen_overlay_schema.py
     - >
-      git diff --exit-code docs/README.md docs/images docs/standard/fields docs/model/vocabulary conformance/vectors/validation schemas
+      git diff --exit-code docs/README.md docs/images docs/model/typical-tracks.md docs/standard/fields docs/model/vocabulary conformance/vectors/validation schemas
       dotnet/src/Shared/Generated
       dotnet/src/SocialDanceTaggingStandard/Generated
       dotnet/src/SocialDanceTaggingStandard.Id3/Generated

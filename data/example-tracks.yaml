@@ -1,11 +1,13 @@
-# Well-known recordings that the start page of the documentation uses as examples.
+# Well-known recordings that the documentation uses as examples.
 # Every tag value is a canonical name from data/vocabulary/; scripts/gen_start_page.py stops on an unknown one.
 
 featured:
   artist: Duke Ellington
   title: Take the "A" Train
   year: 1941
-  link: https://adp.library.ucsb.edu/index.php/matrix/detail/200046306/PBS-055283-Take_the_A_train
+  links:
+  - https://www.youtube.com/watch?v=r2G1fKYFgVU
+  - https://adp.library.ucsb.edu/index.php/matrix/detail/200046306/PBS-055283-Take_the_A_train
   ordinary:
     genre: Jazz
   tags:
@@ -24,28 +26,272 @@ featured:
   - {name: Chorus 3, detail: open trumpet solo, bars: 32, loudness: 42, form: AABA}
   - {name: Ending, detail: fades, bars: 16, loudness: 24, form: AA}
 
+# A track belongs here when it passes both questions: dancers of this dance would name it as typical, and
+# a dancer who hears only the track would dance this dance to it. A dance without such a track is left out.
+# `start_page: true`: the dance is in the short table of the start page and large in its dance cloud.
+# `shows`: what the tracks of a dance say together.
 typical:
-- artist: Louis Jordan
-  title: Caldonia
-  link: https://www.youtube.com/watch?v=PR6pHtiNT_k
-  tags: {dance: Lindy Hop, genre: Jump Blues, rhythmic_feel: Jump Shuffle}
-- artist: Django Reinhardt
-  title: Minor Swing
-  link: https://www.youtube.com/watch?v=uTlo809EIlo
-  tags: {dance: Balboa, genre: Gypsy Jazz, rhythmic_feel: Manouche Swing}
-- artist: T-Bone Walker
-  title: (Call It) Stormy Monday
-  link: https://www.youtube.com/watch?v=VAPDJheC0Jk
-  tags: {dance: Slow Drag, genre: West Coast Blues, rhythmic_feel: Slow Drag}
-- artist: Chuck Berry
-  title: Johnny B. Goode
-  link: https://www.youtube.com/watch?v=uFeZ_x--aRg
-  tags: {dance: Boogie Woogie, genre: Early Rock 'n' Roll, rhythmic_feel: Backbeat}
-- artist: Wilson Pickett
-  title: Mustang Sally
-  link: https://www.youtube.com/watch?v=T_uSM-i_c_I
-  tags: {dance: West Coast Swing, genre: Soul, rhythmic_feel: Soul Shuffle}
-- artist: Tito Puente
-  title: Oye Como Va
-  link: https://www.youtube.com/watch?v=BpAXzTpANNw
-  tags: {dance: Cha-Cha-Cha, genre: Cha-Cha-Chá, rhythmic_feel: Latin Clave}
+- dance: "Lindy Hop"
+  start_page: true
+  shows: "From relaxed to very fast"
+  tracks:
+  - {artist: "Count Basie", title: "Shiny Stockings",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=YWqbQDjLK44"]}
+  - {artist: "Jimmie Lunceford", title: "For Dancers Only",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=KV1VeiySrZA"]}
+  - {artist: "Count Basie", title: "Jumpin' at the Woodside",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=177ORdcstWM"]}
+- dance: "Balboa"
+  tracks:
+  - {artist: "Edgar Hayes", title: "Swingin' in the Promised Land",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=55n45nDEz8Y"]}
+- dance: "Jive"
+  tracks:
+  - {artist: "Bill Haley", title: "Rock Around the Clock",
+     genre: "Early Rock 'n' Roll", rhythmic_feel: "Backbeat",
+     links: ["https://www.youtube.com/watch?v=-Hlbn3O7Rpo"]}
+- dance: "Boogie Woogie"
+  tracks:
+  - {artist: "Louis Jordan", title: "Caldonia",
+     genre: "Jump Blues", rhythmic_feel: "Jump Shuffle",
+     links: ["https://www.youtube.com/watch?v=PR6pHtiNT_k"]}
+- dance: "Solo Jazz"
+  tracks:
+  - {artist: "Jimmie Lunceford", title: "'Tain't What You Do",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=IVuMZDDicjM"]}
+- dance: "Charleston"
+  tracks:
+  - {artist: "Golden Gate Orchestra", title: "Charleston",
+     genre: "Hot Jazz", rhythmic_feel: "Two-Beat",
+     links: ["https://www.youtube.com/watch?v=cxsNMSL3d1k"]}
+- dance: "Tap Dance"
+  tracks:
+  - {artist: "Bill Robinson", title: "Doin' the New Low Down",
+     genre: "Hot Jazz", rhythmic_feel: "Two-Beat",
+     links: ["https://www.youtube.com/watch?v=-z1CvbNor4E"]}
+- dance: "Electro Swing"
+  tracks:
+  - {artist: "Parov Stelar", title: "Booty Swing",
+     genre: "Electro Swing", rhythmic_feel: "Straight 4",
+     links: ["https://www.youtube.com/watch?v=ga7hGR_74DQ"]}
+  - {artist: "Caravan Palace", title: "Lone Digger",
+     genre: "Electro Swing", rhythmic_feel: "Straight 4",
+     links: ["https://www.youtube.com/watch?v=UbQgXeY_zi4"]}
+- dance: "Blues"
+  start_page: true
+  tracks:
+  - {artist: "Etta James", title: "I'd Rather Go Blind",
+     genre: "Soul Blues", rhythmic_feel: "Compound Triplet",
+     links: ["https://www.youtube.com/watch?v=Bcus42ihkTI"]}
+  - {artist: "Nina Simone", title: "Do I Move You",
+     genre: "Jazz Blues", rhythmic_feel: "Compound Triplet",
+     links: ["https://www.youtube.com/watch?v=31bD7QCiV1Q"]}
+- dance: "Slow Drag"
+  tracks:
+  - {artist: "Alberta Hunter", title: "Chirpin' the Blues",
+     genre: "Classic Vaudeville Blues", rhythmic_feel: "Slow Drag",
+     links: ["https://www.youtube.com/watch?v=XRJt1LFEPVI"]}
+- dance: "Savoy Walk"
+  tracks:
+  - {artist: "Duke Ellington", title: "Jeep's Blues",
+     genre: "Jazz Blues", rhythmic_feel: "Slow Drag",
+     links: ["https://www.youtube.com/watch?v=Gj1JF52X6fg"]}
+- dance: "Texas Shuffle"
+  tracks:
+  - {artist: "T-Bone Walker", title: "T-Bone Shuffle",
+     genre: "West Coast Blues", rhythmic_feel: "Shuffle",
+     links: ["https://www.youtube.com/watch?v=PwMC3W3BE4c"]}
+- dance: "Chicago Triple"
+  tracks:
+  - {artist: "Little Walter", title: "My Babe",
+     genre: "Chicago Blues", rhythmic_feel: "Chicago Shuffle",
+     links: ["https://www.youtube.com/watch?v=dkbfvLYxgXc"]}
+- dance: "Piedmont Triple"
+  tracks:
+  - {artist: "Cephas & Wiggins", title: "The Blues Will Do Your Heart Good",
+     genre: "Piedmont Blues", rhythmic_feel: "Piedmont Shuffle",
+     links: ["https://www.youtube.com/watch?v=cT8CwDsdpK4"]}
+- dance: "Tango (Argentino)"
+  start_page: true
+  shows: "From smooth to dramatic"
+  tracks:
+  - {artist: "Carlos Di Sarli", title: "Bahía Blanca",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     links: ["https://www.youtube.com/watch?v=u2hY2qicINA"]}
+  - {artist: "Francisco Canaro", title: "Poema",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     links: ["https://www.youtube.com/watch?v=hLYKt4YMoOI"]}
+  - {artist: "Osvaldo Pugliese", title: "La Yumba",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     links: ["https://www.youtube.com/watch?v=M8Rf2_hmkhA"]}
+- dance: "Vals"
+  tracks:
+  - {artist: "Francisco Canaro", title: "Desde el alma",
+     genre: "Vals", rhythmic_feel: "Tango Vals",
+     links: ["https://www.youtube.com/watch?v=ZCVocgVXdhg"]}
+- dance: "Milonga"
+  tracks:
+  - {artist: "Pedro Laurenz", title: "Milonga de mis amores",
+     genre: "Milonga", rhythmic_feel: "Habanera",
+     links: ["https://www.youtube.com/watch?v=Y_g01sGjDe8"]}
+  - {artist: "Juan D'Arienzo", title: "La puñalada",
+     genre: "Milonga", rhythmic_feel: "Habanera",
+     links: ["https://www.youtube.com/watch?v=kAY-x1UseuE"]}
+- dance: "Canyengue"
+  tracks:
+  - {artist: "Francisco Canaro", title: "El pollito",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     links: ["https://www.youtube.com/watch?v=riKHEFFO6AY"]}
+- dance: "Slow Waltz"
+  tracks:
+  - {artist: "Andy Williams", title: "Moon River",
+     genre: "Adult Standards", rhythmic_feel: "Waltz",
+     links: ["https://www.youtube.com/watch?v=3tuJ34YgW0c"]}
+- dance: "Tango (International)"
+  tracks:
+  - {artist: "Malando", title: "La cumparsita",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     links: ["https://www.youtube.com/watch?v=H--k1_n475c"]}
+  - {artist: "Alfred Hause", title: "Jalousie",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     links: ["https://www.youtube.com/watch?v=REcBV80-IGI"]}
+- dance: "Viennese Waltz"
+  start_page: true
+  tracks:
+  - {artist: "Alfred Hause", title: "The Blue Danube",
+     genre: "Easy Listening", rhythmic_feel: "Viennese Waltz",
+     links: ["https://www.youtube.com/watch?v=GDNplfxG3-s"]}
+- dance: "Slow Foxtrot"
+  tracks:
+  - {artist: "Frank Sinatra", title: "Fly Me to the Moon",
+     genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=JYuyWrkwpok"]}
+- dance: "Quickstep"
+  tracks:
+  - {artist: "Nat King Cole", title: "Let's Face the Music and Dance",
+     genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
+     links: ["https://www.youtube.com/watch?v=KsefOgWryjE"]}
+- dance: "Cha-Cha-Cha"
+  start_page: true
+  shows: "One song, two genres"
+  tracks:
+  - {artist: "Tito Puente", title: "Oye Como Va",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=BpAXzTpANNw"]}
+  - {artist: "Santana", title: "Oye Como Va",
+     genre: "Rock", rhythmic_feel: "Cha-Cha-Chá",
+     links: ["https://www.youtube.com/watch?v=U3XPzwjhSZw"]}
+- dance: "Samba (Ballroom)"
+  tracks:
+  - {artist: "Sérgio Mendes", title: "Magalenha",
+     genre: "Samba (Music)", rhythmic_feel: "Samba (Batucada)",
+     links: ["https://www.youtube.com/watch?v=ijnujobdJ4c"]}
+- dance: "Rumba (Ballroom)"
+  tracks:
+  - {artist: "Doris Day", title: "Perhaps, Perhaps, Perhaps",
+     genre: "Adult Standards", rhythmic_feel: "Bolero-Rumba",
+     links: ["https://www.youtube.com/watch?v=ZDadIE3QQFY"]}
+- dance: "Paso Doble"
+  tracks:
+  - {artist: "Real Orquesta Sinfónica de Sevilla", title: "España cañí",
+     genre: "Paso Doble", rhythmic_feel: "Paso Doble March",
+     links: ["https://www.youtube.com/watch?v=XBkzLXlip6A"]}
+- dance: "Jive (Ballroom)"
+  tracks:
+  - {artist: "Elvis Presley", title: "Jailhouse Rock",
+     genre: "Early Rock 'n' Roll", rhythmic_feel: "Backbeat",
+     links: ["https://www.youtube.com/watch?v=PpsUOOfb-vE"]}
+- dance: "Salsa"
+  start_page: true
+  tracks:
+  - {artist: "Dimensión Latina", title: "Llorarás",
+     genre: "Salsa", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=EOWhqYD0ueM"]}
+  - {artist: "Celia Cruz", title: "La vida es un carnaval",
+     genre: "Salsa", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=7Ho86ggAVrY"]}
+- dance: "Bachata"
+  start_page: true
+  tracks:
+  - {artist: "Aventura", title: "Obsesión",
+     genre: "Bachata", rhythmic_feel: "Bachata (Derecho)",
+     links: ["https://www.youtube.com/watch?v=8_QY5gFQUTg"]}
+  - {artist: "Romeo Santos", title: "Propuesta indecente",
+     genre: "Bachata", rhythmic_feel: "Bachata (Derecho)",
+     links: ["https://www.youtube.com/watch?v=QFs3PIZb3js"]}
+- dance: "Merengue"
+  tracks:
+  - {artist: "Elvis Crespo", title: "Suavemente",
+     genre: "Merengue", rhythmic_feel: "Merengue",
+     links: ["https://www.youtube.com/watch?v=WPiEbYSF9kE"]}
+  - {artist: "Juan Luis Guerra", title: "La bilirrubina",
+     genre: "Merengue", rhythmic_feel: "Merengue",
+     links: ["https://www.youtube.com/watch?v=x3G4VFThbEg"]}
+- dance: "Kizomba"
+  start_page: true
+  tracks:
+  - {artist: "Nelson Freitas", title: "Bo Tem Mel",
+     genre: "Kizomba", rhythmic_feel: "Kizomba",
+     links: ["https://www.youtube.com/watch?v=ealTdaqt8bU"]}
+  - {artist: "Irmãos Verdades", title: "Yolanda",
+     genre: "Kizomba", rhythmic_feel: "Kizomba",
+     links: ["https://www.youtube.com/watch?v=v22ik-fmxGs"]}
+- dance: "Son Cubano"
+  tracks:
+  - {artist: "Buena Vista Social Club", title: "Chan Chan",
+     genre: "Son Cubano", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=o5cELP06Mik"]}
+  - {artist: "Buena Vista Social Club", title: "El cuarto de Tula",
+     genre: "Son Cubano", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=gaKKELQWhbs"]}
+- dance: "Mambo"
+  tracks:
+  - {artist: "Tito Puente", title: "Ran Kan Kan",
+     genre: "Mambo", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=T8pst8sRgPw"]}
+  - {artist: "Pérez Prado", title: "Mambo No. 5",
+     genre: "Mambo", rhythmic_feel: "Latin Clave",
+     links: ["https://www.youtube.com/watch?v=7E9O0udSdOw"]}
+- dance: "West Coast Swing"
+  start_page: true
+  shows: "Blues or today's R&B"
+  tracks:
+  - {artist: "Tracy Chapman", title: "Give Me One Reason",
+     genre: "Blues", rhythmic_feel: "Blues Shuffle",
+     links: ["https://www.youtube.com/watch?v=V6hQ9HSKlIE"]}
+  - {artist: "Miguel", title: "Adorn",
+     genre: "Rhythm & Blues", rhythmic_feel: "Backbeat",
+     links: ["https://www.youtube.com/watch?v=8dM5QYdTo08"]}
+- dance: "Carolina Shag"
+  start_page: true
+  tracks:
+  - {artist: "The Dominoes", title: "Sixty Minute Man",
+     genre: "Rhythm & Blues", rhythmic_feel: "R&B Shuffle",
+     links: ["https://www.youtube.com/watch?v=09EarjR-UPU"]}
+  - {artist: "Chairmen of the Board", title: "Carolina Girls",
+     genre: "Beach Music", rhythmic_feel: "Backbeat",
+     links: ["https://www.youtube.com/watch?v=XVM_tPoakgw"]}
+- dance: "One-Step"
+  tracks:
+  - {artist: "Europe's Society Orchestra", title: "Too Much Mustard",
+     genre: "Ragtime", rhythmic_feel: "Two-Beat",
+     links: ["https://www.youtube.com/watch?v=83zMjQ3w7ZU"]}
+- dance: "Polka"
+  start_page: true
+  tracks:
+  - {artist: "Frankie Yankovic", title: "Just Because",
+     genre: "Folk", rhythmic_feel: "Two-Beat",
+     links: ["https://www.youtube.com/watch?v=P1oK7OI_63U"]}
+  - {artist: "Will Glahé", title: "Beer Barrel Polka",
+     genre: "Folk", rhythmic_feel: "Two-Beat",
+     links: ["https://www.youtube.com/watch?v=SjX1T6xXm2U"]}
+- dance: "Fox Trot"
+  tracks:
+  - {artist: "Paul Whiteman", title: "Whispering",
+     genre: "Sweet Band", rhythmic_feel: "Two-Beat",
+     links: ["https://www.youtube.com/watch?v=rdL7IcIamu0"]}

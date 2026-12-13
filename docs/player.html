@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>SDTS player</title>
+  <style>
+    html, body { height: 100%; margin: 0; background: #17171a; font: 0.9rem sans-serif; }
+    body { display: flex; flex-direction: column; }
+    iframe { flex: 1; border: 0; }
+    a { padding: 0.5rem; color: #f7f7f5; text-align: center; }
+  </style>
+</head>
+<body>
+  <script>
+    const video = new URLSearchParams(location.search).get('v') ?? '';
+    if (/^[\w-]{11}$/.test(video)) {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${video}?autoplay=1`;
+      frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.title = 'YouTube';
+      const original = document.createElement('a');
+      original.href = `https://www.youtube.com/watch?v=${video}`;
+      original.textContent = 'Open on YouTube';
+      document.body.append(frame, original);
+    } else {
+      document.body.textContent = 'No video was given.';
+      document.body.style.color = '#f7f7f5';
+    }
+  </script>
+</body>
+</html>

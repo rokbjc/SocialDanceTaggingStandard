@@ -112,3 +112,42 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* The start page: every dance as a word, coloured by its pack. */
+.md-typeset .sdts-cloud {
+  --word-lightness: 27%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.1rem 0.9rem;
+  margin: 1.2rem 0;
+  line-height: 1.35;
+}
+
+[data-md-color-scheme="slate"] .sdts-cloud {
+  --word-lightness: 72%;
+}
+
+.md-typeset .sdts-cloud a {
+  color: hsl(var(--word-hue) 75% var(--word-lightness));
+  font-size: 0.85rem;
+}
+
+.md-typeset .sdts-cloud a:is(:hover, :focus) {
+  text-decoration: underline;
+}
+
+.md-typeset .sdts-cloud__large a {
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.sdts-cloud__0 { --word-hue: 28; }
+.sdts-cloud__1 { --word-hue: 215; }
+.sdts-cloud__2 { --word-hue: 350; }
+.sdts-cloud__3 { --word-hue: 285; }
+.sdts-cloud__4 { --word-hue: 130; }
+.sdts-cloud__5 { --word-hue: 185; }
+.sdts-cloud__6 { --word-hue: 50; }
+.sdts-cloud__7 { --word-hue: 320; }
