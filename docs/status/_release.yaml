@@ -9,4 +9,6 @@
 # README.md §"Non-goals & roadmap" (promoting `proposed` fields). Their rows
 # (STD-ROADMAP-01, STD-ROADMAP-02) carry `release: post-v1.0`, a placeholder label for
 # "after the current release", not a planned version number.
+# `version` is the number of the current release. Planned work is in tasks.yaml.
 current: v1.0
+version: 1.0.0
