@@ -12,7 +12,8 @@ runnable counterpart in
 
     **Implemented and working:** the value-agnostic 3-way **sync engine** (`TagMirror` /
     `MirrorSyncEngine`), the **whole-record ID3 gateway** (`SdtsFile` — typed per-field read/write of a
-    complete SDTS record, resolved via `SdtsFile.OpenId3`), the low-level **ID3 sources**
+    complete SDTS record, resolved via `SdtsFile.OpenId3`), the same gateway over **MP4** (`SdtsFile.OpenMp4`) and **Opus / Ogg**
+    (`SdtsFile.OpenOgg`), the low-level **ID3 sources**
     (`Id3UserTextSource` over `TXXX`, `Id3CommentSource` over `COMM`), the **MediaMonkey bridge**
     (`MediaMonkeyMirror`), **value-level translation**
     (`TaxonomyValueTranslator` resolves `#LH` ⇄ `Lindy Hop` inside sync — opt-in; the default is the
@@ -41,6 +42,7 @@ The scenarios:
 | [10](#10-how-a-consumer-app-consumes-sdts) | How a consumer app consumes SDTS (integration view) | Sync · Taxonomy · MediaMonkey |
 | [11](#11-add-a-new-dance-to-the-vocabulary) | Add a new dance (vocabulary extension) | direct vocabulary edit · scripts |
 | [12](#12-customize-the-vocabulary-for-your-deployment) | Customize the vocabulary for your deployment | Taxonomy (overlay API) |
+| [13](#13-read-and-write-mp4-and-opus-files) | One code path for MP3, MP4 and Opus files | Mp4 · Vorbis · MediaMonkey |
 
 ---
 
@@ -455,7 +457,7 @@ dimension (a core dimension, or `"dances"` for every pack).
 implement `IValueTranslator`. Display (code/icon/color) → edit the term's `display:` block in
 `data/vocabulary/` + re-run `gen_vocab_docs.py` (generate-time only). Custom packs/scenes → add a
 `packs/<name>/` directory. Custom validation → author `FieldConstraints` (scenario 6) + regenerate vectors with
-`gen_conformance_vectors.py`. New container → implement `ISdtsSource` (no Vorbis/MP4 binding ships yet).
+`gen_conformance_vectors.py`. New container → implement `ISdtsContainer` and pass it to `SdtsFile` (scenario 13 shows the shipped ones).
 
 **Distinctiveness.** Value/vocabulary edits are an immutable-baseline overlay (builder OR YAML, both → `With` → a
 new vocabulary, never a fork), while field→frame mapping is `additionalFields`/`MirrorMap.Compose`. The headline
@@ -464,7 +466,38 @@ an alias.
 
 **Gaps.** `AddTerm` is **core-dimensions only** — a new *dance* is a data activity (scenario 11 / authored pack),
 not a runtime term. Display customization is generate-time only (no runtime override). There is no
-`FieldConstraints` loader (hand-built in code). No Vorbis/MP4 binding ships (the whole-record ID3 gateway does).
+`FieldConstraints` loader (hand-built in code).
+
+---
+
+## 13. Read and write MP4 and Opus files
+
+**Who:** an app whose library holds `.m4a` and `.opus` files next to MP3.
+
+```csharp
+using ISdtsContainer container = file.Extension.ToUpperInvariant() switch
+{
+    ".MP3" => new Id3File(file),
+    ".M4A" or ".M4B" or ".MP4" => new Mp4File(file),
+    ".OPUS" or ".OGG" => new OggFile(file),
+    _ => throw new NotSupportedException(),
+};
+
+using var sdts = new SdtsFile(container);
+sdts.Dances = ["Lindy Hop", "Balboa"];
+sdts.Save();
+
+using var mediaMonkey = new MediaMonkeyMirror(container);   // CUSTOM1..CUSTOM10 and OCCASION in these files
+mediaMonkey.Sync();
+mediaMonkey.Flush();
+```
+
+`Rating` is a POPM byte on every container. MP4 and Ogg files store half-star steps, so a byte between two steps
+reads back as the byte of the nearest step.
+
+**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`. MP4 and Ogg
+files have no home for a comment with a description or for the credits of the ID3 frames `TIPL` and `TMCL`; writing
+one throws the same exception. FLAC is not supported yet.
 
 ---
 
@@ -498,9 +531,12 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 # additionally run the Id3File / MediaMonkeyMirror file-based variants over a real MP3:
 dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples -- "path/to/track.mp3"
+
+# or scenario 13 over an MP4 or Opus file:
+dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples -- "path/to/track.opus"
 ```
 
 Each runtime scenario is a self-contained class
 ([`Scenario01_…`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/dotnet/samples/SocialDanceTaggingStandard.Samples)
-through `Scenario12_…`); the in-memory demos run as-is and only the file-based variants need an MP3. Scenario 11
+through `Scenario13_…`); the in-memory demos run as-is and only the file-based variants need an MP3. Scenario 11
 (adding a dance) is a CLI/data flow — its steps are the shell commands above, not a .NET sample.

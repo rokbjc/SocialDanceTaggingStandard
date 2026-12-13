@@ -136,6 +136,33 @@
     TagLib type" (`git grep TagLib` over the probe) found no match.
   source: requirements/library.md
 
+- id: LIB-F-13
+  kind: requirement
+  title: The MP4 binding reads and writes a whole SDTS record through SdtsFile and names no TagLib type
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs; Mp4FileTests (16 tests) passed on 2026-12-13;
+    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
+  source: requirements/library.md
+
+- id: LIB-F-14
+  kind: requirement
+  title: The Vorbis comment binding reads and writes a whole SDTS record in .opus and .ogg and names no TagLib type
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/OggFile.cs; OggFileTests (16 tests) passed on 2026-12-13;
+    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
+  source: requirements/library.md
+
+- id: LIB-F-15
+  kind: requirement
+  title: MediaMonkeyMirror syncs the SDTS fields with MediaMonkey's columns in MP4 and Ogg files
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyMirror.cs and Generated/MediaMonkeyNamedColumnMap.g.cs;
+    MediaMonkeyNamedColumnTests passed on 2026-12-13.
+  source: requirements/library.md
+
 - id: LIB-N-01
   kind: requirement
   title: The generated compile-time catalogs agree with the runtime-loaded vocabulary value for value
@@ -151,7 +178,7 @@
   status: met
   evidence: >-
     dotnet/src/*/*.csproj all set net8.0; dotnet/src/SocialDanceTaggingStandard/SocialDanceTaggingStandard.csproj has no PackageReference; the packed
-    SocialDanceTaggingStandard 0.1.0 nuspec lists no dependency, Id3 and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
+    SocialDanceTaggingStandard 0.1.0 nuspec lists no dependency, Id3, Mp4, Vorbis and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
     YamlDotNet 18.0.0. The Release build succeeded.
   source: requirements/library.md
 
@@ -233,8 +260,7 @@
   title: Each package ships as a NuGet package with description and license, restorable from public sources
   status: met
   evidence: >-
-    `dotnet pack` produced SocialDanceTaggingStandard, SocialDanceTaggingStandard.Taxonomy, SocialDanceTaggingStandard.Id3 and SocialDanceTaggingStandard.MediaMonkey
-    0.1.0 (.nupkg and .snupkg), each with a description, license Apache-2.0 and README.md; metadata in
+    `dotnet pack` produced all six packages (.nupkg and .snupkg), each with a description, license Apache-2.0 and README.md; metadata in
     dotnet/Directory.Build.props; no nuget.config with a private feed is tracked.
   source: requirements/library.md
 
@@ -259,10 +285,10 @@
 
 - id: LIB-ROADMAP-01
   kind: requirement
-  title: Vorbis and MP4 bindings (`.Vorbis` / `.Mp4` packages) via the cross-format triangle
+  title: FLAC support in the Vorbis comment binding
   status: gap
   release: post-v1.0
   evidence: >-
-    README.md §"Non-goals & roadmap" ("`.Vorbis` / `.Mp4` bindings via the cross-format triangle").
-    dotnet/src holds SocialDanceTaggingStandard, SocialDanceTaggingStandard.Id3, SocialDanceTaggingStandard.MediaMonkey and SocialDanceTaggingStandard.Taxonomy only; no Vorbis or MP4 project exists.
+    README.md §"Non-goals & roadmap". The MP4 and the Opus/Ogg part of this row shipped as LIB-F-13 and LIB-F-14.
+    dotnet/src/SocialDanceTaggingStandard.Vorbis opens Ogg files only.
   source: README.md

@@ -45,7 +45,10 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `dotnet/src/SocialDanceTaggingStandard` | `SocialDanceTaggingStandard`: format-neutral model, `Sync/` mirror engine, `Validation/`, `Gates/`. No container dependency, no YAML dependency |
 | `dotnet/src/SocialDanceTaggingStandard.Taxonomy` | `SocialDanceTaggingStandard.Taxonomy`: compiled-in baseline vocabulary, alias and value resolution, overlays and profiles, path ingest. The only package that references YamlDotNet |
 | `dotnet/src/SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3`: ID3v2.4 binding over TagLibSharp. `SdtsFile` is the consumer gateway and exposes no TagLib type |
-| `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey`: mirror of SDTS fields to the `COMM:Songs-DB_*` columns |
+| `dotnet/src/SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4`: MP4 binding over TagLibSharp (`Mp4File`, `SdtsFile.OpenMp4`) |
+| `dotnet/src/SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis`: Vorbis comment binding over TagLibSharp for `.opus` and `.ogg` (`OggFile`, `SdtsFile.OpenOgg`) |
+| `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey`: mirror of SDTS fields to MediaMonkey's columns (`COMM:Songs-DB_*` in MP3, `CUSTOMn` and `OCCASION` in MP4 and Ogg) |
+| `dotnet/src/Shared` | internal helpers compiled into both `.Mp4` and `.Vorbis`; not a project |
 | `dotnet/tests` | xUnit test projects and `SocialDanceTaggingStandard.TestKit` |
 | `dotnet/samples` | `SocialDanceTaggingStandard.Samples` (usage scenarios), `SocialDanceTaggingStandard.ConsumerProbe` (compiles only if a consumer needs no TagLib type) |
 
@@ -54,7 +57,7 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 ## Frozen identities
 
 - Package ids and namespaces: `SocialDanceTaggingStandard`, `SocialDanceTaggingStandard.Taxonomy`, `SocialDanceTaggingStandard.Id3`,
-  `SocialDanceTaggingStandard.MediaMonkey`. Folder and `.csproj` names match the package ids.
+  `SocialDanceTaggingStandard.Mp4`, `SocialDanceTaggingStandard.Vorbis`, `SocialDanceTaggingStandard.MediaMonkey`. Folder and `.csproj` names match the package ids.
 - The standard owns the name space `TXXX:SDTS_*`. One name serves three containers: ID3 `TXXX:SDTS_X`,
   Vorbis `SDTS_X`, MP4 `----:com.apple.iTunes:SDTS_X`.
 - A concept with a real standard frame (TCON, TMOO, TBPM, POPM) is stored in that frame; `data/fields.yaml`
@@ -78,7 +81,7 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 
 | Term | Meaning |
 |---|---|
-| binding | mapping of the format-neutral taxonomy to one tag container (ID3 today) |
+| binding | mapping of the format-neutral taxonomy to one tag container (ID3, MP4, Vorbis comments) |
 | canonical, mirror | in `Sync/`: the authoritative storage location of a field, and a second location kept in sync with it (for example a MediaMonkey column) |
 | pack | the dance values of one dance family; an implementation may enable a subset |
 | baseline | the vocabulary compiled into `SocialDanceTaggingStandard.Taxonomy` |
@@ -90,9 +93,9 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 - Each kind of id has its own type (`FieldId`, `TagKey`, `Id3FrameId`, `Id3UserTextDescription`,
   `Id3CommentDescription`, `DimensionId`, `PackId`); a `FieldId` is not assignable where an `Id3FrameId` is
   expected. A bare literal such as `"COMM"` or `"Songs-DB_Custom7"` at a call site is a defect.
-- `dotnet/src/SocialDanceTaggingStandard.Id3` contains no MediaMonkey identifier in executable code; those live in
+- The container packages (`.Id3`, `.Mp4`, `.Vorbis`) contain no MediaMonkey identifier in executable code; those live in
   `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` (LIB-F-10).
-- A breaking API change in the four `dotnet/src` projects breaks downstream consumers that build them from
+- A breaking API change in the `dotnet/src` projects breaks downstream consumers that build them from
   source. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
   `-p:SdtsArtifactsPath=<dir>` (`dotnet/Directory.Build.props`).
 - The root `.editorconfig` is the shared editor configuration; `dotnet/.editorconfig` adds analyzer

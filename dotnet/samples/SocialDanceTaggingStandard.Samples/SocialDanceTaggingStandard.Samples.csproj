@@ -13,6 +13,8 @@
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard\SocialDanceTaggingStandard.csproj" />
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Taxonomy\SocialDanceTaggingStandard.Taxonomy.csproj" />
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Id3\SocialDanceTaggingStandard.Id3.csproj" />
+    <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Mp4\SocialDanceTaggingStandard.Mp4.csproj" />
+    <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Vorbis\SocialDanceTaggingStandard.Vorbis.csproj" />
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.MediaMonkey\SocialDanceTaggingStandard.MediaMonkey.csproj" />
   </ItemGroup>
 

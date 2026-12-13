@@ -13,7 +13,8 @@ public interface ISdtsContainer : IDisposable
     /// <summary>The TXXX-by-description region (home of <c>SDTS_*</c> and private <c>FS_*</c> keys).</summary>
     ISdtsSource UserText { get; }
 
-    /// <summary>The COMM-by-description region (the legacy MediaMonkey mirror keys).</summary>
+    /// <summary>The COMM-by-description region (the legacy MediaMonkey mirror keys). A container without comment
+    /// descriptions throws <see cref="NotSupportedException"/> on a write under a non-empty key.</summary>
     ISdtsSource Comments { get; }
 
     /// <summary>Title (TIT2).</summary>
@@ -37,12 +38,15 @@ public interface ISdtsContainer : IDisposable
     /// <summary>The canonical user comment (empty-description COMM slot).</summary>
     string? Comment { get; set; }
     /// <summary>Popularity rating as the raw 0–255 POPM byte (owner <c>no@email</c>); null when unset.
-    /// The 0–5 half-star mapping is a higher-layer concern and is not applied here.</summary>
+    /// ID3 keeps every byte; MP4 and Ogg files keep the nearest half-star step, so the byte may read back changed
+    /// (<see cref="PopmRating"/>).</summary>
     int? Rating { get; set; }
 
-    /// <summary>Involved-people credits (TIPL): production/technical roles → person.</summary>
+    /// <summary>Involved-people credits (TIPL): production/technical roles → person. A container without a home for
+    /// credits throws <see cref="NotSupportedException"/> when one is written.</summary>
     IReadOnlyList<InvolvedPerson> InvolvedPeople { get; set; }
-    /// <summary>Musician credits (TMCL): instrument → person.</summary>
+    /// <summary>Musician credits (TMCL): instrument → person. A container without a home for credits throws
+    /// <see cref="NotSupportedException"/> when one is written.</summary>
     IReadOnlyList<MusicianCredit> MusicianCredits { get; set; }
 
     /// <summary>The file's filesystem identity, or null when the container is not file-backed.</summary>

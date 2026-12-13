@@ -24,8 +24,8 @@ The material below is the work of others, reused under the stated licenses.
 | TagLibSharp | 2.3.0 | LGPL-2.1-or-later | https://github.com/mono/taglib-sharp |
 | YamlDotNet | 18.0.0 | MIT | https://github.com/aaubry/YamlDotNet |
 
-TagLibSharp is referenced as a dynamically-linked NuGet `PackageReference` by `SocialDanceTaggingStandard.Id3`;
-its LGPL-2.1 terms are satisfied by that dynamic linkage. YamlDotNet (MIT) is used by
+TagLibSharp is referenced as a dynamically-linked NuGet `PackageReference` by `SocialDanceTaggingStandard.Id3`,
+`SocialDanceTaggingStandard.Mp4` and `SocialDanceTaggingStandard.Vorbis`; its LGPL-2.1 terms are satisfied by that dynamic linkage. YamlDotNet (MIT) is used by
 `SocialDanceTaggingStandard.Taxonomy`.
 
 ## Icon sets (Iconify)

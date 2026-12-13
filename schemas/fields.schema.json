@@ -57,6 +57,14 @@
         "id3_proposed": { "type": "string" },
         "vorbis": { "type": "string" },
         "mp4": { "type": "string" },
+        "popm_bytes": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0, "maximum": 255 },
+          "minItems": 11,
+          "maxItems": 11,
+          "uniqueItems": true,
+          "description": "the POPM byte of each half-star step, index 0 (unrated) to 10 (five stars)"
+        },
         "delimiter": { "type": "string" },
         "mm5_mirror": { "type": "boolean", "description": "True when this field participates in the MediaMonkey reused-slot sync mirror (canonical TXXX:SDTS_* <-> legacy COMM:Songs-DB_*); drives the generated MediaMonkeyFrames.Map via scripts/gen_ids.py. Requires an SDTS_* vorbis key and a COMM:Songs-DB_* id3_current slot." },
         "description": { "type": "string", "minLength": 1 },

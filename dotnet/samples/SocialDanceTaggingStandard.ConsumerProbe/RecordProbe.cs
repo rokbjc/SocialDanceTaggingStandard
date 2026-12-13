@@ -1,16 +1,24 @@
 using SocialDanceTaggingStandard;
 using SocialDanceTaggingStandard.Id3;
+using SocialDanceTaggingStandard.Mp4;
+using SocialDanceTaggingStandard.Vorbis;
 
 namespace SocialDanceTaggingStandard.ConsumerProbe;
 
 /// <summary>Compile-proof: a consumer touches every record category through SdtsFile and names no
 /// media-library type from the underlying tagging engine. If this compiles against only
-/// SocialDanceTaggingStandard.Id3, the gateway is self-sufficient.</summary>
+/// the container packages, the gateway is self-sufficient.</summary>
 public static class RecordProbe
 {
-    public static void RoundTrip(FileInfo source)
+    public static void RoundTripMp3(FileInfo source) => RoundTrip(SdtsFile.OpenId3(source));
+
+    public static void RoundTripMp4(FileInfo source) => RoundTrip(SdtsFile.OpenMp4(source));
+
+    public static void RoundTripOgg(FileInfo source) => RoundTrip(SdtsFile.OpenOgg(source));
+
+    private static void RoundTrip(SdtsFile opened)
     {
-        using var file = SdtsFile.OpenId3(source);
+        using SdtsFile file = opened;
 
         file.Dances = ["Lindy Hop", "Balboa"];          // SDTS TXXX field (typed)
         file.PlaybackStart = System.TimeSpan.FromSeconds(8);

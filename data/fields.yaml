@@ -333,7 +333,9 @@ fields:
     data_type: "int"
     cardinality: "single"
     value_source: "user judgement; half-star scale stored as a POPM popularity byte"
-    allowed_values: "0-5 stars in half-star steps internally (0, 0.5 … 5.0 → 11 levels); on disk a single POPM popularimeter byte 0-255 (the canonical MM-compatible mapping, byte families per half-star — see POPM byte 32 note)"
+    allowed_values: "0-5 stars in half-star steps internally (0, 0.5 … 5.0 → 11 levels); on disk a single POPM popularimeter byte 0-255 (the canonical MM-compatible mapping in `popm_bytes`: a writer uses that byte, a reader takes the nearest one; byte 32 reads as 1.5 stars)"
+    # Index = half-stars (0 = unrated, 10 = five stars).
+    popm_bytes: [0, 13, 1, 54, 64, 118, 128, 186, 192, 242, 255]
     id3_current: "POPM with email/owner 'no@email' (frozen) — the popularity byte is the on-disk source of truth"
     id3_proposed: "POPM (keep). A 0-5 star rating is the POPM frame's defined purpose; do NOT reinvent it as TXXX:SDTS_RATING — it would shadow a real frame and break every other tagger that reads POPM."
     vorbis: "RATING (de-facto 0-100; map the 11 half-star levels onto the 0-100 convention on write)"
@@ -898,20 +900,26 @@ fields:
 # Standard music-library metadata fields — the context-independent canonical FieldIds for the ubiquitous
 # library fields (title/artist/album/…). NOT SDTS taxonomy fields (those are `fields:` above): each gets a
 # FieldId so a consumer can key a taxonomy-agnostic field map without magic strings, but no spec section, no
-# field doc, and no SDTS_ frame. Each names the standard ID3 frame it derives from where one exists; the id
-# itself is frame-independent.
+# field doc, and no SDTS_ frame. Each names the standard ID3 frame it derives from where one exists, and the
+# Vorbis field and MP4 atom the reference implementation reads and writes; the id itself is frame-independent.
 standard_fields:
   - id: "title"
     display_name: "Title"
     frame: "TIT2"
+    vorbis: "TITLE"
+    mp4: "©nam"
     description: "The recording's title — standard library metadata (ID3 TIT2)."
   - id: "artist"
     display_name: "Artist"
     frame: "TPE1"
+    vorbis: "ARTIST"
+    mp4: "©ART"
     description: "The recording's lead performer(s) — standard library metadata (ID3 TPE1)."
   - id: "album"
     display_name: "Album"
     frame: "TALB"
+    vorbis: "ALBUM"
+    mp4: "©alb"
     description: "The album / release grouping — standard library metadata (ID3 TALB)."
   - id: "key"
     display_name: "Key"
@@ -920,10 +928,14 @@ standard_fields:
   - id: "grouping"
     display_name: "Grouping"
     frame: "TIT1"
+    vorbis: "GROUPING"
+    mp4: "©grp"
     description: "Content grouping — standard library metadata (ID3 TIT1)."
   - id: "year"
     display_name: "Year"
     frame: "TDRC"
+    vorbis: "DATE"
+    mp4: "©day"
     description: "Release year (numeric) — standard library metadata (ID3 TDRC)."
   - id: "source_link"
     display_name: "Source Link"

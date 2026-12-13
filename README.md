@@ -40,7 +40,7 @@ Two tracks at the same BPM can be different dances. The *feel* is what tells the
 
 ```mermaid
 flowchart LR
-    T["Taxonomy<br/>dances, moods, feels<br/>(format-neutral)"] --> B["Binding<br/>ID3v2.4 today<br/>Vorbis / MP4 later"]
+    T["Taxonomy<br/>dances, moods, feels<br/>(format-neutral)"] --> B["Binding<br/>ID3v2.4 (MP3), MP4,<br/>Vorbis comments (Opus, Ogg)"]
     B --> F["Tags in your audio files"]
     F <--> S["Sync<br/>MediaMonkey and other tools"]
 ```
@@ -66,11 +66,11 @@ A missing dance, mood or field can also go in as an [issue](https://github.com/r
    `Sync/` reconcile engine, no value data) and `SocialDanceTaggingStandard.Taxonomy` (the normative baseline
    vocabulary + loader + alias/value resolution). The values are hand-maintained in `data/vocabulary/`,
    edited directly via PR.
-2. **Serialization bindings** — how that taxonomy maps to a concrete tag container. The first target is
-   **ID3v2.4** (`SocialDanceTaggingStandard.Id3`): the `SdtsFile` typed gateway reads/writes a whole SDTS record in one
-   open→save cycle, and the low-level `ISdtsSource` frame sources remain for advanced use. Future
-   `SocialDanceTaggingStandard.Vorbis` / `.Mp4` reuse the same field names via the cross-format triangle
-   (`TXXX:X` = Vorbis `X` = MP4 `----:com.apple.iTunes:X`).
+2. **Serialization bindings** — how that taxonomy maps to a concrete tag container: **ID3v2.4** for MP3
+   (`SocialDanceTaggingStandard.Id3`), **MP4** for `.m4a` (`.Mp4`) and **Vorbis comments** for `.opus` and `.ogg`
+   (`.Vorbis`). The `SdtsFile` typed gateway reads/writes a whole SDTS record in one open→save cycle on each of
+   them. The field names are the same in every container (`TXXX:X` = Vorbis `X` = MP4
+   `----:com.apple.iTunes:X`).
 
 ## Quick start
 
@@ -104,7 +104,9 @@ sibling `js/`, … folders, and the spec stays language-neutral. Folder, `.cspro
 | `SocialDanceTaggingStandard` | `SocialDanceTaggingStandard` | format-neutral SDTS model + the `Sync/` reconcile engine. No taxonomy values, no container deps. |
 | `SocialDanceTaggingStandard.Taxonomy` | `SocialDanceTaggingStandard.Taxonomy` | the normative baseline vocabulary (value sets) + loader + alias/value resolution. The only package with a YAML dependency; load via `SocialDanceVocabulary.LoadDefault()`. |
 | `SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp). The `SdtsFile` typed gateway reads/writes a whole SDTS record — SDTS TXXX fields + standard frames + audio + arbitrary TXXX — without naming a TagLib type; low-level `ISdtsSource` frame sources remain for advanced use. |
-| `SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs legacy `COMM:Songs-DB_*` frames |
+| `SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4` | MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`: `SdtsFile.OpenMp4`. Fragmented files are read-only. |
+| `SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus` and `.ogg`: `SdtsFile.OpenOgg`. FLAC is not supported yet. |
+| `SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3 (`COMM:Songs-DB_*`), MP4 and Ogg files |
 
 ## Extending with private tags (downstream)
 
@@ -203,7 +205,7 @@ future port must satisfy.
 territory, not file tags); per-scene tags (the field *shapes* generalize; values are owned by the SDTS baseline vocabulary per dance);
 the private `FS_*` audio-analysis caches (they live in the reference implementation, not the standard).
 
-**Roadmap:** `.Vorbis` / `.Mp4` bindings via the cross-format triangle · the `niche`
+**Roadmap:** FLAC support in the Vorbis comment binding · the `niche`
 dance pack (built when a consumer needs it) · promoting `proposed` fields to `active` as they are
 validated and written to disk.
 

@@ -6,7 +6,7 @@
 # release is tagged.
 # Later work: no source names a later version, but three items are called deferred or roadmap -
 # requirements/standard.md STD-F-11 and data/vocabulary/manifest.yaml `deferred_dance_families` (dance packs),
-# README.md §"Non-goals & roadmap" (Vorbis/MP4 bindings, promoting `proposed` fields). Their rows
+# README.md §"Non-goals & roadmap" (FLAC support, promoting `proposed` fields). Their rows
 # (STD-ROADMAP-01, STD-ROADMAP-02, LIB-ROADMAP-01) carry `release: post-v1.0`, a placeholder label for
 # "after the current release", not a planned version number.
 current: v1.0

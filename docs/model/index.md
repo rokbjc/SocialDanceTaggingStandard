@@ -31,7 +31,7 @@ overwritten by automation.
 
 ```mermaid
 flowchart LR
-    T["Taxonomy<br/>dances, moods, feels<br/>(format-neutral)"] --> B["Binding<br/>ID3v2.4 today<br/>Vorbis / MP4 later"]
+    T["Taxonomy<br/>dances, moods, feels<br/>(format-neutral)"] --> B["Binding<br/>ID3v2.4 (MP3), MP4,<br/>Vorbis comments (Opus, Ogg)"]
     B --> F["Tags in your audio files"]
     F <--> S["Sync<br/>MediaMonkey and other tools"]
 ```

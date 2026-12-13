@@ -192,7 +192,7 @@ For concepts that several tools share, here is the de-facto name and the SDTS ch
 - **Picard / foobar2000 / Mp3tag / Kid3 / TagScanner / Yate:** nothing to configure — `TXXX:SDTS_*` appears; read case-insensitively.
 - **beets:** register a `MediaField` with `MP3DescStorageStyle('SDTS_*')`, then `beet write` (flexattrs are DB-only by default).
 - **Apple Music / WMP / Plex / Emby / Winamp:** will not surface `SDTS_*` (fixed standard-frame readers) — the data still rides in the file.
-- **FLAC / MP4:** automatic via the portable triangle. MediaMonkey columns are the exception: in MP4 they read `----:com.apple.iTunes:CUSTOM1`..`CUSTOM10`, `OCCASION`, `MOOD`, `TEMPO` and `QUALITY`, not the `Songs-DB_*` names (tested with MediaMonkey 2024.2.2.3223).
+- **FLAC / Opus / Ogg / MP4:** automatic via the portable triangle. MediaMonkey columns are the exception: in MP4 (`----:com.apple.iTunes:`) and Opus files they read `CUSTOM1`..`CUSTOM10`, `OCCASION`, `MOOD`, `TEMPO` and `QUALITY`, not the `Songs-DB_*` names (tested with MediaMonkey 2024.2.2.3223).
 
 The reference implementation also mirrors some `active` SDTS fields into MediaMonkey's frozen `COMM:Songs-DB_*` slots so they surface as sortable MM5 columns. That reused-slot ↔ column map (and the canonical-vs-mirror rule for `dances`) is reference-implementation storage detail — see [field rationale → MediaMonkey reused slots](../standard/field-rationale.md#mediamonkey-reused-slots).
 
