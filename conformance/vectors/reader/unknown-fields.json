@@ -1,6 +1,6 @@
 {
   "suite_version": "0.1.0-draft",
-  "description": "Content a conforming reader does not recognise. 'tags' are the stored SDTS_* values (ID3 TXXX description = Vorbis field = MP4 freeform name). A reader returns 'expect' without an error: the values of multi-value fields, the vocabulary terms they resolve to ('dance_terms', 'routine_terms'), null for a value it cannot use, and the confirmed gates. 'kept' names the tags that stay unchanged when a writer sets SDTS_DANCES to 'Balboa' and saves.",
+  "description": "Content a conforming reader does not recognise. 'tags' are the stored SDTS_* values (ID3 TXXX description = Vorbis field = MP4 freeform name). A reader returns 'expect' without an error: the values of multi-value fields, the vocabulary terms they resolve to ('dance_terms'), null for a value it cannot use, and the confirmed gates. 'kept' names the tags that stay unchanged when a writer sets SDTS_DANCES to 'Balboa' and saves.",
   "cases": [
     {
       "name": "an unknown field does not disturb the known ones",
@@ -27,9 +27,9 @@
       "kept": ["SDTS_CONFIRMATION_GATES"]
     },
     {
-      "name": "an unknown grade does not hide the dance or the routine",
+      "name": "an unknown grade does not hide the dance or disturb the routine",
       "tags": { "SDTS_DANCES": "Lindy Hop:strong; Blues:core:90; Balboa:edge?", "SDTS_ROUTINES": "Shim Sham:a-later-grade" },
-      "expect": { "dance_terms": ["Lindy Hop", "Blues", "Balboa"], "routine_terms": ["Shim Sham"] },
+      "expect": { "dance_terms": ["Lindy Hop", "Blues", "Balboa"] },
       "kept": ["SDTS_ROUTINES"]
     },
     {

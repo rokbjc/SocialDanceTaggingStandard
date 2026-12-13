@@ -12,7 +12,7 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 |---|---|---|
 | [Dance](sdts/dance.md) `dance` | `TXXX:SDTS_DANCES` | Filter the library into per-dance pools and build for the room in front of you, 'give me Lindy at 180', 'a blues set'. |
 | [Theme (Listening / Event Context)](sdts/theme.md) `theme` | `TXXX:SDTS_THEME` | Pull a holiday / Valentine / Halloween / event set on demand. |
-| [Routine](sdts/routine.md) `routine` | `TXXX:SDTS_ROUTINES` | Pull THE Shim Sham / Big Apple / Tranky Doo track (original), with vetted alternatives and experimental options behind it. · _proposed_ |
+| [Routine](sdts/routine.md) `routine` | `TXXX:SDTS_ROUTINES` | Pull the track of a routine, with its alternatives behind it. · _proposed_ |
 
 <a id="tempo-and-groove"></a>
 

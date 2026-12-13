@@ -118,6 +118,8 @@ def value_list(fid: str) -> list[str]:
         return []
     model = "../../../model/"
     groups = value_groups(dimension)
+    if not any(values for _, values in groups):
+        return []
     out = ["## Values", "",
            f"{sum(len(values) for _, values in groups)} values. Select one to read what it means, or open "
            f"[all of them on one page]({model}vocabulary/{dimension}.md).", ""]

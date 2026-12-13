@@ -82,7 +82,7 @@ SDTS carries **no scene-specific tags**. A cross-scene audit (9 partner dances: 
 
 - **idiom-purity** (trad ↔ fusion) recurs in 7+ scenes (blues core/fusion ≈ tango trad/nuevo ≈ salsa dura/timba ≈ kizomba semba/urban) → carried **inline per-dance on `dance`** as `:core|edge|fusion`. The deviation *direction* (jazz/soul) lives in `genre`.
 - **style/timing variant** (salsa LA/NY/Cuban + on1/on2, bachata dominican/sensual, ballroom Intl/American): same generalizable shape; **deferred** (no consumer; would also be inline-per-dance).
-- **`routine`** generalized swing → "recording bound to a fixed group/called choreography" (country line-anthems, salsa rueda): a value-table extension, not a new field.
+- **`routine`** generalized swing → "recording bound to a fixed group/called choreography" (country line-anthems, salsa rueda). The names are free text: the standard lists no routines.
 - **Fold-ins** (no new fields): tango orquesta → `instrumentation`; instrumental/estribillo/cantado → `vocality` value-set; era → `recording_quality_era` + the year frame; clave direction → `rhythmic_feel` sub-descriptor; tanda arc → `energy`.
 - **Accepted scene-unique residue** (add scene-scoped ONLY when that dance is a real consumer): tango **rhythm-family** (tango/vals/milonga) + **cortina** + **orquesta-as-tanda-key**; ballroom **Paso highlight grid**; country line/partner **use-mode**.
 - **Deferred NEW field:** `edit_provenance` (contemporary fan/DJ edits, slowed / half-time / blend), distinct from `recording_origin`; trigger to mint = the first contemporary-music dance scene (WCS) becomes a real consumer.

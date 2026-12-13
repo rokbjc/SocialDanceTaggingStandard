@@ -109,28 +109,18 @@ public sealed class DanceVocabularyGapsTests
         Assert.Equal("blues", Genres.WestCoastBlues.Parent);
     }
 
-    [Theory]
-    [InlineData("Shim Sham")]
-    [InlineData("ShimSham")]
-    [InlineData("SHS")]
-    public void Routine_ResolvesCanonicalSpacelessAndCode_ToOneTerm(string token)
-        => Assert.Equal("Shim Sham", Vocab.Dimension(DimensionIds.Routine)!.Resolve(token)!.Canonical);
+    [Fact]
+    public void Routine_HasNoBaselineValues_AndKeepsAnyStoredName()
+    {
+        Assert.Empty(Routines.All);
+
+        RoutineField read = Vocab.Routine().Read("Shim Sham:original; Our Own Line Dance");
+
+        Assert.Equal(["Shim Sham:original", "Our Own Line Dance"], read.Values.Select(value => value.StoredValue));
+        Assert.All(read.Values, value => Assert.False(value.IsKnown));
+    }
 
     [Fact]
     public void RoutineField_IsBackedByTheRoutineDimension()
         => Assert.Equal(DimensionIds.Routine.Value, SocialDanceTaggingStandard.FieldCatalog.For(FieldIds.Routine)!.BackingDimension);
-
-    [Fact]
-    public void EveryRoutine_PointsAtRealDances()
-    {
-        var dances = Vocab.Dances([.. Vocab.Packs.Keys]);
-        foreach (var routine in Routines.All)
-        {
-            Assert.NotEmpty(routine.TypicalDances);
-            foreach (var dance in routine.TypicalDances)
-            {
-                Assert.NotNull(dances.Resolve(dance));
-            }
-        }
-    }
 }

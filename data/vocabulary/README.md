@@ -27,11 +27,8 @@ packs/<scene>/              DANCE dimension, partitioned by dance `family`
 manifest.yaml               index: version, core dimensions, packs
 ```
 
-`routine` is the one deliberate exception to the fault line. A routine names a choreography, which is
-dance-side, but the `routine` field states which *recording* that choreography is danced to, and its
-values cross-reference dances through `typical_dances` rather than belonging to one pack. It lives in
-`core/` because a pack carries a single `dances` dimension; a pack-level home would need the pack
-schema, loader and overlay schema extended for four values.
+`routine` is open and has no baseline values. There are too many choreographies to document, so the standard defines
+only the tag. A user adds the routines of their scene in an overlay. A dimension without values gets no page.
 
 Each term carries a `display:` block: a **bare** `code` (`LH`, not `#LH`), an emoji, a real Iconify
 icon (any set, `mdi:`, `game-icons:`, …, verified against the Iconify API), a `color`, and an optional

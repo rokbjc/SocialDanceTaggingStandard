@@ -124,9 +124,7 @@ fade_out_duration:
 
 # --- Proposed: dance semantics ---
 routine:
-  - "`ShimSham:original`, write the canonical name WITH spaces: `Shim Sham:original` (spaceless / #-forms are aliases)"
-  - "`Shim Sham:primary`, the tier is one of original|alternative|experimental (the old primary/alternate/caller vocab is gone)"
-  - "`Shim Sham`: needs a fitness tier: `Shim Sham:original`"
+  - "`Shim Sham:primary`, the tier is one of original, alternative and experimental"
   - "`#ShimSham`: that's the dance tag in SDTS_DANCES; this field declares THE recording (`Shim Sham:original`)"
 danceability:
   - "`0` or `11`: out of range; 1–10"

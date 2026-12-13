@@ -812,10 +812,15 @@ def dimension_page(dim: str, doc: dict) -> str:
     return "\n".join(out)
 
 
+def listed_dimensions(manifest: dict) -> list[str]:
+    """The core dimensions with at least one baseline value: an open dimension without values gets no page."""
+    return [d for d in manifest.get("core", {}).get("dimensions", []) if load(f"core/{d}.yaml")["values"]]
+
+
 def index_page(manifest: dict) -> str:
     version = manifest.get("vocabulary_version", "")
     packs = manifest.get("packs", [])
-    dims = manifest.get("core", {}).get("dimensions", [])
+    dims = listed_dimensions(manifest)
     out = ["# Vocabulary",
            "",
            f"The normative value sets a track is tagged with (baseline `{version}`). "
@@ -1614,7 +1619,7 @@ def main() -> None:
     (OUT / "dances").mkdir(exist_ok=True)
     for pack_name in manifest.get("packs", []):
         (OUT / "dances" / f"{pack_name}.md").write_text(dance_pack_page(pack_name), encoding="utf-8", newline="\n")
-    for dim in manifest.get("core", {}).get("dimensions", []):
+    for dim in listed_dimensions(manifest):
         (OUT / f"{dim}.md").write_text(dimension_page(dim, load(f"core/{dim}.yaml")), encoding="utf-8", newline="\n")
     nd, npk, nc = emit_vocab_ids(manifest)
     print(f"Wrote typed vocab ids: DimensionIds ({nd}), PackIds ({npk}), term catalogs ({nc} terms)")

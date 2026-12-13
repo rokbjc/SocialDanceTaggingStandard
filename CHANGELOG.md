@@ -42,6 +42,9 @@ All notable changes are documented here. Format follows
   0.1.0-beta.3 `Jive` was described as the competition dance: retag such files `Jive (Ballroom)`.
 
 ### Removed
+- **Breaking:** the four values of the dimension `routine` (`Routines.ShimSham`, `BigApple`, `TrankyDoo`,
+  `JitterbugStroll`). There are too many choreographies to document. The field `routine` and its frame stay and take any
+  name; stored names are kept as written, and an overlay can list the routines of a scene.
 - The beat-grid pictures `docs/audio/rhythmic_feel/*.svg`; `docs/images/feels/` holds the new ones. The audio
   files beside them stay for the library, but the site no longer plays them.
 

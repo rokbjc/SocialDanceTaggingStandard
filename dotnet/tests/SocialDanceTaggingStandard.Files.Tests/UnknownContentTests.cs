@@ -77,9 +77,6 @@ public sealed class UnknownContentTests : IDisposable
             case "dance_terms":
                 Assert.Equal(Strings(expected), read.Dances.Select(value => Vocabulary.Dance().Resolve(value).Canonical));
                 break;
-            case "routine_terms":
-                Assert.Equal(Strings(expected), read.Routines.Select(value => Vocabulary.Routine().Resolve(value).Canonical));
-                break;
             case "gate_crc":
                 Assert.All(expected.EnumerateObject(), gate => Assert.Equal(gate.Value.GetString(), read.Gates.GetCrc(new FieldId(gate.Name))));
                 break;

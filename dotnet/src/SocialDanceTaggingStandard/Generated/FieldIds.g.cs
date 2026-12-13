@@ -63,7 +63,7 @@ public static class FieldIds
     public static readonly FieldId FadeInDuration = new("fade_in_duration");
     /// <summary>The <c>fade_out_duration</c> field, Fade-out. Length of the fade-out that the player applies, ending at playback_stop (the cue-out) or, without one, at the end of the file.</summary>
     public static readonly FieldId FadeOutDuration = new("fade_out_duration");
-    /// <summary>The <c>routine</c> field, Routine. Names the choreographed line routines (Shim Sham, Tranky Doo, Big Apple, Jitterbug Stroll) that this exact recording serves, and how well it fits each.</summary>
+    /// <summary>The <c>routine</c> field, Routine. Names the choreographed routines that are danced to this exact recording, and how well it fits each.</summary>
     public static readonly FieldId Routine = new("routine");
     /// <summary>The <c>danceability</c> field, Danceability. A 1–10 beat-clarity / floor-readiness score answering "is this danceable, or is it a listening track?", the single dimension DJ guides rank above genre and BPM.</summary>
     public static readonly FieldId Danceability = new("danceability");

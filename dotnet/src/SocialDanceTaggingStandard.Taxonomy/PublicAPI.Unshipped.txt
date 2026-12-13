@@ -1,4 +1,8 @@
 #nullable enable
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.BigApple -> SocialDanceTaggingStandard.Taxonomy.Routine!
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.JitterbugStroll -> SocialDanceTaggingStandard.Taxonomy.Routine!
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.ShimSham -> SocialDanceTaggingStandard.Taxonomy.Routine!
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.TrankyDoo -> SocialDanceTaggingStandard.Taxonomy.Routine!
 *REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.Disco = 9 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
 SocialDanceTaggingStandard.Taxonomy.Dances.Disco
