@@ -243,7 +243,8 @@ public sealed class Mp4File : ISdtsContainer
     }
 
     // A write replaces every data atom, so the caller has to see them all.
-    private string? ReadJoined(Mp4AtomType type) => MultiValueText.JoinOrNull(Items.ReadText(type));
+    private string? ReadJoined(Mp4AtomType type) =>
+        MultiValueText.JoinOrNull([.. Items.ReadText(type).Distinct(StringComparer.Ordinal)]);
 
     private string? ReadFirst(Mp4AtomType type) => Items.ReadText(type) is [var first, ..] ? first : null;
 

@@ -202,7 +202,7 @@ public sealed class OggFileTests : IDisposable
     [Fact]
     public void ARepeatedComment_IsReadWhole()
     {
-        SyntheticOpus.Write(_file, "COMMENT=one", "COMMENT=two");
+        SyntheticOpus.Write(_file, "COMMENT=one", "COMMENT=two", "COMMENT=one");
 
         SdtsFile.EditOgg(_file, sdts => sdts.Container.Comment += "; new");
 

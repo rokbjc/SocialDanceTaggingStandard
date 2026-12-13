@@ -226,7 +226,8 @@ public abstract class VorbisCommentFile : ISdtsContainer
     private string? ReadFirst(VorbisFieldName name) => ReadField(name) is [var first, ..] ? first : null;
 
     // A write replaces every repetition of the field, so the caller has to see them all.
-    private string? ReadJoined(VorbisFieldName name) => MultiValueText.JoinOrNull(ReadField(name));
+    private string? ReadJoined(VorbisFieldName name) =>
+        MultiValueText.JoinOrNull([.. ReadField(name).Distinct(StringComparer.Ordinal)]);
 
     private void WriteSingle(VorbisFieldName name, string? value) =>
         WriteField(name, string.IsNullOrEmpty(value) ? [] : [value]);

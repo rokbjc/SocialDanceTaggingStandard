@@ -49,7 +49,8 @@ All notable changes are documented here. Format follows
 - Saving an MP3 file no longer deletes its musician credits (`TMCL`).
 - Writing to an existing Latin-1 ID3 frame (`TXXX`, `COMM`) no longer loses letters that Latin-1 lacks.
 - Saving an ID3v2.3 file no longer splits names at `/` (`AC/DC`) and no longer drops the names in `IPLS`, the credit frame
-  of ID3v2.3. They are saved as `TIPL`.
+  of ID3v2.3. They are saved as `TIPL`. It also keeps `WXXX` links, no longer swaps day and month, and an ID3v2.2 file
+  keeps its lyricist and the sort fields of iTunes.
 - Several comments without a description, one per language, read as one joined comment instead of only the first, so a
   change of the comment no longer deletes the others. Clearing a `COMM:Songs-DB_*` column clears it in every language.
 

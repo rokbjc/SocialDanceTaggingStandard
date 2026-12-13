@@ -53,13 +53,66 @@ public sealed class LegacyId3TextTests : IDisposable
     }
 
     [Fact]
+    public void ASave_KeepsLinks()
+    {
+        const string Link = "Amazon\0http://a/b";
+        FileInfo file = Write(SyntheticId3v23.Build(("WXXX", Link)));
+
+        Retitle(file);
+
+        Assert.Contains(Link, System.Text.Encoding.Latin1.GetString(File.ReadAllBytes(file.FullName)), StringComparison.Ordinal);
+    }
+
+    [Theory]
+    [InlineData("0105", "1638", "1938-05-01T16:38")]
+    [InlineData("3112", "9999", "1938-12-31")]
+    [InlineData("9999", "1638", "1938")]
+    public void TheDate_ReadsTheDayBeforeTheMonth(string dayAndMonth, string time, string expected)
+    {
+        FileInfo file = Write(SyntheticId3v23.Build(("TYER", "1938"), ("TDAT", dayAndMonth), ("TIME", time)));
+
+        Retitle(file);
+
+        using var read = new Id3File(file);
+        Assert.Equal([expected], TagLib.Id3v2.TextInformationFrame.Get(read.Tag, "TDRC", false).Text);
+        Assert.Equal(1938, read.Year);
+    }
+
+    [Fact]
+    public void AnId3v22File_KeepsEveryFieldAfterASave()
+    {
+        FileInfo file = Write(SyntheticId3v23.BuildVersion22(
+            ("TSP", "Basie"), ("RVA", "x"), ("TXT", "Wordy"), ("IPL", "producer\0John Hammond"), ("TP1", "AC/DC")));
+
+        Retitle(file);
+
+        using var read = new Id3File(file);
+        Assert.Equal(["AC/DC"], read.Artists);
+        Assert.Equal(["Wordy"], read.Lyricists);
+        Assert.Equal([new("producer", "John Hammond")], read.InvolvedPeople);
+        Assert.Equal(["Basie"], read.Tag.PerformersSort);
+        Assert.Empty(read.Tag.GetFrames("TOLY"));
+    }
+
+    [Fact]
+    public void TheAddedId3v1Tag_HasTheWholeName()
+    {
+        FileInfo file = Write(SyntheticId3v23.Build(("TPE1", "AC/DC")));
+
+        Retitle(file);
+
+        using var read = TagLib.File.Create(file.FullName);
+        Assert.Equal(["AC/DC"], read.GetTag(TagLib.TagTypes.Id3v1).Performers);
+    }
+
+    [Fact]
     public void AGenreCode_ReadsAsItsName()
     {
-        FileInfo file = Write(SyntheticId3v23.Build(("TCON", "(8)")));
+        FileInfo file = Write(SyntheticId3v23.Build(("TCON", "(8)\0Swing")));
 
         using var read = new Id3File(file);
 
-        Assert.Equal(["Jazz"], read.Genres);
+        Assert.Equal(["Jazz", "Swing"], read.Genres);
     }
 
     [Fact]
