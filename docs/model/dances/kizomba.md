@@ -7,7 +7,7 @@ A close partner dance from Angola. It grew around 1980 out of the older dance se
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/EvTS1PuZrSU?start=0" title="Simon and Viola at a party in London (2022)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Simon and Viola at a party in London (2022)</strong><br>One couple walks in a close embrace on a wooden floor. Other couples dance behind them.</figcaption>
+<figcaption><strong>Now: Simon and Viola at a party in London (2022)</strong><br>The couple walks slowly in a close embrace. The weight stays low, and the upper body leads each step.</figcaption>
 </figure>
 </div>
 

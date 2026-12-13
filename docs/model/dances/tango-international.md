@@ -7,7 +7,7 @@ The ballroom tango, based on the dance from Argentina and given fixed rules in E
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/TuLqJDFEHoA?start=14" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>At first one couple has the floor, then a few more join.</figcaption>
+<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>The steps are sharp and the body stays level, without the rise and fall of the waltz. Quick stops follow the long walks.</figcaption>
 </figure>
 </div>
 

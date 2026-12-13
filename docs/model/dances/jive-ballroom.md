@@ -7,7 +7,7 @@ The fastest of the ballroom Latin dances. It came from the American jitterbug, w
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/e_QGu6GlhfI?start=4" title="Jive on a social floor (2016)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Jive on a social floor (2016)</strong><br>One couple dances near the camera, with another couple behind them. Watch for the lifted knees.</figcaption>
+<figcaption><strong>Now: Jive on a social floor (2016)</strong><br>Watch the lifted knees, the sharp kicks and the quick triple steps, all danced almost on the spot.</figcaption>
 </figure>
 </div>
 

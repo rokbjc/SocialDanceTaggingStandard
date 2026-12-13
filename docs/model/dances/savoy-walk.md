@@ -5,7 +5,7 @@ A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/lCVKGiFC4zQ?start=8" title="Miryam and Marc (2017)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Miryam and Marc (2017)</strong><br>One couple in a close hold moves across a wooden floor.</figcaption>
+<figcaption><strong>Now: Miryam and Marc (2017)</strong><br>The couple walks upright in a close hold, with slow and quick steps. Turns come in when the melody asks for them.</figcaption>
 </figure>
 </div>
 

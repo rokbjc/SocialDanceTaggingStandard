@@ -5,7 +5,7 @@ The oldest blues dance for couples that we know of, from the juke joints of the 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/A3EhsmkP2sI?start=0" title="Harlem Slow Drag, improvised (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Harlem Slow Drag, improvised (2019)</strong><br>One couple dances close together in a bright room. They improvise to a Fats Waller song.</figcaption>
+<figcaption><strong>Now: Harlem Slow Drag, improvised (2019)</strong><br>The partners hold each other close and hardly travel. The feet drag over the floor, and the pauses are part of the dance.</figcaption>
 </figure>
 </div>
 

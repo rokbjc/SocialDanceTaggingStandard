@@ -7,7 +7,7 @@ The national dance of the Dominican Republic. Partners hold each other, step on 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/bGlNJmswxd0?start=0" title="Merengue típico at an evening party (about 2022)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Merengue típico at an evening party (about 2022)</strong><br>One couple dances in a close hold, with a crowd behind them. Watch the knees and the small steps.</figcaption>
+<figcaption><strong>Now: Merengue típico at an evening party (about 2022)</strong><br>One step on every beat, like a march with soft knees. The hips move with the knees, and the couple turns slowly.</figcaption>
 </figure>
 </div>
 

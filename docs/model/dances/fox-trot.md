@@ -7,11 +7,11 @@ The American social dance of 1914 that mixes slow and quick walking steps, still
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/B7i9RpbWkQM?start=30" title="A couple in a British Pathé film (1924)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: A couple in a British Pathé film (1924)</strong><br>One couple shows the dance alone on the floor. The feet and the long walking steps are easy to see.</figcaption>
+<figcaption><strong>Then: A couple in a British Pathé film (1924)</strong><br>Long, slow steps mix with short, quick ones. The feet are easy to see, so you can count them with the music.</figcaption>
 </figure>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/XalX7ByDn5E?start=3" title="Two dance teachers in a studio (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Two dance teachers in a studio (2025)</strong><br>One couple shows simple steps of the social foxtrot of today in a bright room.</figcaption>
+<figcaption><strong>Now: Two dance teachers in a studio (2025)</strong><br>The social foxtrot of today: simple walking steps, slow and quick, in a relaxed close hold.</figcaption>
 </figure>
 </div>
 

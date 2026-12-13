@@ -5,7 +5,7 @@ A lively blues dance made in Chicago for the electric bands of the city. Its bas
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/F6y0R1PNyj8?start=0" title="Ewan and Ash at home (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Ewan and Ash at home (2019)</strong><br>One couple plays with the dance in a kitchen. They change between a close and an open hold.</figcaption>
+<figcaption><strong>Now: Ewan and Ash at home (2019)</strong><br>Listen for the shuffle and watch the three quick steps that go with it. The couple leaves this basic step and comes back to it.</figcaption>
 </figure>
 </div>
 

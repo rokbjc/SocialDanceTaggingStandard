@@ -7,7 +7,7 @@ A smooth partner dance from the beaches of North and South Carolina in the 1940s
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/lPk4YENT3VM?start=0" title="Shag on Main Street, North Myrtle Beach (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Shag on Main Street, North Myrtle Beach (2024)</strong><br>Couples in green shirts dance in the sun while people stand around them.</figcaption>
+<figcaption><strong>Now: Shag on Main Street, North Myrtle Beach (2024)</strong><br>Watch the smooth, quick footwork under a calm upper body. The partners move back and forth along a line and hold one hand.</figcaption>
 </figure>
 </div>
 

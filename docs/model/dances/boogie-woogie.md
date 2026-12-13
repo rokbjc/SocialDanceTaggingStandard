@@ -5,7 +5,7 @@ A European partner dance from the swing family that developed in the 1940s. Part
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/xMDKVor4RAU?start=0" title="Sondre and Tanya try out a dance floor (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Sondre and Tanya try out a dance floor (2025)</strong><br>One couple improvises in an empty hall before an evening event.</figcaption>
+<figcaption><strong>Now: Sondre and Tanya try out a dance floor (2025)</strong><br>Watch the bounce in the knees and the fast kicks, while the partners lead and follow with one hand.</figcaption>
 </figure>
 </div>
 

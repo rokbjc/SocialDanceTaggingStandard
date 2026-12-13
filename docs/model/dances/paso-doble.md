@@ -7,7 +7,7 @@ A dance to Spanish march music that plays with the theatre of the bullfight. The
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/cPdj0EWMTSg?start=9" title="Social paso doble in a dance hall (2017)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Social paso doble in a dance hall (2017)</strong><br>One couple dances near the camera, and two more share the floor.</figcaption>
+<figcaption><strong>Now: Social paso doble in a dance hall (2017)</strong><br>The social form, without the bullfight show. The couple marches with the beat in a proud, upright posture.</figcaption>
 </figure>
 </div>
 

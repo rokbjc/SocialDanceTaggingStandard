@@ -7,7 +7,7 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/_YF74-mZ10I?start=10" title="Paula Duarte and Michael Nadtochi in London (2018)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Paula Duarte and Michael Nadtochi in London (2018)</strong><br>A couple dances vals at a social evening in London. Other couples share the floor, and guests sit at the side.</figcaption>
+<figcaption><strong>Now: Paula Duarte and Michael Nadtochi in London (2018)</strong><br>The embrace is the same as in tango, but the steps flow on and turn with the three beats of the waltz. There are few pauses.</figcaption>
 </figure>
 </div>
 

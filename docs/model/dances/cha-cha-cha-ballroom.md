@@ -7,7 +7,7 @@ The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/ys0dUXfTR5I?start=0" title="A ballroom social evening (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A ballroom social evening (2019)</strong><br>One couple dances close to the camera, and others share the floor behind them.</figcaption>
+<figcaption><strong>Now: A ballroom social evening (2019)</strong><br>Watch the three quick steps at the end of each bar, and the hips that move as the knees straighten.</figcaption>
 </figure>
 </div>
 

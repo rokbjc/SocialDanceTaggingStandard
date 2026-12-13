@@ -5,7 +5,7 @@ A lively partner dance of the 1930s, named after the college students who made i
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/KvWOCc4s-kc?start=0" title="Social dance at Century Ballroom, Seattle (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Social dance at Century Ballroom, Seattle (2023)</strong><br>One couple has the whole ballroom floor for a short social dance.</figcaption>
+<figcaption><strong>Now: Social dance at Century Ballroom, Seattle (2023)</strong><br>Watch the small hops and the quick kicks. The upper bodies stay calm while the feet do the work.</figcaption>
 </figure>
 </div>
 

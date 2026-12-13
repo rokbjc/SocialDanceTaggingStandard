@@ -68,17 +68,17 @@ public sealed class DanceVocabularyGapsTests
     [InlineData("Latin Hustle")]
     public void Hustle_IsAnOptInPack_ResolvableByCodeAndAlias(string token)
     {
-        Assert.Equal("Hustle", Vocab.Packs[PackIds.Hustle].Dances.Resolve(token)!.Canonical);
+        Assert.Equal("Hustle", Vocab.Packs[PackIds.Disco].Dances.Resolve(token)!.Canonical);
         Assert.Null(Vocab.Packs[PackIds.Swing].Dances.Resolve(token));
     }
 
     [Theory]
     [InlineData("DFX")]
     [InlineData("Disco Fox")]
-    public void Discofox_IsItsOwnPack_AndNotHustle(string token)
+    public void Discofox_IsItsOwnDance_InTheOptInDiscoPack(string token)
     {
-        Assert.Equal("Discofox", Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Canonical);
-        Assert.Null(Vocab.Packs[PackIds.Hustle].Dances.Resolve(token));
+        Assert.Equal("Discofox", Vocab.Packs[PackIds.Disco].Dances.Resolve(token)!.Canonical);
+        Assert.Null(Vocab.Packs[PackIds.Swing].Dances.Resolve(token));
     }
 
     [Fact]

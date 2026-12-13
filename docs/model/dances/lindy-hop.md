@@ -5,11 +5,11 @@ A partner dance from Harlem's Savoy Ballroom. Partners swing away from each othe
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/yxlU_zq0L_A?start=0" title="Teenagers in Chapel Hill, North Carolina (1939)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: Teenagers in Chapel Hill, North Carolina (1939)</strong><br>They dance on a lawn while their friends look on.</figcaption>
+<figcaption><strong>Then: Teenagers in Chapel Hill, North Carolina (1939)</strong><br>The dance as teenagers did it at the time. Watch the partners open away from each other and come back together.</figcaption>
 </figure>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/OZyLHcP1FgY?start=2" title="Daniil Nikulin and Jo Hoffberg at Lindy Shock, Budapest (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Daniil Nikulin and Jo Hoffberg at Lindy Shock, Budapest (2019)</strong><br>One couple, filmed from above on a social dance floor. Other dancers move around them.</figcaption>
+<figcaption><strong>Now: Daniil Nikulin and Jo Hoffberg at Lindy Shock, Budapest (2019)</strong><br>Look for the swingout: the partners turn together, open to one hand and come back. Between these turns both improvise.</figcaption>
 </figure>
 </div>
 

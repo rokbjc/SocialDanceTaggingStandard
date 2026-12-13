@@ -7,7 +7,7 @@ An early way to dance tango, danced again today after a revival. Partners hold e
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/vQrT47Wr-vc?start=0" title="Sandra and Roberto, two teachers (2022)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Sandra and Roberto, two teachers (2022)</strong><br>They wear everyday clothes in a plain hall. Look at the bent knees and the joined hands, held low.</figcaption>
+<figcaption><strong>Now: Sandra and Roberto, two teachers (2022)</strong><br>An early way to dance tango. Look at the bent knees, the very close embrace and the joined hands, held low.</figcaption>
 </figure>
 </div>
 

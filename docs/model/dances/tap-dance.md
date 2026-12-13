@@ -5,7 +5,7 @@ The dancer makes music with metal plates under the shoes. Tap grew from African 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/ex7QalqatHw?start=0" title="Dancers trade at the jam, Stockholm Tap Festival (2014)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Dancers trade at the jam, Stockholm Tap Festival (2014)</strong><br>They take turns on the floor and answer each other. Drums, double bass and piano stand beside them.</figcaption>
+<figcaption><strong>Now: Dancers trade at the jam, Stockholm Tap Festival (2014)</strong><br>The shoes are an instrument. Each dancer plays a short rhythm with the feet, and the next one answers.</figcaption>
 </figure>
 </div>
 

@@ -5,7 +5,7 @@ A blues dance that began in California, where musicians from Texas had moved in 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/6hgSSni2NDA?start=10" title="Blues After Hours, Athens (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Blues After Hours, Athens (2023)</strong><br>Kenneth and Isabelle dance in open and closed holds, alone on a wooden floor.</figcaption>
+<figcaption><strong>Now: Blues After Hours, Athens (2023)</strong><br>Watch the feet slide and shuffle. The partners stretch away from each other along a line and pass by.</figcaption>
 </figure>
 </div>
 

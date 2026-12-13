@@ -7,7 +7,7 @@ A partner dance that grew up in the Latin clubs of New York in the 1960s and 197
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/ZCntH8Nwur0?start=0" title="A social night at the New York SBKZ Congress (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A social night at the New York SBKZ Congress (2025)</strong><br>One couple dances in front, the other couples behind them. They hold hands, turn and step apart.</figcaption>
+<figcaption><strong>Now: A social night at the New York SBKZ Congress (2025)</strong><br>Three steps fit in every four beats. The partners turn under the joined hands, let go and dance alone for a moment.</figcaption>
 </figure>
 </div>
 

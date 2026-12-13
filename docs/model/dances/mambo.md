@@ -7,11 +7,11 @@ The dance to Cuban-style big bands that filled New York's Palladium Ballroom in 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/1xDWNTe8gYw?start=59" title="The Spirit Moves (early 1950s)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: The Spirit Moves (early 1950s)</strong><br>Mambo dancers of the Palladium Ballroom, filmed by Mura Dehn against a plain wall. The film also shows their faces close up.</figcaption>
+<figcaption><strong>Then: The Spirit Moves (early 1950s)</strong><br>Dancers of the Palladium Ballroom in New York, where this dance grew. Watch the fast feet and the solo steps, called shines.</figcaption>
 </figure>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/dBypETyjcYU?start=4" title="Mambo y Nada Más, Madrid (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Mambo y Nada Más, Madrid (2024)</strong><br>One couple dances near the camera at a party, with other dancers around them.</figcaption>
+<figcaption><strong>Now: Mambo y Nada Más, Madrid (2024)</strong><br>Watch the fast, sharp steps and the change of direction on the second beat. Partners let go for solo steps.</figcaption>
 </figure>
 </div>
 

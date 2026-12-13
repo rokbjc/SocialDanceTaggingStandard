@@ -2,14 +2,14 @@
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
-pack: discofox
-display_name: Discofox
-description: Discofox — the European partner dance to disco, pop and Schlager.
+pack: disco
+display_name: Disco
+description: The partner dances to disco and the club music that followed it — the New York Hustle and the European Discofox.
 extends: core
-source: SDTS-authored (researched 2026-12-14; sources in the tempo_note)
+source: SDTS-authored (researched 2026-12-13 and 2026-12-14; teacher and DJ sources in the tempo_note)
 validation: expert-review-pending
 families:
-- discofox
+- disco
 family_labels:
-  discofox: "Discofox"
+  disco: "Disco"
 dances: dances.yaml

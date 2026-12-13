@@ -7,7 +7,7 @@ A fast, light ballroom dance that grew out of the foxtrot and the Charleston in 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/fqbWg4T6Yk4?start=15" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Three or four couples dance. See how far they travel around the floor.</figcaption>
+<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Watch how far the couples travel. Long walks change into quick runs and light hops.</figcaption>
 </figure>
 </div>
 

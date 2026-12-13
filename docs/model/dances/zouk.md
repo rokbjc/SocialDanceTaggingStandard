@@ -7,7 +7,7 @@ A partner dance from Brazil that grew out of the lambada in the early 1990s, whe
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/0kHQcC88qvY?start=0" title="Raú and Isa at the Rio Zouk Congress (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Raú and Isa at the Rio Zouk Congress (2024)</strong><br>One couple improvises on an open floor while others sit around and watch.</figcaption>
+<figcaption><strong>Now: Raú and Isa at the Rio Zouk Congress (2024)</strong><br>The movement flows through the whole body. Watch the waves, the round turns of the upper body and the hair that follows.</figcaption>
 </figure>
 </div>
 

@@ -5,7 +5,7 @@ A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/H3yl1ZoJ_Q0?start=0" title="A social dance in Santiago, Chile (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A social dance in Santiago, Chile (2019)</strong><br>One couple kicks and steps side by side in a small room.</figcaption>
+<figcaption><strong>Now: A social dance in Santiago, Chile (2019)</strong><br>The partners stay side by side almost on one spot. Watch the kicks and the stamps that they do together.</figcaption>
 </figure>
 </div>
 

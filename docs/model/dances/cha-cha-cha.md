@@ -7,7 +7,7 @@ The social form of the Cuban cha-cha-chá, danced since the 1950s and often play
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/HIJ96SlRLGY?start=0" title="A social night at the World Stars Salsa Festival, Bulgaria (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A social night at the World Stars Salsa Festival, Bulgaria (2025)</strong><br>One couple dances in front, sometimes apart and sometimes close. Other couples share the floor behind them.</figcaption>
+<figcaption><strong>Now: A social night at the World Stars Salsa Festival, Bulgaria (2025)</strong><br>Two slower steps, then three quick ones. The partners let go for solo steps and come back to a close hold.</figcaption>
 </figure>
 </div>
 

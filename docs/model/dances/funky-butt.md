@@ -5,7 +5,7 @@ A blues dance with a name known since the late nineteenth century. The couple st
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/mp92C1aDDfw?start=8" title="Jon and Yancy, Hong Kong (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Jon and Yancy, Hong Kong (2019)</strong><br>One couple alone on an empty floor. Both sit back with bent knees and hold each other in balance.</figcaption>
+<figcaption><strong>Now: Jon and Yancy, Hong Kong (2019)</strong><br>Both sit back with bent knees and hold each other in balance. The hips lead each step to the side.</figcaption>
 </figure>
 </div>
 

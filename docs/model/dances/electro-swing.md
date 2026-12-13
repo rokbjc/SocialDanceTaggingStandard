@@ -5,7 +5,7 @@ A free solo dance to electronic music with swing samples. Dancers mix Charleston
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/gPxjgSK08lc?start=0" title="Freestyle in a dance studio (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Freestyle in a dance studio (2019)</strong><br>One dancer moves freely in an empty studio.</figcaption>
+<figcaption><strong>Now: Freestyle in a dance studio (2019)</strong><br>There is no fixed basic step. The dancer mixes swing kicks and slides with steps from club dances.</figcaption>
 </figure>
 </div>
 

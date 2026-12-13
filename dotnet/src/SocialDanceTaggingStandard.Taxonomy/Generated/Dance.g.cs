@@ -264,29 +264,19 @@ public static class Dances
         ];
     }
 
-    /// <summary>The <c>hustle</c> pack's dances.</summary>
-    public static class Hustle
+    /// <summary>The <c>disco</c> pack's dances.</summary>
+    public static class Disco
     {
         /// <summary>Hustle (<c>HUS</c>) — A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.</summary>
-        public static readonly Dance HustleDance = new(new DanceCode("HUS"), "Hustle", ["New York Hustle", "Latin Hustle", "3-Count Hustle"], "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat (vs. the anchored, elastic West Coast Swing at the same tempo).") { Tradition = DanceTradition.Hustle, Family = "hustle", Tempo = new BpmRange(100, 130), TypicalGenres = ["Disco", "Dance Pop", "House"], Meter = "4/4", Disambiguation = "The partner dance. NOT the line dance to the same music, and NOT Discofox (discofox/discofox), its European relative.", TempoNote = "Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130." };
-
-        /// <summary>All 1 hustle dances, in catalog order.</summary>
-        public static readonly IReadOnlyList<Dance> All =
-        [
-            HustleDance,
-        ];
-    }
-
-    /// <summary>The <c>discofox</c> pack's dances.</summary>
-    public static class Discofox
-    {
+        public static readonly Dance Hustle = new(new DanceCode("HUS"), "Hustle", ["New York Hustle", "Latin Hustle", "3-Count Hustle"], "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat (vs. the anchored, elastic West Coast Swing at the same tempo).") { Tradition = DanceTradition.Disco, Family = "disco", Tempo = new BpmRange(100, 130), TypicalGenres = ["Disco", "Dance Pop", "House"], Meter = "4/4", Disambiguation = "The partner dance. NOT the line dance to the same music, and NOT Discofox (disco/discofox), its European relative.", TempoNote = "Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130." };
         /// <summary>Discofox (<c>DFX</c>) — A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures.</summary>
-        public static readonly Dance DiscofoxDance = new(new DanceCode("DFX"), "Discofox", ["Disco Fox", "Disco-Fox"], "A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures. Distinguishing trait: the plain step, step, tap on the beat (vs. the Hustle, which fits an extra quick step into the same three beats).") { Tradition = DanceTradition.Discofox, Family = "discofox", Tempo = new BpmRange(110, 130), TypicalGenres = ["Disco", "Dance Pop", "Pop"], Meter = "4/4", Disambiguation = "The European partner dance. NOT the Hustle, its American relative, NOT the Fox Trot or the Slow Foxtrot, and NOT the music style that is also sold under the name Discofox.", TempoNote = "The music is typically 112-128 BPM (melodigging.com, a music site); German Wikipedia gives about 120. The fast form of contests (120-140, IDO rule book 2024) and the slow form (80-96, IDO) stay outside. Band 110-130." };
+        public static readonly Dance Discofox = new(new DanceCode("DFX"), "Discofox", ["Disco Fox", "Disco-Fox"], "A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures. Distinguishing trait: the plain step, step, tap on the beat (vs. the Hustle, which fits an extra quick step into the same three beats).") { Tradition = DanceTradition.Disco, Family = "disco", Tempo = new BpmRange(110, 130), TypicalGenres = ["Disco", "Dance Pop", "Pop"], Meter = "4/4", Disambiguation = "The European partner dance. NOT the Hustle, its American relative, NOT the Fox Trot or the Slow Foxtrot, and NOT the music style that is also sold under the name Discofox.", TempoNote = "The music is typically 112-128 BPM (melodigging.com, a music site); German Wikipedia gives about 120. The fast form of contests (120-140, IDO rule book 2024) and the slow form (80-96, IDO) stay outside. Band 110-130." };
 
-        /// <summary>All 1 discofox dances, in catalog order.</summary>
+        /// <summary>All 2 disco dances, in catalog order.</summary>
         public static readonly IReadOnlyList<Dance> All =
         [
-            DiscofoxDance,
+            Hustle,
+            Discofox,
         ];
     }
 
@@ -361,8 +351,8 @@ public static class Dances
         StreetLatin.ChaCha,
         WestCoastSwing.WestCoastSwingDance,
         CarolinaShag.CarolinaShagDance,
-        Hustle.HustleDance,
-        Discofox.DiscofoxDance,
+        Disco.Hustle,
+        Disco.Discofox,
         Early.OneStep,
         Early.Polka,
         Early.FoxTrot,
@@ -424,8 +414,8 @@ public static class Dances
             ["cha-cha"] = StreetLatin.ChaCha,
             ["west-coast-swing"] = WestCoastSwing.WestCoastSwingDance,
             ["carolina-shag"] = CarolinaShag.CarolinaShagDance,
-            ["hustle"] = Hustle.HustleDance,
-            ["discofox"] = Discofox.DiscofoxDance,
+            ["hustle"] = Disco.Hustle,
+            ["discofox"] = Disco.Discofox,
             ["one-step"] = Early.OneStep,
             ["polka"] = Early.Polka,
             ["fox-trot"] = Early.FoxTrot,

@@ -58,7 +58,11 @@ docs flag the pack's page and its line in the dances index. .NET exposes both as
 A pack is a hand-authored dance set for a scene: `packs/<scene>/dances.yaml` (the dances) plus
 `pack.yaml` (its metadata — `display_name`, `description`, `extends: core`, dance `families`). To add a
 scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current packs: `swing`,
-`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `hustle`, `discofox`, `early`.
+`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `disco`, `early`.
+
+A new pack holds at least two dances. A single dance goes into the pack of its nearest relatives. `west-coast-swing`
+and `carolina-shag` are older than this rule and stay packs, because libraries load them by name; the documentation
+shows both dances under Swing, the group of their `parent`.
 
 Every dance family may ship as a pack, because a pack is opt-in: a library never sees a pack's values
 unless it enables that pack. What stays out of scope is scene *machinery* — scene-specific fields and

@@ -7,7 +7,7 @@ The quick and playful dance of the tango family, also the name of a tango dance 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/gwI_Vt47oFs?start=8" title="A couple in a dance hall (2011)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A couple in a dance hall (2011)</strong><br>One couple dances milonga alone in an empty hall. Watch the small steps that hardly ever stop.</figcaption>
+<figcaption><strong>Now: A couple in a dance hall (2011)</strong><br>Watch the small steps that hardly ever stop. Some of them are doubled to follow the rhythm.</figcaption>
 </figure>
 </div>
 

@@ -165,10 +165,15 @@ def dance_table(examples: list[dict], docs_root: str = "") -> str:
 
 @functools.cache
 def dances_by_pack() -> dict[str, list[str]]:
-    """The current dances of each pack: no group values and no deprecated ones."""
-    return {pack: [v["canonical"] for v in load(f"packs/{pack}/dances.yaml")["values"]
-                   if is_current_dance(v)]
-            for pack in load("manifest.yaml")["packs"]}
+    """The current dances of each pack; a pack whose dances all have their parent in another pack joins that pack."""
+    packs = {pack: load(f"packs/{pack}/dances.yaml")["values"] for pack in load("manifest.yaml")["packs"]}
+    home = {v["id"]: pack for pack, values in packs.items() for v in values}
+    groups: dict[str, list[str]] = {}
+    for pack, values in packs.items():
+        parents = {home.get(v.get("parent")) for v in values}
+        shown_in = parents.pop() if len(parents) == 1 else None
+        groups.setdefault(shown_in or pack, []).extend(v["canonical"] for v in values if is_current_dance(v))
+    return groups
 
 
 def dance_cloud(large: set[str]) -> str:

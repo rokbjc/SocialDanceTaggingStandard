@@ -7,7 +7,7 @@ The older Cuban partner dance from which salsa grew, born in the east of the isl
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/X_AB5sta37w?start=0" title="Carlos Mateu and Maya Berry in Cuba (2013)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Carlos Mateu and Maya Berry in Cuba (2013)</strong><br>One couple dances in a courtyard, and the people on the chairs watch.</figcaption>
+<figcaption><strong>Now: Carlos Mateu and Maya Berry in Cuba (2013)</strong><br>The steps are small and fall off the strong beat. Watch the calm shoulders and hips, with few turns.</figcaption>
 </figure>
 </div>
 

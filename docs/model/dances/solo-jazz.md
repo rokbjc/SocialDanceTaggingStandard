@@ -5,7 +5,7 @@ Jazz dancing without a partner, also called vernacular or authentic jazz. Dancer
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/VDBPWqt5mYg?start=0" title="Teachers&#x27; jam at Authentic Jazz Weekend, Seoul (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Teachers&#x27; jam at Authentic Jazz Weekend, Seoul (2023)</strong><br>Dancers take turns in the middle while the others stand around them.</figcaption>
+<figcaption><strong>Now: Teachers&#x27; jam at Authentic Jazz Weekend, Seoul (2023)</strong><br>Each dancer answers the music with their own steps, without a partner. The others join in with steps that everybody knows.</figcaption>
 </figure>
 </div>
 

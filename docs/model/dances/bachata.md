@@ -7,7 +7,7 @@ A partner dance from the Dominican Republic, created in the 1960s to guitar musi
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/_cFfvIHXgyM?start=0" title="A beach in the Dominican Republic (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A beach in the Dominican Republic (2019)</strong><br>A couple dances barefoot under an open roof on the sand, with other couples around them.</figcaption>
+<figcaption><strong>Now: A beach in the Dominican Republic (2019)</strong><br>Three steps to one side, then a tap or a small hip movement on the fourth beat. This is the relaxed style of the Dominican Republic.</figcaption>
 </figure>
 </div>
 

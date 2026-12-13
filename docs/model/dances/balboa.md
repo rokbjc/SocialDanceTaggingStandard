@@ -5,7 +5,7 @@ A close partner dance from Southern California in the 1930s. Partners stand ches
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/LQfGlDU90JA?start=0" title="Social dance at Balboa Dayz, Dresden (2020)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Social dance at Balboa Dayz, Dresden (2020)</strong><br>One couple dances in front of a live band. They open the hold for a moment and come close again.</figcaption>
+<figcaption><strong>Now: Social dance at Balboa Dayz, Dresden (2020)</strong><br>The partners dance chest to chest, and almost all the movement is in the feet. They open the hold for a moment and come close again.</figcaption>
 </figure>
 </div>
 

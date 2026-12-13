@@ -5,7 +5,7 @@ The main partner dance of the rockabilly and rock'n'roll scene; many dancers the
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/Xz3DWDMCB-E?start=0" title="A British youth club (1950s)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: A British youth club (1950s)</strong><br>Young people jive in everyday clothes.</figcaption>
+<figcaption><strong>Then: A British youth club (1950s)</strong><br>The jive as young people danced it in the youth clubs of the time. The joined hands pump the beat and lead the turns.</figcaption>
 </figure>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/aGwI5UW4dfo?start=0" title="Micha and Alex at Rock That Swing, Munich (2018)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>

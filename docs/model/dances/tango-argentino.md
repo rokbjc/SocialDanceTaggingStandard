@@ -7,7 +7,7 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/x7cpQUdYtWM?start=0" title="Naoko Hirai and Carlos Neuman, milonguero style (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Naoko Hirai and Carlos Neuman, milonguero style (2024)</strong><br>One couple dances in a close embrace in a bright room. Other couples dance behind them.</figcaption>
+<figcaption><strong>Now: Naoko Hirai and Carlos Neuman, milonguero style (2024)</strong><br>The partners walk chest to chest, and the upper body leads. Watch the pauses: they belong to the dance as much as the steps.</figcaption>
 </figure>
 </div>
 

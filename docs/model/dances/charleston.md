@@ -5,7 +5,7 @@ The dance craze of the 1920s, named after the city in South Carolina. Feet twist
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/kENiykVd718?start=0" title="Two dancers improvise a solo Charleston (2014)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Two dancers improvise a solo Charleston (2014)</strong><br>JB Mino and Tatiana Udry dance side by side without holding each other. Watch the twisting feet.</figcaption>
+<figcaption><strong>Now: Two dancers improvise a solo Charleston (2014)</strong><br>The solo form, without a partner. Watch the twisting feet and the kicks to the front and to the back.</figcaption>
 </figure>
 </div>
 

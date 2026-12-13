@@ -41,8 +41,7 @@ internal static class BaselineVocabulary
             [PackIds.StreetLatin] = BuildStreetLatin(),
             [PackIds.WestCoastSwing] = BuildWestCoastSwing(),
             [PackIds.CarolinaShag] = BuildCarolinaShag(),
-            [PackIds.Hustle] = BuildHustle(),
-            [PackIds.Discofox] = BuildDiscofox(),
+            [PackIds.Disco] = BuildDisco(),
             [PackIds.Early] = BuildEarly(),
         });
 
@@ -1268,27 +1267,19 @@ internal static class BaselineVocabulary
         ],
         grouping: new TermGrouping("family", [new("carolina-shag", "Carolina Shag")])), ReviewStatus.ExpertReviewPending);
 
-    private static DancePack BuildHustle() => new(PackIds.Hustle,
-        "Hustle", "Hustle — the New York partner dance to disco and the club music that followed it.",
-        ["hustle"],
+    private static DancePack BuildDisco() => new(PackIds.Disco,
+        "Disco", "The partner dances to disco and the club music that followed it — the New York Hustle and the European Discofox.",
+        ["disco"],
         new Dimension(SocialDanceVocabulary.DancesDimension, "pack",
         [
             new VocabularyTerm("hustle", "Hustle", ["New York Hustle", "Latin Hustle", "3-Count Hustle"], false,
-                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "hustle", ["family"] = "hustle", ["tempo_min"] = "100", ["tempo_max"] = "130", ["meter"] = "4/4", ["typical_genres"] = new object?[] { "Disco", "Dance Pop", "House" }, ["description"] = "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat (vs. the anchored, elastic West Coast Swing at the same tempo).", ["disambiguation"] = "The partner dance. NOT the line dance to the same music, and NOT Discofox (discofox/discofox), its European relative.", ["tempo_note"] = "Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130." },
-                new TermDisplay("HUS", "🪩", "mdi:dance-ballroom", "#E05CE6"))
-        ],
-        grouping: new TermGrouping("family", [new("hustle", "Hustle")])), ReviewStatus.ExpertReviewPending);
-
-    private static DancePack BuildDiscofox() => new(PackIds.Discofox,
-        "Discofox", "Discofox — the European partner dance to disco, pop and Schlager.",
-        ["discofox"],
-        new Dimension(SocialDanceVocabulary.DancesDimension, "pack",
-        [
+                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "disco", ["family"] = "disco", ["tempo_min"] = "100", ["tempo_max"] = "130", ["meter"] = "4/4", ["typical_genres"] = new object?[] { "Disco", "Dance Pop", "House" }, ["description"] = "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat (vs. the anchored, elastic West Coast Swing at the same tempo).", ["disambiguation"] = "The partner dance. NOT the line dance to the same music, and NOT Discofox (disco/discofox), its European relative.", ["tempo_note"] = "Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130." },
+                new TermDisplay("HUS", "🪩", "mdi:dance-ballroom", "#E05CE6")),
             new VocabularyTerm("discofox", "Discofox", ["Disco Fox", "Disco-Fox"], false,
-                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "discofox", ["family"] = "discofox", ["tempo_min"] = "110", ["tempo_max"] = "130", ["meter"] = "4/4", ["typical_genres"] = new object?[] { "Disco", "Dance Pop", "Pop" }, ["description"] = "A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures. Distinguishing trait: the plain step, step, tap on the beat (vs. the Hustle, which fits an extra quick step into the same three beats).", ["disambiguation"] = "The European partner dance. NOT the Hustle, its American relative, NOT the Fox Trot or the Slow Foxtrot, and NOT the music style that is also sold under the name Discofox.", ["tempo_note"] = "The music is typically 112-128 BPM (melodigging.com, a music site); German Wikipedia gives about 120. The fast form of contests (120-140, IDO rule book 2024) and the slow form (80-96, IDO) stay outside. Band 110-130." },
+                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "disco", ["family"] = "disco", ["tempo_min"] = "110", ["tempo_max"] = "130", ["meter"] = "4/4", ["typical_genres"] = new object?[] { "Disco", "Dance Pop", "Pop" }, ["description"] = "A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures. Distinguishing trait: the plain step, step, tap on the beat (vs. the Hustle, which fits an extra quick step into the same three beats).", ["disambiguation"] = "The European partner dance. NOT the Hustle, its American relative, NOT the Fox Trot or the Slow Foxtrot, and NOT the music style that is also sold under the name Discofox.", ["tempo_note"] = "The music is typically 112-128 BPM (melodigging.com, a music site); German Wikipedia gives about 120. The fast form of contests (120-140, IDO rule book 2024) and the slow form (80-96, IDO) stay outside. Band 110-130." },
                 new TermDisplay("DFX", "🪩", "mdi:dance-ballroom", "#B98CFF"))
         ],
-        grouping: new TermGrouping("family", [new("discofox", "Discofox")])), ReviewStatus.ExpertReviewPending);
+        grouping: new TermGrouping("family", [new("disco", "Disco")])), ReviewStatus.ExpertReviewPending);
 
     private static DancePack BuildEarly() => new(PackIds.Early,
         "Early Social Dances", "The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors — One-Step, Polka and the social Fox Trot.",

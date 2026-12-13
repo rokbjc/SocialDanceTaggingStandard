@@ -7,7 +7,7 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/SFTOQg0u7Ec?start=0" title="A ballroom social evening (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A ballroom social evening (2019)</strong><br>One couple dances near the camera, with other couples around them.</figcaption>
+<figcaption><strong>Now: A ballroom social evening (2019)</strong><br>The couple stays almost on the spot. The hip moves after each slow step, when the knee straightens.</figcaption>
 </figure>
 </div>
 

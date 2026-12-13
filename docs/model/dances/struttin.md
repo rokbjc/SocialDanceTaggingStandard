@@ -5,7 +5,7 @@ A blues dance from the small bars of Beale Street in Memphis, danced there from 
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/3ot1cDJCNfY?start=0" title="Olga and Denis, Blues Dance Minsk (2020)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Olga and Denis, Blues Dance Minsk (2020)</strong><br>One couple in a close hold, with upper bodies together and feet free to move. The whole clip lasts one minute.</figcaption>
+<figcaption><strong>Now: Olga and Denis, Blues Dance Minsk (2020)</strong><br>The upper bodies lean together and stay calm. Below, each partner plays their own rhythm with the feet.</figcaption>
 </figure>
 </div>
 

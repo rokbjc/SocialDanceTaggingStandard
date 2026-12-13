@@ -7,7 +7,7 @@ A partner dance from California with roots in Lindy Hop. The follower moves back
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/-jeJbGbhgmE?start=0" title="A social dance at Paris Swing Classic (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A social dance at Paris Swing Classic (2023)</strong><br>One couple dances close to the camera. Other couples share the floor in purple light.</figcaption>
+<figcaption><strong>Now: A social dance at Paris Swing Classic (2023)</strong><br>The follower travels back and forth along a line. Watch the arms stretch like elastic before each change of direction.</figcaption>
 </figure>
 </div>
 

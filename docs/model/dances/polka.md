@@ -7,7 +7,7 @@ A quick couple dance that came from Bohemia in the nineteenth century and spread
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/NK8chvcykP4?start=5" title="Aurora Cavazzin and Koen Dhondt (2021)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Aurora Cavazzin and Koen Dhondt (2021)</strong><br>One couple improvises in a courtyard, and a musician on the steps plays for them.</figcaption>
+<figcaption><strong>Now: Aurora Cavazzin and Koen Dhondt (2021)</strong><br>Watch the small hop before the three quick steps, and the turns that carry the couple around.</figcaption>
 </figure>
 </div>
 

@@ -5,7 +5,7 @@ A relaxed blues dance from the hills of the American Southeast, danced to acoust
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/rAtnDhQwRJo?start=2" title="Ruth and Mike at home (2017)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Ruth and Mike at home (2017)</strong><br>One couple dances on a small piece of floor in a bright room.</figcaption>
+<figcaption><strong>Now: Ruth and Mike at home (2017)</strong><br>The feet keep a small, steady triple step under the hips. The couple stays on the spot, and the upper bodies move toward each other and away.</figcaption>
 </figure>
 </div>
 

@@ -7,7 +7,7 @@ The slow ballroom waltz, also called the English waltz. Couples travel around th
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/x1a0OvfWsZc?start=14" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>One couple has almost the whole floor, so you can follow their path.</figcaption>
+<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Watch the couple rise and sink in every bar of three beats, while long turning steps carry them around the floor.</figcaption>
 </figure>
 </div>
 

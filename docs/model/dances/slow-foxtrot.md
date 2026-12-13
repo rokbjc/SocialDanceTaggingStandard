@@ -7,7 +7,7 @@ The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/6aIo7GR0EUo?start=14" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>A few couples in evening dress glide around the floor.</figcaption>
+<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Long steps run into each other without a stop. Watch how the couples glide, with one slow step and two quick ones.</figcaption>
 </figure>
 </div>
 

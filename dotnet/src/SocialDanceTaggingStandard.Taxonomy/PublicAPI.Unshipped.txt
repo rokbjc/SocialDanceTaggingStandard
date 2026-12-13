@@ -1,15 +1,11 @@
 #nullable enable
 *REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
-SocialDanceTaggingStandard.Taxonomy.DanceTradition.Discofox = 10 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
-SocialDanceTaggingStandard.Taxonomy.DanceTradition.Hustle = 9 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
-SocialDanceTaggingStandard.Taxonomy.Dances.Discofox
-SocialDanceTaggingStandard.Taxonomy.Dances.Hustle
+SocialDanceTaggingStandard.Taxonomy.DanceTradition.Disco = 9 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
+SocialDanceTaggingStandard.Taxonomy.Dances.Disco
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaChaBallroom -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Discofox.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Discofox.DiscofoxDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Hustle.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Hustle.HustleDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.Discofox -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.Hustle -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.RockabillyJive -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Discofox -> SocialDanceTaggingStandard.Taxonomy.PackId
-static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Hustle -> SocialDanceTaggingStandard.Taxonomy.PackId
+static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Disco -> SocialDanceTaggingStandard.Taxonomy.PackId

@@ -5,11 +5,11 @@ A family of African American dances that grew up with blues music in juke joints
 <div class="sdts-videos">
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/xQc2GrKe-Kk?start=58" title="The Spirit Moves (about 1950)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: The Spirit Moves (about 1950)</strong><br>Dancers of the Savoy Ballroom, filmed in a studio by Mura Dehn.</figcaption>
+<figcaption><strong>Then: The Spirit Moves (about 1950)</strong><br>Dancers of the Savoy Ballroom. Watch the bent knees, the low weight and the small movements in a close hold.</figcaption>
 </figure>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/xYtf5Tfdi_w?start=0" title="Ben Collins and Jessica Miltenberger at Tuesday Blues, Denver (2012)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Ben Collins and Jessica Miltenberger at Tuesday Blues, Denver (2012)</strong><br>One couple dances on an almost empty floor with bent knees. They are sometimes close and sometimes at arm&#x27;s length.</figcaption>
+<figcaption><strong>Now: Ben Collins and Jessica Miltenberger at Tuesday Blues, Denver (2012)</strong><br>Watch the bent knees and the calm, heavy steps. The partners change between a close hold and arm&#x27;s length as the music changes.</figcaption>
 </figure>
 </div>
 
