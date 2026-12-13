@@ -3,12 +3,12 @@
 # library that has no requirement id (LIB-ROADMAP-01, `release: post-v1.0`).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required behaviour exists; evidence is a file path.
-#   proven = met, and the named automated check passed when run on 2026-10-07 at commit 25b098b
-#            (clean clone, Windows, .NET SDK 10.0.401, Python 3.12).
+#   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
+#            (GitLab pipeline on Linux; the same checks on Windows, .NET SDK 10.0.401, Python 3.12).
 # Checks run: `dotnet build dotnet/SocialDanceTaggingStandard.slnx -c Release` (0 warnings, 0 errors);
-# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (496 passed, 0 failed);
+# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (685 passed, 0 failed);
 # `dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes --no-restore` (exit 0);
-# `dotnet pack dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (4 packages); `python scripts/validate_data.py` (exit 0);
+# `dotnet pack dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (run for the tag v0.1.0-beta.3); `python scripts/validate_data.py` (exit 0);
 # the generators of the CI in-sync step followed by `git diff --exit-code` (exit 0);
 # `python -m mkdocs build --strict` (exit 0). The consumer solution was not built or tested.
 
@@ -245,7 +245,7 @@
   status: proven
   evidence: >-
     Local run on 2026-12-13: Release build 0 warnings and 0 errors, `dotnet format --verify-no-changes` exit 0, all tests
-    passed. The GitLab pipelines of dev-local and of the tag v0.1.0-beta.3 succeeded (validate, generated files in sync,
+    passed. The GitLab pipelines of dev-local at commit 13d248c and of the tag v0.1.0-beta.3 succeeded (validate, generated files in sync,
     build, format, test, docs).
   source: requirements/library.md
 
@@ -261,11 +261,11 @@
 - id: LIB-N-08
   kind: requirement
   title: No secrets committed, data parsed and never executed, dependency licenses documented
-  status: partial
+  status: met
   evidence: >-
     NOTICE.md records TagLibSharp 2.3.0 (LGPL-2.1-or-later) and YamlDotNet 18.0.0 (MIT), matching the csproj files;
-    `git grep` finds no dynamic-code API in dotnet/src. The CI job "secrets" scans the whole history with gitleaks in
-    .gitlab-ci.yml and .github/workflows/ci.yml; it has not run yet.
+    `git grep` finds no dynamic-code API in dotnet/src. The CI job "secrets" scanned all 286 commits with
+    gitleaks 8.30.1 at commit 13d248c and found nothing; .gitleaks.toml accepts only the vocabulary names in dsl_key.
   source: requirements/library.md
 
 - id: LIB-N-09

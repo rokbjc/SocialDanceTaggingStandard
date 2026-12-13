@@ -2,11 +2,11 @@
 # deferred/roadmap items of the standard that have no requirement id (STD-ROADMAP-01/02, `release: post-v1.0`).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required content exists; evidence is a file path.
-#   proven = met, and the named automated check passed when run on 2026-10-07 at commit 25b098b
-#            (clean clone, Windows, .NET SDK 10.0.401, Python 3.12).
+#   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
+#            (GitLab pipeline on Linux; the same checks on Windows, .NET SDK 10.0.401, Python 3.12).
 # Checks run: `python scripts/validate_data.py` (exit 0); the five generators of the CI step
 # "Generated docs + vectors are in sync with their sources" followed by `git diff --exit-code` (exit 0);
-# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release` (496 passed, 0 failed); `python -m mkdocs build --strict` (exit 0).
+# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release` (685 passed, 0 failed); `python -m mkdocs build --strict` (exit 0).
 
 - id: STD-F-01
   kind: requirement
@@ -23,7 +23,7 @@
   title: Each taxonomy dimension defines a controlled value set with aliases and codes that resolve to one term
   status: proven
   evidence: >-
-    scripts/validate_data.py passed ("364 vocabulary terms claim no token twice");
+    scripts/validate_data.py passed ("372 vocabulary terms claim no token twice");
     VocabularyTests.Core_ResolvesCanonicalAndAlias and DimensionCollisionTests (6 tests) passed.
     Data in data/vocabulary/core/ and data/vocabulary/packs/.
   source: requirements/standard.md
