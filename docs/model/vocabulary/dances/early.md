@@ -12,8 +12,8 @@ The pre-swing social couple dances of the 1900s-1920s that DJs still play for vi
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
-| **One-Step** | `OS` | `One Step` · `Onestep` |  |  | Ragtime, Dixieland |
-| **Polka** | `PLK` |  |  |  | Folk |
-| **Fox Trot** | `FXT` | `Foxtrot` · `Social Foxtrot` |  |  | Dixieland, Big Band, Swing |
+| <a id="dance-one-step"></a>**One-Step** | `OS` | `One Step` · `Onestep` |  |  | Ragtime, Dixieland |
+| <a id="dance-polka"></a>**Polka** | `PLK` |  |  |  | Folk |
+| <a id="dance-fox-trot"></a>**Fox Trot** | `FXT` | `Foxtrot` · `Social Foxtrot` |  |  | Dixieland, Big Band, Swing |
 
 _Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._

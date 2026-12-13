@@ -1,78 +1,68 @@
-"""The picture on the start page: an invented swing track on a time line, with the fields that describe it."""
+"""The picture on the start page: the sections of a track on a line of bars. The wave is drawn, not measured."""
 from __future__ import annotations
 
 from collections.abc import Iterator
 
-BPM = 160
-INTRO_BARS = 8
-SECTION_BARS = 8
-FORM = "AABA"
-CHORUSES = 3
-BARS_TOTAL = INTRO_BARS + CHORUSES * len(FORM) * SECTION_BARS
-
-WIDTH, HEIGHT = 720, 250
+WIDTH, HEIGHT = 720, 226
 LEFT, RIGHT = 24, WIDTH - 24
-MIDDLE = 128
+MIDDLE = 112
+WAVE_TOP, WAVE_BOTTOM = 62, 162
+PART_BARS = 8
 COLUMNS_PER_BAR = 2
-COLOUR = {"intro": "#b4b2a9", "A": "#4568b2", "B": "#d17a22"}
-# Half the height of the wave in each part; the last chorus is the loudest.
-LOUDNESS = {"intro": 16, "A": 34, "B": 44}
+PLAIN = "#8f8d85"
+COLOUR = {"A": "#4568b2", "B": "#c76a14"}
 
 
-def _seconds(bars: int) -> int:
-    return round(bars * 4 * 60 / BPM)
+def _text(x: float, y: int, text: str, *, anchor: str = "middle", attributes: str = "") -> str:
+    return f'<text x="{x:.1f}" y="{y}" text-anchor="{anchor}"{attributes}>{text}</text>'
 
 
-def _clock(seconds: int) -> str:
-    return f"{seconds // 60}:{seconds % 60:02d}"
+def track_picture(sections: list[dict]) -> str:
+    total = sum(s["bars"] for s in sections)
 
+    def x_of(bar: float) -> float:
+        return LEFT + (RIGHT - LEFT) * bar / total
 
-def _x(bar: float) -> float:
-    return round(LEFT + (RIGHT - LEFT) * bar / BARS_TOTAL, 1)
-
-
-def _parts() -> Iterator[tuple[str, int, int]]:
-    """(part, first bar, number of the chorus); the intro belongs to chorus 0."""
-    yield "intro", 0, 0
-    for chorus in range(CHORUSES):
-        for index, letter in enumerate(FORM):
-            yield letter, INTRO_BARS + (chorus * len(FORM) + index) * SECTION_BARS, chorus + 1
-
-
-def _wave() -> Iterator[str]:
-    # Integer pseudo-random numbers: the output must be identical on every platform.
-    state = 7
-    step = (_x(1) - _x(0)) / COLUMNS_PER_BAR
-    for part, first_bar, chorus in _parts():
-        for column in range(SECTION_BARS * COLUMNS_PER_BAR):
+    def wave(first_bar: int, bars: int, loudness: int, colour: str, seed: int) -> Iterator[str]:
+        # Integer pseudo-random numbers: the output must be identical on every platform.
+        state = seed
+        step = x_of(1 / COLUMNS_PER_BAR) - x_of(0)
+        for column in range(bars * COLUMNS_PER_BAR):
             state = (state * 1103515245 + 12345) % 2**31
-            half = LOUDNESS[part] + 4 * chorus - (state >> 16) % 15
-            x = _x(first_bar + column / COLUMNS_PER_BAR)
-            yield (f'<rect x="{x}" y="{MIDDLE - half}" width="{step - 1.2:.1f}" height="{2 * half}" rx="1" '
-                   f'fill="{COLOUR[part]}"/>')
+            half = loudness - (state >> 16) % 13
+            x = x_of(first_bar + column / COLUMNS_PER_BAR) + step * 0.2
+            yield (f'<rect x="{x:.1f}" y="{MIDDLE - half}" width="{step * 0.6:.1f}" height="{2 * half}" rx="0.8" '
+                   f'fill="{colour}"/>')
 
-
-def track_picture() -> str:
-    end = _clock(_seconds(BARS_TOTAL))
-    groove = _clock(_seconds(INTRO_BARS))
-    intro_end = _x(INTRO_BARS)
-    title = (f"An invented track on a time line: the intro lasts {_seconds(INTRO_BARS)} seconds, then the {FORM} form "
-             f"plays {CHORUSES} times and the track ends at {end}.")
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" '
-           f'font-family="-apple-system,Segoe UI,sans-serif" font-size="17" fill="#33332f">',
-           f"<title>{title}</title>",
-           f'<rect x="0.5" y="0.5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="8" fill="#f7f7f5" stroke="#e3e3df"/>',
-           f'<text x="{LEFT}" y="34">Intro</text>',
-           f'<text x="{intro_end}" y="34">Song form {FORM}, {CHORUSES} times</text>',
-           *_wave()]
-    for part, first_bar, _ in _parts():
-        if part != "intro":
-            centre = (_x(first_bar) + _x(first_bar + SECTION_BARS)) / 2
-            out.append(f'<text x="{centre:.1f}" y="206" text-anchor="middle" font-weight="600" '
-                       f'fill="{COLOUR[part]}">{part}</text>')
-    out += [f'<line x1="{intro_end}" y1="44" x2="{intro_end}" y2="212" stroke="#33332f" stroke-dasharray="4 3"/>',
-            f'<text x="{LEFT}" y="234">0:00</text>',
-            f'<text x="{intro_end}" y="234">{groove} the groove starts</text>',
-            f'<text x="{RIGHT}" y="234" text-anchor="end">{end}</text>',
-            "</svg>", ""]
-    return "\n".join(out)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" '
+           f'height="{HEIGHT}" role="img" font-family="-apple-system,Segoe UI,sans-serif" font-size="14" '
+           f'fill="#33332f">',
+           "<title>" + ", ".join(f"{s['name']}: {s['bars']} bars" for s in sections) + "</title>",
+           f'<rect x="0.5" y="0.5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="8" fill="#f7f7f5" stroke="#e3e3df"/>']
+    bar = 0
+    for section in sections:
+        form = section.get("form", "")
+        bars = section["bars"]
+        if form and len(form) * PART_BARS != bars:
+            raise ValueError(f"section {section['name']}: form {form} does not fill {bars} bars")
+        centre = x_of(bar + bars / 2)
+        if bar:
+            out.append(f'<line x1="{x_of(bar):.1f}" y1="{WAVE_TOP}" x2="{x_of(bar):.1f}" y2="210" stroke="#33332f"/>')
+        anchor, title_x = ("start", LEFT) if bar == 0 else ("middle", centre)
+        out.append(_text(title_x, 26, section["name"], anchor=anchor, attributes=' font-weight="600"'))
+        if "detail" in section:
+            out.append(_text(title_x, 45, section["detail"], anchor=anchor))
+        out.append(_text(centre, 208, f"{bars} bars" if bars > PART_BARS else str(bars), attributes=' fill="#6b6a63"'))
+        if not form:
+            out += wave(bar, bars, section["loudness"], PLAIN, seed=bar + 1)
+        for index, letter in enumerate(form):
+            first = bar + index * PART_BARS
+            if index:
+                out.append(f'<line x1="{x_of(first):.1f}" y1="{WAVE_TOP}" x2="{x_of(first):.1f}" y2="{WAVE_BOTTOM + 20}" '
+                           f'stroke="#a5a39b" stroke-dasharray="3 3"/>')
+            out += wave(first, PART_BARS, section["loudness"] + (4 if letter == "B" else 0), COLOUR[letter],
+                        seed=first + 1)
+            out.append(_text(x_of(first + PART_BARS / 2), 182, letter,
+                             attributes=f' font-size="16" font-weight="600" fill="{COLOUR[letter]}"'))
+        bar += bars
+    return "\n".join([*out, "</svg>", ""])

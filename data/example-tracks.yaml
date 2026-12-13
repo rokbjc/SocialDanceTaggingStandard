@@ -1,0 +1,51 @@
+# Well-known recordings that the start page of the documentation uses as examples.
+# Every tag value is a canonical name from data/vocabulary/; scripts/gen_start_page.py stops on an unknown one.
+
+featured:
+  artist: Duke Ellington
+  title: Take the "A" Train
+  year: 1941
+  link: https://adp.library.ucsb.edu/index.php/matrix/detail/200046306/PBS-055283-Take_the_A_train
+  ordinary:
+    genre: Jazz
+  tags:
+    genre: Big Band
+    dance: Lindy Hop
+    rhythmic_feel: Jazz Swing 8ths
+    song_form: AABA
+    vocality: Instrumental
+    instrument_led: Trumpet
+  # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
+  sections:
+  - {name: Intro, detail: piano, bars: 4, loudness: 14}
+  - {name: Chorus 1, detail: the theme, bars: 32, loudness: 32, form: AABA}
+  - {name: Chorus 2, detail: muted trumpet solo, bars: 32, loudness: 27, form: AABA}
+  - {name: Key change, bars: 4, loudness: 36}
+  - {name: Chorus 3, detail: open trumpet solo, bars: 32, loudness: 42, form: AABA}
+  - {name: Ending, detail: fades, bars: 16, loudness: 24, form: AA}
+
+typical:
+- artist: Louis Jordan
+  title: Caldonia
+  link: https://www.youtube.com/watch?v=PR6pHtiNT_k
+  tags: {dance: Lindy Hop, genre: Jump Blues, rhythmic_feel: Jump Shuffle}
+- artist: Django Reinhardt
+  title: Minor Swing
+  link: https://www.youtube.com/watch?v=uTlo809EIlo
+  tags: {dance: Balboa, genre: Gypsy Jazz, rhythmic_feel: Manouche Swing}
+- artist: T-Bone Walker
+  title: (Call It) Stormy Monday
+  link: https://www.youtube.com/watch?v=VAPDJheC0Jk
+  tags: {dance: Slow Drag, genre: West Coast Blues, rhythmic_feel: Slow Drag}
+- artist: Chuck Berry
+  title: Johnny B. Goode
+  link: https://www.youtube.com/watch?v=uFeZ_x--aRg
+  tags: {dance: Boogie Woogie, genre: Early Rock 'n' Roll, rhythmic_feel: Backbeat}
+- artist: Wilson Pickett
+  title: Mustang Sally
+  link: https://www.youtube.com/watch?v=T_uSM-i_c_I
+  tags: {dance: West Coast Swing, genre: Soul, rhythmic_feel: Soul Shuffle}
+- artist: Tito Puente
+  title: Oye Como Va
+  link: https://www.youtube.com/watch?v=BpAXzTpANNw
+  tags: {dance: Cha-Cha-Cha, genre: Cha-Cha-Chá, rhythmic_feel: Latin Clave}

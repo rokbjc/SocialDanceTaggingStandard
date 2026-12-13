@@ -13,6 +13,7 @@ dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes
 python scripts/validate_data.py                  # data/ against schemas/ + vocabulary cross-checks
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/
 python scripts/gen_vocab_docs.py                 # data/vocabulary/ -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
+python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
 python scripts/gen_overlay_schema.py             # schemas/sdvo.schema.json.in -> schemas/sdvo.schema.json + SdvoFormat.g.cs
@@ -22,9 +23,10 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 ## Generated output
 
-After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all five generators and commit their
+After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all six generators and commit their
 output. `.github/workflows/ci.yml` regenerates and fails on `git diff`. Never hand-edit generated output:
-`docs/standard/fields/`, `docs/model/vocabulary/`, `conformance/vectors/validation/`,
+`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/images/`, the marked parts of `docs/README.md`,
+`conformance/vectors/validation/`,
 `schemas/sdvo.schema.json`, `dotnet/src/*/Generated/`.
 
 A value with a YAML source is generated, never hand-written: extend `scripts/gen_ids.py` or

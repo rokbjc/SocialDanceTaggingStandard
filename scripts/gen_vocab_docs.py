@@ -359,7 +359,8 @@ def value_table(values: list, dim: str) -> list[str]:
             repl = v.get("replaced_by")
             desc = (f"⚠ deprecated{f' → use {repl}' if repl else ''}. " + desc).strip()
         cells = "".join(f"{col_cell(v, c)} | " for c in cols)
-        out.append(f"| **{cell(v.get('canonical', v.get('id')))}**{dep} | {code(v)} | {cells}{desc} |")
+        name = v.get("canonical", v.get("id"))
+        out.append(f'| <a id="{slug(name)}"></a>**{cell(name)}**{dep} | {code(v)} | {cells}{desc} |')
     return out
 
 
@@ -419,7 +420,8 @@ def dance_table(vals: list, parent_names: dict) -> list[str]:
         tempo = (f"{v['tempo_min']}–{v['tempo_max']}"
                  if v.get("tempo_min") and v.get("tempo_max") else "")
         dep = " ⚠" if v.get("deprecated") else ""
-        out.append(f"| **{cell(v.get('canonical'))}**{dep} | {code(v)} | {aliases(v)} | "
+        out.append(f'| <a id="dance-{slug(v["canonical"])}"></a>**{cell(v["canonical"])}**{dep} | '
+                   f"{code(v)} | {aliases(v)} | "
                    f"{cell(parent_names.get(v.get('parent')))} | {tempo} | "
                    f"{cell(v.get('typical_genres'))} |")
     out.append("")

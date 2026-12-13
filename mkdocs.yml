@@ -12,6 +12,7 @@ theme:
     - navigation.indexes
     - search.suggest
     - content.code.copy
+    - content.tooltips
   palette:
     - scheme: default
       toggle: { icon: material/weather-night, name: Dark }
