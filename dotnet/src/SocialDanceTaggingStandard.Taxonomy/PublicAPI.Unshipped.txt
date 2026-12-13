@@ -1,1 +1,7 @@
 #nullable enable
+SocialDanceTaggingStandard.Taxonomy.DanceTradition.Hustle = 9 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
+SocialDanceTaggingStandard.Taxonomy.Dances.Hustle
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Hustle.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Hustle.HustleDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.RockabillyJive -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Hustle -> SocialDanceTaggingStandard.Taxonomy.PackId

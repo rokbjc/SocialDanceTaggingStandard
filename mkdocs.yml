@@ -6,6 +6,7 @@ docs_dir: docs
 
 theme:
   name: material
+  custom_dir: overrides
   logo: images/logo.svg
   favicon: images/favicon.svg
   features:
@@ -21,8 +22,13 @@ theme:
     - scheme: slate
       toggle: { icon: material/weather-sunny, name: Light }
 
+# The bar at the top of every page links here; {page} becomes the title of the page.
+extra:
+  comment_form: https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page={page}
+
 nav:
   - Home: README.md
+  - Help us get it right: contribute.md
   - Understand the music:
       - The model: model/index.md
       - Field reference: standard/fields/README.md
@@ -30,6 +36,7 @@ nav:
       - Typical tracks: model/typical-tracks.md
       - Dances:
           - Overview: model/vocabulary/dances.md
+          - Lindy Hop: model/dances/lindy-hop.md
           - Swing: model/vocabulary/dances/swing.md
           - Blues: model/vocabulary/dances/blues.md
           - Tango (Argentine): model/vocabulary/dances/tango.md
@@ -37,6 +44,7 @@ nav:
           - Street Latin: model/vocabulary/dances/street-latin.md
           - West Coast Swing: model/vocabulary/dances/west-coast-swing.md
           - Carolina Shag: model/vocabulary/dances/carolina-shag.md
+          - Hustle: model/vocabulary/dances/hustle.md
           - Early Social Dances: model/vocabulary/dances/early.md
           - Routines: model/vocabulary/routine.md
       - Musical dimensions:

@@ -56,7 +56,7 @@ docs flag the pack's page and its line in the dances index. .NET exposes both as
 A pack is a hand-authored dance set for a scene: `packs/<scene>/dances.yaml` (the dances) plus
 `pack.yaml` (its metadata — `display_name`, `description`, `extends: core`, dance `families`). To add a
 scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current packs: `swing`,
-`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `early`.
+`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `hustle`, `early`.
 
 Every dance family may ship as a pack, because a pack is opt-in: a library never sees a pack's values
 unless it enables that pack. What stays out of scope is scene *machinery* — scene-specific fields and
@@ -70,8 +70,8 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
   swing-era dances, West Coast Swing and Carolina Shag), `ballroom-standard`, `ballroom-latin`,
   `street-latin`, `argentine-tango-family`; the blues idioms and Slow Drag hang under the dance `blues-dancing`
   (Blues). A group value has no `family`, `tradition` or tempo. `tap-dance` has no parent: it is a
-  stage form. A dance that seems to belong to two groups gets two ids instead: `jive` (swing) and
-  `jive-ballroom` (Ballroom Latin) are separate dances. `scripts/validate_data.py` rejects an unknown
+  stage form. A dance that seems to belong to two groups gets two ids instead: `jive` and
+  `rockabilly-jive` (swing) and `jive-ballroom` (Ballroom Latin) are separate dances. `scripts/validate_data.py` rejects an unknown
   parent, a self-parent and a loop.
 - **A dance colour is the dance's own.** No two dances share a `display.color`, none sits within 0.04 of
   another in OKLab, and every one keeps 3:1 contrast against `#121212`, so a chip stays readable on the

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block announce %}
+  <strong>Do you dance, teach or DJ?</strong>
+  Help us correct this page, no programming needed.
+  <a href="{{ config.extra.comment_form | replace('{page}', (page.title if page else config.site_name) | urlencode) }}" target="_blank" rel="noopener"><strong>Write a comment&nbsp;↗</strong></a>
+  · <a href="{{ 'contribute/' | url }}">How it works</a>
+{% endblock %}

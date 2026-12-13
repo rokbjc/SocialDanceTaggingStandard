@@ -1,0 +1,37 @@
+# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
+#   python scripts/gen_vocab_docs.py
+#
+pack: hustle
+dimension: dances
+families:
+- hustle
+values:
+- id: hustle
+  canonical: Hustle
+  aliases:
+  - New York Hustle
+  - Latin Hustle
+  - 3-Count Hustle
+  tradition: hustle
+  family: hustle
+  tempo_min: 100
+  tempo_max: 130
+  meter: 4/4
+  typical_genres:
+  - Disco
+  - Dance Pop
+  - House
+  description: 'A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and
+    house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a
+    follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat
+    (vs. the anchored, elastic West Coast Swing at the same tempo).'
+  disambiguation: The partner dance. NOT the line dance to the same music, and NOT Discofox, the European dance
+    that grew separately from the foxtrot.
+  display:
+    code: HUS
+    emoji: 🪩
+    icon: mdi:dance-ballroom
+    color: '#E05CE6'
+  tempo_note: Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ
+    tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130.

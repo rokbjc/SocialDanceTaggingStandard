@@ -84,6 +84,14 @@ typical:
   - {artist: "Louis Jordan", title: "Caldonia",
      genre: "Jump Blues", rhythmic_feel: "Jump Shuffle",
      links: ["https://www.youtube.com/watch?v=PR6pHtiNT_k"]}
+- dance: "Rockabilly Jive"
+  tracks:
+  - {artist: "Johnny Burnette", title: "Rock Billy Boogie",
+     genre: "Rockabilly", rhythmic_feel: "Rockabilly",
+     links: ["https://www.youtube.com/watch?v=_C4erCIET8A"]}
+  - {artist: "Wanda Jackson", title: "Let's Have a Party",
+     genre: "Rockabilly", rhythmic_feel: "Rockabilly",
+     links: ["https://www.youtube.com/watch?v=UhpUO0zCq10"]}
 - dance: "Solo Jazz"
   tracks:
   - {artist: "Jimmie Lunceford", title: "'Tain't What You Do",
@@ -301,6 +309,19 @@ typical:
   - {artist: "Chairmen of the Board", title: "Carolina Girls",
      genre: "Beach Music", rhythmic_feel: "Backbeat",
      links: ["https://www.youtube.com/watch?v=XVM_tPoakgw"]}
+- dance: "Hustle"
+  start_page: true
+  shows: "Disco, from easy to driving"
+  tracks:
+  - {artist: "Odyssey", title: "Native New Yorker",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     links: ["https://www.youtube.com/watch?v=eZA2nJbxOCo"]}
+  - {artist: "Van McCoy", title: "The Hustle",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     links: ["https://www.youtube.com/watch?v=4Dp48Acl62E"]}
+  - {artist: "Thelma Houston", title: "Don't Leave Me This Way",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     links: ["https://www.youtube.com/watch?v=rUdw7V-FC_Q"]}
 - dance: "One-Step"
   tracks:
   - {artist: "Europe's Society Orchestra", title: "Too Much Mustard",

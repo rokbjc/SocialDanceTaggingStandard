@@ -3,8 +3,7 @@ using Xunit;
 
 namespace SocialDanceTaggingStandard.Tests;
 
-/// <summary>The dance-vocabulary gap decisions (songoulash-2026-09-25): which blues idioms became values and
-/// which did not, the widened Blues band, the two separate-scene packs, and the routine dimension.</summary>
+/// <summary>Which dances are values of their own, which pack holds them, and which names stay out.</summary>
 public sealed class DanceVocabularyGapsTests
 {
     private static readonly SocialDanceVocabulary Vocab = SocialDanceVocabulary.LoadDefault();
@@ -62,6 +61,29 @@ public sealed class DanceVocabularyGapsTests
         Assert.NotEqual(dances.Resolve("Collegiate Shag")!.Id, carolina.Id);
         Assert.NotEqual(dances.Resolve("St. Louis Shag")!.Id, carolina.Id);
     }
+
+    [Theory]
+    [InlineData("HUS")]
+    [InlineData("New York Hustle")]
+    [InlineData("Latin Hustle")]
+    public void Hustle_IsAnOptInPack_ResolvableByCodeAndAlias(string token)
+    {
+        Assert.Equal("Hustle", Vocab.Packs[PackIds.Hustle].Dances.Resolve(token)!.Canonical);
+        Assert.Null(Vocab.Packs[PackIds.Swing].Dances.Resolve(token));
+    }
+
+    [Theory]
+    [InlineData("Line Hustle")]
+    [InlineData("Discofox")]
+    public void DanceToTheSameMusic_IsNotResolvedToHustle(string token)
+        => Assert.Null(Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token));
+
+    [Theory]
+    [InlineData("Jive", "jive")]
+    [InlineData("Rockabilly Jive", "rockabilly-jive")]
+    [InlineData("Jive (Ballroom)", "jive-ballroom")]
+    public void EachJive_IsItsOwnDance(string token, string id)
+        => Assert.Equal(id, Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Id);
 
     [Fact]
     public void WestCoastBlues_IsABluesChildGenre()

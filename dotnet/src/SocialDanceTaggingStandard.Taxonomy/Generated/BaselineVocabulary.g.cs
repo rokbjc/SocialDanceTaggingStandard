@@ -41,6 +41,7 @@ internal static class BaselineVocabulary
             [PackIds.StreetLatin] = BuildStreetLatin(),
             [PackIds.WestCoastSwing] = BuildWestCoastSwing(),
             [PackIds.CarolinaShag] = BuildCarolinaShag(),
+            [PackIds.Hustle] = BuildHustle(),
             [PackIds.Early] = BuildEarly(),
         });
 
@@ -1087,11 +1088,14 @@ internal static class BaselineVocabulary
                 new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "swing-vernacular", ["family"] = "swing-partner", ["parent"] = "swing", ["tempo_min"] = "130", ["tempo_max"] = "180", ["typical_genres"] = new object?[] { "Swing", "Big Band", "Jump Blues" }, ["replaced_by"] = "boogie-woogie-dance", ["description"] = "A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern. Distinguished by being more upright, structured and predictable with far less improvisation and bounce than its Lindy Hop parent, and a narrower tempo range (~130-180 BPM)." },
                 new TermDisplay("ECS", "🔄", "mdi:dance-ballroom", "#3FB984")),
             new VocabularyTerm("jive", "Jive", [], false,
-                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "swing-vernacular", ["family"] = "swing-partner", ["parent"] = "swing", ["tempo_min"] = "150", ["tempo_max"] = "210", ["typical_genres"] = new object?[] { "Jump Blues", "Early Rock 'n' Roll", "Rockabilly" }, ["description"] = "The competitive ballroom version of swing, one of the five International Latin dances, derived from Lindy Hop/East Coast Swing but codified for competition. Distinguished by pronounced kicks and flicks and a showy, athletic 'pumping' knee action aimed at impressing judges and spectators." },
+                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "swing-vernacular", ["family"] = "swing-partner", ["parent"] = "swing", ["tempo_min"] = "150", ["tempo_max"] = "210", ["typical_genres"] = new object?[] { "Jump Blues", "Early Rock 'n' Roll", "Rockabilly" }, ["description"] = "The social jive: the improvised European partner dance that grew out of the American jitterbug in the 1940s, danced to swing, jump blues and early rock'n'roll. Distinguishing trait: a social dance without a competition technique (vs. Jive (Ballroom)) and without the rockabilly scene and its style (vs. Rockabilly Jive).", ["disambiguation"] = "The social swing jive. NOT the International Latin competition dance (ballroom/jive-ballroom) and NOT the dance of the rockabilly scene (swing/rockabilly-jive)." },
                 new TermDisplay("JV", "⚡", "mdi:flash", "#3FA7D6")),
             new VocabularyTerm("boogie-woogie-dance", "Boogie Woogie", ["Boogie", "Boogie Woogie Dance"], false,
                 new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "swing-vernacular", ["family"] = "boogie-rocknroll", ["parent"] = "swing", ["tempo_min"] = "130", ["tempo_max"] = "200", ["typical_genres"] = new object?[] { "Boogie Woogie", "Jump Blues", "Early Rock 'n' Roll", "Rockabilly" }, ["description"] = "An energetic partner dance set to boogie woogie, rock'n'roll and rockabilly, with a strong European competitive scene (WRRC). Distinguished from Lindy Hop by its linear (rather than circular) figures and a driving, bass-following bounce, plus kicks/flicks and a more codified competitive technique." },
                 new TermDisplay("BW", "🎹", "mdi:piano", "#4666C4")),
+            new VocabularyTerm("rockabilly-jive", "Rockabilly Jive", ["Rock'n'Roll Jive", "Rock 'n' Roll Jive"], false,
+                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "swing-vernacular", ["family"] = "boogie-rocknroll", ["parent"] = "swing", ["tempo_min"] = "140", ["tempo_max"] = "200", ["typical_genres"] = new object?[] { "Rockabilly", "Early Rock 'n' Roll", "Rhythm & Blues", "Jump Blues" }, ["description"] = "The social partner dance of the rockabilly and rock'n'roll scene, with its own weekenders, classes and contests: a compact, grounded jive to 1950s records and the bands that revive them. Schools teach it on four or on six counts. Distinguishing trait: the scene and its music (vs. the swing-era Jive and the more technical, six-count Boogie Woogie).", ["disambiguation"] = "NOT Jive (swing/jive), NOT Jive (Ballroom) (ballroom/jive-ballroom), and NOT acrobatic Rock'n'Roll, a competition sport.", ["tempo_note"] = "No published range was found for this dance. Band 140-200 is an estimate from general social jive (from 128 BPM) and from the 171-180 BPM of records that UK jive sources name." },
+                new TermDisplay("RBJ", "🎲", "mdi:dice-5", "#B8463E")),
             new VocabularyTerm("solo-jazz", "Solo Jazz", [], false,
                 new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "swing-vernacular", ["family"] = "solo-rhythmic", ["parent"] = "swing", ["tempo_min"] = "120", ["tempo_max"] = "220", ["typical_genres"] = new object?[] { "Swing", "Big Band" }, ["description"] = "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music. Distinguished by classic vernacular steps (Suzy Q, Shorty George) and codified group routines like the Shim Sham, plus body isolations and polyrhythmic personal expression rather than any fixed basic." },
                 new TermDisplay("SJ", "🕺", "mdi:human-female-dance", "#7E57C2")),
@@ -1259,6 +1263,17 @@ internal static class BaselineVocabulary
                 new TermDisplay("CAS", "🏖️", "mdi:shoe-print", "#FFB300"))
         ],
         grouping: new TermGrouping("family", [new("carolina-shag", "Carolina Shag")])), ReviewStatus.ExpertReviewPending);
+
+    private static DancePack BuildHustle() => new(PackIds.Hustle,
+        "Hustle", "Hustle — the New York partner dance to disco and the club music that followed it.",
+        ["hustle"],
+        new Dimension(SocialDanceVocabulary.DancesDimension, "pack",
+        [
+            new VocabularyTerm("hustle", "Hustle", ["New York Hustle", "Latin Hustle", "3-Count Hustle"], false,
+                new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["tradition"] = "hustle", ["family"] = "hustle", ["tempo_min"] = "100", ["tempo_max"] = "130", ["meter"] = "4/4", ["typical_genres"] = new object?[] { "Disco", "Dance Pop", "House" }, ["description"] = "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat (vs. the anchored, elastic West Coast Swing at the same tempo).", ["disambiguation"] = "The partner dance. NOT the line dance to the same music, and NOT Discofox, the European dance that grew separately from the foxtrot.", ["tempo_note"] = "Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130." },
+                new TermDisplay("HUS", "🪩", "mdi:dance-ballroom", "#E05CE6"))
+        ],
+        grouping: new TermGrouping("family", [new("hustle", "Hustle")])), ReviewStatus.ExpertReviewPending);
 
     private static DancePack BuildEarly() => new(PackIds.Early,
         "Early Social Dances", "The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors — One-Step, Polka and the social Fox Trot.",

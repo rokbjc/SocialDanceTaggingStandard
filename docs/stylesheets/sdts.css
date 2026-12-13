@@ -154,7 +154,8 @@
 .sdts-cloud__4 { --word-hue: 130; }
 .sdts-cloud__5 { --word-hue: 185; }
 .sdts-cloud__6 { --word-hue: 50; }
-.sdts-cloud__7 { --word-hue: 320; }
+.sdts-cloud__7 { --word-hue: 250; }
+.sdts-cloud__8 { --word-hue: 320; }
 
 /* The start page: the other tags of the record, in small print. */
 .md-typeset .sdts-sheet {
@@ -192,4 +193,61 @@
   font-weight: normal;
   text-align: right;
   color: var(--md-default-fg-color);
+}
+
+/* A dance page: two videos side by side, and the tempo bands of related dances. */
+.md-typeset .sdts-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.md-typeset .sdts-videos figure {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+.md-typeset .sdts-videos iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.md-typeset .sdts-videos figcaption {
+  max-width: none;
+  margin: 0.3rem 0 0;
+  font-style: normal;
+}
+
+[dir] .md-typeset .sdts-tempo ul {
+  margin: 0;
+}
+
+[dir] .md-typeset .sdts-tempo li {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  align-items: center;
+  margin: 0 0 0.3rem;
+}
+
+.md-typeset .sdts-tempo__track {
+  position: relative;
+  height: 1.3rem;
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .sdts-tempo__band {
+  position: absolute;
+  height: 100%;
+  font-size: 0.65rem;
+  line-height: 1.3rem;
+  text-align: center;
+  white-space: nowrap;
+  background: var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .sdts-tempo__this {
+  color: #fff;
+  background: #b55a0c;
 }

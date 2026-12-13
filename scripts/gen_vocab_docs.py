@@ -20,11 +20,13 @@ the paragraph is the read layer — the two registers never share a cell, row, o
 starts with overview tables and keeps its entries closed (<details>).
 """
 from __future__ import annotations
+import functools
 import html
 import pathlib
 import re
 import shutil
 import sys
+from urllib.parse import quote
 
 try:
     import yaml
@@ -37,6 +39,7 @@ from gen_field_docs import first_sentence, folder_for
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 VOCAB = ROOT / "data" / "vocabulary"
+DANCE_LINKS = ROOT / "data" / "dance-links.yaml"
 OUT = ROOT / "docs" / "model" / "vocabulary"
 SRC = ROOT / "dotnet" / "src"
 
@@ -411,11 +414,27 @@ def cross_pack_parent_names(pack_name: str) -> dict:
     return names
 
 
+@functools.cache
+def wikipedia_articles() -> dict[str, str]:
+    """Dance -> title of its article; every dance with steps of its own has one."""
+    articles = yaml.safe_load(DANCE_LINKS.read_text(encoding="utf-8"))
+    dances = {v["canonical"] for pack in load("manifest.yaml")["packs"]
+              for v in load(f"packs/{pack}/dances.yaml")["values"] if v.get("family")}
+    if wrong := dances ^ articles.keys():
+        sys.exit(f"{DANCE_LINKS.name}: unknown dance or dance without an article: {', '.join(sorted(wrong))}")
+    return articles
+
+
+def wikipedia_link(dance: str) -> str:
+    title = wikipedia_articles()[dance]
+    return f"[{title}](https://en.wikipedia.org/wiki/{quote(title.replace(' ', '_'), safe='')})"
+
+
 def dance_table(vals: list, parent_names: dict) -> list[str]:
     """The Dance | Code | Aliases | Group | Tempo | Typical genres table for one family section, plus any
     deprecation callouts. `parent_names` maps a parent id to its canonical name. (Used by both the
     primary-family and secondary-group renderers.)"""
-    out = ["| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |", "|---|---|---|---|---|---|"]
+    out = ["| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |", "|---|---|---|---|---|---|---|"]
     for v in vals:
         tempo = (f"{v['tempo_min']}–{v['tempo_max']}"
                  if v.get("tempo_min") and v.get("tempo_max") else "")
@@ -423,7 +442,7 @@ def dance_table(vals: list, parent_names: dict) -> list[str]:
         out.append(f'| <a id="dance-{slug(v["canonical"])}"></a>**{cell(v["canonical"])}**{dep} | '
                    f"{code(v)} | {aliases(v)} | "
                    f"{cell(parent_names.get(v.get('parent')))} | {tempo} | "
-                   f"{cell(v.get('typical_genres'))} |")
+                   f"{cell(v.get('typical_genres'))} | {wikipedia_link(v['canonical']) if v.get('family') else ''} |")
     out.append("")
     for v in [x for x in vals if x.get("deprecated")]:
         repl = v.get("replaced_by")
@@ -1303,7 +1322,8 @@ ENUM_DEFS = {
     "DanceTradition": [("ArgentineTango", "argentine-tango"), ("BallroomInternationalLatin", "ballroom-international-latin"),
                        ("BallroomInternationalStandard", "ballroom-international-standard"), ("BluesVernacular", "blues-vernacular"),
                        ("CarolinaShag", "carolina-shag"), ("EarlySocial", "early-social"), ("StreetLatin", "street-latin"),
-                       ("SwingVernacular", "swing-vernacular"), ("WestCoastSwing", "west-coast-swing")],
+                       ("SwingVernacular", "swing-vernacular"), ("WestCoastSwing", "west-coast-swing"),
+                       ("Hustle", "hustle")],
 }
 
 # ordinal 1..N axis levels (a data/vocabulary/ axis declared with `range: [lo, hi]` instead of `values`):

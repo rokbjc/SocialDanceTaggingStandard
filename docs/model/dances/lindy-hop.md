@@ -1,0 +1,64 @@
+# Lindy Hop
+
+A partner dance from Harlem's Savoy Ballroom. Partners swing away from each other and back, and each of them improvises to the band. Wikipedia: [Lindy Hop](https://en.wikipedia.org/wiki/Lindy_Hop).
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/dSAOV6XEjXA?start=38" title="Hellzapoppin&#x27; (1941)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: Hellzapoppin&#x27; (1941)</strong><br>Whitey&#x27;s Lindy Hoppers, with Frankie Manning and Norma Miller. A film scene, rehearsed and very fast.</figcaption>
+</figure>
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/e_tI30quxvQ?start=8" title="International Lindy Hop Championships (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: International Lindy Hop Championships (2023)</strong><br>Frida Segerdahl and Skye Humphries, improvised to a live big band.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A steady walk of four**
+
+    Bass and drums mark every beat. The dancers' bounce goes down with each one.
+
+-   **Long, short, long, short**
+
+    The notes between the beats are uneven. That is the swing, and the triple step has the same rhythm.
+
+-   **A change every eight bars**
+
+    The tune is built of eight-bar sections. Dancers save a big move for the moment when a new one starts.
+
+-   **Brass and saxophones that answer each other**
+
+    One section asks, the other replies. Partners do the same with their steps.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside the other partner dances of the family.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Lindy Hop](../../model/vocabulary/dances/swing.md#dance-lindy-hop "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:23.1%;width:46.2%">120–240</span></span>
+- [Balboa](../../model/vocabulary/dances/swing.md#dance-balboa "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:46.2%;width:46.2%">180–300</span></span>
+- [Collegiate Shag](../../model/vocabulary/dances/swing.md#dance-collegiate-shag "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:46.2%;width:26.9%">180–250</span></span>
+- [St. Louis Shag](../../model/vocabulary/dances/swing.md#dance-st-louis-shag "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:53.8%;width:38.5%">200–300</span></span>
+- [Jive](../../model/vocabulary/dances/swing.md#dance-jive "The social jive: the improvised European partner dance that grew out of the American jitterbug in the 1940s, danced to swing, jump blues and early rock&#x27;n&#x27;roll.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:34.6%;width:23.1%">150–210</span></span>
+
+</div>
+
+## Which music
+
+[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style — small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Kansas City Jazz](../../model/vocabulary/genre.md#kansas-city-jazz "A regional 1930s jazz style from Kansas City&#x27;s 24-hour jam-session culture, more blues-based and relaxed than New York swing.") · [Gypsy Jazz](../../model/vocabulary/genre.md#gypsy-jazz "A uniquely European acoustic style created by Django Reinhardt in 1930s France, fusing Roma (manouche) tradition with American jazz.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook — the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")
+
+| [Dance](../../standard/fields/sdts/dance.md "Filter the library into per-dance pools and build for the room in front of you — &#x27;give me Lindy at 180&#x27;, &#x27;a blues set&#x27;.") | [Genre](../../standard/fields/id3/genre.md "Reason about a track&#x27;s era/character, seed dance + mood expectations, and build style-coherent or deliberately-contrasting blocks.") | [Rhythmic Feel](../../standard/fields/sdts/rhythmic_feel.md "Hold or deliberately switch the groove (shuffle vs straight vs slow-drag) — the main blues flow lever beyond tempo.") | Tracks |
+|---|---|---|---|
+| [Lindy Hop](../../model/vocabulary/dances/swing.md#dance-lindy-hop "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") | [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") | [Jazz Swing 8ths](../../model/vocabulary/rhythmic_feel.md#jazz-swing-8ths "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") | *From relaxed to very fast:*<br>Count Basie: Shiny Stockings <a href="https://www.youtube.com/watch?v=YWqbQDjLK44" target="sdts-youtube">YouTube&nbsp;↗</a><br>Jimmie Lunceford: For Dancers Only <a href="https://www.youtube.com/watch?v=KV1VeiySrZA" target="sdts-youtube">YouTube&nbsp;↗</a><br>Count Basie: Jumpin' at the Woodside <a href="https://www.youtube.com/watch?v=177ORdcstWM" target="sdts-youtube">YouTube&nbsp;↗</a> |
+
+## In the tag
+
+Write `Lindy Hop` in the field [Dance](../../standard/fields/sdts/dance.md). A reader accepts `Lindy Hop` or `Lindy`.
+
+<!-- Generated by scripts/gen_dance_pages.py from data/dance-pages.yaml and data/vocabulary/. -->

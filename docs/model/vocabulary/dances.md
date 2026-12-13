@@ -17,6 +17,7 @@ Dances are partitioned into **packs** — one per dance scene (Swing, Blues, …
 - **[Street Latin](dances/street-latin.md)** [⚠](dances/street-latin.md#expert-review-pending "Expert review pending") — Social / street Latin dances — Salsa, Bachata, Merengue, Kizomba, Zouk, Son Cubano. Distinct from the ballroom pack's codified International Latin.
 - **[West Coast Swing](dances/west-coast-swing.md)** [⚠](dances/west-coast-swing.md#expert-review-pending "Expert review pending") — West Coast Swing — the slotted, swing-descended partner dance of its own contemporary-music scene.
 - **[Carolina Shag](dances/carolina-shag.md)** [⚠](dances/carolina-shag.md#expert-review-pending "Expert review pending") — Carolina Shag — the slotted beach-music partner dance of the Carolina coast.
+- **[Hustle](dances/hustle.md)** [⚠](dances/hustle.md#expert-review-pending "Expert review pending") — Hustle — the New York partner dance to disco and the club music that followed it.
 - **[Early Social Dances](dances/early.md)** [⚠](dances/early.md#expert-review-pending "Expert review pending") — The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors — One-Step, Polka and the social Fox Trot.
 
 Deferred dance families (not yet built): Niche.

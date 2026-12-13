@@ -1,0 +1,32 @@
+# The hand-written part of a dance page; scripts/gen_dance_pages.py adds tempo, music and tracks from the vocabulary.
+# `videos`: `authentic` shows the dancers of the era, `modern` shows today's dancers. `spare` replaces `id` when the
+# video disappears. `start` is in seconds.
+
+- dance: Lindy Hop
+  intro: >-
+    A partner dance from Harlem's Savoy Ballroom. Partners swing away from each other and back, and each of them
+    improvises to the band.
+  videos:
+    authentic:
+      id: dSAOV6XEjXA
+      spare: CV459PNdj2s
+      start: 38
+      title: Hellzapoppin'
+      year: 1941
+      caption: Whitey's Lindy Hoppers, with Frankie Manning and Norma Miller. A film scene, rehearsed and very fast.
+    modern:
+      id: e_tI30quxvQ
+      spare: xH9FUDqMT4A
+      start: 8
+      title: International Lindy Hop Championships
+      year: 2023
+      caption: Frida Segerdahl and Skye Humphries, improvised to a live big band.
+  listen:
+    - hear: A steady walk of four
+      dance: Bass and drums mark every beat. The dancers' bounce goes down with each one.
+    - hear: Long, short, long, short
+      dance: The notes between the beats are uneven. That is the swing, and the triple step has the same rhythm.
+    - hear: A change every eight bars
+      dance: The tune is built of eight-bar sections. Dancers save a big move for the moment when a new one starts.
+    - hear: Brass and saxophones that answer each other
+      dance: One section asks, the other replies. Partners do the same with their steps.

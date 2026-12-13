@@ -7,6 +7,10 @@ All notable changes are documented here. Format follows
 ## [Unreleased]
 
 ### Added
+- **Documentation.** Every dance links to its Wikipedia article, and a bar on every page opens a comment form for readers
+  who do not program.
+- **Pack `hustle`** with the dance `Hustle` (100–130 BPM), and the dance `Rockabilly Jive` (140–200 BPM, an estimate)
+  in the pack `swing`. New ids: `PackIds.Hustle`, `DanceTradition.Hustle`, `Dances.Swing.RockabillyJive`.
 - **Artist country.** `artist_country` is `active` and holds several countries, one ISO 3166-1 alpha-2 code for each
   (`US; GB`), in the order of the artists. The new **Artist country** rule says how to tag bands and collaborations.
 - **Spec rules** for private fields, unknown content, tempo bands and the display of scales. The conformance vectors
@@ -24,6 +28,8 @@ All notable changes are documented here. Format follows
 - A reader MUST, not SHOULD, ignore an `SDTS_*` field it does not recognise.
 
 ### Fixed
+- The description of `Jive` in the pack `swing` described the ballroom competition dance. It now describes the social
+  jive; `Jive`, `Rockabilly Jive` and `Jive (Ballroom)` are three dances.
 - Path ingest reports an unrecognised token under `on_unknown_token: keep` too, and no longer reports short words
   inside the title.
 - `Dimension.Resolve` finds the term of a value with an unknown grade (`Lindy Hop:strong`).

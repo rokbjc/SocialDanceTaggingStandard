@@ -62,10 +62,12 @@ public static class Dances
         public static readonly Dance StLouisShag = new(new DanceCode("SLS"), "St. Louis Shag", ["St Louis Shag", "STLS"], "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork. Its distinguishing trait is staying in place (no travel across the floor) at extreme tempos of 200-300 BPM (vs Collegiate Shag, which hops and travels).") { Tradition = DanceTradition.SwingVernacular, Family = "swing-partner", Parent = "swing", Tempo = new BpmRange(200, 300), TypicalGenres = ["Swing"] };
         /// <summary>East Coast Swing (<c>ECS</c>) — A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern.</summary>
         public static readonly Dance EastCoastSwing = new(new DanceCode("ECS"), "East Coast Swing", [], "A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern. Distinguished by being more upright, structured and predictable with far less improvisation and bounce than its Lindy Hop parent, and a narrower tempo range (~130-180 BPM).") { Tradition = DanceTradition.SwingVernacular, Family = "swing-partner", Parent = "swing", Tempo = new BpmRange(130, 180), TypicalGenres = ["Swing", "Big Band", "Jump Blues"], ReplacedBy = "boogie-woogie-dance" };
-        /// <summary>Jive (<c>JV</c>) — The competitive ballroom version of swing, one of the five International Latin dances, derived from Lindy Hop/East Coast Swing but codified for competition.</summary>
-        public static readonly Dance Jive = new(new DanceCode("JV"), "Jive", [], "The competitive ballroom version of swing, one of the five International Latin dances, derived from Lindy Hop/East Coast Swing but codified for competition. Distinguished by pronounced kicks and flicks and a showy, athletic 'pumping' knee action aimed at impressing judges and spectators.") { Tradition = DanceTradition.SwingVernacular, Family = "swing-partner", Parent = "swing", Tempo = new BpmRange(150, 210), TypicalGenres = ["Jump Blues", "Early Rock 'n' Roll", "Rockabilly"] };
+        /// <summary>Jive (<c>JV</c>) — The social jive: the improvised European partner dance that grew out of the American jitterbug in the 1940s, danced to swing, jump blues and early rock'n'roll.</summary>
+        public static readonly Dance Jive = new(new DanceCode("JV"), "Jive", [], "The social jive: the improvised European partner dance that grew out of the American jitterbug in the 1940s, danced to swing, jump blues and early rock'n'roll. Distinguishing trait: a social dance without a competition technique (vs. Jive (Ballroom)) and without the rockabilly scene and its style (vs. Rockabilly Jive).") { Tradition = DanceTradition.SwingVernacular, Family = "swing-partner", Parent = "swing", Tempo = new BpmRange(150, 210), TypicalGenres = ["Jump Blues", "Early Rock 'n' Roll", "Rockabilly"], Disambiguation = "The social swing jive. NOT the International Latin competition dance (ballroom/jive-ballroom) and NOT the dance of the rockabilly scene (swing/rockabilly-jive)." };
         /// <summary>Boogie Woogie (<c>BW</c>) — An energetic partner dance set to boogie woogie, rock'n'roll and rockabilly, with a strong European competitive scene (WRRC).</summary>
         public static readonly Dance BoogieWoogieDance = new(new DanceCode("BW"), "Boogie Woogie", ["Boogie", "Boogie Woogie Dance"], "An energetic partner dance set to boogie woogie, rock'n'roll and rockabilly, with a strong European competitive scene (WRRC). Distinguished from Lindy Hop by its linear (rather than circular) figures and a driving, bass-following bounce, plus kicks/flicks and a more codified competitive technique.") { Tradition = DanceTradition.SwingVernacular, Family = "boogie-rocknroll", Parent = "swing", Tempo = new BpmRange(130, 200), TypicalGenres = ["Boogie Woogie", "Jump Blues", "Early Rock 'n' Roll", "Rockabilly"] };
+        /// <summary>Rockabilly Jive (<c>RBJ</c>) — The social partner dance of the rockabilly and rock'n'roll scene, with its own weekenders, classes and contests: a compact, grounded jive to 1950s records and the bands that revive them.</summary>
+        public static readonly Dance RockabillyJive = new(new DanceCode("RBJ"), "Rockabilly Jive", ["Rock'n'Roll Jive", "Rock 'n' Roll Jive"], "The social partner dance of the rockabilly and rock'n'roll scene, with its own weekenders, classes and contests: a compact, grounded jive to 1950s records and the bands that revive them. Schools teach it on four or on six counts. Distinguishing trait: the scene and its music (vs. the swing-era Jive and the more technical, six-count Boogie Woogie).") { Tradition = DanceTradition.SwingVernacular, Family = "boogie-rocknroll", Parent = "swing", Tempo = new BpmRange(140, 200), TypicalGenres = ["Rockabilly", "Early Rock 'n' Roll", "Rhythm & Blues", "Jump Blues"], Disambiguation = "NOT Jive (swing/jive), NOT Jive (Ballroom) (ballroom/jive-ballroom), and NOT acrobatic Rock'n'Roll, a competition sport.", TempoNote = "No published range was found for this dance. Band 140-200 is an estimate from general social jive (from 128 BPM) and from the 171-180 BPM of records that UK jive sources name." };
         /// <summary>Solo Jazz (<c>SJ</c>) — Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.</summary>
         public static readonly Dance SoloJazz = new(new DanceCode("SJ"), "Solo Jazz", [], "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music. Distinguished by classic vernacular steps (Suzy Q, Shorty George) and codified group routines like the Shim Sham, plus body isolations and polyrhythmic personal expression rather than any fixed basic.") { Tradition = DanceTradition.SwingVernacular, Family = "solo-rhythmic", Parent = "swing", Tempo = new BpmRange(120, 220), TypicalGenres = ["Swing", "Big Band"] };
         /// <summary>Charleston (<c>CH</c>) — The iconic 1920s dance recognizable by 'kicked-back' steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.</summary>
@@ -75,7 +77,7 @@ public static class Dances
         /// <summary>Electro Swing (<c>ES</c>) — An uncodified freestyle dance done to electro swing music, mixing Lindy Hop, solo jazz, hip-hop and shuffle dance, largely a YouTube and party-event phenomenon.</summary>
         public static readonly Dance ElectroSwingDance = new(new DanceCode("ES"), "Electro Swing", ["Electro Swing Dance"], "An uncodified freestyle dance done to electro swing music, mixing Lindy Hop, solo jazz, hip-hop and shuffle dance, largely a YouTube and party-event phenomenon. Distinguished by having no formal basis and being mostly solo and performative; it is rarely danced at true swing socials (vs the codified vernacular swing dances).") { Tradition = DanceTradition.SwingVernacular, Family = "electro", Parent = "swing", Tempo = new BpmRange(110, 140), TypicalGenres = ["Electro Swing"] };
 
-        /// <summary>All 12 swing dances, in catalog order.</summary>
+        /// <summary>All 13 swing dances, in catalog order.</summary>
         public static readonly IReadOnlyList<Dance> All =
         [
             SwingDance,
@@ -86,6 +88,7 @@ public static class Dances
             EastCoastSwing,
             Jive,
             BoogieWoogieDance,
+            RockabillyJive,
             SoloJazz,
             Charleston,
             TapDance,
@@ -258,6 +261,19 @@ public static class Dances
         ];
     }
 
+    /// <summary>The <c>hustle</c> pack's dances.</summary>
+    public static class Hustle
+    {
+        /// <summary>Hustle (<c>HUS</c>) — A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.</summary>
+        public static readonly Dance HustleDance = new(new DanceCode("HUS"), "Hustle", ["New York Hustle", "Latin Hustle", "3-Count Hustle"], "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat (vs. the anchored, elastic West Coast Swing at the same tempo).") { Tradition = DanceTradition.Hustle, Family = "hustle", Tempo = new BpmRange(100, 130), TypicalGenres = ["Disco", "Dance Pop", "House"], Meter = "4/4", Disambiguation = "The partner dance. NOT the line dance to the same music, and NOT Discofox, the European dance that grew separately from the foxtrot.", TempoNote = "Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130." };
+
+        /// <summary>All 1 hustle dances, in catalog order.</summary>
+        public static readonly IReadOnlyList<Dance> All =
+        [
+            HustleDance,
+        ];
+    }
+
     /// <summary>The <c>early</c> pack's dances.</summary>
     public static class Early
     {
@@ -288,6 +304,7 @@ public static class Dances
         Swing.EastCoastSwing,
         Swing.Jive,
         Swing.BoogieWoogieDance,
+        Swing.RockabillyJive,
         Swing.SoloJazz,
         Swing.Charleston,
         Swing.TapDance,
@@ -327,6 +344,7 @@ public static class Dances
         StreetLatin.Mambo,
         WestCoastSwing.WestCoastSwingDance,
         CarolinaShag.CarolinaShagDance,
+        Hustle.HustleDance,
         Early.OneStep,
         Early.Polka,
         Early.FoxTrot,
@@ -347,6 +365,7 @@ public static class Dances
             ["east-coast-swing"] = Swing.EastCoastSwing,
             ["jive"] = Swing.Jive,
             ["boogie-woogie-dance"] = Swing.BoogieWoogieDance,
+            ["rockabilly-jive"] = Swing.RockabillyJive,
             ["solo-jazz"] = Swing.SoloJazz,
             ["charleston"] = Swing.Charleston,
             ["tap-dance"] = Swing.TapDance,
@@ -386,6 +405,7 @@ public static class Dances
             ["mambo"] = StreetLatin.Mambo,
             ["west-coast-swing"] = WestCoastSwing.WestCoastSwingDance,
             ["carolina-shag"] = CarolinaShag.CarolinaShagDance,
+            ["hustle"] = Hustle.HustleDance,
             ["one-step"] = Early.OneStep,
             ["polka"] = Early.Polka,
             ["fox-trot"] = Early.FoxTrot,
