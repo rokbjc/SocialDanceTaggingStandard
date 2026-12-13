@@ -476,8 +476,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/second-line.mp3
-    youtube: https://www.youtube.com/watch?v=N1oQDLE2lW8
-    youtube_label: 'Dejan''s Olympia Brass Band: Mardi Gras in New Orleans (1987)'
+    youtube: https://www.youtube.com/watch?v=0n30oBYpOu0
+    youtube_label: 'Professor Longhair: Go to the Mardi Gras (1959)'
 - id: two-step
   canonical: Two-step
   cluster: bass-line

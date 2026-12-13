@@ -279,7 +279,7 @@
   - {name: "Cymbal", role: "a light stroke on 2 and 4", voice: ride, key: false, hits: ".. x. .. x. .. x. .. x."}
   - {name: "Tambourine", role: "one stroke on every beat", voice: tambourine, key: false, hits: "x. x. x. x. x. x. x. x."}
   - {name: "Sousaphone", role: "the bass of the street band", voice: bass, key: false, hits: "X- -X -- X. X- -X -- X.", notes: [41, 45, 48, 41, 45, 48]}
-  record: "Follow the big bass drum with your feet and the snare drum with your hands. The snare strokes often fall between your steps, and that pull makes you want to dance behind the band."
+  record: "A carnival song with the parade beat in the drums, under piano and voice. Walk on the steady beat and listen to the drum strokes that fall between your steps."
 
 - feel: "Two-step"
   bpm: 172

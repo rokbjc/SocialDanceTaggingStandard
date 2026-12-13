@@ -16,9 +16,9 @@ Two bars (8 beats) are drawn, because the snare pattern needs both. It starts on
 
 ## On record
 
-**Dejan&#x27;s Olympia Brass Band: Mardi Gras in New Orleans (1987).** Follow the big bass drum with your feet and the snare drum with your hands. The snare strokes often fall between your steps, and that pull makes you want to dance behind the band.
+**Professor Longhair: Go to the Mardi Gras (1959).** A carnival song with the parade beat in the drums, under piano and voice. Walk on the steady beat and listen to the drum strokes that fall between your steps.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/N1oQDLE2lW8?start=0" title="Dejan&#x27;s Olympia Brass Band: Mardi Gras in New Orleans (1987)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/0n30oBYpOu0?start=0" title="Professor Longhair: Go to the Mardi Gras (1959)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 
