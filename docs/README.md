@@ -21,8 +21,8 @@ Tagging Standard (SDTS) gives that a fixed place in the music file, so every pro
 ![The track as a line of bars: a piano intro, three choruses in the form AABA, the second and third with a trumpet solo, and a fading ending](images/track.svg)
 
 One pass through the form is a **chorus**. **AABA** is a chorus of 32 bars: the theme A twice, a bridge B, then A
-again. The band plays the theme in one chorus; in the next a soloist improvises over the same form. The wave is
-a drawing, not a measurement.
+again. The chorus in which the band plays the theme is the **head**; in the next ones a soloist improvises over the
+same form. The wave is a drawing, not a measurement.
 
 ## What a track can say
 

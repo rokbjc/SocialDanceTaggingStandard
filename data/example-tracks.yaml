@@ -18,7 +18,7 @@ featured:
   # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
   sections:
   - {name: Intro, detail: piano, bars: 4, loudness: 14}
-  - {name: Chorus 1, detail: the theme, bars: 32, loudness: 32, form: AABA}
+  - {name: Chorus 1, detail: the head (theme), bars: 32, loudness: 32, form: AABA}
   - {name: Chorus 2, detail: muted trumpet solo, bars: 32, loudness: 27, form: AABA}
   - {name: Key change, bars: 4, loudness: 36}
   - {name: Chorus 3, detail: open trumpet solo, bars: 32, loudness: 42, form: AABA}
