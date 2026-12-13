@@ -532,31 +532,36 @@
         "type": "string",
         "cardinality": "multi",
         "delimiter": "; ",
-        "pattern": "instrumental|[a-z]{2}"
+        "pattern": "[a-z]{3}"
       },
       "cases": [
         {
-          "value": "en",
+          "value": "eng",
           "valid": true,
           "error": null
         },
         {
-          "value": "en; fr",
+          "value": "eng; fra",
           "valid": true,
           "error": null
         },
         {
-          "value": "sl",
+          "value": "slv",
           "valid": true,
           "error": null
         },
         {
-          "value": "instrumental",
+          "value": "zxx",
           "valid": true,
           "error": null
         },
         {
           "value": "English",
+          "valid": false,
+          "error": "no_match"
+        },
+        {
+          "value": "en",
           "valid": false,
           "error": "no_match"
         }
@@ -1048,24 +1053,47 @@
     },
     "artist_country": {
       "constraints": {
-        "type": "enum",
-        "cardinality": "single"
+        "type": "string",
+        "cardinality": "multi",
+        "delimiter": "; ",
+        "pattern": "[A-Z]{2}",
+        "unique": true
       },
       "cases": [
         {
+          "value": "FR",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "US",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "SI; HR",
+          "valid": true,
+          "error": null
+        },
+        {
           "value": "France",
-          "valid": true,
-          "error": null
+          "valid": false,
+          "error": "no_match"
         },
         {
-          "value": "United States",
-          "valid": true,
-          "error": null
+          "value": "us",
+          "valid": false,
+          "error": "no_match"
         },
         {
-          "value": "United Kingdom",
-          "valid": true,
-          "error": null
+          "value": "US, GB",
+          "valid": false,
+          "error": "no_match"
+        },
+        {
+          "value": "US; GB; US",
+          "valid": false,
+          "error": "duplicate"
         }
       ]
     }

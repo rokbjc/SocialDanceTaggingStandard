@@ -14,6 +14,7 @@ namespace SocialDanceTaggingStandard.Id3;
 public static class Id3TaxonomyExtensions
 {
     private const string CanonicalCommentSeparator = "; ";
+    private const int LanguageCodeLength = 3;
 
     extension(Tag tag)
     {
@@ -145,6 +146,16 @@ public static class Id3TaxonomyExtensions
             WriteValues(tag, Id3Frames.TEXT, values);
         }
 
+        /// <summary>The languages of the words (TLAN). The ID3v2.3 form <c>engfra</c> reads as two codes.</summary>
+        public IReadOnlyList<string> GetLyricLanguages() => [.. ReadValues(tag, Id3Frames.TLAN).SelectMany(LanguageCodes)];
+
+        /// <summary>Writes the languages of the words to TLAN, one text value each. No values removes the frame.</summary>
+        public void SetLyricLanguages(IEnumerable<string> values)
+        {
+            ArgumentNullException.ThrowIfNull(values);
+            WriteValues(tag, Id3Frames.TLAN, values);
+        }
+
         /// <summary>The record labels (TPUB).</summary>
         public IReadOnlyList<string> GetLabels() => ReadValues(tag, Id3Frames.TPUB);
 
@@ -211,6 +222,12 @@ public static class Id3TaxonomyExtensions
             WritePairs(tag, Id3Frames.TMCL, credits.Select(c => (c.Instrument, c.Name)));
         }
     }
+
+    // Only lower case is split, because some tools store a name such as "French" there.
+    private static IEnumerable<string> LanguageCodes(string value) =>
+        value.Length % LanguageCodeLength == 0 && value.All(char.IsAsciiLetterLower)
+            ? value.Chunk(LanguageCodeLength).Select(code => new string(code))
+            : [value];
 
     private static IReadOnlyList<string> ReadValues(Tag tag, Id3FrameId frameId) =>
         MultiValueText.Split(TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, create: false)?.Text ?? []);

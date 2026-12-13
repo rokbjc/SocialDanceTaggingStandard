@@ -26,6 +26,18 @@ public sealed class LegacyId3TextTests : IDisposable
         Assert.Equal("New", read.Title);
     }
 
+    [Theory]
+    [InlineData("eng", "eng")]
+    [InlineData("engfra", "eng", "fra")]
+    [InlineData("French", "French")]
+    public void LanguageCodesWithoutASeparator_AreSplit(string stored, params string[] expected)
+    {
+        FileInfo file = Write(SyntheticId3v23.Build(("TLAN", stored)));
+
+        using var read = new Id3File(file);
+        Assert.Equal(expected, read.LyricLanguages);
+    }
+
     [Fact]
     public void ASave_KeepsTheCreditsOfIpls()
     {

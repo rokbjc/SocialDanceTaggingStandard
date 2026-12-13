@@ -56,10 +56,13 @@ public sealed class PathIngestTests
             .ToList();
         var rule = new PathRule(ruleEl.GetProperty("match").GetString()!, ruleEl.GetProperty("mask").GetString()!,
             codes, Rating: new PlusRunRating(), Year: new YearExtractor());
-        var ingest = new PathIngest(Vocab(), [rule]);
 
         foreach (JsonElement c in json.RootElement.GetProperty("cases").EnumerateArray())
         {
+            UnknownTokenPolicy policy = c.TryGetProperty("on_unknown_token", out JsonElement token)
+                ? Enum.Parse<UnknownTokenPolicy>(token.GetString()!, ignoreCase: true)
+                : UnknownTokenPolicy.Flag;
+            var ingest = new PathIngest(Vocab(), [rule with { OnUnknownToken = policy }]);
             PathProjection proj = ingest.Project(c.GetProperty("path").GetString()!)!;
             foreach (JsonProperty exp in c.GetProperty("expect").EnumerateObject())
             {
@@ -67,6 +70,8 @@ public sealed class PathIngestTests
                 var want = exp.Value.EnumerateArray().Select(v => v.GetString()!).OrderBy(x => x);
                 Assert.Equal(want, got);
             }
+
+            Assert.Equal(c.GetProperty("unmapped").EnumerateArray().Select(v => v.GetString()!), proj.Unmapped);
         }
     }
 }

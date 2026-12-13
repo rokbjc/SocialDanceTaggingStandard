@@ -174,7 +174,7 @@ For concepts that several tools share, here is the de-facto name and the SDTS ch
 | rating | `rating` | De-facto standard frame is POPM, but it is a MESSY standard: POPM is keyed per-application by an e-mail identifier (traktor@native-instruments.de, Med… | POPM no@email |
 | compilation | `none (TCMP)` | Universal de-facto standard: TCMP (the non-spec but ubiquitous 'iTunes compilation' flag, 1/0) / MP4 cpil. | TCMP if needed (not an SDTS field) |
 | danceability | `danceability` | NO native tag field in ANY tagger. | TXXX:SDTS_DANCEABILITY |
-| language | `lyric_language` | De-facto standard frame is TLAN (ISO 639-2 codes). | TLAN — recommend over SDTS_ |
+| language | `lyric_language` | De-facto standard frame is TLAN (ISO 639-2 codes). | TLAN |
 | BPM | `bpm` | Fully universal de-facto standard: TBPM (ID3, integer per spec) / tmpo (MP4) / WM/BeatsPerMinute. | TBPM (keep standard) |
 | ISRC | `isrc` | Fully universal de-facto standard: TSRC (ID3) / ISRC (Vorbis/APE) / ©isr (MP4). | TSRC (passthrough) |
 

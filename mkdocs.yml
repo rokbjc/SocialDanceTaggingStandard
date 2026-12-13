@@ -55,6 +55,7 @@ nav:
       - Usage scenarios: standard/usage-scenarios.md
       - Sync strategy: sync/sync-strategy.md
       - Tool comparison: sync/tool-comparison.md
+      - Interop check: sync/interop-check.md
       - StableHash (sync baseline): standard/stable-hash.md
       - Versioning & releases: standard/versioning.md
       - Field rationale: standard/field-rationale.md

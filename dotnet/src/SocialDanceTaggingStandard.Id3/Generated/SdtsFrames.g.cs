@@ -58,8 +58,6 @@ public static class SdtsFrames
     public static readonly Id3UserTextDescription Routine = new("SDTS_ROUTINES");
     /// <summary><c>TXXX:SDTS_DANCEABILITY</c> — the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.Danceability"/> field (Danceability).</summary>
     public static readonly Id3UserTextDescription Danceability = new("SDTS_DANCEABILITY");
-    /// <summary><c>TXXX:SDTS_LYRIC_LANGUAGE</c> — the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.LyricLanguage"/> field (Lyric Language).</summary>
-    public static readonly Id3UserTextDescription LyricLanguage = new("SDTS_LYRIC_LANGUAGE");
     /// <summary><c>TXXX:SDTS_RECORDING_ORIGIN</c> — the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingOrigin"/> field (Recording Origin).</summary>
     public static readonly Id3UserTextDescription RecordingOrigin = new("SDTS_RECORDING_ORIGIN");
     /// <summary><c>TXXX:SDTS_ORIGINAL_TITLE</c> — the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalTitle"/> field (Original Title).</summary>

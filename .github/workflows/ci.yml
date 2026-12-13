@@ -45,6 +45,15 @@ jobs:
           python scripts/gen_overlay_schema.py
           git diff --exit-code docs/standard/fields docs/model/vocabulary conformance/vectors/validation schemas dotnet/src/Shared/Generated dotnet/src/SocialDanceTaggingStandard/Generated dotnet/src/SocialDanceTaggingStandard.Id3/Generated dotnet/src/SocialDanceTaggingStandard.Mp4/Generated dotnet/src/SocialDanceTaggingStandard.Vorbis/Generated dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated
 
+  secrets:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.30.1 git --redact --no-banner /repo
+
   dotnet:
     name: .NET build + test
     strategy:

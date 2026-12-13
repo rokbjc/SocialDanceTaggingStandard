@@ -74,6 +74,9 @@ public sealed record StringConstraint : ValueListConstraints
 {
     /// <summary>Full-match regex each value (part) must satisfy.</summary>
     public string? Pattern { get; init; }
+
+    /// <summary>Whether no value may occur twice in a multi value.</summary>
+    public bool Unique { get; init; }
 }
 
 /// <summary>

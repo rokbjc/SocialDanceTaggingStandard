@@ -93,6 +93,17 @@ public abstract class VorbisCommentFile : ISdtsContainer
     }
 
     /// <inheritdoc />
+    public IReadOnlyList<string> LyricLanguages
+    {
+        get => MultiValueText.Split(ReadField(VorbisFields.LyricLanguage));
+        set
+        {
+            ArgumentNullException.ThrowIfNull(value);
+            WriteField(VorbisFields.LyricLanguage, value);
+        }
+    }
+
+    /// <inheritdoc />
     public IReadOnlyList<string> Labels
     {
         get => MultiValueText.Split(ReadField(VorbisFields.Label));

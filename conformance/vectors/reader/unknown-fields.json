@@ -1,0 +1,42 @@
+{
+  "suite_version": "0.1.0-draft",
+  "description": "Content a conforming reader does not recognise. 'tags' are the stored SDTS_* values (ID3 TXXX description = Vorbis field = MP4 freeform name). A reader returns 'expect' without an error: the values of multi-value fields, the vocabulary terms they resolve to ('dance_terms', 'routine_terms'), null for a value it cannot use, and the confirmed gates. 'kept' names the tags that stay unchanged when a writer sets SDTS_DANCES to 'Balboa' and saves.",
+  "cases": [
+    {
+      "name": "an unknown field does not disturb the known ones",
+      "tags": { "SDTS_DANCES": "Lindy Hop; Balboa", "SDTS_ARTIST_COUNTRY": "US; GB", "SDTS_FROM_A_LATER_VERSION": "some:structure; 7" },
+      "expect": { "dance": ["Lindy Hop", "Balboa"], "artist_country": ["US", "GB"] },
+      "kept": ["SDTS_FROM_A_LATER_VERSION", "SDTS_ARTIST_COUNTRY"]
+    },
+    {
+      "name": "an unknown value of a closed field reads as absent",
+      "tags": { "SDTS_DANCES": "Blues", "SDTS_ENDING_TYPE": "a-later-ending" },
+      "expect": { "dance": ["Blues"], "ending_type": null },
+      "kept": ["SDTS_ENDING_TYPE"]
+    },
+    {
+      "name": "an unknown gate token does not disturb the known gate",
+      "tags": { "SDTS_DANCES": "Blues", "SDTS_CONFIRMATION_GATES": "bpm:1; a_later_field:2; another_field:v3" },
+      "expect": { "dance": ["Blues"], "confirmed_gates": ["bpm"] },
+      "kept": ["SDTS_CONFIRMATION_GATES"]
+    },
+    {
+      "name": "further parts of a gate do not hide its CRC",
+      "tags": { "SDTS_DANCES": "Blues", "SDTS_CONFIRMATION_GATES": "bpm:1:ab12:later" },
+      "expect": { "confirmed_gates": ["bpm"], "gate_crc": { "bpm": "ab12" } },
+      "kept": ["SDTS_CONFIRMATION_GATES"]
+    },
+    {
+      "name": "an unknown grade does not hide the dance or the routine",
+      "tags": { "SDTS_DANCES": "Lindy Hop:strong; Blues:core:90; Balboa:edge?", "SDTS_ROUTINES": "Shim Sham:a-later-grade" },
+      "expect": { "dance_terms": ["Lindy Hop", "Blues", "Balboa"], "routine_terms": ["Shim Sham"] },
+      "kept": ["SDTS_ROUTINES"]
+    },
+    {
+      "name": "extra parts of a region are ignored and an unknown region kind is skipped",
+      "tags": { "SDTS_DANCES": "Blues", "SDTS_REGIONS": "0:3200:silence:manual:90; 4000:5000:a-later-kind" },
+      "expect": { "dance": ["Blues"], "regions": ["0:3200:silence"] },
+      "kept": ["SDTS_REGIONS"]
+    }
+  ]
+}

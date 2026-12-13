@@ -29,6 +29,8 @@ public interface ISdtsContainer : IDisposable
     IReadOnlyList<string> Composers { get; set; }
     /// <summary>Author(s) of the words (TEXT).</summary>
     IReadOnlyList<string> Lyricists { get; set; }
+    /// <summary>Languages of the words (TLAN), as ISO 639-2 codes; <c>zxx</c> marks a track without words.</summary>
+    IReadOnlyList<string> LyricLanguages { get; set; }
     /// <summary>Record label(s) (TPUB).</summary>
     IReadOnlyList<string> Labels { get; set; }
     /// <summary>Genre values (TCON, plain text — never ID3v1 numeric codes).</summary>

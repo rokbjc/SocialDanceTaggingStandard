@@ -40,6 +40,7 @@ MM_COLUMN_PREFIX = "Songs-DB_"
 # kind: "container" (delegate to ISdtsContainer), "timespan" (int ms -> TimeSpan?),
 #       "enum" (closed enum + token map), "gates" (ConfirmationGates), "int" (int?).
 # Fields absent here use the default: single enum -> string?, multi enum -> IReadOnlyList<string>.
+# `distinct` writes a repeated value once.
 # `member` renames just the C# property: a field id is singular (it names its dimension; cardinality is
 # declared, not spelled), while a collection property reads plural — hence dance -> Dances, as with mood.
 ACCESSOR_OVERRIDE = {
@@ -62,7 +63,8 @@ ACCESSOR_OVERRIDE = {
     "energy": {"kind": "int"}, "valence": {"kind": "int"}, "danceability": {"kind": "int"},
     "dance": {"member": "Dances"}, "routine": {"member": "Routines"},
     "instrument_led": {"member": "InstrumentsLed"}, "theme": {"member": "Themes"},
-    "lyric_language": {"member": "LyricLanguages"},
+    "lyric_language": {"kind": "container", "member": "LyricLanguages", "type": "IReadOnlyList<string>"},
+    "artist_country": {"member": "ArtistCountries", "distinct": True},
     "regions": {"kind": "custom"},  # list-of-structs → hand-written typed accessor (SdtsRegions.cs)
 }
 
@@ -517,7 +519,7 @@ def emit_field_enums(fields) -> int:
 def emit_record_accessors(fields) -> int:
     """Generate SocialDanceTaggingStandard.Id3/Generated/SdtsRecordAccessors.g.cs: the typed per-field accessors of the
     container-less SdtsRecord base (a `public partial class SdtsRecord`). Every SDTS_-backed field
-    (multi / scalar / int / timespan / enum / gates); container-backed genre/mood/bpm/rating live on
+    (multi / scalar / int / timespan / enum / gates); container-backed genre/mood/bpm/rating/lyric_language live on
     SdtsFile. Also emits the FieldFrames map (FieldId -> Id3UserTextDescription) for every SDTS_-backed
     field."""
     body = [
@@ -527,7 +529,7 @@ def emit_record_accessors(fields) -> int:
         "namespace SocialDanceTaggingStandard.Id3;\n\n",
         "/// <summary>Generated typed per-field accessors for the container-less <see cref=\"SdtsRecord\"/>\n",
         "/// base (data/fields.yaml). SDTS_* fields read/write the TXXX region via the hand-written primitives;\n",
-        "/// container-backed genre/mood/bpm/rating live on <see cref=\"SdtsFile\"/>.</summary>\n",
+        "/// container-backed genre/mood/bpm/rating/lyric_language live on <see cref=\"SdtsFile\"/>.</summary>\n",
         "public partial class SdtsRecord\n{\n",
     ]
     frame_rows: list[str] = []
@@ -565,10 +567,11 @@ def emit_record_accessors(fields) -> int:
                 f"set => SetInt(SdtsFrames.{name}, value); }}\n")
         elif kind != "custom" and vorbis.startswith("SDTS_"):
             if f.get("cardinality") == "multi":
+                setter = "SetDistinct" if ov.get("distinct") else "SetMulti"
                 body.append(xmldoc(f"{dn} — multi-value SDTS_* field (\"; \"-joined)."))
                 body.append(
                     f"    public IReadOnlyList<string> {member} {{ get => GetMulti(SdtsFrames.{name}); "
-                    f"set => SetMulti(SdtsFrames.{name}, value); }}\n")
+                    f"set => {setter}(SdtsFrames.{name}, value); }}\n")
             else:
                 body.append(xmldoc(f"{dn} — single-value SDTS_* string field."))
                 body.append(
@@ -590,13 +593,13 @@ def emit_record_accessors(fields) -> int:
 
 def emit_file_accessors(fields) -> int:
     """Generate SocialDanceTaggingStandard.Id3/Generated/SdtsFileAccessors.g.cs: the container-backed accessors of the
-    file-backed SdtsFile gateway (a `public partial class SdtsFile`) — genre/mood/bpm/rating, each
+    file-backed SdtsFile gateway (a `public partial class SdtsFile`) — genre/mood/bpm/rating/lyric_language, each
     delegating to the non-null ISdtsContainer. Every SDTS_-backed accessor lives on SdtsRecord."""
     body = [
         header("gen_ids.py"),
         "namespace SocialDanceTaggingStandard.Id3;\n\n",
         "/// <summary>Generated container-backed accessors for the file-backed <see cref=\"SdtsFile\"/> gateway\n",
-        "/// (data/fields.yaml): genre/mood/bpm/rating delegate to the non-null <see cref=\"ISdtsContainer\"/>.</summary>\n",
+        "/// (data/fields.yaml): genre/mood/bpm/rating/lyric_language delegate to the non-null <see cref=\"ISdtsContainer\"/>.</summary>\n",
         "public partial class SdtsFile\n{\n",
     ]
     n = 0

@@ -73,7 +73,7 @@ public static class FieldIds
     public static readonly FieldId RecordingOrigin = new("recording_origin");
     /// <summary>The <c>original_title</c> field — Original Title. The title of the WORK this recording performs, when it differs from this recording's own title (TIT2).</summary>
     public static readonly FieldId OriginalTitle = new("original_title");
-    /// <summary>The <c>artist_country</c> field — Artist Country. The country the artist or music ORIGINATES from (France for Django Reinhardt, the United States for Count Basie), so a DJ can build country- or region-themed sets like a French Manouche night or a US-only block.</summary>
+    /// <summary>The <c>artist_country</c> field — Artist Country. The country or countries the performers of this recording come from (FR for Django Reinhardt, US for Count Basie), so a DJ can build country-themed sets.</summary>
     public static readonly FieldId ArtistCountry = new("artist_country");
     /// <summary>The <c>regions</c> field — Regions. Manually-marked typed regions on a track — leading/trailing silence, spoken/speech passages, and music-boundary marks — persisted durably in-tag so they survive across sessions and machines.</summary>
     public static readonly FieldId Regions = new("regions");
@@ -98,6 +98,8 @@ public static class FieldIds
     public static readonly FieldId Lyricist = new("lyricist");
     /// <summary>The <c>label</c> standard-library field — Record Label. The record label that released this recording — standard library metadata (ID3 TPUB).</summary>
     public static readonly FieldId Label = new("label");
+    /// <summary>The <c>isrc</c> standard-library field — ISRC. The International Standard Recording Code of this recording — standard library metadata (ID3 TSRC).</summary>
+    public static readonly FieldId Isrc = new("isrc");
     /// <summary>The <c>source_link</c> standard-library field — Source Link. The web page this recording's audio was obtained from, as one absolute https URL — standard library metadata (ID3 WOAS).</summary>
     public static readonly FieldId SourceLink = new("source_link");
 
@@ -148,6 +150,7 @@ public static class FieldIds
         Composer,
         Lyricist,
         Label,
+        Isrc,
         SourceLink,
     }.ToFrozenDictionary(id => id.Value, StringComparer.Ordinal);
 }

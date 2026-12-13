@@ -57,8 +57,8 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | [Recording Quality Era](sdts/recording_quality_era.md) `recording_quality_era` | `TXXX:SDTS_RECORDING_QUALITY_ERA` | Rank duplicate versions and judge whether a lo-fi acoustic-era recording suits the room and PA. |
 | [Recording Origin](sdts/recording_origin.md) `recording_origin` | `TXXX:SDTS_RECORDING_ORIGIN` | Choose period-original vs revival/cover vs reissue — Herrang wants vintage, a modern crowd may prefer a clean revival. · _proposed_ |
 | [Original Title](sdts/original_title.md) `original_title` | `TXXX:SDTS_ORIGINAL_TITLE` | Group performances of one work — pull every version of 'Stormy Monday', or avoid programming the same work twice in a set. · _proposed_ |
-| [Lyric Language](id3/lyric_language.md) `lyric_language` | `n/a` | Filter by sung language for language-specific rooms or sing-along sets. · _proposed_ |
-| [Artist Country](sdts/artist_country.md) `artist_country` | `TXXX:SDTS_ARTIST_COUNTRY` | Pull a country / region set — 'only French', 'US-only' — for geographic theming. · _proposed_ |
+| [Lyric Language](id3/lyric_language.md) `lyric_language` | `TLAN` | Filter by sung language for language-specific rooms or sing-along sets. · _proposed_ |
+| [Artist Country](sdts/artist_country.md) `artist_country` | `TXXX:SDTS_ARTIST_COUNTRY` | Pull a country / region set — 'only French', 'US-only' — for geographic theming. |
 
 <a id="structure-and-cueing"></a>
 

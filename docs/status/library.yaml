@@ -242,13 +242,11 @@
 - id: LIB-N-06
   kind: requirement
   title: 0 warnings, dotnet format clean, fully tested and CI-gated
-  status: partial
+  status: proven
   evidence: >-
-    Local run: Release build 0 warnings and 0 errors, `dotnet format --verify-no-changes` exit 0, 496 tests
-    passed, validate_data.py and the in-sync gate clean. Open: the CI step "No private references in tracked
-    files" (.github/workflows/ci.yml) fails at this commit - its `git grep` matches CHANGELOG.md,
-    data/vocabulary/packs/blues/dances.yaml and two generated files in dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated/ -
-    so the data job would not pass. No CI run exists to cite (no git remote is configured).
+    Local run on 2026-12-13: Release build 0 warnings and 0 errors, `dotnet format --verify-no-changes` exit 0, all tests
+    passed. The GitLab pipelines of dev-local and of the tag v0.1.0-beta.3 succeeded (validate, generated files in sync,
+    build, format, test, docs).
   source: requirements/library.md
 
 - id: LIB-N-07
@@ -265,19 +263,19 @@
   title: No secrets committed, data parsed and never executed, dependency licenses documented
   status: partial
   evidence: >-
-    NOTICE.md records TagLibSharp 2.3.0 (LGPL-2.1-or-later) and YamlDotNet 18.0.0 (MIT), matching the csproj
-    files; `git grep` finds no dynamic-code API in dotnet/src. No secret scanner was run (none is installed
-    or wired into CI); a pattern grep over the tracked files at this commit found nothing.
+    NOTICE.md records TagLibSharp 2.3.0 (LGPL-2.1-or-later) and YamlDotNet 18.0.0 (MIT), matching the csproj files;
+    `git grep` finds no dynamic-code API in dotnet/src. The CI job "secrets" scans the whole history with gitleaks in
+    .gitlab-ci.yml and .github/workflows/ci.yml; it has not run yet.
   source: requirements/library.md
 
 - id: LIB-N-09
   kind: requirement
   title: The library declares a public API and follows SemVer
-  status: partial
+  status: proven
   evidence: >-
-    PackageId in each dotnet/src/*/*.csproj and `<Version>0.1.0-beta.3</Version>` in dotnet/Directory.Build.props;
-    SemVer rules in docs/standard/versioning.md. No public-API baseline or analyzer exists and no public-API
-    review record was found.
+    PublicAPI.Shipped.txt in each dotnet/src project lists the public API of 0.1.0-beta.3 and later changes are in
+    PublicAPI.Unshipped.txt; Microsoft.CodeAnalysis.PublicApiAnalyzers fails the build on a member that is missing from
+    the lists or from the code (RS0016, RS0017 as errors). SemVer rules in docs/standard/versioning.md.
   source: requirements/library.md
 
 - id: LIB-N-10

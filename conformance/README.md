@@ -10,6 +10,8 @@ public-domain (CC0, like the rest of the spec).
 |---|---|---|
 | `vectors/hash.json` | `StableHash` (the sync baseline) — see [`../docs/standard/stable-hash.md`](../docs/standard/stable-hash.md) | `StableHashTests` (.NET) |
 | `vectors/sync/reconcile.json` | the mirror 3-way reconcile + import/export, across direction/conflict/write-through options | `ConformanceVectorsTests` (.NET) |
+| `vectors/reader/unknown-fields.json` | what a reader ignores and a writer leaves unchanged | `UnknownContentTests` (.NET) |
+| `vectors/profile/path-ingest.json`, `vectors/profile/resolution.json` | reading a file path and a personal profile | `PathIngestTests`, `ProfileResolutionConformanceTests` (.NET) |
 | `vectors/validation/fields.json` | per-field value validation (int range, enum membership, inline grade, regex) — see [`../docs/standard/field-rationale.md`](../docs/standard/field-rationale.md) | `ValidationConformanceTests` (.NET) |
 
 ## hash.json

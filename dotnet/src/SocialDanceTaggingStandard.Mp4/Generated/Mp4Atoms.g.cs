@@ -17,6 +17,8 @@ public static class Mp4Atoms
     public static readonly Mp4AtomType Bpm = new("tmpo");
     /// <summary><c>rate</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Rating"/> field.</summary>
     public static readonly Mp4AtomType Rating = new("rate");
+    /// <summary><c>----:com.apple.iTunes:LANGUAGE</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.LyricLanguage"/> field.</summary>
+    public static readonly Mp4FreeformName LyricLanguage = new("LANGUAGE");
     /// <summary><c>©nam</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Title"/> field.</summary>
     public static readonly Mp4AtomType Title = new("©nam");
     /// <summary><c>©ART</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Artist"/> field.</summary>

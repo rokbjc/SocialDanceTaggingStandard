@@ -18,6 +18,7 @@
       "grades": { "type": "array", "items": { "type": "string" } },
       "allow_validation_marker": { "type": "boolean" },
       "pattern": { "type": "string" },
+      "unique": { "const": true, "description": "No value may occur twice in a multi value." },
       "bad_examples": {
         "type": "array",
         "items": {
@@ -26,7 +27,7 @@
           "required": ["value", "error"],
           "properties": {
             "value": { "type": "string" },
-            "error": { "enum": ["not_integer", "out_of_range", "not_in_enum", "bad_grade", "no_match"] }
+            "error": { "enum": ["not_integer", "out_of_range", "not_in_enum", "bad_grade", "no_match", "duplicate"] }
           }
         }
       }

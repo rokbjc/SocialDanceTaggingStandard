@@ -1,0 +1,4 @@
+#nullable enable
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.LyricLanguages.set -> void
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.LyricLanguage -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName

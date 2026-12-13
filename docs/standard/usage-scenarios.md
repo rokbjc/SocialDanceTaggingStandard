@@ -241,7 +241,7 @@ var bpm    = new IntConstraint { Min = 1, Max = 330 };
 var dances = new EnumConstraint { Cardinality = "multi",
                                   Grades = ["core", "edge", "fusion"], AllowValidationMarker = true };
 
-// Pass 1 — shape (machine-readable codes: not_integer / out_of_range / not_in_enum / bad_grade / no_match)
+// Pass 1 — shape (machine-readable codes: not_integer / out_of_range / not_in_enum / bad_grade / no_match / duplicate)
 FieldValidationResult r = FieldValidator.Validate("400", bpm);   // r.IsValid == false, r.Error?.ToWireCode() == "out_of_range"
 FieldValidator.Validate("Lindy Hop; Blues:traditional", dances); // -> bad_grade
 
@@ -525,7 +525,7 @@ building on SDTS — and they point at what is next:
 | Gap | Consequence | Where it bites |
 |-----|-------------|----------------|
 | MediaMonkey map = 7 fields | `bpm`/`genre`/`mood`/`rating` are in `TBPM`/`TCON`/`TMOO`/`POPM`; `WriteCanonical` throws for them | 1, 2, 3, 4 |
-| 12/33 fields are `proposed` | `meter`/`tempo_stability`/`ending_type` aren't written to disk yet | 6, 7, 8 |
+| 11/33 fields are `proposed` | `meter`/`tempo_stability`/`ending_type` aren't written to disk yet | 6, 7, 8 |
 | `FieldValidator` = per-value shape only | Catalog membership is the taxonomy package's job, not the validator's | 1, 5, 6 |
 | No gate enforcer | Honoring `confirmation_gates` (and the CRC) is consumer policy | 1, 8, 9 |
 

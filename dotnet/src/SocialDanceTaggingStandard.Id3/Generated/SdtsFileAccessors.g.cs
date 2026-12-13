@@ -7,7 +7,7 @@
 namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>Generated container-backed accessors for the file-backed <see cref="SdtsFile"/> gateway
-/// (data/fields.yaml): genre/mood/bpm/rating delegate to the non-null <see cref="ISdtsContainer"/>.</summary>
+/// (data/fields.yaml): genre/mood/bpm/rating/lyric_language delegate to the non-null <see cref="ISdtsContainer"/>.</summary>
 public partial class SdtsFile
 {
     /// <summary>Genre — delegates to the standard-frame container (<see cref="ISdtsContainer.Genres"/>).</summary>
@@ -18,4 +18,6 @@ public partial class SdtsFile
     public int? Bpm { get => Container.Bpm; set => Container.Bpm = value; }
     /// <summary>Rating — delegates to the standard-frame container (<see cref="ISdtsContainer.Rating"/>).</summary>
     public int? Rating { get => Container.Rating; set => Container.Rating = value; }
+    /// <summary>Lyric Language — delegates to the standard-frame container (<see cref="ISdtsContainer.LyricLanguages"/>).</summary>
+    public IReadOnlyList<string> LyricLanguage { get => Container.LyricLanguages; set => Container.LyricLanguages = value; }
 }

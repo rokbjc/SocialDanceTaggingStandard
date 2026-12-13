@@ -20,6 +20,16 @@ public sealed class Id3ContainerFramesTests
     }
 
     [Fact]
+    public void LyricLanguages_AreOneTextStringEach()
+    {
+        var tag = new Id3v2Tag();
+
+        tag.SetLyricLanguages(["eng", "fra"]);
+
+        Assert.Equal(["eng", "fra"], TextInformationFrame.Get(tag, "TLAN", create: false).Text);
+    }
+
+    [Fact]
     public void Rating_RoundTrips_ViaPopmByte()
     {
         var tag = new Id3v2Tag();

@@ -53,6 +53,8 @@ public sealed class Id3File : ISdtsContainer
     /// <inheritdoc />
     public IReadOnlyList<string> Lyricists { get => Tag.GetLyricists(); set => Tag.SetLyricists(value); }
     /// <inheritdoc />
+    public IReadOnlyList<string> LyricLanguages { get => Tag.GetLyricLanguages(); set => Tag.SetLyricLanguages(value); }
+    /// <inheritdoc />
     public IReadOnlyList<string> Labels { get => Tag.GetLabels(); set => Tag.SetLabels(value); }
     /// <inheritdoc />
     public IReadOnlyList<string> Genres { get => [.. Tag.GetGenres()]; set => Tag.SetGenres([.. value]); }

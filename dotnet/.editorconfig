@@ -37,6 +37,10 @@ dotnet_diagnostic.IDE0301.severity = warning
 dotnet_diagnostic.IDE0010.severity = none
 dotnet_diagnostic.IDE0072.severity = none
 
+# ---- public API baseline (PublicAPI.*.txt) ----
+dotnet_diagnostic.RS0016.severity = error
+dotnet_diagnostic.RS0017.severity = error
+
 # ---- not-null pattern ----
 dotnet_diagnostic.IDE0150.severity = warning
 

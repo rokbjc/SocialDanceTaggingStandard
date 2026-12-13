@@ -34,6 +34,28 @@
         "rating": ["3"]
       },
       "unmapped": []
+    },
+    {
+      "name": "an unrecognised tail token stays in the title and is reported",
+      "on_unknown_token": "flag",
+      "path": "swing/!root/Boardwalk OST - Harlem Strut XQZ LIN.mp3",
+      "expect": {
+        "artist": ["Boardwalk OST"],
+        "title": ["Harlem Strut XQZ"],
+        "dances": ["Lindy Hop"]
+      },
+      "unmapped": ["XQZ"]
+    },
+    {
+      "name": "the policy keep reports it too",
+      "on_unknown_token": "keep",
+      "path": "swing/!root/Boardwalk OST - Harlem Strut XQZ LIN.mp3",
+      "expect": {
+        "artist": ["Boardwalk OST"],
+        "title": ["Harlem Strut XQZ"],
+        "dances": ["Lindy Hop"]
+      },
+      "unmapped": ["XQZ"]
     }
   ]
 }

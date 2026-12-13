@@ -52,6 +52,7 @@ public sealed class FlacFile : VorbisCommentFile
                 : TagFile.GetTag(TagTypes.Id3v1, create: false)?.Comment;
             Moods = [.. id3.GetMoods()];
             Lyricists = id3.GetLyricists();
+            LyricLanguages = id3.GetLyricLanguages();
             Rating = id3.GetRating();
             InvolvedPeople = id3.GetInvolvedPeople();
             MusicianCredits = id3.GetMusicianCredits();

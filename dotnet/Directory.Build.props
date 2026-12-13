@@ -25,6 +25,17 @@
     </PackageReference>
   </ItemGroup>
 
+  <!-- Public API baseline: a public member that the PublicAPI.*.txt files of a package do not list, or that they
+       list and the code no longer has, fails the build. -->
+  <ItemGroup Condition="Exists('$(MSBuildProjectDirectory)/PublicAPI.Shipped.txt')">
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <AdditionalFiles Include="PublicAPI.Shipped.txt" />
+    <AdditionalFiles Include="PublicAPI.Unshipped.txt" />
+  </ItemGroup>
+
   <!-- Shared package metadata (applies to packable projects). -->
   <PropertyGroup>
     <Product>SocialDanceTaggingStandard</Product>

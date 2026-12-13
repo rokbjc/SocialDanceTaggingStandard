@@ -17,6 +17,8 @@ public static class VorbisFields
     public static readonly VorbisFieldName Bpm = new("BPM");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Rating"/> field.</summary>
     public static readonly VorbisFieldName Rating = new("RATING");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.LyricLanguage"/> field.</summary>
+    public static readonly VorbisFieldName LyricLanguage = new("LANGUAGE");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Title"/> field.</summary>
     public static readonly VorbisFieldName Title = new("TITLE");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Artist"/> field.</summary>

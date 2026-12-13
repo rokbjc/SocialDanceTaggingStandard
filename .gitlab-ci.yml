@@ -45,6 +45,16 @@ data:
       dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated
       dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated
 
+secrets:
+  stage: check
+  image:
+    name: ghcr.io/gitleaks/gitleaks:v8.30.1
+    entrypoint: [""]
+  variables:
+    GIT_DEPTH: "0"
+  script:
+    - gitleaks git --redact --no-banner .
+
 dotnet:
   stage: build
   image: mcr.microsoft.com/dotnet/sdk:10.0
@@ -91,7 +101,7 @@ pages:
 nuget:
   stage: publish
   image: mcr.microsoft.com/dotnet/sdk:10.0
-  needs: [data, dotnet]
+  needs: [data, secrets, dotnet]
   variables:
     DOTNET_CLI_TELEMETRY_OPTOUT: "1"
     NUGET_PACKAGES: $CI_PROJECT_DIR/.nuget

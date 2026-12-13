@@ -10,7 +10,6 @@ namespace SocialDanceTaggingStandard.Taxonomy;
 /// </summary>
 public sealed class Dimension
 {
-    private static readonly string[] PurityGrades = ["core", "edge", "fusion"];
 
     private readonly IReadOnlyDictionary<string, VocabularyTerm> _byKey; // canonical + aliases + display codes (case-insensitive)
     private readonly IReadOnlyDictionary<string, VocabularyTerm> _byId;  // stable id → term
@@ -153,14 +152,19 @@ public sealed class Dimension
     }
 
     /// <summary>
-    /// Resolve a canonical name or alias to its term, or null. Case-insensitive and trimmed; the
-    /// dance inline markers (a <c>:core</c>/<c>:edge</c>/<c>:fusion</c> purity grade and a trailing
-    /// <c>?</c> "needs validation") are stripped first, so <c>"Lindy Hop:edge?"</c> resolves.
+    /// Resolve a canonical name or alias to its term, or null. Case-insensitive and trimmed. A trailing
+    /// <c>?</c> ("needs validation") is ignored, and so is everything from the first <c>:</c> when the whole text is no
+    /// name: <c>"Lindy Hop:edge?"</c> resolves, also with a grade this version does not know.
     /// </summary>
     public VocabularyTerm? Resolve(string nameOrAlias)
     {
         if (string.IsNullOrWhiteSpace(nameOrAlias)) return null;
-        return _byKey.GetValueOrDefault(StripMarkers(nameOrAlias));
+
+        string name = WithoutValidationMark(nameOrAlias);
+        if (_byKey.TryGetValue(name, out VocabularyTerm? term)) return term;
+
+        int colon = name.IndexOf(':', StringComparison.Ordinal);
+        return colon > 0 ? _byKey.GetValueOrDefault(name[..colon].TrimEnd()) : null;
     }
 
     /// <summary>True if the value (canonical or alias, ignoring dance grade/<c>?</c> markers) is in this dimension.</summary>
@@ -211,22 +215,9 @@ public sealed class Dimension
     private string? NextParent(string id)
         => _byId.TryGetValue(id, out var t) ? ParentId(t) : null;
 
-    private static string StripMarkers(string value)
+    private static string WithoutValidationMark(string value)
     {
-        var v = value.Trim();
-        if (v.EndsWith('?')) v = v[..^1].TrimEnd();
-        var colon = v.LastIndexOf(':');
-        if (colon > 0)
-        {
-            var suffix = v[(colon + 1)..].Trim();
-            foreach (var grade in PurityGrades)
-            {
-                if (string.Equals(suffix, grade, StringComparison.OrdinalIgnoreCase))
-                {
-                    return v[..colon].TrimEnd();
-                }
-            }
-        }
-        return v;
+        string text = value.Trim();
+        return text.EndsWith('?') ? text[..^1].TrimEnd() : text;
     }
 }

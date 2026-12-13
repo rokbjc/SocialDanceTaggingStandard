@@ -36,6 +36,16 @@ public sealed class OggFileTests : IDisposable
     }
 
     [Fact]
+    public void LyricLanguages_AreRepeatedFields()
+    {
+        SyntheticOpus.Write(_file);
+
+        SdtsFile.EditOgg(_file, sdts => sdts.LyricLanguage = ["eng", "fra"]);
+
+        Assert.Equal(["LANGUAGE=eng", "LANGUAGE=fra"], SyntheticOpus.ReadComments(_file));
+    }
+
+    [Fact]
     public void GatewayFields_RoundTrip_InTheirStandardFields()
     {
         SyntheticOpus.Write(_file);

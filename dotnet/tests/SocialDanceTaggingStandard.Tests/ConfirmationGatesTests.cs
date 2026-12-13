@@ -77,6 +77,36 @@ public sealed class ConfirmationGatesTests
     }
 
     [Fact]
+    public void Parse_IgnoresPartsAfterTheCrc()
+    {
+        ConfirmationGates gates = ConfirmationGates.Parse("bpm:1:ab12:later").Gates;
+
+        Assert.Equal("ab12", gates.GetCrc(FieldIds.Bpm));
+    }
+
+    [Theory]
+    [InlineData("later_field:v2")]
+    [InlineData("later_field")]
+    public void AnUnreadableEntryOfAnUnknownField_ConfirmsNothing_AndIsKept(string entry)
+    {
+        GateParse parse = ConfirmationGates.Parse($"{entry}; bpm:1; genre:x");
+
+        Assert.Equal([FieldIds.Bpm], parse.Gates.ConfirmedFields);
+        Assert.Equal(["later_field"], parse.UnrecognizedTokens);
+        Assert.Equal($"bpm:1; dance:2; {entry}", parse.Gates.WithGate(FieldIds.Dance, 2).Serialize());
+    }
+
+    [Fact]
+    public void ANewGate_ReplacesAnUnreadableEntryOfItsField()
+    {
+        var field = new FieldId("later_field");
+        ConfirmationGates gates = ConfirmationGates.Parse("later_field:v2").Gates;
+
+        Assert.Equal("later_field:1", gates.WithGate(field, 1).Serialize());
+        Assert.Equal("", gates.WithoutGate(field).Serialize());
+    }
+
+    [Fact]
     public void Parse_Then_Serialize_RoundTrips()
     {
         const string wire = "bpm:1:a1b2; genre:2; mood:3";

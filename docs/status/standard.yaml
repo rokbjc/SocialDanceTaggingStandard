@@ -41,12 +41,10 @@
 - id: STD-F-04
   kind: requirement
   title: Where a real standard frame exists, that frame is canonical and the SDTS_* tag is only a mirror
-  status: partial
+  status: proven
   evidence: >-
-    docs/standard/spec.md §Conformance "Binding triangle" states the rule; data/fields.yaml binds genre to TCON,
-    mood to TMOO, bpm to TBPM, rating to POPM and key to TKEY. Open: lyric_language is bound to
-    TXXX:SDTS_LYRIC_LANGUAGE while its own note recommends the standard frame TLAN, and the registry has no
-    TSRC entry.
+    docs/standard/spec.md §Conformance "Binding triangle"; scripts/validate_data.py (standard_home_errors) fails when
+    genre, mood, bpm, rating, lyric_language, key or isrc leaves its standard frame or gets an SDTS_* name.
   source: requirements/standard.md
 
 - id: STD-F-05
@@ -95,22 +93,19 @@
 - id: STD-F-09
   kind: requirement
   title: A conforming reader skips SDTS fields it does not recognise instead of failing
-  status: partial
+  status: proven
   evidence: >-
-    docs/standard/spec.md §"Conformance levels" says a reader SHOULD ignore an unrecognised SDTS_* field; the
-    requirement is MUST. No conformance vector with an unknown SDTS_* field exists under conformance/vectors/,
-    and no reader test covers it.
+    docs/standard/spec.md §Conformance "Unknown content" (MUST); conformance/vectors/reader/unknown-fields.json,
+    reproduced by UnknownContentTests in MP3, MP4, Opus and FLAC files (read, write and reread).
   source: requirements/standard.md
 
 - id: STD-F-10
   kind: requirement
   title: The standard defines how a consumer adds private fields without colliding with the SDTS namespace
-  status: partial
+  status: proven
   evidence: >-
-    MirrorMapTests.Compose_DuplicateFieldId_Throws, Compose_DuplicateCanonicalKey_Throws and
-    Compose_DuplicateMirrorKey_Throws passed; README.md §"Extending with private tags (downstream)" and
-    docs/sync/tool-comparison.md §"Collisions & reserved namespaces" describe the convention. The
-    extensibility clause the criterion places in docs/standard/spec.md was not found there.
+    docs/standard/spec.md §Conformance "Private fields"; MirrorMapTests.Compose_DuplicateFieldId_Throws,
+    Compose_DuplicateCanonicalKey_Throws and Compose_DuplicateMirrorKey_Throws passed.
   source: requirements/standard.md
 
 - id: STD-F-11
@@ -147,16 +142,11 @@
 - id: STD-F-14
   kind: requirement
   title: An optional Personal Profile may declare from_path rules; an unrecognised tail token is reported
-  status: partial
+  status: proven
   evidence: >-
-    schemas/profile.schema.json (mapping.from_path); conformance/vectors/profile/path-ingest.json reproduced by
-    PathIngestTests.Conformance_path_ingest_vector_reproduces;
-    PathParserTests.Parse_flags_unrecognised_trailing_token_run_when_OnUnknownToken_is_Flag passed.
-    Open: the report is made only under on_unknown_token "flag". The schema also allows "keep", and
-    dotnet/src/SocialDanceTaggingStandard.Taxonomy/Ingest/PathParser.cs adds to `unmapped` only when the policy is Flag, so under
-    "keep" an unrecognised tail token is not reported (the PathRule.cs doc comment calls Keep "Same as Flag";
-    the code differs). Both cases of the path-ingest vector expect `"unmapped": []` and the conformance test
-    does not read `unmapped`, so no vector exercises the report.
+    schemas/profile.schema.json (mapping.from_path); PathParser reports an unrecognised code-like token at the end of the title under both
+    policies; conformance/vectors/profile/path-ingest.json has a case for each, and
+    PathIngestTests.Conformance_path_ingest_vector_reproduces compares the reported tokens.
   source: requirements/standard.md
 
 - id: STD-F-15
@@ -223,10 +213,11 @@
 - id: STD-N-02
   kind: requirement
   title: SDTS-tagged files stay readable by mainstream taggers; frames SDTS does not own are left untouched
-  status: partial
+  status: met
   evidence: >-
-    Standard concepts use their real frames (data/fields.yaml; dotnet/src/SocialDanceTaggingStandard.Id3/Id3TaxonomyExtensions.cs).
-    The acceptance check is a manual third-party-tagger interop run; no record of one was found in the repository.
+    docs/sync/interop-check.md records the run of 2026-12-13 with mutagen 1.47.0 and FFmpeg 8.0.1 in five formats:
+    standard frames readable, foreign frames, covers and audio unchanged. Synthetic files; MediaMonkey was not part of
+    this run.
   source: requirements/standard.md
 
 - id: STD-N-03
@@ -272,13 +263,10 @@
 - id: STD-N-07
   kind: requirement
   title: The spec separates normative from informative content and the docs site builds clean
-  status: partial
+  status: proven
   evidence: >-
-    Build half: CI job "Docs site (mkdocs --strict)" reproduced locally: `python -m mkdocs build --strict`,
-    exit 0. Open (separation half): docs/standard/spec.md has a §Conformance clause, but RFC 2119 keywords
-    also appear outside it - §"Tempo bands (genre & dance)" ("A validator **SHOULD** ... **MUST NOT**") and
-    §"Perceptual scales" ("MAY render", "SHOULD NOT use stars"). No automated check asserts the
-    normative/informative separation.
+    docs/standard/spec.md keeps every RFC 2119 word under §Conformance; scripts/validate_data.py (normative_text_errors)
+    fails on one elsewhere. `python -m mkdocs build --strict`, exit 0.
   source: requirements/standard.md
 
 - id: STD-N-08
@@ -317,6 +305,6 @@
   status: partial
   release: post-v1.0
   evidence: >-
-    README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 12 of the 33 fields in
-    data/fields.yaml have status "proposed", 21 "active".
+    README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 11 of the 33 fields in
+    data/fields.yaml have status "proposed", 22 "active".
   source: README.md

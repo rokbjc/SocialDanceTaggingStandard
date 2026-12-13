@@ -81,15 +81,8 @@ public static partial class PathParser
 
         foreach (string t in tail) Set("path", t);
 
-        // 5. when the dictionary is empty/partial, surface trailing code-like tokens as audit candidates
-        //    (never assigned to a dimension — flag, don't guess)
-        if (rule.OnUnknownToken == UnknownTokenPolicy.Flag)
-        {
-            foreach (string t in tokens.Where(LooksLikeCode))
-            {
-                unmapped.Add(t);
-            }
-        }
+        // 5. report the code-like tokens before the tail; they stay in the title, whatever the policy
+        unmapped.AddRange(tokens.AsEnumerable().Reverse().TakeWhile(LooksLikeCode).Reverse());
 
         string title = string.Join(' ', tokens).Trim();
         if (title.Length > 0) Set("title", title);

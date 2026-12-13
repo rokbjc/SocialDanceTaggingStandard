@@ -71,7 +71,7 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
   under `reference_impl_private`; this repository does not write them. Their owner may rename them by the
   Private frames rule (`docs/standard/spec.md` §Conformance).
 - The multi-value delimiter is `"; "`. A time value is an integer number of milliseconds.
-- A writer must not emit a field whose `status` is `proposed` (`docs/standard/spec.md` §Conformance levels).
+- A writer must not emit an `SDTS_*` tag of a field whose `status` is `proposed` (`docs/standard/spec.md` §Conformance levels).
 - Two independent version streams (`docs/standard/versioning.md`): the spec version is `version` in
   `data/fields.yaml` (also the `sdts_version` stamp and every vector's `suite_version`); the package
   version is `<Version>` in `dotnet/Directory.Build.props`.
@@ -97,6 +97,8 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
   expected. A bare literal such as `"COMM"` or `"Songs-DB_Custom7"` at a call site is a defect.
 - The container packages (`.Id3`, `.Mp4`, `.Vorbis`) contain no MediaMonkey identifier in executable code; those live in
   `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` (LIB-F-10).
+- A change of the public API is recorded in the project's `PublicAPI.Unshipped.txt` (a removed member as
+  `*REMOVED*<line>`); a release moves the lines to `PublicAPI.Shipped.txt`.
 - A breaking API change in the `dotnet/src` projects breaks downstream consumers that build them from
   source. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
   `-p:SdtsArtifactsPath=<dir>` (`dotnet/Directory.Build.props`).

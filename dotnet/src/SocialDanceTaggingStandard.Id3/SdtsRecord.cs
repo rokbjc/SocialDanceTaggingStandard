@@ -41,6 +41,9 @@ public partial class SdtsRecord : ISdtsSource
     protected void SetMulti(Id3UserTextDescription key, IEnumerable<string> values)
         => Source.Set(new TagKey(key.Value), MultiValueText.Join(values));
 
+    private void SetDistinct(Id3UserTextDescription key, IEnumerable<string> values)
+        => SetMulti(key, values.Distinct(StringComparer.Ordinal));
+
     /// <summary>Reads a single-value string field.</summary>
     protected string? GetScalar(Id3UserTextDescription key) => Source.Get(new TagKey(key.Value));
     /// <summary>Writes a single-value string field.</summary>

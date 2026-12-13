@@ -377,6 +377,39 @@ def private_frame_errors(frames: list[dict]) -> list[str]:
             for name in sorted({name for name in names if names.count(name) > 1})]
 
 
+# The standard frames that spec.md §Conformance "Binding triangle" names as canonical, with the field each one holds.
+CANONICAL_FRAMES = {"TCON": "genre", "TMOO": "mood", "TBPM": "bpm", "POPM": "rating", "TLAN": "lyric_language",
+                    "TKEY": "key", "TSRC": "isrc"}
+
+NORMATIVE_WORD = re.compile(r"\b(MUST|SHALL|SHOULD|REQUIRED|RECOMMENDED|MAY|OPTIONAL)\b")
+
+
+def standard_home_errors(fields_doc: dict) -> list[str]:
+    """A concept with a standard ID3 frame has that frame as its home and no SDTS_* name."""
+    homes = {f["id"]: f.get("id3_proposed", "") for f in fields_doc.get("fields", [])}
+    homes |= {f["id"]: f["frame"] for f in fields_doc.get("standard_fields", [])}
+    names = {f["id"]: f.get("vorbis", "") for f in fields_doc.get("fields", [])}
+    errors = []
+    for frame, fid in CANONICAL_FRAMES.items():
+        if not homes.get(fid, "").startswith(frame):
+            errors.append(f"fields.yaml: the home of '{fid}' must be the standard frame {frame}")
+        if names.get(fid, "").startswith("SDTS_"):
+            errors.append(f"fields.yaml: '{fid}' has the standard frame {frame} and must not use an SDTS_* name")
+    return errors
+
+
+def normative_text_errors(spec: str) -> list[str]:
+    """RFC 2119 words appear only in the conventions note above the first section and under Conformance."""
+    errors = []
+    section = None
+    for number, line in enumerate(spec.splitlines(), start=1):
+        if line.startswith("## "):
+            section = line[3:].strip()
+        if section not in (None, "Conformance") and (word := NORMATIVE_WORD.search(line)):
+            errors.append(f"spec.md:{number}: '{word.group()}' in the informative section '{section}'")
+    return errors
+
+
 def main():
     errors = []
 
@@ -457,13 +490,17 @@ def main():
     # The authoritative SDTS spec version lives in fields.yaml `version`; every conformance vector's
     # suite_version MUST equal it (single source of truth — see docs/standard/versioning.md).
     spec_version = fields_doc.get("version")
-    for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json"):
+    for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json",
+                "vectors/reader/unknown-fields.json"):
         vpath = ROOT / "conformance" / rel
         if vpath.exists():
             sv = load_json(vpath).get("suite_version")
             if sv != spec_version:
                 errors.append(
                     f"conformance/{rel}: suite_version '{sv}' != spec version '{spec_version}' (data/fields.yaml)")
+
+    errors += standard_home_errors(fields_doc)
+    errors += normative_text_errors((ROOT / "docs" / "standard" / "spec.md").read_text(encoding="utf-8"))
 
     if errors:
         print("DATA VALIDATION FAILED:")

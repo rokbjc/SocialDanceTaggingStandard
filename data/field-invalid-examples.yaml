@@ -140,17 +140,18 @@ original_title:
   - "the original ALBUM — that is TOAL, a different frame and a different fact"
   - "filling it on an original-era recording — like TOPE, it stays empty unless this performs someone else's work"
 lyric_language:
-  - "`English` — use the ISO 639-1 code `en`"
-  - "`en, fr` — wrong delimiter; `en; fr`"
-  - "`en` on an instrumental — use the sentinel `instrumental` (and it must agree with Vocality=Instrumental)"
+  - "`English` or `en` — use the ISO 639-2 code `eng`"
+  - "`eng, fra` — wrong delimiter; `eng; fra`"
+  - "`eng` on an instrumental — use `zxx` (and it must agree with Vocality=Instrumental)"
 recording_origin:
   - "`original` — use the canonical `period-original`"
   - "`period-original; reissue` — single-valued"
   - "`Digital Era` — that's recording_quality_era, a different axis"
 artist_country:
-  - "`French` — use the canonical country name `France` (or its ISO alias `FR`)"
-  - "`Paris` — that's a recording-location / city, not the artist's country of origin"
-  - "the release-country (where it was published) — this field is artist/music ORIGIN, a different concept"
+  - "`France` or `French` — use the ISO code `FR`"
+  - "`US; US` for two American artists — each country once"
+  - "`US; CU; PR` for one New York band with members from three countries — a band has the country it is based in: `US`"
+  - "the country where the release was published, or the composer's country — this field is about the performers"
 
 # --- Standard music frames (keyed by frame slug) ---
 tit2:

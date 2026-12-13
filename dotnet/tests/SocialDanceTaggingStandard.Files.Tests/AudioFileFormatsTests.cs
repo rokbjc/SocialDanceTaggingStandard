@@ -40,6 +40,8 @@ public sealed class AudioFileFormatsTests : IDisposable
             sdts.Dances = ["Lindy Hop", "Balboa"];
             sdts.Genre = ["Swing", "Hot Jazz"];
             sdts.Bpm = 180;
+            sdts.ArtistCountries = ["US", "GB", "US"];
+            sdts.LyricLanguage = ["eng", "fra"];
             sdts.Gates = sdts.Gates.WithGate(FieldIds.Bpm, 1);
             sdts.Container.Artists = ["Ella Fitzgerald", "Louis Armstrong"];
             sdts.Container.Composers = ["George Gershwin"];
@@ -53,6 +55,8 @@ public sealed class AudioFileFormatsTests : IDisposable
         Assert.Equal(["Lindy Hop", "Balboa"], read.Dances);
         Assert.Equal(["Swing", "Hot Jazz"], read.Genre);
         Assert.Equal(180, read.Bpm);
+        Assert.Equal(["US", "GB"], read.ArtistCountries);
+        Assert.Equal(["eng", "fra"], read.LyricLanguage);
         Assert.True(read.Gates.IsConfirmed(FieldIds.Bpm));
         Assert.Equal(["Ella Fitzgerald", "Louis Armstrong"], read.Container.Artists);
         Assert.Equal(["George Gershwin"], read.Container.Composers);
@@ -140,27 +144,7 @@ public sealed class AudioFileFormatsTests : IDisposable
         Assert.True(opened.IsDisposed);
     }
 
-    private FileInfo Create(string name)
-    {
-        var file = new FileInfo(Path.Join(_directory.FullName, name));
-        switch (file.Extension.ToUpperInvariant())
-        {
-            case ".MP3":
-                SyntheticMp3.Write(file);
-                break;
-            case ".M4A":
-                SyntheticMp4.Write(file);
-                break;
-            case ".FLAC":
-                SyntheticFlac.Write(file);
-                break;
-            default:
-                SyntheticOpus.Write(file);
-                break;
-        }
-
-        return file;
-    }
+    private FileInfo Create(string name) => SyntheticAudio.Write(_directory, name);
 
     /// <summary>The shape of a downstream standard: a record derived from <see cref="SdtsFile"/> with private keys.</summary>
     private sealed class ExtendedFile(ISdtsContainer container) : SdtsFile(container)

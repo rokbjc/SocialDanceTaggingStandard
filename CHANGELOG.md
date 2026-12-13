@@ -6,6 +6,31 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- **Artist country.** `artist_country` is `active` and holds several countries, one ISO 3166-1 alpha-2 code for each
+  (`US; GB`), in the order of the artists. The new **Artist country** rule says how to tag bands and collaborations.
+- **Spec rules** for private fields, unknown content, tempo bands and the display of scales. The conformance vectors
+  `reader/unknown-fields.json` say what a reader ignores and a writer keeps.
+- `isrc` (`TSRC`) in `data/fields.yaml`.
+- The constraint `unique` and the validation error `duplicate`.
+- The build checks the public API against `PublicAPI.*.txt`, and CI scans the history for secrets.
+- [Interop check](docs/sync/interop-check.md) with mutagen and FFmpeg.
+
+### Changed
+- **Breaking:** `SdtsRecord.ArtistCountry` (`string?`) is now `ArtistCountries` (`IReadOnlyList<string>`).
+- **Breaking:** `lyric_language` is stored in the standard frame `TLAN` (`LANGUAGE` in Vorbis comments and MP4) with
+  ISO 639-2 codes (`eng`, `zxx` for a track without words). `ISdtsContainer` has the new member `LyricLanguages`, and
+  `SdtsRecord.LyricLanguages` is now `SdtsFile.LyricLanguage`. The field stays `proposed`.
+- A reader MUST, not SHOULD, ignore an `SDTS_*` field it does not recognise.
+
+### Fixed
+- Path ingest reports an unrecognised token under `on_unknown_token: keep` too, and no longer reports short words
+  inside the title.
+- `Dimension.Resolve` finds the term of a value with an unknown grade (`Lindy Hop:strong`).
+- A confirmation gate with further parts after the CRC keeps its CRC, and an unreadable entry of an unknown field
+  survives a write.
+- An ID3v2.3 `TLAN` frame with several codes (`engfra`) reads as several languages.
+
 ## [0.1.0-beta.3] - 2026-12-13
 
 ### Added

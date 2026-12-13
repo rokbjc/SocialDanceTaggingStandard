@@ -6,21 +6,22 @@
 
 | | |
 |---|---|
-| **Type** | `enum (ISO 3166-1 alpha-2)` · single |
-| **Values** | ISO 3166-1 country (external standard, NOT SDTS vocab) — country of the artist's/music's ORIGIN; canonical name + ISO alpha-2/alpha-3 aliases (genre model) |
+| **Type** | `enum[] (ISO 3166-1 alpha-2)` · multi · delimiter `;` |
+| **Values** | ISO 3166-1 alpha-2 country codes (external standard, not an SDTS vocabulary) |
 | **Tag** | `TXXX:SDTS_ARTIST_COUNTRY` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Recording character · SDTS-defined |
+| **Status** | active · Recording character · SDTS-defined |
 
-The country the artist or music ORIGINATES from (France for Django Reinhardt, the United States for Count Basie), so a DJ can build country- or region-themed sets like a French Manouche night or a US-only block. This is about origin, not where a release was issued (release-country) or where the track was recorded (recording-location).
+The country or countries the performers of this recording come from (FR for Django Reinhardt, US for Count Basie), so a DJ can build country-themed sets. A collaboration of artists from several countries lists each country once, and a search for one country finds it. The field does not say which artist comes from which country. It is about the performers of this recording: not the composer, not where a release was issued and not where the track was recorded.
 
-**Values.** Country of the artist's/music's ORIGIN, as a canonical country NAME (genre model; e.g. 'United States', 'France', 'United Kingdom'). Presentation/alias forms: the full name, the ISO 3166-1 alpha-2 ('US') and alpha-3 ('USA') codes, and a flag/locale label — all per-term metadata, rendered by the player; the codes also resolve on input. Value set = ISO 3166-1 (external standard), so NO vocabulary content is needed. Distinct from release-country (where a release was published) and recording-location. Single dominant origin (multi only for genuine multinational collaborations).
+**Values.** ISO 3166-1 alpha-2 codes in capitals, '; '-separated, each country once, in the order of the artists in TPE1; the first is the lead artist's country. A code, not a name, because a name depends on the language of the reader; an application shows the name. A band counts as one artist: its country is where it was formed or is based, not the passports of its members. A band with no single home gets the country of each of its leaders. For a state that no longer exists, use the present-day country of the place the artist comes from. Unset = unknown; when only some of the artists are known, list the known countries.
 
-**Examples.** ✓ `France` · `United States` · `United Kingdom`
+**Examples.** ✓ `FR` · `US` · `SI; HR`
 
 **Avoid.**
-- `French` — use the canonical country name `France` (or its ISO alias `FR`)
-- `Paris` — that's a recording-location / city, not the artist's country of origin
-- the release-country (where it was published) — this field is artist/music ORIGIN, a different concept
+- `France` or `French` — use the ISO code `FR`
+- `US; US` for two American artists — each country once
+- `US; CU; PR` for one New York band with members from three countries — a band has the country it is based in: `US`
+- the country where the release was published, or the composer's country — this field is about the performers
 
 **Related.** [Recording Origin](recording_origin.md)
 

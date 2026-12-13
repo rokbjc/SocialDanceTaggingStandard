@@ -18,6 +18,8 @@ public static class Id3Frames
     public static readonly Id3FrameId TBPM = new("TBPM");
     /// <summary>ID3 standard frame <c>POPM</c> — canonical home for the <see cref="SocialDanceTaggingStandard.FieldIds.Rating"/> field (Rating).</summary>
     public static readonly Id3FrameId POPM = new("POPM");
+    /// <summary>ID3 standard frame <c>TLAN</c> — canonical home for the <see cref="SocialDanceTaggingStandard.FieldIds.LyricLanguage"/> field (Lyric Language).</summary>
+    public static readonly Id3FrameId TLAN = new("TLAN");
     /// <summary>ID3 standard frame <c>TIT2</c> — Title.</summary>
     public static readonly Id3FrameId TIT2 = new("TIT2");
     /// <summary>ID3 standard frame <c>TPE1</c> — Artist.</summary>

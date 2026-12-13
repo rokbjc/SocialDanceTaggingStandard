@@ -102,6 +102,17 @@ public sealed class Mp4File : ISdtsContainer
     }
 
     /// <inheritdoc />
+    public IReadOnlyList<string> LyricLanguages
+    {
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.LyricLanguage));
+        set
+        {
+            ArgumentNullException.ThrowIfNull(value);
+            Items.WriteText(Mp4Atoms.LyricLanguage, MultiValueText.Join(value));
+        }
+    }
+
+    /// <inheritdoc />
     public IReadOnlyList<string> Labels
     {
         get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Label));

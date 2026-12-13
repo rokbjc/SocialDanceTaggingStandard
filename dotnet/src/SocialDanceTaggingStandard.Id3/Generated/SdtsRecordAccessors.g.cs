@@ -11,7 +11,7 @@ namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>Generated typed per-field accessors for the container-less <see cref="SdtsRecord"/>
 /// base (data/fields.yaml). SDTS_* fields read/write the TXXX region via the hand-written primitives;
-/// container-backed genre/mood/bpm/rating live on <see cref="SdtsFile"/>.</summary>
+/// container-backed genre/mood/bpm/rating/lyric_language live on <see cref="SdtsFile"/>.</summary>
 public partial class SdtsRecord
 {
     /// <summary>Dance — multi-value SDTS_* field ("; "-joined).</summary>
@@ -62,14 +62,12 @@ public partial class SdtsRecord
     public IReadOnlyList<string> Routines { get => GetMulti(SdtsFrames.Routine); set => SetMulti(SdtsFrames.Routine, value); }
     /// <summary>Danceability — integer scalar.</summary>
     public int? Danceability { get => GetInt(SdtsFrames.Danceability); set => SetInt(SdtsFrames.Danceability, value); }
-    /// <summary>Lyric Language — multi-value SDTS_* field ("; "-joined).</summary>
-    public IReadOnlyList<string> LyricLanguages { get => GetMulti(SdtsFrames.LyricLanguage); set => SetMulti(SdtsFrames.LyricLanguage, value); }
     /// <summary>Recording Origin — single-value SDTS_* string field.</summary>
     public string? RecordingOrigin { get => GetScalar(SdtsFrames.RecordingOrigin); set => SetScalar(SdtsFrames.RecordingOrigin, value); }
     /// <summary>Original Title — single-value SDTS_* string field.</summary>
     public string? OriginalTitle { get => GetScalar(SdtsFrames.OriginalTitle); set => SetScalar(SdtsFrames.OriginalTitle, value); }
-    /// <summary>Artist Country — single-value SDTS_* string field.</summary>
-    public string? ArtistCountry { get => GetScalar(SdtsFrames.ArtistCountry); set => SetScalar(SdtsFrames.ArtistCountry, value); }
+    /// <summary>Artist Country — multi-value SDTS_* field ("; "-joined).</summary>
+    public IReadOnlyList<string> ArtistCountries { get => GetMulti(SdtsFrames.ArtistCountry); set => SetDistinct(SdtsFrames.ArtistCountry, value); }
 
     /// <summary>SDTS_*-backed fields, mapping each <see cref="FieldId"/> to its TXXX description.</summary>
     private static readonly FrozenDictionary<FieldId, Id3UserTextDescription> FieldFrames =
@@ -99,7 +97,6 @@ public partial class SdtsRecord
         [FieldIds.FadeOutDuration] = SdtsFrames.FadeOutDuration,
         [FieldIds.Routine] = SdtsFrames.Routine,
         [FieldIds.Danceability] = SdtsFrames.Danceability,
-        [FieldIds.LyricLanguage] = SdtsFrames.LyricLanguage,
         [FieldIds.RecordingOrigin] = SdtsFrames.RecordingOrigin,
         [FieldIds.OriginalTitle] = SdtsFrames.OriginalTitle,
         [FieldIds.ArtistCountry] = SdtsFrames.ArtistCountry,

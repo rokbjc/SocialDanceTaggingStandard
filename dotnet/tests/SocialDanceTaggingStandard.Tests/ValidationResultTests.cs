@@ -34,6 +34,7 @@ public sealed class ValidationResultTests
     [InlineData(ValidationError.OutOfRange, "out_of_range")]
     [InlineData(ValidationError.NotInEnum, "not_in_enum")]
     [InlineData(ValidationError.BadGrade, "bad_grade")]
+    [InlineData(ValidationError.Duplicate, "duplicate")]
     [InlineData(ValidationError.NoMatch, "no_match")]
     public void ToWireCode_MapsEachMemberToItsSnakeCaseString(ValidationError error, string expected)
         => Assert.Equal(expected, error.ToWireCode());
