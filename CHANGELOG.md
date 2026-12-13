@@ -6,13 +6,15 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.2.0-beta.1] - 2026-12-14
+
 ### Added
 - **Documentation.** Every dance has a page with what to listen for, its tempo and its Wikipedia article, most also with
   a video and example recordings. Every
   rhythmic feel has a page that draws and plays its pattern beside a recording. The page of a field lists its values. A
   trail at the top of every page leads back, and a bar opens a comment form for readers who do not program.
-- **Pack `disco`** with the dances `Hustle` (100–130 BPM) and `Discofox` (110–130 BPM), and the dance `Rockabilly Jive` (140–200 BPM, an estimate)
-  in the pack `swing`. New ids: `PackIds.Disco`, `DanceTradition.Disco`, `Dances.Swing.RockabillyJive`.
+- **Pack `disco`** with the dances `Hustle` (100–130 BPM) and `Discofox` (110–130 BPM), and the dance
+  `Rockabilly Jive` (140–200 BPM, an estimate) in the pack `swing`. New ids: `PackIds.Disco`, `DanceTradition.Disco`, `Dances.Swing.RockabillyJive`.
 - The social `Cha-Cha-Cha` (110–130 BPM) in the pack `street-latin`. New id: `Dances.StreetLatin.ChaCha`.
 - **Rule for tempo bands.** The spec says how the two ends of a dance band are set: comfortable social dancing, the same
   test for both ends, two independent sources.

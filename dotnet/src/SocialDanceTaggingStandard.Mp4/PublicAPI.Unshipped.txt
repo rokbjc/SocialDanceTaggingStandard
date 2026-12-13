@@ -1,4 +1,1 @@
 #nullable enable
-SocialDanceTaggingStandard.Mp4.Mp4File.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Mp4.Mp4File.LyricLanguages.set -> void
-static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.LyricLanguage -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName

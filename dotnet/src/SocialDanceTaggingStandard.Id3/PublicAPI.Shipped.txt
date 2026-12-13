@@ -24,6 +24,8 @@ SocialDanceTaggingStandard.Id3.ISdtsContainer.InvolvedPeople.get -> System.Colle
 SocialDanceTaggingStandard.Id3.ISdtsContainer.InvolvedPeople.set -> void
 SocialDanceTaggingStandard.Id3.ISdtsContainer.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.ISdtsContainer.Labels.set -> void
+SocialDanceTaggingStandard.Id3.ISdtsContainer.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.ISdtsContainer.LyricLanguages.set -> void
 SocialDanceTaggingStandard.Id3.ISdtsContainer.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.ISdtsContainer.Lyricists.set -> void
 SocialDanceTaggingStandard.Id3.ISdtsContainer.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
@@ -78,6 +80,8 @@ SocialDanceTaggingStandard.Id3.Id3File.InvolvedPeople.get -> System.Collections.
 SocialDanceTaggingStandard.Id3.Id3File.InvolvedPeople.set -> void
 SocialDanceTaggingStandard.Id3.Id3File.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.Id3File.Labels.set -> void
+SocialDanceTaggingStandard.Id3.Id3File.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3File.LyricLanguages.set -> void
 SocialDanceTaggingStandard.Id3.Id3File.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.Id3File.Lyricists.set -> void
 SocialDanceTaggingStandard.Id3.Id3File.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
@@ -120,6 +124,7 @@ SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetGenres() -> System.Collections.Generic.IEnumerable<string!>!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetInvolvedPeople() -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetLabels() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetLyricLanguages() -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetLyricists() -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetMoods() -> System.Collections.Generic.IEnumerable<string!>!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetMusicianCredits() -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
@@ -132,6 +137,7 @@ SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetGenres(params System.Collections.Generic.IEnumerable<string!>! genres) -> void
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetInvolvedPeople(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>! people) -> void
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetLabels(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetLyricLanguages(System.Collections.Generic.IEnumerable<string!>! values) -> void
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetLyricists(System.Collections.Generic.IEnumerable<string!>! values) -> void
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetMoods(params System.Collections.Generic.IEnumerable<string!>! moods) -> void
 SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetMusicianCredits(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>! credits) -> void
@@ -202,6 +208,8 @@ SocialDanceTaggingStandard.Id3.SdtsFile.Container.get -> SocialDanceTaggingStand
 SocialDanceTaggingStandard.Id3.SdtsFile.Dispose() -> void
 SocialDanceTaggingStandard.Id3.SdtsFile.Genre.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.SdtsFile.Genre.set -> void
+SocialDanceTaggingStandard.Id3.SdtsFile.LyricLanguage.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.SdtsFile.LyricLanguage.set -> void
 SocialDanceTaggingStandard.Id3.SdtsFile.Mood.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.SdtsFile.Mood.set -> void
 SocialDanceTaggingStandard.Id3.SdtsFile.Rating.get -> int?
@@ -210,8 +218,8 @@ SocialDanceTaggingStandard.Id3.SdtsFile.Save() -> void
 SocialDanceTaggingStandard.Id3.SdtsFile.SdtsFile(SocialDanceTaggingStandard.Id3.ISdtsContainer! container) -> void
 SocialDanceTaggingStandard.Id3.SdtsFrames
 SocialDanceTaggingStandard.Id3.SdtsRecord
-SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountry.get -> string?
-SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountry.set -> void
+SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountries.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountries.set -> void
 SocialDanceTaggingStandard.Id3.SdtsRecord.Danceability.get -> int?
 SocialDanceTaggingStandard.Id3.SdtsRecord.Danceability.set -> void
 SocialDanceTaggingStandard.Id3.SdtsRecord.Dances.get -> System.Collections.Generic.IReadOnlyList<string!>!
@@ -239,8 +247,6 @@ SocialDanceTaggingStandard.Id3.SdtsRecord.InstrumentsLed.get -> System.Collectio
 SocialDanceTaggingStandard.Id3.SdtsRecord.InstrumentsLed.set -> void
 SocialDanceTaggingStandard.Id3.SdtsRecord.IntroDuration.get -> System.TimeSpan?
 SocialDanceTaggingStandard.Id3.SdtsRecord.IntroDuration.set -> void
-SocialDanceTaggingStandard.Id3.SdtsRecord.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Id3.SdtsRecord.LyricLanguages.set -> void
 SocialDanceTaggingStandard.Id3.SdtsRecord.Meter.get -> SocialDanceTaggingStandard.Meter?
 SocialDanceTaggingStandard.Id3.SdtsRecord.Meter.set -> void
 SocialDanceTaggingStandard.Id3.SdtsRecord.OriginalTitle.get -> string?
@@ -312,6 +318,7 @@ static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetComposers(this Ta
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetGenres(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IEnumerable<string!>!
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetInvolvedPeople(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetLabels(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IReadOnlyList<string!>!
+static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetLyricLanguages(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IReadOnlyList<string!>!
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetLyricists(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IReadOnlyList<string!>!
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetMoods(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IEnumerable<string!>!
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetMusicianCredits(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
@@ -324,6 +331,7 @@ static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetComposers(this Ta
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetGenres(this TagLib.Id3v2.Tag! tag, params System.Collections.Generic.IEnumerable<string!>! genres) -> void
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetInvolvedPeople(this TagLib.Id3v2.Tag! tag, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>! people) -> void
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetLabels(this TagLib.Id3v2.Tag! tag, System.Collections.Generic.IEnumerable<string!>! values) -> void
+static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetLyricLanguages(this TagLib.Id3v2.Tag! tag, System.Collections.Generic.IEnumerable<string!>! values) -> void
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetLyricists(this TagLib.Id3v2.Tag! tag, System.Collections.Generic.IEnumerable<string!>! values) -> void
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetMoods(this TagLib.Id3v2.Tag! tag, params System.Collections.Generic.IEnumerable<string!>! moods) -> void
 static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetMusicianCredits(this TagLib.Id3v2.Tag! tag, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>! credits) -> void
@@ -358,6 +366,7 @@ static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TEXT -> SocialDanceTagg
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TIPL -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TIT1 -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TIT2 -> SocialDanceTaggingStandard.Id3.Id3FrameId
+static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TLAN -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TMCL -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TMOO -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TOAL -> SocialDanceTaggingStandard.Id3.Id3FrameId
@@ -379,7 +388,6 @@ static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.FadeOutDuration -> Soc
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.InstrumentLed -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Instrumentation -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.IntroDuration -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
-static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.LyricLanguage -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Meter -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.OriginalTitle -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.OutroDuration -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription

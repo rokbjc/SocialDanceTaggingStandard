@@ -1,19 +1,1 @@
 #nullable enable
-SocialDanceTaggingStandard.Id3.ISdtsContainer.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Id3.ISdtsContainer.LyricLanguages.set -> void
-SocialDanceTaggingStandard.Id3.Id3File.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Id3.Id3File.LyricLanguages.set -> void
-SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).GetLyricLanguages() -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.extension(TagLib.Id3v2.Tag!).SetLyricLanguages(System.Collections.Generic.IEnumerable<string!>! values) -> void
-SocialDanceTaggingStandard.Id3.SdtsFile.LyricLanguage.get -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Id3.SdtsFile.LyricLanguage.set -> void
-SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountries.get -> System.Collections.Generic.IReadOnlyList<string!>!
-SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountries.set -> void
-static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.GetLyricLanguages(this TagLib.Id3v2.Tag! tag) -> System.Collections.Generic.IReadOnlyList<string!>!
-static SocialDanceTaggingStandard.Id3.Id3TaxonomyExtensions.SetLyricLanguages(this TagLib.Id3v2.Tag! tag, System.Collections.Generic.IEnumerable<string!>! values) -> void
-static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TLAN -> SocialDanceTaggingStandard.Id3.Id3FrameId
-*REMOVED*SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountry.get -> string?
-*REMOVED*SocialDanceTaggingStandard.Id3.SdtsRecord.ArtistCountry.set -> void
-*REMOVED*SocialDanceTaggingStandard.Id3.SdtsRecord.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
-*REMOVED*SocialDanceTaggingStandard.Id3.SdtsRecord.LyricLanguages.set -> void
-*REMOVED*static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.LyricLanguage -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription

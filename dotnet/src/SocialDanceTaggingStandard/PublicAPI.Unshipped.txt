@@ -1,5 +1,1 @@
 #nullable enable
-SocialDanceTaggingStandard.Validation.StringConstraint.Unique.get -> bool
-SocialDanceTaggingStandard.Validation.StringConstraint.Unique.init -> void
-SocialDanceTaggingStandard.Validation.ValidationError.Duplicate = 5 -> SocialDanceTaggingStandard.Validation.ValidationError
-static readonly SocialDanceTaggingStandard.FieldIds.Isrc -> SocialDanceTaggingStandard.FieldId

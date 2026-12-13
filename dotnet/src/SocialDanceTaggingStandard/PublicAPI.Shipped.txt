@@ -281,8 +281,11 @@ SocialDanceTaggingStandard.Validation.StringConstraint.Equals(SocialDanceTagging
 SocialDanceTaggingStandard.Validation.StringConstraint.Pattern.get -> string?
 SocialDanceTaggingStandard.Validation.StringConstraint.Pattern.init -> void
 SocialDanceTaggingStandard.Validation.StringConstraint.StringConstraint() -> void
+SocialDanceTaggingStandard.Validation.StringConstraint.Unique.get -> bool
+SocialDanceTaggingStandard.Validation.StringConstraint.Unique.init -> void
 SocialDanceTaggingStandard.Validation.ValidationError
 SocialDanceTaggingStandard.Validation.ValidationError.BadGrade = 3 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.Duplicate = 5 -> SocialDanceTaggingStandard.Validation.ValidationError
 SocialDanceTaggingStandard.Validation.ValidationError.NoMatch = 4 -> SocialDanceTaggingStandard.Validation.ValidationError
 SocialDanceTaggingStandard.Validation.ValidationError.NotInEnum = 2 -> SocialDanceTaggingStandard.Validation.ValidationError
 SocialDanceTaggingStandard.Validation.ValidationError.NotInteger = 0 -> SocialDanceTaggingStandard.Validation.ValidationError
@@ -488,6 +491,7 @@ static readonly SocialDanceTaggingStandard.FieldIds.Grouping -> SocialDanceTaggi
 static readonly SocialDanceTaggingStandard.FieldIds.InstrumentLed -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Instrumentation -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.IntroDuration -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Isrc -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Key -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Label -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.LyricLanguage -> SocialDanceTaggingStandard.FieldId

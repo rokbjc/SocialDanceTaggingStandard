@@ -1,15 +1,1 @@
 #nullable enable
-*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.BigApple -> SocialDanceTaggingStandard.Taxonomy.Routine!
-*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.JitterbugStroll -> SocialDanceTaggingStandard.Taxonomy.Routine!
-*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.ShimSham -> SocialDanceTaggingStandard.Taxonomy.Routine!
-*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Routines.TrankyDoo -> SocialDanceTaggingStandard.Taxonomy.Routine!
-*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
-SocialDanceTaggingStandard.Taxonomy.DanceTradition.Disco = 9 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
-SocialDanceTaggingStandard.Taxonomy.Dances.Disco
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaChaBallroom -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.Discofox -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.Hustle -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.RockabillyJive -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Disco -> SocialDanceTaggingStandard.Taxonomy.PackId

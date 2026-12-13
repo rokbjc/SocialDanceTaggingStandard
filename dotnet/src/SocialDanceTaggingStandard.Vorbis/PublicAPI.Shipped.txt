@@ -32,6 +32,8 @@ SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.InvolvedPeople.get -> System
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.InvolvedPeople.set -> void
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Labels.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.LyricLanguages.set -> void
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Lyricists.set -> void
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
@@ -76,6 +78,7 @@ static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Composer -> Socia
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Genre -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Grouping -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Label -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.LyricLanguage -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Lyricist -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Mood -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Rating -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName

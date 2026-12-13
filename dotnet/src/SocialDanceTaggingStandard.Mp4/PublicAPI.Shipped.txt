@@ -33,6 +33,8 @@ SocialDanceTaggingStandard.Mp4.Mp4File.InvolvedPeople.get -> System.Collections.
 SocialDanceTaggingStandard.Mp4.Mp4File.InvolvedPeople.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Labels.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Mp4.Mp4File.LyricLanguages.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Lyricists.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
@@ -79,6 +81,7 @@ static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Composer -> SocialDanceT
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Genre -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Grouping -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Label -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.LyricLanguage -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Lyricist -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Mood -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Rating -> SocialDanceTaggingStandard.Mp4.Mp4AtomType

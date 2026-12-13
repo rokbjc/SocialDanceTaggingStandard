@@ -131,6 +131,7 @@ SocialDanceTaggingStandard.Taxonomy.DanceTradition.BallroomInternationalLatin = 
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.BallroomInternationalStandard = 2 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.BluesVernacular = 3 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.CarolinaShag = 4 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
+SocialDanceTaggingStandard.Taxonomy.DanceTradition.Disco = 9 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.EarlySocial = 5 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.StreetLatin = 6 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
 SocialDanceTaggingStandard.Taxonomy.DanceTradition.SwingVernacular = 7 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
@@ -158,6 +159,7 @@ SocialDanceTaggingStandard.Taxonomy.Dances
 SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom
 SocialDanceTaggingStandard.Taxonomy.Dances.Blues
 SocialDanceTaggingStandard.Taxonomy.Dances.CarolinaShag
+SocialDanceTaggingStandard.Taxonomy.Dances.Disco
 SocialDanceTaggingStandard.Taxonomy.Dances.Early
 SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin
 SocialDanceTaggingStandard.Taxonomy.Dances.Swing
@@ -1563,7 +1565,7 @@ static readonly SocialDanceTaggingStandard.Taxonomy.Dances.All -> System.Collect
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.BallroomLatin -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.BallroomStandard -> SocialDanceTaggingStandard.Taxonomy.Dance!
-static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.ChaChaBallroom -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.FoxtrotSlow -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.JiveBallroom -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Ballroom.PasoDoble -> SocialDanceTaggingStandard.Taxonomy.Dance!
@@ -1585,6 +1587,9 @@ static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Blues.TexasShuffle ->
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.ById -> System.Collections.Generic.IReadOnlyDictionary<string!, SocialDanceTaggingStandard.Taxonomy.Dance!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.CarolinaShag.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.CarolinaShag.CarolinaShagDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.Discofox -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Disco.Hustle -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Early.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Early.FoxTrot -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Early.OneStep -> SocialDanceTaggingStandard.Taxonomy.Dance!
@@ -1592,6 +1597,7 @@ static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Early.Polka -> Social
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Generic -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.Bachata -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.ChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.Kizomba -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.Mambo -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.StreetLatin.Merengue -> SocialDanceTaggingStandard.Taxonomy.Dance!
@@ -1608,6 +1614,7 @@ static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.EastCoastSwing 
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.ElectroSwingDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.Jive -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.LindyHop -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.RockabillyJive -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.SoloJazz -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.StLouisShag -> SocialDanceTaggingStandard.Taxonomy.Dance!
 static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.SwingDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
@@ -1852,6 +1859,7 @@ static readonly SocialDanceTaggingStandard.Taxonomy.Moods.Wild -> SocialDanceTag
 static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Ballroom -> SocialDanceTaggingStandard.Taxonomy.PackId
 static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Blues -> SocialDanceTaggingStandard.Taxonomy.PackId
 static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.CarolinaShag -> SocialDanceTaggingStandard.Taxonomy.PackId
+static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Disco -> SocialDanceTaggingStandard.Taxonomy.PackId
 static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Early -> SocialDanceTaggingStandard.Taxonomy.PackId
 static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.StreetLatin -> SocialDanceTaggingStandard.Taxonomy.PackId
 static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Swing -> SocialDanceTaggingStandard.Taxonomy.PackId
@@ -1926,12 +1934,8 @@ static readonly SocialDanceTaggingStandard.Taxonomy.RhythmicFeels.Waltz -> Socia
 static readonly SocialDanceTaggingStandard.Taxonomy.RhythmicFeels.WesternSwingShuffle -> SocialDanceTaggingStandard.Taxonomy.RhythmicFeel!
 static readonly SocialDanceTaggingStandard.Taxonomy.RhythmicFeels.ZoukLambada -> SocialDanceTaggingStandard.Taxonomy.RhythmicFeel!
 static readonly SocialDanceTaggingStandard.Taxonomy.Routines.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Routine!>!
-static readonly SocialDanceTaggingStandard.Taxonomy.Routines.BigApple -> SocialDanceTaggingStandard.Taxonomy.Routine!
 static readonly SocialDanceTaggingStandard.Taxonomy.Routines.ById -> System.Collections.Generic.IReadOnlyDictionary<string!, SocialDanceTaggingStandard.Taxonomy.Routine!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.Routines.Generic -> SocialDanceTaggingStandard.Taxonomy.Routine!
-static readonly SocialDanceTaggingStandard.Taxonomy.Routines.JitterbugStroll -> SocialDanceTaggingStandard.Taxonomy.Routine!
-static readonly SocialDanceTaggingStandard.Taxonomy.Routines.ShimSham -> SocialDanceTaggingStandard.Taxonomy.Routine!
-static readonly SocialDanceTaggingStandard.Taxonomy.Routines.TrankyDoo -> SocialDanceTaggingStandard.Taxonomy.Routine!
 static readonly SocialDanceTaggingStandard.Taxonomy.SdvoFormat.DimensionNames -> System.Collections.Generic.IReadOnlyList<string!>!
 static readonly SocialDanceTaggingStandard.Taxonomy.SocialDanceVocabulary.DancesDimension -> SocialDanceTaggingStandard.Taxonomy.DimensionId
 static readonly SocialDanceTaggingStandard.Taxonomy.SongForms.Aaba32Bar -> SocialDanceTaggingStandard.Taxonomy.SongForm!
