@@ -2,7 +2,7 @@
 
 West Coast Swing — the slotted, swing-descended partner dance of its own contemporary-music scene.
 
-→ Field reference: [Dance](../../../standard/fields/sdts/dance.md) · [all dance packs](../dances.md) · the [music & dance model](../../index.md)
+A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 <a id="expert-review-pending"></a>
 
@@ -10,8 +10,8 @@ West Coast Swing — the slotted, swing-descended partner dance of its own conte
 
 ## West Coast Swing
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-west-coast-swing"></a>**West Coast Swing** | `WCS` | `Westie` | Swing | 80–128 | Blues, Rhythm & Blues, Pop, Hip Hop | [West Coast Swing](https://en.wikipedia.org/wiki/West_Coast_Swing) |
+| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
+|---|---|---|---|---|---|
+| <a id="dance-west-coast-swing"></a>**[West Coast Swing](../../dances/west-coast-swing.md)** | `WCS` | `Westie` | Swing | 80–128 | Blues, Rhythm & Blues, Pop, Hip Hop |
 
 _Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._

@@ -1,29 +1,30 @@
-# The hand-written part of a dance page; scripts/gen_dance_pages.py adds tempo, music and tracks from the vocabulary.
-# `videos`: `authentic` is the footage closest to the golden age of the dance, `modern` shows today's dancers. Both show social
-# dancing that an ordinary couple can do: no aerials, no choreography, no contest. `spare` replaces `id` when the
-# video disappears. `start` is in seconds. A dance without social footage of its era has no `authentic` video.
-# `beside`: the dances in the tempo chart.
+# The hand-written part of a dance page (scripts/gen_dance_pages.py): every current dance has one entry.
+# `videos`: a visitor must recognise the dance at once: one to four couples, the feet visible, the dance named by the
+# source. `{}` is better than a doubtful video. `authentic` is the footage closest to the golden age of the dance, `modern`
+# shows today's dancers. Both show social dancing that an ordinary couple can do: no aerials, no choreography, no contest.
+# `spare` replaces `id` when the video disappears. `start` is in seconds.
+# `beside`: the dances in the tempo chart; empty for a dance without a tempo.
 
 - dance: Lindy Hop
   intro: >-
     A partner dance from Harlem's Savoy Ballroom. Partners swing away from each other and back, and each of them
     improvises to the band.
-  beside: [Balboa, Collegiate Shag, St. Louis Shag, Jive]
+  beside: [Balboa, Collegiate Shag, St. Louis Shag, Boogie Woogie]
   videos:
     authentic:
       id: yxlU_zq0L_A
       spare: CV459PNdj2s
-      start: 0
+      start: '0'
       title: Teenagers in Chapel Hill, North Carolina
       year: 1939
-      caption: They dance on a lawn while their friends look on. The film is only 23 seconds long.
+      caption: They dance on a lawn while their friends look on.
     modern:
-      id: 1CyELFP2uLo
-      spare: FelMi3_D9m4
-      start: 401
-      title: A social night at Emerald Swing, Dublin
-      year: 2026
-      caption: A full floor and a live band. Some of the couples may be dancing Balboa.
+      id: OZyLHcP1FgY
+      spare: 8QRq431xq0I
+      start: '2'
+      title: Daniil Nikulin and Jo Hoffberg at Lindy Shock, Budapest
+      year: 2019
+      caption: One couple, filmed from above on a social dance floor. Other dancers move around them.
   listen:
     - hear: A steady walk of four
       dance: Bass and drums mark every beat. The dancers' bounce goes down with each one.
@@ -34,49 +35,242 @@
     - hear: Brass and saxophones that answer each other
       dance: One section asks, the other replies. Partners do the same with their steps.
 
-- dance: Tango (Argentino)
+- dance: Balboa
   intro: >-
-    A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise
-    every step.
-  beside: [Vals, Milonga, Canyengue, Tango (International)]
+    A close partner dance from Southern California in the 1930s. Partners stand chest to chest, keep their feet near
+    the floor and take very small steps, so they can dance to fast music in a small space.
+  beside: [Lindy Hop, Collegiate Shag, St. Louis Shag, Quickstep]
   videos:
     modern:
-      id: AllO_Ig7hS0
-      spare: y9BBPvozBZY
-      start: 134
-      title: La Rosa Milonga at El Beso, Buenos Aires
-      year: 2024
-      caption: A full floor, small steps and a close embrace.
+      id: LQfGlDU90JA
+      spare: pQrmUEX7zk8
+      start: '0'
+      title: Social dance at Balboa Dayz, Dresden
+      year: 2020
+      caption: One couple dances in front of a live band. They open the hold for a moment and come close again.
   listen:
-    - hear: A beat without drums
-      dance: Most tango orchestras have no drummer. Piano, double bass and bandoneons mark the beat, and the dancers walk on it.
-    - hear: The bandoneon
-      dance: This relative of the accordion gives tango its voice. It bites on the beat or holds a long, sad note.
-    - hear: Sharp beats or a singing line
-      dance: Some orchestras play short, sharp beats, others long melodies. Many change within one tango, and the walk changes with them.
-    - hear: Two chords at the end
-      dance: Most tangos close with two chords that dancers call "chan chan". Each orchestra plays them in its own way.
+    - hear: A fast beat that stays even
+      dance: The music often runs at 180 beats a minute or more. Small steps let the dancers keep up with less effort.
+    - hear: A rhythm guitar
+      dance: In many swing bands it plays a short chord on every beat. The couple can keep its shared pulse on this quiet, steady sound.
+    - hear: Long lines from the saxophones
+      dance: The melody can move slowly over the fast beat. A couple can take slower steps with it, then go back to quick ones.
+    - hear: Quick runs of notes
+      dance: In a solo, clarinet or piano often puts two or more notes on one beat. The feet can answer with extra small steps while the bodies stay calm.
+
+- dance: Collegiate Shag
+  intro: >-
+    A lively partner dance of the 1930s, named after the college students who made it popular. Partners stay close,
+    hop from foot to foot and often hold their joined hands high.
+  beside: [Balboa, St. Louis Shag, Lindy Hop, Quickstep]
+  videos:
+    modern:
+      id: KvWOCc4s-kc
+      spare: tIW4LyJXMvo
+      start: '0'
+      title: Social dance at Century Ballroom, Seattle
+      year: 2023
+      caption: One couple has the whole ballroom floor for a short social dance.
+  listen:
+    - hear: A fast, even pulse
+      dance: Most music for this dance runs at about 180 to 250 beats a minute. Dancers stay high on the balls of their feet and bounce on every beat.
+    - hear: Two beats together, then single beats
+      dance: The most common basic step is slow, slow, quick, quick. Each slow step lasts two beats, each quick step one.
+    - hear: The second and fourth beat
+      dance: The kicks reach their full length on the even beats. A strong two and four shows the feet where to go.
+    - hear: A last chorus that gets louder
+      dance: Many big bands save their full sound for the end. Dancers can make their kicks bigger when it comes.
+
+- dance: St. Louis Shag
+  intro: >-
+    A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in one place and kick, stomp and step
+    together, often side by side. It is closely related to the Charleston.
+  beside: [Collegiate Shag, Balboa, Charleston, Lindy Hop]
+  videos:
+    modern:
+      id: H3yl1ZoJ_Q0
+      spare: 6MC476XpXeQ
+      start: '0'
+      title: A social dance in Santiago, Chile
+      year: 2019
+      caption: One couple kicks and steps side by side in a small room.
+  listen:
+    - hear: A very fast, driving beat
+      dance: At 200 beats a minute and more there is little time to travel. The couple stays on one spot and puts the energy into the legs.
+    - hear: Groups of eight beats
+      dance: The basic step takes eight beats, exactly two bars. Step and music keep starting together.
+    - hear: Heavy, stamping beats
+      dance: Dancers often choose stomp tunes, jump blues and boogie woogie. Stomps belong to this dance and make the heavy beats visible.
+    - hear: Riffs, short phrases that repeat
+      dance: Jump and boogie woogie tunes are full of them. Dancers can keep one kick pattern for a riff and change it with the next.
+
+- dance: Boogie Woogie
+  intro: >-
+    A European partner dance from the swing family that developed in the 1940s. Partners face each other, mostly move
+    along a line, and improvise quick footwork to boogie woogie, rock'n'roll and rhythm and blues.
+  beside: [Rockabilly Jive, Lindy Hop, Jive (Ballroom)]
+  videos:
+    modern:
+      id: xMDKVor4RAU
+      spare: lyYje8adejs
+      start: '0'
+      title: Sondre and Tanya try out a dance floor
+      year: 2025
+      caption: One couple improvises in an empty hall before an evening event.
+  listen:
+    - hear: A rolling bass line
+      dance: The left hand of the piano, or the double bass, repeats a pattern that often has eight notes in each bar. It drives the bounce of the dance.
+    - hear: The right hand of the piano
+      dance: It plays quick, broken figures against the bass. Dancers can answer with small kicks and taps.
+    - hear: The same pattern on a new level
+      dance: In a twelve-bar blues the bass pattern moves up and comes back down. This tells dancers where they are in the verse.
+    - hear: Piano in one song, guitar in the next
+      dance: The dance is named after piano music, but people also dance it to rock'n'roll. A piano tune can make the steps roll, a hard guitar can make them sharper.
+
+- dance: Rockabilly Jive
+  intro: >-
+    The main partner dance of the rockabilly and rock'n'roll scene; many dancers there simply call it jive. The
+    partners do not mirror each other: one steps from side to side, the other back and forward, and the joined hands
+    pump the beat.
+  beside: [Boogie Woogie, Jive (Ballroom), Lindy Hop]
+  videos:
+    authentic:
+      id: Xz3DWDMCB-E
+      spare: v6oILT3dGWU
+      start: '0'
+      title: A British youth club
+      year: 1950s
+      caption: Young people jive in everyday clothes.
+    modern:
+      id: aGwI5UW4dfo
+      spare: nRlJqIMQo0I
+      start: '0'
+      title: Micha and Alex at Rock That Swing, Munich
+      year: 2018
+      caption: They improvise to a live band. Watch the hands, and how the steps of the two partners differ.
+  listen:
+    - hear: A bass that clicks
+      dance: The player pulls the strings of the double bass so hard that they snap back on the wood. The click drives the music, even without drums.
+    - hear: Accents on two and four
+      dance: Snare drum and guitar push the second and the fourth beat. This backbeat gives the dance its lift.
+    - hear: A band that stops
+      dance: The singer goes on alone for a moment. Some dancers freeze and start again with the band, others dance through.
+    - hear: A guitar solo
+      dance: The singer rests, and the guitar takes over for about a verse. Many dancers answer with livelier moves.
+
+- dance: Solo Jazz
+  intro: >-
+    Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise with steps from the
+    swing era, alone, in a circle of friends, or together in a known routine such as the Shim Sham.
+  beside: [Charleston, Lindy Hop, Tap Dance]
+  videos:
+    modern:
+      id: VDBPWqt5mYg
+      spare: YFms_n2UAoM
+      start: '0'
+      title: Teachers' jam at Authentic Jazz Weekend, Seoul
+      year: 2023
+      caption: Dancers take turns in the middle while the others stand around them.
+  listen:
+    - hear: The end of a section
+      dance: In the Shim Sham, repeats of one step are followed by the break, a different step of eight beats. Dancers who improvise can close an idea in the same way.
+    - hear: Accents between the beats
+      dance: Horns and drums place short hits where you do not expect them. A shoulder, a hand or a stop can catch one.
+    - hear: One soloist after another
+      dance: Trumpet, saxophone and piano each have their own character. A dancer can follow one of them and change with the next.
+    - hear: Loud and soft
+      dance: With no partner to lead, the whole body is free to show volume. A quiet passage can become small, low and slow.
+
+- dance: Charleston
+  intro: >-
+    The dance craze of the 1920s, named after the city in South Carolina. Feet twist in and out and legs kick forward
+    and back. People dance it alone, with a partner, or as part of Lindy Hop.
+  beside: [Solo Jazz, Lindy Hop, St. Louis Shag, Quickstep]
+  videos:
+    modern:
+      id: kENiykVd718
+      spare: XBJXSwJtx9o
+      start: '0'
+      title: Two dancers improvise a solo Charleston
+      year: 2014
+      caption: JB Mino and Tatiana Udry dance side by side without holding each other. Watch the twisting feet.
+  listen:
+    - hear: The Charleston rhythm
+      dance: One note falls on the first beat, the next just before the third. The song 'Charleston' made it famous, and kicks can land on both notes.
+    - hear: Tuba or banjo on the beat
+      dance: Many bands of the 1920s used them where later bands had double bass and guitar. Their short notes suit quick, light feet.
+    - hear: Several melodies at once
+      dance: Trumpet, clarinet and trombone play around each other. Arms and legs can also do different things at the same time.
+    - hear: Even notes or swinging notes
+      dance: The beat of the 1920s Charleston is more even, later swing music rolls more. The kicks can change with it, from sharp to loose.
+
+- dance: Tap Dance
+  intro: >-
+    The dancer makes music with metal plates under the shoes. Tap grew from African American and Irish step dancing,
+    and its improvised form is close to jazz: the feet play like a drum.
+  beside: [Solo Jazz, Charleston, Lindy Hop]
+  videos:
+    modern:
+      id: ex7QalqatHw
+      spare: NLCgJY_K25g
+      start: '0'
+      title: Dancers trade at the jam, Stockholm Tap Festival
+      year: 2014
+      caption: They take turns on the floor and answer each other. Drums, double bass and piano stand beside them.
+  listen:
+    - hear: The feet
+      dance: Heel and toe can sound different, and so can a brush or a stamp. Listen to them as one more instrument in the band.
+    - hear: Turns between dancer and drummer
+      dance: One plays a few bars, the other answers. Musicians call this trading, and both make it up on the spot.
+    - hear: A band that leaves space
+      dance: In stop-time the band plays only a short note now and then. The dancer fills the silence alone.
+    - hear: Quiet piano, soft brushes
+      dance: Tap must be heard, so a small, light band works well. Dancers can then use soft sounds as well as loud ones.
+
+- dance: Electro Swing
+  intro: >-
+    A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle
+    and hip hop moves. There is no fixed basic step, and much of it spread through online videos.
+  beside: [Charleston, Solo Jazz, Lindy Hop]
+  videos:
+    modern:
+      id: gPxjgSK08lc
+      spare: j8wsyYcp4aI
+      start: '0'
+      title: Freestyle in a dance studio
+      year: 2019
+      caption: One dancer moves freely in an empty studio.
+  listen:
+    - hear: An electronic drum on all four beats
+      dance: Many tracks take this from house music. It is heavy and even, and the feet can bounce on it without a pause.
+    - hear: A piece of an old record
+      dance: A few seconds of brass, piano or voice come back again and again. The kicks and twists of the 1920s fit there.
+    - hear: The bass disappears
+      dance: Many dance tracks hold back for a moment and then return with full force. Dancers can move small first and big afterwards.
+    - hear: A trumpet or clarinet over the beat
+      dance: Many groups add live jazz instruments and a singer to the electronic sound. Arms and shoulders can follow the horn while the feet stay on the beat.
 
 - dance: Blues
   intro: >-
-    A family of African American dances that grew up with blues music in juke joints, at house parties and in ballrooms.
-    Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern.
+    A family of African American dances that grew up with blues music in juke joints, at house parties and in
+    ballrooms. Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed
+    pattern.
   beside: [Slow Drag, West Coast Swing, Lindy Hop]
   videos:
     authentic:
       id: xQc2GrKe-Kk
       spare: yybdYajDsGc
-      start: 58
+      start: '58'
       title: The Spirit Moves
       year: about 1950
       caption: Dancers of the Savoy Ballroom, filmed in a studio by Mura Dehn.
     modern:
-      id: Vg2cohsSvlI
-      spare: w2mSIPB0ijA
-      start: 10
-      title: Social nights at Fair City Blues, Dublin
-      year: 2016
-      caption: Several evenings with live players and full rooms.
+      id: xYtf5Tfdi_w
+      spare: OyzX4tSPxJs
+      start: '0'
+      title: Ben Collins and Jessica Miltenberger at Tuesday Blues, Denver
+      year: 2012
+      caption: One couple dances on an almost empty floor with bent knees. They are sometimes close and sometimes at arm's length.
   listen:
     - hear: A slow, heavy beat
       dance: Knees and hips sink into every beat, also when the feet stand still. Many slow blues also split the beat into three.
@@ -87,19 +281,703 @@
     - hear: Notes that bend
       dance: Voice, guitar and harmonica slide into a note. Dancers can stretch a movement with it.
 
+- dance: Slow Drag
+  intro: >-
+    The oldest blues dance for couples that we know of, from the juke joints of the American South. Partners hold each
+    other close, shift their weight slowly and let their feet drag over the floor.
+  beside: [Blues, West Coast Swing, Lindy Hop]
+  videos:
+    modern:
+      id: A3EhsmkP2sI
+      spare: QEZWeVzmaUU
+      start: '0'
+      title: Harlem Slow Drag, improvised
+      year: 2019
+      caption: One couple dances close together in a bright room. They improvise to a Fats Waller song.
+  listen:
+    - hear: Very long beats
+      dance: There is about one beat in a second, or fewer. The couple needs the whole beat to move its weight from one foot to the other.
+    - hear: Three small notes inside each beat
+      dance: Piano, guitar or cymbal often divides the slow beat into three. Hips and upper body can move with these notes while the feet wait.
+    - hear: Weight on two and four
+      dance: The drums lean softly on the second and the fourth beat. The dragging foot can arrive there.
+    - hear: A singer who comes in late
+      dance: The voice often waits a little and then catches up with the band. Partners can stand almost still in that space and only breathe together.
+
+- dance: Struttin'
+  intro: >-
+    A blues dance from the small bars of Beale Street in Memphis, danced there from the 1930s to the 1950s. Partners
+    lean towards each other in a close hold, step on every beat, and each plays with their own footwork.
+  beside: []
+  videos:
+    modern:
+      id: 3ot1cDJCNfY
+      spare: dgYmg5Alrw0
+      start: '0'
+      title: Olga and Denis, Blues Dance Minsk
+      year: 2020
+      caption: One couple in a close hold, with upper bodies together and feet free to move. The whole clip lasts one minute.
+  listen:
+    - hear: A strong beat, four times in every bar
+      dance: Bass and drums do not let a beat go by. Couples take a step on each one, almost like a light jog.
+    - hear: A tempo above the slow blues
+      dance: Struttin' belongs to quicker blues. Short steps under the body are enough to keep up, so the couple stays small.
+    - hear: Small notes that fall between the beats
+      dance: Guitar or harmonica fills the gaps. One partner can answer with quick extra steps while the other keeps walking.
+    - hear: A short guitar figure that repeats
+      dance: The same few notes come back again and again. Dancers can stay with one footwork idea for a while and change it when the figure changes.
+
+- dance: Savoy Walk
+  intro: >-
+    A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the room in a mix of slow and quick
+    steps, then breaks the walk with turns and dips.
+  beside: []
+  videos:
+    modern:
+      id: lCVKGiFC4zQ
+      spare: R7vTR7UGWDI
+      start: '8'
+      title: Miryam and Marc
+      year: 2017
+      caption: One couple in a close hold moves across a wooden floor.
+  listen:
+    - hear: A saxophone or trumpet that sings
+      dance: One horn often carries a long melody. Turns and dips belong to this line, not to the drums.
+    - hear: A calm bass that walks
+      dance: The bass moves on quietly under the melody. The walking steps follow it.
+    - hear: Room for slow and quick
+      dance: A slow step lasts two beats, a quick step one. The same music can carry both, and dancers mix them as they like.
+    - hear: The last note of a melody line
+      dance: The horn holds a note and the line comes to rest. A couple can keep a dip or a stop for this moment.
+
+- dance: Texas Shuffle
+  intro: >-
+    A blues dance that began in California, where musicians from Texas had moved in the 1940s. The couple moves back
+    and forth along one line, with sliding feet, and partners stretch away from each other and come back.
+  beside: []
+  videos:
+    modern:
+      id: 6hgSSni2NDA
+      spare: oyfS2zl0txU
+      start: '10'
+      title: Blues After Hours, Athens
+      year: 2023
+      caption: Kenneth and Isabelle dance in open and closed holds, alone on a wooden floor.
+  listen:
+    - hear: Long-short, long-short
+      dance: The shuffle rhythm rolls on without a break. The feet slide with it and hardly leave the floor.
+    - hear: Several horns together
+      dance: Saxophones and trumpets play short figures behind the singer. A figure like this can send the partner past along the line.
+    - hear: A guitar that plays like a jazz soloist
+      dance: The electric guitar plays long, smooth lines. Couples can stretch away from each other for as long as the line lasts.
+    - hear: A light, relaxed beat
+      dance: The small triple rhythm stays low in the body. The dancers do not need to show every step of it.
+
+- dance: Chicago Triple
+  intro: >-
+    A lively blues dance made in Chicago for the electric bands of the city. Its base is a triple step, three steps in
+    two beats, and dancers leave it and come back to it as the music asks.
+  beside: []
+  videos:
+    modern:
+      id: F6y0R1PNyj8
+      spare: Y3i4QgmO_PU
+      start: '0'
+      title: Ewan and Ash at home
+      year: 2019
+      caption: One couple plays with the dance in a kitchen. They change between a close and an open hold.
+  listen:
+    - hear: A drum kit that shuffles hard
+      dance: The drummer plays an uneven long-short rhythm with strong hits on two and four. The triple step fits into it.
+    - hear: A harmonica through an amplifier
+      dance: It sounds rough and loud, almost like a horn. Dancers can leave the basic step to answer it.
+    - hear: The whole band in one groove
+      dance: Guitar, bass, piano and drums lock together. This push helps partners to press together and spring apart.
+    - hear: A short stop before the singer's line
+      dance: In some songs the band hits one beat and waits. The couple can stop too, and return to the triple step with the band.
+
+- dance: Piedmont Triple
+  intro: >-
+    A relaxed blues dance from the hills of the American Southeast, danced to acoustic guitar. The couple stays on one
+    spot while the feet keep up a small, shuffling triple step.
+  beside: []
+  videos:
+    modern:
+      id: rAtnDhQwRJo
+      spare: JHtBgYWudJQ
+      start: '2'
+      title: Ruth and Mike at home
+      year: 2017
+      caption: One couple dances on a small piece of floor in a bright room.
+  listen:
+    - hear: One guitar that sounds like two
+      dance: The thumb plays the bass and the fingers play the tune. The feet can stay with the thumb while the upper body follows the tune.
+    - hear: A bass that swings from low to high
+      dance: The thumb jumps between the low strings, beat after beat. It is steady enough to dance to without any drums.
+    - hear: A tune that lands beside the beat
+      dance: The style is close to ragtime, and the melody often falls between the beats. The shuffling triple step fills the same small gaps.
+    - hear: Soft, light sound
+      dance: Often there is only a guitar and a voice. The steps stay small too, right under the hips.
+
+- dance: Funky Butt
+  intro: >-
+    A blues dance with a name known since the late nineteenth century. The couple steps from side to side, two beats
+    each way, and the hips swing back so that each partner balances the other.
+  beside: []
+  videos:
+    modern:
+      id: mp92C1aDDfw
+      spare: RrH8F60PMbY
+      start: '8'
+      title: Jon and Yancy, Hong Kong
+      year: 2019
+      caption: One couple alone on an empty floor. Both sit back with bent knees and hold each other in balance.
+  listen:
+    - hear: A bass line with gaps
+      dance: The bass plays a short figure and leaves holes in it. The hips can swing back and forward inside this figure.
+    - hear: Two beats to each side
+      dance: Count the beats in pairs. Each pair takes the couple to one side, and the next pair brings it back.
+    - hear: Even notes, not long-short
+      dance: Many of these songs are closer to funk than to a shuffle. The movement is a rocking one, without a triple step.
+    - hear: A sharp snare drum
+      dance: It cracks on the second and the fourth beat. The hips can reach the end of their swing there.
+
+- dance: Tango (Argentino)
+  intro: >-
+    A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise
+    every step.
+  beside: [Vals, Milonga, Canyengue, Tango (International)]
+  videos:
+    modern:
+      id: x7cpQUdYtWM
+      spare: Qq6qgwE2cuQ
+      start: '0'
+      title: Naoko Hirai and Carlos Neuman, milonguero style
+      year: 2024
+      caption: One couple dances in a close embrace in a bright room. Other couples dance behind them.
+  listen:
+    - hear: A beat without drums
+      dance: Most tango orchestras have no drummer. Piano, double bass and bandoneons mark the beat, and the dancers walk on it.
+    - hear: The bandoneon
+      dance: This relative of the accordion gives tango its voice. It bites on the beat or holds a long, sad note.
+    - hear: Sharp beats or a singing line
+      dance: Some orchestras play short, sharp beats, others long melodies. Many change within one tango, and the walk changes with them.
+    - hear: Two chords at the end
+      dance: Most tangos close with two chords that dancers call "chan chan". Each orchestra plays them in its own way.
+
+- dance: Vals
+  intro: >-
+    The waltz of the tango family, danced to tango orchestras that play in three. Partners keep the tango embrace and
+    the tango walk, but they turn more and stop less.
+  beside: [Tango (Argentino), Milonga, Viennese Waltz, Slow Waltz]
+  videos:
+    modern:
+      id: _YF74-mZ10I
+      spare: pD7UM7pPITk
+      start: '10'
+      title: Paula Duarte and Michael Nadtochi in London
+      year: 2018
+      caption: A couple dances vals at a social evening in London. Other couples share the floor, and guests sit at the side.
+  listen:
+    - hear: One strong beat, two light ones
+      dance: The first beat of every three is the heavy one. Most steps of the walk land there.
+    - hear: Quick notes between the strong beats
+      dance: Dancers can put an extra quick step on a light beat. Then they go back to one step in three.
+    - hear: A count of three that does not stop
+      dance: In tango, dancers often pause. In vals they pause less and let one turn lead into the next.
+    - hear: A round, flowing sound
+      dance: The music moves in circles more than in straight lines. Many dancers choose turns and curved walks for it.
+
+- dance: Milonga
+  intro: >-
+    The quick and playful dance of the tango family, also the name of a tango dance evening. Partners take small steps
+    in a close embrace and seldom pause.
+  beside: [Tango (Argentino), Vals, Canyengue]
+  videos:
+    modern:
+      id: gwI_Vt47oFs
+      spare: 7TZjTuy2YRk
+      start: '8'
+      title: A couple in a dance hall
+      year: 2011
+      caption: One couple dances milonga alone in an empty hall. Watch the small steps that hardly ever stop.
+  listen:
+    - hear: A bass that skips
+      dance: One long note, one short note and two even notes repeat under the tune. This pattern is called habanera, and dancers play with it in their feet.
+    - hear: A beat with hardly a gap
+      dance: The music keeps going, and so do the feet. In the plain form of the dance there is a step on every beat.
+    - hear: Extra notes inside the beat
+      dance: Dancers can fit a quick change of weight between two steps. They call it traspié.
+    - hear: A light, joking tone
+      dance: Milonga has more humour than the serious tango. Dancers keep legs and bodies looser.
+
+- dance: Canyengue
+  intro: >-
+    An early way to dance tango, danced again today after a revival. Partners hold each other cheek to cheek, bend
+    their knees and take short, rhythmic steps.
+  beside: [Tango (Argentino), Milonga, Vals]
+  videos:
+    modern:
+      id: vQrT47Wr-vc
+      spare: 0-gX5IojHTU
+      start: '0'
+      title: Sandra and Roberto, two teachers
+      year: 2022
+      caption: They wear everyday clothes in a plain hall. Look at the bent knees and the joined hands, held low.
+  listen:
+    - hear: A plain, firm beat
+      dance: Dancers put the whole sole on the floor and stay low. The dance goes down into the floor, not up.
+    - hear: A pace that suits short steps
+      dance: Partners walk with short steps, not long ones. They step on the beat or twice as fast.
+    - hear: Accents beside the beat
+      dance: Some notes come on the weak part of the beat. Dancers can answer them with a quick step of their own.
+    - hear: Old tangos
+      dance: Dancers mostly choose old tangos or bands that play in the old way. The rhythm matters more here than a long melody.
+
+- dance: Slow Waltz
+  intro: >-
+    The slow ballroom waltz, also called the English waltz. Couples travel around the floor in long turns, and they
+    rise and sink with the music.
+  beside: [Viennese Waltz, Slow Foxtrot, Vals]
+  videos:
+    modern:
+      id: x1a0OvfWsZc
+      spare: XjsaqMs_R4M
+      start: '14'
+      title: A ballroom on a cruise ship
+      year: 2025
+      caption: One couple has almost the whole floor, so you can follow their path.
+  listen:
+    - hear: A strong first beat
+      dance: Every group of three begins with it. In the basic figures there is one step on each of the three beats.
+    - hear: Time between the beats
+      dance: There are only 84 to 90 beats in a minute. Dancers use the time to rise and to come down again.
+    - hear: Music that seems to float
+      dance: The bodies swing from one side to the other like a pendulum. One turn flows into the next.
+    - hear: Extra notes between the beats
+      dance: Some figures have four, five or six steps in a bar. Then the feet are quick while the music stays slow.
+
+- dance: Tango (International)
+  intro: >-
+    The ballroom tango, based on the dance from Argentina and given fixed rules in England in the 1920s. Couples move
+    with sharp steps and sudden stops, and they do not rise and sink.
+  beside: [Tango (Argentino), Slow Foxtrot, Paso Doble, Canyengue]
+  videos:
+    modern:
+      id: TuLqJDFEHoA
+      spare: _tHNFUyjBMU
+      start: '14'
+      title: A ballroom on a cruise ship
+      year: 2025
+      caption: At first one couple has the floor, then a few more join.
+  listen:
+    - hear: A beat like a march
+      dance: The beat is strong and steady. The couple steps on it clearly, and the bodies stay at one height.
+    - hear: Sharp, short accents
+      dance: A hard note comes and is gone at once. Dancers answer with a quick move and then stand still.
+    - hear: Slow and quick in turn
+      dance: A slow step takes twice as long as a quick one. The change between them gives the dance its stops and starts.
+    - hear: Clear blocks in the tune
+      dance: The music builds up and then lets go. Couples can end a figure with the block and begin a new one after it.
+
+- dance: Viennese Waltz
+  intro: >-
+    The fast waltz, known from the balls of Vienna. Couples turn almost without a break while they travel around the
+    room.
+  beside: [Slow Waltz, Vals, Quickstep]
+  videos: {}
+  listen:
+    - hear: A strong one, again and again
+      dance: The turn hangs on the first beat of each three. Two groups of three, six steps, make one full turn.
+    - hear: Twice the speed of a slow waltz
+      dance: About 180 beats go by in a minute. The couple has no time to stop between one turn and the next.
+    - hear: A quiet opening
+      dance: Many concert waltzes begin with a slow introduction. The steady three for dancing comes after it.
+    - hear: One waltz tune after another
+      dance: The waltzes of the Strauss family join several tunes into one piece. Couples can turn to the right for a while, then change and turn to the left.
+
+- dance: Slow Foxtrot
+  intro: >-
+    The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in long steps, and one movement runs
+    into the next.
+  beside: [Quickstep, Slow Waltz, Tango (International)]
+  videos:
+    modern:
+      id: 6aIo7GR0EUo
+      spare: Jaoj99WCPNc
+      start: '14'
+      title: A ballroom on a cruise ship
+      year: 2025
+      caption: A few couples in evening dress glide around the floor.
+  listen:
+    - hear: Four calm beats
+      dance: The band walks along in an even four. A slow step takes two beats, a quick one takes one.
+    - hear: A swing band that does not hurry
+      dance: Swing dancers use the same kind of band. Here the couple glides over the beat and does not bounce.
+    - hear: A singer in front of the band
+      dance: Much foxtrot music has a singer. The long lines of the song suit long steps.
+    - hear: A pulse you could walk to
+      dance: The feet mostly pass each other and do not close. So the couple seems to walk on without a stop.
+
+- dance: Quickstep
+  intro: >-
+    A fast, light ballroom dance that grew out of the foxtrot and the Charleston in England in the 1920s. Couples run,
+    hop and skip across the floor in ballroom hold.
+  beside: [Slow Foxtrot, Charleston, Balboa, Lindy Hop]
+  videos:
+    modern:
+      id: fqbWg4T6Yk4
+      spare: SXSFtE3Es0c
+      start: '15'
+      title: A ballroom on a cruise ship
+      year: 2025
+      caption: Three or four couples dance. See how far they travel around the floor.
+  listen:
+    - hear: A very fast four
+      dance: About 200 beats go by in a minute. Dancers do not step on all of them; a slow step takes two.
+    - hear: A bright swing band
+      dance: The sound is light and cheerful. The feet stay light too, with small hops and skips.
+    - hear: Bursts of quick notes
+      dance: Dancers can put extra steps between two beats. A row of running steps fits there.
+    - hear: A clear pulse under the tune
+      dance: At this speed the couple needs a beat that is easy to find. It carries them in long runs across the floor.
+
+- dance: Cha-Cha-Cha
+  intro: >-
+    A lively Latin dance that grew from the Cuban cha-cha-chá of the early 1950s. Partners stay mostly on the spot and
+    fit three quick steps into the end of each bar.
+  beside: [Rumba (Ballroom), Samba (Ballroom), Hustle, Mambo]
+  videos:
+    modern:
+      id: ys0dUXfTR5I
+      spare: Q9AIYN3LLIc
+      start: '0'
+      title: A ballroom social evening
+      year: 2019
+      caption: One couple dances close to the camera, and others share the floor behind them.
+  listen:
+    - hear: 'Three quick notes: four-and-one'
+      dance: The fourth beat is split in two and leads into the next bar. The three quick steps that gave the dance its name fall there.
+    - hear: A scraping sound
+      dance: It comes from the güiro, a hollow gourd rubbed with a stick. Many people hear the words "cha-cha-cha" in it, and in the shuffle of the dancers' feet.
+    - hear: Voices that sing together
+      dance: In the Cuban style the band sings one melody together, and it takes turns with flute and violins. Partners can take turns in the same way.
+    - hear: A beat that is easy to find
+      dance: The composer Enrique Jorrín used fewer off-beat accents because dancers had trouble with them. The two slower steps fall on clear beats.
+
+- dance: Samba (Ballroom)
+  intro: >-
+    The ballroom form of a Brazilian dance. Couples travel around the floor, and a soft bend and stretch of the knees
+    gives the dance its bounce.
+  beside: [Cha-Cha-Cha, Rumba (Ballroom), Paso Doble, Merengue]
+  videos: {}
+  listen:
+    - hear: A deep drum on the second beat
+      dance: The surdo, the big bass drum of samba, plays a low note on the second beat. It gives the bounce a floor to sink into.
+    - hear: A very short note before the two
+      dance: Dancers count "one, a, two", and the "a" lasts only a quarter of a beat. The quick step and the bounce happen there.
+    - hear: A squeak that seems to laugh
+      dance: Many Brazilian recordings have a cuíca, a drum that the player rubs from the inside. It adds its own rhythm above the steady steps.
+    - hear: Many drums at the same time
+      dance: Each drum plays its own pattern, and the layers keep the music moving. Couples move on around the room, counter-clockwise.
+
+- dance: Rumba (Ballroom)
+  intro: >-
+    A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in one place, and the hips move as the
+    weight settles after each step.
+  beside: [Cha-Cha-Cha, Samba (Ballroom), Bachata, Son Cubano]
+  videos:
+    modern:
+      id: SFTOQg0u7Ec
+      spare: dTLLz0ZO4w0
+      start: '0'
+      title: A ballroom social evening
+      year: 2019
+      caption: One couple dances near the camera, with other couples around them.
+  listen:
+    - hear: A first beat without a step
+      dance: The music puts its main accent on beat one. In the international style the feet wait there while the hip settles, and the next step comes on two.
+    - hear: A slow, even four
+      dance: The beats follow each other steadily. Dancers use the whole length of each one to move their weight.
+    - hear: Latin percussion under the song
+      dance: Rumba bands add Latin percussion to piano, guitar and bass. It keeps the beat clear, so dancers can stay slow without getting late.
+    - hear: A love song on top
+      dance: The voice or melody often takes long lines over the rhythm. Arms and body can stretch with it while the feet keep to the beat.
+
+- dance: Paso Doble
+  intro: >-
+    A dance to Spanish march music that plays with the theatre of the bullfight. The leader acts the bullfighter, the
+    follower usually his cape, and both hold themselves tall and proud.
+  beside: [Samba (Ballroom), Cha-Cha-Cha, Tango (International)]
+  videos:
+    modern:
+      id: cPdj0EWMTSg
+      spare: Wu-03P85U8I
+      start: '9'
+      title: Social paso doble in a dance hall
+      year: 2017
+      caption: One couple dances near the camera, and two more share the floor.
+  listen:
+    - hear: 'A march: one, two, one, two'
+      dance: The name means "double step", and the music began as a fast march for Spanish foot soldiers. Dancers take one step on each beat.
+    - hear: A moment when the music grows stronger
+      dance: Dancers call it a highlight. They strike a pose and hold it until the highlight ends.
+    - hear: A tune of eight bars
+      dance: The main tune of España cañí, the paso doble that dancers know best, is eight bars long. Dancers fit their figures to phrases like this one.
+    - hear: A strong last section
+      dance: Many pasodobles end with a part called the trío, played strongly. Dancers can save their biggest shapes for it.
+
+- dance: Jive (Ballroom)
+  intro: >-
+    The fastest of the ballroom Latin dances. It came from the American jitterbug, which soldiers brought to Europe
+    around 1940, and dancers stay on the spot with springy knees, kicks and flicks.
+  beside: [Rockabilly Jive, Boogie Woogie, Lindy Hop]
+  videos:
+    modern:
+      id: e_QGu6GlhfI
+      spare: DegbywXlQz0
+      start: '4'
+      title: Jive on a social floor
+      year: 2016
+      caption: One couple dances near the camera, with another couple behind them. Watch for the lifted knees.
+  listen:
+    - hear: A pulse that leaves little time
+      dance: At about three beats a second the steps must be small. Dancers stay in one place and keep their knees soft.
+    - hear: A drum hit on two and four
+      dance: In rock'n'roll the snare drum usually stresses these beats. This backbeat drives the dance.
+    - hear: Long, short, long
+      dance: Dancers count "three, a, four", with a very short "a" in the middle. Two such groups of three quick steps follow each step back.
+    - hear: Sharp accents
+      dance: The music is bright and driving, and single notes stand out. Kicks and flicks of the lower leg give the dance the same sharp look.
+
+- dance: Salsa
+  intro: >-
+    A partner dance that grew up in the Latin clubs of New York in the 1960s and 1970s, out of Cuban son and mambo.
+    Partners take three steps in every four beats, turn a lot and sometimes let go to dance alone.
+  beside: [Mambo, Son Cubano, Cha-Cha-Cha]
+  videos:
+    modern:
+      id: ZCntH8Nwur0
+      spare: ZrI6EBIVeyU
+      start: '0'
+      title: A social night at the New York SBKZ Congress
+      year: 2025
+      caption: One couple dances in front, the other couples behind them. They hold hands, turn and step apart.
+  listen:
+    - hear: A pattern of five strokes
+      dance: Two wooden sticks, the clave, play it over two bars. Even when nobody plays the sticks, the other instruments fit around it, and the dancers fit in with them.
+    - hear: A dry slap and two round drum tones
+      dance: The conga drum often slaps on beat two and rings near beat four. Dancers who start their step on two listen for that slap.
+    - hear: A piano that goes round and round
+      dance: It repeats one short figure, with many notes between the strong beats. The feet keep the beat while the piano pulls against it.
+    - hear: A cowbell and a choir
+      dance: In the second part of many songs a choir answers the singer, and a loud bell joins in. The bell often marks a strong, even pulse that is easy to step to.
+
+- dance: Bachata
+  intro: >-
+    A partner dance from the Dominican Republic, created in the 1960s to guitar music of the same name. Partners take
+    three steps to one side and mark the fourth beat with a tap or a hip movement, then go back.
+  beside: [Merengue, Salsa, Zouk]
+  videos:
+    modern:
+      id: _cFfvIHXgyM
+      spare: 81D7FQ_Qujo
+      start: '0'
+      title: A beach in the Dominican Republic
+      year: 2019
+      caption: A couple dances barefoot under an open roof on the sand, with other couples around them.
+  listen:
+    - hear: A high guitar that never rests
+      dance: The lead guitar plays chords note by note, in short figures that repeat. Dancers can answer them with small, quick steps.
+    - hear: A metal scraper
+      dance: The güira is scraped with a brush and keeps steady time. If you lose the beat, listen for it.
+    - hear: A low drum on beat four
+      dance: In the verse the bongo player often hits the lowest note there. The tap or the hip movement falls on the same beat.
+    - hear: Three parts in one song
+      dance: The verse is calm, the chorus has a heavier beat, and then the guitar takes over. Couples stay close in the first, turn more in the second and play with their feet in the third.
+
+- dance: Merengue
+  intro: >-
+    The national dance of the Dominican Republic. Partners hold each other, step on every beat and turn slowly, and
+    their bending knees make the hips swing from side to side.
+  beside: [Bachata, Salsa, Cha-Cha-Cha]
+  videos:
+    modern:
+      id: bGlNJmswxd0
+      spare: wVd6jhKzWYU
+      start: '0'
+      title: Merengue típico at an evening party
+      year: about 2022
+      caption: One couple dances in a close hold, with a crowd behind them. Watch the knees and the small steps.
+  listen:
+    - hear: One, two, one, two
+      dance: The beat runs on like a fast march. Dancers step on every beat and never wait.
+    - hear: A drum with two voices
+      dance: The player hits one side of the tambora with a stick and the other with a hand. A quick group of strokes leads into the next strong beat and pushes the steps on.
+    - hear: An accordion or a row of saxophones
+      dance: Country bands have the accordion in front, big bands the horns. With both, the couple keeps the same simple step.
+    - hear: Short phrases that repeat
+      dance: In the second part of the song the band plays the same quick phrases again and again. They are there to keep people dancing.
+
+- dance: Kizomba
+  intro: >-
+    A close partner dance from Angola. It grew around 1980 out of the older dance semba, with the sound of Caribbean
+    zouk, and partners walk slowly in an embrace while the lead comes from the upper body.
+  beside: [Zouk, Bachata, Salsa]
+  videos:
+    modern:
+      id: EvTS1PuZrSU
+      spare: cmHPSJAm5uQ
+      start: '0'
+      title: Simon and Viola at a party in London
+      year: 2022
+      caption: One couple walks in a close embrace on a wooden floor. Other couples dance behind them.
+  listen:
+    - hear: A slow, steady bass drum
+      dance: It marks the beat through most of the song. The couple walks on it with small, low steps.
+    - hear: An extra hit after beat two
+      dance: It falls between two beats and breaks the even walk. Dancers can fit a quick step in there.
+    - hear: Keyboards and a heavy bass line
+      dance: Many songs are made with synthesizers and a drum machine. The sound is soft on top and deep below, and the dancers stay low to the ground too.
+    - hear: A moment when the beat stops
+      dance: Couples can stop with it and stand in the embrace. In a quiet part many only move their hips until the drum comes back.
+
+- dance: Zouk
+  intro: >-
+    A partner dance from Brazil that grew out of the lambada in the early 1990s, when its dancers changed to zouk
+    records from the French Caribbean. Waves run through the body, and the follower's upper body and head can move in
+    wide circles.
+  beside: [Kizomba, Bachata, West Coast Swing]
+  videos:
+    modern:
+      id: 0kHQcC88qvY
+      spare: NkwspZTD29o
+      start: '0'
+      title: Raú and Isa at the Rio Zouk Congress
+      year: 2024
+      caption: One couple improvises on an open floor while others sit around and watch.
+  listen:
+    - hear: One long, two short
+      dance: Dancers say "boom, chick, chick" for this rhythm. One slow step falls on the long note and two quick ones on the short notes.
+    - hear: The same rhythm twice
+      dance: The second round of the rhythm gets the opposite steps of the first. After two rounds the couple is back at the beginning of the basic step.
+    - hear: A pop or R&B song
+      dance: Many songs at a zouk party are not zouk at all, and some DJs put a zouk beat under them. The feet follow the beat, and the upper body can follow the voice.
+    - hear: A quiet passage
+      dance: A small step or a pause can fit better here than a big movement. The couple waits together until the beat comes back.
+
+- dance: Son Cubano
+  intro: >-
+    The older Cuban partner dance from which salsa grew, born in the east of the island in the late nineteenth
+    century. Partners dance close, turn little and step off the strong beat.
+  beside: [Salsa, Mambo, Cha-Cha-Cha]
+  videos:
+    modern:
+      id: X_AB5sta37w
+      spare: 0ooA-UWQ1sQ
+      start: '0'
+      title: Carlos Mateu and Maya Berry in Cuba
+      year: 2013
+      caption: One couple dances in a courtyard, and the people on the chairs watch.
+  listen:
+    - hear: A small guitar with a ringing sound
+      dance: The tres has three pairs of strings and repeats one short figure. The rest of the band and the dancers fit around it.
+    - hear: A bass that avoids beat one
+      dance: It plays between the beats and holds its note over the start of the bar. Two steps of the basic fall together with these bass notes.
+    - hear: Two wooden sticks
+      dance: The claves play five strokes over two bars and then begin again. The pattern stays the same for the whole song, like a clock for band and dancers.
+    - hear: One singer, then a choir
+      dance: The song starts with a verse. Later a choir repeats one line and the singer makes up answers; this part is often faster, and the steps speed up with it.
+
+- dance: Mambo
+  intro: >-
+    The dance to Cuban-style big bands that filled New York's Palladium Ballroom in the 1940s and 1950s. Partners
+    change direction on the second beat and often let go to dance fast steps alone.
+  beside: [Salsa, Son Cubano, Cha-Cha-Cha]
+  videos:
+    authentic:
+      id: 1xDWNTe8gYw
+      spare: 7WcVEJB7f5A
+      start: '59'
+      title: The Spirit Moves
+      year: early 1950s
+      caption: Mambo dancers of the Palladium Ballroom, filmed by Mura Dehn against a plain wall. The film also shows their faces close up.
+    modern:
+      id: dBypETyjcYU
+      spare: xy9iIWvrMgk
+      start: '4'
+      title: Mambo y Nada Más, Madrid
+      year: 2024
+      caption: One couple dances near the camera at a party, with other dancers around them.
+  listen:
+    - hear: Saxophones against trumpets
+      dance: In the big bands each group plays its own line at the same time. Dancers can follow one group and then switch to the other.
+    - hear: A one that the feet leave out
+      dance: In the Palladium style dancers step on two, three and four and pause on one. The change of direction comes on the two.
+    - hear: A short pattern that keeps coming back
+      dance: The band repeats one figure again and again. This steady ground is a good place to let go and dance alone.
+    - hear: A shout from the bandleader
+      dance: Pérez Prado ended his phrases with a deep grunt. It tells dancers that one phrase is over and the next one starts.
+
+- dance: West Coast Swing
+  intro: >-
+    A partner dance from California with roots in Lindy Hop. The follower moves back and forth along a line called the
+    slot, and the connection between the partners stretches like elastic. People dance it to many kinds of music.
+  beside: [Carolina Shag, Hustle, Blues, Lindy Hop]
+  videos:
+    modern:
+      id: -jeJbGbhgmE
+      spare: pThyN7wDbdw
+      start: '0'
+      title: A social dance at Paris Swing Classic
+      year: 2023
+      caption: One couple dances close to the camera. Other couples share the floor in purple light.
+  listen:
+    - hear: A slow or medium beat with much space
+      dance: Partners can stretch away from each other and wait. The music gives them time before they come back.
+    - hear: Swinging or straight
+      dance: Blues often rolls, while much pop and hip hop is even. The same steps can become round or sharp.
+    - hear: Phrases of 32 beats
+      dance: Many songs start a new phrase after 32 beats, and many blues verses last 48. Dancers can finish a pattern there and start something new.
+    - hear: Single strong accents
+      dance: A drum hit, a word or a sudden silence stands out. Couples can mark it together with a stop or a stretch.
+
+- dance: Carolina Shag
+  intro: >-
+    A smooth partner dance from the beaches of North and South Carolina in the 1940s. Partners move forward and back
+    along a line, keep the upper body quiet and show their skill in the feet.
+  beside: [West Coast Swing, Hustle, Lindy Hop]
+  videos:
+    modern:
+      id: lPk4YENT3VM
+      spare: _snZTIn7Od4
+      start: '0'
+      title: Shag on Main Street, North Myrtle Beach
+      year: 2024
+      caption: Couples in green shirts dance in the sun while people stand around them.
+  listen:
+    - hear: A relaxed shuffle
+      dance: Most beach music has a long and a short note in every beat. The quick triple steps glide along on it.
+    - hear: Medium speed
+      dance: Most songs run at about 100 to 130 beats a minute. That leaves time for neat and detailed footwork.
+    - hear: Voices in harmony
+      dance: Many beach music records are by vocal groups such as the Drifters or the Tams. Their smooth sound suits a dance that avoids bouncing.
+    - hear: Saxophone or organ between the lines
+      dance: A small answer often comes when the singer stops. Dancers can place a slide or a turn of the foot there.
+
 - dance: Hustle
   intro: >-
-    A partner dance that Puerto Rican teenagers started in the Bronx in the early 1970s and the disco clubs of New York
-    made famous. Partners keep changing places, fast and smooth, and the follower spins a lot.
+    A partner dance that Puerto Rican teenagers started in the Bronx in the early 1970s and the disco clubs of New
+    York made famous. Partners keep changing places, fast and smooth, and the follower spins a lot.
   beside: [West Coast Swing, Carolina Shag, Cha-Cha-Cha]
   videos:
     modern:
-      id: je8TtjrQ4LE
-      spare: V-Gslfkk05g
-      start: 6
-      title: Hustle Club at the Imperial Ballroom, New York
-      year: 2023
-      caption: Many couples share a busy club floor.
+      id: fhikC2rzgyU
+      spare: YrL3dHHSsws
+      start: '0'
+      title: Nino DiGiulio and Rose Turuka, Las Vegas
+      year: 2025
+      caption: One couple dances on a social floor late at night. Other people stand and dance behind them.
   listen:
     - hear: A bass drum on every beat
       dance: It is equally strong on all four beats, and beat one hardly stands out. A pattern can start on any of them.
@@ -110,32 +988,78 @@
     - hear: A break
       dance: The melody stops and the drums go on alone. Many dancers use it for a long spin or a stop.
 
-- dance: Rockabilly Jive
+- dance: One-Step
   intro: >-
-    The main partner dance of the rockabilly and rock'n'roll scene; many dancers there simply call it jive. They dance to
-    records of the 1950s and to bands that play this music today.
-  beside: [Boogie Woogie, Jive, Jive (Ballroom), Lindy Hop]
+    A walking dance of the 1910s for couples, danced to ragtime. There is one step for every beat, and no fixed order
+    of figures.
+  beside: []
   videos:
     authentic:
-      id: Xz3DWDMCB-E
-      spare: v6oILT3dGWU
-      start: 0
-      title: A British youth club
-      year: 1950s
-      caption: Young people jive in everyday clothes. The film is almost silent.
+      id: Yd-C5zNotyY
+      spare: PRnD4W7chlg
+      start: '8'
+      title: Moderna Danser, a Swedish film
+      year: 1915
+      caption: One couple shows the walk and some popular figures of the time. Count one step on every beat.
     modern:
-      id: F4pfygWpMUY
-      spare: H7ZmI7bMPm8
-      start: 0
-      title: Rhythm Riot weekender, England
-      year: 2022
-      caption: Couples of all ages jive to a live rhythm and blues band.
+      id: 8NLysBz30sY
+      spare: FJ28pjXSZSE
+      start: '20'
+      title: A couple in period dress, Belarus
+      year: 2021
+      caption: One couple walks and turns through a large hall with a parquet floor.
   listen:
-    - hear: A bass that clicks
-      dance: The player pulls the strings of the double bass so hard that they snap back on the wood. The click drives the music, even without drums.
-    - hear: Accents on two and four
-      dance: Snare drum and guitar push the second and the fourth beat. This backbeat gives the dance its lift.
-    - hear: A band that stops
-      dance: The singer goes on alone for a moment. Some dancers freeze and start again with the band, others dance through.
-    - hear: A guitar solo
-      dance: The singer rests, and the guitar takes over for about a verse. Many dancers answer with livelier moves.
+    - hear: A brisk march beat
+      dance: Ragtime bands keep an even, marching pulse. Every beat is a step, so the couple moves forward almost at a fast walk.
+    - hear: Low note, high chord
+      dance: The bass marks the beat and a short chord answers it. The step comes with the low note.
+    - hear: A jumpy tune over a straight beat
+      dance: The melody of ragtime puts accents between the beats. The feet stay with the beat, and the jump goes into the mood of the dance.
+    - hear: A new tune after each section
+      dance: Ragtime pieces are built of several tunes, and most are played twice. A new tune is a good moment for a turn or a change of direction.
+
+- dance: Polka
+  intro: >-
+    A quick couple dance that came from Bohemia in the nineteenth century and spread over Europe and America. The
+    steps have a small hop in them, and couples turn as they travel around the floor.
+  beside: []
+  videos:
+    modern:
+      id: NK8chvcykP4
+      spare: i6e2aeNjWsY
+      start: '5'
+      title: Aurora Cavazzin and Koen Dhondt
+      year: 2021
+      caption: One couple improvises in a courtyard, and a musician on the steps plays for them.
+  listen:
+    - hear: Oom-pah, oom-pah
+      dance: A low note falls on the beat and a short chord follows it. This gives the music its bounce, and the small hop has the same bounce.
+    - hear: Only two beats in a bar
+      dance: The count is short and quick. One bar holds one hop-step-close, and the next bar starts on the other foot.
+    - hear: An accordion that runs
+      dance: The tune often moves in fast, even notes. They keep the couple turning without a rest.
+    - hear: A middle part with a new tune
+      dance: Many polkas have a section called the trio. When the new tune starts, couples can calm their turns or change direction.
+
+- dance: Fox Trot
+  intro: >-
+    The American social dance of 1914 that mixes slow and quick walking steps. Couples walk and turn in a close hold,
+    in a relaxed way. The ballroom Slow Foxtrot came from it.
+  beside: []
+  videos:
+    modern:
+      id: 1t1DdKlOats
+      spare: vS0UqcSwakU
+      start: '40'
+      title: A couple in period dress, Belarus
+      year: 2021
+      caption: One couple moves calmly through a large hall, as people danced in the 1910s.
+  listen:
+    - hear: Four calm beats
+      dance: The music is slower than for the One-Step. There is time for a step that lasts two beats and for a step that lasts one.
+    - hear: A strong one and three
+      dance: In early dance bands the bass often plays only the first and the third beat. The slow walking steps fall there.
+    - hear: Violins and saxophones with a sweet tune
+      dance: The melody flows over the beat without hard accents. Couples answer with a smooth walk and few sudden moves.
+    - hear: A short fill at the end of a line
+      dance: The tune rests and an instrument adds a few quick notes. Two quick steps fit well here.

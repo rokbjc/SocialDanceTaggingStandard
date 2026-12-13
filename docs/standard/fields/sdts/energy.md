@@ -2,8 +2,6 @@
 
 > Build the night's energy arc and contrast — pull an opener, a builder, a peak, a cool-down.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `rating` · single |
@@ -13,7 +11,7 @@
 
 A standalone 1-10 rating of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness).
 
-**Values.** discrete integer 1-10 (1 = softest playing, 10 = full force; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY — NOT a 0-255 byte.
+**Rules.** discrete integer 1-10 (1 = softest playing, 10 = full force; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY — NOT a 0-255 byte.
 
 **Examples.** ✓ `3` · `5` · `8`
 

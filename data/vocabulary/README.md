@@ -5,8 +5,9 @@ standard self-contained. `data/fields.yaml` defines the field *schema* and bindi
 defines the *values* those fields may take.
 
 > **Hand-maintained.** These files are the source of truth for SDTS values — edit them directly via
-> pull request. After editing, regenerate the derived artifacts (the compiled C# baseline and the docs
-> browser) with `python scripts/gen_vocab_docs.py`, and validate with `python scripts/validate_data.py`.
+> pull request. After editing, run all the generators that `AGENTS.md` lists (they write the compiled C# baseline and
+> the docs), and validate with `python scripts/validate_data.py`. A new dance also needs an entry in
+> `data/dance-pages.yaml`, a new rhythmic feel one in `data/feel-pages.yaml`.
 
 ## The fault line: music is shared, dance is partitioned
 
@@ -42,7 +43,8 @@ implementation's instrument registry.
 
 Everything about a value — its description, `display:` block, demo `audio:`, and a genre's typical
 feels and song forms — is authored on the term, in these files; there is no second copy to keep in
-sync. An `audio.youtube` link may be a YouTube search where no single recording could be verified.
+sync. The `audio.youtube` link of a rhythmic feel is one recording (`https://www.youtube.com/watch?v=<id>`),
+because the page of the feel plays it; elsewhere it may be a YouTube search.
 
 An attribute whose values a domain expert has not confirmed yet is listed in its core file's top-level
 `validation:` map (`typical_song_forms: expert-review-pending`). The docs flag it on the dimension page
@@ -70,9 +72,9 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
   swing-era dances, West Coast Swing and Carolina Shag), `ballroom-standard`, `ballroom-latin`,
   `street-latin`, `argentine-tango-family`; the blues idioms and Slow Drag hang under the dance `blues-dancing`
   (Blues). A group value has no `family`, `tradition` or tempo. `tap-dance` has no parent: it is a
-  stage form. A dance that seems to belong to two groups gets two ids instead: `jive` and
-  `rockabilly-jive` (swing) and `jive-ballroom` (Ballroom Latin) are separate dances. `scripts/validate_data.py` rejects an unknown
-  parent, a self-parent and a loop.
+  stage form. A dance that seems to belong to two groups gets two ids instead: `rockabilly-jive` (swing) and
+  `jive-ballroom` (Ballroom Latin) are separate dances. `scripts/validate_data.py` rejects an unknown parent, a
+  self-parent and a loop.
 - **A dance colour is the dance's own.** No two dances share a `display.color`, none sits within 0.04 of
   another in OKLab, and every one keeps 3:1 contrast against `#121212`, so a chip stays readable on the
   dark theme. The colour still follows the tradition's hue band, but no longer repeats inside it.

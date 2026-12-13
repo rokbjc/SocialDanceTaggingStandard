@@ -1,6 +1,6 @@
 # Frame appendices
 
-The frames a tagged file carries beyond the portable SDTS fields. ([Back to the spec](spec.md).)
+The frames a tagged file carries beyond the portable SDTS fields.
 
 ## Appendix A — standard music frames
 

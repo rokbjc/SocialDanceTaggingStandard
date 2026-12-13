@@ -2,8 +2,6 @@
 
 > Separate genuine floor tracks from listening-only music.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `rating` · single |
@@ -13,7 +11,7 @@
 
 A 1–10 beat-clarity / floor-readiness score answering "is this danceable, or is it a listening track?" — the single dimension DJ guides rank above genre and BPM. It decouples "good music" from "good FLOOR music": a beloved torch ballad can be a 2, an average jump tune a 7. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able).
 
-**Values.** discrete integer 1-10 (1 = barely danceable / listening-only, 10 = irresistible floor track). Part of the 1-10 rating-scale family. Plain integer in TXXX:SDTS_DANCEABILITY.
+**Rules.** discrete integer 1-10 (1 = barely danceable / listening-only, 10 = irresistible floor track). Part of the 1-10 rating-scale family. Plain integer in TXXX:SDTS_DANCEABILITY.
 
 **Examples.** ✓ `10` · `5` · `2`
 

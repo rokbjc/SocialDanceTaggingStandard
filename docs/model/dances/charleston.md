@@ -1,0 +1,65 @@
+# Charleston
+
+The dance craze of the 1920s, named after the city in South Carolina. Feet twist in and out and legs kick forward and back. People dance it alone, with a partner, or as part of Lindy Hop. Wikipedia: [Charleston (dance)](https://en.wikipedia.org/wiki/Charleston_%28dance%29).
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/kENiykVd718?start=0" title="Two dancers improvise a solo Charleston (2014)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Two dancers improvise a solo Charleston (2014)</strong><br>JB Mino and Tatiana Udry dance side by side without holding each other. Watch the twisting feet.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **The Charleston rhythm**
+
+    One note falls on the first beat, the next just before the third. The song 'Charleston' made it famous, and kicks can land on both notes.
+
+-   **Tuba or banjo on the beat**
+
+    Many bands of the 1920s used them where later bands had double bass and guitar. Their short notes suit quick, light feet.
+
+-   **Several melodies at once**
+
+    Trumpet, clarinet and trombone play around each other. Arms and legs can also do different things at the same time.
+
+-   **Even notes or swinging notes**
+
+    The beat of the 1920s Charleston is more even, later swing music rolls more. The kicks can change with it, from sharp to loose.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:35.7%;width:35.7%"></span></span> <span>140–240</span>
+- [Solo Jazz](../../model/dances/solo-jazz.md "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:35.7%"></span></span> <span>120–220</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:42.9%"></span></span> <span>120–240</span>
+- [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:35.7%"></span></span> <span>200–300</span>
+- [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")
+
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/cxsNMSL3d1k?start=0" title="Golden Gate Orchestra: Charleston" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Golden Gate Orchestra: Charleston**<br>Two strong beats in each bar carry the swinging kicks, forward and back. The band opens with the uneven Charleston rhythm, and later its short stops leave space for a kick or a pose.<br>[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Charleston` in the field [Dance](../../standard/fields/sdts/dance.md). See it in the [list of dances](../../model/vocabulary/dances/swing.md#dance-charleston).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

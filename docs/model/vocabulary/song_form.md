@@ -2,7 +2,7 @@
 
 The **song form** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Song Form](../../standard/fields/sdts/song_form.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Song Form](../../standard/fields/sdts/song_form.md).
 
 Axes — **bars** (8, 12, 16, 24, 28, 32, 48, 64); **tier** ([1](#ax-tier-1), [2](#ax-tier-2), [3](#ax-tier-3)); **meter** ([4/4](#ax-meter-4-4), [2/4](#ax-meter-2-4), [12/8](#ax-meter-12-8)).
 

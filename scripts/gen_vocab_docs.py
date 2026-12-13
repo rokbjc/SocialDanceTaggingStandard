@@ -7,13 +7,12 @@ under docs/model/vocabulary/ is a DERIVED ARTIFACT — do not hand-edit; edit da
     python scripts/gen_vocab_docs.py
 
 Purpose: surface the actual value sets a dancer / DJ / domain expert cares about. Reads cleanly as
-raw markdown on GitHub; the mkdocs Material site adds search, a TOC sidebar, and audio players as
-progressive enhancement.
+raw markdown on GitHub; the mkdocs Material site adds search and a TOC sidebar.
 
 Layout (per the UX analysis): dimensions whose values carry rich, sibling-comparing descriptions
 (genre, mood, rhythmic_feel, song_form, instrumentation, instrument) render each value as a
 self-contained ENTRY — an H3 heading (emoji + name + code), a `·`-joined axis "chip" line, the
-description with its "Distinguishing trait:" clause bolded, an optional audio line, and an aliases
+description with its "Distinguishing trait:" clause bolded, the link to the page of a rhythmic feel, and an aliases
 line — grouped under H2 sections (family / tier / size). Short dimensions (vocality, theme,
 recording_context, recording_quality_era) keep a compact table. The chip line is the scan layer;
 the paragraph is the read layer — the two registers never share a cell, row, or bullet. The genre page
@@ -35,10 +34,10 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
+from _vocabulary import VOCAB, is_current_dance, load, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VOCAB = ROOT / "data" / "vocabulary"
 DANCE_LINKS = ROOT / "data" / "dance-links.yaml"
 OUT = ROOT / "docs" / "model" / "vocabulary"
 SRC = ROOT / "dotnet" / "src"
@@ -103,10 +102,6 @@ DIM_NOTE = {
 }
 
 
-def slug(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
-
-
 def section_title(dim: str, key) -> str:
     if dim in TIER_LEGEND:
         return f"Tier {key} — {TIER_LEGEND[dim].get(key, '')}".rstrip(" —")
@@ -117,10 +112,6 @@ def section_title(dim: str, key) -> str:
     if dim == "instrument":
         return {"specific": "Specific instruments", "generic": "Generic families"}.get(key, humanize(key))
     return humanize(key)
-
-
-def load(rel: str) -> dict:
-    return yaml.safe_load((VOCAB / rel).read_text(encoding="utf-8")) or {}
 
 
 def humanize(s: str) -> str:
@@ -144,10 +135,12 @@ def code(v: dict) -> str:
     return f"`{c}`" if c else ""
 
 
-def field_ref(dim: str, up: str = "../../") -> str | None:
-    """The field-reference doc of the SDTS field a dimension supplies, or None when no field draws on it."""
+def written_in(dim: str, up: str = "../../") -> list[str]:
+    """The sentence that leads from the values of a dimension to the field that stores them, if one does."""
     field = backing_field(dim)
-    return f"{up}standard/fields/{folder_for(field)}/{field}.md" if field else None
+    if field is None:
+        return []
+    return [f"A track stores them in the field [{humanize(field)}]({up}standard/fields/{folder_for(field)}/{field}.md).", ""]
 
 
 def layout_for(dim: str, doc: dict) -> str:
@@ -328,18 +321,8 @@ def entry_body(v: dict, dim: str) -> list[str]:
             out += [f"**{label}:** "
                     + " · ".join(f"[{cell(x)}]({target}.md#{slug(x)})" for x in references), ""]
 
-    audio = v.get("audio")
-    if audio:
-        if audio.get("clip"):   # the synth-clip link is upgraded to an inline looping player on the site
-            clip = audio["clip"]
-            line = f'🔊 **Hear it** — <span class="sdt-audio">[synthesized rhythm](../../audio/{clip})</span>'
-            if clip.endswith(".mp3"):   # the editable MIDI source sits beside the rendered clip
-                line += f' · [MIDI](../../audio/{clip[:-4]}.mid)'
-            out += [line, ""]
-            if clip.endswith(".mp3"):   # the beat-grid SVG visualises the pattern
-                out += [f'![beat grid](../../audio/{clip[:-4]}.svg)', ""]
-        if audio.get("youtube"):   # the real recording, on its own line
-            out += [f'▶ **On record** — [{cell(audio.get("youtube_label") or "YouTube example")}]({audio["youtube"]})', ""]
+    if dim == "rhythmic_feel":
+        out += [f"🔊 [Hear and see {cell(v['canonical'])}](../{value_page(dim, v)})", ""]
 
     if v.get("aliases"):
         out += [f"<sub>Aliases: {' · '.join(cell(a) for a in v['aliases'])}</sub>", ""]
@@ -400,8 +383,35 @@ SECONDARY_NOTE = ("These styles are valid and taggable but sit **outside the pri
 
 
 GROUPS_SECTION = "groups"
-GROUPS_NOTE = ("A group value names a set of related dances and has no steps of its own; the dances below "
-               "point at it through their **Group** column. Tag it when a track suits the whole set.")
+GROUPS_NOTE = ("The name of a group is a tag value too, but not a dance with steps of its own. "
+               "Write it when a track suits the whole group and not one dance in particular.")
+
+
+def group_list(groups: list) -> list[str]:
+    """Each group with its code and the dances of every pack that belong to it."""
+    dances = [v for pack in load("manifest.yaml")["packs"] for v in load(f"packs/{pack}/dances.yaml")["values"]
+              if is_current_dance(v)]
+    out = []
+    for group in groups:
+        members = ", ".join(dance_name(v) for v in dances if v.get("parent") == group["id"])
+        also = f" (also {aliases(group)})" if group.get("aliases") else ""
+        out.append(f'- <a id="dance-{slug(group["canonical"])}"></a>**{cell(group["canonical"])}** '
+                   f"{code(group)}{also}: {members}")
+    return [*out, "", *deprecation_notes(groups)]
+
+
+def deprecation_notes(vals: list) -> list[str]:
+    out = []
+    for v in [x for x in vals if x.get("deprecated")]:
+        repl = v.get("replaced_by")
+        suffix = f" → use {repl}" if repl else ""
+        out += [f"> ⚠ **{cell(v.get('canonical'))}** is deprecated{suffix}.", ""]
+    return out
+
+
+def dance_name(v: dict) -> str:
+    name = cell(v["canonical"])
+    return f"[{name}](../../dances/{slug(v['canonical'])}.md)" if is_current_dance(v) else name
 
 
 def cross_pack_parent_names(pack_name: str) -> dict:
@@ -416,10 +426,10 @@ def cross_pack_parent_names(pack_name: str) -> dict:
 
 @functools.cache
 def wikipedia_articles() -> dict[str, str]:
-    """Dance -> title of its article; every dance with steps of its own has one."""
+    """Dance -> title of its article; every current dance has one."""
     articles = yaml.safe_load(DANCE_LINKS.read_text(encoding="utf-8"))
     dances = {v["canonical"] for pack in load("manifest.yaml")["packs"]
-              for v in load(f"packs/{pack}/dances.yaml")["values"] if v.get("family")}
+              for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)}
     if wrong := dances ^ articles.keys():
         sys.exit(f"{DANCE_LINKS.name}: unknown dance or dance without an article: {', '.join(sorted(wrong))}")
     return articles
@@ -434,21 +444,16 @@ def dance_table(vals: list, parent_names: dict) -> list[str]:
     """The Dance | Code | Aliases | Group | Tempo | Typical genres table for one family section, plus any
     deprecation callouts. `parent_names` maps a parent id to its canonical name. (Used by both the
     primary-family and secondary-group renderers.)"""
-    out = ["| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |", "|---|---|---|---|---|---|---|"]
+    out = ["| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |", "|---|---|---|---|---|---|"]
     for v in vals:
         tempo = (f"{v['tempo_min']}–{v['tempo_max']}"
                  if v.get("tempo_min") and v.get("tempo_max") else "")
         dep = " ⚠" if v.get("deprecated") else ""
-        out.append(f'| <a id="dance-{slug(v["canonical"])}"></a>**{cell(v["canonical"])}**{dep} | '
+        out.append(f'| <a id="dance-{slug(v["canonical"])}"></a>**{dance_name(v)}**{dep} | '
                    f"{code(v)} | {aliases(v)} | "
                    f"{cell(parent_names.get(v.get('parent')))} | {tempo} | "
-                   f"{cell(v.get('typical_genres'))} | {wikipedia_link(v['canonical']) if v.get('family') else ''} |")
-    out.append("")
-    for v in [x for x in vals if x.get("deprecated")]:
-        repl = v.get("replaced_by")
-        suffix = f" → use {repl}" if repl else ""
-        out += [f"> ⚠ **{cell(v.get('canonical'))}** is deprecated{suffix}.", ""]
-    return out
+                   f"{cell(v.get('typical_genres'))} |")
+    return [*out, "", *deprecation_notes(vals)]
 
 
 def dance_pack_page(pack_name: str) -> str:
@@ -475,8 +480,7 @@ def dance_pack_page(pack_name: str) -> str:
     out = [f"# {title} dances", ""]
     if meta.get("description"):
         out += [cell(meta["description"]), ""]
-    out += [f"→ Field reference: [Dance]({field_ref('dances', up='../../../')}) · "
-            "[all dance packs](../dances.md) · the [music & dance model](../../index.md)", ""]
+    out += written_in("dances", up="../../../")
     if meta.get("validation") == REVIEW_PENDING:
         out += review_banner("the dances in this pack are")
 
@@ -486,8 +490,9 @@ def dance_pack_page(pack_name: str) -> str:
             continue
         out += [f"## {humanize(fam)}", ""]
         if fam == GROUPS_SECTION:
-            out += [GROUPS_NOTE, ""]
-        out += dance_table(vals, parent_names)
+            out += [GROUPS_NOTE, "", *group_list(vals)]
+        else:
+            out += dance_table(vals, parent_names)
 
     sec_present = [f for f in secondary if by_fam.get(f)]
     if sec_present:
@@ -510,9 +515,7 @@ def dances_index_page(manifest: dict) -> str:
            "Which social dances each track serves — the danceability axis. Tempo bands are the "
            "DJ's first filter; a track fits a dance only inside its band **and** with the right feel.",
            "",
-           f"→ Field reference: [Dance]({field_ref('dances')}) · "
-           "the [music & dance model](../index.md)",
-           "",
+           *written_in("dances"),
            "## How the dance vocabulary is organised",
            "",
            "Dances are partitioned into **packs** — one per dance scene (Swing, Blues, …) — so a "
@@ -724,7 +727,6 @@ def dimension_page(dim: str, doc: dict) -> str:
     values = doc.get("values", [])
     layout = layout_for(dim, doc)
     group_key = GROUP_BY.get(dim)
-    ref = field_ref(dim)
     intro = (f"{len(values)} genres, listed by the dance scene they belong to. Select a name to read its description. "
              f"The bar under a tempo shows the range on a scale from {BPM_SCALE[0]} to {BPM_SCALE[1]} BPM."
              if dim == "genre" else
@@ -734,9 +736,7 @@ def dimension_page(dim: str, doc: dict) -> str:
            "",
            intro,
            "",
-           "→ " + (f"Field reference: [{name}]({ref}) · " if ref else "")
-           + "[all dimensions](README.md) · [dances](dances.md)",
-           ""]
+           *written_in(dim)]
     axes = doc.get("axes") or []
     if axes and dim != "genre":   # the genre tables show the axes as columns
         g = gloss().get("axes", {})

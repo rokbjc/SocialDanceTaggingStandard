@@ -2,7 +2,7 @@
 
 The **recording quality era** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Recording Quality Era](../../standard/fields/sdts/recording_quality_era.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Recording Quality Era](../../standard/fields/sdts/recording_quality_era.md).
 
 | Value | Code | Era | Aliases | Description |
 |---|---|---|---|---|

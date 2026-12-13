@@ -2,7 +2,7 @@
 
 The **routine** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Routine](../../standard/fields/sdts/routine.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Routine](../../standard/fields/sdts/routine.md).
 
 | Value | Code | Aliases | Dances | Description |
 |---|---|---|---|---|

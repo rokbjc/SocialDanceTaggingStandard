@@ -3,6 +3,27 @@
   display: block;
 }
 
+.md-path.sdts-trail {
+  margin: 0;
+  padding: 0;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.sdts-trail .md-path__list {
+  margin: 0 auto;
+  padding: 0.35rem 0.6rem;
+}
+
+/* A heading opened through a link stays below the header and the trail. */
+.md-header--lifted ~ .md-container .md-typeset :target,
+.md-header--lifted ~ .md-container .md-typeset details.sdts-term {
+  --md-scroll-margin: 5.2rem;
+
+  scroll-margin-top: 5.2rem;
+}
+
 .md-typeset .sdts-badge {
   float: left;
   width: 3rem;
@@ -206,10 +227,11 @@
   color: var(--md-default-fg-color);
 }
 
-/* A dance page: two videos side by side, and the tempo bands of related dances. */
+/* A dance page: videos and recordings in columns (auto-fill keeps a single one as narrow as a column), and the tempo
+   bands of related dances. */
 .md-typeset .sdts-videos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
   gap: 1rem;
 }
 
@@ -257,4 +279,143 @@
 
 .md-typeset .sdts-tempo__this {
   background: #b55a0c;
+}
+
+.sdts-rhythm {
+  --sdts-line: var(--md-default-fg-color--light);
+}
+
+.sdts-rhythm__controls,
+.md-typeset .sdts-rhythm__what {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+}
+
+.sdts-rhythm__what legend {
+  margin-bottom: 0.3rem;
+  padding: 0;
+  font-weight: 700;
+}
+
+.sdts-rhythm__controls .md-button {
+  min-width: 6.5rem;
+}
+
+.sdts-rhythm__what label {
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border: 0.1rem solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+}
+
+.sdts-rhythm__what label:has(:checked) {
+  border-color: #ff9d4d;
+}
+
+.sdts-rhythm input {
+  vertical-align: middle;
+  accent-color: #ff9d4d;
+}
+
+.sdts-rhythm__scroll {
+  overflow: auto hidden;
+}
+
+.sdts-rhythm__roll {
+  position: relative;
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  row-gap: 0.25rem;
+  min-width: 27rem;
+}
+
+.sdts-rhythm__lines {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 0 8.5rem;
+  pointer-events: none;
+}
+
+.sdts-rhythm__lines i,
+.sdts-rhythm__lines b {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 0.07rem solid var(--sdts-line);
+}
+
+.sdts-rhythm__lines .sdts-rhythm__first {
+  border-left: 0.2rem solid var(--md-default-fg-color);
+}
+
+.sdts-rhythm__lines b {
+  border-left: 0.15rem solid #1e9bd1;
+}
+
+.sdts-rhythm__counts,
+.sdts-rhythm__track {
+  position: relative;
+}
+
+.sdts-rhythm__counts {
+  min-height: 1.3rem;
+}
+
+.sdts-rhythm__counts span {
+  position: absolute;
+  padding-left: 0.4rem;
+  font-weight: 700;
+}
+
+.sdts-rhythm__name {
+  align-self: center;
+  padding-right: 0.6rem;
+  line-height: 1.2;
+}
+
+.sdts-rhythm__name small {
+  display: block;
+  color: var(--md-default-fg-color--light);
+}
+
+.sdts-rhythm__track {
+  min-height: 2.2rem;
+  background: var(--md-code-bg-color);
+}
+
+.sdts-rhythm__stroke {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 45%;
+  padding-left: 0.4rem;
+  overflow: hidden;
+  font-size: 0.65rem;
+  color: #1b1d23;
+  background: #8b93a5;
+  border-right: 0.15rem solid var(--md-code-bg-color);
+  border-radius: 0.2rem;
+}
+
+.sdts-rhythm__loud {
+  height: 100%;
+}
+
+.sdts-rhythm__key {
+  background: #ff9d4d;
+}
+
+.sdts-rhythm--feel .sdts-rhythm__stroke:not(.sdts-rhythm__key) {
+  opacity: 0.3;
+}
+
+.sdts-rhythm__on {
+  filter: brightness(1.3);
 }

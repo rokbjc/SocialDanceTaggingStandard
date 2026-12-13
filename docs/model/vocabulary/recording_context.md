@@ -2,7 +2,7 @@
 
 The **recording context** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Recording Context](../../standard/fields/sdts/recording_context.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Recording Context](../../standard/fields/sdts/recording_context.md).
 
 | Value | Code | Aliases | Description |
 |---|---|---|---|

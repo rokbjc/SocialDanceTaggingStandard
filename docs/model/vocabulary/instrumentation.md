@@ -2,7 +2,7 @@
 
 The **instrumentation** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Instrumentation](../../standard/fields/sdts/instrumentation.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Instrumentation](../../standard/fields/sdts/instrumentation.md).
 
 Axes — **size** ([solo](#ax-size-solo), [duo](#ax-size-duo), [trio](#ax-size-trio), [small](#ax-size-small), [medium](#ax-size-medium), [large](#ax-size-large)).
 

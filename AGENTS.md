@@ -14,7 +14,8 @@ python scripts/validate_data.py                  # data/ against schemas/ + voca
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/
 python scripts/gen_vocab_docs.py                 # data/vocabulary/ -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
 python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
-python scripts/gen_dance_pages.py               # data/dance-pages.yaml + example tracks + vocabulary -> docs/model/dances/
+python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + example tracks + vocabulary -> docs/model/dances/
+python scripts/gen_feel_pages.py                # data/feel-pages.yaml + vocabulary -> docs/model/feels/ + docs/images/feels/
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
 python scripts/gen_overlay_schema.py             # schemas/sdvo.schema.json.in -> schemas/sdvo.schema.json + SdvoFormat.g.cs
@@ -24,9 +25,9 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 ## Generated output
 
-After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all seven generators and commit their
+After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all eight generators and commit their
 output. `.github/workflows/ci.yml` regenerates and fails on `git diff`. Never hand-edit generated output:
-`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/images/`, the marked parts of `docs/README.md`,
+`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, the marked parts of `docs/README.md`,
 `conformance/vectors/validation/`,
 `schemas/sdvo.schema.json`, `dotnet/src/*/Generated/`.
 

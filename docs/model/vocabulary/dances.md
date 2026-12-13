@@ -2,7 +2,7 @@
 
 Which social dances each track serves — the danceability axis. Tempo bands are the DJ's first filter; a track fits a dance only inside its band **and** with the right feel.
 
-→ Field reference: [Dance](../../standard/fields/sdts/dance.md) · the [music & dance model](../index.md)
+A track stores them in the field [Dance](../../standard/fields/sdts/dance.md).
 
 ## How the dance vocabulary is organised
 

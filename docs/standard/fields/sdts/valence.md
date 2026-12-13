@@ -2,8 +2,6 @@
 
 > Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `rating` · single |
@@ -13,7 +11,7 @@
 
 A standalone 1-10 brightness rating — the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged.
 
-**Values.** discrete integer 1-10 (1 = darkest, 10 = brightest; ~5-6 typical). Part of the 1-10 rating-scale family, and the same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE — NOT a 0-255 byte.
+**Rules.** discrete integer 1-10 (1 = darkest, 10 = brightest; ~5-6 typical). Part of the 1-10 rating-scale family, and the same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE — NOT a 0-255 byte.
 
 **Examples.** ✓ `3` · `6` · `9`
 

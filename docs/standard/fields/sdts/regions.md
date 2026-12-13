@@ -2,8 +2,6 @@
 
 > Trim talky intros, mark silence gaps, flag music-vs-speech boundaries — durable across machines.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `region-list` · multi · delimiter `;` |
@@ -13,7 +11,7 @@
 
 Manually-marked typed regions on a track — leading/trailing silence, spoken/speech passages, and music-boundary marks — persisted durably in-tag so they survive across sessions and machines. Each region is a [start_ms, end_ms) span with a kind (silence/speech/music-boundary). Distinct from playback_start/stop (single cue points) and intro/outro_duration (scalar lengths): regions is the general list of typed spans.
 
-**Values.** An ordered '; '-joined list of typed regions, each 'start_ms:end_ms:kind' (two integers + a kind token). kind is a closed set: silence | speech | music-boundary. No JSON (per the SDTS no-JSON-in-tags rule). Per-region source/confidence are a reserved forward-compatible extension (trailing ':'-delimited fields).
+**Rules.** An ordered '; '-joined list of typed regions, each 'start_ms:end_ms:kind' (two integers + a kind token). kind is a closed set: silence | speech | music-boundary. No JSON (per the SDTS no-JSON-in-tags rule). Per-region source/confidence are a reserved forward-compatible extension (trailing ':'-delimited fields).
 
 **Examples.** ✓ `0:3200:silence; 3200:8500:speech` · `185000:190000:music-boundary`
 

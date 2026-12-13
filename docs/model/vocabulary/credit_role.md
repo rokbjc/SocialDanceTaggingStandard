@@ -2,8 +2,6 @@
 
 The **credit role** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ [all dimensions](README.md) · [dances](dances.md)
-
 | Value | Code | Aliases | Description |
 |---|---|---|---|
 | <a id="producer"></a>**Producer** | `PRD` | `Prod` · `Produced By` · `Production` | Oversaw the recording session and shaped the final sound — the person in charge of the record. |

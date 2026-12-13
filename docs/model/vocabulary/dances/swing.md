@@ -2,36 +2,36 @@
 
 Swing-era partner, solo-rhythmic, and boogie/rock'n'roll dances.
 
-→ Field reference: [Dance](../../../standard/fields/sdts/dance.md) · [all dance packs](../dances.md) · the [music & dance model](../../index.md)
+A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 ## Groups
 
-A group value names a set of related dances and has no steps of its own; the dances below point at it through their **Group** column. Tag it when a track suits the whole set.
+The name of a group is a tag value too, but not a dance with steps of its own. Write it when a track suits the whole group and not one dance in particular.
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-swing"></a>**Swing** | `SWG` |  |  |  |  |  |
+- <a id="dance-swing"></a>**Swing** `SWG`: [Lindy Hop](../../dances/lindy-hop.md), [Balboa](../../dances/balboa.md), [Collegiate Shag](../../dances/collegiate-shag.md), [St. Louis Shag](../../dances/st-louis-shag.md), [Boogie Woogie](../../dances/boogie-woogie.md), [Rockabilly Jive](../../dances/rockabilly-jive.md), [Solo Jazz](../../dances/solo-jazz.md), [Charleston](../../dances/charleston.md), [Electro Swing](../../dances/electro-swing.md), [West Coast Swing](../../dances/west-coast-swing.md), [Carolina Shag](../../dances/carolina-shag.md)
 
 ## Swing Partner
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-lindy-hop"></a>**Lindy Hop** | `LH` | `Lindy` | Swing | 120–240 | Swing, Big Band, Jump Blues, Kansas City Jazz, Gypsy Jazz, Vocal Jazz | [Lindy Hop](https://en.wikipedia.org/wiki/Lindy_Hop) |
-| <a id="dance-balboa"></a>**Balboa** | `BAL` | `BLB` · `Slow Bal` · `SBL` | Swing | 180–300 | Big Band, Swing, Gypsy Jazz | [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29) |
-| <a id="dance-collegiate-shag"></a>**Collegiate Shag** | `CSH` |  | Swing | 180–250 | Swing, Big Band | [Collegiate shag](https://en.wikipedia.org/wiki/Collegiate_shag) |
-| <a id="dance-st-louis-shag"></a>**St. Louis Shag** | `SLS` | `St Louis Shag` · `STLS` | Swing | 200–300 | Swing | [St. Louis shag](https://en.wikipedia.org/wiki/St._Louis_shag) |
-| <a id="dance-east-coast-swing"></a>**East Coast Swing** ⚠ | `ECS` |  | Swing | 130–180 | Swing, Big Band, Jump Blues | [East Coast Swing](https://en.wikipedia.org/wiki/East_Coast_Swing) |
-| <a id="dance-jive"></a>**Jive** | `JV` |  | Swing | 150–210 | Jump Blues, Early Rock 'n' Roll, Rockabilly | [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29) |
-| <a id="dance-boogie-woogie"></a>**Boogie Woogie** | `BW` | `Boogie` · `Boogie Woogie Dance` | Swing | 130–200 | Boogie Woogie, Jump Blues, Early Rock 'n' Roll, Rockabilly | [Boogie-woogie (dance)](https://en.wikipedia.org/wiki/Boogie-woogie_%28dance%29) |
-| <a id="dance-rockabilly-jive"></a>**Rockabilly Jive** | `RBJ` | `Rock'n'Roll Jive` · `Rock 'n' Roll Jive` | Swing | 140–200 | Rockabilly, Early Rock 'n' Roll, Rhythm & Blues, Jump Blues | [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29) |
+| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
+|---|---|---|---|---|---|
+| <a id="dance-lindy-hop"></a>**[Lindy Hop](../../dances/lindy-hop.md)** | `LH` | `Lindy` | Swing | 120–240 | Swing, Big Band, Jump Blues, Kansas City Jazz, Gypsy Jazz, Vocal Jazz |
+| <a id="dance-balboa"></a>**[Balboa](../../dances/balboa.md)** | `BAL` | `BLB` · `Slow Bal` · `SBL` | Swing | 180–300 | Big Band, Swing, Gypsy Jazz |
+| <a id="dance-collegiate-shag"></a>**[Collegiate Shag](../../dances/collegiate-shag.md)** | `CSH` |  | Swing | 180–250 | Swing, Big Band |
+| <a id="dance-st-louis-shag"></a>**[St. Louis Shag](../../dances/st-louis-shag.md)** | `SLS` | `St Louis Shag` · `STLS` | Swing | 200–300 | Swing |
+| <a id="dance-east-coast-swing"></a>**East Coast Swing** ⚠ | `ECS` |  | Swing | 130–180 | Swing, Big Band, Jump Blues |
+| <a id="dance-jive"></a>**Jive** ⚠ | `JV` |  | Swing | 150–210 | Jump Blues, Early Rock 'n' Roll, Rockabilly |
+| <a id="dance-boogie-woogie"></a>**[Boogie Woogie](../../dances/boogie-woogie.md)** | `BW` | `Boogie` · `Boogie Woogie Dance` | Swing | 130–200 | Boogie Woogie, Jump Blues, Early Rock 'n' Roll, Rockabilly |
+| <a id="dance-rockabilly-jive"></a>**[Rockabilly Jive](../../dances/rockabilly-jive.md)** | `RBJ` | `Rock'n'Roll Jive` · `Rock 'n' Roll Jive` | Swing | 140–200 | Rockabilly, Early Rock 'n' Roll, Rhythm & Blues, Jump Blues |
 
 > ⚠ **East Coast Swing** is deprecated → use boogie-woogie-dance.
 
+> ⚠ **Jive** is deprecated → use rockabilly-jive.
+
 ## Electro
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-electro-swing"></a>**Electro Swing** | `ES` | `Electro Swing Dance` | Swing | 110–140 | Electro Swing | [Electro swing](https://en.wikipedia.org/wiki/Electro_swing) |
+| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
+|---|---|---|---|---|---|
+| <a id="dance-electro-swing"></a>**[Electro Swing](../../dances/electro-swing.md)** | `ES` | `Electro Swing Dance` | Swing | 110–140 | Electro Swing |
 
 ## Beyond the partner floor
 
@@ -39,10 +39,10 @@ These styles are valid and taggable but sit **outside the primary partner-dance 
 
 ### Solo Rhythmic
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-solo-jazz"></a>**Solo Jazz** | `SJ` |  | Swing | 120–220 | Swing, Big Band | [Jazz dance](https://en.wikipedia.org/wiki/Jazz_dance) |
-| <a id="dance-charleston"></a>**Charleston** | `CH` |  | Swing | 140–240 | Hot Jazz, Stride Piano, Dixieland | [Charleston (dance)](https://en.wikipedia.org/wiki/Charleston_%28dance%29) |
-| <a id="dance-tap-dance"></a>**Tap Dance** | `TAP` |  |  | 80–220 | Swing, Big Band, Ragtime | [Tap dance](https://en.wikipedia.org/wiki/Tap_dance) |
+| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
+|---|---|---|---|---|---|
+| <a id="dance-solo-jazz"></a>**[Solo Jazz](../../dances/solo-jazz.md)** | `SJ` |  | Swing | 120–220 | Swing, Big Band |
+| <a id="dance-charleston"></a>**[Charleston](../../dances/charleston.md)** | `CH` |  | Swing | 140–240 | Hot Jazz, Stride Piano, Dixieland |
+| <a id="dance-tap-dance"></a>**[Tap Dance](../../dances/tap-dance.md)** | `TAP` |  |  | 80–220 | Swing, Big Band, Ragtime |
 
 _Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._

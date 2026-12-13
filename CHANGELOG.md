@@ -7,8 +7,10 @@ All notable changes are documented here. Format follows
 ## [Unreleased]
 
 ### Added
-- **Documentation.** Every dance links to its Wikipedia article, and a bar on every page opens a comment form for readers
-  who do not program.
+- **Documentation.** Every dance has a page with what to listen for, its tempo and its Wikipedia article, most also with
+  a video and example recordings. Every
+  rhythmic feel has a page that draws and plays its pattern beside a recording. The page of a field lists its values. A
+  trail at the top of every page leads back, and a bar opens a comment form for readers who do not program.
 - **Pack `hustle`** with the dance `Hustle` (100–130 BPM), and the dance `Rockabilly Jive` (140–200 BPM, an estimate)
   in the pack `swing`. New ids: `PackIds.Hustle`, `DanceTradition.Hustle`, `Dances.Swing.RockabillyJive`.
 - **Artist country.** `artist_country` is `active` and holds several countries, one ISO 3166-1 alpha-2 code for each
@@ -27,9 +29,24 @@ All notable changes are documented here. Format follows
   `SdtsRecord.LyricLanguages` is now `SdtsFile.LyricLanguage`. The field stays `proposed`.
 - A reader MUST, not SHOULD, ignore an `SDTS_*` field it does not recognise.
 
+### Deprecated
+- The dance `Jive` in the pack `swing`, replaced by `Rockabilly Jive`. A file tagged `Jive` still resolves. Up to
+  0.1.0-beta.3 `Jive` was described as the competition dance: retag such files `Jive (Ballroom)`.
+
+### Removed
+- The beat-grid pictures `docs/audio/rhythmic_feel/*.svg`; `docs/images/feels/` holds the new ones. The audio
+  files beside them stay for the library, but the site no longer plays them.
+
 ### Fixed
-- The description of `Jive` in the pack `swing` described the ballroom competition dance. It now describes the social
-  jive; `Jive`, `Rockabilly Jive` and `Jive (Ballroom)` are three dances.
+- The tempo of `Son Cubano` reaches 210 BPM (it was 180), and `Zouk` is 60-90 BPM (it was 100-130).
+- `Disco` and `House` name `Straight 4` as their typical feel.
+- **Rhythmic feels**, checked against published teaching material. Every feel has an example recording that people dance to.
+  - `subdivision` is `mixed` for `Boogie Shuffle`, `NOLA Shuffle` and `Second Line`; `pulse` is 4 for `Bossa Nova`.
+  - `accent` is `on-beat` for `Habanera`, `Piedmont Shuffle`, `Delta Shuffle` and `Bachata (Derecho)`, and `off-beat` for
+    `Zouk-Lambada` and `Bolero-Rumba`. `Kizomba` is in the cluster `latin`.
+  - Tempo: `Two-step` 130-210 BPM, `Backbeat` from 80; new ranges for `Viennese Waltz` and `Paso Doble March`.
+  - Aliases: `La Pompe` is new; `España Cañí` (a piece of music) and `Tango Staccato` (another technique) are gone.
+  - Corrected descriptions, among them `Shuffle` (accent on beats 2 and 4), `Straight 4`, `Two-step` and `Tango Síncopa`.
 - Path ingest reports an unrecognised token under `on_unknown_token: keep` too, and no longer reports short words
   inside the title.
 - `Dimension.Resolve` finds the term of a value with an unknown grade (`Lindy Hop:strong`).

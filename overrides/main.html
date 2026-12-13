@@ -6,3 +6,11 @@
   <a href="{{ config.extra.comment_form | replace('{page}', (page.title if page else config.site_name) | urlencode) }}" target="_blank" rel="noopener"><strong>Write a comment&nbsp;↗</strong></a>
   · <a href="{{ 'contribute/' | url }}">How it works</a>
 {% endblock %}
+
+{#- The trail replaces the tabs of the theme (partials/tabs.html); the theme then counts it into the height of the header. -#}
+{% block header %}
+  {% if page and not page.is_homepage %}
+    {% set features = features + ["navigation.tabs", "navigation.tabs.sticky"] %}
+  {% endif %}
+  {% include "partials/header.html" %}
+{% endblock %}

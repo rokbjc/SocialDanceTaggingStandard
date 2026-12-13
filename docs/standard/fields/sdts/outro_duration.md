@@ -2,8 +2,6 @@
 
 > Spot tracks with a long fade / applause tail.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
@@ -13,7 +11,7 @@
 
 How long the outro/tail runs after the last danceable groove, in ms. DESCRIPTIVE — not a trim instruction (that is playback_stop) — so the editor/player can flag a long fade or applause tail. Pairs with ending_type. Auto-derivable from the beat grid and segment boundaries.
 
-**Values.** non-negative integer milliseconds — how long the outro/tail runs. 0 = ends on the groove. The player MAY flag a long fade / applause tail above a threshold.
+**Rules.** non-negative integer milliseconds — how long the outro/tail runs. 0 = ends on the groove. The player MAY flag a long fade / applause tail above a threshold.
 
 **Examples.** ✓ `0` · `3000` · `11000`
 

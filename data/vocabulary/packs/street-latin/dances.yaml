@@ -132,8 +132,8 @@ values:
   tradition: street-latin
   family: street-latin
   parent: street-latin
-  tempo_min: 100
-  tempo_max: 130
+  tempo_min: 60
+  tempo_max: 90
   meter: 4/4
   typical_genres:
   - Brazilian Zouk
@@ -146,8 +146,8 @@ values:
     emoji: 🕺
     icon: mdi:human-female-dance
     color: '#9EDAAA'
-  tempo_note: Brazilian Zouk (Lambada-Zouk) danced to zouk/lambada and remixed pop at ~100-130 BPM (4/4);
-    slow flowing body-wave movement spread across the beat, slower than salsa/bachata.
+  tempo_note: Brazilian Zouk (Lambada-Zouk) danced to zouk and remixed pop at ~60-90 BPM (4/4), most often
+    70-85; lambada is faster.
 - id: son-cubano
   canonical: Son Cubano
   aliases:
@@ -156,7 +156,7 @@ values:
   family: street-latin
   parent: street-latin
   tempo_min: 140
-  tempo_max: 180
+  tempo_max: 210
   meter: 4/4
   typical_genres:
   - Latin
@@ -170,8 +170,8 @@ values:
     emoji: 🪘
     icon: qlementine-icons:bongos-24
     color: '#50D589'
-  tempo_note: Cuban son, the root of salsa, is danced socially slower than modern salsa at ~140-180 BPM
-    (4/4 clave), with grounded footwork on the contratiempo feel.
+  tempo_note: Cuban son, the root of salsa, is usually danced slower than modern salsa (4/4 clave). Dance sources
+    reach about 190 BPM; the part above rests on recordings used for son, such as El cuarto de Tula at about 210.
 - id: mambo
   canonical: Mambo
   aliases:

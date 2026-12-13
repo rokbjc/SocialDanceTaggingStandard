@@ -200,7 +200,7 @@ values:
   tempo_min: 100
   tempo_max: 108
   meter: 4/4
-  description: 'The International Latin rumba: the slowest, most sensual Latin competition dance, in 4/4
+  description: 'The International Latin rumba: a slow, sensual Latin competition dance, in 4/4
     with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted
     2-3-4-1), expressing a romantic interplay between the partners. Distinguishing trait: slow, sensual
     hip action with the step starting on 2 (vs. the syncopated Cha-Cha-Cha).'
@@ -244,9 +244,9 @@ values:
   description: 'The International Latin competition jive, codified in 1950s Britain from American
     jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks
     and flicks under a strict competition technique. Distinguishing trait: sharp kicks and flicks under
-    codified competition technique (vs. the social, improvised swing Jive).'
+    codified competition technique (vs. the social, improvised Rockabilly Jive).'
   disambiguation: International Latin jive — the codified competition cousin of swing-era East Coast Swing
-    (swing/east-coast-swing) and Jive (swing/jive).
+    (swing/east-coast-swing) and Rockabilly Jive (swing/rockabilly-jive).
   display:
     code: JVB
     emoji: 🕺

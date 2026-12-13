@@ -2,7 +2,7 @@
 
 Social / street Latin dances — Salsa, Bachata, Merengue, Kizomba, Zouk, Son Cubano. Distinct from the ballroom pack's codified International Latin.
 
-→ Field reference: [Dance](../../../standard/fields/sdts/dance.md) · [all dance packs](../dances.md) · the [music & dance model](../../index.md)
+A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 <a id="expert-review-pending"></a>
 
@@ -10,22 +10,20 @@ Social / street Latin dances — Salsa, Bachata, Merengue, Kizomba, Zouk, Son Cu
 
 ## Groups
 
-A group value names a set of related dances and has no steps of its own; the dances below point at it through their **Group** column. Tag it when a track suits the whole set.
+The name of a group is a tag value too, but not a dance with steps of its own. Write it when a track suits the whole group and not one dance in particular.
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-street-latin"></a>**Street Latin** | `SLT` |  |  |  |  |  |
+- <a id="dance-street-latin"></a>**Street Latin** `SLT`: [Salsa](../../dances/salsa.md), [Bachata](../../dances/bachata.md), [Merengue](../../dances/merengue.md), [Kizomba](../../dances/kizomba.md), [Zouk](../../dances/zouk.md), [Son Cubano](../../dances/son-cubano.md), [Mambo](../../dances/mambo.md)
 
 ## Street Latin
 
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres | Wikipedia |
-|---|---|---|---|---|---|---|
-| <a id="dance-salsa"></a>**Salsa** | `SAL` | `Salsa (LA)` · `Salsa (Cuban)` · `Salsa On1` · `Salsa On2` | Street Latin | 150–250 | Salsa, Latin | [Salsa (dance)](https://en.wikipedia.org/wiki/Salsa_%28dance%29) |
-| <a id="dance-bachata"></a>**Bachata** | `BAC` | `Bachata Dominicana` · `Bachata Sensual` | Street Latin | 108–152 | Bachata, Latin | [Bachata (dance)](https://en.wikipedia.org/wiki/Bachata_%28dance%29) |
-| <a id="dance-merengue"></a>**Merengue** | `MER` | `Merengue (social)` | Street Latin | 120–160 | Merengue, Latin | [Merengue (dance)](https://en.wikipedia.org/wiki/Merengue_%28dance%29) |
-| <a id="dance-kizomba"></a>**Kizomba** | `KIZ` | `Kizomba (Angolan)` | Street Latin | 80–110 | Kizomba | [Kizomba](https://en.wikipedia.org/wiki/Kizomba) |
-| <a id="dance-zouk"></a>**Zouk** | `ZK` | `Brazilian Zouk` · `Lambada-Zouk` | Street Latin | 100–130 | Brazilian Zouk | [Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk) |
-| <a id="dance-son-cubano"></a>**Son Cubano** | `SON` | `Cuban Son` | Street Latin | 140–180 | Latin | [Son cubano](https://en.wikipedia.org/wiki/Son_cubano) |
-| <a id="dance-mambo"></a>**Mambo** | `MMB` | `Mambo (On2)` · `Mambo On2` · `Palladium Mambo` · `Big-Band Mambo` | Street Latin | 160–210 | Mambo, Latin | [Mambo (dance)](https://en.wikipedia.org/wiki/Mambo_%28dance%29) |
+| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
+|---|---|---|---|---|---|
+| <a id="dance-salsa"></a>**[Salsa](../../dances/salsa.md)** | `SAL` | `Salsa (LA)` · `Salsa (Cuban)` · `Salsa On1` · `Salsa On2` | Street Latin | 150–250 | Salsa, Latin |
+| <a id="dance-bachata"></a>**[Bachata](../../dances/bachata.md)** | `BAC` | `Bachata Dominicana` · `Bachata Sensual` | Street Latin | 108–152 | Bachata, Latin |
+| <a id="dance-merengue"></a>**[Merengue](../../dances/merengue.md)** | `MER` | `Merengue (social)` | Street Latin | 120–160 | Merengue, Latin |
+| <a id="dance-kizomba"></a>**[Kizomba](../../dances/kizomba.md)** | `KIZ` | `Kizomba (Angolan)` | Street Latin | 80–110 | Kizomba |
+| <a id="dance-zouk"></a>**[Zouk](../../dances/zouk.md)** | `ZK` | `Brazilian Zouk` · `Lambada-Zouk` | Street Latin | 60–90 | Brazilian Zouk |
+| <a id="dance-son-cubano"></a>**[Son Cubano](../../dances/son-cubano.md)** | `SON` | `Cuban Son` | Street Latin | 140–210 | Latin |
+| <a id="dance-mambo"></a>**[Mambo](../../dances/mambo.md)** | `MMB` | `Mambo (On2)` · `Mambo On2` · `Palladium Mambo` · `Big-Band Mambo` | Street Latin | 160–210 | Mambo, Latin |
 
 _Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._

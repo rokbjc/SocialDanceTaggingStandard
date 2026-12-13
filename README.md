@@ -2,14 +2,19 @@
 
 [![CI](https://github.com/rokbjc/SocialDanceTaggingStandard/actions/workflows/ci.yml/badge.svg)](https://github.com/rokbjc/SocialDanceTaggingStandard/actions/workflows/ci.yml) [![Docs](https://img.shields.io/badge/docs-mkdocs--material-blue)](https://rokbjc.github.io/SocialDanceTaggingStandard/) [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-informational)](LICENSE) [![Spec: CC0-1.0](https://img.shields.io/badge/spec-CC0--1.0-informational)](LICENSE-SPEC)
 
-Reference library for the **Social-Dance Tagging Standard (SDTS)** — a tag standard for
-social/partner-dance DJ music libraries (swing and blues first, with room for the wider
-social-dance world).
+**Which dance is this record for?** The Social-Dance Tagging Standard (SDTS) writes the answer into the music file:
+the dance, the groove, the mood, the energy and the moment when the beat starts. It is made for DJs, teachers and
+dancers, and this repository also holds its .NET library.
 
-### 📖 [Read the documentation →](https://rokbjc.github.io/SocialDanceTaggingStandard/)
+### 📖 [Open the documentation →](https://rokbjc.github.io/SocialDanceTaggingStandard/)
 
-No programming needed: the site explains the model in plain language and lists every dance, mood and
-groove, with a page for each field.
+No programming needed. Look up a dance and hear what its music is about:
+
+| | |
+|---|---|
+| 💃 [**Dances**](https://rokbjc.github.io/SocialDanceTaggingStandard/model/vocabulary/dances/) | [Lindy Hop](https://rokbjc.github.io/SocialDanceTaggingStandard/model/dances/lindy-hop/), [Blues](https://rokbjc.github.io/SocialDanceTaggingStandard/model/dances/blues/), [Tango](https://rokbjc.github.io/SocialDanceTaggingStandard/model/dances/tango-argentino/), [Salsa](https://rokbjc.github.io/SocialDanceTaggingStandard/model/dances/salsa/), [West Coast Swing](https://rokbjc.github.io/SocialDanceTaggingStandard/model/dances/west-coast-swing/) and 40 more: video, what to listen for, tempo, typical recordings |
+| 🥁 [**Rhythmic feels**](https://rokbjc.github.io/SocialDanceTaggingStandard/model/vocabulary/rhythmic_feel/) | 46 grooves that you can see, play and slow down, each with a recording |
+| 🏷️ [**Tag fields**](https://rokbjc.github.io/SocialDanceTaggingStandard/standard/fields/) | what you can write about a track, with every allowed value |
 
 ## The problem
 
@@ -18,22 +23,22 @@ A dance DJ needs to know *what a track is for*, not just what genre it is. Norma
 | | Ordinary tags | With SDTS |
 |---|---|---|
 | Genre | `Misc` | `Swing` |
-| Dance | — | `Lindy Hop` |
-| Rhythmic feel | — | `Jump Shuffle` |
-| Mood | — | `Joyful; Playful` |
-| Energy (1–10) | — | `8` |
-| Intro until the groove starts | — | `12000` ms |
+| Dance | | `Lindy Hop` |
+| Rhythmic feel | | `Jump Shuffle` |
+| Mood | | `Joyful; Playful` |
+| Energy (1–10) | | `8` |
+| Intro until the groove starts | | `12000` ms |
 
-*(Invented example track. Field names, values and aliases are listed in the
-[vocabulary](https://rokbjc.github.io/SocialDanceTaggingStandard/model/vocabulary/).)*
+*(Invented example track.)*
 
 ### Same tempo, different groove
 
-Two tracks at the same BPM can be different dances. The *feel* is what tells them apart:
+Two tracks at the same tempo can suit different dances. The *rhythmic feel* tells them apart. Orange strokes make the
+feel, gray ones accompany it; select a picture to hear it.
 
-| Straight 4 | Shuffle | Jump Shuffle |
+| [Straight 4](https://rokbjc.github.io/SocialDanceTaggingStandard/model/feels/straight-4/) | [Shuffle](https://rokbjc.github.io/SocialDanceTaggingStandard/model/feels/shuffle/) | [Jump Shuffle](https://rokbjc.github.io/SocialDanceTaggingStandard/model/feels/jump-shuffle/) |
 |---|---|---|
-| ![Beat grid of Straight 4](docs/audio/rhythmic_feel/straight-4.svg) | ![Beat grid of Shuffle](docs/audio/rhythmic_feel/shuffle.svg) | ![Beat grid of Jump Shuffle](docs/audio/rhythmic_feel/jump-shuffle.svg) |
+| [![Pattern of Straight 4](docs/images/feels/straight-4.svg)](https://rokbjc.github.io/SocialDanceTaggingStandard/model/feels/straight-4/) | [![Pattern of Shuffle](docs/images/feels/shuffle.svg)](https://rokbjc.github.io/SocialDanceTaggingStandard/model/feels/shuffle/) | [![Pattern of Jump Shuffle](docs/images/feels/jump-shuffle.svg)](https://rokbjc.github.io/SocialDanceTaggingStandard/model/feels/jump-shuffle/) |
 
 ## How it fits together
 
@@ -136,9 +141,9 @@ A downstream library (the reference implementation does this) can build on these
 Two doors — full index in [`docs/README.md`](docs/README.md).
 
 **Understand the music** (DJs, dancers, domain experts):
-- [The music & dance model](docs/model/index.md) — the axes a track is described by, in plain language.
-- [Vocabulary](docs/model/vocabulary/README.md) — the actual values: every [dance](docs/model/vocabulary/dances.md) with its tempo band, the mood grid, the genres. Generated from `data/vocabulary/`.
-- [Field reference](docs/standard/fields/README.md) — one page per field, grouped by the question it answers. Generated from `data/fields.yaml`.
+- [The music & dance model](docs/model/index.md): the axes a track is described by, in plain language.
+- [Vocabulary](docs/model/vocabulary/README.md): every value, from [dances](docs/model/vocabulary/dances.md) and [rhythmic feels](docs/model/vocabulary/rhythmic_feel.md) to moods and genres.
+- [Field reference](docs/standard/fields/README.md): one page per field, with its values.
 
 **Build with it** (developers):
 - [Usage scenarios](docs/standard/usage-scenarios.md) — end-to-end uses with runnable code.
@@ -161,9 +166,9 @@ Then open <http://127.0.0.1:8000>. The same build runs in CI as `python -m mkdoc
 on broken links and orphaned pages — run it before opening a pull request.
 
 The field reference and the vocabulary pages are generated: edit `data/fields.yaml` or `data/vocabulary/`,
-then run `python scripts/gen_field_docs.py` and `python scripts/gen_vocab_docs.py` instead of editing the
-generated Markdown. On the rhythmic-feel pages the audio examples are inline players only in the built
-site; GitHub's own Markdown view shows them as plain links.
+then run `python scripts/gen_field_docs.py`, `python scripts/gen_vocab_docs.py`, `python scripts/gen_start_page.py`,
+`python scripts/gen_dance_pages.py` and `python scripts/gen_feel_pages.py` instead of editing the generated Markdown.
+The pages of the rhythmic feels play their pattern only on the built site; GitHub shows a picture of it.
 
 ## Frame naming
 

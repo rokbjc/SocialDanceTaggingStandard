@@ -28,6 +28,7 @@ except ImportError:
     sys.exit("PyYAML required: pip install pyyaml")
 
 from _field_dimensions import backing_dimension
+from _vocabulary import link, value_groups, value_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FIELDS_YAML = ROOT / "data" / "fields.yaml"
@@ -106,16 +107,25 @@ RELATED = {
 
 # Relative path from a doc in docs/standard/fields/<folder>/ back to the repo.
 NAV = {
-    "readme": "../README.md",
-    "spec": "../../spec.md",
     "registry": "https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml",
     "sync": "../../../sync/tool-comparison.md",
 }
 
-def vocab_ref(fid: str):
-    """The vocabulary page listing a field's values (its backing dimension's page), or None."""
+def value_list(fid: str) -> list[str]:
+    """Every value the vocabulary offers for a field, each linked to its explanation."""
     dimension = backing_dimension(fid)
-    return f"../../../model/vocabulary/{dimension}.md" if dimension else None
+    if dimension is None:
+        return []
+    model = "../../../model/"
+    groups = value_groups(dimension)
+    out = ["## Values", "",
+           f"{sum(len(values) for _, values in groups)} values. Select one to read what it means, or open "
+           f"[all of them on one page]({model}vocabulary/{dimension}.md).", ""]
+    for label, values in groups:
+        names = " · ".join(link(cell(v["canonical"]), model + value_page(dimension, v),
+                                first_sentence(v.get("description") or v.get("character"))) for v in values)
+        out.append(f"- **{label}:** {names}" if label else names)
+    return [*out, ""]
 
 
 def cell(v) -> str:
@@ -204,10 +214,6 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         "",
         f"> {f.get('dj_use','').strip()}",
         "",
-        (f"[← Field catalog]({NAV['readme']}) · [Spec]({NAV['spec']}) · "
-         f"[Registry]({NAV['registry']}) · [Interop]({NAV['sync']})"
-         + (f" · [Values]({vocab_ref(fid)})" if vocab_ref(fid) else "")),
-        "",
         "| | |",
         "|---|---|",
         f"| **Type** | {type_cell} |",
@@ -217,7 +223,8 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         "",
         f"{f.get('description','').strip()}",
         "",
-        f"**Values.** {f.get('allowed_values','').strip()}",
+        *value_list(fid),
+        f"**Rules.** {f.get('allowed_values','').strip()}",
         "",
         ("**Examples.** ✓ " + valid) if valid else "**Examples.** —",
     ]
@@ -249,9 +256,6 @@ def frame_doc(sf: dict, invalid: dict) -> str:
         f"# {name} &nbsp;·&nbsp; `{frame}`",
         "",
         "`ID3 standard frame` · Standard music frames · origin: **ID3 standard**",
-        "",
-        f"[← Field catalog]({NAV['readme']}) · [Spec overview]({NAV['spec']}) · "
-        f"[Registry (fields.yaml)]({NAV['registry']}) · [Cross-tool interop]({NAV['sync']})",
         "",
         f"> {sf.get('when_to_use','').strip().split('. ')[0]}.",
         "",

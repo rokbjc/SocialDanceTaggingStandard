@@ -2,8 +2,6 @@
 
 > Spot tracks with an uncomfortably long intro before the groove.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
@@ -13,7 +11,7 @@
 
 How long the intro runs before the danceable groove lands, in ms. DESCRIPTIVE — not a trim instruction (that is playback_start) — so the editor/player can flag a long talky/rubato/count-in intro. The value marks the first beat of the groove, not an earlier downbeat of a rubato or sung introduction; a beat grid can only suggest it.
 
-**Values.** non-negative integer milliseconds, counted from the start of the file: leading silence counts, and playback_start does not shift the value. 0 = the groove starts at once. Absent = unknown. The player MAY flag an 'uncomfortably long' intro above a threshold.
+**Rules.** non-negative integer milliseconds, counted from the start of the file: leading silence counts, and playback_start does not shift the value. 0 = the groove starts at once. Absent = unknown. The player MAY flag an 'uncomfortably long' intro above a threshold.
 
 **Examples.** ✓ `0` · `4200` · `12000`
 

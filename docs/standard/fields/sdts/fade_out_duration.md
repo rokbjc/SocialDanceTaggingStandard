@@ -2,8 +2,6 @@
 
 > Tame a fade-ending or applause-tailed record with a clean fade.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
@@ -13,7 +11,7 @@
 
 Length of the fade-out that the player applies, ending at playback_stop (the cue-out) or, without one, at the end of the file. 0 or absent = the player applies no fade. To end at 200 s with a 2 s fade, set playback_stop=200000 and fade_out_duration=2000. An instruction, unlike ending_type, which describes how the recording itself ends. Curve not stored; player default equal-power.
 
-**Values.** non-negative integer milliseconds; 0 = no fade applied. Not longer than the played part (playback_start to playback_stop). Typically 0-8000.
+**Rules.** non-negative integer milliseconds; 0 = no fade applied. Not longer than the played part (playback_start to playback_stop). Typically 0-8000.
 
 **Examples.** ✓ `0` · `2000` · `4000`
 

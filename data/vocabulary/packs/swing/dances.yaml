@@ -14,7 +14,7 @@ values:
   canonical: Swing
   aliases: []
   tradition: swing-vernacular
-  description: 'The umbrella for the swing-descended partner and solo dances: the swing-era dances (Lindy Hop, Balboa, the Shags, East Coast Swing, Jive, Boogie Woogie, Solo Jazz, Charleston, Electro Swing) and the swing-descended West Coast Swing and Carolina Shag. A group value, not a dance with its own steps: tag it when a track suits swing dancing in general without singling out one dance.'
+  description: 'The umbrella for the swing-descended partner and solo dances: the swing-era dances (Lindy Hop, Balboa, the Shags, Rockabilly Jive, Boogie Woogie, Solo Jazz, Charleston, Electro Swing) and the swing-descended West Coast Swing and Carolina Shag. A group value, not a dance with its own steps: tag it when a track suits swing dancing in general without singling out one dance.'
   display:
     code: SWG
     emoji: 🎷
@@ -140,12 +140,13 @@ values:
   - Jump Blues
   - Early Rock 'n' Roll
   - Rockabilly
-  description: 'The social jive: the improvised European partner dance that grew out of the American jitterbug in
-    the 1940s, danced to swing, jump blues and early rock''n''roll. Distinguishing trait: a social dance without
-    a competition technique (vs. Jive (Ballroom)) and without the rockabilly scene and its style (vs. Rockabilly
-    Jive).'
-  disambiguation: The social swing jive. NOT the International Latin competition dance (ballroom/jive-ballroom) and
-    NOT the dance of the rockabilly scene (swing/rockabilly-jive).
+  deprecated: true
+  replaced_by: rockabilly-jive
+  description: 'The retired general name for the social European jive that grew out of the American jitterbug in the 1940s; its
+    current name in the standard is Rockabilly Jive. Distinguishing trait: a social dance without a competition technique
+    (vs. Jive (Ballroom)).'
+  disambiguation: A retired general name; use Rockabilly Jive (swing/rockabilly-jive). NOT the International Latin
+    competition dance (ballroom/jive-ballroom).
   display:
     code: JV
     emoji: ⚡
@@ -189,11 +190,11 @@ values:
   - Early Rock 'n' Roll
   - Rhythm & Blues
   - Jump Blues
-  description: 'The social partner dance of the rockabilly and rock''n''roll scene, with its own weekenders, classes
-    and contests: a compact, grounded jive to 1950s records and the bands that revive them. Schools teach it on
-    four or on six counts. Distinguishing trait: the scene and its music (vs. the swing-era Jive and the more
-    technical, six-count Boogie Woogie).'
-  disambiguation: NOT Jive (swing/jive), NOT Jive (Ballroom) (ballroom/jive-ballroom), and NOT acrobatic Rock'n'Roll,
+  description: 'The social jive of the rockabilly and rock''n''roll scene, danced to medium and fast records of the 1950s
+    and to the bands that revive them. The basic takes four beats, and the joined hands pump the beat and lead the turns.
+    Distinguishing trait: the partners do not mirror each other; the leader steps from side to side while the follower
+    steps back and forward (vs. the mirrored, six-count Jive (Ballroom) and the six-count Boogie Woogie).'
+  disambiguation: NOT Jive (Ballroom) (ballroom/jive-ballroom) and NOT acrobatic Rock'n'Roll,
     a competition sport.
   display:
     code: RBJ

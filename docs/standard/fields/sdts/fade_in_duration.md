@@ -2,8 +2,6 @@
 
 > Ease a track in from its cue-in instead of a hard entry.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
@@ -13,7 +11,7 @@
 
 Length of a fade-in ramp applied from playback_start (the cue-in). 0 or absent = hard entry (no fade). Lets a track ease in from its chosen cue point instead of jumping in. The fade CURVE is not stored — the player picks it (default equal-power); add a fade_curve field only if some track needs a non-default shape.
 
-**Values.** non-negative integer milliseconds; 0 = no fade (hard in). Typically 0-4000.
+**Rules.** non-negative integer milliseconds; 0 = no fade (hard in). Typically 0-4000.
 
 **Examples.** ✓ `0` · `1500` · `2000`
 

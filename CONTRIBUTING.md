@@ -18,7 +18,9 @@ This repo holds three kinds of thing, with **different contribution rules**:
 | Edit this (source) | NOT this (generated from it) | Regenerate with |
 |---|---|---|
 | `data/fields.yaml`, `data/field-invalid-examples.yaml` | `docs/standard/fields/**` | `python scripts/gen_field_docs.py` |
-| `data/vocabulary/**` (see Track B) | `docs/model/vocabulary/**`, the compiled C# baseline | `python scripts/gen_vocab_docs.py` |
+| `data/vocabulary/**` (see Track B) | `docs/model/**`, the value lists in `docs/standard/fields/**`, the marked parts of `docs/README.md`, the compiled C# baseline | `python scripts/gen_vocab_docs.py`, `gen_field_docs.py`, `gen_start_page.py`, `gen_dance_pages.py`, `gen_feel_pages.py` |
+| `data/dance-pages.yaml`, `data/dance-links.yaml`, `data/example-tracks.yaml` | `docs/model/dances/**`, `docs/model/typical-tracks.md`, the marked parts of `docs/README.md` | `python scripts/gen_start_page.py`, `gen_dance_pages.py` |
+| `data/feel-pages.yaml` | `docs/model/feels/**`, `docs/images/feels/**` | `python scripts/gen_feel_pages.py` |
 | `docs/standard/spec.md`, `docs/sync/**`, `README.md` | — (edit directly) | — |
 
 Every generated file carries an `AUTO-GENERATED — DO NOT EDIT` header. If you see one, find its source above.
@@ -40,10 +42,13 @@ files directly:
    (genre, mood, feel, …), or `data/vocabulary/packs/<pack>/dances.yaml` for a dance. Match the shape of
    the surrounding terms — `id`, `canonical`, `aliases`, the dimension-specific attributes — and include a
    **`source:` citation**. See [`data/vocabulary/README.md`](data/vocabulary/README.md) for the model.
-2. Regenerate the derived artifacts and validate, and commit the regenerated `docs/model/vocabulary/**`
-   and `dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated/**`:
-   `python scripts/gen_vocab_docs.py && python scripts/validate_data.py`.
-3. Open a PR (or open a **new-taxonomy-term** issue first to discuss). If you can't run the generators,
+2. A new dance also needs an entry in `data/dance-pages.yaml` (introduction, videos, what to listen for), its Wikipedia
+   article in `data/dance-links.yaml` and a line in the menu of `mkdocs.yml`.
+   A new rhythmic feel needs an entry in `data/feel-pages.yaml` (its pattern) and a line in that menu.
+3. Regenerate the derived artifacts and validate, and commit everything that changed under `docs/` and
+   `dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated/`:
+   `python scripts/gen_vocab_docs.py && python scripts/gen_field_docs.py && python scripts/gen_start_page.py && python scripts/gen_dance_pages.py && python scripts/gen_feel_pages.py && python scripts/validate_data.py`.
+4. Open a PR (or open a **new-taxonomy-term** issue first to discuss). If you can't run the generators,
    fill in the issue and a maintainer will add the term.
 
 > **Before removing or renaming anything:** what counts as a breaking vs. additive change, and the

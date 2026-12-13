@@ -2,8 +2,6 @@
 
 `ID3 standard frame` · Standard music frames · origin: **ID3 standard**
 
-[← Field catalog](../README.md) · [Spec overview](../../spec.md) · [Registry (fields.yaml)](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Cross-tool interop](../../../sync/tool-comparison.md)
-
 > Set when a tool creates the file from a web source, so another tool can tie the file back to that source.
 
 | | |

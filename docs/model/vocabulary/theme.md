@@ -2,7 +2,7 @@
 
 The **theme** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Theme](../../standard/fields/sdts/theme.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Theme](../../standard/fields/sdts/theme.md).
 
 Axes — **category** (seasonal, event, context).
 

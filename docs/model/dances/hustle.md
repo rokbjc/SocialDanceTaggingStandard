@@ -2,10 +2,12 @@
 
 A partner dance that Puerto Rican teenagers started in the Bronx in the early 1970s and the disco clubs of New York made famous. Partners keep changing places, fast and smooth, and the follower spins a lot. Wikipedia: [Hustle (dance)](https://en.wikipedia.org/wiki/Hustle_%28dance%29).
 
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/hustle.md#expert-review-pending)
+
 <div class="sdts-videos">
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/je8TtjrQ4LE?start=6" title="Hustle Club at the Imperial Ballroom, New York (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Now: Hustle Club at the Imperial Ballroom, New York (2023)</strong><br>Many couples share a busy club floor.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/fhikC2rzgyU?start=0" title="Nino DiGiulio and Rose Turuka, Las Vegas (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Nino DiGiulio and Rose Turuka, Las Vegas (2025)</strong><br>One couple dances on a social floor late at night. Other people stand and dance behind them.</figcaption>
 </figure>
 </div>
 
@@ -33,27 +35,40 @@ A partner dance that Puerto Rican teenagers started in the Bronx in the early 19
 
 ## How fast
 
-Beats per minute on a social floor, beside dances that share music or dancers with it.
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha-Cha, the numbers are those in ballroom competitions.
 
 <div class="sdts-tempo" markdown="1">
 
 - [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
-- [West Coast Swing](../../model/vocabulary/dances/west-coast-swing.md#dance-west-coast-swing "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.1%"></span></span> <span>80–128</span>
-- [Carolina Shag](../../model/vocabulary/dances/carolina-shag.md#dance-carolina-shag "A slotted partner dance from the 1940s Carolina coast, descended from the Carolina Jitterbug and the Little Apple and built on a six-count, eight-step basic (triple, triple, rock), danced to Carolina beach music; the official state dance of South Carolina (1984) and the official popular dance of North Carolina (2005).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:11.4%"></span></span> <span>100–132</span>
-- [Cha-Cha-Cha](../../model/vocabulary/dances/ballroom.md#dance-cha-cha-cha "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.1%"></span></span> <span>80–128</span>
+- [Carolina Shag](../../model/dances/carolina-shag.md "A slotted partner dance from the 1940s Carolina coast, descended from the Carolina Jitterbug and the Little Apple and built on a six-count, eight-step basic (triple, triple, rock), danced to Carolina beach music; the official state dance of South Carolina (1984) and the official popular dance of North Carolina (2005).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:11.4%"></span></span> <span>100–132</span>
+- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
 
 </div>
 
 ## Which music
 
-[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [House](../../model/vocabulary/genre.md#house "Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.")
+Typical genres: [Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [House](../../model/vocabulary/genre.md#house "Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.")
 
-| [Dance](../../standard/fields/sdts/dance.md "Filter the library into per-dance pools and build for the room in front of you — &#x27;give me Lindy at 180&#x27;, &#x27;a blues set&#x27;.") | [Genre](../../standard/fields/id3/genre.md "Reason about a track&#x27;s era/character, seed dance + mood expectations, and build style-coherent or deliberately-contrasting blocks.") | [Rhythmic Feel](../../standard/fields/sdts/rhythmic_feel.md "Hold or deliberately switch the groove (shuffle vs straight vs slow-drag) — the main blues flow lever beyond tempo.") | Tracks |
-|---|---|---|---|
-| [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") | [Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") | [Straight 4](../../model/vocabulary/rhythmic_feel.md#straight-4 "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, common in bebop, cool/modal jazz and Latin jazz.") | *Disco, from easy to driving:*<br>Odyssey: Native New Yorker <a href="https://www.youtube.com/watch?v=eZA2nJbxOCo" target="sdts-youtube">YouTube&nbsp;↗</a><br>Van McCoy: The Hustle <a href="https://www.youtube.com/watch?v=4Dp48Acl62E" target="sdts-youtube">YouTube&nbsp;↗</a><br>Thelma Houston: Don't Leave Me This Way <a href="https://www.youtube.com/watch?v=rUdw7V-FC_Q" target="sdts-youtube">YouTube&nbsp;↗</a> |
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/eZA2nJbxOCo?start=0" title="Odyssey: Native New Yorker" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Odyssey: Native New Yorker**<br>The steady disco beat is slow enough to finish each turn without hurry. It is the slowest of these three recordings, so new dancers have more time for the quick step in the three-beat pattern.<br>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/4Dp48Acl62E?start=0" title="Van McCoy: The Hustle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Van McCoy: The Hustle**<br>Every beat is equally strong, so the three-beat step can start on any of them and run across the bar. The middle tempo leaves time for turns while the follower keeps travelling.<br>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/rUdw7V-FC_Q?start=0" title="Thelma Houston: Don&#x27;t Leave Me This Way" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Thelma Houston: Don&#x27;t Leave Me This Way**<br>With a drum on all four beats and the fastest tempo of these three recordings, this one pushes the couple forward. Turns become quick, and the steps must stay small.<br>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
+</figure>
+</div>
 
 ## In the tag
 
-Write `Hustle` in the field [Dance](../../standard/fields/sdts/dance.md). A reader accepts `Hustle` or `New York Hustle` or `Latin Hustle` or `3-Count Hustle`. The [vocabulary](../../model/vocabulary/dances/hustle.md#dance-hustle) holds its description and code.
+Write `Hustle` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `New York Hustle` or `Latin Hustle` or `3-Count Hustle`. See it in the [list of dances](../../model/vocabulary/dances/hustle.md#dance-hustle).
 
-<!-- Generated by scripts/gen_dance_pages.py from data/dance-pages.yaml and data/vocabulary/. -->
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

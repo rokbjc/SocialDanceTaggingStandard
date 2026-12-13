@@ -2,7 +2,7 @@
 
 The **vocality** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Vocality](../../standard/fields/sdts/vocality.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Vocality](../../standard/fields/sdts/vocality.md).
 
 Codes read as `V` (vocal) + an optional **type** (`X` featured · `S` scat · `W` spoken · `G` group · `D` duet; omit for a plain lead) + an optional **gender suffix** (`M` male · `F` female). So `VM` = male lead, `VX` = featured (any gender), `VXM` = featured male, `VSF` = scat female; `V` alone is a generic vocal and `INS` is instrumental. Gendered variants are well-formed even where no separate value exists yet.
 

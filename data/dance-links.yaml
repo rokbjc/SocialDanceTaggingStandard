@@ -1,12 +1,10 @@
-# The article of the English Wikipedia for every dance; scripts/gen_vocab_docs.py stops when a dance has none.
+# The article of the English Wikipedia for every dance; scripts/gen_dance_pages.py stops when a dance has none.
 # The page shows the title of the article, so a reader sees when it covers a wider subject than the dance.
 
 Lindy Hop: Lindy Hop
 Balboa: Balboa (dance)
 Collegiate Shag: Collegiate shag
 St. Louis Shag: St. Louis shag
-East Coast Swing: East Coast Swing
-Jive: Jive (dance)
 Boogie Woogie: Boogie-woogie (dance)
 Solo Jazz: Jazz dance
 Charleston: Charleston (dance)

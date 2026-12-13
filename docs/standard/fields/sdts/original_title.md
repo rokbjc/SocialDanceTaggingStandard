@@ -2,8 +2,6 @@
 
 > Group performances of one work — pull every version of 'Stormy Monday', or avoid programming the same work twice in a set.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `string` · single |
@@ -13,7 +11,7 @@
 
 The title of the WORK this recording performs, when it differs from this recording's own title (TIT2). It is the missing fourth member of the original-work cluster: TOPE carries the original performer, TOAL the original album, TDOR the original date — and until now nothing carried the original TITLE, a gap TIT2's own documentation names. Absent on an original-era recording, exactly like TOPE.
 
-**Values.** Free text: the original work's title as commonly known, written like a title (no '(cover)' decorations, no artist). Absent means this recording IS the original, or the work title equals TIT2 — a consumer needing a work key falls back to TIT2.
+**Rules.** Free text: the original work's title as commonly known, written like a title (no '(cover)' decorations, no artist). Absent means this recording IS the original, or the work title equals TIT2 — a consumer needing a work key falls back to TIT2.
 
 **Examples.** ✓ `Stormy Monday` · `Sing Sing Sing`
 

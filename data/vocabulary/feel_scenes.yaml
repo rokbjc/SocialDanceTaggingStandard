@@ -35,7 +35,7 @@ feels:
       swing: 1
       ballroom: 2
     anchors:
-    - jive
+    - rockabilly-jive
     - east-coast-swing
     - boogie-woogie-dance
     - jive-ballroom
@@ -44,7 +44,7 @@ feels:
       swing: 1
       ballroom: 2
     anchors:
-    - jive
+    - rockabilly-jive
     - boogie-woogie-dance
     - jive-ballroom
   boogie-shuffle:
@@ -56,7 +56,7 @@ feels:
     scenes:
       swing: 2
     anchors:
-    - jive
+    - rockabilly-jive
     - boogie-woogie-dance
   manouche-swing:
     scenes:
@@ -72,6 +72,9 @@ feels:
     - charleston
     - tap-dance
     - quickstep
+    - one-step
+    - polka
+    - fox-trot
   stride:
     scenes:
       swing: 2
@@ -83,6 +86,7 @@ feels:
       swing: 2
     anchors:
     - electro-swing-dance
+    - hustle
   blues-shuffle:
     scenes:
       blues: 1
@@ -133,8 +137,6 @@ feels:
     - salsa
     - son-cubano
     - mambo
-    - cha-cha
-    - rumba-ballroom
   bossa-nova:
     scenes:
       ballroom: 3
@@ -194,55 +196,70 @@ feels:
     scenes:
       tango: 1
       ballroom: 2
-    anchors: []
+    anchors:
+    - tango-argentino
+    - canyengue
+    - tango-international
   tango-sincopa:
     scenes:
       tango: 2
-    anchors: []
+    anchors:
+    - tango-argentino
   tango-vals:
     scenes:
       tango: 1
-    anchors: []
+    anchors:
+    - vals
   milonga-traspie:
     scenes:
       tango: 1
-    anchors: []
+    anchors:
+    - milonga
   viennese-waltz:
     scenes:
       ballroom: 1
-    anchors: []
+    anchors:
+    - waltz-viennese
   cha-cha-cha:
     scenes:
       street-latin: 1
       ballroom: 2
-    anchors: []
+    anchors:
+    - cha-cha
   bolero-rumba:
     scenes:
       ballroom: 1
       street-latin: 2
-    anchors: []
+    anchors:
+    - rumba-ballroom
   samba-batucada:
     scenes:
       street-latin: 1
       ballroom: 2
-    anchors: []
+    anchors:
+    - samba-ballroom
   paso-doble-march:
     scenes:
       ballroom: 1
-    anchors: []
+    anchors:
+    - paso-doble
   bachata-derecho:
     scenes:
       street-latin: 1
-    anchors: []
+    anchors:
+    - bachata
   merengue:
     scenes:
       street-latin: 1
-    anchors: []
+    anchors:
+    - merengue
   kizomba:
     scenes:
       street-latin: 1
-    anchors: []
+    anchors:
+    - kizomba
   zouk-lambada:
     scenes:
       street-latin: 1
-    anchors: []
+    anchors:
+    - zouk

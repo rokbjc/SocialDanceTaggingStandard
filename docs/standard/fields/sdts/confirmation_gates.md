@@ -2,8 +2,6 @@
 
 > Lock human-verified fields so auto-suggestions / re-analysis don't overwrite your confirmed calls.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `object[] (field-id:version[:crc])` · multi · delimiter `; (semicolon-space)` |
@@ -13,7 +11,7 @@
 
 Per-category ledger of which logical fields the user has hand-verified, forming the trust boundary that protects curated values from automated overwrites. The reference implementation reads it before touching a gated field: heuristic auto-corrections (BPM half-time fix, alias normalization) must refuse the write unless the caller explicitly forces a re-analyze, and a merge/bulk edit that genuinely changes a field clears that field's gate (audio-derived gates are preserved since their inputs aren't merged).
 
-**Values.** semicolon-separated '<field-id>:<version>[:<crc>]' entries — a writer uses the confirmed field's id as the token (e.g. bpm:1, genre:2); a reader also accepts the older tokens in `legacy_tokens`. Version is a positive integer ≥1 (increments on re-confirmation, bpm:1 → bpm:2). The OPTIONAL 3rd part is a 4-char hex content checksum (compact CRC) for tamper detection. The gate vocabulary is OPEN — any field is gate-able (a core field or a consumer's extension field); a token that is neither a canonical field id nor a profile alias is preserved verbatim and flagged for remediation. 3-state per gate: absent=ungated, version≥1=verified, tamper-flagged when the stored 4-char checksum mismatches the recomputed content checksum.
+**Rules.** semicolon-separated '<field-id>:<version>[:<crc>]' entries — a writer uses the confirmed field's id as the token (e.g. bpm:1, genre:2); a reader also accepts the older tokens in `legacy_tokens`. Version is a positive integer ≥1 (increments on re-confirmation, bpm:1 → bpm:2). The OPTIONAL 3rd part is a 4-char hex content checksum (compact CRC) for tamper detection. The gate vocabulary is OPEN — any field is gate-able (a core field or a consumer's extension field); a token that is neither a canonical field id nor a profile alias is preserved verbatim and flagged for remediation. 3-state per gate: absent=ungated, version≥1=verified, tamper-flagged when the stored 4-char checksum mismatches the recomputed content checksum.
 
 **Examples.** ✓ `bpm:1:a3f2; genre:1; mood:2` · `dance:1; rhythmic_feel:2:00ff` · `key:1`
 

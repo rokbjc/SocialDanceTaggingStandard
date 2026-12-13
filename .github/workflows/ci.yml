@@ -42,10 +42,12 @@ jobs:
           python scripts/gen_vocab_docs.py
           python scripts/gen_start_page.py
           python scripts/gen_dance_pages.py
+          python scripts/gen_feel_pages.py
           python scripts/gen_conformance_vectors.py
           python scripts/gen_ids.py
           python scripts/gen_overlay_schema.py
-          git diff --exit-code docs/README.md docs/images docs/model/typical-tracks.md docs/model/dances docs/standard/fields docs/model/vocabulary conformance/vectors/validation schemas dotnet/src/Shared/Generated dotnet/src/SocialDanceTaggingStandard/Generated dotnet/src/SocialDanceTaggingStandard.Id3/Generated dotnet/src/SocialDanceTaggingStandard.Mp4/Generated dotnet/src/SocialDanceTaggingStandard.Vorbis/Generated dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated
+          git add --intent-to-add .   # git diff ignores a new file otherwise
+          git diff --exit-code
 
   secrets:
     name: Secret scan (gitleaks)

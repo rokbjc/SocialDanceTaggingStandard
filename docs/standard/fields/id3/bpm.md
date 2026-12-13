@@ -2,8 +2,6 @@
 
 > The primary set-building filter — find tracks inside the dance's tempo window.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `int (BPM, integer)` · single |
@@ -13,7 +11,7 @@
 
 The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives — half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the FS_BEATS cache; once a user confirms it the BPM confirmation gate (Custom10) protects it.
 
-**Values.** positive integer, ~40-330 (covers Slow Drag floor ~40 to St. Louis Shag / Bebop ceiling ~300-320 per ontology tempo_range bands); stored as a whole number
+**Rules.** positive integer, ~40-330 (covers Slow Drag floor ~40 to St. Louis Shag / Bebop ceiling ~300-320 per ontology tempo_range bands); stored as a whole number
 
 **Examples.** ✓ `120` · `186` · `250`
 

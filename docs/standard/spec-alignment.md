@@ -1,6 +1,6 @@
 # Vocabulary alignment
 
-How SDTS lines up with public vocabularies and models. ([Back to the spec](spec.md).)
+How SDTS lines up with public vocabularies and models.
 
 SDTS follows a two-speed rule: **the storage mechanism is standards-aligned; the value vocabulary is
 deliberately domain-specific** — because no public standard classifies social-dance music at this

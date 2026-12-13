@@ -1,0 +1,70 @@
+# Bachata
+
+A partner dance from the Dominican Republic, created in the 1960s to guitar music of the same name. Partners take three steps to one side and mark the fourth beat with a tap or a hip movement, then go back. Wikipedia: [Bachata (dance)](https://en.wikipedia.org/wiki/Bachata_%28dance%29).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/_cFfvIHXgyM?start=0" title="A beach in the Dominican Republic (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: A beach in the Dominican Republic (2019)</strong><br>A couple dances barefoot under an open roof on the sand, with other couples around them.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A high guitar that never rests**
+
+    The lead guitar plays chords note by note, in short figures that repeat. Dancers can answer them with small, quick steps.
+
+-   **A metal scraper**
+
+    The güira is scraped with a brush and keeps steady time. If you lose the beat, listen for it.
+
+-   **A low drum on beat four**
+
+    In the verse the bongo player often hits the lowest note there. The tap or the hip movement falls on the same beat.
+
+-   **Three parts in one song**
+
+    The verse is calm, the chorus has a heavier beat, and then the guitar takes over. Couples stay close in the first, turn more in the second and play with their feet in the third.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:24.3%;width:15.7%"></span></span> <span>108–152</span>
+- [Merengue](../../model/dances/merengue.md "The national dance of the Dominican Republic: a simple partner dance in 2/4 with a marching step on every beat, hip motion from alternating knee bends and slowly turning figures, usually in closed hold.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:14.3%"></span></span> <span>120–160</span>
+- [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:35.7%"></span></span> <span>150–250</span>
+- [Zouk](../../model/dances/zouk.md "Brazilian zouk: a partner dance that evolved in 1990s Brazil from the lambada, danced to zouk and remixed pop, with flowing body waves, follower head movements and circular upper-body rotations over a slow, spread-out basic.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:7.1%;width:10.7%"></span></span> <span>60–90</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/8_QY5gFQUTg?start=0" title="Aventura: Obsesión" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Aventura: Obsesión**<br>Four clear beats in each bar fit the basic step: three steps to the side, then a tap or hip movement on four. The speed is lively, so the steps stay small and light.<br>[Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/QFs3PIZb3js?start=0" title="Romeo Santos: Propuesta indecente" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Romeo Santos: Propuesta indecente**<br>Slower than "Obsesión", this bachata gives more time for body waves and slow turns in close hold, with the tap still on four. The tango passages let couples change the character of their movement.<br>[Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Bachata` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Bachata Dominicana` or `Bachata Sensual`. See it in the [list of dances](../../model/vocabulary/dances/street-latin.md#dance-bachata).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

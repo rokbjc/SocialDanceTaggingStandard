@@ -2,8 +2,6 @@
 
 > Cut a fade-out or applause tail so the next track comes in tight.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
@@ -13,7 +11,7 @@
 
 The point (ms) where playback should stop — the cue-out. Cuts a long fade-out, an applause tail, or hidden-track silence so the next track comes in cleanly. Absent means play to the end. Pairs with playback_start as the portable equivalent of JRiver [Playback Range] / iTunes Stop Time.
 
-**Values.** positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end. Valid without playback_start.
+**Rules.** positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end. Valid without playback_start.
 
 **Examples.** ✓ `195000` · `201500`
 

@@ -2,7 +2,7 @@
 
 129 genres, listed by the dance scene they belong to. Select a name to read its description. The bar under a tempo shows the range on a scale from 40 to 320 BPM.
 
-→ Field reference: [Genre](../../standard/fields/id3/genre.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Genre](../../standard/fields/id3/genre.md).
 
 <a id="expert-review-pending"></a>
 
@@ -91,7 +91,7 @@
 |---|---|---|---|---|---|
 | [Big Band](#big-band) | `BB` | 1930–1945 | <span class="sdts-range" style="--from:21%;--to:86%">100–280</span> | swing | high |
 | [Bolero](#bolero) | `BOL` | 1885– | <span class="sdts-range" style="--from:14%;--to:32%">80–130</span> | latin | high |
-| [Cha-Cha-Chá](#cha-cha-ch) | `CHA` | 1953– | <span class="sdts-range" style="--from:21%;--to:34%">100–135</span> | latin | high |
+| [Cha-Cha-Chá](#cha-cha-cha) | `CHA` | 1953– | <span class="sdts-range" style="--from:21%;--to:34%">100–135</span> | latin | high |
 | [Mambo](#mambo) | `MAM` | 1940– | <span class="sdts-range" style="--from:43%;--to:57%">160–200</span> | latin | high |
 | [Paso Doble](#paso-doble) | `PSD` | 1920– | <span class="sdts-range" style="--from:26%;--to:35%">112–138</span> | regional | high |
 | [Salsa](#salsa) | `SAL` |  |  | regional | high |
@@ -113,7 +113,7 @@
 | [Bachata](#bachata) | `BAC` | 1960– | <span class="sdts-range" style="--from:24%;--to:40%">108–152</span> | latin | high |
 | [Bolero](#bolero) | `BOL` | 1885– | <span class="sdts-range" style="--from:14%;--to:32%">80–130</span> | latin | high |
 | [Brazilian Zouk](#brazilian-zouk) | `ZOU` | 1980– | <span class="sdts-range" style="--from:21%;--to:32%">100–130</span> | world | high |
-| [Cha-Cha-Chá](#cha-cha-ch) | `CHA` | 1953– | <span class="sdts-range" style="--from:21%;--to:34%">100–135</span> | latin | high |
+| [Cha-Cha-Chá](#cha-cha-cha) | `CHA` | 1953– | <span class="sdts-range" style="--from:21%;--to:34%">100–135</span> | latin | high |
 | [Kizomba](#kizomba) | `KIZ` | 1984– | <span class="sdts-range" style="--from:14%;--to:25%">80–110</span> | world | high |
 | [Mambo](#mambo) | `MAM` | 1940– | <span class="sdts-range" style="--from:43%;--to:57%">160–200</span> | latin | high |
 | [Merengue](#merengue) | `MER` | 1850– | <span class="sdts-range" style="--from:29%;--to:46%">120–170</span> | latin | high |
@@ -461,7 +461,7 @@ A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, An
 
 family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance-high) · bpm: 100–130
 
-The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav' and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave "tum-tum-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
+The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav' and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 
 **Distinguishing trait**
 
@@ -517,7 +517,7 @@ An intimate vocal-jazz performance style for small supper clubs before a seated 
 </details>
 
 <details class="sdts-term" markdown="1">
-<summary markdown="0"><h3 id="cha-cha-ch">💃 Cha-Cha-Chá</h3></summary>
+<summary markdown="0"><h3 id="cha-cha-cha">💃 Cha-Cha-Chá</h3></summary>
 
 family: [latin](#fam-latin) · era: 1953– · dance: [high](#ax-dance_relevance-high) · bpm: 100–135
 
@@ -745,6 +745,8 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.
 
 **Distinguishing trait:** an insistent four-on-the-floor pulse with off-beat hi-hats built for continuous dancing (vs. the backbeat-driven Soul and Funk it grew from).
+
+**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4)
 
 </details>
 
@@ -1023,6 +1025,8 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.
 
 **Distinguishing trait:** a repetitive four-on-the-floor loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).
+
+**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4)
 
 </details>
 

@@ -62,11 +62,10 @@ values:
   typical_genres:
   - Delta Blues
   - Country Blues
-  description: 'A jookin'' blues idiom from the bars of Beale Street in Memphis (1930s-50s): partners in
+  description: 'A jookin'' blues dance (the style of small, crowded bars) from Beale Street in Memphis (1930s-50s): partners in
     an inward-leaning close embrace step on every beat by default, each with independent, syncopated
     footwork. Distinguishing trait: compact, independent syncopated footwork in close embrace (vs. the
-    travelling, rolling-torso Strut of New Orleans jazz-blues, a separate idiom this value does not
-    cover).'
+    travelling, rolling-torso Strut of New Orleans jazz-blues, which is a different dance).'
   display:
     code: STT
     emoji: 🎩
@@ -82,7 +81,7 @@ values:
   - Jazz Blues
   - Classic Vaudeville Blues
   - Barrelhouse Piano
-  description: 'A ballroomin'' blues idiom from the Savoy Ballroom, danced to slow jazz-blues: a
+  description: 'A ballroomin'' blues dance (the style of large ballrooms) from the Savoy Ballroom, danced to slow jazz-blues: a
     close-embrace slow-quick two-step (slow-slow-quick-quick) broken up by flashy turns, lifts and dips
     timed to the melody rather than to the rhythm section. Distinguishing trait: an upright slow-quick
     walk with tricks on the melody (vs. the grounded jookin'' idioms, such as Struttin'', that hold a
@@ -100,7 +99,7 @@ values:
   parent: blues-dancing
   typical_genres:
   - West Coast Blues
-  description: 'A jookin'' blues idiom danced to West Coast blues, the music Texas musicians made in
+  description: 'A jookin'' blues dance (the style of small, crowded bars) to West Coast blues, the music Texas musicians made in
     California, where the dance itself originated despite its name: sliding, shuffling footwork over a
     subtle triple pulse, with stretch and compression and passes and turns along a slotted track.
     Distinguishing trait: a slotted track with stretch-and-pull passes (vs. Struttin'', which stays in
@@ -136,7 +135,7 @@ values:
   parent: blues-dancing
   typical_genres:
   - Piedmont Blues
-  description: 'A relaxed jookin'' spot dance built on a near-constant shuffling triple, three foot
+  description: 'A relaxed jookin'' blues dance (the style of small, crowded bars), danced on the spot and built on a near-constant shuffling triple, three foot
     movements in two beats kept under the hips, while the body stays in place and the partners move
     toward and away from each other through the upper body; danced to acoustic, ragtime-based,
     fingerpicked Piedmont blues. Distinguishing trait: stationary triple footwork to acoustic
@@ -157,7 +156,7 @@ values:
   - West Coast Blues
   - Jump Blues
   - Funk
-  description: 'A jookin'' blues idiom whose name is recorded as early as the late 19th century: the
+  description: 'A jookin'' blues dance (the style of small, crowded bars) whose name is recorded as early as the late 19th century: the
     pelvis sways forward and back while stepping side to side, two beats per side, the hips extending
     back to counterbalance the partner and create compression and leverage; danced to funk-leaning
     blues. Distinguishing trait: pelvis-led counterbalance on a two-beat side-to-side step (vs. the

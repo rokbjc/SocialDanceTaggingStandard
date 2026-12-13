@@ -2,8 +2,6 @@
 
 > Know the ending (definitive / fade / cold-stop) for tight transitions.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `enum` · single |
@@ -13,7 +11,7 @@
 
 How the track ends — a definitive resolved ending, a fade-out, or a cold stop. The genuinely distinct part of the old intro_outro composite: lets the editor flag fade/cold-stop endings that hurt social-dance flow and the player time transitions.
 
-**Values.** One of: definitive (clear resolved ending) | fade (volume fade-out) | cold-stop (abrupt cut). Unset = unknown.
+**Rules.** One of: definitive (clear resolved ending) | fade (volume fade-out) | cold-stop (abrupt cut). Unset = unknown.
 
 **Examples.** ✓ `definitive` · `fade` · `cold-stop`
 

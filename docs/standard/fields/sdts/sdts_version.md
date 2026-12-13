@@ -2,8 +2,6 @@
 
 > Skip files already at the current standard and migrate only older ones — fast, idempotent normalization.
 
-[← Field catalog](../README.md) · [Spec](../../spec.md) · [Registry](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Interop](../../../sync/tool-comparison.md)
-
 | | |
 |---|---|
 | **Type** | `string` · single |
@@ -13,7 +11,7 @@
 
 The SDTS schema version the file was last written / normalized under. On load the toolkit compares it to the current version: older -> run the relevant migrations and re-normalize; equal -> skip. Makes normalization cheap and idempotent. Distinct from FS_MIGRATIONS (one-shot per-migration tokens) — this is the single 'where is this file at' watermark.
 
-**Values.** semver string (e.g. '0.1.0'); compared on load to decide whether to migrate / re-normalize
+**Rules.** semver string (e.g. '0.1.0'); compared on load to decide whether to migrate / re-normalize
 
 **Examples.** ✓ `0.1.0` · `0.2.0`
 

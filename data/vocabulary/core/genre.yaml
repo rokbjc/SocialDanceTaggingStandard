@@ -1895,6 +1895,8 @@ values:
   parent: null
   family: dance
   dance_relevance: high
+  typical_rhythmic_feels:
+  - Straight 4
   description: '1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated
     bass and orchestral pop production. Distinguishing trait: an insistent four-on-the-floor pulse with
     off-beat hi-hats built for continuous dancing (vs. the backbeat-driven Soul and Funk it grew from).'
@@ -1990,6 +1992,8 @@ values:
   parent: dance
   family: dance
   dance_relevance: high
+  typical_rhythmic_feels:
+  - Straight 4
   description: 'Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around
     120-130 BPM with looped samples and synth basslines. Distinguishing trait: a repetitive four-on-the-floor
     loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).'
@@ -2991,7 +2995,7 @@ values:
   - 130
   description: 'The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended
     from the Antillean zouk of Kassav'' and Cape-Verdean coladeira and reshaped through Brazilian lambada
-    into the body-wave "tum-tum-tchi" groove dancers ride today. Its half-time backbeat and floating,
+    into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating,
     melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection
     rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop
     remixes at the same tempo. Distinguishing trait: vs Kizomba it is lambada-derived with a syncopated,

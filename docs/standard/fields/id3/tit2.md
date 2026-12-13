@@ -2,8 +2,6 @@
 
 `ID3 standard frame` · Standard music frames · origin: **ID3 standard**
 
-[← Field catalog](../README.md) · [Spec overview](../../spec.md) · [Registry (fields.yaml)](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) · [Cross-tool interop](../../../sync/tool-comparison.md)
-
 > Always; every track has a title.
 
 | | |

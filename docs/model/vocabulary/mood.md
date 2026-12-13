@@ -2,7 +2,7 @@
 
 The **mood** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Mood](../../standard/fields/id3/mood.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Mood](../../standard/fields/id3/mood.md).
 
 Axes — **energy** (1–10, 1 = lowest arousal, 10 = highest); **valence** (1–10, 1 = darkest, 10 = brightest).
 

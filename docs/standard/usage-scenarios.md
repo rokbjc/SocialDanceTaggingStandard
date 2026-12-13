@@ -43,7 +43,7 @@ The scenarios:
 | [10](#10-how-a-consumer-app-consumes-sdts) | How a consumer app consumes SDTS (integration view) | Sync · Taxonomy · MediaMonkey |
 | [11](#11-add-a-new-dance-to-the-vocabulary) | Add a new dance (vocabulary extension) | direct vocabulary edit · scripts |
 | [12](#12-customize-the-vocabulary-for-your-deployment) | Customize the vocabulary for your deployment | Taxonomy (overlay API) |
-| [13](#13-read-and-write-mp4-and-opus-files) | One code path for MP3, MP4 and Opus files | Mp4 · Vorbis · MediaMonkey |
+| [13](#13-read-and-write-any-supported-file) | One code path for MP3, MP4 and Opus files | Mp4 · Vorbis · MediaMonkey |
 
 ---
 
@@ -415,8 +415,8 @@ cd dotnet && dotnet test            # the drift gate confirms the compiled basel
 
 **What validates / generates.** `gen_vocab_docs.py` compiles the term into `BaselineVocabulary.g.cs` + the
 typed dimension classes and regenerates the docs browser; `validate_data.py` runs the schema + cross-checks;
-the .NET drift gate asserts the compiled baseline matches the YAML. `gen_field_docs.py` is **not** needed — a
-value doesn't touch `data/fields.yaml`.
+the .NET drift gate asserts the compiled baseline matches the YAML. Before a pull request, also write the entry of a
+new dance in `data/dance-pages.yaml` and run the other generators listed in `AGENTS.md`.
 
 **Distinctiveness.** A dance lives in its scene's pack (`packs/<pack>/dances.yaml`), not in shared `core/`;
 canonical is the prose form with the `#`-code demoted to an alias.

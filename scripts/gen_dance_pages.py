@@ -1,31 +1,42 @@
 #!/usr/bin/env python3
-"""Generate one page per described dance (docs/model/dances/).
+"""Generate one page per dance (docs/model/dances/).
 
-Sources: data/dance-pages.yaml (videos and what to listen for), data/example-tracks.yaml and data/vocabulary/.
+Sources: data/dance-pages.yaml (introduction, videos and what to listen for), data/example-tracks.yaml,
+data/dance-links.yaml and data/vocabulary/.
 """
 from __future__ import annotations
 
 import html
 import re
 import sys
+from pathlib import Path
 
 import yaml
+from _vocabulary import is_current_dance, load
+from _vocabulary import slug as term_slug
 from gen_field_docs import ROOT
-from gen_start_page import DANCE_PAGES, EXAMPLES, dance_table, dances_by_pack, described_dances, terms, value_link
-from gen_vocab_docs import load, wikipedia_link
-from gen_vocab_docs import slug as term_slug
+from gen_start_page import EXAMPLES, value_link
+from gen_vocab_docs import REVIEW_PENDING, wikipedia_link
 
 OUT = ROOT / "docs" / "model" / "dances"
+DANCE_PAGES = ROOT / "data" / "dance-pages.yaml"
 DOCS_ROOT = "../../"
 VIDEO_KINDS = {"authentic": "Then", "modern": "Now"}
 TEMPO_SCALE = (40, 320)
 PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
 VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
+YOUTUBE_LINK = re.compile(r"https://www\.youtube\.com/watch\?v=([\w-]{11})")
 
 
-def require(entry: dict, keys: set[str], where: str) -> None:
+def require(entry: dict, keys: set[str], where: str, source: Path = DANCE_PAGES) -> None:
     if missing := keys - entry.keys():
-        sys.exit(f"{DANCE_PAGES.name}: {where} lacks {', '.join(sorted(missing))}")
+        sys.exit(f"{source.name}: {where} lacks {', '.join(sorted(missing))}")
+
+
+def player(video_id: str, title: str, start: int = 0) -> str:
+    return (f'<iframe src="https://www.youtube-nocookie.com/embed/{video_id}?start={start}" title="{title}" '
+            'loading="lazy" referrerpolicy="strict-origin-when-cross-origin" '
+            'allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>')
 
 
 def video_frame(video: dict, kind: str) -> list[str]:
@@ -34,18 +45,16 @@ def video_frame(video: dict, kind: str) -> list[str]:
         sys.exit(f"{DANCE_PAGES.name}: {video['title']!r} needs YouTube ids of 11 characters")
     title = html.escape(f"{video['title']} ({video['year']})")
     return ["<figure>",
-            f'<iframe src="https://www.youtube-nocookie.com/embed/{video["id"]}?start={int(video["start"])}" title="{title}" '
-            'loading="lazy" referrerpolicy="strict-origin-when-cross-origin" '
-            'allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>',
+            player(video["id"], title, int(video["start"])),
             f"<figcaption><strong>{VIDEO_KINDS[kind]}: {title}</strong><br>{html.escape(video['caption'])}</figcaption>",
             "</figure>"]
 
 
-def tempo_chart(dance: dict, relatives: list[dict]) -> list[str]:
+def tempo_chart(dance: dict, compared: list[dict]) -> list[str]:
     """The tempo band of the dance above the bands of the dances it is compared with."""
     low, high = TEMPO_SCALE
     rows = ['<div class="sdts-tempo" markdown="1">', ""]
-    for v in [dance, *relatives]:
+    for v in [dance, *compared]:
         if not low <= v["tempo_min"] < v["tempo_max"] <= high:
             sys.exit(f"{v['canonical']}: the tempo band does not fit the scale of {low} to {high} BPM")
         left = 100 * (v["tempo_min"] - low) / (high - low)
@@ -57,53 +66,130 @@ def tempo_chart(dance: dict, relatives: list[dict]) -> list[str]:
     return [*rows, "", "</div>"]
 
 
-def dance_page(entry: dict, examples: dict[str, dict]) -> str:
-    require(entry, PAGE_KEYS, str(entry.get("dance", "an entry")))
-    name = entry["dance"]
-    values = {v["canonical"]: v for pack, names in dances_by_pack().items()
-              for v in load(f"packs/{pack}/dances.yaml")["values"] if v["canonical"] in names}
-    if unknown := [n for n in (name, *entry["beside"]) if "tempo_min" not in values.get(n, {})]:
-        sys.exit(f"{DANCE_PAGES.name}: not a current dance with a tempo: {', '.join(unknown)}")
-    dance = values[name]
-    out = [f"# {name}", "", f"{entry['intro']} Wikipedia: {wikipedia_link(name)}.", "", '<div class="sdts-videos">']
+def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
+    out = [f"{entry['intro']} Wikipedia: {wikipedia_link(dance['canonical'])}.", ""]
+    if load(f"packs/{pack}/pack.yaml").get("validation") == REVIEW_PENDING:
+        out += ["⚠ No expert has confirmed the tags of this dance yet. "
+                f"[What this means]({DOCS_ROOT}model/vocabulary/dances/{pack}.md#{REVIEW_PENDING})", ""]
+    return out
+
+
+def videos_and_listening(entry: dict) -> list[str]:
     videos = entry["videos"]
-    if "modern" not in videos or videos.keys() - VIDEO_KINDS.keys():
-        sys.exit(f"{DANCE_PAGES.name}: {name} needs a modern video and may have an authentic one")
-    for kind in VIDEO_KINDS:
-        if kind in videos:
-            out += video_frame(videos[kind], kind)
-    out += ["</div>", "", "## What to listen for", "", '<div class="grid cards" markdown="1">', ""]
+    if unknown := videos.keys() - VIDEO_KINDS.keys():
+        sys.exit(f"{DANCE_PAGES.name}: {entry['dance']} has unknown videos: {', '.join(sorted(unknown))}")
+    frames = [line for kind in VIDEO_KINDS if kind in videos for line in video_frame(videos[kind], kind)]
+    out = ['<div class="sdts-videos">', *frames, "</div>", ""] if frames else []
+    out += ["## What to listen for", "", '<div class="grid cards" markdown="1">', ""]
     for point in entry["listen"]:
+        require(point, {"hear", "dance"}, f"a listening point of {entry['dance']}")
         out += [f"-   **{point['hear']}**", "", f"    {point['dance']}", ""]
-    out += ["</div>", "", "## How fast", "",
-            "Beats per minute on a social floor, beside dances that share music or dancers with it.", "",
-            *tempo_chart(dance, [values[n] for n in entry["beside"]]), "",
-            "## Which music", ""]
+    return [*out, "</div>", ""]
+
+
+def is_ballroom(dance: dict) -> bool:
+    return dance["tradition"].startswith("ballroom-")
+
+
+def neighbours(dance: dict, entry: dict, dances: dict[str, dict]) -> list[dict]:
+    """The dances that the tempo chart compares with this one."""
+    if unknown := [n for n in entry["beside"] if "tempo_min" not in dances.get(n, {})]:
+        sys.exit(f"{DANCE_PAGES.name}: {entry['dance']} stands beside dances without a tempo: {', '.join(unknown)}")
+    if entry["beside"] and "tempo_min" not in dance:
+        sys.exit(f"{DANCE_PAGES.name}: {entry['dance']} has no tempo, so `beside` must be empty")
+    return [dances[n] for n in entry["beside"]]
+
+
+def tempo(dance: dict, compared: list[dict]) -> list[str]:
+    if "tempo_min" not in dance:
+        return []
+    competition, social = "in ballroom competitions", "on a social floor"
+    here, elsewhere = (competition, social) if is_ballroom(dance) else (social, competition)
+    if not compared:
+        return ["## How fast", "", f"{dance['tempo_min']}–{dance['tempo_max']} beats per minute {here}.", ""]
+    note = f"Beats per minute {here}, beside dances that share music or dancers with it."
+    if others := [v["canonical"] for v in compared if is_ballroom(v) != is_ballroom(dance)]:
+        note += f" For {' and '.join(others)}, the numbers are those {elsewhere}."
+    return ["## How fast", "", note, "", *tempo_chart(dance, compared), ""]
+
+
+def track_frame(track: dict) -> list[str]:
+    """The recording, why it is an example of the dance, and its genre and rhythmic feel."""
+    name = html.escape(f"{track['artist']}: {track['title']}")
+    require(track, {"why"}, name, EXAMPLES)
+    ids = [found[1] for url in track["links"] if (found := YOUTUBE_LINK.fullmatch(url))]
+    if not ids:
+        sys.exit(f"{EXAMPLES.name}: {name} has no YouTube link")
+    why = html.escape(track["why"], quote=False)
+    tags = " · ".join(value_link(field, track[field], DOCS_ROOT) for field in ("genre", "rhythmic_feel"))
+    return ['<figure markdown="1">', player(ids[0], name),
+            f'<figcaption markdown="span">**{name}**<br>{why}<br>{tags}</figcaption>', "</figure>"]
+
+
+def music(dance: dict, example: dict | None) -> list[str]:
+    out = []
     if genres := dance.get("typical_genres"):
-        out += [" · ".join(value_link("genre", g, DOCS_ROOT) for g in genres), ""]
-    if name in examples:
-        out += [dance_table([examples[name]], DOCS_ROOT), ""]
-    names = " or ".join(f"`{n}`" for n in (name, *dance.get("aliases", [])))
-    out += ["## In the tag", "",
-            f"Write `{name}` in the field [Dance]({DOCS_ROOT}standard/fields/sdts/dance.md). A reader accepts {names}. "
-            f"The [vocabulary]({DOCS_ROOT}model/vocabulary/{terms('dances')[name][0]}) holds its description and code.", "",
-            "<!-- Generated by scripts/gen_dance_pages.py from data/dance-pages.yaml and data/vocabulary/. -->", ""]
-    return "\n".join(out)
+        out += [f"Typical genres: {' · '.join(value_link('genre', g, DOCS_ROOT) for g in genres)}", ""]
+    if example:
+        frames = [line for track in example["tracks"] for line in track_frame(track)]
+        lead = "A recording that shows" if len(example["tracks"]) == 1 else "Recordings that show"
+        out += [f"{lead} what dancers look for:", "",
+                '<div class="sdts-videos" markdown="1">', *frames, "</div>", ""]
+    return ["## Which music", "", *out] if out else []
+
+
+def in_the_tag(dance: dict, pack: str) -> list[str]:
+    name = dance["canonical"]
+    also = " or ".join(f"`{alias}`" for alias in dance.get("aliases") or [])
+    return ["## In the tag", "",
+            f"Write `{name}` in the field [Dance]({DOCS_ROOT}standard/fields/sdts/dance.md). "
+            + (f"Programs also understand {also}. " if also else "")
+            + f"See it in the [list of dances]({DOCS_ROOT}model/vocabulary/dances/{pack}.md#dance-{term_slug(name)}).", ""]
+
+
+def dance_page(dance: dict, pack: str, entry: dict, example: dict | None, dances: dict[str, dict]) -> str:
+    return "\n".join([
+        f"# {dance['canonical']}", "",
+        *introduction(dance, entry, pack),
+        *videos_and_listening(entry),
+        *tempo(dance, neighbours(dance, entry, dances)),
+        *music(dance, example),
+        *in_the_tag(dance, pack),
+        "<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->", ""])
+
+
+def page_entries(dances: dict[str, dict]) -> dict[str, dict]:
+    """Dance -> its hand-written entry; every current dance has exactly one."""
+    entries = {}
+    for entry in yaml.safe_load(DANCE_PAGES.read_text(encoding="utf-8")):
+        name = entry.get("dance", "an entry")
+        require(entry, PAGE_KEYS, name)
+        if name in entries:
+            sys.exit(f"{DANCE_PAGES.name}: {name} is listed more than once")
+        entries[name] = entry
+    if wrong := entries.keys() ^ dances.keys():
+        sys.exit(f"{DANCE_PAGES.name}: unknown dance or dance without an entry: {', '.join(sorted(wrong))}")
+    return entries
 
 
 def main() -> None:
-    entries = described_dances()
+    packs = {pack: [v for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)]
+             for pack in load("manifest.yaml")["packs"]}
+    dances = {v["canonical"]: v for values in packs.values() for v in values}
+    entries = page_entries(dances)
     examples = {e["dance"]: e for e in yaml.safe_load(EXAMPLES.read_text(encoding="utf-8"))["typical"]}
-    pages = {f"{term_slug(e['dance'])}.md": dance_page(e, examples) for e in entries}
-    if len(pages) != len(entries):
-        sys.exit(f"{DANCE_PAGES.name}: a dance is listed more than once")
+    pages = {f"{term_slug(v['canonical'])}.md":
+             dance_page(v, pack, entries[v["canonical"]], examples.get(v["canonical"]), dances)
+             for pack, values in packs.items() for v in values}
+    if len(pages) != len(dances):
+        sys.exit("two dances share the file name of a page")
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.md"):
         if old.name not in pages:
             old.unlink()
     for name, page in pages.items():
         (OUT / name).write_text(page, encoding="utf-8", newline="\n")
-    print(f"Wrote {len(pages)} dance pages")
+    print(f"Wrote {len(pages)} dance pages, {sum(bool(e['videos']) for e in entries.values())} of them with videos")
 
 
 if __name__ == "__main__":

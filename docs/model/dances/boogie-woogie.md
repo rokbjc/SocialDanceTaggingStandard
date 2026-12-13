@@ -1,0 +1,64 @@
+# Boogie Woogie
+
+A European partner dance from the swing family that developed in the 1940s. Partners face each other, mostly move along a line, and improvise quick footwork to boogie woogie, rock'n'roll and rhythm and blues. Wikipedia: [Boogie-woogie (dance)](https://en.wikipedia.org/wiki/Boogie-woogie_%28dance%29).
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/xMDKVor4RAU?start=0" title="Sondre and Tanya try out a dance floor (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Sondre and Tanya try out a dance floor (2025)</strong><br>One couple improvises in an empty hall before an evening event.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A rolling bass line**
+
+    The left hand of the piano, or the double bass, repeats a pattern that often has eight notes in each bar. It drives the bounce of the dance.
+
+-   **The right hand of the piano**
+
+    It plays quick, broken figures against the bass. Dancers can answer with small kicks and taps.
+
+-   **The same pattern on a new level**
+
+    In a twelve-bar blues the bass pattern moves up and comes back down. This tells dancers where they are in the verse.
+
+-   **Piano in one song, guitar in the next**
+
+    The dance is named after piano music, but people also dance it to rock'n'roll. A piano tune can make the steps roll, a hard guitar can make them sharper.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Jive (Ballroom), the numbers are those in ballroom competitions.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Boogie Woogie](../../model/dances/boogie-woogie.md "An energetic partner dance set to boogie woogie, rock&#x27;n&#x27;roll and rockabilly, with a strong European competitive scene (WRRC).") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:32.1%;width:25.0%"></span></span> <span>130–200</span>
+- [Rockabilly Jive](../../model/dances/rockabilly-jive.md "The social jive of the rockabilly and rock&#x27;n&#x27;roll scene, danced to medium and fast records of the 1950s and to the bands that revive them.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:21.4%"></span></span> <span>140–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:42.9%"></span></span> <span>120–240</span>
+- [Jive (Ballroom)](../../model/dances/jive-ballroom.md "The International Latin competition jive, codified in 1950s Britain from American jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks and flicks under a strict competition technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:45.7%;width:5.7%"></span></span> <span>168–184</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style — small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis) — relevant to swing in its pre-1960 form.") · [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")
+
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/PR6pHtiNT_k?start=0" title="Louis Jordan: Caldonia" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Louis Jordan: Caldonia**<br>The fast long-short beat drives the dancers' bounce and quick kicks. Several times the band stops for a shout, so couples can freeze and start again together when the beat returns.<br>[Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style — small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Boogie Woogie` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Boogie` or `Boogie Woogie Dance`. See it in the [list of dances](../../model/vocabulary/dances/swing.md#dance-boogie-woogie).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->
