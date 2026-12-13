@@ -1,3 +1,14 @@
+/* The theme hides the logo in the header of a narrow window. */
+.md-header__button.md-logo {
+  display: block;
+}
+
+.md-typeset .sdts-badge {
+  float: left;
+  width: 3rem;
+  margin: -0.3rem 0.8rem 0 0;
+}
+
 /* The heading inside a closed term reads as one line of a list. */
 .md-typeset details.sdts-term {
   margin: 0;
@@ -226,7 +237,8 @@
 
 [dir] .md-typeset .sdts-tempo li {
   display: grid;
-  grid-template-columns: 8rem 1fr;
+  grid-template-columns: 8rem 1fr 3.6rem;
+  gap: 0.5rem;
   align-items: center;
   margin: 0 0 0.3rem;
 }
@@ -240,14 +252,9 @@
 .md-typeset .sdts-tempo__band {
   position: absolute;
   height: 100%;
-  font-size: 0.65rem;
-  line-height: 1.3rem;
-  text-align: center;
-  white-space: nowrap;
   background: var(--md-default-fg-color--lightest);
 }
 
 .md-typeset .sdts-tempo__this {
-  color: #fff;
   background: #b55a0c;
 }

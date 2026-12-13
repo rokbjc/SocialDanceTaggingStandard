@@ -11,20 +11,27 @@ import sys
 
 import yaml
 from gen_field_docs import ROOT
-from gen_start_page import EXAMPLES, dance_table, dances_by_pack, value_link
+from gen_start_page import DANCE_PAGES, EXAMPLES, dance_table, dances_by_pack, described_dances, terms, value_link
 from gen_vocab_docs import load, wikipedia_link
 from gen_vocab_docs import slug as term_slug
 
-DANCES = ROOT / "data" / "dance-pages.yaml"
 OUT = ROOT / "docs" / "model" / "dances"
 DOCS_ROOT = "../../"
 VIDEO_KINDS = {"authentic": "Then", "modern": "Now"}
-TEMPO_SCALE = (60, 320)
+TEMPO_SCALE = (40, 320)
+PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
+VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
+
+
+def require(entry: dict, keys: set[str], where: str) -> None:
+    if missing := keys - entry.keys():
+        sys.exit(f"{DANCE_PAGES.name}: {where} lacks {', '.join(sorted(missing))}")
 
 
 def video_frame(video: dict, kind: str) -> list[str]:
+    require(video, VIDEO_KEYS, f"a video ({kind})")
     if any(not re.fullmatch(r"[\w-]{11}", video[key]) for key in ("id", "spare")):
-        sys.exit(f"{DANCES.name}: {video['title']!r} needs YouTube ids of 11 characters")
+        sys.exit(f"{DANCE_PAGES.name}: {video['title']!r} needs YouTube ids of 11 characters")
     title = html.escape(f"{video['title']} ({video['year']})")
     return ["<figure>",
             f'<iframe src="https://www.youtube-nocookie.com/embed/{video["id"]}?start={int(video["start"])}" title="{title}" '
@@ -35,7 +42,7 @@ def video_frame(video: dict, kind: str) -> list[str]:
 
 
 def tempo_chart(dance: dict, relatives: list[dict]) -> list[str]:
-    """The tempo band of the dance above the bands of the other partner dances of its pack."""
+    """The tempo band of the dance above the bands of the dances it is compared with."""
     low, high = TEMPO_SCALE
     rows = ['<div class="sdts-tempo" markdown="1">', ""]
     for v in [dance, *relatives]:
@@ -45,43 +52,51 @@ def tempo_chart(dance: dict, relatives: list[dict]) -> list[str]:
         width = 100 * (v["tempo_max"] - v["tempo_min"]) / (high - low)
         this = " sdts-tempo__this" if v is dance else ""
         rows.append(f'- {value_link("dance", v["canonical"], DOCS_ROOT)} <span class="sdts-tempo__track">'
-                    f'<span class="sdts-tempo__band{this}" style="left:{left:.1f}%;width:{width:.1f}%">'
-                    f'{v["tempo_min"]}–{v["tempo_max"]}</span></span>')
+                    f'<span class="sdts-tempo__band{this}" style="left:{left:.1f}%;width:{width:.1f}%"></span></span> '
+                    f'<span>{v["tempo_min"]}–{v["tempo_max"]}</span>')
     return [*rows, "", "</div>"]
 
 
 def dance_page(entry: dict, examples: dict[str, dict]) -> str:
+    require(entry, PAGE_KEYS, str(entry.get("dance", "an entry")))
     name = entry["dance"]
-    pack = next((p for p, names in dances_by_pack().items() if name in names), None)
-    if pack is None:
-        sys.exit(f"{DANCES.name}: {name!r} is not a current dance")
-    values = {v["canonical"]: v for v in load(f"packs/{pack}/dances.yaml")["values"]}
+    values = {v["canonical"]: v for pack, names in dances_by_pack().items()
+              for v in load(f"packs/{pack}/dances.yaml")["values"] if v["canonical"] in names}
+    if unknown := [n for n in (name, *entry["beside"]) if "tempo_min" not in values.get(n, {})]:
+        sys.exit(f"{DANCE_PAGES.name}: not a current dance with a tempo: {', '.join(unknown)}")
     dance = values[name]
-    relatives = [values[n] for n in dances_by_pack()[pack] if n != name and "partner" in values[n]["family"]]
     out = [f"# {name}", "", f"{entry['intro']} Wikipedia: {wikipedia_link(name)}.", "", '<div class="sdts-videos">']
+    videos = entry["videos"]
+    if "modern" not in videos or videos.keys() - VIDEO_KINDS.keys():
+        sys.exit(f"{DANCE_PAGES.name}: {name} needs a modern video and may have an authentic one")
     for kind in VIDEO_KINDS:
-        out += video_frame(entry["videos"][kind], kind)
+        if kind in videos:
+            out += video_frame(videos[kind], kind)
     out += ["</div>", "", "## What to listen for", "", '<div class="grid cards" markdown="1">', ""]
     for point in entry["listen"]:
         out += [f"-   **{point['hear']}**", "", f"    {point['dance']}", ""]
     out += ["</div>", "", "## How fast", "",
-            "Beats per minute on a social floor, beside the other partner dances of the family.", "",
-            *tempo_chart(dance, relatives), "",
-            "## Which music", "",
-            " · ".join(value_link("genre", g, DOCS_ROOT) for g in dance["typical_genres"]), ""]
+            "Beats per minute on a social floor, beside dances that share music or dancers with it.", "",
+            *tempo_chart(dance, [values[n] for n in entry["beside"]]), "",
+            "## Which music", ""]
+    if genres := dance.get("typical_genres"):
+        out += [" · ".join(value_link("genre", g, DOCS_ROOT) for g in genres), ""]
     if name in examples:
         out += [dance_table([examples[name]], DOCS_ROOT), ""]
     names = " or ".join(f"`{n}`" for n in (name, *dance.get("aliases", [])))
     out += ["## In the tag", "",
-            f"Write `{name}` in the field [Dance]({DOCS_ROOT}standard/fields/sdts/dance.md). A reader accepts {names}.", "",
+            f"Write `{name}` in the field [Dance]({DOCS_ROOT}standard/fields/sdts/dance.md). A reader accepts {names}. "
+            f"The [vocabulary]({DOCS_ROOT}model/vocabulary/{terms('dances')[name][0]}) holds its description and code.", "",
             "<!-- Generated by scripts/gen_dance_pages.py from data/dance-pages.yaml and data/vocabulary/. -->", ""]
     return "\n".join(out)
 
 
 def main() -> None:
-    entries = yaml.safe_load(DANCES.read_text(encoding="utf-8"))
+    entries = described_dances()
     examples = {e["dance"]: e for e in yaml.safe_load(EXAMPLES.read_text(encoding="utf-8"))["typical"]}
     pages = {f"{term_slug(e['dance'])}.md": dance_page(e, examples) for e in entries}
+    if len(pages) != len(entries):
+        sys.exit(f"{DANCE_PAGES.name}: a dance is listed more than once")
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.md"):
         if old.name not in pages:

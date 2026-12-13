@@ -1,20 +1,22 @@
 # The hand-written part of a dance page; scripts/gen_dance_pages.py adds tempo, music and tracks from the vocabulary.
-# `videos`: `authentic` shows the dancers of the era, `modern` shows today's dancers. Both show social
+# `videos`: `authentic` is the footage closest to the golden age of the dance, `modern` shows today's dancers. Both show social
 # dancing that an ordinary couple can do: no aerials, no choreography, no contest. `spare` replaces `id` when the
-# video disappears. `start` is in seconds.
+# video disappears. `start` is in seconds. A dance without social footage of its era has no `authentic` video.
+# `beside`: the dances in the tempo chart.
 
 - dance: Lindy Hop
   intro: >-
     A partner dance from Harlem's Savoy Ballroom. Partners swing away from each other and back, and each of them
     improvises to the band.
+  beside: [Balboa, Collegiate Shag, St. Louis Shag, Jive]
   videos:
     authentic:
-      id: CV459PNdj2s
-      spare: ByEzObz2BDw
-      start: 8
-      title: The Spirit Moves
-      year: 1950–51
-      caption: Dancers of the Savoy Ballroom, filmed by Mura Dehn. Mostly one couple at a time, with the others watching.
+      id: yxlU_zq0L_A
+      spare: CV459PNdj2s
+      start: 0
+      title: Teenagers in Chapel Hill, North Carolina
+      year: 1939
+      caption: They dance on a lawn while their friends look on. The film is only 23 seconds long.
     modern:
       id: 1CyELFP2uLo
       spare: FelMi3_D9m4
@@ -31,3 +33,109 @@
       dance: The tune is built of eight-bar sections. Dancers save a big move for the moment when a new one starts.
     - hear: Brass and saxophones that answer each other
       dance: One section asks, the other replies. Partners do the same with their steps.
+
+- dance: Tango (Argentino)
+  intro: >-
+    A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise
+    every step.
+  beside: [Vals, Milonga, Canyengue, Tango (International)]
+  videos:
+    modern:
+      id: AllO_Ig7hS0
+      spare: y9BBPvozBZY
+      start: 134
+      title: La Rosa Milonga at El Beso, Buenos Aires
+      year: 2024
+      caption: A full floor, small steps and a close embrace.
+  listen:
+    - hear: A beat without drums
+      dance: Most tango orchestras have no drummer. Piano, double bass and bandoneons mark the beat, and the dancers walk on it.
+    - hear: The bandoneon
+      dance: This relative of the accordion gives tango its voice. It bites on the beat or holds a long, sad note.
+    - hear: Sharp beats or a singing line
+      dance: Some orchestras play short, sharp beats, others long melodies. Many change within one tango, and the walk changes with them.
+    - hear: Two chords at the end
+      dance: Most tangos close with two chords that dancers call "chan chan". Each orchestra plays them in its own way.
+
+- dance: Blues
+  intro: >-
+    A family of African American dances that grew up with blues music in juke joints, at house parties and in ballrooms.
+    Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern.
+  beside: [Slow Drag, West Coast Swing, Lindy Hop]
+  videos:
+    authentic:
+      id: xQc2GrKe-Kk
+      spare: yybdYajDsGc
+      start: 58
+      title: The Spirit Moves
+      year: about 1950
+      caption: Dancers of the Savoy Ballroom, filmed in a studio by Mura Dehn.
+    modern:
+      id: Vg2cohsSvlI
+      spare: w2mSIPB0ijA
+      start: 10
+      title: Social nights at Fair City Blues, Dublin
+      year: 2016
+      caption: Several evenings with live players and full rooms.
+  listen:
+    - hear: A slow, heavy beat
+      dance: Knees and hips sink into every beat, also when the feet stand still. Many slow blues also split the beat into three.
+    - hear: Twelve bars, and again from the start
+      dance: In many songs the singer sings a line, repeats it and then answers it. Dancers hear when the twelve bars are about to end.
+    - hear: A voice, then a guitar
+      dance: An instrument often answers the sung line. Partners can leave each other room in the same way.
+    - hear: Notes that bend
+      dance: Voice, guitar and harmonica slide into a note. Dancers can stretch a movement with it.
+
+- dance: Hustle
+  intro: >-
+    A partner dance that Puerto Rican teenagers started in the Bronx in the early 1970s and the disco clubs of New York
+    made famous. Partners keep changing places, fast and smooth, and the follower spins a lot.
+  beside: [West Coast Swing, Carolina Shag, Cha-Cha-Cha]
+  videos:
+    modern:
+      id: je8TtjrQ4LE
+      spare: V-Gslfkk05g
+      start: 6
+      title: Hustle Club at the Imperial Ballroom, New York
+      year: 2023
+      caption: Many couples share a busy club floor.
+  listen:
+    - hear: A bass drum on every beat
+      dance: It is equally strong on all four beats, and beat one hardly stands out. A pattern can start on any of them.
+    - hear: A hiss between the beats
+      dance: The open hi-hat sounds halfway between two drum beats. The quick "and" of the step falls there.
+    - hear: Bars of four under a step of three
+      dance: The basic step takes three beats. After twelve beats the step and the bar start together again.
+    - hear: A break
+      dance: The melody stops and the drums go on alone. Many dancers use it for a long spin or a stop.
+
+- dance: Rockabilly Jive
+  intro: >-
+    The main partner dance of the rockabilly and rock'n'roll scene; many dancers there simply call it jive. They dance to
+    records of the 1950s and to bands that play this music today.
+  beside: [Boogie Woogie, Jive, Jive (Ballroom), Lindy Hop]
+  videos:
+    authentic:
+      id: Xz3DWDMCB-E
+      spare: v6oILT3dGWU
+      start: 0
+      title: A British youth club
+      year: 1950s
+      caption: Young people jive in everyday clothes. The film is almost silent.
+    modern:
+      id: F4pfygWpMUY
+      spare: H7ZmI7bMPm8
+      start: 0
+      title: Rhythm Riot weekender, England
+      year: 2022
+      caption: Couples of all ages jive to a live rhythm and blues band.
+  listen:
+    - hear: A bass that clicks
+      dance: The player pulls the strings of the double bass so hard that they snap back on the wood. The click drives the music, even without drums.
+    - hear: Accents on two and four
+      dance: Snare drum and guitar push the second and the fourth beat. This backbeat gives the dance its lift.
+    - hear: A band that stops
+      dance: The singer goes on alone for a moment. Some dancers freeze and start again with the band, others dance through.
+    - hear: A guitar solo
+      dance: The singer rests, and the guitar takes over for about a verse. Many dancers answer with livelier moves.

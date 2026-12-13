@@ -2,7 +2,7 @@
 """Generate the marked parts of the start page (docs/README.md), its pictures (docs/images/) and the page
 of typical tracks (docs/model/typical-tracks.md).
 
-Sources: data/example-tracks.yaml, data/fields.yaml and data/vocabulary/. The text of the start page outside
+Sources: data/example-tracks.yaml, data/dance-pages.yaml, data/fields.yaml and data/vocabulary/. The text of the start page outside
 the marker comments is written by hand.
 """
 from __future__ import annotations
@@ -25,6 +25,7 @@ from gen_vocab_docs import slug as term_slug
 START_PAGE = ROOT / "docs" / "README.md"
 PICTURES = ROOT / "docs" / "images"
 EXAMPLES = ROOT / "data" / "example-tracks.yaml"
+DANCE_PAGES = ROOT / "data" / "dance-pages.yaml"
 TRACKS_PAGE = ROOT / "docs" / "model" / "typical-tracks.md"
 # Site -> (name, attributes of the link); docs/javascripts/sdts-player.js opens the YouTube window.
 SITES = {"www.youtube.com": ("YouTube", 'target="sdts-youtube"'),
@@ -91,12 +92,20 @@ def terms(dimension: str) -> dict[str, tuple[str, str]]:
     return found
 
 
+@functools.cache
+def described_dances() -> list[dict]:
+    """The dances that have a page of their own."""
+    return yaml.safe_load(DANCE_PAGES.read_text(encoding="utf-8"))
+
+
 def value_link(field_id: str, value: str, docs_root: str = "") -> str:
     dimension = backing_dimension(field_id)
     if dimension is None or value not in terms(dimension):
         sys.exit(f"{EXAMPLES.name}: {value!r} is not a canonical value of the field {field_id}")
     page, description = terms(dimension)[value]
-    return link(value, f"{docs_root}model/vocabulary/{page}", first_sentence(description))
+    own_page = dimension == "dances" and any(d["dance"] == value for d in described_dances())
+    target = f"model/dances/{term_slug(value)}.md" if own_page else f"model/vocabulary/{page}"
+    return link(value, docs_root + target, first_sentence(description))
 
 
 def featured_track(track: dict) -> str:

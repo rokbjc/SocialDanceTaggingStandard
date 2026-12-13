@@ -4,8 +4,8 @@ A partner dance from Harlem's Savoy Ballroom. Partners swing away from each othe
 
 <div class="sdts-videos">
 <figure>
-<iframe src="https://www.youtube-nocookie.com/embed/CV459PNdj2s?start=8" title="The Spirit Moves (1950–51)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption><strong>Then: The Spirit Moves (1950–51)</strong><br>Dancers of the Savoy Ballroom, filmed by Mura Dehn. Mostly one couple at a time, with the others watching.</figcaption>
+<iframe src="https://www.youtube-nocookie.com/embed/yxlU_zq0L_A?start=0" title="Teenagers in Chapel Hill, North Carolina (1939)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: Teenagers in Chapel Hill, North Carolina (1939)</strong><br>They dance on a lawn while their friends look on. The film is only 23 seconds long.</figcaption>
 </figure>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/1CyELFP2uLo?start=401" title="A social night at Emerald Swing, Dublin (2026)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
@@ -37,15 +37,15 @@ A partner dance from Harlem's Savoy Ballroom. Partners swing away from each othe
 
 ## How fast
 
-Beats per minute on a social floor, beside the other partner dances of the family.
+Beats per minute on a social floor, beside dances that share music or dancers with it.
 
 <div class="sdts-tempo" markdown="1">
 
-- [Lindy Hop](../../model/vocabulary/dances/swing.md#dance-lindy-hop "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:23.1%;width:46.2%">120–240</span></span>
-- [Balboa](../../model/vocabulary/dances/swing.md#dance-balboa "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:46.2%;width:46.2%">180–300</span></span>
-- [Collegiate Shag](../../model/vocabulary/dances/swing.md#dance-collegiate-shag "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:46.2%;width:26.9%">180–250</span></span>
-- [St. Louis Shag](../../model/vocabulary/dances/swing.md#dance-st-louis-shag "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:53.8%;width:38.5%">200–300</span></span>
-- [Jive](../../model/vocabulary/dances/swing.md#dance-jive "The social jive: the improvised European partner dance that grew out of the American jitterbug in the 1940s, danced to swing, jump blues and early rock&#x27;n&#x27;roll.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:34.6%;width:23.1%">150–210</span></span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:42.9%"></span></span> <span>120–240</span>
+- [Balboa](../../model/vocabulary/dances/swing.md#dance-balboa "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:42.9%"></span></span> <span>180–300</span>
+- [Collegiate Shag](../../model/vocabulary/dances/swing.md#dance-collegiate-shag "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:25.0%"></span></span> <span>180–250</span>
+- [St. Louis Shag](../../model/vocabulary/dances/swing.md#dance-st-louis-shag "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:35.7%"></span></span> <span>200–300</span>
+- [Jive](../../model/vocabulary/dances/swing.md#dance-jive "The social jive: the improvised European partner dance that grew out of the American jitterbug in the 1940s, danced to swing, jump blues and early rock&#x27;n&#x27;roll.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:21.4%"></span></span> <span>150–210</span>
 
 </div>
 
@@ -55,10 +55,10 @@ Beats per minute on a social floor, beside the other partner dances of the famil
 
 | [Dance](../../standard/fields/sdts/dance.md "Filter the library into per-dance pools and build for the room in front of you — &#x27;give me Lindy at 180&#x27;, &#x27;a blues set&#x27;.") | [Genre](../../standard/fields/id3/genre.md "Reason about a track&#x27;s era/character, seed dance + mood expectations, and build style-coherent or deliberately-contrasting blocks.") | [Rhythmic Feel](../../standard/fields/sdts/rhythmic_feel.md "Hold or deliberately switch the groove (shuffle vs straight vs slow-drag) — the main blues flow lever beyond tempo.") | Tracks |
 |---|---|---|---|
-| [Lindy Hop](../../model/vocabulary/dances/swing.md#dance-lindy-hop "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") | [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") | [Jazz Swing 8ths](../../model/vocabulary/rhythmic_feel.md#jazz-swing-8ths "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") | *From relaxed to very fast:*<br>Count Basie: Shiny Stockings <a href="https://www.youtube.com/watch?v=YWqbQDjLK44" target="sdts-youtube">YouTube&nbsp;↗</a><br>Jimmie Lunceford: For Dancers Only <a href="https://www.youtube.com/watch?v=KV1VeiySrZA" target="sdts-youtube">YouTube&nbsp;↗</a><br>Count Basie: Jumpin' at the Woodside <a href="https://www.youtube.com/watch?v=177ORdcstWM" target="sdts-youtube">YouTube&nbsp;↗</a> |
+| [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") | [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") | [Jazz Swing 8ths](../../model/vocabulary/rhythmic_feel.md#jazz-swing-8ths "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") | *From relaxed to very fast:*<br>Count Basie: Shiny Stockings <a href="https://www.youtube.com/watch?v=YWqbQDjLK44" target="sdts-youtube">YouTube&nbsp;↗</a><br>Jimmie Lunceford: For Dancers Only <a href="https://www.youtube.com/watch?v=KV1VeiySrZA" target="sdts-youtube">YouTube&nbsp;↗</a><br>Count Basie: Jumpin' at the Woodside <a href="https://www.youtube.com/watch?v=177ORdcstWM" target="sdts-youtube">YouTube&nbsp;↗</a> |
 
 ## In the tag
 
-Write `Lindy Hop` in the field [Dance](../../standard/fields/sdts/dance.md). A reader accepts `Lindy Hop` or `Lindy`.
+Write `Lindy Hop` in the field [Dance](../../standard/fields/sdts/dance.md). A reader accepts `Lindy Hop` or `Lindy`. The [vocabulary](../../model/vocabulary/dances/swing.md#dance-lindy-hop) holds its description and code.
 
 <!-- Generated by scripts/gen_dance_pages.py from data/dance-pages.yaml and data/vocabulary/. -->

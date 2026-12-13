@@ -36,7 +36,12 @@ nav:
       - Typical tracks: model/typical-tracks.md
       - Dances:
           - Overview: model/vocabulary/dances.md
-          - Lindy Hop: model/dances/lindy-hop.md
+          - Dance pages:
+              - Lindy Hop: model/dances/lindy-hop.md
+              - Tango (Argentino): model/dances/tango-argentino.md
+              - Blues: model/dances/blues.md
+              - Hustle: model/dances/hustle.md
+              - Rockabilly Jive: model/dances/rockabilly-jive.md
           - Swing: model/vocabulary/dances/swing.md
           - Blues: model/vocabulary/dances/blues.md
           - Tango (Argentine): model/vocabulary/dances/tango.md
