@@ -27,4 +27,12 @@ public static class VorbisFields
     public static readonly VorbisFieldName Grouping = new("GROUPING");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Year"/> field.</summary>
     public static readonly VorbisFieldName Year = new("DATE");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.AlbumArtist"/> field.</summary>
+    public static readonly VorbisFieldName AlbumArtist = new("ALBUMARTIST");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Composer"/> field.</summary>
+    public static readonly VorbisFieldName Composer = new("COMPOSER");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Lyricist"/> field.</summary>
+    public static readonly VorbisFieldName Lyricist = new("LYRICIST");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Label"/> field.</summary>
+    public static readonly VorbisFieldName Label = new("LABEL");
 }

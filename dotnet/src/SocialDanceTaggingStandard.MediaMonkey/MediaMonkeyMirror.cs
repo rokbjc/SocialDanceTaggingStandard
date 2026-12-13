@@ -24,7 +24,7 @@ public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
 
     /// <summary>Bridges an already-open file.</summary>
     /// <param name="file">The open file: an <see cref="Id3File"/> or a container that keeps MediaMonkey's columns in
-    /// its <see cref="ISdtsContainer.UserText"/> region (MP4, Ogg). Any other container of an MP3 file throws
+    /// its <see cref="ISdtsContainer.UserText"/> region (MP4, Ogg, FLAC). Any other container of an MP3 file throws
     /// <see cref="ArgumentException"/>.</param>
     /// <param name="options">Sync policy; defaults to <see cref="MirrorSyncOptions.Default"/>.</param>
     /// <param name="translator">Value translator; defaults to identity (pass-through, no taxonomy).</param>

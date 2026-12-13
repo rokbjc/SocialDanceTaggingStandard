@@ -7,13 +7,13 @@
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
-| **Values** | milliseconds — length of the intro before the groove lands (derived from FS_BEATS/segments, human-confirmable) |
+| **Values** | milliseconds from the start of the file to the first beat of the danceable groove (derived from FS_BEATS/segments, human-confirmable) |
 | **Tag** | `TXXX:SDTS_INTRO_DURATION` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Structure & cueing · SDTS-defined |
+| **Status** | active · Structure & cueing · SDTS-defined |
 
-How long the intro runs before the danceable groove lands, in ms. DESCRIPTIVE — not a trim instruction (that is playback_start) — so the editor/player can flag a long talky/rubato/count-in intro. Auto-derivable from the beat grid (time to the first strong downbeat).
+How long the intro runs before the danceable groove lands, in ms. DESCRIPTIVE — not a trim instruction (that is playback_start) — so the editor/player can flag a long talky/rubato/count-in intro. The value marks the first beat of the groove, not an earlier downbeat of a rubato or sung introduction; a beat grid can only suggest it.
 
-**Values.** non-negative integer milliseconds — how long until the danceable groove starts. 0 = drops straight in. The player MAY flag an 'uncomfortably long' intro above a threshold.
+**Values.** non-negative integer milliseconds, counted from the start of the file: leading silence counts, and playback_start does not shift the value. 0 = the groove starts at once. Absent = unknown. The player MAY flag an 'uncomfortably long' intro above a threshold.
 
 **Examples.** ✓ `0` · `4200` · `12000`
 

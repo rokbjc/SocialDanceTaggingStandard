@@ -4,9 +4,9 @@
 # (v1.0)". The stamps 0.1.0 (packages, dotnet/Directory.Build.props) and 0.1.0-draft (spec, data/fields.yaml)
 # are the present versions of the two streams in docs/standard/versioning.md, not a release target, and no
 # release is tagged.
-# Later work: no source names a later version, but three items are called deferred or roadmap -
+# Later work: no source names a later version, but two items are called deferred or roadmap -
 # requirements/standard.md STD-F-11 and data/vocabulary/manifest.yaml `deferred_dance_families` (dance packs),
-# README.md §"Non-goals & roadmap" (FLAC support, promoting `proposed` fields). Their rows
-# (STD-ROADMAP-01, STD-ROADMAP-02, LIB-ROADMAP-01) carry `release: post-v1.0`, a placeholder label for
+# README.md §"Non-goals & roadmap" (promoting `proposed` fields). Their rows
+# (STD-ROADMAP-01, STD-ROADMAP-02) carry `release: post-v1.0`, a placeholder label for
 # "after the current release", not a planned version number.
 current: v1.0

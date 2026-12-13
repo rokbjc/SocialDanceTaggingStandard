@@ -55,8 +55,9 @@ original_title: { type: string, cardinality: single }   # free text: a work titl
 lyric_language: { type: string, cardinality: multi, delimiter: "; ", pattern: "instrumental|[a-z]{2}",
                   bad_examples: [ { value: "English", error: no_match } ] }
 confirmation_gates: { type: composite, cardinality: multi, delimiter: "; ",
-                      pattern: "[A-Za-z][A-Za-z0-9]*:[0-9]+(:[0-9a-f]{4})?",
-                      bad_examples: [ { value: "BPM", error: no_match }, { value: "BPM:1:ZZZZ", error: no_match } ] }
+                      pattern: "[A-Za-z][A-Za-z0-9_]*:[1-9][0-9]*(:[0-9a-f]{4})?",
+                      bad_examples: [ { value: "bpm", error: no_match }, { value: "bpm:0", error: no_match },
+                                      { value: "bpm:1:ZZZZ", error: no_match } ] }
 # The trailing '(:[^;]*)?' is the reserved per-region source/confidence extension (data/fields.yaml
 # allowed_values): a forward-compatible reader must accept extra ':'-delimited fields, not reject them.
 # Ordering (start < end) is NOT checkable per value here — this validator sees one value's shape only.

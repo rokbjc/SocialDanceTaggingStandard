@@ -45,7 +45,7 @@ CATEGORIES = [
     ("taxonomy-core-a", "Taxonomy — core (A)"),
     ("taxonomy-core-b", "Taxonomy — core (B)"),
     ("measured-confirmation", "Measured & confirmation"),
-    ("proposed-tempo-structure", "Proposed — tempo & structure"),
+    ("tempo-structure", "Tempo & structure"),
     ("proposed-dance-semantic", "Proposed — dance semantics"),
     ("proposed-content-provenance", "Proposed — content & provenance"),
 ]

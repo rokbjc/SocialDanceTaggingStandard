@@ -5,6 +5,7 @@
     <Project Path="src/SocialDanceTaggingStandard.Id3/SocialDanceTaggingStandard.Id3.csproj" />
     <Project Path="src/SocialDanceTaggingStandard.Mp4/SocialDanceTaggingStandard.Mp4.csproj" />
     <Project Path="src/SocialDanceTaggingStandard.Vorbis/SocialDanceTaggingStandard.Vorbis.csproj" />
+    <Project Path="src/SocialDanceTaggingStandard.Files/SocialDanceTaggingStandard.Files.csproj" />
     <Project Path="src/SocialDanceTaggingStandard.MediaMonkey/SocialDanceTaggingStandard.MediaMonkey.csproj" />
   </Folder>
   <Folder Name="/tests/">
@@ -14,6 +15,7 @@
     <Project Path="tests/SocialDanceTaggingStandard.Id3.Tests/SocialDanceTaggingStandard.Id3.Tests.csproj" />
     <Project Path="tests/SocialDanceTaggingStandard.Mp4.Tests/SocialDanceTaggingStandard.Mp4.Tests.csproj" />
     <Project Path="tests/SocialDanceTaggingStandard.Vorbis.Tests/SocialDanceTaggingStandard.Vorbis.Tests.csproj" />
+    <Project Path="tests/SocialDanceTaggingStandard.Files.Tests/SocialDanceTaggingStandard.Files.Tests.csproj" />
     <Project Path="tests/SocialDanceTaggingStandard.MediaMonkey.Tests/SocialDanceTaggingStandard.MediaMonkey.Tests.csproj" />
   </Folder>
   <Folder Name="/samples/">

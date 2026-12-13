@@ -20,7 +20,7 @@ internal static class MergeGuardedByGates
         {
             ["SDTS_DANCES"] = "Lindy Hop",
             ["SDTS_RHYTHMIC_FEEL"] = "Jazz Swing 8ths",
-            ["SDTS_CONFIRMATION_GATES"] = $"Genres:1:{StableHash.Of("Swing; Big Band").Substring(0, 4)}",
+            ["SDTS_CONFIRMATION_GATES"] = $"genre:1:{StableHash.Of("Swing; Big Band").Substring(0, 4)}",
         });
         var youtube = new Copy("YtMusic.mp3", 128, new Dictionary<string, string?>(StringComparer.Ordinal)
         {

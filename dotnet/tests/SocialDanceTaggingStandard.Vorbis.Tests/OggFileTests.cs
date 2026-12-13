@@ -183,14 +183,44 @@ public sealed class OggFileTests : IDisposable
     }
 
     [Fact]
+    public void Credits_AreRepeatedFields()
+    {
+        SyntheticOpus.Write(_file, "PERFORMER=Old Name");
+
+        SdtsFile.EditOgg(_file, sdts =>
+        {
+            sdts.Container.InvolvedPeople =
+                [new("producer", "A"), new("mixer", "B"), new("DJ-mix", "C"), new("mastering engineer", "D"), new("producer", " ")];
+            sdts.Container.MusicianCredits = [new("piano", "E"), new("bass", "F")];
+        });
+
+        Assert.Equal(
+            ["DJMIXER=C", "INVOLVEDPEOPLE=D (mastering engineer)", "MIXER=B", "PERFORMER=E (piano)", "PERFORMER=F (bass)", "PRODUCER=A"],
+            SyntheticOpus.ReadComments(_file).Order(StringComparer.Ordinal));
+    }
+
+    [Theory]
+    [InlineData("Count Basie (piano)", "Count Basie", "piano")]
+    [InlineData("Count Basie", "Count Basie", "")]
+    [InlineData("A (B) (piano (left hand))", "A (B)", "piano (left hand)")]
+    [InlineData("(piano)", "(piano)", "")]
+    [InlineData("A(piano)", "A(piano)", "")]
+    [InlineData("A piano)", "A piano)", "")]
+    public void APerformerField_SplitsIntoPersonAndInstrument(string text, string person, string instrument)
+    {
+        SyntheticOpus.Write(_file, $"PERFORMER={text}");
+        using var file = new OggFile(_file);
+
+        Assert.Equal([new MusicianCredit(instrument, person)], file.MusicianCredits);
+    }
+
+    [Fact]
     public void ValuesWithoutAHome_AreRefused()
     {
         SyntheticOpus.Write(_file);
         using var file = new OggFile(_file);
 
         Assert.Throws<NotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
-        Assert.Throws<NotSupportedException>(() => file.InvolvedPeople = [new InvolvedPerson("producer", "x")]);
-        Assert.Throws<NotSupportedException>(() => file.MusicianCredits = [new MusicianCredit("piano", "x")]);
         Assert.Throws<ArgumentException>(() => file.UserText.Set(new TagKey("A=B"), "x"));
     }
 }

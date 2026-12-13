@@ -6,9 +6,9 @@ namespace SocialDanceTaggingStandard.Samples;
 /// <summary>
 /// Scenario 7 — portable cue points. A social DJ wants tracks to drop straight into the groove and to
 /// cut a long applause tail. JRiver ([Playback Range]) and iTunes (Start/Stop Time) do this but keep it
-/// in their own database, so it is lost the moment the file moves machines. The proposed SDTS cue
+/// in their own database, so it is lost the moment the file moves machines. The SDTS cue
 /// fields write it to the file as plain TXXX scalars, so it travels with the track.
-/// (These fields are status: proposed in data/fields.yaml — the descriptions below are their planned home.)
+/// (outro_duration, ending_type and fade_in_duration are still status: proposed in data/fields.yaml.)
 /// </summary>
 internal static class CuePoints
 {
@@ -31,7 +31,7 @@ internal static class CuePoints
     {
         try
         {
-            SdtsFile.Edit(file, f =>
+            SdtsFile.EditId3(file, f =>
             {
                 f.PlaybackStart = TimeSpan.FromSeconds(8);
                 f.EndingType = EndingType.Definitive;

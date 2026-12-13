@@ -432,7 +432,7 @@ def main():
     errors += private_frame_errors(fields_doc.get("reference_impl_private", []))
     ids = [f["id"] for f in fields_doc.get("fields", [])]
     seen = set()
-    for fid in ids:
+    for fid in ids + [f["id"] for f in fields_doc.get("standard_fields", [])]:
         if fid in seen:
             errors.append(f"fields.yaml: duplicate field id '{fid}'")
         seen.add(fid)

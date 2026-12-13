@@ -24,12 +24,7 @@ public static class SyntheticOpus
     public static void Write(FileInfo file, params string[] comments)
     {
         byte[] head = [.. "OpusHead"u8, 1, 2, 0, 0, .. UInt(48_000), 0, 0, 0];
-        byte[] vendor = "synthetic"u8.ToArray();
-        byte[] tags =
-        [
-            .. Encoding.ASCII.GetBytes(TagSignature), .. UInt((uint)vendor.Length), .. vendor, .. UInt((uint)comments.Length),
-            .. comments.Select(Encoding.UTF8.GetBytes).SelectMany(comment => (byte[])[.. UInt((uint)comment.Length), .. comment]),
-        ];
+        byte[] tags = [.. Encoding.ASCII.GetBytes(TagSignature), .. VorbisCommentBlock.Build(comments)];
         File.WriteAllBytes(file.FullName,
         [
             .. Page(FirstPage, 0, 0, head),
@@ -39,23 +34,8 @@ public static class SyntheticOpus
     }
 
     /// <summary>The comments in file order, after checking the checksum and number of every page.</summary>
-    public static IReadOnlyList<string> ReadComments(FileInfo file)
-    {
-        byte[] packet = ReadPackets(file)[1];
-        int position = TagSignature.Length;
-        position += sizeof(uint) + ReadLength(packet, position);
-        int count = ReadLength(packet, position);
-        position += sizeof(uint);
-        var comments = new List<string>();
-        for (int i = 0; i < count; i++)
-        {
-            int length = ReadLength(packet, position);
-            comments.Add(Encoding.UTF8.GetString(packet, position + sizeof(uint), length));
-            position += sizeof(uint) + length;
-        }
-
-        return comments;
-    }
+    public static IReadOnlyList<string> ReadComments(FileInfo file) =>
+        VorbisCommentBlock.Read(ReadPackets(file)[1].AsSpan(TagSignature.Length));
 
     public static byte[] ReadAudio(FileInfo file) => ReadPackets(file)[2];
 

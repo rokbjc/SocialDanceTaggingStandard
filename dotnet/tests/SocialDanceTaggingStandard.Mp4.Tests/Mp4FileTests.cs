@@ -268,11 +268,48 @@ public sealed class Mp4FileTests : IDisposable
         using var file = new Mp4File(_file);
 
         Assert.Throws<NotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
-        Assert.Throws<NotSupportedException>(() => file.InvolvedPeople = [new InvolvedPerson("producer", "x")]);
-        Assert.Throws<NotSupportedException>(() => file.MusicianCredits = [new MusicianCredit("piano", "x")]);
         Assert.Throws<ArgumentOutOfRangeException>(() => file.Bpm = ushort.MaxValue + 1);
         Assert.Null(file.Comments.Get(new TagKey("Songs-DB_Custom3")));
-        file.InvolvedPeople = [];
-        file.MusicianCredits = [];
+    }
+
+    [Fact]
+    public void Credits_AreOneJoinedAtomPerName()
+    {
+        SyntheticMp4.Write(_file);
+
+        SdtsFile.EditMp4(_file, sdts =>
+        {
+            sdts.Container.InvolvedPeople = [new("producer", "A"), new("Producer", "B"), new("remixer", "C")];
+            sdts.Container.MusicianCredits = [new("piano", "D"), new("", "E")];
+        });
+
+        Assert.Equal([["A; B"]], SyntheticMp4.ReadFreeform(_file, "PRODUCER"));
+        Assert.Equal([["C (remixer)"]], SyntheticMp4.ReadFreeform(_file, "INVOLVEDPEOPLE"));
+        Assert.Equal([["D (piano); E"]], SyntheticMp4.ReadFreeform(_file, "PERFORMER"));
+
+        SdtsFile.EditMp4(_file, sdts =>
+        {
+            sdts.Container.InvolvedPeople = [];
+            sdts.Container.MusicianCredits = [];
+        });
+
+        Assert.Empty(SyntheticMp4.ReadItems(_file));
+    }
+
+    [Fact]
+    public void ComposerLyricistAndLabel_HaveTheirOwnAtoms()
+    {
+        SyntheticMp4.Write(_file);
+
+        SdtsFile.EditMp4(_file, sdts =>
+        {
+            sdts.Container.Composers = ["A", "B"];
+            sdts.Container.Lyricists = ["C"];
+            sdts.Container.Labels = ["Decca", "Columbia"];
+        });
+
+        Assert.Equal([["A; B"]], SyntheticMp4.ReadText(_file, "©wrt"));
+        Assert.Equal([["C"]], SyntheticMp4.ReadFreeform(_file, "LYRICIST"));
+        Assert.Equal([["Decca; Columbia"]], SyntheticMp4.ReadFreeform(_file, "LABEL"));
     }
 }

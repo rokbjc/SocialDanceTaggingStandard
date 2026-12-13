@@ -12,8 +12,9 @@ runnable counterpart in
 
     **Implemented and working:** the value-agnostic 3-way **sync engine** (`TagMirror` /
     `MirrorSyncEngine`), the **whole-record ID3 gateway** (`SdtsFile` — typed per-field read/write of a
-    complete SDTS record, resolved via `SdtsFile.OpenId3`), the same gateway over **MP4** (`SdtsFile.OpenMp4`) and **Opus / Ogg**
-    (`SdtsFile.OpenOgg`), the low-level **ID3 sources**
+    complete SDTS record, resolved via `SdtsFile.OpenId3`), the same gateway over **MP4** (`SdtsFile.OpenMp4`), **Opus / Ogg**
+    (`SdtsFile.OpenOgg`) and **FLAC** (`SdtsFile.OpenFlac`), **one call for all of them** (`SdtsFile.Open` of the package
+    `SocialDanceTaggingStandard.Files`), the low-level **ID3 sources**
     (`Id3UserTextSource` over `TXXX`, `Id3CommentSource` over `COMM`), the **MediaMonkey bridge**
     (`MediaMonkeyMirror`), **value-level translation**
     (`TaxonomyValueTranslator` resolves `#LH` ⇄ `Lindy Hop` inside sync — opt-in; the default is the
@@ -122,7 +123,7 @@ or threading: you enumerate the 12,000 files yourself.
 *"slow-drag basics, instrumental only, nothing over 90."* The planner carves an instrumental Slow-Drag
 pool in the 60–100 BPM band and sequences the social as opener → peak → cooldown.
 
-**Fields.** `dance`, `rhythmic_feel`, `vocality`, `bpm`, `energy` (proposed), `mood`.
+**Fields.** `dance`, `rhythmic_feel`, `vocality`, `bpm`, `energy`, `mood`.
 
 ```csharp
 var vocab    = SocialDanceVocabulary.LoadDefault();
@@ -142,11 +143,11 @@ if (blues && /* vocality is instrumental && feel is slow-drag && */ bpm is >= 60
 **Why this is SDTS-specific.** `dance` answers *which* social dances a track serves (genre cannot);
 `rhythmic_feel` separates two 120-BPM records into different dances; the per-dance tempo bands are real
 term attributes (`Blues` 50–120, `Slow Drag` 40–70). The opener→peak→cooldown arc is what the
-proposed 1–10 `energy` field is for.
+1–10 `energy` field is for.
 
 **Gaps.** **BPM now reads through the gateway** — `file.Bpm` surfaces the standard `TBPM` frame, so no
 consumer has to reach around to `file.Tag.BeatsPerMinute` (TagLib#) any more; the whole record is resolved
-via `SdtsFile.OpenId3`. `energy` is **proposed** (unwritten on most files) → the arc falls back to the mood term's energy axis.
+via `SdtsFile.OpenId3`. `energy` is not filled in on most files yet → the arc falls back to the mood term's energy axis.
 Reading `SDTS_*` assumes files are already migrated (scenario 2); otherwise the data is still in the
 `COMM` mirror.
 
@@ -256,7 +257,7 @@ for open enum fields, so canonicalizing DJ shorthand (`#LH` → `Lindy Hop`, `Ba
 
 **Gaps.** No `FieldConstraints` loader/registry — you hand-build constraints (or deserialize the conformance
 vectors). No whole-record validator. `FieldConstraints.Delimiter` is dead config (`"; "` is hardcoded).
-`meter`/`energy`/`tempo_stability` are proposed.
+`meter`/`tempo_stability` are proposed.
 
 ---
 
@@ -266,8 +267,8 @@ vectors). No whole-record validator. `FieldConstraints.Delimiter` is dead config
 intro) and to cut an applause tail for tight transitions. JRiver (`[Playback Range]`) and iTunes
 (Start/Stop Time) do this but keep it in **their** database, so it is lost the moment the file moves apps.
 
-**Fields (all proposed).** `playback_start`, `playback_stop`, `intro_duration`, `outro_duration`,
-`ending_type`, `fade_in_duration`.
+**Fields.** `playback_start`, `playback_stop`, `intro_duration`, `fade_out_duration`; still proposed:
+`outro_duration`, `ending_type`, `fade_in_duration`.
 
 ```csharp
 SdtsFile.Edit(path, file =>
@@ -282,9 +283,9 @@ SdtsFile.Edit(path, file =>
 any SDTS-aware player on any machine, unlike the DB-only equivalents in JRiver/iTunes. The `SdtsFile` gateway
 surfaces them as typed `TimeSpan?` / `EndingType?` accessors — no raw `SDTS_*` descriptions in consumer code.
 
-**Gaps.** These fields are `proposed` in
-[`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) — the descriptions
-above are their planned home; no player writes/reads them yet.
+**Gaps.** `outro_duration`, `ending_type` and `fade_in_duration` are `proposed` in
+[`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml):
+a conforming writer does not write them yet.
 
 ---
 
@@ -298,15 +299,15 @@ confirmed half-time BPM gets re-doubled on the next run.
 ```csharp
 // The gate ledger records what the DJ verified, with an optional 4-hex content CRC:
 string crc = StableHash.Of("250").Substring(0, 4);          // a consumer convention for the compact CRC
-txxx.Set("SDTS_CONFIRMATION_GATES", $"BPM:1:{crc}; Beats:1");
+txxx.Set("SDTS_CONFIRMATION_GATES", $"bpm:1:{crc}; key:1");
 
 // A re-analysis mis-locks on the half-time subdivision and proposes 125:
 var gates = ParseGates(txxx.Get("SDTS_CONFIRMATION_GATES"));
-if (gates.ContainsKey("BPM")) { /* REFUSE the overwrite — keep the confirmed 250 */ }
+if (gates.ContainsKey("bpm")) { /* REFUSE the overwrite — keep the confirmed 250 */ }
 ```
 
 **Why this is SDTS-specific.** No mainstream tagger has a per-field "verified" ledger. The gate string
-round-trips with an optional CRC (`BPM:1:a3f2`) for tamper detection — the trust boundary that makes
+round-trips with an optional CRC (`bpm:1:a3f2`) for tamper detection — the trust boundary that makes
 automated enrichment safe on a hand-curated library.
 
 **Gaps.** **There is no gate enforcer in any SDTS package.** SDTS round-trips the gate string, and
@@ -470,34 +471,49 @@ not a runtime term. Display customization is generate-time only (no runtime over
 
 ---
 
-## 13. Read and write MP4 and Opus files
+## 13. Read and write any supported file
 
-**Who:** an app whose library holds `.m4a` and `.opus` files next to MP3.
+**Who:** an app whose library holds `.m4a`, `.opus` and `.flac` files next to MP3.
 
 ```csharp
-using ISdtsContainer container = file.Extension.ToUpperInvariant() switch
+using SocialDanceTaggingStandard.Files;
+using SocialDanceTaggingStandard.Id3;
+
+if (AudioFileFormats.Default.Supports(file))             // by file extension; the file is not read
 {
-    ".MP3" => new Id3File(file),
-    ".M4A" or ".M4B" or ".MP4" => new Mp4File(file),
-    ".OPUS" or ".OGG" => new OggFile(file),
-    _ => throw new NotSupportedException(),
-};
+    SdtsFile.Edit(file, sdts =>
+    {
+        sdts.Dances = ["Lindy Hop", "Balboa"];
+        sdts.Container.Labels = ["Decca"];
+        sdts.Container.MusicianCredits = [new("piano", "Count Basie")];
+    });
+}
+```
 
-using var sdts = new SdtsFile(container);
-sdts.Dances = ["Lindy Hop", "Balboa"];
-sdts.Save();
+The MediaMonkey bridge takes the same container:
 
-using var mediaMonkey = new MediaMonkeyMirror(container);   // CUSTOM1..CUSTOM10 and OCCASION in these files
+```csharp
+using ISdtsContainer container = AudioFileFormats.Default.Open(file);
+using var mediaMonkey = new MediaMonkeyMirror(container);
 mediaMonkey.Sync();
 mediaMonkey.Flush();
 ```
 
-`Rating` is a POPM byte on every container. MP4 and Ogg files store half-star steps, so a byte between two steps
+**Own formats and own record type.** A standard that builds on SDTS adds a format by implementing `ISdtsContainer`, and
+opens every file as its own class. `With` returns a copy, so nothing global changes:
+
+```csharp
+AudioFileFormats formats = AudioFileFormats.Default.With([".wav"], file => new WavContainer(file));
+formats.Edit(file, container => new MyRecord(container), record => record.Dances = ["Blues"]);
+```
+
+`Rating` is a POPM byte on every container. MP4, Ogg and FLAC files store half-star steps, so a byte between two steps
 reads back as the byte of the nearest step.
 
-**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`. MP4 and Ogg
-files have no home for a comment with a description or for the credits of the ID3 frames `TIPL` and `TMCL`; writing
-one throws the same exception. FLAC is not supported yet.
+**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`. Only
+MP3 has a home for a comment with a description; writing one elsewhere throws the same exception. An `SDTS_*` value in an
+ID3 tag at the start of a FLAC file is not read. Code that saves through TagLib# itself must call
+`SaveKeepingMusicianCredits()` instead of `Save()`, because TagLib# 2.3.0 drops the `TMCL` frame.
 
 ---
 
@@ -509,7 +525,7 @@ building on SDTS — and they point at what is next:
 | Gap | Consequence | Where it bites |
 |-----|-------------|----------------|
 | MediaMonkey map = 7 fields | `bpm`/`genre`/`mood`/`rating` are in `TBPM`/`TCON`/`TMOO`/`POPM`; `WriteCanonical` throws for them | 1, 2, 3, 4 |
-| 15/30 fields are `proposed` | `energy`/`meter`/`playback_*`/`tempo_stability` aren't written to disk yet | 3, 7, 8 |
+| 12/33 fields are `proposed` | `meter`/`tempo_stability`/`ending_type` aren't written to disk yet | 6, 7, 8 |
 | `FieldValidator` = per-value shape only | Catalog membership is the taxonomy package's job, not the validator's | 1, 5, 6 |
 | No gate enforcer | Honoring `confirmation_gates` (and the CRC) is consumer policy | 1, 8, 9 |
 

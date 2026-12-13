@@ -64,14 +64,14 @@ rating:
   - "`★★★` — store the `POPM` byte, not glyphs"
   - "minting `TXXX:SDTS_RATING` — use the standard `POPM` frame; don't shadow it"
 confirmation_gates:
-  - "`BPM` — a gate needs a version: `BPM:1`"
-  - "`BPM:1, Moods:2` — wrong delimiter; `; ` → `BPM:1; Moods:2`"
-  - "`Tempo:1` — not a canonical gate name"
+  - "`bpm` — a gate needs a version: `bpm:1`"
+  - "`bpm:1, mood:2` — wrong delimiter; `; ` → `bpm:1; mood:2`"
+  - "`Genres:1` in a new file — write the field id, `genre:1`; the older token is only read"
 sdts_version:
   - "`v0.1` — use a bare semver: `0.1.0`"
   - "`latest` — must be a concrete version string"
 
-# --- Proposed: tempo & structure ---
+# --- Tempo & structure ---
 energy:
   - "`0` or `11` — out of range; energy is 1–10"
   - "`200` — don't copy POPM's 0–255 byte; store the plain integer"

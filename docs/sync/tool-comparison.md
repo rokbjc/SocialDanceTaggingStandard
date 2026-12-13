@@ -180,7 +180,7 @@ For concepts that several tools share, here is the de-facto name and the SDTS ch
 
 ## Collisions & reserved namespaces — never use these as an SDTS `TXXX` name
 
-- **Shadows a real frame:** `MOOD` (→TMOO), `GROUPING`/`CONTENTGROUP` (→GRP1/TIT1, ambiguous since iTunes 12.5), `COMPILATION` (→TCMP), `INVOLVEDPEOPLE` (→TIPL/IPLS), `KEY`/`INITIALKEY` (→TKEY), `ISRC` (→TSRC), `LANGUAGE` (→TLAN), `BARCODE`, `CATALOGNUMBER`, `replaygain_*`.
+- **Shadows a real frame:** `MOOD` (→TMOO), `GROUPING`/`CONTENTGROUP` (→GRP1/TIT1, ambiguous since iTunes 12.5), `COMPILATION` (→TCMP), `INVOLVEDPEOPLE` and `PERFORMER` (→TIPL/IPLS, TMCL; SDTS uses these names only in Vorbis comments and MP4), `KEY`/`INITIALKEY` (→TKEY), `ISRC` (→TSRC), `LANGUAGE` (→TLAN), `BARCODE`, `CATALOGNUMBER`, `replaygain_*`.
 - **Established TXXX conventions to reuse, not collide with:** `TXXX:ITUNESADVISORY` (Apple content advisory), `TXXX:MOOD` (foobar2000 v2.3 mood).
 - **Vendor namespaces:** `MusicBrainz *`, `Acoustid *` (Picard); `GEOB:"Serato *"` (Serato); `PRIV` owner `TRAKTOR4` + `POPM` id `traktor@native-instruments.de` (Traktor); the `JR/` prefix (JRiver); `beaTunes_*` (beaTunes); MediaMonkey `COMM:Songs-DB_*` / `COMM:MusicMatch_*`.
 - The `SDTS_` prefix sidesteps all of them — that is its job.

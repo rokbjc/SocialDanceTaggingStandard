@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Mp4;
 /// <summary>The freeform atoms under <see cref="Mp4FreeformName.Mean"/>, keyed by name.</summary>
 internal sealed class Mp4FreeformSource(Mp4File file) : ISdtsSource
 {
-    public string? Get(TagKey key) => TagText.JoinOrNull(file.Items.ReadText(new Mp4FreeformName(key.Value)));
+    public string? Get(TagKey key) => MultiValueText.JoinOrNull(file.Items.ReadText(new Mp4FreeformName(key.Value)));
 
     public void Set(TagKey key, string? value)
     {

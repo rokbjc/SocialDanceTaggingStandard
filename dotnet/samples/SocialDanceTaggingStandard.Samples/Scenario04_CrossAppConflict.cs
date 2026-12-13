@@ -28,7 +28,7 @@ internal static class CrossAppConflict
 
         // Baseline: both sides last agreed on these.
         var state = new SyncState();
-        state.Set(new FieldId("dances"), StableHash.Of("Lindy Hop"));
+        state.Set(FieldIds.Dance, StableHash.Of("Lindy Hop"));
         state.Set(new FieldId("rhythmic_feel"), StableHash.Of("Jazz Swing 8ths"));
 
         var engine = new MirrorSyncEngine();

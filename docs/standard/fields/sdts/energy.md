@@ -9,11 +9,11 @@
 | **Type** | `rating` · single |
 | **Values** | numeric range (1-10); human-set, optionally seeded from audio energy estimate |
 | **Tag** | `TXXX:SDTS_ENERGY` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Mood & energy · SDTS-defined |
+| **Status** | active · Mood & energy · SDTS-defined |
 
-A standalone 1-10 floor-drive rating, independent of both BPM and the mood's valence. Captures how hard a track pushes the room: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness).
+A standalone 1-10 rating of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness).
 
-**Values.** discrete integer 1-10 (1 = lowest floor-drive, 10 = peak; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY — NOT a 0-255 byte.
+**Values.** discrete integer 1-10 (1 = softest playing, 10 = full force; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY — NOT a 0-255 byte.
 
 **Examples.** ✓ `3` · `5` · `8`
 

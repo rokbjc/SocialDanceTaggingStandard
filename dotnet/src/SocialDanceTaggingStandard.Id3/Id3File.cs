@@ -42,11 +42,17 @@ public sealed class Id3File : ISdtsContainer
     /// <inheritdoc />
     public string? Title { get => Tag.Title; set => Tag.Title = value; }
     /// <inheritdoc />
-    public IReadOnlyList<string> Artists { get => Tag.Performers; set => Tag.Performers = [.. value]; }
+    public IReadOnlyList<string> Artists { get => Tag.GetArtists(); set => Tag.SetArtists(value); }
     /// <inheritdoc />
     public string? Album { get => Tag.Album; set => Tag.Album = value; }
     /// <inheritdoc />
-    public IReadOnlyList<string> AlbumArtists { get => Tag.AlbumArtists; set => Tag.AlbumArtists = [.. value]; }
+    public IReadOnlyList<string> AlbumArtists { get => Tag.GetAlbumArtists(); set => Tag.SetAlbumArtists(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> Composers { get => Tag.GetComposers(); set => Tag.SetComposers(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> Lyricists { get => Tag.GetLyricists(); set => Tag.SetLyricists(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> Labels { get => Tag.GetLabels(); set => Tag.SetLabels(value); }
     /// <inheritdoc />
     public IReadOnlyList<string> Genres { get => [.. Tag.GetGenres()]; set => Tag.SetGenres([.. value]); }
     /// <inheritdoc />
@@ -80,7 +86,7 @@ public sealed class Id3File : ISdtsContainer
     public void Save()
     {
         Tag.Version = Id3v24;
-        _file.Save();
+        _file.SaveKeepingMusicianCredits();
     }
     /// <inheritdoc />
     public void Dispose() => _file.Dispose();

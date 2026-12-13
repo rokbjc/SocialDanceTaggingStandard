@@ -32,8 +32,8 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | Field | Tag | What it does |
 |---|---|---|
 | [Mood](id3/mood.md) `mood` | `TMOO` | Steer the room's affect — pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps. |
-| [Energy](sdts/energy.md) `energy` | `TXXX:SDTS_ENERGY` | Build the night's energy arc and contrast — pull an opener, a builder, a peak, a cool-down. · _proposed_ |
-| [Valence](sdts/valence.md) `valence` | `TXXX:SDTS_VALENCE` | Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records. · _proposed_ |
+| [Energy](sdts/energy.md) `energy` | `TXXX:SDTS_ENERGY` | Build the night's energy arc and contrast — pull an opener, a builder, a peak, a cool-down. |
+| [Valence](sdts/valence.md) `valence` | `TXXX:SDTS_VALENCE` | Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records. |
 | [Danceability](sdts/danceability.md) `danceability` | `TXXX:SDTS_DANCEABILITY` | Separate genuine floor tracks from listening-only music. · _proposed_ |
 
 <a id="sound-and-ensemble"></a>
@@ -67,13 +67,13 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | Field | Tag | What it does |
 |---|---|---|
 | [Song Form](sdts/song_form.md) `song_form` | `TXXX:SDTS_SONG_FORM` | Know the harmonic form (AABA / 12-bar) for routine matching and musicality cueing. |
-| [Intro Duration](sdts/intro_duration.md) `intro_duration` | `TXXX:SDTS_INTRO_DURATION` | Spot tracks with an uncomfortably long intro before the groove. · _proposed_ |
+| [Intro Duration](sdts/intro_duration.md) `intro_duration` | `TXXX:SDTS_INTRO_DURATION` | Spot tracks with an uncomfortably long intro before the groove. |
 | [Outro Duration](sdts/outro_duration.md) `outro_duration` | `TXXX:SDTS_OUTRO_DURATION` | Spot tracks with a long fade / applause tail. · _proposed_ |
 | [Ending Type](sdts/ending_type.md) `ending_type` | `TXXX:SDTS_ENDING_TYPE` | Know the ending (definitive / fade / cold-stop) for tight transitions. · _proposed_ |
-| [Playback Start (cue-in)](sdts/playback_start.md) `playback_start` | `TXXX:SDTS_PLAYBACK_START` | Skip a long talky / applause / rubato intro so the track drops straight into the groove. · _proposed_ |
-| [Playback Stop (cue-out)](sdts/playback_stop.md) `playback_stop` | `TXXX:SDTS_PLAYBACK_STOP` | Cut a fade-out or applause tail so the next track comes in tight. · _proposed_ |
+| [Playback Start (cue-in)](sdts/playback_start.md) `playback_start` | `TXXX:SDTS_PLAYBACK_START` | Skip a long talky / applause / rubato intro so the track drops straight into the groove. |
+| [Playback Stop (cue-out)](sdts/playback_stop.md) `playback_stop` | `TXXX:SDTS_PLAYBACK_STOP` | Cut a fade-out or applause tail so the next track comes in tight. |
 | [Fade-in](sdts/fade_in_duration.md) `fade_in_duration` | `TXXX:SDTS_FADE_IN_DURATION` | Ease a track in from its cue-in instead of a hard entry. · _proposed_ |
-| [Fade-out](sdts/fade_out_duration.md) `fade_out_duration` | `TXXX:SDTS_FADE_OUT_DURATION` | Tame a fade-ending or applause-tailed record with a clean fade. · _proposed_ |
+| [Fade-out](sdts/fade_out_duration.md) `fade_out_duration` | `TXXX:SDTS_FADE_OUT_DURATION` | Tame a fade-ending or applause-tailed record with a clean fade. |
 | [Regions](sdts/regions.md) `regions` | `TXXX:SDTS_REGIONS` | Trim talky intros, mark silence gaps, flag music-vs-speech boundaries — durable across machines. · _proposed_ |
 
 <a id="workflow-and-trust"></a>
@@ -94,7 +94,11 @@ Universal frames SDTS does **not** redefine — title, artist, album, comment, g
 |---|---|---|
 | `TIT2` | Title | [id3/tit2.md](id3/tit2.md) |
 | `TPE1` | Artist | [id3/tpe1.md](id3/tpe1.md) |
-| `TALB` | Album / Labels | [id3/talb.md](id3/talb.md) |
+| `TALB` | Album | [id3/talb.md](id3/talb.md) |
+| `TPE2` | Album Artist | [id3/tpe2.md](id3/tpe2.md) |
+| `TPUB` | Record Label | [id3/tpub.md](id3/tpub.md) |
+| `TCOM` | Composer | [id3/tcom.md](id3/tcom.md) |
+| `TEXT` | Lyricist | [id3/text.md](id3/text.md) |
 | `COMM (no desc, any language)` | Comment | [id3/comm.md](id3/comm.md) |
 | `TIT1` | Grouping | [id3/tit1.md](id3/tit1.md) |
 | `TOPE` | Original Artist | [id3/tope.md](id3/tope.md) |

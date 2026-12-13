@@ -49,6 +49,18 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
     }
 
     [Fact]
+    public void Flac_ExportsAndImportsMediaMonkeyColumns()
+    {
+        var file = new FileInfo(Path.Join(_directory.FullName, "song.flac"));
+        SyntheticFlac.Write(file, "SDTS_VOCALITY=Instrumental");
+
+        AssertColumnsFollow(() => new FlacFile(file));
+
+        Assert.Contains("SDTS_VOCALITY=Edited in MediaMonkey", SyntheticFlac.ReadComments(file));
+        Assert.Contains("CUSTOM3=Edited in MediaMonkey", SyntheticFlac.ReadComments(file));
+    }
+
+    [Fact]
     public void Mp3File_NeedsAnId3File()
     {
         var file = new FileInfo(Path.Join(_directory.FullName, "song.mp3"));

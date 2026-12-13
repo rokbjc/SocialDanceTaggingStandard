@@ -7,13 +7,13 @@
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
-| **Values** | milliseconds — fade-out ramp length ENDING at playback_stop (0 or absent = cold stop) |
+| **Values** | milliseconds — fade-out ramp length ending at playback_stop, or at the end of the file when playback_stop is absent (0 or absent = no fade applied) |
 | **Tag** | `TXXX:SDTS_FADE_OUT_DURATION` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Structure & cueing · SDTS-defined |
+| **Status** | active · Structure & cueing · SDTS-defined |
 
-Length of a fade-out ramp that ENDS at playback_stop (the cue-out). 0 or absent = cold stop. Your example — end at 200 s with a 2 s fade — is playback_stop=200000, fade_out_duration=2000 (clean, no '+'-as-arithmetic ambiguity). Curve not stored; player default equal-power.
+Length of the fade-out that the player applies, ending at playback_stop (the cue-out) or, without one, at the end of the file. 0 or absent = the player applies no fade. To end at 200 s with a 2 s fade, set playback_stop=200000 and fade_out_duration=2000. An instruction, unlike ending_type, which describes how the recording itself ends. Curve not stored; player default equal-power.
 
-**Values.** non-negative integer milliseconds; 0 = cold stop (no fade). Typically 0-8000.
+**Values.** non-negative integer milliseconds; 0 = no fade applied. Not longer than the played part (playback_start to playback_stop). Typically 0-8000.
 
 **Examples.** ✓ `0` · `2000` · `4000`
 

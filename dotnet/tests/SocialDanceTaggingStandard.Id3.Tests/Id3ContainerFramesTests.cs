@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard.Id3;
+using TagLib.Id3v2;
 using Xunit;
 using Id3v2Tag = TagLib.Id3v2.Tag;
 
@@ -66,4 +67,68 @@ public sealed class Id3ContainerFramesTests
         Assert.Single(read);
         Assert.Equal(new InvolvedPerson("producer", "John Hammond"), read[0]);
     }
+
+    [Theory]
+    [InlineData("TPE1")]
+    [InlineData("TPE2")]
+    [InlineData("TCOM")]
+    [InlineData("TEXT")]
+    [InlineData("TCON")]
+    [InlineData("TMOO")]
+    [InlineData("TPUB")]
+    public void SeparateAndJoinedValues_ReadAlike(string frameId)
+    {
+        Assert.Equal(["A", "B", "C"], Read(frameId, "A", "B", "C"));
+        Assert.Equal(["A", "B", "C"], Read(frameId, "A; B", "C"));
+    }
+
+    [Fact]
+    public void MultiValueText_IsOneValuePerString_ExceptTheLabel()
+    {
+        var tag = new Id3v2Tag { Version = 4 };
+        tag.SetArtists(["A", "B"]);
+        tag.SetGenres(["Swing", "Blues", "Swing"]);
+        tag.SetMoods(["Happy", "Playful"]);
+        tag.SetLabels(["Decca", "Columbia"]);
+
+        var reparsed = new Id3v2Tag(tag.Render());
+
+        Assert.Equal(["A", "B"], TextOf(reparsed, "TPE1"));
+        Assert.Equal(["Swing", "Blues"], TextOf(reparsed, "TCON"));
+        Assert.Equal(["Happy", "Playful"], TextOf(reparsed, "TMOO"));
+        Assert.Equal(["Decca; Columbia"], TextOf(reparsed, "TPUB"));
+    }
+
+    [Fact]
+    public void SetMoods_SplitsAJoinedValue_AndAnEmptyListRemovesTheFrame()
+    {
+        var tag = new Id3v2Tag();
+        TextInformationFrame.Get(tag, "TMOO", TagLib.StringType.UTF8, true).Text = ["Happy; Playful"];
+
+        tag.SetMoods(["Happy", "Playful"]);
+        Assert.Equal(["Happy", "Playful"], TextOf(tag, "TMOO"));
+
+        tag.SetMoods([]);
+        Assert.Empty(tag.GetFrames("TMOO"));
+    }
+
+    private static IReadOnlyList<string> Read(string frameId, params string[] text)
+    {
+        var tag = new Id3v2Tag();
+        TextInformationFrame.Get(tag, frameId, TagLib.StringType.UTF8, true).Text = text;
+        return frameId switch
+        {
+            "TPE1" => tag.GetArtists(),
+            "TPE2" => tag.GetAlbumArtists(),
+            "TCOM" => tag.GetComposers(),
+            "TEXT" => tag.GetLyricists(),
+            "TCON" => [.. tag.GetGenres()],
+            "TMOO" => [.. tag.GetMoods()],
+            "TPUB" => tag.GetLabels(),
+            _ => throw new ArgumentOutOfRangeException(nameof(frameId), frameId, "No accessor for this frame."),
+        };
+    }
+
+    private static string[] TextOf(Id3v2Tag tag, string frameId) =>
+        TextInformationFrame.Get(tag, frameId, TagLib.StringType.UTF8, false).Text;
 }

@@ -16,7 +16,7 @@ internal static class GateTrustBoundary
 {
     public static void Run()
     {
-        // Audio-derived (proposed) fields, written by the analysis pass — typed, over an in-memory record.
+        // Audio-derived fields, written by the analysis pass — typed, over an in-memory record.
         var file = new SdtsRecord(new InMemoryTagSource());
         file.TempoStability = TempoStability.Stable;
         file.IntroDuration = TimeSpan.FromMilliseconds(4200);

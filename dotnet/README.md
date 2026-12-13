@@ -14,8 +14,9 @@ Full documentation: **https://rokbjc.github.io/SocialDanceTaggingStandard/**
 | `SocialDanceTaggingStandard.Taxonomy` | The normative baseline vocabulary (value sets) + loader + alias/value resolution. Load via `SocialDanceVocabulary.LoadDefault()`. |
 | `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp): the `SdtsFile` gateway for a whole SDTS record + low-level `ISdtsSource` over `TXXX` + `COMM` frames. |
 | `SocialDanceTaggingStandard.Mp4` | MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`: `SdtsFile.OpenMp4`. |
-| `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus` and `.ogg`: `SdtsFile.OpenOgg`. |
-| `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3, MP4 and Ogg files. |
+| `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus`, `.ogg` and `.flac`: `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`. |
+| `SocialDanceTaggingStandard.Files` | Opens any of these files by its extension: `SdtsFile.Open`, `SdtsFile.Edit`, `AudioFileFormats`. |
+| `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3, MP4, Ogg and FLAC files. |
 
 All target `net8.0`.
 
@@ -34,20 +35,18 @@ var lindy  = dances.Resolve("#LH");                 // resolve an alias to its c
 Console.WriteLine(lindy?.Canonical);                // → "Lindy Hop"
 ```
 
-The same gateway reads and writes every supported container:
+One gateway reads and writes every supported file; the program does not need to know its format:
 
 ```csharp
+using SocialDanceTaggingStandard.Files;
 using SocialDanceTaggingStandard.Id3;
-using SocialDanceTaggingStandard.Mp4;
-using SocialDanceTaggingStandard.Vorbis;
 
-using SdtsFile mp3  = SdtsFile.OpenId3(new FileInfo("track.mp3"));
-using SdtsFile m4a  = SdtsFile.OpenMp4(new FileInfo("track.m4a"));
-using SdtsFile opus = SdtsFile.OpenOgg(new FileInfo("track.opus"));
+using SdtsFile track = SdtsFile.Open(new FileInfo("track.flac"));   // or .mp3, .m4a, .m4b, .mp4, .opus, .ogg
+track.Dances = ["Lindy Hop"];
+track.Save();
 ```
 
-`OpenMp4` and `OpenOgg` are C# 14 extension members. In an older language version write
-`SdtsFileMp4Extensions.OpenMp4(file)` and `SdtsFileOggExtensions.OpenOgg(file)`.
+`Open` is a C# 14 extension member. In an older language version write `SdtsFileFormatExtensions.Open(file)`.
 
 For tag read/write and sync against real files, see the
 [usage scenarios](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/docs/standard/usage-scenarios.md)

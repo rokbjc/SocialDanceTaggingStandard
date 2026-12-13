@@ -37,7 +37,7 @@ public sealed record CrossDimensionRule(
 /// <summary>
 /// A confirmation-gate wire-token alias: the raw token <paramref name="Token"/> as written in the gate tag
 /// (e.g. a legacy MM5 catalog's <c>Genres</c>, or <c>Occasions</c>) means the SDTS field
-/// <paramref name="Field"/> (its <c>FieldId.Value</c>, e.g. <c>genre</c> / <c>dances</c>). Read-time only;
+/// <paramref name="Field"/> (its <c>FieldId.Value</c>, e.g. <c>genre</c> / <c>dance</c>). Read-time only;
 /// never touches a canonical value or the stable hash. Consumed by <see cref="ProfileExtensions.GateResolver"/>,
 /// which feeds <c>SocialDanceTaggingStandard.Gates.ConfirmationGates.Parse</c>.
 /// </summary>

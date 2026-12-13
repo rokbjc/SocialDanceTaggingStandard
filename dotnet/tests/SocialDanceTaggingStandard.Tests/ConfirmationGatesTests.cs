@@ -98,4 +98,19 @@ public sealed class ConfirmationGatesTests
         Assert.Equal(1, p.Gates.Get(FieldIds.Bpm));
         Assert.Null(p.Gates.GetCrc(FieldIds.Bpm));
     }
+
+    [Theory]
+    [InlineData("bpm:2; BPM:1")]
+    [InlineData("BPM:1; bpm:2")]
+    public void Parse_PrefersTheCanonicalToken_InAnyOrder(string raw) =>
+        Assert.Equal(2, ConfirmationGates.Parse(raw, LegacyGateTokens.Resolve).Gates.Get(FieldIds.Bpm));
+
+    [Fact]
+    public void LegacyTokens_AreReadAsFieldIds_AndOtherTokensAreKept()
+    {
+        GateParse parse = ConfirmationGates.Parse("BPM:1:a3f2; Genres:1; Moods:2; Key:1; Occasions:1; Beats:3; genres:1", LegacyGateTokens.Resolve);
+
+        Assert.Equal("Beats:3; bpm:1:a3f2; dance:1; genre:1; genres:1; key:1; mood:2", parse.Gates.Serialize());
+        Assert.Equal(["Beats", "genres"], parse.UnrecognizedTokens);
+    }
 }

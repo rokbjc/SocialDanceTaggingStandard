@@ -9,7 +9,7 @@
 | **Type** | `rating` · single |
 | **Values** | numeric range (1-10); human-set, optionally seeded from the track's moods or an audio valence estimate |
 | **Tag** | `TXXX:SDTS_VALENCE` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Mood & energy · SDTS-defined |
+| **Status** | active · Mood & energy · SDTS-defined |
 
 A standalone 1-10 brightness rating — the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged.
 

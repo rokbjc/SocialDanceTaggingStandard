@@ -25,6 +25,12 @@ public interface ISdtsContainer : IDisposable
     string? Album { get; set; }
     /// <summary>Album artist(s) (TPE2).</summary>
     IReadOnlyList<string> AlbumArtists { get; set; }
+    /// <summary>Composer(s) (TCOM).</summary>
+    IReadOnlyList<string> Composers { get; set; }
+    /// <summary>Author(s) of the words (TEXT).</summary>
+    IReadOnlyList<string> Lyricists { get; set; }
+    /// <summary>Record label(s) (TPUB).</summary>
+    IReadOnlyList<string> Labels { get; set; }
     /// <summary>Genre values (TCON, plain text — never ID3v1 numeric codes).</summary>
     IReadOnlyList<string> Genres { get; set; }
     /// <summary>Mood values (TMOO).</summary>
@@ -42,11 +48,11 @@ public interface ISdtsContainer : IDisposable
     /// (<see cref="PopmRating"/>).</summary>
     int? Rating { get; set; }
 
-    /// <summary>Involved-people credits (TIPL): production/technical roles → person. A container without a home for
-    /// credits throws <see cref="NotSupportedException"/> when one is written.</summary>
+    /// <summary>Involved-people credits (TIPL): production/technical roles → person. Vorbis comments and MP4 return
+    /// them grouped by role, and a role with its own field in its ID3 spelling (<c>mixer</c> reads as <c>mix</c>).</summary>
     IReadOnlyList<InvolvedPerson> InvolvedPeople { get; set; }
-    /// <summary>Musician credits (TMCL): instrument → person. A container without a home for credits throws
-    /// <see cref="NotSupportedException"/> when one is written.</summary>
+    /// <summary>Musician credits (TMCL): instrument → person. The instrument is empty when the file names only
+    /// the person.</summary>
     IReadOnlyList<MusicianCredit> MusicianCredits { get; set; }
 
     /// <summary>The file's filesystem identity, or null when the container is not file-backed.</summary>

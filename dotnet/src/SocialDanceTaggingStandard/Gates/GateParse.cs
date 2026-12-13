@@ -4,7 +4,7 @@ namespace SocialDanceTaggingStandard.Gates;
 /// Resolves a raw confirmation-gate wire token to the <see cref="FieldId"/> it names, or null if it does not
 /// recognize it. The canonical token is a <see cref="FieldId.Value"/>; a resolver (typically built from a
 /// personal profile) layers legacy/extension spellings on top — e.g. an MM5 catalog's <c>Genres</c> ⇒
-/// <c>genre</c> or <c>Occasions</c> ⇒ <c>dances</c>. Returning null lets the parser fall through to the
+/// <c>genre</c> or <c>Occasions</c> ⇒ <c>dance</c>. Returning null lets the parser fall through to the
 /// canonical lookup and then preserve-and-flag, rather than guess.
 /// </summary>
 /// <param name="token">The raw wire token (the part before the first ':').</param>

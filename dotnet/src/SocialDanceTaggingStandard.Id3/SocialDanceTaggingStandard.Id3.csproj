@@ -26,4 +26,8 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Include="..\Shared\MultiValueText.cs" LinkBase="Shared" />
+  </ItemGroup>
+
 </Project>

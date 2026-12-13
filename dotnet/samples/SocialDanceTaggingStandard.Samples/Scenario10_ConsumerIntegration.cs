@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard;
+using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.MediaMonkey;
 using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.Taxonomy;
@@ -39,8 +40,8 @@ internal static class ConsumerIntegration
         Console.WriteLine($"  private FS_BEATS untouched (not a mapped field): '{canonical.Get(new TagKey("FS_BEATS"))}'");
 
         // Gate policy is the consumer's: read the ledger, refuse to overwrite a gated field.
-        canonical.Set(new TagKey("SDTS_CONFIRMATION_GATES"), "BPM:1; Genres:1");
-        bool bpmGated = (canonical.Get(new TagKey("SDTS_CONFIRMATION_GATES")) ?? "").Contains("BPM:");
+        canonical.Set(new TagKey("SDTS_CONFIRMATION_GATES"), "bpm:1; genre:1");
+        bool bpmGated = new SdtsRecord(canonical).Gates.IsConfirmed(FieldIds.Bpm);
         Console.WriteLine($"  BPM gated -> re-analysis overwrite refused: {bpmGated}");
     }
 

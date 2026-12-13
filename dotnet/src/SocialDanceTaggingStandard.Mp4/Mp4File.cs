@@ -11,10 +11,10 @@ namespace SocialDanceTaggingStandard.Mp4;
 /// </summary>
 public sealed class Mp4File : ISdtsContainer
 {
-    private static readonly Mp4AtomType AlbumArtistAtom = new("aART");
     private static readonly Mp4AtomType CommentAtom = new("©cmt");
     private static readonly Mp4AtomType NumericGenreAtom = new("gnre");
 
+    private readonly CreditFields _credits;
     private Mp4TagFile? _file;
     private bool _isDisposed;
 
@@ -27,6 +27,9 @@ public sealed class Mp4File : ISdtsContainer
         _file = new Mp4TagFile(file);
         UserText = new Mp4FreeformSource(this);
         Comments = new SingleCommentSource(this);
+        _credits = new CreditFields(
+            name => Items.ReadText(new Mp4FreeformName(name.Value)),
+            (name, values) => Items.WriteText(new Mp4FreeformName(name.Value), MultiValueText.JoinOrNull(values)));
     }
 
     internal Mp4ItemList Items => Opened.Items;
@@ -54,11 +57,11 @@ public sealed class Mp4File : ISdtsContainer
     /// <inheritdoc />
     public IReadOnlyList<string> Artists
     {
-        get => TagText.Split(Items.ReadText(Mp4Atoms.Artist));
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Artist));
         set
         {
             ArgumentNullException.ThrowIfNull(value);
-            Items.WriteText(Mp4Atoms.Artist, TagText.Join(value));
+            Items.WriteText(Mp4Atoms.Artist, MultiValueText.Join(value));
         }
     }
 
@@ -68,11 +71,44 @@ public sealed class Mp4File : ISdtsContainer
     /// <inheritdoc />
     public IReadOnlyList<string> AlbumArtists
     {
-        get => TagText.Split(Items.ReadText(AlbumArtistAtom));
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.AlbumArtist));
         set
         {
             ArgumentNullException.ThrowIfNull(value);
-            Items.WriteText(AlbumArtistAtom, TagText.Join(value));
+            Items.WriteText(Mp4Atoms.AlbumArtist, MultiValueText.Join(value));
+        }
+    }
+
+    /// <inheritdoc />
+    public IReadOnlyList<string> Composers
+    {
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Composer));
+        set
+        {
+            ArgumentNullException.ThrowIfNull(value);
+            Items.WriteText(Mp4Atoms.Composer, MultiValueText.Join(value));
+        }
+    }
+
+    /// <inheritdoc />
+    public IReadOnlyList<string> Lyricists
+    {
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Lyricist));
+        set
+        {
+            ArgumentNullException.ThrowIfNull(value);
+            Items.WriteText(Mp4Atoms.Lyricist, MultiValueText.Join(value));
+        }
+    }
+
+    /// <inheritdoc />
+    public IReadOnlyList<string> Labels
+    {
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Label));
+        set
+        {
+            ArgumentNullException.ThrowIfNull(value);
+            Items.WriteText(Mp4Atoms.Label, MultiValueText.Join(value));
         }
     }
 
@@ -80,23 +116,23 @@ public sealed class Mp4File : ISdtsContainer
     /// genre; writing removes <c>gnre</c>.</summary>
     public IReadOnlyList<string> Genres
     {
-        get => TagText.Split(Items.ReadText(Mp4Atoms.Genre)) is { Count: > 0 } genres ? genres : ReadNumericGenre();
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Genre)) is { Count: > 0 } genres ? genres : ReadNumericGenre();
         set
         {
             ArgumentNullException.ThrowIfNull(value);
             Items.Remove(NumericGenreAtom);
-            Items.WriteText(Mp4Atoms.Genre, TagText.Join(value.Distinct(StringComparer.Ordinal)));
+            Items.WriteText(Mp4Atoms.Genre, MultiValueText.Join(value.Distinct(StringComparer.Ordinal)));
         }
     }
 
     /// <inheritdoc />
     public IReadOnlyList<string> Moods
     {
-        get => TagText.Split(Items.ReadText(Mp4Atoms.Mood));
+        get => MultiValueText.Split(Items.ReadText(Mp4Atoms.Mood));
         set
         {
             ArgumentNullException.ThrowIfNull(value);
-            Items.WriteText(Mp4Atoms.Mood, TagText.Join(value));
+            Items.WriteText(Mp4Atoms.Mood, MultiValueText.Join(value));
         }
     }
 
@@ -146,27 +182,25 @@ public sealed class Mp4File : ISdtsContainer
         set => Items.WriteText(Mp4Atoms.Rating, TagText.FormatRating(value));
     }
 
-    /// <summary>Always empty: SDTS defines no MP4 atom for involved people. Writing a credit throws
-    /// <see cref="NotSupportedException"/>.</summary>
+    /// <inheritdoc />
     public IReadOnlyList<InvolvedPerson> InvolvedPeople
     {
-        get => [];
+        get => _credits.ReadInvolvedPeople();
         set
         {
             ArgumentNullException.ThrowIfNull(value);
-            TagText.RejectCredits(value, File);
+            _credits.WriteInvolvedPeople(value);
         }
     }
 
-    /// <summary>Always empty: SDTS defines no MP4 atom for musician credits. Writing a credit throws
-    /// <see cref="NotSupportedException"/>.</summary>
+    /// <inheritdoc />
     public IReadOnlyList<MusicianCredit> MusicianCredits
     {
-        get => [];
+        get => _credits.ReadMusicians();
         set
         {
             ArgumentNullException.ThrowIfNull(value);
-            TagText.RejectCredits(value, File);
+            _credits.WriteMusicians(value);
         }
     }
 

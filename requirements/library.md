@@ -6,13 +6,14 @@ for conventions and [`standard.md`](standard.md) for the standard these implemen
 
 ## 1. Scope
 
-Six packages, layered so value data and container deps do not bleed across the standard surface:
+Seven packages, layered so value data and container deps do not bleed across the standard surface:
 
 - **`SocialDanceTaggingStandard`** (core) — the format-neutral model + the `Sync/` mirror engine. No taxonomy values, no container deps.
 - **`SocialDanceTaggingStandard.Taxonomy`** — the baseline vocabulary (compiled C#) + loader + alias/value resolution. The only package with a YAML dependency (now only for runtime overlays + the drift-gate).
 - **`SocialDanceTaggingStandard.Id3`** — the portable ID3v2.4 binding (TagLibSharp): standard frames + the `TXXX:SDTS_*` surface.
 - **`SocialDanceTaggingStandard.Mp4`** — the MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`, behind the same `SdtsFile` gateway.
-- **`SocialDanceTaggingStandard.Vorbis`** — the Vorbis comment binding (TagLibSharp) for `.opus` and `.ogg`, behind the same `SdtsFile` gateway.
+- **`SocialDanceTaggingStandard.Vorbis`** — the Vorbis comment binding (TagLibSharp) for `.opus`, `.ogg` and `.flac`, behind the same `SdtsFile` gateway.
+- **`SocialDanceTaggingStandard.Files`** — opens any supported file by its extension; a consumer adds its own formats and record type.
 - **`SocialDanceTaggingStandard.MediaMonkey`** — the MM5 bridge: import/export/3-way sync against MediaMonkey's columns (`COMM:Songs-DB_*` in MP3, `CUSTOMn`/`OCCASION`/… in MP4 and Ogg).
 
 The primary consumer is **the reference-implementation DJ app**; "fit for the consumer" is a first-class acceptance target.
@@ -34,8 +35,11 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 | LIB-F-11 | SHOULD | The library projects SDTS field values from a track's filename/path per a profile's `from_path` rules as a **read-only, pure** function (no I/O beyond the input string), reusing the `IngestMapper` map stage, and returns the unmapped-token report. | `PathParser`/`PathIngest` unit tests + the path-ingest conformance vector. |
 | LIB-F-12 | MUST | The `.Id3` binding exposes a **whole-record gateway** (`SdtsFile`) that reads/writes a complete SDTS record — SDTS `TXXX` fields + standard frames + audio properties + arbitrary TXXX — in one open→save cycle via typed per-field accessors, **without a consumer naming any `TagLib` type**. | `SdtsFileTests` round-trip; a consumer referencing only `SocialDanceTaggingStandard.Id3` (`SocialDanceTaggingStandard.ConsumerProbe`) compiles naming no `TagLib` type. |
 | LIB-F-13 | MUST | The `.Mp4` binding reads and writes a complete SDTS record through `SdtsFile`: each field in its one home atom as one `data` atom, several `data` atoms read as further values, every foreign atom and the audio unchanged, and no `TagLib` type in its public API. A fragmented file is read but never written. | `Mp4FileTests`; `ConsumerProbe` compiles naming no `TagLib` type. |
-| LIB-F-14 | MUST | The `.Vorbis` binding reads and writes a complete SDTS record in `.opus` and `.ogg` files through `SdtsFile`: `ARTIST`/`ALBUMARTIST`/`GENRE`/`MOOD` as repeated fields, an `SDTS_*` value as one field, both forms accepted on read, the audio unchanged, the value of every foreign field unchanged (field names are written in upper case, fields without a value are dropped), and no `TagLib` type in its public API. | `OggFileTests`; `ConsumerProbe` compiles naming no `TagLib` type. |
+| LIB-F-14 | MUST | The `.Vorbis` binding reads and writes a complete SDTS record in `.opus` and `.ogg` files through `SdtsFile`: `ARTIST`/`ALBUMARTIST`/`GENRE`/`MOOD` and the other multi-value standard fields as repeated fields, an `SDTS_*` value as one field, both forms accepted on read, the audio unchanged, the value of every foreign field unchanged (field names are written in upper case, fields without a value are dropped), and no `TagLib` type in its public API. | `OggFileTests`; `ConsumerProbe` compiles naming no `TagLib` type. |
 | LIB-F-15 | MUST | `MediaMonkeyMirror` syncs the same SDTS fields with MediaMonkey's columns in MP4 and Ogg files as in MP3 files, under the column names MediaMonkey reads there. | `MediaMonkeyNamedColumnTests`. |
+| LIB-F-16 | MUST | Every container reads and writes musician credits, production credits, composers, lyricists and labels through `ISdtsContainer`, and saving an MP3 file never loses a musician credit. | `MusicianCreditSaveTests`, `Mp4FileTests`, `OggFileTests`. |
+| LIB-F-17 | MUST | A consumer opens, edits and saves any supported file without naming its format, and adds its own formats and its own record type without changing the library or affecting other users of it. | `AudioFileFormatsTests`. |
+| LIB-F-18 | MUST | The `.Vorbis` binding reads and writes a complete SDTS record in `.flac` files as in `.ogg` files; audio, pictures and every foreign metadata block stay unchanged. | `FlacFileTests`. |
 
 ## 3. Non-functional requirements (ISO/IEC 25010)
 

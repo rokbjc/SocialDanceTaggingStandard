@@ -2,7 +2,7 @@ namespace SocialDanceTaggingStandard.Sync;
 
 /// <summary>
 /// One structural mapping between a canonical SDTS field and its key(s) in an external mirror —
-/// for example, the <c>dances</c> field's <c>SDTS_DANCES</c> tag and the MediaMonkey
+/// for example, the <c>dance</c> field's <c>SDTS_DANCES</c> tag and the MediaMonkey
 /// <c>COMM:Songs-DB_Occasion</c> frame. A field may have MORE THAN ONE mirror key (e.g. a legacy
 /// duplicate such as <c>MusicMatch_Situation</c>): the FIRST key is authoritative for reads and
 /// change-detection; all keys receive writes on export.
@@ -13,7 +13,7 @@ namespace SocialDanceTaggingStandard.Sync;
 /// </summary>
 public sealed record FieldMirror
 {
-    /// <summary>Stable SDTS field id (e.g. <c>dances</c>) — the sync-state key.</summary>
+    /// <summary>Stable SDTS field id (e.g. <c>dance</c>) — the sync-state key.</summary>
     public FieldId Field { get; }
 
     /// <summary>Key in the canonical source (e.g. the TXXX description <c>SDTS_DANCES</c>).</summary>

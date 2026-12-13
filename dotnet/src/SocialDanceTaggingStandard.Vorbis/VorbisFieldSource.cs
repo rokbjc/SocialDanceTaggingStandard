@@ -4,13 +4,13 @@ using SocialDanceTaggingStandard.Sync;
 namespace SocialDanceTaggingStandard.Vorbis;
 
 /// <summary>Every Vorbis comment field, keyed by name. A repeated field reads as one joined value.</summary>
-internal sealed class VorbisFieldSource(OggFile file) : ISdtsSource
+internal sealed class VorbisFieldSource(VorbisCommentFile file) : ISdtsSource
 {
     private const char FirstNameCharacter = ' ';
     private const char LastNameCharacter = '}';
     private const char NameTerminator = '=';
 
-    public string? Get(TagKey key) => TagText.JoinOrNull(file.ReadField(new VorbisFieldName(key.Value)));
+    public string? Get(TagKey key) => MultiValueText.JoinOrNull(file.ReadField(new VorbisFieldName(key.Value)));
 
     public void Set(TagKey key, string? value)
     {

@@ -41,7 +41,7 @@ public static class FieldIds
     public static readonly FieldId ConfirmationGates = new("confirmation_gates");
     /// <summary>The <c>sdts_version</c> field — SDTS schema version. The SDTS schema version the file was last written / normalized under.</summary>
     public static readonly FieldId SdtsVersion = new("sdts_version");
-    /// <summary>The <c>energy</c> field — Energy. A standalone 1-10 floor-drive rating, independent of both BPM and the mood's valence.</summary>
+    /// <summary>The <c>energy</c> field — Energy. A standalone 1-10 rating of how hard the record is played, independent of both BPM and the mood's valence.</summary>
     public static readonly FieldId Energy = new("energy");
     /// <summary>The <c>valence</c> field — Valence. A standalone 1-10 brightness rating — the valence half of the energy × valence pair, carried as its own field exactly as energy is.</summary>
     public static readonly FieldId Valence = new("valence");
@@ -61,7 +61,7 @@ public static class FieldIds
     public static readonly FieldId PlaybackStop = new("playback_stop");
     /// <summary>The <c>fade_in_duration</c> field — Fade-in. Length of a fade-in ramp applied from playback_start (the cue-in).</summary>
     public static readonly FieldId FadeInDuration = new("fade_in_duration");
-    /// <summary>The <c>fade_out_duration</c> field — Fade-out. Length of a fade-out ramp that ENDS at playback_stop (the cue-out).</summary>
+    /// <summary>The <c>fade_out_duration</c> field — Fade-out. Length of the fade-out that the player applies, ending at playback_stop (the cue-out) or, without one, at the end of the file.</summary>
     public static readonly FieldId FadeOutDuration = new("fade_out_duration");
     /// <summary>The <c>routine</c> field — Routine. Names the choreographed line routines (Shim Sham, Tranky Doo, Big Apple, Jitterbug Stroll) that this exact recording serves, and how well it fits each.</summary>
     public static readonly FieldId Routine = new("routine");
@@ -82,7 +82,7 @@ public static class FieldIds
     public static readonly FieldId Title = new("title");
     /// <summary>The <c>artist</c> standard-library field — Artist. The recording's lead performer(s) — standard library metadata (ID3 TPE1).</summary>
     public static readonly FieldId Artist = new("artist");
-    /// <summary>The <c>album</c> standard-library field — Album. The album / release grouping — standard library metadata (ID3 TALB).</summary>
+    /// <summary>The <c>album</c> standard-library field — Album. The title of the album this recording was released on — standard library metadata (ID3 TALB).</summary>
     public static readonly FieldId Album = new("album");
     /// <summary>The <c>key</c> standard-library field — Key. Musical key — standard library metadata (ID3 TKEY).</summary>
     public static readonly FieldId Key = new("key");
@@ -90,6 +90,14 @@ public static class FieldIds
     public static readonly FieldId Grouping = new("grouping");
     /// <summary>The <c>year</c> standard-library field — Year. Release year (numeric) — standard library metadata (ID3 TDRC).</summary>
     public static readonly FieldId Year = new("year");
+    /// <summary>The <c>album_artist</c> standard-library field — Album Artist. The artist the whole album is filed under — standard library metadata (ID3 TPE2).</summary>
+    public static readonly FieldId AlbumArtist = new("album_artist");
+    /// <summary>The <c>composer</c> standard-library field — Composer. Who wrote the music — standard library metadata (ID3 TCOM).</summary>
+    public static readonly FieldId Composer = new("composer");
+    /// <summary>The <c>lyricist</c> standard-library field — Lyricist. Who wrote the words — standard library metadata (ID3 TEXT).</summary>
+    public static readonly FieldId Lyricist = new("lyricist");
+    /// <summary>The <c>label</c> standard-library field — Record Label. The record label that released this recording — standard library metadata (ID3 TPUB).</summary>
+    public static readonly FieldId Label = new("label");
     /// <summary>The <c>source_link</c> standard-library field — Source Link. The web page this recording's audio was obtained from, as one absolute https URL — standard library metadata (ID3 WOAS).</summary>
     public static readonly FieldId SourceLink = new("source_link");
 
@@ -136,6 +144,10 @@ public static class FieldIds
         Key,
         Grouping,
         Year,
+        AlbumArtist,
+        Composer,
+        Lyricist,
+        Label,
         SourceLink,
     }.ToFrozenDictionary(id => id.Value, StringComparer.Ordinal);
 }

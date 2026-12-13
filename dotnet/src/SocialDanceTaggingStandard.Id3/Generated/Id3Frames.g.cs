@@ -22,8 +22,16 @@ public static class Id3Frames
     public static readonly Id3FrameId TIT2 = new("TIT2");
     /// <summary>ID3 standard frame <c>TPE1</c> — Artist.</summary>
     public static readonly Id3FrameId TPE1 = new("TPE1");
-    /// <summary>ID3 standard frame <c>TALB</c> — Album / Labels.</summary>
+    /// <summary>ID3 standard frame <c>TALB</c> — Album.</summary>
     public static readonly Id3FrameId TALB = new("TALB");
+    /// <summary>ID3 standard frame <c>TPE2</c> — Album Artist.</summary>
+    public static readonly Id3FrameId TPE2 = new("TPE2");
+    /// <summary>ID3 standard frame <c>TPUB</c> — Record Label.</summary>
+    public static readonly Id3FrameId TPUB = new("TPUB");
+    /// <summary>ID3 standard frame <c>TCOM</c> — Composer.</summary>
+    public static readonly Id3FrameId TCOM = new("TCOM");
+    /// <summary>ID3 standard frame <c>TEXT</c> — Lyricist.</summary>
+    public static readonly Id3FrameId TEXT = new("TEXT");
     /// <summary>ID3 standard frame <c>COMM</c> — Comment.</summary>
     public static readonly Id3FrameId COMM = new("COMM");
     /// <summary>ID3 standard frame <c>TIT1</c> — Grouping.</summary>

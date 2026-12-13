@@ -23,6 +23,9 @@ internal sealed class InMemoryContainer : ISdtsContainer
     public IReadOnlyList<string> Artists { get; set; } = [];
     public string? Album { get; set; }
     public IReadOnlyList<string> AlbumArtists { get; set; } = [];
+    public IReadOnlyList<string> Composers { get; set; } = [];
+    public IReadOnlyList<string> Lyricists { get; set; } = [];
+    public IReadOnlyList<string> Labels { get; set; } = [];
     public IReadOnlyList<string> Genres { get; set; } = [];
     public IReadOnlyList<string> Moods { get; set; } = [];
     public int? Year { get; set; }

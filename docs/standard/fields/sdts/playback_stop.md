@@ -7,13 +7,13 @@
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
-| **Values** | milliseconds from the file start (absent = play to the end); optionally a beat index via the FS_BEATS grid |
+| **Values** | milliseconds from the file start (absent = play to the end) |
 | **Tag** | `TXXX:SDTS_PLAYBACK_STOP` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Structure & cueing · SDTS-defined |
+| **Status** | active · Structure & cueing · SDTS-defined |
 
 The point (ms) where playback should stop — the cue-out. Cuts a long fade-out, an applause tail, or hidden-track silence so the next track comes in cleanly. Absent means play to the end. Pairs with playback_start as the portable equivalent of JRiver [Playback Range] / iTunes Stop Time.
 
-**Values.** positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end.
+**Values.** positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end. Valid without playback_start.
 
 **Examples.** ✓ `195000` · `201500`
 

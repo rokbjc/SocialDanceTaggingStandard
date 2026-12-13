@@ -6,23 +6,46 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.1.0-beta.3] - 2026-12-13
+
 ### Added
+- **One way to open every file.** The package `SocialDanceTaggingStandard.Files` picks the format from the file
+  extension: `SdtsFile.Open`, `SdtsFile.Edit`. `AudioFileFormats.With` adds a consumer's own formats, and
+  `AudioFileFormats.Open<TRecord>` / `Edit<TRecord>` open a file as the consumer's own record type.
+- **FLAC files.** `FlacFile`, `SdtsFile.OpenFlac` and `SdtsFile.EditFlac` in `SocialDanceTaggingStandard.Vorbis`. Audio,
+  pictures and foreign metadata blocks stay unchanged.
+- **Credits in every container.** `InvolvedPeople` and `MusicianCredits` are stored in MP4 and Vorbis comments too
+  (`PERFORMER`, `PRODUCER`, `ARRANGER`, `ENGINEER`, `MIXER`, `DJMIXER`, `INVOLVEDPEOPLE`). The new **Credits** rule and
+  `credit_tags` in `data/fields.yaml` define the mapping.
+- **Composer, lyricist and record label.** `ISdtsContainer.Composers`, `Lyricists` and `Labels`; `composer`, `lyricist`,
+  `label` and `album_artist` in `data/fields.yaml`. The label is `TPUB`, never `TALB`.
+- **`SaveKeepingMusicianCredits()`** for code that saves through TagLib# itself, which drops the `TMCL` frame.
+- **Older gate tokens.** `BPM`, `Key`, `Genres`, `Moods` and `Occasions` in `confirmation_gates` read as field ids.
 - **MP4 files.** The package `SocialDanceTaggingStandard.Mp4` reads and writes `.m4a`, `.m4b` and `.mp4` through the
   same gateway as MP3: `SdtsFile.OpenMp4`, `SdtsFile.EditMp4`, `Mp4File`. A fragmented file is read-only.
 - **Opus and Ogg Vorbis files.** The package `SocialDanceTaggingStandard.Vorbis` does the same for `.opus` and `.ogg`:
   `SdtsFile.OpenOgg`, `SdtsFile.EditOgg`, `OggFile`. The new **Vorbis comments** rule in the spec says which fields
-  are repeated and which are one delimited value. FLAC is not supported yet.
+  are repeated and which are one delimited value.
 - **MediaMonkey columns in MP4 and Opus files.** `MediaMonkeyMirror` bridges any `ISdtsContainer`; outside MP3 it uses
   the column names MediaMonkey reads there (`MmNamedColumns`, `MediaMonkeyNamedColumnMap`).
 - **`PopmRating`** converts a POPM byte to half-star steps and back; `data/fields.yaml` holds the table (`popm_bytes`).
 - `data/fields.yaml` names the MP4 atom and the Vorbis field of `title`, `artist`, `album`, `grouping` and `year`.
 
 ### Changed
+- **Breaking:** `SdtsFile.Edit` is now `SdtsFile.EditId3`; `SdtsFile.Edit` of the `.Files` package handles every format.
+- **Breaking:** `ISdtsContainer` has the new members `Composers`, `Lyricists` and `Labels`.
+- **Six fields are `active`:** `energy`, `valence`, `intro_duration`, `fade_out_duration`, `playback_start` and
+  `playback_stop`. 12 of the 33 fields stay `proposed`.
+- **Several values in ID3v2.4.** Artists, album artists, composers, lyricists, genres and moods are written as separate
+  text values of the frame; both forms are read. `TXXX:SDTS_*` and `TPUB` stay one delimited value.
 - The constructor of `MediaMonkeyMirror` takes an `ISdtsContainer` instead of an `Id3File`. Existing source code compiles
   unchanged; an assembly compiled against an earlier version must be recompiled.
 - **One MP4 home per field.** `rating` is the `rate` atom (0-100, 10 per half-star) and `bpm` is `tmpo`; the
   alternatives `RATING` and `BPM` are gone from `data/fields.yaml`. The new **MP4 atoms** rule requires one `data`
   atom per field, because MediaMonkey deletes every `data` atom after the first when it saves a file.
+
+### Fixed
+- Saving an MP3 file no longer deletes its musician credits (`TMCL`).
 
 ## [0.1.0-beta.2] - 2026-12-12
 

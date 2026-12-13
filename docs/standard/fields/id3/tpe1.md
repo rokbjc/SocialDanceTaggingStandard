@@ -14,7 +14,7 @@
 
 Lead performer(s) of THIS recording. For a cover or tribute this is the performer of this version; the ORIGINAL artist goes in TOPE.
 
-**When to use.** Always. Multiple performers join with '; '. The composer is not the artist (that's TCOM).
+**When to use.** Always. Each performer is one value: a separate text value in ID3v2.4, joined with '; ' where the container has no such form. The composer is not the artist (that's TCOM).
 
 **Examples (valid).** `Benny Goodman` · `Ella Fitzgerald; Louis Armstrong`
 

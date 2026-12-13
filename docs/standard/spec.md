@@ -26,8 +26,13 @@ satisfies all of the following:
   [binding model](#binding-model-two-layers) triangle). Where a real standard frame exists (`TCON`, `TMOO`,
   `TBPM`, `POPM`, `TLAN`, `TKEY`, `TSRC`), that frame is canonical and the `SDTS_*` tag MUST be treated as a
   mirror, not an independent source of truth.
-- **Multi-value encoding.** Except where **Vorbis comments** below says otherwise, a multi-value field MUST be encoded as a single `; ` (semicolon-space) delimited
-  string; readers MUST split on `; ` and SHOULD tolerate stray surrounding whitespace.
+- **Multi-value encoding.** A multi-value field MUST be encoded as a single `; ` (semicolon-space) delimited string,
+  except where **ID3v2.4 text frames**, **Vorbis comments** or **Credits** below says otherwise. Readers MUST split on
+  `; ` and SHOULD tolerate stray surrounding whitespace. A single value therefore MUST NOT contain `; `.
+- **ID3v2.4 text frames.** In ID3v2.4, `TPE1`, `TPE2`, `TCON`, `TMOO`, `TCOM` and `TEXT` hold one value per text string
+  of the frame; a writer MUST NOT join values there. `TPUB` and every `TXXX:SDTS_*` hold one `; ` delimited string.
+  ID3v2.3 has no separate text strings, so every multi-value frame is one delimited string there. A reader MUST accept
+  both forms, also mixed in one frame.
 - **MP4 atoms.** In MP4, a field's home is the atom its `mp4` entry names in
   [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml); a writer
   MUST NOT write the field to a second MP4 atom, except a mirror for a specific tool. A writer MUST store the
@@ -36,10 +41,35 @@ satisfies all of the following:
   the others when it saves the file. A reader that finds several `data` atoms in a multi-value field SHOULD treat
   each as a further value, in file order.
 - **Vorbis comments.** In Vorbis comments (Opus, Ogg Vorbis, FLAC), a field's home is the field name its `vorbis`
-  entry gives in `data/fields.yaml`. `ARTIST`, `ALBUMARTIST`, `GENRE` and `MOOD` hold one value per repeated field,
-  as other tools write them; every `SDTS_*` value is one field, `; ` delimited. A reader MUST accept both forms for
+  entry gives in `data/fields.yaml`. `ARTIST`, `ALBUMARTIST`, `COMPOSER`, `LYRICIST`, `LABEL`, `GENRE`, `MOOD` and the
+  credit fields hold one value per repeated field, as other tools write them; every `SDTS_*` value is one field, `; ` delimited. A reader MUST accept both forms for
   every multi-value field, because MediaMonkey 2024 splits some delimited values into repeated fields when it saves
   the file.
+- **Credits.** In ID3, `TMCL` pairs an instrument with a person and `TIPL` pairs a role with a person; the `; ` rule does
+  not apply to them. Vorbis comments and MP4 store the same credits under the names in `credit_tags` of
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml):
+
+  | Credit | ID3 | Vorbis field and MP4 freeform name | Value |
+  |---|---|---|---|
+  | musician | `TMCL` | `PERFORMER` | `Person (instrument)` |
+  | producer | `TIPL` `producer` | `PRODUCER` | `Person` |
+  | arranger | `TIPL` `arranger` | `ARRANGER` | `Person` |
+  | engineer | `TIPL` `engineer` | `ENGINEER` | `Person` |
+  | mixing engineer | `TIPL` `mix` | `MIXER` | `Person` |
+  | DJ mixer | `TIPL` `DJ-mix` | `DJMIXER` | `Person` |
+  | any other role | `TIPL`, the role's own name | `INVOLVEDPEOPLE` | `Person (role)` |
+
+  A role matches a row as a whole, ignoring case; `mixer` and `djmixer` also match. In Vorbis comments each credit is
+  one repeated field, in MP4 all values of one name are one `; ` delimited atom; a reader MUST accept both forms. A
+  value without a trailing `(...)` after a space is a person without an instrument or role. A person's name that itself
+  ends in `(...)` therefore reads back as a credit. Writers SHOULD NOT put instrument players in `TIPL`. MediaMonkey
+  2024 deletes `PERFORMER` from `.opus` files when it saves them; in `.flac` files it joins the values into one field.
+- **Record label.** The label is stored in `TPUB` (Vorbis `LABEL`, MP4 `LABEL`). A writer MUST NOT put it in `TALB`,
+  which holds the album title.
+- **Confirmation gates.** A writer MUST use field ids as the tokens of `confirmation_gates` (`bpm:1; genre:2`). A reader
+  MUST also accept the tokens `BPM`, `Key`, `Genres`, `Moods` and `Occasions`, which older files carry, as `bpm`, `key`,
+  `genre`, `mood` and `dance`; when both spellings of one field are present, the field id wins. Every other token MUST
+  be kept as it is.
 - **Time unit.** Every time-valued field MUST be an integer number of milliseconds.
 - **Frozen frames.** An implementation MUST NOT rename a frame it does not own: the `COMM:Songs-DB_*` columns
   and any private frame of another tool. It reads and writes them under their existing names.
@@ -89,7 +119,7 @@ that does not break a conforming implementation; removing or renaming one is bre
 
 Each field's own document (see the catalog below) carries these facets:
 
-- **Status** — `active` (used today, stored in a frozen on-disk frame) · `proposed` (new SDTS field, not yet written) · `frozen-legacy`.
+- **Status** — `active` (written to files today; its name and shape are frozen) · `proposed` (new SDTS field, not yet written) · `frozen-legacy`.
 - **ID3 (now → proposed)** — the current frozen frame, then the portable `TXXX:SDTS_*` target. Frozen frames (`COMM:Songs-DB_*`) are NOT renamed on existing files; where a real standard frame exists it stays canonical and `SDTS_*` is only a mirror (see [Conformance](#conformance)).
 - **Other tools** — how the concept maps across other taggers/players, and whether SDTS aligns with a de-facto name or is SDTS-specific. Full matrix in [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
 - **Authority** — the SDTS baseline vocabulary owns values · `sdts` owns schema/binding · `both` where they meet.
@@ -134,7 +164,7 @@ one) and `fields/sdts/` (SDTS-defined fields). Generated from
 **→ [Field catalog index](fields/README.md)**
 
 Categories: Taxonomy — core (A) · Taxonomy — core (B) · Measured & confirmation ·
-Proposed — tempo & structure · Proposed — dance semantics · Proposed — content & provenance.
+Tempo & structure · Proposed — dance semantics · Proposed — content & provenance.
 
 Time unit: every time-valued field is **integer milliseconds** (matching `TLEN`, the beat grid, and `playback_start`/`playback_stop`); the unit lives in the field's type, not its name.
 

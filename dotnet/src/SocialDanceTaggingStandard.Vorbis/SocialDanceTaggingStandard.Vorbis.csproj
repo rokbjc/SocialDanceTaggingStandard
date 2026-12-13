@@ -5,7 +5,7 @@
     <RootNamespace>SocialDanceTaggingStandard.Vorbis</RootNamespace>
     <AssemblyName>SocialDanceTaggingStandard.Vorbis</AssemblyName>
     <PackageId>SocialDanceTaggingStandard.Vorbis</PackageId>
-    <Description>Vorbis comment binding for the Social-Dance Tagging Standard (SDTS): reads and writes the SDTS model to and from the tags of .opus and .ogg files via TagLibSharp.</Description>
+    <Description>Vorbis comment binding for the Social-Dance Tagging Standard (SDTS): reads and writes the SDTS model to and from the tags of .opus, .ogg and .flac files via TagLibSharp.</Description>
   </PropertyGroup>
 
   <ItemGroup>
@@ -28,7 +28,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Include="..\Shared\*.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\**\*.cs" LinkBase="Shared" />
   </ItemGroup>
 
 </Project>

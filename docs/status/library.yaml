@@ -48,12 +48,11 @@
 - id: LIB-F-04
   kind: requirement
   title: The Id3 binding reads and writes genres, moods, the canonical comment and TXXX:SDTS_* via typed accessors
-  status: met
+  status: proven
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard.Id3/Id3TaxonomyExtensions.cs, Id3UserTextSource.cs, Generated/SdtsFrames.g.cs.
-    CanonicalCommentTests (5), Id3ContainerFramesTests (5) and
-    Id3TagSourceTests.UserTextSource_OverLiveTag_RoundTrips passed. No test round-trips
-    GetGenres/SetGenres or GetMoods/SetMoods over a real tag, so the row is not "proven".
+    CanonicalCommentTests, Id3ContainerFramesTests.MultiValueText_IsOneValuePerString_ExceptTheLabel (a rendered and
+    reparsed tag) and Id3TagSourceTests.UserTextSource_OverLiveTag_RoundTrips passed on 2026-12-13.
   source: requirements/library.md
 
 - id: LIB-F-05
@@ -141,7 +140,7 @@
   title: The MP4 binding reads and writes a whole SDTS record through SdtsFile and names no TagLib type
   status: proven
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs; Mp4FileTests (16 tests) passed on 2026-12-13;
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs; Mp4FileTests passed on 2026-12-13;
     dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
   source: requirements/library.md
 
@@ -150,7 +149,7 @@
   title: The Vorbis comment binding reads and writes a whole SDTS record in .opus and .ogg and names no TagLib type
   status: proven
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Vorbis/OggFile.cs; OggFileTests (16 tests) passed on 2026-12-13;
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisCommentFile.cs and OggFile.cs; OggFileTests passed on 2026-12-13;
     dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
   source: requirements/library.md
 
@@ -161,6 +160,32 @@
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyMirror.cs and Generated/MediaMonkeyNamedColumnMap.g.cs;
     MediaMonkeyNamedColumnTests passed on 2026-12-13.
+  source: requirements/library.md
+
+- id: LIB-F-16
+  kind: requirement
+  title: Every container reads and writes credits, composers, lyricists and labels; an MP3 save keeps musician credits
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsContainer.cs and MusicianCreditSaveExtensions.cs,
+    dotnet/src/Shared/CreditFields.cs; MusicianCreditSaveTests, Mp4FileTests.Credits_AreOneJoinedAtomPerName and
+    OggFileTests.Credits_AreRepeatedFields passed on 2026-12-13.
+  source: requirements/library.md
+
+- id: LIB-F-17
+  kind: requirement
+  title: A consumer opens any supported file without naming its format and adds its own formats and record type
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Files/AudioFileFormats.cs; AudioFileFormatsTests passed on 2026-12-13.
+  source: requirements/library.md
+
+- id: LIB-F-18
+  kind: requirement
+  title: The Vorbis comment binding reads and writes a whole SDTS record in .flac
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/FlacFile.cs; FlacFileTests passed on 2026-12-13.
   source: requirements/library.md
 
 - id: LIB-N-01
@@ -250,7 +275,7 @@
   title: The library declares a public API and follows SemVer
   status: partial
   evidence: >-
-    PackageId in each dotnet/src/*/*.csproj and `<Version>0.1.0-beta.2</Version>` in dotnet/Directory.Build.props;
+    PackageId in each dotnet/src/*/*.csproj and `<Version>0.1.0-beta.3</Version>` in dotnet/Directory.Build.props;
     SemVer rules in docs/standard/versioning.md. No public-API baseline or analyzer exists and no public-API
     review record was found.
   source: requirements/library.md
@@ -260,7 +285,7 @@
   title: Each package ships as a NuGet package with description and license, restorable from public sources
   status: met
   evidence: >-
-    `dotnet pack` produced all six packages (.nupkg and .snupkg), each with a description, license Apache-2.0 and README.md; metadata in
+    `dotnet pack` produced all seven packages (.nupkg and .snupkg), each with a description, license Apache-2.0 and README.md; metadata in
     dotnet/Directory.Build.props; no nuget.config with a private feed is tracked.
   source: requirements/library.md
 
@@ -282,13 +307,3 @@
     CI job "Docs site (mkdocs --strict)" (.github/workflows/ci.yml) reproduced locally with mkdocs 1.6.1 and
     mkdocs-material 9.7.6: `python -m mkdocs build --strict`, exit 0.
   source: requirements/library.md
-
-- id: LIB-ROADMAP-01
-  kind: requirement
-  title: FLAC support in the Vorbis comment binding
-  status: gap
-  release: post-v1.0
-  evidence: >-
-    README.md §"Non-goals & roadmap". The MP4 and the Opus/Ogg part of this row shipped as LIB-F-13 and LIB-F-14.
-    dotnet/src/SocialDanceTaggingStandard.Vorbis opens Ogg files only.
-  source: README.md

@@ -7,7 +7,7 @@ namespace SocialDanceTaggingStandard;
 
 /// <summary>
 /// A Social-Dance Tagging Standard field id — the stable, format-neutral identifier from
-/// <c>data/fields.yaml</c> (<c>fields[].id</c>, e.g. <c>dances</c>, <c>genre</c>, <c>bpm</c>). It is the
+/// <c>data/fields.yaml</c> (<c>fields[].id</c>, e.g. <c>dance</c>, <c>genre</c>, <c>bpm</c>). It is the
 /// lingua franca every binding reaches a field THROUGH; a <see cref="FieldId"/> is intentionally not
 /// assignable where an <c>Id3FrameId</c>, a frame description, or a vocabulary code is expected.
 /// </summary>

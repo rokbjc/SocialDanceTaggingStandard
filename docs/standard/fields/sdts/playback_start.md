@@ -7,13 +7,13 @@
 | | |
 |---|---|
 | **Type** | `int (ms)` · single |
-| **Values** | milliseconds from the file start (absent or 0 = play from the beginning); optionally a beat index via the FS_BEATS grid |
+| **Values** | milliseconds from the file start (absent or 0 = play from the beginning) |
 | **Tag** | `TXXX:SDTS_PLAYBACK_START` — same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | proposed · Structure & cueing · SDTS-defined |
+| **Status** | active · Structure & cueing · SDTS-defined |
 
 The point (ms from the start of the file) where playback should begin — the cue-in. Trims dead air, a long count-in, or a rubato/spoken intro so the danceable part starts immediately. Absent or 0 means start at the beginning. Distinct from intro_duration, which only *describes* the intro length; playback_start is the actual instruction to skip it. (JRiver expresses the pair as one string field [Playback Range] = "cue-in - cue-out"; SDTS uses two scalars for easier validation.)
 
-**Values.** non-negative integer milliseconds; must be < playback_stop and < track length. Absent/0 = start at 0:00.
+**Values.** non-negative integer milliseconds; must be < playback_stop and < track length. Absent/0 = start at 0:00. Valid without playback_stop.
 
 **Examples.** ✓ `8000` · `0` · `12500`
 

@@ -27,4 +27,12 @@ public static class Mp4Atoms
     public static readonly Mp4AtomType Grouping = new("©grp");
     /// <summary><c>©day</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Year"/> field.</summary>
     public static readonly Mp4AtomType Year = new("©day");
+    /// <summary><c>aART</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.AlbumArtist"/> field.</summary>
+    public static readonly Mp4AtomType AlbumArtist = new("aART");
+    /// <summary><c>©wrt</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Composer"/> field.</summary>
+    public static readonly Mp4AtomType Composer = new("©wrt");
+    /// <summary><c>----:com.apple.iTunes:LYRICIST</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Lyricist"/> field.</summary>
+    public static readonly Mp4FreeformName Lyricist = new("LYRICIST");
+    /// <summary><c>----:com.apple.iTunes:LABEL</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Label"/> field.</summary>
+    public static readonly Mp4FreeformName Label = new("LABEL");
 }

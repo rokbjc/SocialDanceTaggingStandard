@@ -14,8 +14,8 @@ namespace SocialDanceTaggingStandard.Gates;
 /// <para>
 /// The gate vocabulary is OPEN — any field is gate-able (a core field or a consumer's extension field), so
 /// there is no fixed gate list. The wire token is the field's <see cref="FieldId.Value"/>; legacy or alias
-/// spellings (e.g. an MM5 catalog's <c>Genres</c> ⇒ <c>genre</c>, <c>Occasions</c> ⇒ <c>dances</c>) are
-/// resolved by a caller-supplied <see cref="GateKeyResolver"/> — never hard-coded here. A token that is
+/// spellings (e.g. an MM5 catalog's <c>Genres</c> ⇒ <c>genre</c>, <c>Occasions</c> ⇒ <c>dance</c>) are
+/// resolved by a <see cref="GateKeyResolver"/> such as <see cref="LegacyGateTokens.Resolve"/>. A token that is
 /// neither aliased nor a canonical field id is preserved verbatim (no round-trip loss) and reported via
 /// <see cref="GateParse.UnrecognizedTokens"/>. Missing keys mean "not confirmed" — never write <c>field:0</c>.
 /// </para>
@@ -95,7 +95,8 @@ public sealed record ConfirmationGates
     /// nothing is lost on round-trip, and reported in <see cref="GateParse.UnrecognizedTokens"/> so it can be
     /// remediated by adding a profile alias. Version must be a positive integer; entries with a non-numeric or
     /// non-positive version are skipped. A malformed CRC (not <see cref="GateContentCrc.HexLength"/> hex digits)
-    /// is dropped to null, leaving the gate intact.
+    /// is dropped to null, leaving the gate intact. When a field has both a canonical and an aliased entry, the
+    /// canonical one wins in any order.
     /// </summary>
     /// <param name="raw">The raw tag value (null/blank ⇒ empty, everything recognized).</param>
     /// <param name="aliases">Optional wire-token ⇒ field resolver (typically a personal profile's); null ⇒ canonical-only.</param>
@@ -108,6 +109,7 @@ public sealed record ConfirmationGates
 
         var builder = ImmutableDictionary.CreateBuilder<FieldId, GateEntry>();
         var unrecognized = new List<string>();
+        var canonicalFields = new HashSet<FieldId>();
         foreach (var part in raw.Split(';', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
         {
             // "token:version" or "token:version:crc" — at most 3 fields so a CRC can't be confused with extra
@@ -128,6 +130,15 @@ public sealed record ConfirmationGates
             if (!recognized)
             {
                 unrecognized.Add(token);
+            }
+
+            if (string.Equals(token, field.Value, StringComparison.Ordinal))
+            {
+                canonicalFields.Add(field);
+            }
+            else if (canonicalFields.Contains(field))
+            {
+                continue;
             }
 
             builder[field] = new GateEntry(version, crc);

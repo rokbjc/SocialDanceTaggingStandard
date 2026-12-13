@@ -1,5 +1,6 @@
 using System.Globalization;
 using SocialDanceTaggingStandard.Gates;
+using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 
 namespace SocialDanceTaggingStandard.Id3;
@@ -35,13 +36,10 @@ public partial class SdtsRecord : ISdtsSource
     // ── reusable typed primitives (base uses them; subclasses reuse for FS_* keys) ──
     /// <summary>Reads a "; "-joined multi-value field.</summary>
     protected IReadOnlyList<string> GetMulti(Id3UserTextDescription key)
-    {
-        var raw = Source.Get(new TagKey(key.Value));
-        return string.IsNullOrEmpty(raw) ? [] : [.. raw.Split("; ", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)];
-    }
+        => Source.Get(new TagKey(key.Value)) is { } raw ? MultiValueText.Split([raw]) : [];
     /// <summary>Writes a multi-value field, joined with "; " (empty clears).</summary>
     protected void SetMulti(Id3UserTextDescription key, IEnumerable<string> values)
-        => Source.Set(new TagKey(key.Value), string.Join("; ", values));
+        => Source.Set(new TagKey(key.Value), MultiValueText.Join(values));
 
     /// <summary>Reads a single-value string field.</summary>
     protected string? GetScalar(Id3UserTextDescription key) => Source.Get(new TagKey(key.Value));
@@ -62,7 +60,7 @@ public partial class SdtsRecord : ISdtsSource
         => SetInt(key, value is { } t ? (int)t.TotalMilliseconds : null);
 
     /// <summary>Reads the confirmation-gate ledger (keyed by field id; unknown tokens preserved).</summary>
-    protected ConfirmationGates GetGates(Id3UserTextDescription key) => ConfirmationGates.Parse(Source.Get(new TagKey(key.Value))).Gates;
+    protected ConfirmationGates GetGates(Id3UserTextDescription key) => ConfirmationGates.Parse(Source.Get(new TagKey(key.Value)), LegacyGateTokens.Resolve).Gates;
     /// <summary>Writes the confirmation-gate ledger.</summary>
     protected void SetGates(Id3UserTextDescription key, ConfirmationGates value)
     {
