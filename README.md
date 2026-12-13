@@ -141,7 +141,7 @@ A downstream library (the reference implementation does this) can build on these
 Two doors: full index in [`docs/README.md`](docs/README.md).
 
 **Dances and music** (DJs, dancers, domain experts):
-- [The music & dance model](docs/model/index.md): the axes a track is described by, in plain language.
+- [Dances and music](docs/model/index.md): the questions the standard answers about a track, and the way to every dance and rhythm.
 - [Vocabulary](docs/model/vocabulary/README.md): every value, from [dances](docs/model/vocabulary/dances.md) and [rhythmic feels](docs/model/vocabulary/rhythmic_feel.md) to moods and genres.
 - [Field reference](docs/standard/fields/README.md): one page per field, with its values.
 
