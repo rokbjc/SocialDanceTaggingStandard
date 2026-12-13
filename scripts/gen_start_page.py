@@ -45,11 +45,6 @@ def fields() -> dict[str, dict]:
     return {f["id"]: f for f in yaml.safe_load(FIELDS_YAML.read_text(encoding="utf-8"))["fields"]}
 
 
-@functools.cache
-def spec_version() -> str:
-    return yaml.safe_load(FIELDS_YAML.read_text(encoding="utf-8"))["version"]
-
-
 def link(text: str, target: str, tooltip: str) -> str:
     title = html.escape(" ".join(tooltip.split())).replace("|", "&#124;")
     return f'[{text}]({target} "{title}")'
@@ -105,7 +100,7 @@ def value_link(field_id: str, value: str, docs_root: str = "") -> str:
 
 
 def featured_track(track: dict) -> str:
-    """The record beside the questions of a DJ and the answers in its tags."""
+    """The record beside the questions of a DJ, the answers in its tags and the rest of its tags."""
     answers = []
     for field_id, value in track["tags"].items():
         question = link(FIELD_QUESTIONS[field_id], field_page(field_id), field_summary(field_id))
@@ -116,6 +111,7 @@ def featured_track(track: dict) -> str:
                       f"An ordinary tag only says: {track['ordinary']['genre']}", "",
                       "</div>", '<div class="sdts-hero__answers" markdown="1">', "",
                       *answers, "",
+                      tag_sheet(track), "",
                       "</div>", "</div>"])
 
 
@@ -182,28 +178,26 @@ def typical_tracks_page(examples: list[dict]) -> str:
 
 
 def tag_sheet(track: dict) -> str:
-    """Every field that has no large answer, by question group, with its value for the featured track."""
-    values = {**track["more_tags"], "sdts_version": spec_version()}
-    if (covered := track["tags"].keys() | values.keys()) != fields().keys():
-        sys.exit(f"{EXAMPLES.name}: the featured track needs every field once; check "
+    """The fields that have no large answer, by question group, with their values for the featured track."""
+    values = track["more_tags"]
+    if (covered := track["tags"].keys() | values.keys() | set(track["left_out"])) != fields().keys():
+        sys.exit(f"{EXAMPLES.name}: the featured track must give or leave out every field; check "
                  f"{', '.join(sorted(covered ^ fields().keys()))}")
     out = ['<div class="sdts-sheet" markdown="1">', ""]
     for label, ids in QUESTION_GROUPS:
         lines = []
         for field_id in ids:
-            if field_id in track["tags"]:
+            if field_id not in values:
                 continue
-            value = values[field_id]
-            if value is None:
-                shown = "not set"
-            elif backing_dimension(field_id):
-                shown = "; ".join(value_link(field_id, part) for part in str(value).split("; "))
+            value = str(values[field_id])
+            if backing_dimension(field_id):
+                shown = ", ".join(value_link(field_id, part) for part in value.split("; "))
             else:
-                shown = html.escape(str(value))
+                shown = html.escape(value)
             name = field_link(field_id)
-            lines.append(f"{f'*{name}*' if fields()[field_id]['status'] == 'proposed' else name} <b>{shown}</b>")
+            lines.append(f"- {f'*{name}*' if fields()[field_id]['status'] == 'proposed' else name} <b>{shown}</b>")
         if lines:
-            out += [f"**[{label}](standard/fields/README.md#{group_slug(label)})**<br>", "<br>\n".join(lines), ""]
+            out += [f"**[{label}](standard/fields/README.md#{group_slug(label)})**", "", *lines, ""]
     return "\n".join([*out, "</div>"])
 
 
@@ -221,7 +215,6 @@ def main() -> None:
     start_page_examples = [e for e in examples["typical"] if e.get("start_page")]
     for name, content in (("dance-cloud", dance_cloud({e["dance"] for e in start_page_examples})),
                           ("featured-track", featured_track(examples["featured"])),
-                          ("tag-sheet", tag_sheet(examples["featured"])),
                           ("typical-tracks", dance_table(start_page_examples))):
         text = replace_part(text, name, content)
     START_PAGE.write_text(text, encoding="utf-8", newline="\n")

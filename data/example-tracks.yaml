@@ -17,35 +17,31 @@ featured:
     instrument_led: Trumpet
     vocality: Instrumental
     song_form: AABA
-  # The other fields, in small print on the start page; null: this track needs no value.
-  # Ratings, times and confirmations are examples, because they depend on the DJ and on the file.
+  # The other fields, in small print on the start page. A value without a vocabulary is written for a reader:
+  # 0:06 for 6000 ms, "no words" for zxx. Ratings and times are examples: they depend on the DJ and on the file.
   more_tags:
-    theme: null
-    routine: null
     bpm: 169
     meter: "4/4"
     tempo_stability: stable
     mood: Joyful; Confident
-    energy: 6
-    valence: 8
-    danceability: 9
+    energy: 6 of 10
+    valence: 8 of 10
+    danceability: 9 of 10
     instrumentation: Big Band
     recording_context: Studio
     recording_quality_era: Electrical Mono
-    recording_origin: period-original
-    original_title: null
-    lyric_language: zxx
-    artist_country: US
-    intro_duration: 6100 ms
-    outro_duration: 3000 ms
-    ending_type: definitive
-    playback_start: 400 ms
-    playback_stop: 172000 ms
-    fade_in_duration: 0 ms
-    fade_out_duration: 2000 ms
-    regions: "0:400:silence"
-    rating: 5 stars
-    confirmation_gates: "dance:1; bpm:1"
+    recording_origin: original of its time
+    lyric_language: no words
+    artist_country: United States
+    intro_duration: 6 seconds
+    outro_duration: 3 seconds
+    ending_type: clear ending
+    playback_start: "0:00"
+    playback_stop: "2:52"
+    fade_out_duration: 2 seconds
+    rating: "★★★★★"
+  # Fields that say nothing to a reader here; a new field goes into one of the two lists.
+  left_out: [theme, routine, original_title, fade_in_duration, regions, confirmation_gates, sdts_version]
   # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
   sections:
   - {name: Intro, detail: piano, bars: 4, loudness: 14}

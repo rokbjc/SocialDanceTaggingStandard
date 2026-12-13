@@ -74,62 +74,55 @@ An ordinary tag only says: Jazz
 - [Does anyone sing?](standard/fields/sdts/vocality.md "Alternate instrumental vs vocal and male vs female leads for variety; pull instrumentals for classes/jams or vocals to draw the crowd.") **[Instrumental](model/vocabulary/vocality.md#instrumental "No vocals.")**
 - [How is it built?](standard/fields/sdts/song_form.md "Know the harmonic form (AABA / 12-bar) for routine matching and musicality cueing.") **[AABA](model/vocabulary/song_form.md#aaba "The classic Tin Pan Alley / Great American Songbook form: 32 bars in four 8-bar sections (A-A-B-A), where the B &#x27;bridge&#x27; contrasts harmonically and melodically and the final A recapitulates the opening.")**
 
+<div class="sdts-sheet" markdown="1">
+
+**[Tempo & groove](standard/fields/README.md#tempo-and-groove)**
+
+- [BPM](standard/fields/id3/bpm.md "The primary set-building filter — find tracks inside the dance&#x27;s tempo window.") <b>169</b>
+- *[Meter](standard/fields/sdts/meter.md "Gate 3/4 waltz-family material apart from 4/4.")* <b>4/4</b>
+- *[Tempo Stability](standard/fields/sdts/tempo_stability.md "Avoid rubato / tempo-change tracks when you need a steady, beatmatchable floor.")* <b>stable</b>
+
+**[Mood & energy](standard/fields/README.md#mood-and-energy)**
+
+- [Mood](standard/fields/id3/mood.md "Steer the room&#x27;s affect — pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps.") <b>[Joyful](model/vocabulary/mood.md#joyful "Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony — bright major-key high energy."), [Confident](model/vocabulary/mood.md#confident "Cool, assured swagger and controlled power that makes you feel unbeatable — strutting tempo, in-the-pocket rhythm, authoritative delivery (Sinatra stepping onstage).")</b>
+- [Energy](standard/fields/sdts/energy.md "Build the night&#x27;s energy arc and contrast — pull an opener, a builder, a peak, a cool-down.") <b>6 of 10</b>
+- [Valence](standard/fields/sdts/valence.md "Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records.") <b>8 of 10</b>
+- *[Danceability](standard/fields/sdts/danceability.md "Separate genuine floor tracks from listening-only music.")* <b>9 of 10</b>
+
+**[Sound & ensemble](standard/fields/README.md#sound-and-ensemble)**
+
+- [Instrumentation](standard/fields/sdts/instrumentation.md "Balance big-band &#x27;meat&#x27; against small-combo texture and alternate ensemble size for variety.") <b>[Big Band](model/vocabulary/instrumentation.md#big-band "A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other — the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson&#x27;s arranging template.")</b>
+
+**[Recording character](standard/fields/README.md#recording-character)**
+
+- [Recording Context](standard/fields/sdts/recording_context.md "Avoid dropping a talky live/applause track where you need a tight transition; choose studio vs live deliberately.") <b>[Studio](model/vocabulary/recording_context.md#studio "Standard studio recording — the most polished; most commercial singles, 1925 onward.")</b>
+- [Recording Quality Era](standard/fields/sdts/recording_quality_era.md "Rank duplicate versions and judge whether a lo-fi acoustic-era recording suits the room and PA.") <b>[Electrical Mono](model/vocabulary/recording_quality_era.md#electrical-mono "Wider frequency range, surface noise still common, strictly mono.")</b>
+- *[Recording Origin](standard/fields/sdts/recording_origin.md "Choose period-original vs revival/cover vs reissue — Herrang wants vintage, a modern crowd may prefer a clean revival.")* <b>original of its time</b>
+- *[Lyric Language](standard/fields/id3/lyric_language.md "Filter by sung language for language-specific rooms or sing-along sets.")* <b>no words</b>
+- [Artist Country](standard/fields/sdts/artist_country.md "Pull a country / region set — &#x27;only French&#x27;, &#x27;US-only&#x27; — for geographic theming.") <b>United States</b>
+
+**[Structure & cueing](standard/fields/README.md#structure-and-cueing)**
+
+- [Intro Duration](standard/fields/sdts/intro_duration.md "Spot tracks with an uncomfortably long intro before the groove.") <b>6 seconds</b>
+- *[Outro Duration](standard/fields/sdts/outro_duration.md "Spot tracks with a long fade / applause tail.")* <b>3 seconds</b>
+- *[Ending Type](standard/fields/sdts/ending_type.md "Know the ending (definitive / fade / cold-stop) for tight transitions.")* <b>clear ending</b>
+- [Playback Start](standard/fields/sdts/playback_start.md "Skip a long talky / applause / rubato intro so the track drops straight into the groove.") <b>0:00</b>
+- [Playback Stop](standard/fields/sdts/playback_stop.md "Cut a fade-out or applause tail so the next track comes in tight.") <b>2:52</b>
+- [Fade-out](standard/fields/sdts/fade_out_duration.md "Tame a fade-ending or applause-tailed record with a clean fade.") <b>2 seconds</b>
+
+**[Workflow & trust](standard/fields/README.md#workflow-and-trust)**
+
+- [Rating](standard/fields/id3/rating.md "Your fastest trust signal mid-set — &#x27;which of my 150-BPM tracks is actually a killer&#x27;.") <b>★★★★★</b>
+
+</div>
+
 </div>
 </div>
 
 <!-- featured-track:end -->
 
-<!-- tag-sheet:begin (generated by scripts/gen_start_page.py) -->
-
-<div class="sdts-sheet" markdown="1">
-
-**[Which dance, and when](standard/fields/README.md#which-dance-and-when)**<br>
-[Theme](standard/fields/sdts/theme.md "Pull a holiday / Valentine / Halloween / event set on demand.") <b>not set</b><br>
-*[Routine](standard/fields/sdts/routine.md "Pull THE Shim Sham / Big Apple / Tranky Doo track (original), with vetted alternatives and experimental options behind it.")* <b>not set</b>
-
-**[Tempo & groove](standard/fields/README.md#tempo-and-groove)**<br>
-[BPM](standard/fields/id3/bpm.md "The primary set-building filter — find tracks inside the dance&#x27;s tempo window.") <b>169</b><br>
-*[Meter](standard/fields/sdts/meter.md "Gate 3/4 waltz-family material apart from 4/4.")* <b>4/4</b><br>
-*[Tempo Stability](standard/fields/sdts/tempo_stability.md "Avoid rubato / tempo-change tracks when you need a steady, beatmatchable floor.")* <b>stable</b>
-
-**[Mood & energy](standard/fields/README.md#mood-and-energy)**<br>
-[Mood](standard/fields/id3/mood.md "Steer the room&#x27;s affect — pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps.") <b>[Joyful](model/vocabulary/mood.md#joyful "Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony — bright major-key high energy."); [Confident](model/vocabulary/mood.md#confident "Cool, assured swagger and controlled power that makes you feel unbeatable — strutting tempo, in-the-pocket rhythm, authoritative delivery (Sinatra stepping onstage).")</b><br>
-[Energy](standard/fields/sdts/energy.md "Build the night&#x27;s energy arc and contrast — pull an opener, a builder, a peak, a cool-down.") <b>6</b><br>
-[Valence](standard/fields/sdts/valence.md "Pick by brightness independently of drive — a dark peak, a bright cool-down — and avoid jarring valence jumps between records.") <b>8</b><br>
-*[Danceability](standard/fields/sdts/danceability.md "Separate genuine floor tracks from listening-only music.")* <b>9</b>
-
-**[Sound & ensemble](standard/fields/README.md#sound-and-ensemble)**<br>
-[Instrumentation](standard/fields/sdts/instrumentation.md "Balance big-band &#x27;meat&#x27; against small-combo texture and alternate ensemble size for variety.") <b>[Big Band](model/vocabulary/instrumentation.md#big-band "A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other — the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson&#x27;s arranging template.")</b>
-
-**[Recording character](standard/fields/README.md#recording-character)**<br>
-[Recording Context](standard/fields/sdts/recording_context.md "Avoid dropping a talky live/applause track where you need a tight transition; choose studio vs live deliberately.") <b>[Studio](model/vocabulary/recording_context.md#studio "Standard studio recording — the most polished; most commercial singles, 1925 onward.")</b><br>
-[Recording Quality Era](standard/fields/sdts/recording_quality_era.md "Rank duplicate versions and judge whether a lo-fi acoustic-era recording suits the room and PA.") <b>[Electrical Mono](model/vocabulary/recording_quality_era.md#electrical-mono "Wider frequency range, surface noise still common, strictly mono.")</b><br>
-*[Recording Origin](standard/fields/sdts/recording_origin.md "Choose period-original vs revival/cover vs reissue — Herrang wants vintage, a modern crowd may prefer a clean revival.")* <b>period-original</b><br>
-*[Original Title](standard/fields/sdts/original_title.md "Group performances of one work — pull every version of &#x27;Stormy Monday&#x27;, or avoid programming the same work twice in a set.")* <b>not set</b><br>
-*[Lyric Language](standard/fields/id3/lyric_language.md "Filter by sung language for language-specific rooms or sing-along sets.")* <b>zxx</b><br>
-[Artist Country](standard/fields/sdts/artist_country.md "Pull a country / region set — &#x27;only French&#x27;, &#x27;US-only&#x27; — for geographic theming.") <b>US</b>
-
-**[Structure & cueing](standard/fields/README.md#structure-and-cueing)**<br>
-[Intro Duration](standard/fields/sdts/intro_duration.md "Spot tracks with an uncomfortably long intro before the groove.") <b>6100 ms</b><br>
-*[Outro Duration](standard/fields/sdts/outro_duration.md "Spot tracks with a long fade / applause tail.")* <b>3000 ms</b><br>
-*[Ending Type](standard/fields/sdts/ending_type.md "Know the ending (definitive / fade / cold-stop) for tight transitions.")* <b>definitive</b><br>
-[Playback Start](standard/fields/sdts/playback_start.md "Skip a long talky / applause / rubato intro so the track drops straight into the groove.") <b>400 ms</b><br>
-[Playback Stop](standard/fields/sdts/playback_stop.md "Cut a fade-out or applause tail so the next track comes in tight.") <b>172000 ms</b><br>
-*[Fade-in](standard/fields/sdts/fade_in_duration.md "Ease a track in from its cue-in instead of a hard entry.")* <b>0 ms</b><br>
-[Fade-out](standard/fields/sdts/fade_out_duration.md "Tame a fade-ending or applause-tailed record with a clean fade.") <b>2000 ms</b><br>
-*[Regions](standard/fields/sdts/regions.md "Trim talky intros, mark silence gaps, flag music-vs-speech boundaries — durable across machines.")* <b>0:400:silence</b>
-
-**[Workflow & trust](standard/fields/README.md#workflow-and-trust)**<br>
-[Rating](standard/fields/id3/rating.md "Your fastest trust signal mid-set — &#x27;which of my 150-BPM tracks is actually a killer&#x27;.") <b>5 stars</b><br>
-[Confirmation gates](standard/fields/sdts/confirmation_gates.md "Lock human-verified fields so auto-suggestions / re-analysis don&#x27;t overwrite your confirmed calls.") <b>dance:1; bpm:1</b><br>
-[SDTS schema version](standard/fields/sdts/sdts_version.md "Skip files already at the current standard and migrate only older ones — fast, idempotent normalization.") <b>0.1.0-draft</b>
-
-</div>
-
-<!-- tag-sheet:end -->
-
-<small>Ratings, times and confirmations are examples: they depend on the DJ and on the file. Fields in *italics* are
-proposed, so their definition can still change.</small>
+<small>The values are written for reading; the page of each field shows the stored form. Ratings and times are examples:
+they depend on the DJ and on the file. Fields in *italics* are proposed, so their definition can still change.</small>
 
 ## Inside the track
 
