@@ -58,11 +58,13 @@ public sealed class Id3CommentSource : ISdtsSource
 
         if (string.IsNullOrEmpty(value))
         {
-            // Clear exactly what Get would return: the preferred frame, or the sole other-language one.
-            CommentsFrame? target = preferred ?? Sole(matches);
-            if (target is not null)
+            // A frame left in another language would become the value that Get returns next.
+            if (preferred is not null || Sole(matches) is not null)
             {
-                _tag.RemoveFrame(target);
+                foreach (CommentsFrame match in matches)
+                {
+                    _tag.RemoveFrame(match);
+                }
             }
 
             return;

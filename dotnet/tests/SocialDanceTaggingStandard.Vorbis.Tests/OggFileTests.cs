@@ -200,6 +200,17 @@ public sealed class OggFileTests : IDisposable
     }
 
     [Fact]
+    public void ARepeatedComment_IsReadWhole()
+    {
+        SyntheticOpus.Write(_file, "COMMENT=one", "COMMENT=two");
+
+        SdtsFile.EditOgg(_file, sdts => sdts.Container.Comment += "; new");
+
+        using var file = new OggFile(_file);
+        Assert.Equal("one; two; new", file.Comment);
+    }
+
+    [Fact]
     public void ADelimiterInACredit_DoesNotBreakIt()
     {
         SyntheticOpus.Write(_file, "PERFORMER=A (piano; organ); B (bass)", "INVOLVEDPEOPLE=C (x; D");

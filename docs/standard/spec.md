@@ -32,7 +32,8 @@ satisfies all of the following:
 - **ID3v2.4 text frames.** In ID3v2.4, `TPE1`, `TPE2`, `TCON`, `TMOO`, `TCOM` and `TEXT` hold one value per text string
   of the frame; a writer MUST NOT join values there. `TPUB` and every `TXXX:SDTS_*` hold one `; ` delimited string.
   ID3v2.3 has no separate text strings, so every multi-value frame is one delimited string there. A reader MUST accept
-  both forms, also mixed in one frame.
+  both forms, also mixed in one frame. A `/` does not separate values: `AC/DC` is one artist. A writer that turns an
+  ID3v2.3 tag into ID3v2.4 MUST keep the credits of `IPLS`, the ID3v2.3 form of `TIPL`.
 - **MP4 atoms.** In MP4, a field's home is the atom its `mp4` entry names in
   [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml); a writer
   MUST NOT write the field to a second MP4 atom, except a mirror for a specific tool. A writer MUST store the

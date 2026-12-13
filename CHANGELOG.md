@@ -20,6 +20,7 @@ All notable changes are documented here. Format follows
 - **Composer, lyricist and record label.** `ISdtsContainer.Composers`, `Lyricists` and `Labels`; `composer`, `lyricist`,
   `label` and `album_artist` in `data/fields.yaml`. The label is `TPUB`, never `TALB`.
 - **`SaveKeepingMusicianCredits()`** for code that saves through TagLib# itself, which drops the `TMCL` frame.
+- **`RestoreLegacyId3Text()`** for code that opens ID3v2.2 and ID3v2.3 files through TagLib# itself.
 - **Older gate tokens.** `BPM`, `Key`, `Genres`, `Moods` and `Occasions` in `confirmation_gates` read as field ids.
 - **MP4 files.** The package `SocialDanceTaggingStandard.Mp4` reads and writes `.m4a`, `.m4b` and `.mp4` through the
   same gateway as MP3: `SdtsFile.OpenMp4`, `SdtsFile.EditMp4`, `Mp4File`. A fragmented file is read-only.
@@ -47,6 +48,10 @@ All notable changes are documented here. Format follows
 ### Fixed
 - Saving an MP3 file no longer deletes its musician credits (`TMCL`).
 - Writing to an existing Latin-1 ID3 frame (`TXXX`, `COMM`) no longer loses letters that Latin-1 lacks.
+- Saving an ID3v2.3 file no longer splits names at `/` (`AC/DC`) and no longer drops the names in `IPLS`, the credit frame
+  of ID3v2.3. They are saved as `TIPL`.
+- Several comments without a description, one per language, read as one joined comment instead of only the first, so a
+  change of the comment no longer deletes the others. Clearing a `COMM:Songs-DB_*` column clears it in every language.
 
 ## [0.1.0-beta.2] - 2026-12-12
 

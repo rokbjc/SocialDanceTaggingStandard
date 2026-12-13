@@ -43,7 +43,7 @@ public abstract class VorbisCommentFile : ISdtsContainer
     public ISdtsSource Comments { get; }
 
     /// <inheritdoc />
-    public string? Title { get => ReadFirst(VorbisFields.Title); set => WriteSingle(VorbisFields.Title, value); }
+    public string? Title { get => ReadJoined(VorbisFields.Title); set => WriteSingle(VorbisFields.Title, value); }
 
     /// <inheritdoc />
     public IReadOnlyList<string> Artists
@@ -57,7 +57,7 @@ public abstract class VorbisCommentFile : ISdtsContainer
     }
 
     /// <inheritdoc />
-    public string? Album { get => ReadFirst(VorbisFields.Album); set => WriteSingle(VorbisFields.Album, value); }
+    public string? Album { get => ReadJoined(VorbisFields.Album); set => WriteSingle(VorbisFields.Album, value); }
 
     /// <inheritdoc />
     public IReadOnlyList<string> AlbumArtists
@@ -150,10 +150,10 @@ public abstract class VorbisCommentFile : ISdtsContainer
     }
 
     /// <inheritdoc />
-    public string? Grouping { get => ReadFirst(VorbisFields.Grouping); set => WriteSingle(VorbisFields.Grouping, value); }
+    public string? Grouping { get => ReadJoined(VorbisFields.Grouping); set => WriteSingle(VorbisFields.Grouping, value); }
 
     /// <inheritdoc />
-    public string? Comment { get => ReadFirst(CommentField); set => WriteSingle(CommentField, value); }
+    public string? Comment { get => ReadJoined(CommentField); set => WriteSingle(CommentField, value); }
 
     /// <summary>
     /// The rating as a POPM byte, as on every container. The <c>RATING</c> field holds half-star steps on a 0-100
@@ -224,6 +224,9 @@ public abstract class VorbisCommentFile : ISdtsContainer
         _comment.SetField(name.Value, [.. values]);
 
     private string? ReadFirst(VorbisFieldName name) => ReadField(name) is [var first, ..] ? first : null;
+
+    // A write replaces every repetition of the field, so the caller has to see them all.
+    private string? ReadJoined(VorbisFieldName name) => MultiValueText.JoinOrNull(ReadField(name));
 
     private void WriteSingle(VorbisFieldName name, string? value) =>
         WriteField(name, string.IsNullOrEmpty(value) ? [] : [value]);

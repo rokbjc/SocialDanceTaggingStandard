@@ -21,18 +21,15 @@ public static class Id3TaxonomyExtensions
         /// Reads the canonical user-comment COMM frame (description = "" or null — TagLib treats both as the
         /// "no description" canonical slot). Use this instead of <see cref="TagLib.Tag.Comment"/> when the file
         /// might carry custom COMM frames, because TagLib's default getter falls back to "first available COMM
-        /// frame" and can surface a custom frame's text. Returns empty string when no canonical frame exists.
+        /// frame" and can surface a custom frame's text. Different texts of several canonical frames (one per
+        /// language) are joined with <c>"; "</c>, so that writing the comment back loses none of them. Returns empty
+        /// string when no canonical frame exists.
         /// </summary>
-        public string GetCanonicalComment()
-        {
-            foreach (var f in tag.GetFrames<CommentsFrame>(Id3Frames.COMM.Value))
-            {
-                if (!string.IsNullOrEmpty(f.Description)) continue;
-                return f.Text ?? "";
-            }
-
-            return "";
-        }
+        public string GetCanonicalComment() =>
+            string.Join(CanonicalCommentSeparator, tag.GetFrames<CommentsFrame>(Id3Frames.COMM.Value)
+                .Where(frame => string.IsNullOrEmpty(frame.Description) && !string.IsNullOrEmpty(frame.Text))
+                .Select(frame => frame.Text)
+                .Distinct(StringComparer.Ordinal));
 
         /// <summary>
         /// Writes the canonical user-comment COMM frame (empty description, language "XXX"). Drops any

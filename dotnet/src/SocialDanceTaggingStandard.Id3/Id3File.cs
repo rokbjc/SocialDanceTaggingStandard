@@ -26,6 +26,7 @@ public sealed class Id3File : ISdtsContainer
 
         _fileInfo = file;
         _file = TagLib.File.Create(file.FullName);
+        _file.RestoreLegacyId3Text();
         Tag = (Id3v2Tag)_file.GetTag(TagTypes.Id3v2, create: true);
     }
 

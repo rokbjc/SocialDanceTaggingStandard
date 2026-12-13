@@ -125,4 +125,35 @@ public sealed class FlacFileTests : IDisposable
         Assert.Equal(["180"], comments.GetField("BPM"));
         Assert.Empty(comments.GetField("TEMPO"));
     }
+
+    [Fact]
+    public void AnId3v23Tag_FillsMissingVorbisComments()
+    {
+        SyntheticFlac.WriteWithoutComments(_file, Picture);
+        Prepend(SyntheticId3v23.Build(
+            ("TPE1", "AC/DC"), ("IPLS", "producer\0John Hammond"), ("COMM", "engSongs-DB_Custom1\0private column")));
+
+        SdtsFile.EditFlac(_file, sdts => sdts.Dances = ["Balboa"]);
+
+        using var file = new FlacFile(_file);
+        Assert.Equal(["AC/DC"], file.Artists);
+        Assert.Equal([new InvolvedPerson("producer", "John Hammond")], file.InvolvedPeople);
+        Assert.Null(file.Comment);
+    }
+
+    [Fact]
+    public void AnId3v23Tag_BesideVorbisComments_KeepsItsCredits()
+    {
+        SyntheticFlac.Write(_file, "TITLE=T");
+        Prepend(SyntheticId3v23.Build(("IPLS", "producer\0John Hammond")));
+
+        SdtsFile.EditFlac(_file, sdts => sdts.Dances = ["Balboa"]);
+
+        using var file = new TagLib.Flac.File(_file.FullName);
+        Assert.Equal([new InvolvedPerson("producer", "John Hammond")],
+            ((Id3v2Tag)file.GetTag(TagLib.TagTypes.Id3v2)).GetInvolvedPeople());
+    }
+
+    private void Prepend(byte[] tag) =>
+        File.WriteAllBytes(_file.FullName, [.. tag, .. File.ReadAllBytes(_file.FullName)]);
 }

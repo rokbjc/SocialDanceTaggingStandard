@@ -52,7 +52,7 @@ public sealed class Mp4File : ISdtsContainer
     public ISdtsSource Comments { get; }
 
     /// <inheritdoc />
-    public string? Title { get => ReadFirst(Mp4Atoms.Title); set => Items.WriteText(Mp4Atoms.Title, value); }
+    public string? Title { get => ReadJoined(Mp4Atoms.Title); set => Items.WriteText(Mp4Atoms.Title, value); }
 
     /// <inheritdoc />
     public IReadOnlyList<string> Artists
@@ -66,7 +66,7 @@ public sealed class Mp4File : ISdtsContainer
     }
 
     /// <inheritdoc />
-    public string? Album { get => ReadFirst(Mp4Atoms.Album); set => Items.WriteText(Mp4Atoms.Album, value); }
+    public string? Album { get => ReadJoined(Mp4Atoms.Album); set => Items.WriteText(Mp4Atoms.Album, value); }
 
     /// <inheritdoc />
     public IReadOnlyList<string> AlbumArtists
@@ -166,10 +166,10 @@ public sealed class Mp4File : ISdtsContainer
     }
 
     /// <inheritdoc />
-    public string? Grouping { get => ReadFirst(Mp4Atoms.Grouping); set => Items.WriteText(Mp4Atoms.Grouping, value); }
+    public string? Grouping { get => ReadJoined(Mp4Atoms.Grouping); set => Items.WriteText(Mp4Atoms.Grouping, value); }
 
     /// <inheritdoc />
-    public string? Comment { get => ReadFirst(CommentAtom); set => Items.WriteText(CommentAtom, value); }
+    public string? Comment { get => ReadJoined(CommentAtom); set => Items.WriteText(CommentAtom, value); }
 
     /// <summary>
     /// The rating as a POPM byte, as on every container. The <c>rate</c> atom holds half-star steps, so a byte
@@ -241,6 +241,9 @@ public sealed class Mp4File : ISdtsContainer
         _isDisposed = true;
         _file?.Dispose();
     }
+
+    // A write replaces every data atom, so the caller has to see them all.
+    private string? ReadJoined(Mp4AtomType type) => MultiValueText.JoinOrNull(Items.ReadText(type));
 
     private string? ReadFirst(Mp4AtomType type) => Items.ReadText(type) is [var first, ..] ? first : null;
 

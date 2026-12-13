@@ -53,6 +53,33 @@ public sealed class CanonicalCommentTests
     }
 
     [Fact]
+    public void Append_KeepsTheCommentsOfEveryLanguage()
+    {
+        var tag = new Id3v2Tag();
+        tag.AddFrame(new TagLib.Id3v2.CommentsFrame("", "XXX") { Text = "rip note" });
+        tag.AddFrame(new TagLib.Id3v2.CommentsFrame("", "eng") { Text = "my prose" });
+        tag.AddFrame(new TagLib.Id3v2.CommentsFrame("", "deu") { Text = "rip note" });
+
+        tag.AppendCanonicalComment("new");
+
+        Assert.Equal("rip note; my prose; new", tag.GetCanonicalComment());
+    }
+
+    [Fact]
+    public void ClearingAColumn_ClearsItInEveryLanguage()
+    {
+        var tag = new Id3v2Tag();
+        var column = new TagKey("Some Column");
+        tag.AddFrame(new TagLib.Id3v2.CommentsFrame(column.Value, "XXX") { Text = "Balboa" });
+        tag.AddFrame(new TagLib.Id3v2.CommentsFrame(column.Value, "eng") { Text = "Lindy" });
+        var source = new Id3CommentSource(tag);
+
+        source.Set(column, null);
+
+        Assert.Null(source.Get(column));
+    }
+
+    [Fact]
     public void Append_DoesNotReadOrWriteADescribedCommFrame()
     {
         // A COMM frame WITH a description (e.g. a tool's named column) is never the canonical comment.
