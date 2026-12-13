@@ -174,8 +174,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/boogie-shuffle.mp3
-    youtube: https://www.youtube.com/watch?v=j7vJ11G_5RE
-    youtube_label: 'Tommy Dorsey: Boogie Woogie (1938)'
+    youtube: https://www.youtube.com/watch?v=5FHMW_20Pmk
+    youtube_label: 'Albert Ammons: Swanee River Boogie (1946)'
 - id: slow-drag
   canonical: Slow Drag
   cluster: shuffle
@@ -308,8 +308,8 @@ values:
     color: '#00838F'
   audio:
     clip: rhythmic_feel/straight-4.mp3
-    youtube: https://www.youtube.com/watch?v=yEbaeLv-aOo
-    youtube_label: 'Donna Summer: I Feel Love (1977)'
+    youtube: https://www.youtube.com/watch?v=tJxOXzE5A8w
+    youtube_label: 'Donna Summer: Hot Stuff (1979)'
 - id: waltz
   canonical: Waltz
   cluster: waltz

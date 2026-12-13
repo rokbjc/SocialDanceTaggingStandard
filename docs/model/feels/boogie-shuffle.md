@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern is eight notes long and fills it 
 
 ## On record
 
-**Tommy Dorsey: Boogie Woogie (1938).** A piano boogie arranged for a dance band. Follow the low line under the horns and count eight notes in each bar.
+**Albert Ammons: Swanee River Boogie (1946).** The right hand plays a tune that many people know, and the left hand rolls on under it without a pause. Follow the left hand: two notes for every step.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/j7vJ11G_5RE?start=0" title="Tommy Dorsey: Boogie Woogie (1938)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/5FHMW_20Pmk?start=0" title="Albert Ammons: Swanee River Boogie (1946)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

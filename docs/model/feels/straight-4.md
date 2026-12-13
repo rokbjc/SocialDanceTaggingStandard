@@ -16,9 +16,9 @@ One bar (4 beats) is drawn. The orange pattern fits into it four times, once in 
 
 ## On record
 
-**Donna Summer: I Feel Love (1977).** The bass drum plays the same stroke on every beat and the hi-hat ticks between the beats. The other sounds come from machines, so everything stays perfectly even.
+**Donna Summer: Hot Stuff (1979).** Put a step on every stroke of the bass drum, four in each bar. The notes between your steps stay even, so nothing in the beat swings.
 
-<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/yEbaeLv-aOo?start=0" title="Donna Summer: I Feel Love (1977)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div class="sdts-videos"><iframe src="https://www.youtube-nocookie.com/embed/tJxOXzE5A8w?start=0" title="Donna Summer: Hot Stuff (1979)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Not the same as
 

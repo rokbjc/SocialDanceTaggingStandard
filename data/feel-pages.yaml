@@ -77,7 +77,7 @@
   - {name: "Hi-hat", role: "follows the same long and short", voice: hat, key: false, hits: "x.x x.x x.x x.x"}
   - {name: "Snare drum", role: "a light stroke on 2 and 4", voice: snare, key: false, hits: "... x.. ... x.."}
   - {name: "Bass drum", role: "a soft even pulse", voice: kick, key: false, hits: "x.. x.. x.. x.."}
-  record: "A piano boogie arranged for a dance band. Follow the low line under the horns and count eight notes in each bar."
+  record: "The right hand plays a tune that many people know, and the left hand rolls on under it without a pause. Follow the left hand: two notes for every step."
 
 - feel: "Slow Drag"
   bpm: 60
@@ -168,7 +168,7 @@
   - {name: "Hi-hat", role: "even notes, open and louder between the beats", voice: openhat, key: true, hits: "xX xX xX xX", words: ["t", "tss"]}
   - {name: "Snare drum", role: "marks 2 and 4", voice: snare, key: false, hits: ".. X. .. X."}
   - {name: "Bass guitar", role: "jumps between low and high", voice: bass, key: false, hits: "XX XX XX XX", notes: [40, 52, 40, 52, 45, 57, 45, 57]}
-  record: "The bass drum plays the same stroke on every beat and the hi-hat ticks between the beats. The other sounds come from machines, so everything stays perfectly even."
+  record: "Put a step on every stroke of the bass drum, four in each bar. The notes between your steps stay even, so nothing in the beat swings."
 
 - feel: "Waltz"
   bpm: 88
