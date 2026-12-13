@@ -63,10 +63,30 @@ public sealed class LegacyId3TextTests : IDisposable
         Assert.Contains(Link, System.Text.Encoding.Latin1.GetString(File.ReadAllBytes(file.FullName)), StringComparison.Ordinal);
     }
 
+    [Fact]
+    public void RepeatedSaves_OfAnUnsynchronisedTag_KeepLinks()
+    {
+        const byte Unsynchronisation = 0x80;
+        const int FlagsOffset = 5;
+        const string Link = "\u00FF\u00E0Amazon\0http://a/b";
+        byte[] tag = SyntheticId3v23.Build(("WXXX", Link));
+        tag[FlagsOffset] = Unsynchronisation;
+        FileInfo file = Write(tag);
+
+        using (var opened = new Id3File(file))
+        {
+            opened.Save();
+            opened.Save();
+        }
+
+        Assert.Contains(Link, System.Text.Encoding.Latin1.GetString(File.ReadAllBytes(file.FullName)), StringComparison.Ordinal);
+    }
+
     [Theory]
     [InlineData("0105", "1638", "1938-05-01T16:38")]
     [InlineData("3112", "9999", "1938-12-31")]
     [InlineData("9999", "1638", "1938")]
+    [InlineData("0525", "1638", "1938-05-25T16:38")]
     public void TheDate_ReadsTheDayBeforeTheMonth(string dayAndMonth, string time, string expected)
     {
         FileInfo file = Write(SyntheticId3v23.Build(("TYER", "1938"), ("TDAT", dayAndMonth), ("TIME", time)));
@@ -82,7 +102,7 @@ public sealed class LegacyId3TextTests : IDisposable
     public void AnId3v22File_KeepsEveryFieldAfterASave()
     {
         FileInfo file = Write(SyntheticId3v23.BuildVersion22(
-            ("TSP", "Basie"), ("RVA", "x"), ("TXT", "Wordy"), ("IPL", "producer\0John Hammond"), ("TP1", "AC/DC")));
+            ("TSP", "Basie"), ("RVA", "x"), ("GP1", "Group"), ("TXT", "Wordy"), ("IPL", "producer\0John Hammond"), ("TP1", "AC/DC")));
 
         Retitle(file);
 
@@ -92,6 +112,7 @@ public sealed class LegacyId3TextTests : IDisposable
         Assert.Equal([new("producer", "John Hammond")], read.InvolvedPeople);
         Assert.Equal(["Basie"], read.Tag.PerformersSort);
         Assert.Empty(read.Tag.GetFrames("TOLY"));
+        Assert.Single(read.Tag.GetFrames("GRP1"));
     }
 
     [Fact]

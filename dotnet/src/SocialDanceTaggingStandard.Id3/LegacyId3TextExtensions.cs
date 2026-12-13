@@ -16,9 +16,14 @@ public static class LegacyId3TextExtensions
     private const string UserText = "TXXX";
     private const string UserLink = "WXXX";
     private const string InvolvedPeople23 = "IPLS";
+    private const string Grouping22 = "GP1";
+    private const string Grouping = "GRP1";
     private const string Date = "TDRC";
     private const string DayAndMonth = "TDAT";
     private const string Time = "TIME";
+
+    // Some tools, TagLib among them, write the month first.
+    private static readonly string[] DayAndMonthFormats = ["yyyyddMM", "yyyyMMdd"];
 
     private static readonly FrozenSet<string> DateFrames =
         new[] { Date, DayAndMonth, Time }.ToFrozenSet(StringComparer.Ordinal);
@@ -74,6 +79,9 @@ public static class LegacyId3TextExtensions
             }
 
             tag.Version = Id3v24;
+
+            // With this flag TagLib changes the stored bytes of a frame again on every save.
+            tag.Flags &= ~HeaderFlags.Unsynchronisation;
 
             if (!file.TagTypesOnDisk.HasFlag(TagTypes.Id3v1) && file.GetTag(TagTypes.Id3v1, create: false) is { } added)
             {
@@ -146,6 +154,13 @@ public static class LegacyId3TextExtensions
             return;
         }
 
+        if (stored.StoredId == Grouping22)
+        {
+            tag.RemoveFrame(frame);
+            tag.AddFrame(new UnknownFrame(Grouping, stored.Body));
+            return;
+        }
+
         bool hasText = stored.Id == InvolvedPeople23
             || (stored.Id.StartsWith('T') && stored.Id != UserText && !DateFrames.Contains(stored.Id));
         if (!hasText || frame is not TextInformationFrame parsed || TextOf(stored, parsed) is not { } text)
@@ -182,7 +197,7 @@ public static class LegacyId3TextExtensions
         value.Split(';', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
 
     /// <summary>Builds the ID3v2.4 date from the year, <c>TDAT</c> (day, then month) and <c>TIME</c>. TagLib reads the
-    /// month first. An impossible day or time is left out.</summary>
+    /// month first; here that is only the second choice. An impossible day or time is left out.</summary>
     private static void RestoreDate(Tag tag, IReadOnlyList<StoredFrame> stored)
     {
         if (FirstText(stored, Date) is not { Length: 4 } year
@@ -193,7 +208,7 @@ public static class LegacyId3TextExtensions
         }
 
         string date = year;
-        if (DateOnly.TryParseExact(year + dayAndMonth, "yyyyddMM", CultureInfo.InvariantCulture, DateTimeStyles.None, out DateOnly day))
+        if (DateOnly.TryParseExact(year + dayAndMonth, DayAndMonthFormats, CultureInfo.InvariantCulture, DateTimeStyles.None, out DateOnly day))
         {
             date = day.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
             if (TimeOnly.TryParseExact(FirstText(stored, Time), "HHmm", CultureInfo.InvariantCulture, DateTimeStyles.None, out TimeOnly time))
