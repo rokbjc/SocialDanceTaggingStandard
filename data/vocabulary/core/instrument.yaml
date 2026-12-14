@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -405,7 +405,7 @@ values:
     icon: tabler:sparkle
     color: '#6D4C41'
 # --- credit-only instruments (lead_capable: false) ------------------------------------------------
-# These appear in TMCL (Musician Credits List) — "who played what" — but rarely carry a track as the
+# These appear in TMCL (Musician Credits List), "who played what", but rarely carry a track as the
 # lead voice, so they are excluded from the instrument_led lead subset (lead_capable: false). Everything
 # above is lead_capable by default (absent flag ⇒ lead-capable). This is the unified instrument
 # vocabulary: the lead field reads the lead_capable subset, credit resolution reads the whole set.

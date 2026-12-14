@@ -1,0 +1,75 @@
+# Cha-Cha-Cha
+
+The social form of the Cuban cha-cha-chá, danced since the 1950s and often played at salsa parties today. Partners take two slower steps and three quick ones in every four beats, with turns and solo steps known from salsa. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/HIJ96SlRLGY?start=0" title="A social night at the World Stars Salsa Festival, Bulgaria (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: A social night at the World Stars Salsa Festival, Bulgaria (2025)</strong><br>Two slower steps, then three quick ones. The partners let go for solo steps and come back to a close hold.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A small bell on every beat**
+
+    The drummer plays it evenly, one stroke for each beat. Dancers who are used to faster salsa can find the slower beat here.
+
+-   **Two beats, then three quick notes**
+
+    The three quick steps go with these notes. Most salsa dancers change direction on beat two and some on beat one, so partners need the same count.
+
+-   **A piano figure that repeats**
+
+    In "Oye Como Va" the piano plays the same short group of chords again and again. Partners can let go, dance alone over it and then come back together.
+
+-   **Several voices that sing one melody**
+
+    In the Cuban style the musicians sing the verse together, and the flute and violins play between the sung lines. Couples can keep the steps simple under the voices and save the turns for the flute.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha-Cha (Ballroom), the numbers are those in ballroom competitions.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+- [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:35.7%"></span></span> <span>150–250</span>
+- [Mambo](../../model/dances/mambo.md "The dance to Palladium-era big-band mambo in 1940s-50s New York: a sharp, energetic partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven arrangements of Pérez Prado, Machito and Tito Puente.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:17.9%"></span></span> <span>160–210</span>
+- [Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:25.0%"></span></span> <span>140–210</span>
+- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/GvUjeb7o4N4?start=0" title="Orquesta Aragón: El Bodeguero" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Orquesta Aragón: El Bodeguero**<br>This is the Cuban sound of the dance: flute, violins and voices over an even beat. It is much slower than salsa, so couples have time for all three quick steps.<br>[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/BpAXzTpANNw?start=0" title="Tito Puente: Oye Como Va" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Tito Puente: Oye Como Va**<br>This is the New York sound of the dance, from a bandleader whose music salsa dancers also know. The piano figure hardly changes, so it is a good place to let go and dance solo steps.<br>[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/OW_Fv3qfqsE?start=0" title="Enrique Jorrín: La Engañadora" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Enrique Jorrín: La Engañadora**<br>Jorrín wrote this song for dancers who found the mambo rhythm too difficult. Its simpler beat makes the two slower steps and the three quick ones easier to place.<br>[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Cha-Cha-Cha` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Cha Cha` or `Cha-Cha` or `ChaChaCha` or `Cha-Cha-Chá` or `Chachachá` or `Cuban Cha-Cha-Chá` or `Latin Cha Cha`. See it in the [list of dances](../../model/vocabulary/dances/street-latin.md#dance-cha-cha-cha).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

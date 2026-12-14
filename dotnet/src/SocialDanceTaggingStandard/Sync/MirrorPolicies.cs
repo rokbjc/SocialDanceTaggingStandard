@@ -2,7 +2,7 @@ namespace SocialDanceTaggingStandard.Sync;
 
 /// <summary>
 /// How the external mirror (e.g. MediaMonkey's <c>Songs-DB_*</c> frames) is kept in step with
-/// the canonical SDTS fields — the "do we sync the MM5 fields, and which way?" switch.
+/// the canonical SDTS fields: the "do we sync the MM5 fields, and which way?" switch.
 /// </summary>
 public enum MirrorDirection
 {
@@ -19,10 +19,10 @@ public enum MirrorDirection
     None,
 }
 
-/// <summary>What to do when <b>both</b> sides changed since the last sync — a true conflict.</summary>
+/// <summary>What to do when <b>both</b> sides changed since the last sync, a true conflict.</summary>
 public enum ConflictResolution
 {
-    /// <summary>Leave both values untouched and report the conflict (default — never clobber a real edit).</summary>
+    /// <summary>Leave both values untouched and report the conflict (default, never clobber a real edit).</summary>
     ReportOnly,
 
     /// <summary>Canonical wins: overwrite the mirror.</summary>
@@ -34,7 +34,7 @@ public enum ConflictResolution
 
 /// <summary>
 /// How the sync reads a mirror frame that is <b>absent</b> (the key returns <see langword="null"/>, not
-/// an empty value) — the difference between "the DJ cleared this field" and "no signal reached us".
+/// an empty value): the difference between "the DJ cleared this field" and "no signal reached us".
 /// </summary>
 public enum AbsentMirrorPolicy
 {
@@ -48,14 +48,14 @@ public enum AbsentMirrorPolicy
     /// <summary>
     /// An absent mirror is unknown, not cleared: it carries no change signal, so it never imports a
     /// deletion. The canonical value stands and is re-materialised to the mirror when <see cref="MirrorDirection"/>
-    /// allows. Use this when a mirror frame can vanish for reasons other than a user edit — a foreign-language
-    /// <c>COMM</c> the source cannot see, or another tool dropping the frame — so absence never destroys canonical.
+    /// allows. Use this when a mirror frame can vanish for reasons other than a user edit (a foreign-language
+    /// <c>COMM</c> the source cannot see, or another tool dropping the frame) so absence never destroys canonical.
     /// </summary>
     Unknown,
 }
 
 /// <summary>
-/// What <c>Export</c>/<c>Import</c> do with a field's <b>secondary</b> mirror keys — every key after the
+/// What <c>Export</c>/<c>Import</c> do with a field's <b>secondary</b> mirror keys: every key after the
 /// primary (e.g. a legacy duplicate such as <c>MusicMatch_Situation</c> alongside <c>Songs-DB_Occasion</c>).
 /// </summary>
 public enum SecondaryMirrorPolicy
@@ -68,7 +68,7 @@ public enum SecondaryMirrorPolicy
 
     /// <summary>
     /// Leave secondary keys untouched: only the primary is written. Use this when a secondary is a distinct
-    /// legacy frame whose contents must not be flattened onto — nor minted from — the primary's value.
+    /// legacy frame whose contents must not be flattened onto (nor minted from) the primary's value.
     /// </summary>
     Leave,
 }

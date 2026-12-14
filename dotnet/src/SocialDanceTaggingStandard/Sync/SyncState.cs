@@ -1,7 +1,7 @@
 namespace SocialDanceTaggingStandard.Sync;
 
 /// <summary>
-/// The per-field baseline recorded at the last successful sync — the content hash both sides
+/// The per-field baseline recorded at the last successful sync: the content hash both sides
 /// agreed on. It lets the next sync tell which side (if any) changed, enabling a 3-way merge
 /// instead of a blind overwrite.
 /// <para>

@@ -1,19 +1,19 @@
 # Early Social Dances dances
 
-The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors — One-Step, Polka and the social Fox Trot.
+The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors, One-Step, Polka and the social Fox Trot.
 
-→ Field reference: [Dance](../../../standard/fields/sdts/dance.md) · [all dance packs](../dances.md) · the [music & dance model](../../index.md)
+A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md).
 
 <a id="expert-review-pending"></a>
 
-> ⚠ **Expert review pending** — the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
+> ⚠ **Expert review pending**: the dances in this pack are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
 
 ## Early Social
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
-| **One-Step** | `OS` | `One Step` · `Onestep` |  |  | Ragtime, Dixieland |
-| **Polka** | `PLK` |  |  |  | Folk |
-| **Fox Trot** | `FXT` | `Foxtrot` · `Social Foxtrot` |  |  | Dixieland, Big Band, Swing |
+| <a id="dance-one-step"></a>**[One-Step](../../dances/one-step.md)** | `OS` | `One Step` · `Onestep` |  |  | Ragtime, Dixieland |
+| <a id="dance-polka"></a>**[Polka](../../dances/polka.md)** | `PLK` |  |  |  | Folk |
+| <a id="dance-fox-trot"></a>**[Fox Trot](../../dances/fox-trot.md)** | `FXT` | `Foxtrot` · `Social Foxtrot` |  |  | Dixieland, Big Band, Swing |
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

@@ -101,7 +101,7 @@ public sealed class GenericTermValueTests
         foreach (var term in dim.Terms)
         {
             Assert.True(Genres.ById.ContainsKey(term.Id),
-                $"Genres.ById missing id '{term.Id}' — regenerate gen_vocab_docs.py");
+                $"Genres.ById missing id '{term.Id}': regenerate gen_vocab_docs.py");
             Assert.Equal(term.Canonical, Genres.ById[term.Id].Canonical);
         }
     }

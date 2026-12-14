@@ -3,8 +3,9 @@ namespace SocialDanceTaggingStandard.Sync;
 /// <summary>
 /// Applies a set of <see cref="FrameMigration"/> key-renames to a single <see cref="ISdtsSource"/>.
 /// Idempotent by frame-state: a migration is a no-op when the source key is empty or the target key is
-/// already populated, so re-running on an already-migrated file changes nothing. Value-agnostic except
-/// for each migration's optional <see cref="FrameMigration.Accept"/> guard.
+/// already populated, so re-running on an already-migrated file changes nothing. With
+/// <see cref="FrameMigration.RemoveWhenTargetPresent"/> a populated target removes the source key instead. Value-agnostic
+/// except for each migration's optional <see cref="FrameMigration.Accept"/> guard.
 /// </summary>
 public static class MigrationRunner
 {
@@ -27,7 +28,10 @@ public static class MigrationRunner
             string? existingTarget = source.Get(mig.ToKey);
             if (!string.IsNullOrEmpty(existingTarget))
             {
-                results.Add(new MigrationResult(mig.FromKey, mig.ToKey, MigrationOutcome.SkippedTargetPresent, from));
+                MigrationOutcome outcome = OutcomeWhenTargetPresent(mig, from);
+                if (outcome == MigrationOutcome.RemovedTargetPresent) source.Set(mig.FromKey, null);
+
+                results.Add(new MigrationResult(mig.FromKey, mig.ToKey, outcome, from));
                 continue;
             }
 
@@ -43,5 +47,14 @@ public static class MigrationRunner
         }
 
         return results;
+    }
+
+    private static MigrationOutcome OutcomeWhenTargetPresent(FrameMigration mig, string from)
+    {
+        if (!mig.RemoveWhenTargetPresent || mig.FromKey == mig.ToKey) return MigrationOutcome.SkippedTargetPresent;
+
+        return mig.Accept is null || mig.Accept(from)
+            ? MigrationOutcome.RemovedTargetPresent
+            : MigrationOutcome.SkippedRejectedValue;
     }
 }

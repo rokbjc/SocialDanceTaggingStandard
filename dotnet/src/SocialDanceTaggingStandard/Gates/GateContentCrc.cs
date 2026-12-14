@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Gates;
 /// <summary>
 /// CRC primitives for the gate integrity stamp. The CRC is taken over a gated field's content so a later
 /// load can detect that <em>someone else</em> (MM5, another DJ, a sync tool) changed it after we confirmed
-/// it — a change we didn't make, so <c>GateInvalidator</c> never cleared the gate. CRC32 truncated to
+/// it: a change we didn't make, so <c>GateInvalidator</c> never cleared the gate. CRC32 truncated to
 /// its low 16 bits (<see cref="HexLength"/> = 4 hex digits): this is tamper *detection*, not cryptographic
 /// integrity, so a ~1/65536 chance of a content change colliding to the same stamp is fine, and it keeps the
 /// Custom10 string short. Per-gate canonicalization lives in <c>GateContent</c>; this class only
@@ -31,9 +31,9 @@ public static class GateContentCrc
     /// <summary>
     /// Canonical form of a (possibly multi-value) text field: split on <c>;</c> / <c>,</c>, trim, drop
     /// empties, lowercase (invariant), de-duplicate, sort ordinally, rejoin with "; ". Two fields with the
-    /// same semantic value produce the same string regardless of order or casing — the same "did the value
+    /// same semantic value produce the same string regardless of order or casing: the same "did the value
     /// actually change?" notion <c>GateInvalidator</c> uses, so a benign reorder/re-casing by an
-    /// external editor is NOT flagged as tampering. Only for multi-value TEXT gates — NOT for structured
+    /// external editor is NOT flagged as tampering. Only for multi-value TEXT gates, NOT for structured
     /// JSON content (Beats/Structure/Segments), which must be checksummed raw.
     /// </summary>
     /// <param name="content">The raw multi-value field content (e.g. "Big Band Swing; Jump Blues").</param>

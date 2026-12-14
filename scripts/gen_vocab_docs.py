@@ -2,27 +2,30 @@
 """Generate the reader-facing Vocabulary browser from data/vocabulary/.
 
 Single source of truth = data/vocabulary/ (the hand-maintained normative value sets). The markdown
-under docs/model/vocabulary/ is a DERIVED ARTIFACT — do not hand-edit; edit data/vocabulary/, then:
+under docs/model/vocabulary/ is a DERIVED ARTIFACT: do not hand-edit; edit data/vocabulary/, then:
 
     python scripts/gen_vocab_docs.py
 
 Purpose: surface the actual value sets a dancer / DJ / domain expert cares about. Reads cleanly as
-raw markdown on GitHub; the mkdocs Material site adds search, a TOC sidebar, and audio players as
-progressive enhancement.
+raw markdown on GitHub; the mkdocs Material site adds search and a TOC sidebar.
 
 Layout (per the UX analysis): dimensions whose values carry rich, sibling-comparing descriptions
 (genre, mood, rhythmic_feel, song_form, instrumentation, instrument) render each value as a
-self-contained ENTRY — an H3 heading (emoji + name + code), a `·`-joined axis "chip" line, the
-description with its "Distinguishing trait:" clause bolded, an optional audio line, and an aliases
-line — grouped under H2 sections (family / tier / size). Short dimensions (vocality, theme,
+self-contained ENTRY, an H3 heading (emoji + name + code), a `·`-joined axis "chip" line, the
+description with its "Distinguishing trait:" clause bolded, the link to the page of a rhythmic feel, and an aliases
+line, grouped under H2 sections (family / tier / size). Short dimensions (vocality, theme,
 recording_context, recording_quality_era) keep a compact table. The chip line is the scan layer;
-the paragraph is the read layer — the two registers never share a cell, row, or bullet.
+the paragraph is the read layer: the two registers never share a cell, row, or bullet. The genre page
+starts with overview tables and keeps its entries closed (<details>).
 """
 from __future__ import annotations
+import functools
+import html
 import pathlib
 import re
 import shutil
 import sys
+from urllib.parse import quote
 
 try:
     import yaml
@@ -31,16 +34,17 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
+from _vocabulary import VOCAB, is_current_dance, load, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VOCAB = ROOT / "data" / "vocabulary"
+DANCE_LINKS = ROOT / "data" / "dance-links.yaml"
 OUT = ROOT / "docs" / "model" / "vocabulary"
 SRC = ROOT / "dotnet" / "src"
 
 GEN_NOTE = ("_Generated from [`data/vocabulary/`]"
             "(https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by "
-            "`scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._")
+            "`scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._")
 
 # Dimensions rendered as per-value ENTRIES (rich, sibling-comparing descriptions); the rest are tables.
 # Overridable per dimension via a `doc_layout: entries|table` key on the core/<dim>.yaml header.
@@ -50,7 +54,7 @@ ENTRY_DIMS = {"genre", "mood", "rhythmic_feel", "song_form", "instrumentation", 
 CHIP_AXES = {
     "genre": ["family", "era", "dance_relevance", "bpm_range"],
     "mood": ["energy", "valence"],
-    "rhythmic_feel": ["pulse", "subdivision", "accent"],   # no global tier — ranking is scene-relative
+    "rhythmic_feel": ["pulse", "subdivision", "accent"],   # no global tier, ranking is scene-relative
     "song_form": ["bars", "pattern", "meter", "tier"],
     "instrumentation": ["size"],
     "instrument": ["tier"],
@@ -82,9 +86,9 @@ GROUP_ORDER = {
     "instrument": ["specific", "generic"],
 }
 TIER_LEGEND = {
-    # Generic across scenes, NOT swing-centric: tier is "how foundational within its own scene" — e.g. a
+    # Generic across scenes, NOT swing-centric: tier is "how foundational within its own scene", e.g. a
     # clave feel is tier 1 to a Latin floor. (Per-scene prominence comes with the scene pages.)
-    "rhythmic_feel": {1: "foundational — core to a scene's groove", 2: "extended / secondary", 3: "niche / regional"},
+    "rhythmic_feel": {1: "foundational: core to a scene's groove", 2: "extended / secondary", 3: "niche / regional"},
     "song_form": {1: "foundational", 2: "extended & variant", 3: "rare / edge-case"},
 }
 
@@ -98,13 +102,9 @@ DIM_NOTE = {
 }
 
 
-def slug(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
-
-
 def section_title(dim: str, key) -> str:
     if dim in TIER_LEGEND:
-        return f"Tier {key} — {TIER_LEGEND[dim].get(key, '')}".rstrip(" —")
+        return f"Tier {key}, {TIER_LEGEND[dim].get(key, '')}".rstrip(",")
     if dim == "mood":
         return f"{humanize(key)} energy"
     if dim == "instrumentation":
@@ -112,10 +112,6 @@ def section_title(dim: str, key) -> str:
     if dim == "instrument":
         return {"specific": "Specific instruments", "generic": "Generic families"}.get(key, humanize(key))
     return humanize(key)
-
-
-def load(rel: str) -> dict:
-    return yaml.safe_load((VOCAB / rel).read_text(encoding="utf-8")) or {}
 
 
 def humanize(s: str) -> str:
@@ -139,10 +135,12 @@ def code(v: dict) -> str:
     return f"`{c}`" if c else ""
 
 
-def field_ref(dim: str, up: str = "../../") -> str | None:
-    """The field-reference doc of the SDTS field a dimension supplies, or None when no field draws on it."""
+def written_in(dim: str, up: str = "../../") -> list[str]:
+    """The sentence that leads from the values of a dimension to the field that stores them, if one does."""
     field = backing_field(dim)
-    return f"{up}standard/fields/{folder_for(field)}/{field}.md" if field else None
+    if field is None:
+        return []
+    return [f"A track stores them in the field [{humanize(field)}]({up}standard/fields/{folder_for(field)}/{field}.md).", ""]
 
 
 def layout_for(dim: str, doc: dict) -> str:
@@ -202,12 +200,12 @@ TYPICAL_LINKS = (("typical_rhythmic_feels", "Typical feels", "rhythmic_feel"),
 def review_banner(subject: str) -> list[str]:
     """The page-level expert-review flag; flags elsewhere link to its anchor. `subject` ends in "are"."""
     return [f'<a id="{slug(REVIEW_PENDING)}"></a>', "",
-            f"> ⚠ **Expert review pending** — {subject} SDTS-authored drafts that a domain expert has not "
+            f"> ⚠ **Expert review pending**: {subject} SDTS-authored drafts that a domain expert has not "
             f"confirmed yet; treat them as a starting point, not as authoritative.", ""]
 
 
 def review_note(dim: str) -> list[str]:
-    """The page-level flag for a dimension's review-pending attributes; each flagged line links back here."""
+    """The page-level flag for a dimension's review-pending attributes."""
     label_for = {key: label for key, label, _ in TYPICAL_LINKS}
     names = [f"**{label_for.get(key, humanize(key))}**" for key in sorted(review_pending(dim))]
     if not names:
@@ -221,7 +219,7 @@ def ax_anchor(axis: str, value) -> str:
 
 
 def chip_md(v: dict, dim: str, k: str) -> str:
-    """One axis chip; links its value to a definition where one exists — family → its section on
+    """One axis chip; links its value to a definition where one exists, family → its section on
     this page, other axes → the page's Axis reference appendix."""
     val = col_cell(v, k)
     if not val:
@@ -245,13 +243,13 @@ def axis_reference(dim: str) -> list[str]:
     for ax in axes:
         out += [f"**{humanize(ax)}**", ""]
         for val, desc in g[ax].items():
-            out.append(f'- <a id="{ax_anchor(ax, val)}"></a>`{val}` — {desc}')
+            out.append(f'- <a id="{ax_anchor(ax, val)}"></a>`{val}`, {desc}')
         out.append("")
     return out
 
 
 # Parse a "Distinguishing trait" clause written in the leading "vs <Sibling> <difference>" style into
-# rows. Only that style (common in rhythmic_feel) — the parenthetical "(vs X)" style (genre/mood) is
+# rows. Only that style (common in rhythmic_feel): the parenthetical "(vs X)" style (genre/mood) is
 # left as prose, since splitting on its in-sentence "vs" would mangle it.
 _QUAL = r"(?:(?:the|a|an|plain|generic|classic|early|modern|social|competition)\s+)*"
 _VS_SPLIT = re.compile(r"\s*[;,]?\s*(?:and\s+)?\bvs\.?\s+(?=" + _QUAL + r"[A-Z])", re.IGNORECASE)
@@ -285,10 +283,14 @@ def value_entry(v: dict, dim: str) -> list[str]:
     head = "### " + (f"{emoji} " if emoji else "") + name + (f" {code(v)}" if code(v) else "")
     if v.get("deprecated"):
         head += " ⚠"
-    # Stable anchor (slug of the canonical) so other pages can deep-link to this value — e.g. a genre's
+    # Stable anchor (slug of the canonical) so other pages can deep-link to this value, e.g. a genre's
     # "typical feels" linking to the feel's entry. Same slug is used on the link side.
-    out = [f'<a id="{slug(v.get("canonical") or v.get("id") or "")}"></a>', "", head, ""]
+    return [f'<a id="{slug(v.get("canonical") or v.get("id") or "")}"></a>', "", head, "", *entry_body(v, dim)]
 
+
+def entry_body(v: dict, dim: str) -> list[str]:
+    """A value's entry without its heading."""
+    out: list[str] = []
     chips = [c for c in (chip_md(v, dim, k) for k in CHIP_AXES.get(dim, [])) if c]
     if chips:
         out += [" · ".join(chips), ""]
@@ -304,7 +306,7 @@ def value_entry(v: dict, dim: str) -> list[str]:
         if sep:
             t_lead, rows = trait_table(trait.strip())
             if rows:   # render the "vs X / how it differs" comparisons as a table
-                out += [f"**Distinguishing trait** — {t_lead}".rstrip(" —"), ""]
+                out += [f"**Distinguishing trait**, {t_lead}".rstrip(","), ""]
                 out += ["| vs | how it differs |", "|---|---|"]
                 out += [f"| **{cell(sib)}** | {cell(diff)} |" for sib, diff in rows]
                 out += [""]
@@ -316,22 +318,11 @@ def value_entry(v: dict, dim: str) -> list[str]:
     for key, label, target in TYPICAL_LINKS:
         references = v.get(key) or []
         if references:
-            flag = f' [⚠](#{slug(REVIEW_PENDING)} "Expert review pending")' if key in review_pending(dim) else ""
-            out += [f"**{label}:**{flag} "
+            out += [f"**{label}:** "
                     + " · ".join(f"[{cell(x)}]({target}.md#{slug(x)})" for x in references), ""]
 
-    audio = v.get("audio")
-    if audio:
-        if audio.get("clip"):   # the synth-clip link is upgraded to an inline looping player on the site
-            clip = audio["clip"]
-            line = f'🔊 **Hear it** — <span class="sdt-audio">[synthesized rhythm](../../audio/{clip})</span>'
-            if clip.endswith(".mp3"):   # the editable MIDI source sits beside the rendered clip
-                line += f' · [MIDI](../../audio/{clip[:-4]}.mid)'
-            out += [line, ""]
-            if clip.endswith(".mp3"):   # the beat-grid SVG visualises the pattern
-                out += [f'![beat grid](../../audio/{clip[:-4]}.svg)', ""]
-        if audio.get("youtube"):   # the real recording, on its own line
-            out += [f'▶ **On record** — [{cell(audio.get("youtube_label") or "YouTube example")}]({audio["youtube"]})', ""]
+    if dim == "rhythmic_feel":
+        out += [f"🔊 [Hear and see {cell(v['canonical'])}](../{value_page(dim, v)})", ""]
 
     if v.get("aliases"):
         out += [f"<sub>Aliases: {' · '.join(cell(a) for a in v['aliases'])}</sub>", ""]
@@ -354,7 +345,8 @@ def value_table(values: list, dim: str) -> list[str]:
             repl = v.get("replaced_by")
             desc = (f"⚠ deprecated{f' → use {repl}' if repl else ''}. " + desc).strip()
         cells = "".join(f"{col_cell(v, c)} | " for c in cols)
-        out.append(f"| **{cell(v.get('canonical', v.get('id')))}**{dep} | {code(v)} | {cells}{desc} |")
+        name = v.get("canonical", v.get("id"))
+        out.append(f'| <a id="{slug(name)}"></a>**{cell(name)}**{dep} | {code(v)} | {cells}{desc} |')
     return out
 
 
@@ -370,15 +362,15 @@ def grouped(values: list, key: str, order: list) -> list:
 # The dance dimension is emitted as one landing page (dances.md, the section index) plus one page per
 # pack (dances/<pack>.md), so the left nav and each page's TOC surface the pack→family hierarchy instead
 # of one 100+-line flat dump. Pure presentation: family membership and pack assignment are catalog-owned
-# (data/vocabulary/packs/**) and untouched — this only decides how families are SHOWN within a pack.
+# (data/vocabulary/packs/**) and untouched: this only decides how families are SHOWN within a pack.
 #
 # PACK_PRESENTATION groups a pack's families into a primary partner-dance flow and a de-emphasised
 # secondary group, and lets a thin 1-member family fold into a sibling (no standalone heading peer):
-#   fold:      {family: into_family} — family's members are merged into into_family's section (the family
+#   fold:      {family: into_family}, family's members are merged into into_family's section (the family
 #              heading is dropped). Used to fold the 1-member "boogie-rocknroll" under Swing partner.
-#   secondary: [family, …]           — rendered last, under a "Beyond the partner floor" heading with an
-#              out-of-primary-scope note. Used to de-emphasise solo-rhythmic (solo jazz / Charleston / tap)
-#              — still valid and taggable, just not a prominent peer of the partner families.
+#   secondary: [family, …]: rendered last, under a "Beyond the partner floor" heading with an
+#              out-of-primary-scope note. Used to de-emphasise solo-rhythmic (solo jazz / Charleston / tap):
+#              still valid and taggable, just not a prominent peer of the partner families.
 PACK_PRESENTATION = {
     "swing": {
         "fold": {"boogie-rocknroll": "swing-partner"},
@@ -386,13 +378,40 @@ PACK_PRESENTATION = {
     },
 }
 SECONDARY_NOTE = ("These styles are valid and taggable but sit **outside the primary partner-dance "
-                  "scope** — they are mostly solo / rhythmic, so they are grouped here rather than as "
+                  "scope**, they are mostly solo / rhythmic, so they are grouped here rather than as "
                   "peers of the partner dances above.")
 
 
 GROUPS_SECTION = "groups"
-GROUPS_NOTE = ("A group value names a set of related dances and has no steps of its own; the dances below "
-               "point at it through their **Group** column. Tag it when a track suits the whole set.")
+GROUPS_NOTE = ("The name of a group is a tag value too, but not a dance with steps of its own. "
+               "Write it when a track suits the whole group and not one dance in particular.")
+
+
+def group_list(groups: list) -> list[str]:
+    """Each group with its code and the dances of every pack that belong to it."""
+    dances = [v for pack in load("manifest.yaml")["packs"] for v in load(f"packs/{pack}/dances.yaml")["values"]
+              if is_current_dance(v)]
+    out = []
+    for group in groups:
+        members = ", ".join(dance_name(v) for v in dances if v.get("parent") == group["id"])
+        also = f" (also {aliases(group)})" if group.get("aliases") else ""
+        out.append(f'- <a id="dance-{slug(group["canonical"])}"></a>**{cell(group["canonical"])}** '
+                   f"{code(group)}{also}: {members}")
+    return [*out, "", *deprecation_notes(groups)]
+
+
+def deprecation_notes(vals: list) -> list[str]:
+    out = []
+    for v in [x for x in vals if x.get("deprecated")]:
+        repl = v.get("replaced_by")
+        suffix = f" → use {repl}" if repl else ""
+        out += [f"> ⚠ **{cell(v.get('canonical'))}** is deprecated{suffix}.", ""]
+    return out
+
+
+def dance_name(v: dict) -> str:
+    name = cell(v["canonical"])
+    return f"[{name}](../../dances/{slug(v['canonical'])}.md)" if is_current_dance(v) else name
 
 
 def cross_pack_parent_names(pack_name: str) -> dict:
@@ -405,6 +424,22 @@ def cross_pack_parent_names(pack_name: str) -> dict:
     return names
 
 
+@functools.cache
+def wikipedia_articles() -> dict[str, str]:
+    """Dance -> title of its article; every current dance has one."""
+    articles = yaml.safe_load(DANCE_LINKS.read_text(encoding="utf-8"))
+    dances = {v["canonical"] for pack in load("manifest.yaml")["packs"]
+              for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)}
+    if wrong := dances ^ articles.keys():
+        sys.exit(f"{DANCE_LINKS.name}: unknown dance or dance without an article: {', '.join(sorted(wrong))}")
+    return articles
+
+
+def wikipedia_link(dance: str) -> str:
+    title = wikipedia_articles()[dance]
+    return f"[{title}](https://en.wikipedia.org/wiki/{quote(title.replace(' ', '_'), safe='')})"
+
+
 def dance_table(vals: list, parent_names: dict) -> list[str]:
     """The Dance | Code | Aliases | Group | Tempo | Typical genres table for one family section, plus any
     deprecation callouts. `parent_names` maps a parent id to its canonical name. (Used by both the
@@ -414,15 +449,11 @@ def dance_table(vals: list, parent_names: dict) -> list[str]:
         tempo = (f"{v['tempo_min']}–{v['tempo_max']}"
                  if v.get("tempo_min") and v.get("tempo_max") else "")
         dep = " ⚠" if v.get("deprecated") else ""
-        out.append(f"| **{cell(v.get('canonical'))}**{dep} | {code(v)} | {aliases(v)} | "
+        out.append(f'| <a id="dance-{slug(v["canonical"])}"></a>**{dance_name(v)}**{dep} | '
+                   f"{code(v)} | {aliases(v)} | "
                    f"{cell(parent_names.get(v.get('parent')))} | {tempo} | "
                    f"{cell(v.get('typical_genres'))} |")
-    out.append("")
-    for v in [x for x in vals if x.get("deprecated")]:
-        repl = v.get("replaced_by")
-        suffix = f" → use {repl}" if repl else ""
-        out += [f"> ⚠ **{cell(v.get('canonical'))}** is deprecated{suffix}.", ""]
-    return out
+    return [*out, "", *deprecation_notes(vals)]
 
 
 def dance_pack_page(pack_name: str) -> str:
@@ -449,8 +480,7 @@ def dance_pack_page(pack_name: str) -> str:
     out = [f"# {title} dances", ""]
     if meta.get("description"):
         out += [cell(meta["description"]), ""]
-    out += [f"→ Field reference: [Dance]({field_ref('dances', up='../../../')}) · "
-            "[all dance packs](../dances.md) · the [music & dance model](../../index.md)", ""]
+    out += written_in("dances", up="../../../")
     if meta.get("validation") == REVIEW_PENDING:
         out += review_banner("the dances in this pack are")
 
@@ -460,8 +490,9 @@ def dance_pack_page(pack_name: str) -> str:
             continue
         out += [f"## {humanize(fam)}", ""]
         if fam == GROUPS_SECTION:
-            out += [GROUPS_NOTE, ""]
-        out += dance_table(vals, parent_names)
+            out += [GROUPS_NOTE, "", *group_list(vals)]
+        else:
+            out += dance_table(vals, parent_names)
 
     sec_present = [f for f in secondary if by_fam.get(f)]
     if sec_present:
@@ -475,25 +506,23 @@ def dance_pack_page(pack_name: str) -> str:
 
 
 def dances_index_page(manifest: dict) -> str:
-    """The Dances landing page (dances.md) — the "Dances" nav section index. Explains the pack/family
+    """The Dances landing page (dances.md), the "Dances" nav section index. Explains the pack/family
     model and the tempo/genre patterns, then links out to one page per pack. (Kept at dances.md so the
     inbound links from README, docs/README and the generated field docs still resolve.)"""
     packs = manifest.get("packs", [])
     out = ["# Dances",
            "",
-           "Which social dances each track serves — the danceability axis. Tempo bands are the "
+           "Which social dances each track serves: the danceability axis. Tempo bands are the "
            "DJ's first filter; a track fits a dance only inside its band **and** with the right feel.",
            "",
-           f"→ Field reference: [Dance]({field_ref('dances')}) · "
-           "the [music & dance model](../index.md)",
-           "",
+           *written_in("dances"),
            "## How the dance vocabulary is organised",
            "",
-           "Dances are partitioned into **packs** — one per dance scene (Swing, Blues, …) — so a "
+           "Dances are partitioned into **packs**, one per dance scene (Swing, Blues, …), so a "
            "library only loads the floors it actually plays. Within a pack, dances are grouped into "
            "**families** of close relatives (e.g. the swing-partner family holds Lindy Hop, Balboa, "
            "the Shags). A dance carries a **tempo band** (its danceable BPM range) and its **typical "
-           "genres** — the two filters a DJ reaches for first: a track fits a dance only inside its "
+           "genres**, the two filters a DJ reaches for first: a track fits a dance only inside its "
            "band *and* with the right feel and genre.",
            "",
            "## Packs",
@@ -505,7 +534,7 @@ def dances_index_page(manifest: dict) -> str:
         line = f"- **[{title}](dances/{pack_name}.md)**"
         if meta.get("validation") == REVIEW_PENDING:
             line += f" [⚠](dances/{pack_name}.md#{slug(REVIEW_PENDING)} \"Expert review pending\")"
-        out.append(f"{line} — {desc}" if desc else line)
+        out.append(f"{line}, {desc}" if desc else line)
     deferred = manifest.get("deferred_dance_families", [])
     if deferred:
         out += ["",
@@ -534,7 +563,7 @@ def mood_grid(values: list) -> list[str]:
         cellmap.setdefault(key, []).append(cell(v.get("canonical")))
     out = ["Each value carries a 1–10 **energy × valence** coordinate on the "
            "[Russell circumplex](https://en.wikipedia.org/wiki/Emotion_classification#Circumplex_model) "
-           "plane; this grid folds them to the 3×3 view — a 5×5 or finer view buckets the same 1–10, since "
+           "plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same 1–10, since "
            "discretisation is the consumer's choice, not the standard's:", "",
            "| energy ↓ / valence → | " + " | ".join(humanize(x) for x in valence) + " |",
            "|---|" + "---|" * len(valence)]
@@ -561,7 +590,7 @@ def feel_scenes() -> dict:
 
 
 def feel_by_scene(values: list) -> list[str]:
-    """Group rhythmic feels by dance scene — each under the scene(s) whose dances use it, anchor feels
+    """Group rhythmic feels by dance scene, each under the scene(s) whose dances use it, anchor feels
     first; the full entry under its primary scene, a back-reference elsewhere; unanchored feels last."""
     fs = feel_scenes()
     byid = {v["id"]: v for v in values}
@@ -581,12 +610,12 @@ def feel_by_scene(values: list) -> list[str]:
                 out += [f'<a id="feel-{fid}"></a>', ""] + value_entry(v, "rhythmic_feel")
             else:
                 ps = primary.get(fid)
-                out += [f"- **{cell(v['canonical'])}** {code(v)} — also danced here; see "
+                out += [f"- **{cell(v['canonical'])}** {code(v)}, also danced here; see "
                         f"[{SCENE_TITLE.get(ps, ps)}](#feel-{fid}).", ""]
     extra = [v for v in values if v["id"] not in fs or not fs[v["id"]].get("scenes")]
     if extra:
         out += ["## Cross-genre & listening (no anchoring dance)", "",
-                "Feels with no social dance in the current packs — a flavour or listening groove, not a floor feel.", ""]
+                "Feels with no social dance in the current packs, a flavour or listening groove, not a floor feel.", ""]
         for v in extra:
             out += [f'<a id="feel-{v["id"]}"></a>', ""] + value_entry(v, "rhythmic_feel")
     return out
@@ -605,42 +634,77 @@ def genre_scenes() -> dict:
     return _GENRE_SCENES
 
 
-def genre_by_scene(values: list) -> list[str]:
-    """Group genres by dance scene — each under the scene(s) it is danced to (full entry under its
-    primary scene, a back-reference elsewhere); listening/crossover genres gather at the end."""
-    gs = genre_scenes()
-    byid = {v["id"]: v for v in values}
+GENRE_COLUMNS = (("era", "Era"), ("bpm_range", "BPM"), ("family", "Family"), ("dance_relevance", "Danced"))
+DESCRIPTIONS = "Descriptions"
+BPM_SCALE = (40, 320)
 
-    def by_rel(vid: str) -> tuple:
-        v = byid[vid]
-        return (_DR_RANK.get(v.get("dance_relevance"), 4), v.get("canonical", ""))
+
+def tempo_bar(v: dict) -> str:
+    """The BPM range as text, with the bar positions for the site's style sheet."""
+    text = col_cell(v, "bpm_range")
+    if not text:
+        return ""
+    low, high = v["bpm_range"]
+    scale_low, scale_high = BPM_SCALE
+    if not scale_low <= low <= high <= scale_high:
+        sys.exit(f"genre {v['id']}: bpm_range {low}-{high} is outside the scale {scale_low}-{scale_high}")
+
+    def percent(bpm: int) -> int:
+        return round(100 * (bpm - scale_low) / (scale_high - scale_low))
+
+    return f'<span class="sdts-range" style="--from:{percent(low)}%;--to:{percent(high)}%">{text}</span>'
+
+
+def genre_table(genres: list[dict]) -> list[str]:
+    out = ["| Genre | Code | " + " | ".join(label for _, label in GENRE_COLUMNS) + " |",
+           "|---|---|" + "---|" * len(GENRE_COLUMNS)]
+    for v in genres:
+        name = cell(v["canonical"]) + (" (deprecated)" if v.get("deprecated") else "")
+        cells = " | ".join(tempo_bar(v) if key == "bpm_range" else col_cell(v, key) for key, _ in GENRE_COLUMNS)
+        out.append(f"| [{name}](#{slug(v['canonical'])}) | {code(v)} | {cells} |")
+    return [*out, ""]
+
+
+def genre_details(v: dict) -> list[str]:
+    """The genre's entry, closed until the reader opens it. The heading inside the summary lets the site search
+    find the genre by name."""
+    emoji = (v.get("display") or {}).get("emoji")
+    title = html.escape(f"{emoji} {v['canonical']}" if emoji else v["canonical"])
+    return ['<details class="sdts-term" markdown="1">',
+            f'<summary markdown="0"><h3 id="{slug(v["canonical"])}">{title}</h3></summary>', "",
+            *entry_body(v, "genre"),
+            "</details>", ""]
+
+
+def genre_by_scene(values: list) -> list[str]:
+    """One overview table per dance scene, then the closed descriptions of all genres in alphabetical order."""
+    scenes = genre_scenes()
+
+    def scenes_of(v: dict) -> list[str]:
+        return (scenes.get(v["id"]) or {}).get("scenes") or []
+
+    def by_relevance(v: dict) -> tuple:
+        return (_DR_RANK.get(v.get("dance_relevance"), 4), v["canonical"])
 
     out: list[str] = []
     for scene in SCENE_ORDER:
-        members = [vid for vid, info in gs.items() if vid in byid and scene in (info.get("scenes") or [])]
-        if not members:
-            continue
-        out += [f"## {SCENE_TITLE.get(scene, humanize(scene))}", ""]
-        for vid in sorted([m for m in members if gs[m].get("primary") == scene], key=by_rel):
-            out += [f'<a id="genre-{vid}"></a>', ""] + value_entry(byid[vid], "genre")
-        sec = sorted([m for m in members if gs[m].get("primary") != scene], key=by_rel)
-        if sec:
-            links = ", ".join(f"**{cell(byid[v].get('canonical'))}** "
-                              f"([{SCENE_TITLE.get(gs[v]['primary'], gs[v]['primary'])}](#genre-{v}))" for v in sec)
-            out += [f"_Also danced here:_ {links}", ""]
-    extra = sorted((v for v in values if not (gs.get(v["id"], {}).get("scenes"))),
-                   key=lambda v: (v.get("family", "~"), _DR_RANK.get(v.get("dance_relevance"), 4), v.get("canonical", "")))
+        members = sorted((v for v in values if scene in scenes_of(v)), key=by_relevance)
+        if members:
+            # Its own anchor: the heading "Swing" and the genre "Swing" share the slug.
+            out += [f'<a id="scene-{scene}"></a>', "", f"## {SCENE_TITLE.get(scene, humanize(scene))}", "",
+                    *genre_table(members)]
+    extra = sorted((v for v in values if not scenes_of(v)), key=lambda v: (v.get("family", "~"), by_relevance(v)))
     if extra:
-        out += ["## Cross-genre & listening", "",
-                "Genres a DJ may tag but that anchor no social-dance floor of their own — listening, "
-                "crossover and adjacent styles, ordered by musical family.", ""]
-        for v in extra:
-            out += [f'<a id="genre-{v["id"]}"></a>', ""] + value_entry(v, "genre")
+        out += ["## Cross-genre & listening", "", "Genres that belong to no dance scene, ordered by family.", "",
+                *genre_table(extra)]
+    out += [f"## {DESCRIPTIONS}", "", "Select a genre to open it.", ""]
+    for v in sorted(values, key=lambda v: v["canonical"].casefold()):
+        out += genre_details(v)
     return out
 
 
 def family_reference(values: list) -> list[str]:
-    """A 'Genre families' appendix defining each musical family the page uses — the `#fam-*` anchors
+    """A 'Genre families' appendix defining each musical family the page uses, the `#fam-*` anchors
     the family chips link to (scene grouping replaced the old per-family sections)."""
     fams = gloss().get("families", {})
     present: list[str] = []
@@ -652,7 +716,7 @@ def family_reference(values: list) -> list[str]:
         return []
     out = ["## Genre families", "", "What each `family` chip groups.", ""]
     for f in sorted(present):
-        out.append(f'- <a id="fam-{slug(f)}"></a>**{humanize(f)}** — {fams.get(f, humanize(f))}')
+        out.append(f'- <a id="fam-{slug(f)}"></a>**{humanize(f)}**, {fams.get(f, humanize(f))}')
     out.append("")
     return out
 
@@ -663,17 +727,18 @@ def dimension_page(dim: str, doc: dict) -> str:
     values = doc.get("values", [])
     layout = layout_for(dim, doc)
     group_key = GROUP_BY.get(dim)
-    ref = field_ref(dim)
+    intro = (f"{len(values)} genres, listed by the dance scene they belong to. Select a name to read its description. "
+             f"The bar under a tempo shows the range on a scale from {BPM_SCALE[0]} to {BPM_SCALE[1]} BPM."
+             if dim == "genre" else
+             f"The **{name.lower()}** vocabulary: each value's canonical name (what is stored), the "
+             f"aliases that resolve to it, and the axes that make it queryable.")
     out = [f"# {name}",
            "",
-           f"The **{name.lower()}** vocabulary — each value's canonical name (what is stored), the "
-           f"aliases that resolve to it, and the axes that make it queryable.",
+           intro,
            "",
-           "→ " + (f"Field reference: [{name}]({ref}) · " if ref else "")
-           + "[all dimensions](README.md) · [dances](dances.md)",
-           ""]
+           *written_in(dim)]
     axes = doc.get("axes") or []
-    if axes:
+    if axes and dim != "genre":   # the genre tables show the axes as columns
         g = gloss().get("axes", {})
         parts = []
         for a in axes:
@@ -690,11 +755,11 @@ def dimension_page(dim: str, doc: dict) -> str:
                 for x in vals)
             parts.append(f"**{nm}** ({shown})")
         if parts:
-            out += [f"Axes — {'; '.join(parts)}.", ""]
+            out += [f"Axes, {'; '.join(parts)}.", ""]
     out += review_note(dim)
 
     if dim == "rhythmic_feel":   # grouped by dance scene, not by a swing-biased global tier
-        out += ["Grouped by **dance scene** — each feel appears under the scene(s) whose dances use it, "
+        out += ["Grouped by **dance scene**, each feel appears under the scene(s) whose dances use it, "
                 "anchor feels first; importance is scene-relative, so there is no global tier.", ""]
         out += feel_by_scene(values)
         out += axis_reference(dim)
@@ -704,10 +769,9 @@ def dimension_page(dim: str, doc: dict) -> str:
     if dim == "genre":   # grouped by dance scene (the de-swing rework), not by a swing-biased family order
         gs = genre_scenes()
         present = [s for s in SCENE_ORDER if any(s in (gs.get(v["id"], {}).get("scenes") or []) for v in values)]
-        jump = " · ".join(f"[{SCENE_TITLE[s]}](#{slug(SCENE_TITLE[s])})" for s in present)
-        out += ["Grouped by **dance scene** — each genre appears under the scene(s) it is danced to; "
-                "listening and crossover genres gather under Cross-genre at the end.", "",
-                f"{jump} · [Cross-genre & listening](#{slug('Cross-genre & listening')})", ""]
+        jump = " · ".join(f"[{SCENE_TITLE[s]}](#scene-{s})" for s in present)
+        out += [f"{jump} · [Cross-genre & listening](#{slug('Cross-genre & listening')}) · "
+                f"[{DESCRIPTIONS}](#{slug(DESCRIPTIONS)})", ""]
         out += genre_by_scene(values)
         out += family_reference(values)
         out += axis_reference(dim)
@@ -748,18 +812,23 @@ def dimension_page(dim: str, doc: dict) -> str:
     return "\n".join(out)
 
 
+def listed_dimensions(manifest: dict) -> list[str]:
+    """The core dimensions with at least one baseline value: an open dimension without values gets no page."""
+    return [d for d in manifest.get("core", {}).get("dimensions", []) if load(f"core/{d}.yaml")["values"]]
+
+
 def index_page(manifest: dict) -> str:
     version = manifest.get("vocabulary_version", "")
     packs = manifest.get("packs", [])
-    dims = manifest.get("core", {}).get("dimensions", [])
+    dims = listed_dimensions(manifest)
     out = ["# Vocabulary",
            "",
            f"The normative value sets a track is tagged with (baseline `{version}`). "
            "This is a generated, browsable view of the hand-maintained value sets in `data/vocabulary/`.",
            "",
-           "- **[Dances](dances.md)** — the dance packs (" + ", ".join(humanize(p) for p in packs)
+           "- **[Dances](dances.md)**, the dance packs (" + ", ".join(humanize(p) for p in packs)
            + "): each dance with its tempo band, aliases, and typical genres.",
-           "- **Musical dimensions** — the shared music vocabulary, one page per dimension:",
+           "- **Musical dimensions**, the shared music vocabulary, one page per dimension:",
            "  " + " · ".join(f"[{humanize(d)}]({d}.md)" for d in dims),
            "",
            "Deferred dance families (not yet built): "
@@ -774,7 +843,7 @@ def index_page(manifest: dict) -> str:
 
 def _pack_members(pack_cls: str, values: list[dict]) -> list[str]:
     """Member names inside a pack's nested catalog class. A member may not share the enclosing class's name
-    (CS0542) — a one-dance pack named after its dance (`west-coast-swing`) would — so it takes a `Dance` suffix."""
+    (CS0542), a one-dance pack named after its dance (`west-coast-swing`) would, so it takes a `Dance` suffix."""
     names = [pascal_case(v.get("id") or v.get("canonical") or "") for v in values]
     return _dedup([f"{n}Dance" if n == pack_cls else n for n in names])
 
@@ -828,11 +897,11 @@ def _term_ctor(v: dict, code_type: str, schema: list = ()) -> str:
 
 
 def _term_summary(v: dict) -> str:
-    """The XML <summary> body for a term member: `Canonical (CODE) — first sentence`."""
+    """The XML <summary> body for a term member: `Canonical (CODE), first sentence`."""
     canonical = xml_escape(str(v.get("canonical", v.get("id", ""))))
     c = (v.get("display") or {}).get("code")
     sent = xml_escape(first_sentence(str(v.get("description", ""))).strip())
-    return canonical + (f" (<c>{xml_escape(c)}</c>)" if c else "") + (f" — {sent}" if sent else "")
+    return canonical + (f" (<c>{xml_escape(c)}</c>)" if c else "") + (f": {sent}" if sent else "")
 
 
 def _term_types(record: str, code_type: str, noun: str, src: str, schema: list = ()) -> list[str]:
@@ -842,12 +911,12 @@ def _term_types(record: str, code_type: str, noun: str, src: str, schema: list =
         header("gen_vocab_docs.py", src),
         "using System.Collections.Generic;\n\n",
         "namespace SocialDanceTaggingStandard.Taxonomy;\n\n",
-        f'/// <summary>The display code of a <see cref="{record}"/> term — its own type, so a {code_type}\n',
+        f'/// <summary>The display code of a <see cref="{record}"/> term, its own type, so a {code_type}\n',
         "/// can't be passed where another dimension's code is expected (CLAUDE.md coding guideline 1).</summary>\n",
         f"public readonly record struct {code_type}(string Value)\n{{\n",
         "    /// <summary>The raw display-code string.</summary>\n",
         "    public override string ToString() => Value;\n}\n\n",
-        f'/// <summary>A {noun} vocabulary term — its <see cref="{code_type}"/>, canonical value, aliases,\n',
+        f'/// <summary>A {noun} vocabulary term, its <see cref="{code_type}"/>, canonical value, aliases,\n',
         "/// description and the dimension's typed attributes. Its own type so terms of different dimensions\n",
         "/// never mix (CLAUDE.md guideline 1).</summary>\n",
         f"public sealed record {record}({code_type} Code, string Canonical, "
@@ -885,7 +954,7 @@ def _catalog_resolution_members(record: str, code_type: str, members: list[str],
         f"    /// <summary>The generic representative for a {record.lower()} not in the catalog "
         "(null-object term).</summary>\n",
         f'    public static readonly {record} Generic = new(new {code_type}(""), "", [], "");\n\n',
-        "    /// <summary>Catalog terms by stable id — resolves a runtime VocabularyTerm to its constant.</summary>\n",
+        "    /// <summary>Catalog terms by stable id: resolves a runtime VocabularyTerm to its constant.</summary>\n",
         f"    public static readonly IReadOnlyDictionary<string, {record}> ById =\n"
         f"        new Dictionary<string, {record}>(System.StringComparer.OrdinalIgnoreCase)\n        {{\n",
     ]
@@ -906,7 +975,7 @@ def _view_type(record: str, catalog: str, noun: str) -> list[str]:
     Dimension.Resolve; this is a thin typed projection)."""
     return [
         f"/// <summary>Typed resolver for the {noun} dimension over a loaded (possibly customized)\n",
-        "/// vocabulary — the matching engine stays Dimension.Resolve; this is a thin typed projection.</summary>\n",
+        "/// vocabulary: the matching engine stays Dimension.Resolve; this is a thin typed projection.</summary>\n",
         f"public sealed class {record}View\n{{\n",
         "    private readonly Dimension _dim;\n",
         "    private readonly string _delimiter;\n\n",
@@ -938,7 +1007,7 @@ def emit_vocab_views(dims: list[str], packs: list[str]) -> None:
     tax = SRC / "SocialDanceTaggingStandard.Taxonomy" / "Generated"
     body = [header("gen_vocab_docs.py", "data/vocabulary/"),
             "namespace SocialDanceTaggingStandard.Taxonomy;\n\n",
-            "/// <summary>Typed, instance-bound resolution views — vocab.Genre(), vocab.Mood(), … — so a\n",
+            "/// <summary>Typed, instance-bound resolution views, vocab.Genre(), vocab.Mood(), …, so a\n",
             "/// loaded (possibly customized) vocabulary resolves tokens to strongly-typed values.</summary>\n",
             "public static class VocabularyViews\n{\n",
             "    extension(SocialDanceVocabulary vocab)\n    {\n"]
@@ -1067,7 +1136,7 @@ def emit_vocab_ids(manifest: dict) -> tuple[int, int, int]:
 # Emit SocialDanceVocabulary.LoadDefault()'s entire data as compiled C# so the baseline ships as code,
 # not as embedded resources read+parsed at runtime (AOT/trim-safe, no reflection, no resource lookup).
 # YamlDotNet still ships for user OVERLAYS; only the baseline stops being parsed at load. The on-disk
-# YAML stays the source of truth — BaselineVocabularyDriftTests re-parses it and gates this file.
+# YAML stays the source of truth: BaselineVocabularyDriftTests re-parses it and gates this file.
 
 _TERM_SKIP = {"id", "canonical", "aliases", "deprecated", "display"}  # carried as dedicated members, not Attributes
 
@@ -1142,7 +1211,7 @@ def _review_status_cs(token, source: str) -> str:
     if token is None:
         return "ReviewStatus.Unflagged"
     if token not in REVIEW_STATUS_CS:
-        raise SystemExit(f"gen_vocab_docs: {source} validation {token!r} is not a ReviewStatus — "
+        raise SystemExit(f"gen_vocab_docs: {source} validation {token!r} is not a ReviewStatus, "
                          f"add it to REVIEW_STATUS_CS and the enum")
     return REVIEW_STATUS_CS[token]
 
@@ -1179,7 +1248,7 @@ def _core_grouping_arg(doc: dict, source: str) -> str:
 
 
 def emit_baseline_vocabulary(manifest: dict) -> int:
-    """Emit Generated/BaselineVocabulary.g.cs — the entire runtime vocabulary as compiled C#."""
+    """Emit Generated/BaselineVocabulary.g.cs, the entire runtime vocabulary as compiled C#."""
     dims = manifest.get("core", {}).get("dimensions", [])
     packs = manifest.get("packs", [])
     tax = SRC / "SocialDanceTaggingStandard.Taxonomy" / "Generated"
@@ -1188,7 +1257,7 @@ def emit_baseline_vocabulary(manifest: dict) -> int:
     body = [header("gen_vocab_docs.py", "data/vocabulary/"),
             "using System.Collections.Generic;\n\n",
             "namespace SocialDanceTaggingStandard.Taxonomy;\n\n",
-            "/// <summary>The SDTS baseline vocabulary as compiled C# — the data behind\n",
+            "/// <summary>The SDTS baseline vocabulary as compiled C#: the data behind\n",
             '/// <see cref="SocialDanceVocabulary.LoadDefault()"/>, so the baseline ships as code rather than\n',
             "/// embedded YAML (AOT/trim-safe, no resource lookup). Drift-gated against data/vocabulary/ by\n",
             "/// BaselineVocabularyDriftTests.</summary>\n",
@@ -1245,9 +1314,9 @@ def emit_baseline_vocabulary(manifest: dict) -> int:
 # enum name -> ordered [(member, token)]. token is the YAML scalar, stringified; the set is asserted
 # against the data at generation time (a new catalog value fails loudly instead of dropping silently).
 # Enum'd only where the axis is a CLEAN, closed set in the actual data. Deliberately NOT enums (kept as
-# typed string/int): genre `family` (21 inconsistent values — rnb vs r-and-b, electro vs electronic, misc),
+# typed string/int): genre `family` (21 inconsistent values, rnb vs r-and-b, electro vs electronic, misc),
 # `meter` (carries the meta-value "varies"), `pulse` (data is purely 2/3/4 → int). The data, not the
-# aspirational axis declaration, decides — see ENUM key dump in the Phase D work.
+# aspirational axis declaration, decides, see ENUM key dump in the Phase D work.
 ENUM_DEFS = {
     "DanceRelevance": [("High", "high"), ("Medium", "medium"), ("Low", "low"), ("None", "none")],
     "Subdivision": [("Straight", "straight"), ("Triplet", "triplet"), ("BassFeel", "bass-feel"), ("Mixed", "mixed")],
@@ -1258,12 +1327,13 @@ ENUM_DEFS = {
     "DanceTradition": [("ArgentineTango", "argentine-tango"), ("BallroomInternationalLatin", "ballroom-international-latin"),
                        ("BallroomInternationalStandard", "ballroom-international-standard"), ("BluesVernacular", "blues-vernacular"),
                        ("CarolinaShag", "carolina-shag"), ("EarlySocial", "early-social"), ("StreetLatin", "street-latin"),
-                       ("SwingVernacular", "swing-vernacular"), ("WestCoastSwing", "west-coast-swing")],
+                       ("SwingVernacular", "swing-vernacular"), ("WestCoastSwing", "west-coast-swing"),
+                       ("Disco", "disco")],
 }
 
 # ordinal 1..N axis levels (a data/vocabulary/ axis declared with `range: [lo, hi]` instead of `values`):
 # a typed int wrapper, its own type so an EnergyLevel is never assignable where a ValenceLevel is expected
-# (guideline 1). Range is enforced at generation time — a value outside [lo, hi] fails loudly. The stored
+# (guideline 1). Range is enforced at generation time: a value outside [lo, hi] fails loudly. The stored
 # value is the raw 1..N number; 3×3 / 5×5 grids are non-normative CONSUMER discretisations, not in the type.
 # name -> (lo, hi, yaml_axis, blurb).
 LEVEL_DEFS = {
@@ -1298,7 +1368,7 @@ ATTR_SCHEMA = {
     "song_form": [("dsl_key", "DslKey", "str"), ("bars", "Bars", "int"), ("pattern", "Pattern", "str"),
                   ("meter", "Meter", "str"), ("tier", "Tier", "int"),
                   ("typical_genres", "TypicalGenres", "list"), ("typical_share", "TypicalShare", "double")],
-    "credit_role": [],  # flat SDTS-authored TIPL role vocabulary — no typed attributes
+    "credit_role": [],  # flat SDTS-authored TIPL role vocabulary, no typed attributes
     "routine": [("typical_dances", "TypicalDances", "list")],  # no tempo: the tagged recording carries its own
     "dances": [("tradition", "Tradition", "enum:DanceTradition"), ("family", "Family", "str"),
                ("parent", "Parent", "str"),
@@ -1317,7 +1387,7 @@ def _enum_member(enum: str, token) -> str:
     for member, t in ENUM_DEFS[enum]:
         if t == tok:
             return member
-    raise SystemExit(f"gen_vocab_docs: value {token!r} not in enum {enum} — add it to ENUM_DEFS")
+    raise SystemExit(f"gen_vocab_docs: value {token!r} not in enum {enum}, add it to ENUM_DEFS")
 
 
 def _attr_cs_type(kind: str) -> str:
@@ -1344,7 +1414,7 @@ def _attr_value_expr(kind: str, v) -> str:
     if kind == "double":
         s = str(float(v))
         if "e" in s or "E" in s:  # the drift gate compares ToString(Invariant); an exponent would diverge
-            raise SystemExit(f"gen_vocab_docs: double {v!r} emits exponent notation {s!r} — add a fixed-format path")
+            raise SystemExit(f"gen_vocab_docs: double {v!r} emits exponent notation {s!r}, add a fixed-format path")
         return s
     if kind == "list":
         return "[" + ", ".join(cs_string(str(x)) for x in v) + "]"
@@ -1410,7 +1480,7 @@ def emit_vocab_enums() -> int:
         body += [f"        {cs_string(tok)} => {enum}.{m},\n" for m, tok in members]
         body.append("        _ => null,\n    };\n}\n\n")
     for name, (lo, hi, axis, blurb) in LEVEL_DEFS.items():
-        body.append(f"/// <summary>An ordinal <c>{axis}</c> level {lo}–{hi} (data/vocabulary/) — {blurb}. Its own\n")
+        body.append(f"/// <summary>An ordinal <c>{axis}</c> level {lo}–{hi} (data/vocabulary/), {blurb}. Its own\n")
         body.append(f"/// type so a {name} is never assignable where another axis level is expected (CLAUDE.md guideline 1).</summary>\n")
         body.append(f"public readonly record struct {name}(int Value) : System.IComparable<{name}>\n{{\n")
         body.append("    /// <summary>Ordinal comparison by <see cref=\"Value\"/>.</summary>\n")
@@ -1473,7 +1543,7 @@ def emit_catalog_attribute_drift(dims: list, packs: list) -> None:
     # shared comparison helpers (generated boilerplate; the runtime bag is string scalars + object?[] + maps)
     body.append("""    private static IEnumerable<string> Scalar(VocabularyTerm t, string key, string? expected)
     {
-        // A present-but-null bag value and an absent key both mean "no value" — Convert.ToString(null)
+        // A present-but-null bag value and an absent key both mean "no value": Convert.ToString(null)
         // would otherwise yield "" and spuriously differ from the catalog's null.
         var actual = t.Attributes.TryGetValue(key, out var v) && v is not null ? Convert.ToString(v) : null;
         if (!string.Equals(actual, expected, StringComparison.Ordinal))
@@ -1549,7 +1619,7 @@ def main() -> None:
     (OUT / "dances").mkdir(exist_ok=True)
     for pack_name in manifest.get("packs", []):
         (OUT / "dances" / f"{pack_name}.md").write_text(dance_pack_page(pack_name), encoding="utf-8", newline="\n")
-    for dim in manifest.get("core", {}).get("dimensions", []):
+    for dim in listed_dimensions(manifest):
         (OUT / f"{dim}.md").write_text(dimension_page(dim, load(f"core/{dim}.yaml")), encoding="utf-8", newline="\n")
     nd, npk, nc = emit_vocab_ids(manifest)
     print(f"Wrote typed vocab ids: DimensionIds ({nd}), PackIds ({npk}), term catalogs ({nc} terms)")

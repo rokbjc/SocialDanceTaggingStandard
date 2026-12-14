@@ -1,0 +1,27 @@
+name: Comment from a dancer, DJ or teacher
+description: Something is wrong, missing or different in your scene. Plain words are enough, no programming needed.
+title: "[comment] "
+labels: ["content"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page or the dance that your comment is about.
+    validations: { required: true }
+  - type: textarea
+    id: comment
+    attributes:
+      label: What would you change or add?
+      placeholder: "Nobody in our scene dances Balboa to this track. We play it for ..."
+    validations: { required: true }
+  - type: textarea
+    id: reason
+    attributes:
+      label: How do you know?
+      description: Your own scene, a teacher, a book, a recording, a link. Leave it empty if you are not sure.
+  - type: input
+    id: scene
+    attributes:
+      label: What do you dance, play or teach, and where?
+      placeholder: "Lindy Hop DJ, Ljubljana"

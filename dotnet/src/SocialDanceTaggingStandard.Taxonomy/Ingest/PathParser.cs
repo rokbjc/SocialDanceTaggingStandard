@@ -4,7 +4,7 @@ namespace SocialDanceTaggingStandard.Taxonomy.Ingest;
 
 /// <summary>
 /// The PARSE stage of path ingest: turns a relative path string into a captured field dictionary plus a
-/// list of unrecognised tail tokens. Pure — no file I/O, no vocabulary mutation, no sync object. The MAP
+/// list of unrecognised tail tokens. Pure: no file I/O, no vocabulary mutation, no sync object. The MAP
 /// stage (token → SDTS value) is the existing <see cref="IngestMapper"/>. See
 /// <c>docs/superpowers/specs/2026-06-25-path-filename-ingest-design.md</c>.
 /// </summary>
@@ -81,15 +81,8 @@ public static partial class PathParser
 
         foreach (string t in tail) Set("path", t);
 
-        // 5. when the dictionary is empty/partial, surface trailing code-like tokens as audit candidates
-        //    (never assigned to a dimension — flag, don't guess)
-        if (rule.OnUnknownToken == UnknownTokenPolicy.Flag)
-        {
-            foreach (string t in tokens.Where(LooksLikeCode))
-            {
-                unmapped.Add(t);
-            }
-        }
+        // 5. report the code-like tokens before the tail; they stay in the title, whatever the policy
+        unmapped.AddRange(tokens.AsEnumerable().Reverse().TakeWhile(LooksLikeCode).Reverse());
 
         string title = string.Join(' ', tokens).Trim();
         if (title.Length > 0) Set("title", title);
@@ -106,7 +99,7 @@ public static partial class PathParser
         }
     }
 
-    /// <summary>A heuristic for "this trailing token looks like a code worth auditing" — governs ONLY the
+    /// <summary>A heuristic for "this trailing token looks like a code worth auditing": governs ONLY the
     /// <see cref="PathCapture.Unmapped"/> list, never a dimension assignment.</summary>
     private static bool LooksLikeCode(string t)
         => t.Length <= 5 && (t.All(char.IsUpper) || t.Any(char.IsDigit) || (t.All(char.IsLower) && t.Length <= 3));

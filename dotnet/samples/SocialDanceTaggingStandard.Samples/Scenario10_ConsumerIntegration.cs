@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard;
+using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.MediaMonkey;
 using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.Taxonomy;
@@ -6,9 +7,9 @@ using SocialDanceTaggingStandard.Taxonomy;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 10 — how a consumer app consumes SDTS. The library ships dependency-light; the
+/// Scenario 10: how a consumer app consumes SDTS. The library ships dependency-light; the
 /// consumer composes it: wire the shipped <see cref="TaxonomyValueTranslator"/> (so #LH ⇄ Lindy Hop is
-/// resolved inside sync), keep its own private SB-* caches on the same file (which the engine never touches
+/// resolved inside sync), keep its own private FS_* caches on the same file (which the engine never touches
 /// because they are not mapped), and add extra private mirrored fields via additionalFields.
 /// Confirmation-gate enforcement is the consumer's policy.
 /// </summary>
@@ -19,7 +20,7 @@ internal static class ConsumerIntegration
         var vocab = SocialDanceVocabulary.LoadDefault();
         var translator = new TaxonomyValueTranslator(vocab, "; ", PackIds.Swing, PackIds.Blues);   // shipped seam
 
-        // The consumer opens the file once; the SDTS canonical fields AND its private SB-* caches
+        // The consumer opens the file once; the SDTS canonical fields AND its private FS_* caches
         // ride the same tag source.
         var canonical = new InMemoryTagSource();
         var mirror = new InMemoryTagSource(new Dictionary<string, string?>
@@ -27,7 +28,7 @@ internal static class ConsumerIntegration
             ["Songs-DB_Occasion"] = "#LH; Bal",   // legacy MM shorthand
             ["Songs-DB_Custom4"] = "Shuffle",     // rhythmic_feel
         });
-        canonical.Set(new TagKey("SB-Beats"), "[120,540,960]");   // private analysis cache — NOT an SDTS field
+        canonical.Set(new TagKey("FS_BEATS"), "[120,540,960]");   // private analysis cache, NOT an SDTS field
         var state = new SyncState();
 
         // Same engine, now value-aware via the taxonomy translator instead of identity.
@@ -36,11 +37,11 @@ internal static class ConsumerIntegration
 
         Console.WriteLine($"  dances canonicalized inside sync: '{canonical.Get(new TagKey("SDTS_DANCES"))}'");  // Lindy Hop; Balboa
         Console.WriteLine($"  rhythmic_feel: '{canonical.Get(new TagKey("SDTS_RHYTHMIC_FEEL"))}'");
-        Console.WriteLine($"  private SB-Beats untouched (not a mapped field): '{canonical.Get(new TagKey("SB-Beats"))}'");
+        Console.WriteLine($"  private FS_BEATS untouched (not a mapped field): '{canonical.Get(new TagKey("FS_BEATS"))}'");
 
         // Gate policy is the consumer's: read the ledger, refuse to overwrite a gated field.
-        canonical.Set(new TagKey("SDTS_CONFIRMATION_GATES"), "BPM:1; Genres:1");
-        bool bpmGated = (canonical.Get(new TagKey("SDTS_CONFIRMATION_GATES")) ?? "").Contains("BPM:");
+        canonical.Set(new TagKey("SDTS_CONFIRMATION_GATES"), "bpm:1; genre:1");
+        bool bpmGated = new SdtsRecord(canonical).Gates.IsConfirmed(FieldIds.Bpm);
         Console.WriteLine($"  BPM gated -> re-analysis overwrite refused: {bpmGated}");
     }
 
@@ -50,13 +51,13 @@ internal static class ConsumerIntegration
         {
             var vocab = SocialDanceVocabulary.LoadDefault();
             // Extend the standard 7-field MM map with a private mirrored field (its own COMM slot).
-            var extra = new[] { new FieldMirror(new FieldId("sb_energy"), new TagKey("SB-Energy"), new TagKey("Songs-DB_Custom2")) };
+            var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
             using var mm = MediaMonkeyMirror.Open(
                 file, MirrorSyncOptions.Default,
                 translator: new TaxonomyValueTranslator(vocab, "; ", PackIds.Swing, PackIds.Blues),
                 additionalFields: extra);   // MirrorMap.Compose merges + rejects collisions
             SyncReport report = mm.Sync();
-            Console.WriteLine($"  [{file.Name}] synced {report.Changed} fields (standard map + private sb_energy)");
+            Console.WriteLine($"  [{file.Name}] synced {report.Changed} fields (standard map + private fs_energy)");
             mm.Flush();
         }
         catch (Exception ex)

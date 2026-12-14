@@ -1,0 +1,52 @@
+# The article of the English Wikipedia for every dance; scripts/gen_dance_pages.py stops when a dance has none.
+# The page shows the title of the article, so a reader sees when it covers a wider subject than the dance.
+
+Lindy Hop: Lindy Hop
+Balboa: Balboa (dance)
+Collegiate Shag: Collegiate shag
+St. Louis Shag: St. Louis shag
+Boogie Woogie: Boogie-woogie (dance)
+Solo Jazz: Jazz dance
+Charleston: Charleston (dance)
+Tap Dance: Tap dance
+Electro Swing: Electro swing
+Blues: Blues dance
+Slow Drag: Slow drag (dance)
+Tango (Argentino): Argentine tango
+Vals: Argentine tango
+Milonga: Milonga (dance)
+Canyengue: Argentine tango
+Slow Waltz: International standard waltz
+Tango (International): Ballroom tango
+Viennese Waltz: Viennese waltz
+Slow Foxtrot: Foxtrot
+Quickstep: Quickstep
+Cha-Cha-Cha: Cha-cha-cha (dance)
+Cha-Cha-Cha (Ballroom): Cha-cha-cha (dance)
+Samba (Ballroom): Samba (ballroom dance)
+Rumba (Ballroom): Ballroom rumba
+Paso Doble: Pasodoble
+Jive (Ballroom): Jive (dance)
+Salsa: Salsa (dance)
+Bachata: Bachata (dance)
+Merengue: Merengue (dance)
+Kizomba: Kizomba
+Zouk: Brazilian Zouk
+Son Cubano: Son cubano
+Mambo: Mambo (dance)
+West Coast Swing: West Coast Swing
+Carolina Shag: Carolina shag
+Hustle: Hustle (dance)
+Discofox: Discofox
+One-Step: One-Step
+Fox Trot: Foxtrot
+Polka: Polka
+
+# No article of their own: the closest one.
+Rockabilly Jive: Jive (dance)
+Struttin': Blues dance
+Savoy Walk: Blues dance
+Texas Shuffle: Blues dance
+Chicago Triple: Blues dance
+Piedmont Triple: Blues dance
+Funky Butt: Blues dance

@@ -1,0 +1,88 @@
+#nullable enable
+SocialDanceTaggingStandard.Vorbis.FlacFile
+SocialDanceTaggingStandard.Vorbis.FlacFile.FlacFile(System.IO.FileInfo! file) -> void
+SocialDanceTaggingStandard.Vorbis.OggFile
+SocialDanceTaggingStandard.Vorbis.OggFile.OggFile(System.IO.FileInfo! file) -> void
+SocialDanceTaggingStandard.Vorbis.SdtsFileFlacExtensions
+SocialDanceTaggingStandard.Vorbis.SdtsFileFlacExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!)
+SocialDanceTaggingStandard.Vorbis.SdtsFileOggExtensions
+SocialDanceTaggingStandard.Vorbis.SdtsFileOggExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!)
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Album.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Album.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.AlbumArtists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.AlbumArtists.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Artists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Artists.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Bpm.get -> int?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Bpm.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Comment.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Comment.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Comments.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Composers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Composers.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Dispose() -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Duration.get -> System.TimeSpan
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.File.get -> System.IO.FileInfo!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Genres.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Genres.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Grouping.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Grouping.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.InvolvedPeople.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.InvolvedPeople.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Labels.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.LyricLanguages.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Lyricists.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Moods.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.MusicianCredits.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.MusicianCredits.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Rating.get -> int?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Rating.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.SampleRate.get -> int
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Save() -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Title.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Title.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.UserText.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Year.get -> int?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Year.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName.Deconstruct(out string! Value) -> void
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName.Equals(SocialDanceTaggingStandard.Vorbis.VorbisFieldName other) -> bool
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName.Value.get -> string!
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName.Value.init -> void
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName.VorbisFieldName() -> void
+SocialDanceTaggingStandard.Vorbis.VorbisFieldName.VorbisFieldName(string! Value) -> void
+SocialDanceTaggingStandard.Vorbis.VorbisFields
+override SocialDanceTaggingStandard.Vorbis.OggFile.AudioBitrate.get -> int
+override SocialDanceTaggingStandard.Vorbis.VorbisFieldName.GetHashCode() -> int
+override SocialDanceTaggingStandard.Vorbis.VorbisFieldName.ToString() -> string!
+static SocialDanceTaggingStandard.Vorbis.SdtsFileFlacExtensions.EditFlac(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Vorbis.SdtsFileFlacExtensions.OpenFlac(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+static SocialDanceTaggingStandard.Vorbis.SdtsFileFlacExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).EditFlac(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Vorbis.SdtsFileFlacExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).OpenFlac(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+static SocialDanceTaggingStandard.Vorbis.SdtsFileOggExtensions.EditOgg(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Vorbis.SdtsFileOggExtensions.OpenOgg(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+static SocialDanceTaggingStandard.Vorbis.SdtsFileOggExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).EditOgg(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Vorbis.SdtsFileOggExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).OpenOgg(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+static SocialDanceTaggingStandard.Vorbis.VorbisFieldName.operator !=(SocialDanceTaggingStandard.Vorbis.VorbisFieldName left, SocialDanceTaggingStandard.Vorbis.VorbisFieldName right) -> bool
+static SocialDanceTaggingStandard.Vorbis.VorbisFieldName.operator ==(SocialDanceTaggingStandard.Vorbis.VorbisFieldName left, SocialDanceTaggingStandard.Vorbis.VorbisFieldName right) -> bool
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Album -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.AlbumArtist -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Artist -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Bpm -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Composer -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Genre -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Grouping -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Label -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.LyricLanguage -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Lyricist -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Mood -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Rating -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Title -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Year -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+virtual SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.AudioBitrate.get -> int
+~override SocialDanceTaggingStandard.Vorbis.VorbisFieldName.Equals(object obj) -> bool

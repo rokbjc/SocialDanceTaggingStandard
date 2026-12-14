@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Reminder: `docs/standard/fields/**` are **generated** from `data/fields.yaml`. Fixes go in the
-        **source** — see [CONTRIBUTING — source vs. derived](../blob/HEAD/CONTRIBUTING.md#source-vs-derived).
+        **source** (see [CONTRIBUTING) source vs. derived](../blob/HEAD/CONTRIBUTING.md#source-vs-derived).
   - type: input
     id: field
     attributes:

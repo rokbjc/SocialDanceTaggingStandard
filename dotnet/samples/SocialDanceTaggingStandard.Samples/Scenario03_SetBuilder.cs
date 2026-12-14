@@ -3,9 +3,9 @@ using SocialDanceTaggingStandard.Taxonomy;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 3 — a set planner reads SDTS-tagged tracks to build a per-dance, per-tempo pool for a
+/// Scenario 3: a set planner reads SDTS-tagged tracks to build a per-dance, per-tempo pool for a
 /// beginner class slot (instrumental Slow Drag, 60-100 BPM) and an opener->peak->cooldown arc.
-/// The danceability axes (dances + rhythmic_feel + the proposed energy field) are what genre and BPM
+/// The danceability axes (dances + rhythmic_feel + the energy field) are what genre and BPM
 /// alone cannot express. (Tracks are modelled in-memory here; on a real file you read the TXXX:SDTS_*
 /// frames via Id3UserTextSource and bpm off the standard TBPM frame.)
 /// </summary>

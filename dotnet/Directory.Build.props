@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <!-- Pin LangVersion (NOT `latest`) so a newer SDK can't silently change the compiled language
-         version — reproducible builds (csharp/standards.md §Required Project Settings). -->
+         version: reproducible builds (csharp/standards.md §Required Project Settings). -->
     <LangVersion>14.0</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -15,21 +15,32 @@
   <!-- Mandatory analyzers.
        PrivateAssets=all: dev-only, not transitive, not shipped in the package. -->
   <ItemGroup>
-    <PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.7.23">
+    <PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Meziantou.Analyzer" Version="3.0.115">
+    <PackageReference Include="Meziantou.Analyzer" Version="3.0.318">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+  </ItemGroup>
+
+  <!-- Public API baseline: a public member that the PublicAPI.*.txt files of a package do not list, or that they
+       list and the code no longer has, fails the build. -->
+  <ItemGroup Condition="Exists('$(MSBuildProjectDirectory)/PublicAPI.Shipped.txt')">
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <AdditionalFiles Include="PublicAPI.Shipped.txt" />
+    <AdditionalFiles Include="PublicAPI.Unshipped.txt" />
   </ItemGroup>
 
   <!-- Shared package metadata (applies to packable projects). -->
   <PropertyGroup>
     <Product>SocialDanceTaggingStandard</Product>
     <Authors>rokbjc</Authors>
-    <Version>0.1.0-beta.1</Version>
+    <Version>0.2.0-beta.1</Version>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/rokbjc/SocialDanceTaggingStandard</PackageProjectUrl>
     <RepositoryUrl>https://github.com/rokbjc/SocialDanceTaggingStandard</RepositoryUrl>
@@ -38,8 +49,8 @@
 
   <!-- Consumer output redirection. A sibling repo that builds SDTS from source through a ProjectReference
        (e.g. a consumer whose parallel worktrees share ONE SDTS checkout via a junction) passes
-       -p:SdtsArtifactsPath=<dir> to send EVERY SDTS output — bin AND the obj intermediate, incl. ref
-       assemblies — under <dir>, so parallel lanes stop racing for the same dotnet/src/*/{bin,obj}. Unset
+       -p:SdtsArtifactsPath=<dir> to send EVERY SDTS output, bin AND the obj intermediate, incl. ref
+       assemblies: under <dir>, so parallel lanes stop racing for the same dotnet/src/*/{bin,obj}. Unset
        (SDTS's own build and CI): nothing changes, the legacy per-project bin/obj layout stays. One property
        moves both, because UseArtifactsOutput relocates bin and obj together. -->
   <PropertyGroup Condition="'$(SdtsArtifactsPath)' != ''">
@@ -51,7 +62,7 @@
        reference is needed; these switches embed commit + repo info and publish a snupkg symbol package. -->
   <PropertyGroup>
     <Deterministic>true</Deterministic>
-    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true' Or '$(GITLAB_CI)' == 'true'">true</ContinuousIntegrationBuild>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <IncludeSymbols>true</IncludeSymbols>

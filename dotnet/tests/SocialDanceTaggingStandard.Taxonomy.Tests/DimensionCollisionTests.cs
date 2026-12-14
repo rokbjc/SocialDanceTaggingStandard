@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Tests;
 /// <summary>
 /// The <see cref="Dimension"/> construction contract: one case-insensitive lookup carries canonicals,
 /// aliases, and display codes, so a token two terms claim would leave one of them unreachable. Every
-/// such collision is rejected except the one with a decidable winner — a display code yielding to
+/// such collision is rejected except the one with a decidable winner: a display code yielding to
 /// another term's explicit canonical or alias, which is how a personal overlay rebinds a code.
 /// </summary>
 /// <remarks><c>scripts/validate_data.py</c> is stricter on the shipped baseline: there not even the

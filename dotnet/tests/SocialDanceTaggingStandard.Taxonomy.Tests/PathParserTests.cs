@@ -52,8 +52,17 @@ public sealed class PathParserTests
         // No codes mapped yet: every trailing short token is a candidate to audit, none guessed.
         var rule = new PathRule("swing/!Stojan/*.mp3", "%artist% - %title% <tail>", []);
         PathCapture cap = PathParser.Parse("swing/!Stojan/Dean Martin - Chee Chee LIN 6K.mp3", rule)!;
-        Assert.Contains("6K", cap.Unmapped);
-        Assert.Contains("LIN", cap.Unmapped);
+        Assert.Equal(["LIN", "6K"], cap.Unmapped);
+    }
+
+    [Fact]
+    public void Parse_DoesNotReportShortWordsInsideTheTitle()
+    {
+        var rule = new PathRule("swing/!Stojan/*.mp3", "%artist% - %title% <tail>", []);
+
+        PathCapture cap = PathParser.Parse("swing/!Stojan/Count Basie - Jumpin at the Woodside XQZ.mp3", rule)!;
+
+        Assert.Equal(["XQZ"], cap.Unmapped);
     }
 
     [Fact]

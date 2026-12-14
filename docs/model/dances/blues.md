@@ -1,0 +1,76 @@
+# Blues
+
+A family of African American dances that grew up with blues music in juke joints, at house parties and in ballrooms. Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/xQc2GrKe-Kk?start=58" title="The Spirit Moves (about 1950)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: The Spirit Moves (about 1950)</strong><br>Dancers of the Savoy Ballroom. Watch the bent knees, the low weight and the small movements in a close hold.</figcaption>
+</figure>
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/xYtf5Tfdi_w?start=0" title="Ben Collins and Jessica Miltenberger at Tuesday Blues, Denver (2012)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Ben Collins and Jessica Miltenberger at Tuesday Blues, Denver (2012)</strong><br>Watch the bent knees and the calm, heavy steps. The partners change between a close hold and arm&#x27;s length as the music changes.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A slow, heavy beat**
+
+    Knees and hips sink into every beat, also when the feet stand still. Many slow blues also split the beat into three.
+
+-   **Twelve bars, and again from the start**
+
+    In many songs the singer sings a line, repeats it and then answers it. Dancers hear when the twelve bars are about to end.
+
+-   **A voice, then a guitar**
+
+    An instrument often answers the sung line. Partners can leave each other room in the same way.
+
+-   **Notes that bend**
+
+    Voice, guitar and harmonica slide into a note. Dancers can stretch a movement with it.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:3.6%;width:39.3%"></span></span> <span>50–160</span>
+- [Slow Drag](../../model/dances/slow-drag.md "The oldest documented African-American blues partner dance: a very slow, intimate close embrace where partners &#x27;drag&#x27; across the floor with minimal travel.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:0.0%;width:10.7%"></span></span> <span>40–70</span>
+- [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.1%"></span></span> <span>80–128</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.") · [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/Bcus42ihkTI?start=0" title="Etta James: I&#x27;d Rather Go Blind" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Etta James: I&#x27;d Rather Go Blind**<br>Each slow beat divides into three, so partners can sway on bent knees and let one step last. The soft accents suit a close hold with small movements.<br>[Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.") · [Compound Triplet](../../model/feels/compound-triplet.md "A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 8ths, giving a long, swaying, smooth character (slow blues ballads, doo-wop, gospel).")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/31bD7QCiV1Q?start=0" title="Nina Simone: Do I Move You" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Nina Simone: Do I Move You**<br>The beat is very slow and heavy, and dancers answer it by sinking into their knees and hips. At nearly the same speed as the Etta James song, it asks for stronger, lower movements.<br>[Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Compound Triplet](../../model/feels/compound-triplet.md "A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 8ths, giving a long, swaying, smooth character (slow blues ballads, doo-wop, gospel).")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/wQlCLF6bzUQ?start=0" title="Muddy Waters: I&#x27;m Ready" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Muddy Waters: I&#x27;m Ready**<br>At a walking speed, about twice as fast as the other two songs, dancers can step on every beat. Now and then the band stops between the sung lines, a moment to hold still together.<br>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter).")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Blues` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Blues Dancing`. See it in the [list of dances](../../model/vocabulary/dances/blues.md#dance-blues).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

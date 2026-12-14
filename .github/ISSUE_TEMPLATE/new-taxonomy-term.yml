@@ -8,7 +8,7 @@ body:
       value: |
         Taxonomy **values** live in [`data/vocabulary/`](../blob/HEAD/data/vocabulary) and are added via
         pull request. If you can, open a PR editing the relevant file directly; otherwise fill this in and a
-        maintainer will add it. See [CONTRIBUTING — Track B](../blob/HEAD/CONTRIBUTING.md#track-b--taxonomy).
+        maintainer will add it. See [CONTRIBUTING: Track B](../blob/HEAD/CONTRIBUTING.md#track-b--taxonomy).
   - type: dropdown
     id: dimension
     attributes:

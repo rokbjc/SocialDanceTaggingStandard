@@ -26,4 +26,10 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Include="..\Shared\MultiValueText.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\CreditRoles.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\Generated\CreditTagNames.g.cs" LinkBase="Shared\Generated" />
+  </ItemGroup>
+
 </Project>

@@ -1,0 +1,11 @@
+{#- The theme keeps its tabs under the header while the page scrolls; this site shows the trail of the page there. -#}
+{% import "partials/path-item.html" as item with context %}
+{% set trail = page.ancestors | reverse | list %}
+<nav class="md-path sdts-trail" aria-label="Breadcrumb">
+  <ol class="md-path__list md-grid">
+    {{ item.render(nav.homepage) }}
+    {% for nav_item in trail %}
+      {{ item.render(nav_item) }}
+    {% endfor %}
+  </ol>
+</nav>

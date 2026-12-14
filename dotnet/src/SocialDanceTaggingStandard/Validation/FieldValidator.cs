@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Validation;
 /// <summary>
 /// Validates a raw stored value against a field's <see cref="FieldConstraints"/>. The .NET side of the
 /// cross-language validator; behaviour is pinned by <c>conformance/vectors/validation/fields.json</c>
-/// (shared with the Python <c>validate</c>). Per-value only — absent/empty is valid (fields are optional);
+/// (shared with the Python <c>validate</c>). Per-value only: absent/empty is valid (fields are optional);
 /// catalog membership and cross-field invariants are out of scope.
 /// </summary>
 public static class FieldValidator
@@ -15,7 +15,8 @@ public static class FieldValidator
     /// Returns <see cref="FieldValidationResult.Valid"/> when valid; otherwise a failed result whose
     /// <see cref="FieldValidationResult.Error"/> is one of <see cref="ValidationError.NotInteger"/>,
     /// <see cref="ValidationError.OutOfRange"/>, <see cref="ValidationError.NotInEnum"/>,
-    /// <see cref="ValidationError.BadGrade"/>, or <see cref="ValidationError.NoMatch"/>.
+    /// <see cref="ValidationError.BadGrade"/>, <see cref="ValidationError.NoMatch"/>, or
+    /// <see cref="ValidationError.Duplicate"/>.
     /// </summary>
     public static FieldValidationResult Validate(string? value, FieldConstraints constraints)
     {
@@ -28,7 +29,8 @@ public static class FieldValidator
         {
             IntConstraint c => ValidateInt(value, c),
             EnumConstraint c => ValidateParts(value, c.Cardinality, token => ValidateEnumToken(token, c)),
-            StringConstraint c => ValidateParts(value, c.Cardinality, token => ValidatePattern(token, c.Pattern)),
+            StringConstraint c => ValidateParts(value, c.Cardinality, token => ValidatePattern(token, c.Pattern))
+                ?? (c.Unique ? ValidateUnique(Parts(value, c.Cardinality)) : null),
             CompositeConstraint c => ValidateParts(value, c.Cardinality, token => ValidatePattern(token, c.Pattern)),
             _ => throw new ArgumentOutOfRangeException(
                 nameof(constraints), constraints.GetType(), "Unknown FieldConstraints subtype."),
@@ -64,11 +66,7 @@ public static class FieldValidator
     private static ValidationError? ValidateParts(
         string value, string? cardinality, Func<string, ValidationError?> validateToken)
     {
-        string[] parts = cardinality == "multi"
-            ? value.Split(["; "], StringSplitOptions.None)
-            : [value];
-
-        foreach (string part in parts)
+        foreach (string part in Parts(value, cardinality))
         {
             if (validateToken(part.Trim()) is { } error)
             {
@@ -78,6 +76,14 @@ public static class FieldValidator
 
         return null;
     }
+
+    private static string[] Parts(string value, string? cardinality) =>
+        cardinality == "multi" ? value.Split(["; "], StringSplitOptions.None) : [value];
+
+    private static ValidationError? ValidateUnique(string[] parts) =>
+        parts.Select(part => part.Trim()).Distinct(StringComparer.Ordinal).Count() < parts.Length
+            ? ValidationError.Duplicate
+            : null;
 
     /// <summary>
     /// Strips the optional trailing <c>?</c> marker and the inline <c>:grade</c> token, then checks intrinsic

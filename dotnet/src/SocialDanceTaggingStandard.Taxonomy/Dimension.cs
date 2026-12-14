@@ -3,24 +3,23 @@ using System.Collections.Frozen;
 namespace SocialDanceTaggingStandard.Taxonomy;
 
 /// <summary>
-/// A taxonomy dimension: an ordered, alias-resolvable set of <see cref="VocabularyTerm"/>s —
+/// A taxonomy dimension: an ordered, alias-resolvable set of <see cref="VocabularyTerm"/>s,
 /// e.g. all genres, all moods, or the dances contributed by one pack. Beyond lookup it offers the
 /// value-level "manager" operations: <see cref="Contains"/> (validation) and <see cref="Normalize"/>
 /// (alias-collapse + de-duplication + parent/child hierarchy resolution).
 /// </summary>
 public sealed class Dimension
 {
-    private static readonly string[] PurityGrades = ["core", "edge", "fusion"];
 
     private readonly IReadOnlyDictionary<string, VocabularyTerm> _byKey; // canonical + aliases + display codes (case-insensitive)
     private readonly IReadOnlyDictionary<string, VocabularyTerm> _byId;  // stable id → term
 
     /// <summary>
     /// Creates a dimension and builds its case-insensitive lookup over canonicals, aliases, and
-    /// display codes — the bare short code (<c>"LH"</c>) is as much an input as the prose name.
+    /// display codes: the bare short code (<c>"LH"</c>) is as much an input as the prose name.
     /// </summary>
     /// <exception cref="SdtsVocabularyException">An id is defined twice, or two terms claim the same
-    /// token ignoring case with no rule to pick between them — see <see cref="ClaimCode"/> for the
+    /// token ignoring case with no rule to pick between them, see <see cref="ClaimCode"/> for the
     /// one collision that IS decidable and therefore allowed.</exception>
     public Dimension(
         DimensionId name,
@@ -60,8 +59,8 @@ public sealed class Dimension
         _byId = byId;
     }
 
-    /// <summary>Registers a term's canonical or alias — the tokens that outrank a display code.</summary>
-    /// <remarks>The message names the colliding terms but never the token itself — in an overlay the
+    /// <summary>Registers a term's canonical or alias, the tokens that outrank a display code.</summary>
+    /// <remarks>The message names the colliding terms but never the token itself, in an overlay the
     /// token is the DJ's own text (see <see cref="SdtsVocabularyException"/>).</remarks>
     private static void ClaimName(
         Dictionary<string, VocabularyTerm> byKey,
@@ -88,7 +87,7 @@ public sealed class Dimension
 
     /// <summary>
     /// Registers a term's display code, which claims after every canonical and alias and YIELDS to one
-    /// another term already holds. That yield is the rebinding a personal overlay performs — a DJ who
+    /// another term already holds. That yield is the rebinding a personal overlay performs: a DJ who
     /// never dances St. Louis Shag binds its code <c>"SLS"</c> to Salsa as an alias, and the code stops
     /// being St. Louis Shag's mirror (see <see cref="TaxonomyValueTranslator"/>). Two display codes
     /// colliding has no such winner, so it is rejected like any other unreachable token.
@@ -153,14 +152,19 @@ public sealed class Dimension
     }
 
     /// <summary>
-    /// Resolve a canonical name or alias to its term, or null. Case-insensitive and trimmed; the
-    /// dance inline markers (a <c>:core</c>/<c>:edge</c>/<c>:fusion</c> purity grade and a trailing
-    /// <c>?</c> "needs validation") are stripped first, so <c>"Lindy Hop:edge?"</c> resolves.
+    /// Resolve a canonical name or alias to its term, or null. Case-insensitive and trimmed. A trailing
+    /// <c>?</c> ("needs validation") is ignored, and so is everything from the first <c>:</c> when the whole text is no
+    /// name: <c>"Lindy Hop:edge?"</c> resolves, also with a grade this version does not know.
     /// </summary>
     public VocabularyTerm? Resolve(string nameOrAlias)
     {
         if (string.IsNullOrWhiteSpace(nameOrAlias)) return null;
-        return _byKey.GetValueOrDefault(StripMarkers(nameOrAlias));
+
+        string name = WithoutValidationMark(nameOrAlias);
+        if (_byKey.TryGetValue(name, out VocabularyTerm? term)) return term;
+
+        int colon = name.IndexOf(':', StringComparison.Ordinal);
+        return colon > 0 ? _byKey.GetValueOrDefault(name[..colon].TrimEnd()) : null;
     }
 
     /// <summary>True if the value (canonical or alias, ignoring dance grade/<c>?</c> markers) is in this dimension.</summary>
@@ -168,9 +172,9 @@ public sealed class Dimension
 
     /// <summary>
     /// Resolve each value to its canonical term and return a de-conflicted set: aliases collapse to
-    /// canonical, duplicates are removed, and — where the dimension has a parent hierarchy — an
+    /// canonical, duplicates are removed, and, where the dimension has a parent hierarchy, an
     /// ancestor is dropped when a more specific descendant is also present (e.g. genre <c>Swing</c>
-    /// is dropped when <c>Big Band</c> is present). Unresolvable values are skipped — check with
+    /// is dropped when <c>Big Band</c> is present). Unresolvable values are skipped: check with
     /// <see cref="Contains"/> first if you need to detect them. Order follows first appearance.
     /// </summary>
     public IReadOnlyList<VocabularyTerm> Normalize(IEnumerable<string> values)
@@ -211,22 +215,9 @@ public sealed class Dimension
     private string? NextParent(string id)
         => _byId.TryGetValue(id, out var t) ? ParentId(t) : null;
 
-    private static string StripMarkers(string value)
+    private static string WithoutValidationMark(string value)
     {
-        var v = value.Trim();
-        if (v.EndsWith('?')) v = v[..^1].TrimEnd();
-        var colon = v.LastIndexOf(':');
-        if (colon > 0)
-        {
-            var suffix = v[(colon + 1)..].Trim();
-            foreach (var grade in PurityGrades)
-            {
-                if (string.Equals(suffix, grade, StringComparison.OrdinalIgnoreCase))
-                {
-                    return v[..colon].TrimEnd();
-                }
-            }
-        }
-        return v;
+        string text = value.Trim();
+        return text.EndsWith('?') ? text[..^1].TrimEnd() : text;
     }
 }

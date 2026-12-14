@@ -29,7 +29,7 @@ public static class ProfileValidator
             // term to it (add a custom pack instead). Reject here so a profile can't validate-but-no-op.
             if (entry.Key == SocialDanceVocabulary.DancesDimension)
             {
-                AddError("custom terms cannot be added to the 'dances' dimension (it is composed of per-pack dance sets) — add a custom dance pack instead");
+                AddError("custom terms cannot be added to the 'dances' dimension (it is composed of per-pack dance sets): add a custom dance pack instead");
                 continue;
             }
             var dim = DimensionFor(vocab, entry.Key);
@@ -73,13 +73,13 @@ public static class ProfileValidator
             if (string.Equals(r.FromDimension, r.ToDimension, StringComparison.OrdinalIgnoreCase))
             {
                 AddError(
-                    $"cross-dimension rule '{r.FromDimension}:{r.FromValue}' targets its own dimension — fold a same-dimension remap into add_aliases");
+                    $"cross-dimension rule '{r.FromDimension}:{r.FromValue}' targets its own dimension, fold a same-dimension remap into add_aliases");
             }
             var dim = DimensionFor(vocab, new DimensionId(r.ToDimension));
             if (dim is not null && dim.Resolve(r.ToValue) is null)
             {
                 AddWarning(
-                    $"cross-dimension remap target '{r.ToDimension}:{r.ToValue}' does not resolve — rule dropped");
+                    $"cross-dimension remap target '{r.ToDimension}:{r.ToValue}' does not resolve, rule dropped");
             }
         }
 
@@ -93,7 +93,7 @@ public static class ProfileValidator
                 if (dim is not null && dim.Resolve(code.ToValue) is null)
                 {
                     AddWarning(
-                        $"from_path code '{code.Token}' → '{code.ToDimension}:{code.ToValue}' does not resolve — dropped");
+                        $"from_path code '{code.Token}' → '{code.ToDimension}:{code.ToValue}' does not resolve, dropped");
                 }
             }
         }
@@ -108,7 +108,7 @@ public static class ProfileValidator
 
     /// <summary>
     /// Apply the overlay, dropping the edits that collide. <see cref="Dimension"/> is the only judge of
-    /// what collides — this asks it rather than restating the rule, so the two cannot drift apart.
+    /// what collides: this asks it rather than restating the rule, so the two cannot drift apart.
     /// </summary>
     private static SocialDanceVocabulary ApplySurvivingEdits(
         SocialDanceVocabulary vocab, VocabularyOverlay overlay, List<ValidationMessage> messages)
@@ -133,7 +133,7 @@ public static class ProfileValidator
             catch (SdtsVocabularyException ex)
             {
                 messages.Add(new ValidationMessage(
-                    ValidationSeverity.Error, $"{what} was dropped — {ex.Message}"));
+                    ValidationSeverity.Error, $"{what} was dropped: {ex.Message}"));
             }
         }
         return applied;

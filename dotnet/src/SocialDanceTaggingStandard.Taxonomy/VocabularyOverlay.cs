@@ -57,7 +57,7 @@ public sealed class VocabularyOverlay
     }
 
     /// <summary>
-    /// This overlay split into its removals — which cannot collide, so they apply as one batch — and one
+    /// This overlay split into its removals (which cannot collide, so they apply as one batch) and one
     /// single-edit overlay per addition, in application order. Lets a caller apply the additions one at a
     /// time and keep the ones that build (see <see cref="Profile.ProfileValidator"/>).
     /// </summary>

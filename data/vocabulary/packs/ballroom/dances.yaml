@@ -1,9 +1,9 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 # Icons chosen via the Iconify search API; tempos are research-backed (WDSF/WDC official
 # competition tempos for ballroom; tango/street-latin community + corpus conventions) with a
-# per-dance tempo_note for provenance — still pending expert sign-off.
+# per-dance tempo_note for provenance: still pending expert sign-off.
 #
 pack: ballroom
 dimension: dances
@@ -71,7 +71,7 @@ values:
     from the Argentine tango that reached Paris and London before the First World War. Distinguishing
     trait: staccato, march-like action with no rise and fall (vs. the improvised close-embrace Argentine
     tango).'
-  disambiguation: International Standard ballroom tango — staccato, codified. NOT Argentine social tango
+  disambiguation: International Standard ballroom tango, staccato, codified. NOT Argentine social tango
     (tango/tango-argentino).
   display:
     code: TGI
@@ -115,7 +115,7 @@ values:
     built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s
     England from the American social fox trot of the 1910s. Distinguishing trait: the unbroken, gliding
     slow-quick-quick flow (vs. the brisk, hopping Quickstep).'
-  disambiguation: International Standard slow foxtrot — related to but distinct from the early social
+  disambiguation: International Standard slow foxtrot, related to but distinct from the early social
     Fox Trot (early pack).
   display:
     code: SF
@@ -143,12 +143,13 @@ values:
     icon: ph:high-heel
     color: '#E091FE'
   tempo_note: WDSF/WDC Quickstep 50-52 mpm x 4 beats (4/4) = 200-208 bpm
-- id: cha-cha
-  canonical: Cha-Cha-Cha
+- id: cha-cha-ballroom
+  canonical: Cha-Cha-Cha (Ballroom)
   aliases:
-  - Cha Cha
-  - Cha-Cha
-  - ChaChaCha
+  - International Cha-Cha-Cha
+  - International Cha Cha
+  - Ballroom Cha-Cha-Cha
+  - Ballroom Cha Cha
   tradition: ballroom-international-latin
   family: ballroom-latin
   parent: ballroom-latin
@@ -159,10 +160,10 @@ values:
     the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on
     hip action from straightening knees (Cuban motion). Distinguishing trait: the syncopated cha-cha-cha
     chassé (vs. the slower, sensual Rumba).'
-  disambiguation: International Latin cha-cha-cha (codified competition dance) — distinct from social/Cuban
-    cha-cha.
+  disambiguation: International Latin cha-cha-cha, the codified competition dance. NOT the social Cha-Cha-Cha
+    (street-latin/cha-cha) of Latin clubs and salsa parties.
   display:
-    code: CC
+    code: CCB
     emoji: 🕺
     icon: game-icons:high-heel
     color: '#F7AB8C'
@@ -182,7 +183,8 @@ values:
     that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees)
     and figures such as voltas and bota fogos. Distinguishing trait: the continuous bounce action while
     travelling (vs. the stationary Rumba and Cha-Cha-Cha).'
-  disambiguation: International Latin ballroom samba — NOT Brazilian street samba (samba no pé).
+  disambiguation: International Latin ballroom samba, NOT the Brazilian dances samba no pé (danced solo)
+    and samba de gafieira (a social partner dance).
   display:
     code: SB
     emoji: 🕺
@@ -200,11 +202,12 @@ values:
   tempo_min: 100
   tempo_max: 108
   meter: 4/4
-  description: 'The International Latin rumba: the slowest, most sensual Latin competition dance, in 4/4
+  description: 'The International Latin rumba: a slow, sensual Latin competition dance, in 4/4
     with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted
     2-3-4-1), expressing a romantic interplay between the partners. Distinguishing trait: slow, sensual
     hip action with the step starting on 2 (vs. the syncopated Cha-Cha-Cha).'
-  disambiguation: International Latin rumba (slow, ~100–108 bpm) — distinct from Cuban son/guaguancó rumba.
+  disambiguation: International Latin rumba (slow, ~100–108 bpm), distinct from the Cuban son and from
+    the Cuban rumba (guaguancó, yambú, columbia). Social rumba in the American style uses faster music.
   display:
     code: RB
     emoji: 🕺
@@ -223,7 +226,8 @@ values:
   meter: 2/4
   description: 'A dramatic International Latin dance modelled on the Spanish bullfight, in which the
     leader portrays the matador and the follower his cape, danced to march-like paso doble music with a
-    proud upright posture, heel-led progressive steps and stamping (appel) actions. Distinguishing
+    proud upright posture, heel-led progressive steps and stamping (appel) actions. In Spain and parts of
+    Latin America people also dance a free, social pasodoble to the same music. Distinguishing
     trait: the bullfight theatre and march-like heel leads (vs. the hip-driven Rumba and Cha-Cha-Cha).'
   display:
     code: PD
@@ -244,9 +248,9 @@ values:
   description: 'The International Latin competition jive, codified in 1950s Britain from American
     jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks
     and flicks under a strict competition technique. Distinguishing trait: sharp kicks and flicks under
-    codified competition technique (vs. the social, improvised swing Jive).'
-  disambiguation: International Latin jive — the codified competition cousin of swing-era East Coast Swing
-    (swing/east-coast-swing) and Jive (swing/jive).
+    codified competition technique (vs. the social, improvised Rockabilly Jive).'
+  disambiguation: International Latin jive, the codified competition cousin of swing-era East Coast Swing
+    (swing/east-coast-swing) and Rockabilly Jive (swing/rockabilly-jive).
   display:
     code: JVB
     emoji: 🕺

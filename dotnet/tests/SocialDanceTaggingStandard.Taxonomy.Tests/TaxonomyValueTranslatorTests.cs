@@ -20,7 +20,7 @@ public sealed class TaxonomyValueTranslatorTests
     public void Dances_CanonicalToMirror_EmitsDisplayCode()
     {
         // The mirror carries the short code, not the prose name: MediaMonkey's Occasion column is scanned
-        // at a glance. Not the '#'-prefixed form either — that is personal shorthand, not the standard.
+        // at a glance. Not the '#'-prefixed form either: that is personal shorthand, not the standard.
         Assert.Equal("LH", T.CanonicalToMirror(FieldIds.Dance, "Lindy Hop"));
         Assert.Equal("LH; BLS", T.CanonicalToMirror(FieldIds.Dance, "Lindy Hop; Blues"));
     }
@@ -44,7 +44,7 @@ public sealed class TaxonomyValueTranslatorTests
     public void EveryCatalogBackingDimension_ResolvesToARealVocabularyDimension()
     {
         // The catalog's BackingDimension is the single source the translator now reads. Prove that every
-        // non-null one actually names a dimension the loaded vocabulary can resolve values against — so a
+        // non-null one actually names a dimension the loaded vocabulary can resolve values against, so a
         // future field whose backing drifts from the vocabulary fails here, not silently at a call site.
         foreach (var meta in SocialDanceTaggingStandard.FieldCatalog.All.Values)
         {
@@ -61,7 +61,7 @@ public sealed class TaxonomyValueTranslatorTests
     {
         // The reported case: bare 'SLS' is St. Louis Shag's display code in the baseline, but a DJ who
         // never dances it binds 'SLS' to Salsa. Codes are gap-filled, so the overlay's alias wins the
-        // key — and writing 'SLS' for St. Louis Shag would read back as Salsa. Both files are correct;
+        // key, and writing 'SLS' for St. Louis Shag would read back as Salsa. Both files are correct;
         // the round-trip is not. The mirror must notice and fall back.
         var personal = new TaxonomyValueTranslator(
             Vocab.Customize().AddAlias(SocialDanceVocabulary.DancesDimension, "Salsa", "SLS").Build(),

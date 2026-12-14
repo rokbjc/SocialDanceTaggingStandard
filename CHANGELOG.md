@@ -6,14 +6,141 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.2.0-beta.1] - 2026-12-14
+
+### Added
+- **Documentation.** Every dance has a page with what to listen for, its tempo and its Wikipedia article, most also with
+  a video and example recordings. Every
+  rhythmic feel has a page that draws and plays its pattern beside a recording. The page of a field lists its values. A
+  trail at the top of every page leads back, and a bar opens a comment form for readers who do not program.
+- **Pack `disco`** with the dances `Hustle` (100–130 BPM) and `Discofox` (110–130 BPM), and the dance
+  `Rockabilly Jive` (140–200 BPM, an estimate) in the pack `swing`. New ids: `PackIds.Disco`, `DanceTradition.Disco`, `Dances.Swing.RockabillyJive`.
+- The social `Cha-Cha-Cha` (110–130 BPM) in the pack `street-latin`. New id: `Dances.StreetLatin.ChaCha`.
+- **Rule for tempo bands.** The spec says how the two ends of a dance band are set: comfortable social dancing, the same
+  test for both ends, two independent sources.
+- **Artist country.** `artist_country` is `active` and holds several countries, one ISO 3166-1 alpha-2 code for each
+  (`US; GB`), in the order of the artists. The new **Artist country** rule says how to tag bands and collaborations.
+- **Spec rules** for private fields, unknown content, tempo bands and the display of scales. The conformance vectors
+  `reader/unknown-fields.json` say what a reader ignores and a writer keeps.
+- `isrc` (`TSRC`) in `data/fields.yaml`.
+- The constraint `unique` and the validation error `duplicate`.
+- The build checks the public API against `PublicAPI.*.txt`, and CI scans the history for secrets.
+- [Interop check](docs/sync/interop-check.md) with mutagen and FFmpeg.
+
+### Changed
+- **Breaking:** the name `Cha-Cha-Cha` (id `cha-cha`, code `CC`) now means the social dance. The competition dance is
+  `Cha-Cha-Cha (Ballroom)` (id `cha-cha-ballroom`, code `CCB`, `Dances.Ballroom.ChaChaBallroom`), like the other ballroom
+  dances with a social relative. Retag files of the competition dance.
+- The tempo band of `Lindy Hop` is 120–200 BPM (it was 120–240).
+- `Fox Trot` is described as the social foxtrot from 1914 to today, not only as a dance of the 1910s.
+- **Breaking:** `SdtsRecord.ArtistCountry` (`string?`) is now `ArtistCountries` (`IReadOnlyList<string>`).
+- **Breaking:** `lyric_language` is stored in the standard frame `TLAN` (`LANGUAGE` in Vorbis comments and MP4) with
+  ISO 639-2 codes (`eng`, `zxx` for a track without words). `ISdtsContainer` has the new member `LyricLanguages`, and
+  `SdtsRecord.LyricLanguages` is now `SdtsFile.LyricLanguage`. The field stays `proposed`.
+- A reader MUST, not SHOULD, ignore an `SDTS_*` field it does not recognise.
+
+### Deprecated
+- The dance `Jive` in the pack `swing`, replaced by `Rockabilly Jive`. A file tagged `Jive` still resolves. Up to
+  0.1.0-beta.3 `Jive` was described as the competition dance: retag such files `Jive (Ballroom)`.
+
+### Removed
+- **Breaking:** the four values of the dimension `routine` (`Routines.ShimSham`, `BigApple`, `TrankyDoo`,
+  `JitterbugStroll`). There are too many choreographies to document. The field `routine` and its frame stay and take any
+  name; stored names are kept as written, and an overlay can list the routines of a scene.
+- The beat-grid pictures `docs/audio/rhythmic_feel/*.svg`; `docs/images/feels/` holds the new ones. The audio
+  files beside them stay for the library, but the site no longer plays them.
+
+### Fixed
+- The tempo of `Son Cubano` reaches 210 BPM (it was 180), and `Zouk` is 60-90 BPM (it was 100-130).
+- `Disco` and `House` name `Straight 4` as their typical feel.
+- **Rhythmic feels**, checked against published teaching material. Every feel has an example recording that people dance to.
+  - `subdivision` is `mixed` for `Boogie Shuffle`, `NOLA Shuffle` and `Second Line`; `pulse` is 4 for `Bossa Nova`.
+  - `accent` is `on-beat` for `Habanera`, `Piedmont Shuffle`, `Delta Shuffle` and `Bachata (Derecho)`, and `off-beat` for
+    `Zouk-Lambada` and `Bolero-Rumba`. `Kizomba` is in the cluster `latin`.
+  - Tempo: `Two-step` 130-210 BPM, `Backbeat` from 80; new ranges for `Viennese Waltz` and `Paso Doble March`.
+  - Aliases: `La Pompe` is new; `España Cañí` (a piece of music) and `Tango Staccato` (another technique) are gone.
+  - Corrected descriptions, among them `Shuffle` (accent on beats 2 and 4), `Straight 4`, `Two-step` and `Tango Síncopa`.
+- Path ingest reports an unrecognised token under `on_unknown_token: keep` too, and no longer reports short words
+  inside the title.
+- `Dimension.Resolve` finds the term of a value with an unknown grade (`Lindy Hop:strong`).
+- A confirmation gate with further parts after the CRC keeps its CRC, and an unreadable entry of an unknown field
+  survives a write.
+- An ID3v2.3 `TLAN` frame with several codes (`engfra`) reads as several languages.
+
+## [0.1.0-beta.3] - 2026-12-13
+
+### Added
+- **One way to open every file.** The package `SocialDanceTaggingStandard.Files` picks the format from the file
+  extension: `SdtsFile.Open`, `SdtsFile.Edit`. `AudioFileFormats.With` adds a consumer's own formats, and
+  `AudioFileFormats.Open<TRecord>` / `Edit<TRecord>` open a file as the consumer's own record type.
+- **FLAC files.** `FlacFile`, `SdtsFile.OpenFlac` and `SdtsFile.EditFlac` in `SocialDanceTaggingStandard.Vorbis`. Audio,
+  pictures and foreign metadata blocks stay unchanged.
+- **Credits in every container.** `InvolvedPeople` and `MusicianCredits` are stored in MP4 and Vorbis comments too
+  (`PERFORMER`, `PRODUCER`, `ARRANGER`, `ENGINEER`, `MIXER`, `DJMIXER`, `INVOLVEDPEOPLE`). The new **Credits** rule and
+  `credit_tags` in `data/fields.yaml` define the mapping.
+- **Composer, lyricist and record label.** `ISdtsContainer.Composers`, `Lyricists` and `Labels`; `composer`, `lyricist`,
+  `label` and `album_artist` in `data/fields.yaml`. The label is `TPUB`, never `TALB`.
+- **`SaveKeepingMusicianCredits()`** for code that saves through TagLib# itself, which drops the `TMCL` frame.
+- **`RestoreLegacyId3Text()`** for code that opens ID3v2.2 and ID3v2.3 files through TagLib# itself.
+- **Older gate tokens.** `BPM`, `Key`, `Genres`, `Moods` and `Occasions` in `confirmation_gates` read as field ids.
+- **MP4 files.** The package `SocialDanceTaggingStandard.Mp4` reads and writes `.m4a`, `.m4b` and `.mp4` through the
+  same gateway as MP3: `SdtsFile.OpenMp4`, `SdtsFile.EditMp4`, `Mp4File`. A fragmented file is read-only.
+- **Opus and Ogg Vorbis files.** The package `SocialDanceTaggingStandard.Vorbis` does the same for `.opus` and `.ogg`:
+  `SdtsFile.OpenOgg`, `SdtsFile.EditOgg`, `OggFile`. The new **Vorbis comments** rule in the spec says which fields
+  are repeated and which are one delimited value.
+- **MediaMonkey columns in MP4 and Opus files.** `MediaMonkeyMirror` bridges any `ISdtsContainer`; outside MP3 it uses
+  the column names MediaMonkey reads there (`MmNamedColumns`, `MediaMonkeyNamedColumnMap`).
+- **`PopmRating`** converts a POPM byte to half-star steps and back; `data/fields.yaml` holds the table (`popm_bytes`).
+- `data/fields.yaml` names the MP4 atom and the Vorbis field of `title`, `artist`, `album`, `grouping` and `year`.
+
+### Changed
+- **Breaking:** `SdtsFile.Edit` is now `SdtsFile.EditId3`; `SdtsFile.Edit` of the `.Files` package handles every format.
+- **Breaking:** `ISdtsContainer` has the new members `Composers`, `Lyricists` and `Labels`.
+- **Six fields are `active`:** `energy`, `valence`, `intro_duration`, `fade_out_duration`, `playback_start` and
+  `playback_stop`. 12 of the 33 fields stay `proposed`.
+- **Several values in ID3v2.4.** Artists, album artists, composers, lyricists, genres and moods are written as separate
+  text values of the frame; both forms are read. `TXXX:SDTS_*` and `TPUB` stay one delimited value.
+- The constructor of `MediaMonkeyMirror` takes an `ISdtsContainer` instead of an `Id3File`. Existing source code compiles
+  unchanged; an assembly compiled against an earlier version must be recompiled.
+- **One MP4 home per field.** `rating` is the `rate` atom (0-100, 10 per half-star) and `bpm` is `tmpo`; the
+  alternatives `RATING` and `BPM` are gone from `data/fields.yaml`. The new **MP4 atoms** rule requires one `data`
+  atom per field, because MediaMonkey deletes every `data` atom after the first when it saves a file.
+
+### Fixed
+- Saving an MP3 file no longer deletes its musician credits (`TMCL`).
+- Writing to an existing Latin-1 ID3 frame (`TXXX`, `COMM`) no longer loses letters that Latin-1 lacks.
+- Saving an ID3v2.3 file no longer splits names at `/` (`AC/DC`) and no longer drops the names in `IPLS`, the credit frame
+  of ID3v2.3. They are saved as `TIPL`. It also keeps `WXXX` links, no longer swaps day and month, and an ID3v2.2 file
+  keeps its lyricist and the sort fields of iTunes.
+- Several comments without a description, one per language, read as one joined comment instead of only the first, so a
+  change of the comment no longer deletes the others. Clearing a `COMM:Songs-DB_*` column clears it in every language.
+
+## [0.1.0-beta.2] - 2026-12-12
+
+### Added
+- **Scale steps.** `energy`, `valence` and `danceability` describe every step 1 to 10 by something a listener can check, plus
+  a note on what to rate (`scale`, `scale_note` in `data/fields.yaml`, shown on the field pages).
+  `FieldMetadata.Scale` (`ScaleStep`) and `FieldMetadata.ScaleNote` give them to a UI.
+- **`FrameMigration.RemoveWhenTargetPresent`** removes the older name of a frame when the new one already has a
+  value and reports the dropped value as `MigrationOutcome.RemovedTargetPresent`. Off by default.
+
+### Changed
+- **Private frames are `FS_*`.** The reference implementation's private frames, until now listed as `SB-*`, are
+  named `FS_*` (`FS_BEATS`); `data/fields.yaml` lists the older names (`SG_*`, `SB-*`) of each. The new
+  **Private frames** rule says how an owner renames its own frames. `COMM:Songs-DB_*` stays frozen.
+- Clearing a `TXXX` key through `Id3UserTextSource` removes every frame with that description, not only the first.
+
 ## [0.1.0-beta.1] - 2026-11-01
 
 ### Added
+- **Source link.** The standard field id `source_link` is the web page a file's audio was obtained from, stored in
+  the standard ID3 frame `WOAS` (no `SDTS_*` copy): one absolute https URL in canonical form, at most one per
+  file. `FieldIds.SourceLink`, `Id3Frames.WOAS`.
 - **Dance `parent` and group values.** Every dance may name one `parent` (a single id, a strict tree; absent is
   the same as null). `Swing`, `Ballroom Standard`, `Ballroom Latin`, `Street Latin` and `Argentine Tango Family`
   are values a DJ can tag when a track suits the whole group; `Dimension.Normalize` drops such a group when a
   dance below it is also present. `Dimension.ChildrenOf(term)` lists the direct children.
-- **Pack `early`** — One-Step, Polka and Fox Trot (alias Foxtrot, Social Foxtrot), the pre-swing social couple
+- **Pack `early`**: One-Step, Polka and Fox Trot (alias Foxtrot, Social Foxtrot), the pre-swing social couple
   dances. `PackIds.Early`. Fox Trot is the social dance; the ballroom Slow Foxtrot stays in `ballroom`.
 - **Closed groupings.** `Dimension.Grouping` (`TermGrouping`, `TermGroup`) names the term attribute that files a
   dimension's terms and lists its groups with a display label each: genre `family`, rhythmic_feel `cluster`,
@@ -31,29 +158,29 @@ All notable changes are documented here. Format follows
   skips a blank note or one already present, so a writer that runs twice does not stack it.
 - **Blues idioms in the `blues` pack** (family `blues-idiom`): Struttin', Savoy Walk, Texas Shuffle, Chicago
   Triple, Piedmont Triple and Funky Butt, each described from blues-dance sources. None carries a tempo:
-  no source gives an idiom a BPM range. Grind and Fishtail are **not** values — sources treat them as
+  no source gives an idiom a BPM range. Grind and Fishtail are **not** values: sources treat them as
   movement vocabulary inside jookin', with no music profile a DJ would program for.
-- **Genre `West Coast Blues`** — 1940s Los Angeles / Bay Area blues by Texas and Oklahoma musicians (T-Bone
+- **Genre `West Coast Blues`**: 1940s Los Angeles / Bay Area blues by Texas and Oklahoma musicians (T-Bone
   Walker, Lowell Fulson, Charles Brown); the music Texas Shuffle is danced to.
-- **Packs `west-coast-swing` and `carolina-shag`** — each its own opt-in pack because each is a separate
+- **Packs `west-coast-swing` and `carolina-shag`**: each its own opt-in pack because each is a separate
   scene: West Coast Swing 80–128 BPM, Carolina Shag 100–132 BPM (sources in each `tempo_note`). New ids:
   `PackIds.WestCoastSwing`, `PackIds.CarolinaShag`, `DanceTradition.WestCoastSwing` / `.CarolinaShag`.
-- **Core dimension `routine`** (`DimensionIds.Routine`, typed `Routines`) — Shim Sham, Big Apple, Tranky Doo,
+- **Core dimension `routine`** (`DimensionIds.Routine`, typed `Routines`): Shim Sham, Big Apple, Tranky Doo,
   Jitterbug Stroll, each pointing at its dances through `typical_dances`; it backs the `routine` field. No
   tempo: no source gives routine BPM, and the tagged recording carries its own. A routine names a
   choreography, so this is a deliberate exception to the music/dance fault line (`data/vocabulary/README.md`).
 - **Descriptions for the 21 ballroom, street-latin and tango dances**, which had none.
 - **Personal profiles persist in `.sdvo` (schemaVersion 2).** `SocialDanceVocabulary.SaveProfile` /
-  `LoadProfile` round-trip a full `PersonalProfile` — the vocabulary overlay plus the read-time rule
-  sections `cross_dimension`, `colors` and `from_path` — beside the overlay-only `SaveOverlay` /
+  `LoadProfile` round-trip a full `PersonalProfile` (the vocabulary overlay plus the read-time rule
+  sections `cross_dimension`, `colors` and `from_path`) beside the overlay-only `SaveOverlay` /
   `LoadOverlay`. A v0/v1 file loads as a profile with empty rule sections; gate-token aliases are not persisted.
-- **`FieldCatalog` — runtime field metadata.** `gen_ids.py` emits `FieldId → FieldMetadata` (display name,
+- **`FieldCatalog`: runtime field metadata.** `gen_ids.py` emits `FieldId → FieldMetadata` (display name,
   description, `dj_use`, group, layer, backing dimension) from `data/fields.yaml`, so a consumer can show
   what SDTS says a field is without parsing YAML. `TaxonomyValueTranslator` reads the field→dimension
   mapping from it instead of a hand-written ternary.
 - **`SdtsStandard.Version` + `IsCurrent`.** The standard-version constant (from `data/fields.yaml`
   `version`) that every consumer stamps into `sdts_version`, with an exact-match compare-on-load contract.
-- **`original_title` field** (`TXXX:SDTS_ORIGINAL_TITLE`) — completes the original-work cluster next to
+- **`original_title` field** (`TXXX:SDTS_ORIGINAL_TITLE`): completes the original-work cluster next to
   `TOPE` and `TDOR`; `TOAL` stays the original *album*.
 - **Mirror-sync policies.** `MirrorSyncOptions.AbsentMirror` (`Cleared` default | `Unknown`: an absent
   mirror frame never imports as a deletion) and `SecondaryMirror` (`Realign` default | `Leave`: only the
@@ -63,13 +190,13 @@ All notable changes are documented here. Format follows
   sharing one checkout do not race. Unset, the build is unchanged.
 - **Aliases for four library values:** mood `Cheerful` → Joyful and `Sassy` → Playful, rhythmic feel
   `Swinging` → Jazz Swing 8ths, genre `Funky` → Funk.
-- **The `SdtsFile` typed record gateway** — whole-record ID3 read/write off a file in one open→save cycle
+- **The `SdtsFile` typed record gateway**: whole-record ID3 read/write off a file in one open→save cycle
   (SDTS `TXXX` fields + standard TCON/TMOO/TBPM/POPM frames + audio + arbitrary TXXX) via typed per-field
   accessors, a **TagLib-free consumer surface** (a consumer referencing only `SocialDanceTaggingStandard.Id3` names no
   `TagLib` type). Plus the storage-axis `ISdtsContainer` abstraction (`Id3File` is the first
   implementation) over the existing `FieldId`-keyed confirmation-gate ledger.
-- **Public-project scaffolding — governance, CI, validation, conformance, Python.**
-  - **Governance:** `CONTRIBUTING.md` (two tracks — minimal-fix vs. taxonomy — + a source-vs-derived
+- **Public-project scaffolding: governance, CI, validation, conformance, Python.**
+  - **Governance:** `CONTRIBUTING.md` (two tracks: minimal-fix vs. taxonomy: + a source-vs-derived
     table), `.github/` issue + PR templates, and **file-level dual licensing**
     (`LICENSE-SPEC` = CC0-1.0 for `docs/` + `data/` + `conformance/`; Apache-2.0 for code).
   - **CI** (`.github/workflows/ci.yml`): a data+docs-in-sync gate (`validate_data.py` then
@@ -77,7 +204,7 @@ All notable changes are documented here. Format follows
   - **Validation harness:** JSON Schemas for `data/fields.yaml` + `data/field-invalid-examples.yaml` and
     `scripts/validate_data.py` (schema + cross-checks; no external data needed).
   - **Cross-language conformance + validator:** `conformance/vectors/` (StableHash, the 3-way reconcile
-    matrix, AND per-field value validation) — the language-neutral contract any future port must satisfy,
+    matrix, AND per-field value validation), the language-neutral contract any future port must satisfy,
     consumed by the .NET suite. Adds a
     cross-language **validator** (`FieldValidator` / `validate`) driven by a machine-checkable
     `data/field-constraints.yaml` (int range, enum membership, inline grade, regex) →
@@ -87,31 +214,31 @@ All notable changes are documented here. Format follows
     generator now emits absolute GitHub URLs for out-of-`docs/` links, so the rendered site and GitHub
     both resolve.
   - **Hand-maintained baseline vocabulary:** `data/vocabulary/` is the normative source of truth for
-    taxonomy values — edited directly via PR and compiled into the C# baseline by `scripts/gen_vocab_docs.py`.
+    taxonomy values, edited directly via PR and compiled into the C# baseline by `scripts/gen_vocab_docs.py`.
     The private DJ Catalog value-source, the `scripts/import_taxonomy.py` importer, the
     `data/vocabulary/proposals/` overlay (+ its schema), and per-term `origin` provenance were dropped: a
     single hand-owned source replaces the import-and-overlay model. Contribute terms by editing
     `data/vocabulary/` directly (see `CONTRIBUTING.md` Track B).
-- **.NET sync libraries — `Sync` core + ID3 sources + MediaMonkey bridge.** A format-neutral,
+- **.NET sync libraries: `Sync` core + ID3 sources + MediaMonkey bridge.** A format-neutral,
   value-agnostic **3-way reconcile engine** (`SocialDanceTaggingStandard`, `…Sync` namespace:
   `MirrorSyncEngine` / `TagMirror`) with baseline change-detection (compact `field=hash` `SyncState`),
   conflict resolution (`ReportOnly` default / `PreferCanonical` / `PreferMirror`), direction + write-through
   policies (`MirrorDirection`, `WriteThrough`), and an `IValueTranslator` seam defaulting to identity
   (no taxonomy yet). Plus ID3 `ISdtsSource`s over TXXX + COMM frames (`…Id3`, TagLibSharp) and
-  `SocialDanceTaggingStandard.MediaMonkey` — import / export / sync of the canonical SDTS fields against
+  `SocialDanceTaggingStandard.MediaMonkey`: import / export / sync of the canonical SDTS fields against
   MediaMonkey's legacy `COMM:Songs-DB_*` frames (structural mapping only). Builds on net8.0;
-  engine **unit-tested** (xUnit — 45 tests in `dotnet/tests/SocialDanceTaggingStandard.Tests` covering the
+  engine **unit-tested** (xUnit: 45 tests in `dotnet/tests/SocialDanceTaggingStandard.Tests` covering the
   3-way matrix, direction + conflict + write-through policies, the `SyncState` codec, the MM5 frame map, and
   map composition). **Downstream-extensible:** a consumer (the reference implementation) builds its own lib on top and
   adds PRIVATE tags via composable `FieldMirror` maps (`MirrorMap.Compose`, collision-checked) +
   `MediaMonkeyMirror(additionalFields:)` + a custom `IValueTranslator`; the standard owns `SDTS_*`, private
   tags use a downstream prefix (`SB-*`), and the engine never touches frames it isn't mapped to.
-- **`artist_country` field** (proposed) — country of the artist's/music's ORIGIN, for country/region-themed
+- **`artist_country` field** (proposed): country of the artist's/music's ORIGIN, for country/region-themed
   sets ("only French", "US-only"). Genre model: canonical country name + ISO 3166-1 alpha-2 alias; value
   set is ISO (external standard, no catalog content). `TXXX:SDTS_ARTIST_COUNTRY`. Distinct from
   release-country / recording-location.
 - **Cross-scene scope rule (scene-agnostic design).** New section in `field-demand-analysis.md`: SDTS
-  carries no scene-specific tags — generalize the field *shape*, parameterize values per-dance
+  carries no scene-specific tags, generalize the field *shape*, parameterize values per-dance
   (catalog-owned), don't mint per-scene fields. Backed by an adversarially-verified 9-scene audit (tango,
   salsa, bachata, kizomba, WCS, ballroom, forró, country, merengue): idiom-purity / style-variant /
   routine-song recur across scenes; `edit_provenance` deferred (trigger: a contemporary-music scene);
@@ -119,22 +246,22 @@ All notable changes are documented here. Format follows
   Catalog ratification handoff: `socialdancetags-2026-06-22-cross-scene-axes`.
 - **Field catalog split by origin + Original-\* frames + invalid examples.** The per-field docs now live in
   `docs/standard/fields/id3/` (real ID3-standard frames + the SDTS fields that bind to one) and
-  `docs/standard/fields/sdts/` (SDTS-defined). Added documented **Original-\*** standard frames — `TOPE`
-  (Original Artist), `TOAL` (Original Album), `TDOR` (Original Release Date) — with when/how-to-use for
+  `docs/standard/fields/sdts/` (SDTS-defined). Added documented **Original-\*** standard frames, `TOPE`
+  (Original Artist), `TOAL` (Original Album), `TDOR` (Original Release Date), with when/how-to-use for
   covers / tributes / reissues. Every doc now shows **valid and invalid** examples; the counter-examples
   live in `data/field-invalid-examples.yaml` and are merged by the generator.
 - **Per-field catalog generated from the registry.** Each SDTS field now has its own document under
   `docs/standard/fields/<id>.md`, grouped by category with an index (`docs/standard/fields/README.md`)
-  and cross-links. They are **generated** from `data/fields.yaml` by `scripts/gen_field_docs.py` — the
+  and cross-links. They are **generated** from `data/fields.yaml` by `scripts/gen_field_docs.py`: the
   registry stays the single source of truth (no hand-maintained duplication). `spec.md` is slimmed to the
   conceptual overview (binding model, variable-tempo, rating-scale family, appendices) + a pointer to the
   catalog.
-- **Docs organised in two parts** as **physical folders** (index: `docs/README.md`): **Part 1 —
+- **Docs organised in two parts** as **physical folders** (index: `docs/README.md`): **Part 1,
   the standards** in `docs/standard/` (spec.md, field-provenance.md, field-demand-analysis.md = what
-  SDTS/SG define; the machine-readable `data/fields.yaml` stays at the repo root) and **Part 2 —
+  SDTS/SG define; the machine-readable `data/fields.yaml` stays at the repo root) and **Part 2,
   synchronization with other software** in `docs/sync/` (sync-strategy.md + tool-comparison.md +
   cross-app-field-matrix.md). All inter-doc links and the root README / CLAUDE.md pointers updated.
-- `docs/sync-strategy.md` — the strategy for making SDTS tags usable in / synced with other apps:
+- `docs/sync-strategy.md`: the strategy for making SDTS tags usable in / synced with other apps:
   file as source of truth, canonical + projections (Songs-DB_* mirror for MM5 columns, standard frames
   for universal/DJ readers), per-tool sync recipe, read-side normalization via `sdts_version`,
   conflict resolution, and what deliberately does not sync (DJ cues/grid, library stats).
@@ -160,12 +287,12 @@ All notable changes are documented here. Format follows
 - **Blues band widened 50–120 → 50–160 BPM.** The old ceiling excluded the fast blues the scene dances
   (120–160+, the consumer's dance-taxonomy research); recorded in the term's `tempo_note`.
 - **Dance scope settled.** Any dance family may ship as an opt-in pack of coarse values (one value per
-  dance, tempo, typical genres, description); scene *machinery* — scene-specific fields and sub-style
-  granularity — stays out (`docs/standard/field-rationale.md`). Modern Jive stays documentation-only until a
+  dance, tempo, typical genres, description); scene *machinery*, scene-specific fields and sub-style
+  granularity, stays out (`docs/standard/field-rationale.md`). Modern Jive stays documentation-only until a
   consumer DJs it.
 - **The `#`-markers `#JAM`, `#BD`, `#BirthdayJam`, `#HDC`, `#C`, `#Z` stay out of the portable standard.**
   They are programming and status markers (jam song, birthday dance, Herräng suitability, challenging,
-  popular/familiar) — the excluded `status` namespace, like `#FC`/`#CP`/`#I`/`#NI` — not dances or themes.
+  popular/familiar), the excluded `status` namespace, like `#FC`/`#CP`/`#I`/`#NI`, not dances or themes.
   An intrinsic property they imply already has a field: `#HDC`'s period authenticity is `recording_origin`
   + `recording_quality_era` + `genre`; `#C` is `danceability` / `tempo_stability` / `meter`.
 - **Legacy catalog pairs and name collisions checked.** `#CSH`/`#CS`, `#STLS`/`#STL`, `#SD`/`#SDG` each survive
@@ -189,23 +316,23 @@ All notable changes are documented here. Format follows
   removes its scratch on failure.
 - **Vocabulary token collisions now fail instead of silently resolving to the wrong term (breaking).**
   `Dimension` resolves canonicals, aliases, and display codes through one case-insensitive lookup and
-  used to swallow every duplicate — `R&B Combo`'s code `RBC` collided with `Rockabilly Combo`'s `RbC`,
+  used to swallow every duplicate: `R&B Combo`'s code `RBC` collided with `Rockabilly Combo`'s `RbC`,
   leaving `R&B Combo` unreachable by its own code with no error anywhere.
   - `R&B Combo`'s display code is now **`RnB`**. `RBC` still resolves to `Rockabilly Combo`, which held
     that token before, so no stored value changes meaning.
   - The `Dimension` constructor throws `SdtsVocabularyException` when two terms claim the same token
     ignoring case, or when one id is defined twice. The single collision with a decidable winner stays
-    legal: a display code YIELDS to another term's explicit canonical/alias — that is how a personal
+    legal: a display code YIELDS to another term's explicit canonical/alias, that is how a personal
     overlay rebinds a code it does not use (a DJ binding `SLS` to Salsa instead of St. Louis Shag).
-    `LoadDefault(FileInfo)`, `With`, and `Customize().Build()` throw — they are programmatic calls, and
+    `LoadDefault(FileInfo)`, `With`, and `Customize().Build()` throw: they are programmatic calls, and
     an edit that could never resolve is a bug in the caller. The two configuration-driven paths stay
     total: `TryLoadDefault` reports a colliding overlay as `false` like an unparseable one, and
     `WithProfile` drops just the colliding edit, reports it as an error in the profile's
-    `ValidationReport`, and applies the rest — the same treatment a dangling cross-dimension rule
+    `ValidationReport`, and applies the rest, the same treatment a dangling cross-dimension rule
     already got. `Dimension` remains the only judge of what collides; the profile path asks it rather
     than restating the rule.
   - Aliases that only repeated their own term's display code were dropped (`Arr`, `Eng`, `Mix`, `Perc`,
-    `Son`) — the bare code already resolves. The genre alias `LoFi` went too (`Lofi` already claims that
+    `Son`): the bare code already resolves. The genre alias `LoFi` went too (`Lofi` already claims that
     token case-insensitively, so it was dead data).
   - `scripts/validate_data.py` now gates `data/vocabulary/`, which has no schema. It is stricter than the
     runtime: in the shipped baseline no token may repeat at all, the rebinding included, except a display
@@ -231,13 +358,13 @@ All notable changes are documented here. Format follows
     variant, unknown value or repeat fails, naming file, term and value and suggesting the canonical.
 - **`data/vocabulary/` has one copy of each value.** The standalone `associations.yaml`, `audio.yaml`,
   `display.yaml` and `translations.en.yaml` are gone: their content is already on each term in `core/`
-  and the packs, and nothing read them. They had drifted — no `west-coast-blues` in two of them, six
+  and the packs, and nothing read them. They had drifted: no `west-coast-blues` in two of them, six
   themes removed from `core/` in June still listed, `instrument_led` for the renamed `instrument`
   dimension. Edit the term itself. The expert-review-pending marker for typical feels and song forms
   moved into `core/genre.yaml`, and the colour and `audio.youtube` authoring notes to
   `data/vocabulary/README.md`.
 - **`ITagSource` renamed to `ISdtsSource`** (keyed by `TagKey`, with `Remove`/`Contains`); `genre`/`mood`
-  now use the standard `TCON`/`TMOO` frames — the redundant `TXXX:SDTS_GENRE`/`SDTS_MOOD` mirrors were
+  now use the standard `TCON`/`TMOO` frames: the redundant `TXXX:SDTS_GENRE`/`SDTS_MOOD` mirrors were
   dropped (routing rule 1: a standard concept with a real ID3 frame uses the frame).
 - **Validation results are strongly typed (breaking).** `FieldValidator.Validate` now returns
   `FieldValidationResult` (a `ValidationError?` enum, wire code via `ToWireCode()`) instead of a
@@ -248,18 +375,18 @@ All notable changes are documented here. Format follows
   `TXXX:SDTS_ROUTINE_SONG` → `TXXX:SDTS_ROUTINES`, with the matching Vorbis `SDTS_ROUTINES` / MP4
   `----:com.apple.iTunes:SDTS_ROUTINES`). The old singular `routine_song` read like a boolean ("is this a
   routine song?"); the field is a plural `enum[]` naming WHICH choreographed routine(s) a track is the song
-  for, parallel to `dances`. Normative field-id change — also updates the conformance vector
+  for, parallel to `dances`. Normative field-id change: also updates the conformance vector
   `conformance/vectors/validation/fields.json`. No semantics changed.
 - **Field docs reformatted + de-duplicated; standard stripped of catalog vocab + vendor impl.** The generated
   per-field docs now lead with a one-line use, a compact facts table (Type · Values · Tag · Status), then
-  **Values** (the contract) · **Examples ✓ / Avoid** · **Notes** · **Related** — dropping the duplicate
+  **Values** (the contract) · **Examples ✓ / Avoid** · **Notes** · **Related**: dropping the duplicate
   "DJ use", the "Other tools" wall, and the Vorbis/MP4 sprawl. Per the taxonomy-authority split,
   `allowed_values` no longer **enumerates** catalog vocabularies (genres / dances / forms / moods / feels /
-  instruments / themes / routines) — it states the value SHAPE + a "Value set: DJ Catalog → X" pointer; the
+  instruments / themes / routines): it states the value SHAPE + a "Value set: DJ Catalog → X" pointer; the
   concrete lists live in the DJ Catalog, not the standard. The canonical serialization shown is the `SDTS_*`
   tag (or the real standard frame TCON/TMOO/TBPM/POPM); legacy vendor frames (`COMM:Songs-DB_*`) are demoted
   to a one-line **Notes** → Part 2 sync. 16 bloated descriptions trimmed to concise definitions (e.g. `dances`
-  1488 → 498 chars). No field semantics changed — registry contract + serialization are unchanged.
+  1488 → 498 chars). No field semantics changed: registry contract + serialization are unchanged.
 - **Removed `set_role`.** Not a real social-dance-DJ need: the night-arc concept exists in club DJing as
   an ENERGY scalar (Mixed In Key), but swing/blues DJs program reactively, and `set_role` heavily overlapped
   `energy` (peak/warm-up) + `rating` (opener-vs-best). The community-painpoint research never surfaced
@@ -267,10 +394,10 @@ All notable changes are documented here. Format follows
   personal playlist/filter than a per-track tag (same derive/filter-don't-store logic as `decade`).
 - **`routine_song` adopts the dances model.** Values are now canonical routine names WITH spaces (`Shim
   Sham`, `Big Apple`, `Tranky Doo`, `Jitterbug Stroll`; spaceless / `#`-forms are aliases) carrying an
-  inline FITNESS tier — `:original` (THE canonical recording) / `:alternative` (vetted substitute) /
-  `:experimental` (fits but demands much more from dancers) — plus the optional trailing `?`. Replaces the
+  inline FITNESS tier, `:original` (THE canonical recording) / `:alternative` (vetted substitute) /
+  `:experimental` (fits but demands much more from dancers), plus the optional trailing `?`. Replaces the
   old `{routine_id}:{role}` with role ∈ primary/alternate/caller; the `caller` axis is **dropped** (it
-  graded a called/jam VERSION, not fitness). No more `object[]` framing — it's a plain `; `-delimited
+  graded a called/jam VERSION, not fitness). No more `object[]` framing: it's a plain `; `-delimited
   `enum[]`, structurally identical to `dances`.
 - **Removed `phrase_structure`.** It was a JSON-in-a-tag composite (`{phrase_bars, regularity, breaks}`)
   and only `proposed` (never active). All three parts are already covered: `phrase_bars` → `song_form`
@@ -278,19 +405,19 @@ All notable changes are documented here. Format follows
   private SB-Beats/SB-Beatinfos caches (positional, not a portable tag). The Tranky Doo case (12-bar song,
   32-bar routine) is `routine_song`, not a music-property field. `song_form` stays.
 - **`dances` canonical home clarified: `SDTS_DANCES` is authoritative; `Songs-DB_Occasion` is a mirror.**
-  Unlike genre/mood/bpm/rating (which keep their real standard frame — TCON/TMOO/TBPM/POPM — as canonical),
+  Unlike genre/mood/bpm/rating (which keep their real standard frame, TCON/TMOO/TBPM/POPM, as canonical),
   dances has NO standard ID3 frame, so the custom `TXXX:SDTS_DANCES` IS its canonical home, not a mirror of a
   vendor frame. The legacy MediaMonkey `COMM:Songs-DB_Occasion` is demoted to a Part-2 **sync mirror**
   (canonical-name ↔ `#`-code projection) kept only for MediaMonkey-column compatibility. This removes the
-  'Occasion' misnomer from the standard itself — Part 1 now only ever names `SDTS_DANCES`.
+  'Occasion' misnomer from the standard itself: Part 1 now only ever names `SDTS_DANCES`.
 - **Removed `primary_dance` and `dance_versatility`.** Both are now read straight off the `dances` list:
   it is ORDERED, so the FIRST dance is the primary/headline dance, and the COUNT of dances is the track's
-  versatility. One ordered multi-value field carries which-dances + primary + breadth — no separate fields,
+  versatility. One ordered multi-value field carries which-dances + primary + breadth: no separate fields,
   and nothing is listed-but-undocumented anymore (`SKIP_DOCS` is empty).
 - **Dropped `content_advisory`; split `intro_outro`; `meter` accepts both forms.** `content_advisory`
-  removed (re-addable later if a real need appears — aligns with `ITUNESADVISORY` then; non-destructive).
-  `intro_outro` (a JSON composite) split into three plain fields — `intro_duration` (ms), `outro_duration`
-  (ms), `ending_type` (definitive/fade/cold-stop) — no JSON in a tag, each independently queryable. `meter`
+  removed (re-addable later if a real need appears: aligns with `ITUNESADVISORY` then; non-destructive).
+  `intro_outro` (a JSON composite) split into three plain fields, `intro_duration` (ms), `outro_duration`
+  (ms), `ending_type` (definitive/fade/cold-stop), no JSON in a tag, each independently queryable. `meter`
   now accepts EITHER a full time signature (4/4, 3/4, …) OR a bare beats-per-bar grouping (2/3/4): '3'
   covers the waltz family whether 3/4 or 3/8; subdivision (12/8 vs 4/4) lives in `rhythmic_feel`. Also: the
   rating-family half-star presentation is now documented (1-10 stored, ½★…5★ shown).
@@ -299,7 +426,7 @@ All notable changes are documented here. Format follows
   `felt_bpm` (+ companion `felt_tempo_relation`) modelled half/double-time, better handled by setting `bpm`
   to the danced pulse; the per-dancer "dances slower because it's too fast" case is out of scope.
   (`TXXX:SDTS_FLOOR_PROFILE` / `…_MOVEMENT_SPACE` / `…_FELT_BPM` / `…_FELT_TEMPO_RELATION` gone.)
-- **Removed `decade` and `bpm_unit`.** `decade` is derivable from the year frame (`TDRC`) — a smart-playlist
+- **Removed `decade` and `bpm_unit`.** `decade` is derivable from the year frame (`TDRC`): a smart-playlist
   filter, not a stored tag; `bpm_unit` (beats- vs bars-per-minute) is ballroom-only and `bpm` is always
   beats-per-minute for swing/blues. Both dropped (`TXXX:SDTS_DECADE` / `TXXX:SDTS_BPM_UNIT` gone); cross-field
   prose referencing them updated. The frozen `COMM:Songs-DB_Custom1` (legacy decade data) is unaffected.
@@ -311,7 +438,7 @@ All notable changes are documented here. Format follows
   needed. Frozen `COMM:Songs-DB_Occasion` keeps the `#`-codes on existing files; `SDTS_DANCES` uses names.
 - **Dropped `blues_idiom_purity`; idiom-purity is now per-dance, inline on `dances`.** Purity is
   per-(track×dance), so it can't be a track-level scalar; it now rides on each dance tag as an optional
-  `:core`/`:edge`/`:fusion` grade (e.g. `Blues:fusion`, `Blues:edge?`) — a 2nd per-dance axis, with the deviation *direction*
+  `:core`/`:edge`/`:fusion` grade (e.g. `Blues:fusion`, `Blues:edge?`): a 2nd per-dance axis, with the deviation *direction*
   (jazz/soul…) carried by genre. The legacy fitness suffix (`!`/`!!`) and the `!CC` AI marker are
   **dropped from the standard** (per-dance danceability → `danceability`/`tempo_stability`); a trailing
   `?` flags needs-validation. Scene-agnostic by design (blues
@@ -325,27 +452,27 @@ All notable changes are documented here. Format follows
   **not** a portable SDTS field: intrinsic bits migrate (Medley→`song_form`, Cover/Tribute→`recording_origin`,
   recording-meta→a quality-flags field) and the library/personal/triage markers (Canonical/Duplicate, `#?`,
   `#FC`, `#CP`, `#I`, `#NI`) stay out of portable scope. Value-level migration is pending DJ Catalog
-  ratification — handoff `socialdancetags-2026-06-22-grouping-decomposition`.
+  ratification: handoff `socialdancetags-2026-06-22-grouping-decomposition`.
 - **`theme` no longer holds dance-floor `#`-tags.** `theme` is now seasonal/event/listening occasions only
   (Christmas, Cocktail, Heartbreak …); the `#`-prefixed markers (`#JAM`, `#BD`, `#BirthdayJam`, `#HDC`,
   `#C`, `#Z`) leave `theme`. Their disposition is settled above: they stay out of the portable standard.
 - **Time fields drop the unit from their name.** `fade_in_ms`/`fade_out_ms` → `fade_in_duration`/`fade_out_duration`
   (`TXXX:SDTS_FADE_IN_DURATION` / `…_OUT_DURATION`); the `intro_outro` keys `intro_ms`/`outro_ms` →
-  `intro_duration`/`outro_duration`. The unit (integer ms — matching `TLEN`, the beat grid, and
+  `intro_duration`/`outro_duration`. The unit (integer ms: matching `TLEN`, the beat grid, and
   `playback_start`/`playback_stop`) lives in the type, not the name.
 - **Spec de-coupled from MediaMonkey.** Part 1 (`docs/standard/spec.md`, `field-provenance.md`, and the
   `data/fields.yaml` registry) no longer names MediaMonkey's private tags/columns. The frozen
   `COMM:Songs-DB_*` frame names stay (documented as opaque on-disk storage, per the provenance
   reframing), but the MM5 column mapping (`Custom Field N+1`), the "MM5 mirror" language, and the
-  MediaMonkey `Quality`/`Tempo`/`Occasion` false-friends moved to Part 2 — a new **reused-slot ↔ MM5
+  MediaMonkey `Quality`/`Tempo`/`Occasion` false-friends moved to Part 2, a new **reused-slot ↔ MM5
   column map** in `docs/sync/tool-comparison.md`. Neutral standard-frame interop (MediaMonkey listed
-  among the tools that read `TMOO`/`POPM`/`TLAN`) is kept — those are not MediaMonkey-private tags.
-- **Named `rating` type:** `rating`, `energy`, `danceability` now carry the data type **`rating`** —
+  among the tools that read `TMOO`/`POPM`/`TLAN`) is kept: those are not MediaMonkey-private tags.
+- **Named `rating` type:** `rating`, `energy`, `danceability` now carry the data type **`rating`**,
   a discrete 1-10 integer scale (1 lowest … 10 highest; `rating` adds 0 = unrated via POPM). `energy`
   and `danceability` moved 1-5 → 1-10. The TXXX fields store a plain integer, **not** POPM's 0-255 byte.
   Categorical ordinals (set_role, blues_idiom_purity, movement_space, floor_profile) stay enums.
 - **Provenance reframed (`field-provenance.md`):** the `Songs-DB_Custom*` / `Songs-DB_Occasion` frames
-  are now documented as **reused storage slots, not MediaMonkey features** — every value in those
+  are now documented as **reused storage slots, not MediaMonkey features**, every value in those
   fields is **defined by the reference implementation / the DJ catalog**. The doc's buckets are now Standard ID3 (5+3),
   **reference-implementation-defined** (34: 11 in reused slots + 23 net-new `TXXX:SDTS_*`), and consumer-private (18);
   the misleading "recycled from MediaMonkey" framing is gone.
@@ -353,25 +480,25 @@ All notable changes are documented here. Format follows
   bare = fits; `!` = strongly suited; `!!` = a stretch (fits only with imagination); `?` = not yet
   classifiable; `!CC` = AI-suggested (separate marker). Marks are **non-monotonic** (`!` stronger
   than bare, `!!` weaker than bare). Consumers must strip the suffix to filter by dance. **Supersedes**
-  the older catalog definition (`?`=low-confidence, `!!`=exemplar) — the DJ Catalog must be updated to match.
-- Renamed the dance field `occasion` → **`dances`** (it holds dances, not occasions — "Occasion" was
+  the older catalog definition (`?`=low-confidence, `!!`=exemplar): the DJ Catalog must be updated to match.
+- Renamed the dance field `occasion` → **`dances`** (it holds dances, not occasions: "Occasion" was
   a misnomer inherited from the repurposed MM frame). The listening-occasion / situation concept is
   the separate `theme` field. On-disk frame stays the frozen `COMM:Songs-DB_Occasion`; portable name
   is now `TXXX:SDTS_DANCES`.
 
 ### Added
-- `docs/field-provenance.md` — classifies every tag by origin: **standard ID3** (5+3, use as-is),
+- `docs/field-provenance.md`, classifies every tag by origin: **standard ID3** (5+3, use as-is),
   **recycled** (13, mostly MediaMonkey `Songs-DB_*` frames carrying catalog-defined values; + MusicMatch,
   Apple ITUNESADVISORY, MusicBrainz/Discogs concept-level), **new in SDTS** (21, the dance-DJ +
-  measured/derived fields with fresh `TXXX:SDTS_*` names — the standard's real contribution), and
+  measured/derived fields with fresh `TXXX:SDTS_*` names, the standard's real contribution), and
   **consumer-private** (18, `SB-*` analysis caches, not portable). Columns: type + note. Includes the
   time-stamped-markers convention (typed lanes; warnings + notes merge into one `SB-Markers` lane).
-- `docs/cross-app-field-matrix.md` — emoji-coded matrix of **where** each app stores each field:
+- `docs/cross-app-field-matrix.md`: emoji-coded matrix of **where** each app stores each field:
   📄 file tag · 🗄️ internal DB / library · 🔀 both · ➖ unsupported. **The reference implementation (SDTS)** is the
-  reference first column in every table — file-first (📄) throughout, including the beatgrid + analysis
+  reference first column in every table: file-first (📄) throughout, including the beatgrid + analysis
   cache that DJ tools keep DB-side. Surfaces what does NOT travel with the file (Apple Music Start/Stop
   & JRiver Playback Range/Bookmark DB-only; Rekordbox/Mixxx cues+grid DB-only; Roon/Plex library-first).
-- **`sdts_version`** field (`TXXX:SDTS_VERSION`) — the SDTS schema version a file was last normalized
+- **`sdts_version`** field (`TXXX:SDTS_VERSION`): the SDTS schema version a file was last normalized
   under. On load, compare to the current version: older → migrate + re-normalize, equal → skip. Makes
   normalization a cheap, idempotent one-line check (distinct from `SB-Migrations` one-shot tokens).
 - **Variable tempo (multiple BPMs)** convention in `spec.md`: `bpm` = single dominant/main-section
@@ -379,13 +506,13 @@ All notable changes are documented here. Format follows
   fidelity, optional `bpm_min`/`bpm_max` for queryable range. Research confirmed there is no portable
   multi-BPM standard (TBPM/tmpo/Vorbis BPM are single-value; ID3 SYTC/MLLT are dead; DJ-tool beatgrids
   are proprietary + out-of-file and still surface one headline BPM). Don't overload TBPM; don't rely on SYTC.
-- Per-field precise **data type** (`type`) in `spec.md` / `fields.yaml` — a language-neutral signature
+- Per-field precise **data type** (`type`) in `spec.md` / `fields.yaml`: a language-neutral signature
   with units, ranges and shapes (e.g. `int (ms)`, `int (1-5)`, `enum[]`, `object ({routine_id, role})`),
   refining the coarse `data_type` + `cardinality`.
-- Per-field **DJ use** note (`dj_use`) in `spec.md` / `fields.yaml` — what each tag lets a dance DJ
+- Per-field **DJ use** note (`dj_use`) in `spec.md` / `fields.yaml`: what each tag lets a dance DJ
   actually do (e.g. occasion → "build for the room in front of you"; felt_bpm → "sort by the tempo
   dancers actually move to").
-- `docs/field-demand-analysis.md` — demand × worth tiering (core 7 / recommended 16 / optional 9 /
+- `docs/field-demand-analysis.md`: demand × worth tiering (core 7 / recommended 16 / optional 9 /
   marginal 6) from a DJ + dancer community and dance-domain audit. Flags the AI-slop-risk **marginal**
   fields (instrument_led, song_form, lyric_language, bpm_unit, phrase_structure, movement_space),
   upgrades `content_advisory` + `recording_quality_era` to recommended, validates the SDTS dimensions
@@ -403,26 +530,26 @@ All notable changes are documented here. Format follows
   dance); `intro_outro` has positional prior art (ID3 ETCO, BWF cart); several have relational prior
   art in MusicBrainz/Discogs (performer/instrument/ensemble credits) rather than a flat field.
 - Complete tag inventory: `spec.md` / `fields.yaml` now document **every** frame on a reference-implementation-tagged
-  file — the portable fields plus **Appendix A** (standard music frames: TIT2/TPE1/TALB/COMM/TIT1, with
+  file, the portable fields plus **Appendix A** (standard music frames: TIT2/TPE1/TALB/COMM/TIT1, with
   SG's overloads) and **Appendix B** (20 consumer-private `SB-*` / `PRIV:Moodbar Cache` analysis
-  frames, marked non-portable — they live in the reference implementation's private audio-tools library). Replaces the single
+  frames, marked non-portable, they live in the reference implementation's private audio-tools library). Replaces the single
   audio-caches placeholder note.
-- `playback_start` / `playback_stop` (cue-in / cue-out, milliseconds) — portable per-track playback
+- `playback_start` / `playback_stop` (cue-in / cue-out, milliseconds): portable per-track playback
   range. JRiver `[Playback Range]` and iTunes Start/Stop Time offer this but keep it library-DB-only
   (it does not travel with the file) and there is no ID3 standard for it; SDTS carries it in
   `TXXX:SDTS_PLAYBACK_START` / `TXXX:SDTS_PLAYBACK_STOP`. (Nearest ID3 standard is the ETCO event-marker
-  frame — descriptive, rarely populated — noted for future interop.)
-- `fade_in_ms` / `fade_out_ms` (milliseconds) — fade ramps at the cue-in / cue-out, as separate
+  frame, descriptive, rarely populated, noted for future interop.)
+- `fade_in_ms` / `fade_out_ms` (milliseconds): fade ramps at the cue-in / cue-out, as separate
   scalars (cleaner than a `200000+2000` composite that reads as arithmetic). `0` = hard in / cold
-  stop. Net-new: no container stores fade duration anywhere — not ID3, not the BWF `cart` chunk, not
+  stop. Net-new: no container stores fade duration anywhere, not ID3, not the BWF `cart` chunk, not
   DJ tools (they fade at runtime). Curve is not stored; the player picks it (default equal-power).
   (38 portable fields total.)
 - Initial scaffold under the standard `dotnet/` layout: `SocialDanceTaggingStandard` (format-neutral
   SDTS model) and `SocialDanceTaggingStandard.Id3` (ID3v2.4 binding via TagLibSharp).
 - Apache-2.0 license, ecosystem `.editorconfig` mirror, `Directory.Build.props`, `global.json`.
 - Field catalog: `docs/spec.md` (prose, one section per field) + `data/fields.yaml` (machine-readable
-  registry) — 35 fields described across taxonomy, measured, confirmation, and proposed groups.
-- `docs/tool-comparison.md` — interoperability of the custom fields across **32 tools** (taggers:
+  registry), 35 fields described across taxonomy, measured, confirmation, and proposed groups.
+- `docs/tool-comparison.md`: interoperability of the custom fields across **32 tools** (taggers:
   Picard, Mp3tag, Kid3, MusicBee, beets, TagScanner, Yate, dBpoweramp, EasyTAG, Quod Libet;
   players/servers: MediaMonkey, JRiver, foobar2000, Apple Music, WMP, Winamp, AIMP, Roon, Plex,
   Jellyfin, Emby, Navidrome; DJ: Serato, Traktor, Rekordbox, VirtualDJ, Mixxx, Mixed In Key, Lexicon,

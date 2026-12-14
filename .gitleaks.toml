@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+# `dsl_key` holds the name of a rhythmic feel or song form, such as JazzSwing8ths.
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Vocabulary names in dsl_key"
+regexTarget = "match"
+regexes = ['''(?:dsl_key: |DslKey = ")[A-Za-z0-9]{2,24}(?:["\s]|$)''']

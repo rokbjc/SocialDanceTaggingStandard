@@ -1,0 +1,458 @@
+# Well-known recordings that the documentation uses as examples.
+# "why" is the reason a visitor reads beside the video on the page of the dance.
+# Every tag value is a canonical name from data/vocabulary/; scripts/gen_start_page.py stops on an unknown one.
+
+featured:
+  artist: Duke Ellington
+  title: Take the "A" Train
+  year: 1941
+  links:
+  - https://www.youtube.com/watch?v=r2G1fKYFgVU
+  - https://adp.library.ucsb.edu/index.php/matrix/detail/200046306/PBS-055283-Take_the_A_train
+  ordinary:
+    genre: Jazz
+  tags:
+    dance: Lindy Hop
+    rhythmic_feel: Jazz Swing 8ths
+    genre: Big Band
+    instrument_led: Trumpet
+    vocality: Instrumental
+    song_form: AABA
+  # The other fields, in small print on the start page. A value without a vocabulary is written for a reader:
+  # 0:06 for 6000 ms, "no words" for zxx. Ratings and times are examples: they depend on the DJ and on the file.
+  more_tags:
+    bpm: 169
+    meter: "4/4"
+    tempo_stability: stable
+    mood: Joyful; Confident
+    energy: 6 of 10
+    valence: 8 of 10
+    danceability: 9 of 10
+    instrumentation: Big Band
+    recording_context: Studio
+    recording_quality_era: Electrical Mono
+    recording_origin: original of its time
+    lyric_language: no words
+    artist_country: United States
+    intro_duration: 6 seconds
+    outro_duration: 3 seconds
+    ending_type: clear ending
+    playback_start: "0:00"
+    playback_stop: "2:52"
+    fade_out_duration: 2 seconds
+    rating: "★★★★★"
+  # Fields that say nothing to a reader here; a new field goes into one of the two lists.
+  left_out: [theme, routine, original_title, fade_in_duration, regions, confirmation_gates, sdts_version]
+  # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
+  sections:
+  - {name: Intro, detail: piano, bars: 4, loudness: 14}
+  - {name: Chorus 1, detail: the head (theme), bars: 32, loudness: 32, form: AABA}
+  - {name: Chorus 2, detail: muted trumpet solo, bars: 32, loudness: 27, form: AABA}
+  - {name: Key change, bars: 4, loudness: 36}
+  - {name: Chorus 3, detail: open trumpet solo, bars: 32, loudness: 42, form: AABA}
+  - {name: Ending, detail: softer each time, bars: 16, loudness: 24, form: AA}
+
+# A track belongs here when it passes both questions: dancers of this dance would name it as typical, and
+# a dancer who hears only the track would dance this dance to it. A dance without such a track is left out.
+# `start_page: true`: the dance is in the short table of the start page and large in its dance cloud.
+# `shows`: what the tracks of a dance say together.
+typical:
+- dance: "Lindy Hop"
+  start_page: true
+  shows: "From relaxed to very fast"
+  tracks:
+  - {artist: "Count Basie", title: "Shiny Stockings",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "The swing is relaxed, so partners have time to stretch far away from each other and come back. It starts softly and ends very loud, and the dancers can let their movements grow.",
+     links: ["https://www.youtube.com/watch?v=YWqbQDjLK44"]}
+  - {artist: "Jimmie Lunceford", title: "For Dancers Only",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "At this medium tempo, the uneven swing gives every step a light bounce. The band leaves small gaps between its notes, and partners can fill them with a kick, a turn or a stop.",
+     links: ["https://www.youtube.com/watch?v=KV1VeiySrZA"]}
+  - {artist: "Count Basie", title: "Jumpin' at the Woodside",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "This is the fast end of Lindy Hop, so partners make their steps smaller and stay light on their feet. Many change to Charleston kicks, which fit the quick, driving beat.",
+     links: ["https://www.youtube.com/watch?v=177ORdcstWM"]}
+- dance: "Balboa"
+  tracks:
+  - {artist: "Edgar Hayes", title: "Swingin' in the Promised Land",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "The beat is too quick for big steps, so partners stay in a close hold and shuffle their feet near the floor. Balboa dancers know this recording well and also use it in competitions.",
+     links: ["https://www.youtube.com/watch?v=55n45nDEz8Y"]}
+- dance: "St. Louis Shag"
+  tracks:
+  - {artist: "Benny Goodman", title: "Benny's Bugle",
+     genre: "Swing", rhythmic_feel: "Jazz Swing 8ths",
+     why: "A small swing band plays short phrases that repeat. The couple can keep one kick pattern for a phrase and change it with the next.",
+     links: ["https://www.youtube.com/watch?v=jyPkmEqg0oA"]}
+- dance: "Boogie Woogie"
+  tracks:
+  - {artist: "Louis Jordan", title: "Caldonia",
+     genre: "Jump Blues", rhythmic_feel: "Jump Shuffle",
+     why: "The fast long-short beat drives the dancers' bounce and quick kicks. Several times the band stops for a shout, so couples can freeze and start again together when the beat returns.",
+     links: ["https://www.youtube.com/watch?v=PR6pHtiNT_k"]}
+- dance: "Rockabilly Jive"
+  tracks:
+  - {artist: "Johnny Burnette", title: "Rock Billy Boogie",
+     genre: "Rockabilly", rhythmic_feel: "Rockabilly",
+     why: "The long-short beat leans hard on beats two and four, and this push gives the dance its lift. The tempo is quick, so dancers keep their steps short and close to the floor.",
+     links: ["https://www.youtube.com/watch?v=_C4erCIET8A"]}
+  - {artist: "Wanda Jackson", title: "Let's Have a Party",
+     genre: "Rockabilly", rhythmic_feel: "Rockabilly",
+     why: "A pounding piano marks the beat clearly, so couples stay together through quick turns and changes of place. The song is a little slower than the Burnette record and leaves more time for each step.",
+     links: ["https://www.youtube.com/watch?v=UhpUO0zCq10"]}
+- dance: "Solo Jazz"
+  tracks:
+  - {artist: "Jimmie Lunceford", title: "'Tain't What You Do",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "The swing is lively but not rushed, so a dancer without a partner can finish every kick, slide and stamp. Swing dancers often use this recording for the Shim Sham, a group routine.",
+     links: ["https://www.youtube.com/watch?v=IVuMZDDicjM"]}
+- dance: "Charleston"
+  tracks:
+  - {artist: "Golden Gate Orchestra", title: "Charleston",
+     genre: "Hot Jazz", rhythmic_feel: "Two-Beat",
+     why: "Two strong beats in each bar carry the swinging kicks, forward and back. The band opens with the uneven Charleston rhythm, and later its short stops leave space for a kick or a pose.",
+     links: ["https://www.youtube.com/watch?v=cxsNMSL3d1k"]}
+- dance: "Tap Dance"
+  tracks:
+  - {artist: "Bill Robinson", title: "Doin' the New Low Down",
+     genre: "Hot Jazz", rhythmic_feel: "Two-Beat",
+     why: "The band keeps a steady pulse like a clock, and the dancer's feet play quicker rhythms on top of it. You hear the taps themselves, so a learner can follow them like a drum part.",
+     links: ["https://www.youtube.com/watch?v=-z1CvbNor4E"]}
+- dance: "Electro Swing"
+  tracks:
+  - {artist: "Parov Stelar", title: "Booty Swing",
+     genre: "Electro Swing", rhythmic_feel: "Straight 4",
+     why: "The steady electronic beat gives a clear pulse for every step, while the old jazz samples invite Charleston kicks. The tempo is slow for this dance, so beginners can follow.",
+     links: ["https://www.youtube.com/watch?v=ga7hGR_74DQ"]}
+  - {artist: "Caravan Palace", title: "Lone Digger",
+     genre: "Electro Swing", rhythmic_feel: "Straight 4",
+     why: "An even, hard beat on all four counts suits the fast sliding and running steps that this dance takes from club dancing. It is quicker than Booty Swing and leaves less time for kicks.",
+     links: ["https://www.youtube.com/watch?v=UbQgXeY_zi4"]}
+- dance: "Blues"
+  start_page: true
+  tracks:
+  - {artist: "Etta James", title: "I'd Rather Go Blind",
+     genre: "Soul Blues", rhythmic_feel: "Compound Triplet",
+     why: "Each slow beat divides into three, so partners can sway on bent knees and let one step last. The soft accents suit a close hold with small movements.",
+     links: ["https://www.youtube.com/watch?v=Bcus42ihkTI"]}
+  - {artist: "Nina Simone", title: "Do I Move You",
+     genre: "Jazz Blues", rhythmic_feel: "Compound Triplet",
+     why: "The beat is very slow and heavy, and dancers answer it by sinking into their knees and hips. At nearly the same speed as the Etta James song, it asks for stronger, lower movements.",
+     links: ["https://www.youtube.com/watch?v=31bD7QCiV1Q"]}
+  - {artist: "Muddy Waters", title: "I'm Ready",
+     genre: "Chicago Blues", rhythmic_feel: "Chicago Shuffle",
+     why: "At a walking speed, about twice as fast as the other two songs, dancers can step on every beat. Now and then the band stops between the sung lines, a moment to hold still together.",
+     links: ["https://www.youtube.com/watch?v=wQlCLF6bzUQ"]}
+- dance: "Slow Drag"
+  tracks:
+  - {artist: "Alberta Hunter", title: "Chirpin' the Blues",
+     genre: "Classic Vaudeville Blues", rhythmic_feel: "Slow Drag",
+     why: "The slow beat with soft accents leaves a long time between steps. Partners stay in close hold, let their feet drag and hardly travel across the floor.",
+     links: ["https://www.youtube.com/watch?v=XRJt1LFEPVI"]}
+- dance: "Struttin'"
+  tracks:
+  - {artist: "Jimmy Reed", title: "Shame, Shame, Shame",
+     genre: "Chicago Blues", rhythmic_feel: "Blues Shuffle",
+     why: "The beat is steady and quicker than in a slow blues, so the couple can take a small step on every beat. The guitar figure hardly changes, and dancers can stay with one footwork idea.",
+     links: ["https://www.youtube.com/watch?v=uYntzGLiEWI"]}
+  - {artist: "Memphis Minnie", title: "Kissing in the Dark",
+     genre: "Chicago Blues", rhythmic_feel: "Blues Shuffle",
+     why: "Guitar, piano and drums keep a firm beat for the small steps. The short answers between the sung lines leave room for footwork of one partner.",
+     links: ["https://www.youtube.com/watch?v=dmAcl9xjxrI"]}
+- dance: "Funky Butt"
+  tracks:
+  - {artist: "Koko Taylor", title: "Voodoo Woman",
+     genre: "Chicago Blues", rhythmic_feel: "Backbeat",
+     why: "The band repeats one short figure under a rough, strong voice. The hips can rock from side to side on it, two beats each way.",
+     links: ["https://www.youtube.com/watch?v=LHL6GDPI95M"]}
+- dance: "Savoy Walk"
+  tracks:
+  - {artist: "Duke Ellington", title: "Jeep's Blues",
+     genre: "Jazz Blues", rhythmic_feel: "Slow Drag",
+     why: "The unhurried beat carries an upright walk in close hold: two slow steps, then two quick ones. One saxophone leads the melody, so dancers hear clearly where to place a turn or a dip.",
+     links: ["https://www.youtube.com/watch?v=Gj1JF52X6fg"]}
+- dance: "Texas Shuffle"
+  tracks:
+  - {artist: "T-Bone Walker", title: "T-Bone Shuffle",
+     genre: "West Coast Blues", rhythmic_feel: "Shuffle",
+     why: "A long-short, long-short beat runs through the song, and the dancers' feet slide and shuffle along with it. The lively tempo keeps partners passing each other and turning along one line on the floor.",
+     links: ["https://www.youtube.com/watch?v=PwMC3W3BE4c"]}
+- dance: "Chicago Triple"
+  tracks:
+  - {artist: "Little Walter", title: "My Babe",
+     genre: "Chicago Blues", rhythmic_feel: "Chicago Shuffle",
+     why: "Brushes on the drums drive a long-short shuffle, and the basic triple step of this dance fits that uneven pulse. This is its quick side: the three steps must stay small to keep up.",
+     links: ["https://www.youtube.com/watch?v=dkbfvLYxgXc"]}
+- dance: "Piedmont Triple"
+  tracks:
+  - {artist: "Cephas & Wiggins", title: "The Blues Will Do Your Heart Good",
+     genre: "Piedmont Blues", rhythmic_feel: "Piedmont Shuffle",
+     why: "Fingers pick a light long-short bounce on the guitar, and the dancers shuffle three small steps to every two beats. The feet stay under the hips, so the couple can dance on one spot.",
+     links: ["https://www.youtube.com/watch?v=cT8CwDsdpK4"]}
+- dance: "Tango (Argentino)"
+  start_page: true
+  shows: "From smooth to dramatic"
+  tracks:
+  - {artist: "Carlos Di Sarli", title: "Bahía Blanca",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     why: "The orchestra marks a steady walking beat, while the violins join it into long lines. Dancers can take long, smooth steps in close hold. Of the three tangos here, this is the smoothest.",
+     links: ["https://www.youtube.com/watch?v=u2hY2qicINA"]}
+  - {artist: "Francisco Canaro", title: "Poema",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     why: "While the singer holds the line, dancers can step on the beat or follow the soft melody. In the short choruses the beat takes over and the walk becomes more rhythmic, although the speed stays the same.",
+     links: ["https://www.youtube.com/watch?v=hLYKt4YMoOI"]}
+  - {artist: "Osvaldo Pugliese", title: "La Yumba",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     why: "Heavy beats ask for a strong walk, pressed into the floor. At the end of some phrases the music holds back, so the couple waits in the embrace and then moves on with new energy.",
+     links: ["https://www.youtube.com/watch?v=M8Rf2_hmkhA"]}
+- dance: "Vals"
+  tracks:
+  - {artist: "Francisco Canaro", title: "Desde el alma",
+     genre: "Vals", rhythmic_feel: "Tango Vals",
+     why: "Every bar has three beats, and the strong first one carries the main step. Because this pulse keeps rolling forward, the tango walk loses its long pauses and curves into continuous turns.",
+     links: ["https://www.youtube.com/watch?v=ZCVocgVXdhg"]}
+- dance: "Milonga"
+  tracks:
+  - {artist: "Pedro Laurenz", title: "Milonga de mis amores",
+     genre: "Milonga", rhythmic_feel: "Habanera",
+     why: "The habanera, a short uneven bass figure, returns in every bar and keeps the feet moving in small steps. Its extra notes between the beats are the place for traspié, the quick double steps of milonga.",
+     links: ["https://www.youtube.com/watch?v=Y_g01sGjDe8"]}
+  - {artist: "Juan D'Arienzo", title: "La puñalada",
+     genre: "Milonga", rhythmic_feel: "Habanera",
+     why: "Sharp accents over a driving beat make the steps short, light and playful, with hardly a moment to rest. Play it when the floor wants the fast side of milonga.",
+     links: ["https://www.youtube.com/watch?v=kAY-x1UseuE"]}
+- dance: "Canyengue"
+  tracks:
+  - {artist: "Francisco Canaro", title: "El pollito",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     why: "A plain, strongly marked beat in the early tango style suits low steps with bent knees in a very close hold. A tango teaching site includes this recording in its music sets for canyengue.",
+     links: ["https://www.youtube.com/watch?v=riKHEFFO6AY"]}
+- dance: "Slow Waltz"
+  tracks:
+  - {artist: "Anne Murray", title: "Could I Have This Dance",
+     genre: "Country", rhythmic_feel: "Waltz",
+     why: "Count three even beats with a strong first one: the couple lowers into it, then rises through the bar. At about 87 beats a minute, each long step has time to close.",
+     links: ["https://www.youtube.com/watch?v=IuWqEKrvqcs"]}
+- dance: "Tango (International)"
+  tracks:
+  - {artist: "Malando", title: "La cumparsita",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     why: "An even beat, firm like a march, tells dancers exactly when to place a sharp step and when to stop. Its competition tempo makes it useful for practising walks and sudden stops at real speed.",
+     links: ["https://www.youtube.com/watch?v=H--k1_n475c"]}
+  - {artist: "Alfred Hause", title: "Jalousie",
+     genre: "Tango", rhythmic_feel: "Tango Marcato",
+     why: "Under a melody that changes from stormy to song-like, all four beats stay marked. Dancers keep the sharp steps and quick head turns, but can make the first part harder and the second calmer.",
+     links: ["https://www.youtube.com/watch?v=REcBV80-IGI"]}
+- dance: "Viennese Waltz"
+  start_page: true
+  tracks:
+  - {artist: "Alfred Hause", title: "The Blue Danube",
+     genre: "Easy Listening", rhythmic_feel: "Viennese Waltz",
+     why: "A strong first beat in each fast bar gives the push for the next half turn around the floor. The tempo fits competition, but the music also has short pauses, so beginners may find it difficult.",
+     links: ["https://www.youtube.com/watch?v=GDNplfxG3-s"]}
+- dance: "Slow Foxtrot"
+  tracks:
+  - {artist: "Frank Sinatra", title: "Fly Me to the Moon",
+     genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
+     why: "Soft swing notes, long then short, connect the beats and help dancers glide from one long step into the next. The beat is easy to hear at any level, at the fast end of slow foxtrot.",
+     links: ["https://www.youtube.com/watch?v=JYuyWrkwpok"]}
+- dance: "Quickstep"
+  tracks:
+  - {artist: "Nat King Cole", title: "Let's Face the Music and Dance",
+     genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
+     why: "Fast, light swing keeps the couple bouncing through runs, hops and quick side steps at competition speed. Pauses in the music make it a better choice for experienced dancers than for a first quickstep.",
+     links: ["https://www.youtube.com/watch?v=KsefOgWryjE"]}
+- dance: "Cha-Cha-Cha (Ballroom)"
+  start_page: true
+  shows: "One song, two genres"
+  tracks:
+  - {artist: "Tito Puente", title: "Oye Como Va",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "The steady beat has room for two slow steps and then three quick ones, the \"cha-cha-cha\". A short piano pattern repeats all the time, so dancers can repeat their basic step with it.",
+     links: ["https://www.youtube.com/watch?v=BpAXzTpANNw"]}
+  - {artist: "Santana", title: "Oye Como Va",
+     genre: "Rock", rhythmic_feel: "Cha-Cha-Chá",
+     why: "Under the rock sound, the beat is still cha-cha-chá: even and square, with the three quick steps ending on beat one. The heavier drive suits stronger, sharper steps than Puente's version.",
+     links: ["https://www.youtube.com/watch?v=U3XPzwjhSZw"]}
+- dance: "Samba (Ballroom)"
+  tracks:
+  - {artist: "Sérgio Mendes", title: "Mas Que Nada",
+     genre: "Samba (Music)", rhythmic_feel: "Samba (Batucada)",
+     why: "This is the 2006 version with The Black Eyed Peas. Its steady 100 beats a minute is the speed of competition samba, with time to finish each bounce and rolling step.",
+     links: ["https://www.youtube.com/watch?v=ucD0gTr66ho"]}
+- dance: "Rumba (Ballroom)"
+  tracks:
+  - {artist: "Doris Day", title: "Perhaps, Perhaps, Perhaps",
+     genre: "Adult Standards", rhythmic_feel: "Bolero-Rumba",
+     why: "The slow, gentle Cuban rhythm leaves time to straighten the knee and let the hip follow before the next step. With an easy beat at competition tempo, it works for beginners and for serious practice.",
+     links: ["https://www.youtube.com/watch?v=ZDadIE3QQFY"]}
+- dance: "Paso Doble"
+  tracks:
+  - {artist: "Real Orquesta Sinfónica de Sevilla", title: "España cañí",
+     genre: "Paso Doble", rhythmic_feel: "Paso Doble March",
+     why: "This two-beat march drives proud, straight walks, and its strong accents show when to stamp or hold a pose. Competition dancers usually fit their steps to the phrases and accents of this tune.",
+     links: ["https://www.youtube.com/watch?v=XBkzLXlip6A"]}
+- dance: "Jive (Ballroom)"
+  tracks:
+  - {artist: "Elvis Presley", title: "Jailhouse Rock",
+     genre: "Early Rock 'n' Roll", rhythmic_feel: "Backbeat",
+     why: "Hard drum accents on beats two and four give the sharp bounce for jive kicks and flicks. The band also stops for short breaks, and the speed is just below competition tempo, which helps in practice.",
+     links: ["https://www.youtube.com/watch?v=PpsUOOfb-vE"]}
+- dance: "Salsa"
+  start_page: true
+  tracks:
+  - {artist: "Dimensión Latina", title: "Llorarás",
+     genre: "Salsa", rhythmic_feel: "Latin Clave",
+     why: "Salsa dancers take three steps in every four beats, and the middle speed here leaves time to finish each turn. The clave, a repeating two-bar rhythm, holds the band and the dancers together.",
+     links: ["https://www.youtube.com/watch?v=EOWhqYD0ueM"]}
+  - {artist: "Celia Cruz", title: "La vida es un carnaval",
+     genre: "Salsa", rhythmic_feel: "Latin Clave",
+     why: "At this speed the three steps and the short pause follow each other quickly, so dancers keep their steps small and turn without stopping. It is faster than \"Llorarás\", but still comfortable for social dancing.",
+     links: ["https://www.youtube.com/watch?v=7Ho86ggAVrY"]}
+- dance: "Bachata"
+  start_page: true
+  tracks:
+  - {artist: "Aventura", title: "Obsesión",
+     genre: "Bachata", rhythmic_feel: "Bachata (Derecho)",
+     why: "Four clear beats in each bar fit the basic step: three steps to the side, then a tap or hip movement on four. The speed is lively, so the steps stay small and light.",
+     links: ["https://www.youtube.com/watch?v=8_QY5gFQUTg"]}
+  - {artist: "Romeo Santos", title: "Propuesta indecente",
+     genre: "Bachata", rhythmic_feel: "Bachata (Derecho)",
+     why: "Slower than \"Obsesión\", this bachata gives more time for body waves and slow turns in close hold, with the tap still on four. The tango passages let couples change the character of their movement.",
+     links: ["https://www.youtube.com/watch?v=QFs3PIZb3js"]}
+- dance: "Merengue"
+  tracks:
+  - {artist: "Elvis Crespo", title: "Suavemente",
+     genre: "Merengue", rhythmic_feel: "Merengue",
+     why: "The even, march-like beat gives dancers one step on every beat, with no pause to learn. The tempo is near the slow end for merengue, so beginners can add hip movement and slow turns.",
+     links: ["https://www.youtube.com/watch?v=WPiEbYSF9kE"]}
+  - {artist: "Juan Luis Guerra", title: "La bilirrubina",
+     genre: "Merengue", rhythmic_feel: "Merengue",
+     why: "Couples can keep marching from foot to foot, because the two-beat pulse drives forward without a break in the step. It is a little faster than \"Suavemente\", so shorter steps feel easier.",
+     links: ["https://www.youtube.com/watch?v=x3G4VFThbEg"]}
+- dance: "Kizomba"
+  start_page: true
+  tracks:
+  - {artist: "Nelson Freitas", title: "Bo Tem Mel",
+     genre: "Kizomba", rhythmic_feel: "Kizomba",
+     why: "A slow, even beat lets the couple walk in close hold and put their full weight on each foot. This is in the faster half of the kizomba range, so the walk keeps flowing.",
+     links: ["https://www.youtube.com/watch?v=ealTdaqt8bU"]}
+  - {artist: "Irmãos Verdades", title: "Yolanda",
+     genre: "Kizomba", rhythmic_feel: "Kizomba",
+     why: "Partners need a smooth, regular pulse to move as one, because kizomba is led with the chest and not with the arms. Here they can use simple walking steps and small hip movements.",
+     links: ["https://www.youtube.com/watch?v=v22ik-fmxGs"]}
+- dance: "Son Cubano"
+  tracks:
+  - {artist: "Buena Vista Social Club", title: "Chan Chan",
+     genre: "Son Cubano", rhythmic_feel: "Latin Clave",
+     why: "Much of the music falls between the beats, and son dancers do the same: they step off the strong beat. The relaxed speed gives time to feel this in close hold, with few turns.",
+     links: ["https://www.youtube.com/watch?v=o5cELP06Mik"]}
+  - {artist: "Buena Vista Social Club", title: "El cuarto de Tula",
+     genre: "Son Cubano", rhythmic_feel: "Latin Clave",
+     why: "This is son at high speed: the clave, a repeating two-bar rhythm, pushes dancers to small, quick steps close to the floor. The long improvised part gives couples time to play with the rhythm.",
+     links: ["https://www.youtube.com/watch?v=gaKKELQWhbs"]}
+- dance: "Cha-Cha-Cha"
+  tracks:
+  - {artist: "Orquesta Aragón", title: "El Bodeguero",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "This is the Cuban sound of the dance: flute, violins and voices over an even beat. It is much slower than salsa, so couples have time for all three quick steps.",
+     links: ["https://www.youtube.com/watch?v=GvUjeb7o4N4"]}
+  - {artist: "Tito Puente", title: "Oye Como Va",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "This is the New York sound of the dance, from a bandleader whose music salsa dancers also know. The piano figure hardly changes, so it is a good place to let go and dance solo steps.",
+     links: ["https://www.youtube.com/watch?v=BpAXzTpANNw"]}
+  - {artist: "Enrique Jorrín", title: "La Engañadora",
+     genre: "Cha-Cha-Chá", rhythmic_feel: "Cha-Cha-Chá",
+     why: "Jorrín wrote this song for dancers who found the mambo rhythm too difficult. Its simpler beat makes the two slower steps and the three quick ones easier to place.",
+     links: ["https://www.youtube.com/watch?v=OW_Fv3qfqsE"]}
+- dance: "Mambo"
+  tracks:
+  - {artist: "Tito Puente", title: "Ran Kan Kan",
+     genre: "Mambo", rhythmic_feel: "Latin Clave",
+     why: "The fast, drum-driven rhythm asks for quick, sharp footwork and leaves no time for long steps. It is close to the top speed for mambo, a test for dancers who like to show solo steps.",
+     links: ["https://www.youtube.com/watch?v=T8pst8sRgPw"]}
+  - {artist: "Pérez Prado", title: "Mambo No. 5",
+     genre: "Mambo", rhythmic_feel: "Latin Clave",
+     why: "Trumpets and saxophones play against each other, and dancers can answer these accents with sharp steps. It is slower than \"Ran Kan Kan\", so changing direction on the second beat, as mambo dancers do, is easier.",
+     links: ["https://www.youtube.com/watch?v=7E9O0udSdOw"]}
+- dance: "West Coast Swing"
+  start_page: true
+  shows: "Blues or today's R&B"
+  tracks:
+  - {artist: "Tracy Chapman", title: "Give Me One Reason",
+     genre: "Blues", rhythmic_feel: "Blues Shuffle",
+     why: "The triple steps of this dance fit the long-short blues beat. At about 100 beats per minute, newer dancers have time to stretch away from their partner and come back.",
+     links: ["https://www.youtube.com/watch?v=V6hQ9HSKlIE"]}
+  - {artist: "Miguel", title: "Adorn",
+     genre: "Rhythm & Blues", rhythmic_feel: "Backbeat",
+     why: "Between these slow, even beats, partners can lengthen each step and feel the pull between their hands. It is slower than the Tracy Chapman song, and a dance company recommends it for practising this connection.",
+     links: ["https://www.youtube.com/watch?v=8dM5QYdTo08"]}
+- dance: "Carolina Shag"
+  start_page: true
+  tracks:
+  - {artist: "The Dominoes", title: "Sixty Minute Man",
+     genre: "Rhythm & Blues", rhythmic_feel: "R&B Shuffle",
+     why: "The long-short beat has the same rhythm as the two triple steps of the shag, and strong second and fourth beats keep them in time. Dancers know it as an early shag song.",
+     links: ["https://www.youtube.com/watch?v=09EarjR-UPU"]}
+  - {artist: "Chairmen of the Board", title: "Carolina Girls",
+     genre: "Beach Music", rhythmic_feel: "Backbeat",
+     why: "Firm second and fourth beats mark the time for smooth footwork close to the floor. The tempo is near the fast end for shag, so the triple steps stay short.",
+     links: ["https://www.youtube.com/watch?v=PsTEw2QJe5Y"]}
+- dance: "Hustle"
+  start_page: true
+  shows: "Disco, from easy to driving"
+  tracks:
+  - {artist: "Odyssey", title: "Native New Yorker",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "The steady disco beat is slow enough to finish each turn without hurry. It is the slowest of these three recordings, so new dancers have more time for the quick step in the three-beat pattern.",
+     links: ["https://www.youtube.com/watch?v=eZA2nJbxOCo"]}
+  - {artist: "Van McCoy", title: "The Hustle",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "Every beat is equally strong, so the three-beat step can start on any of them and run across the bar. The middle tempo leaves time for turns while the follower keeps travelling.",
+     links: ["https://www.youtube.com/watch?v=4Dp48Acl62E"]}
+  - {artist: "Thelma Houston", title: "Don't Leave Me This Way",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "With a drum on all four beats and the fastest tempo of these three recordings, this one pushes the couple forward. Turns become quick, and the steps must stay small.",
+     links: ["https://www.youtube.com/watch?v=rUdw7V-FC_Q"]}
+- dance: "Discofox"
+  tracks:
+  - {artist: "Boney M.", title: "Sunny",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "Disco from the decade in which the dance began. The drum marks every beat, so a couple can keep the three-beat pattern going without counting the bars.",
+     links: ["https://www.youtube.com/watch?v=ghGiv7YLC7Q"]}
+  - {artist: "Modern Talking", title: "Cheri, Cheri Lady",
+     genre: "Disco", rhythmic_feel: "Straight 4",
+     why: "European disco of the 1980s with an even beat and a short melody that keeps coming back. The steps stay simple, so the couple can think about the turns.",
+     links: ["https://www.youtube.com/watch?v=lyWqQ4KzlzQ"]}
+  - {artist: "Helene Fischer", title: "Atemlos durch die Nacht",
+     genre: "Dance Pop", rhythmic_feel: "Straight 4",
+     why: "A German Schlager song with a rhythm that follows this dance. It is near the fast end, so the turns are quick and the steps small.",
+     links: ["https://www.youtube.com/watch?v=haECT-SerHk"]}
+- dance: "One-Step"
+  tracks:
+  - {artist: "Europe's Society Orchestra", title: "Too Much Mustard",
+     genre: "Ragtime", rhythmic_feel: "Two-Beat",
+     why: "Dancers take one step on every beat, and this brisk, even two-beat keeps them walking without a pause. Vernon and Irene Castle used the tune to show their own version of that walk.",
+     links: ["https://www.youtube.com/watch?v=83zMjQ3w7ZU"]}
+- dance: "Polka"
+  start_page: true
+  tracks:
+  - {artist: "Ansambel bratov Avsenik", title: "Na Golici",
+     genre: "Folk", rhythmic_feel: "Two-Beat",
+     why: "The bass plays on the beat and the guitar answers between the beats. This up-and-down pulse lifts the hop and carries the couple through the turns.",
+     links: ["https://www.youtube.com/watch?v=eDdCw6YldN4"]}
+  - {artist: "Frankie Yankovic", title: "Just Because",
+     genre: "Folk", rhythmic_feel: "Two-Beat",
+     why: "Low and high notes take turns, one-two, one-two, and dancers hop and step with that bounce. Yankovic plays the Slovenian style of American polka, which is smoother than the Polish one and suits gliding turns.",
+     links: ["https://www.youtube.com/watch?v=P1oK7OI_63U"]}
+  - {artist: "Will Glahé", title: "Beer Barrel Polka",
+     genre: "Folk", rhythmic_feel: "Two-Beat",
+     why: "A steady one-two marks the floor for the hop-step-close, so the couple can keep turning around the room. The quick beat leaves little time on each foot, and the steps stay short and springy.",
+     links: ["https://www.youtube.com/watch?v=SjX1T6xXm2U"]}
+- dance: "Fox Trot"
+  tracks:
+  - {artist: "Paul Whiteman", title: "Whispering",
+     genre: "Sweet Band", rhythmic_feel: "Two-Beat",
+     why: "Over this regular two-beat, a couple can mix slow walking steps of two beats with quick steps of one. The gentle tune suits a relaxed, smooth walk in hold, without hops.",
+     links: ["https://www.youtube.com/watch?v=rdL7IcIamu0"]}

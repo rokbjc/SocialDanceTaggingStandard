@@ -1,16 +1,17 @@
-# Social-Dance Tagging Standard (SDTS) — field catalog
+# Social-Dance Tagging Standard (SDTS): field catalog
 
 The concrete per-field definition of SDTS. Machine-readable companion: [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml).
 Tool interoperability (how these fields compare to other taggers): [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
 
 > **Notational conventions.** The key words **MUST**, **MUST NOT**, **REQUIRED**, **SHOULD**, **SHOULD NOT**,
-> and **MAY** are to be interpreted as in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and
+> **MAY** and **OPTIONAL** are to be interpreted as in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and
 > [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) when, and only when, they appear in capitals.
+> They appear only under [Conformance](#conformance); every other section is informative.
 
 ## Binding model (two layers)
 
-1. **Taxonomy (format-neutral)** — what each field means and its allowed values. The values are hand-maintained in [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary), edited directly via PR, and dedicated to the public domain under CC0 (see `LICENSE-SPEC` for provenance).
-2. **Serialization bindings** — how each field is stored. The same field name travels across containers via the cross-format triangle: ID3 `TXXX:NAME` = Vorbis `NAME` = MP4 `----:com.apple.iTunes:NAME`.
+1. **Taxonomy (format-neutral)**: what each field means and its allowed values. The values are hand-maintained in [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary), edited directly via PR, and dedicated to the public domain under CC0 (see `LICENSE-SPEC` for provenance).
+2. **Serialization bindings**: how each field is stored. The same field name travels across containers via the cross-format triangle: ID3 `TXXX:NAME` = Vorbis `NAME` = MP4 `----:com.apple.iTunes:NAME`.
 
 ## Conformance
 
@@ -18,26 +19,94 @@ An implementation **conforms to SDTS** at a given spec version (see [versioning]
 satisfies all of the following:
 
 - **Conformance vectors.** A conforming reader/writer MUST reproduce every applicable case in
-  [`conformance/vectors/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/conformance) — `hash.json`
-  (StableHash), `sync/reconcile.json` (the 3-way reconcile matrix), and `validation/fields.json` (per-field
+  [`conformance/vectors/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/conformance): `hash.json`
+  (StableHash), `reader/unknown-fields.json` (content a reader does not recognise), `sync/reconcile.json` (the 3-way reconcile matrix), and `validation/fields.json` (per-field
   value validation). These vectors are the cross-language contract; an implementation that diverges from them
   is non-conforming.
 - **Binding triangle.** A portable field MUST use the same name across containers (the
   [binding model](#binding-model-two-layers) triangle). Where a real standard frame exists (`TCON`, `TMOO`,
   `TBPM`, `POPM`, `TLAN`, `TKEY`, `TSRC`), that frame is canonical and the `SDTS_*` tag MUST be treated as a
   mirror, not an independent source of truth.
-- **Multi-value encoding.** A multi-value field MUST be encoded as a single `; ` (semicolon-space) delimited
-  string; readers MUST split on `; ` and SHOULD tolerate stray surrounding whitespace.
+- **Multi-value encoding.** A multi-value field MUST be encoded as a single `; ` (semicolon-space) delimited string,
+  except where **ID3v2.4 text frames**, **Vorbis comments** or **Credits** below says otherwise. Readers MUST split on
+  `; ` and SHOULD tolerate stray surrounding whitespace. A single value therefore MUST NOT contain `; `.
+- **ID3v2.4 text frames.** In ID3v2.4, `TPE1`, `TPE2`, `TCON`, `TMOO`, `TCOM`, `TEXT` and `TLAN` hold one value per text string
+  of the frame; a writer MUST NOT join values there. `TPUB` and every `TXXX:SDTS_*` hold one `; ` delimited string.
+  ID3v2.3 has no separate text strings, so every multi-value frame is one delimited string there, except `TLAN`, whose
+  lower-case codes follow each other without a separator (`engfra`). A reader MUST accept
+  both forms, also mixed in one frame. A `/` does not separate values: `AC/DC` is one artist. A writer that turns an
+  ID3v2.3 tag into ID3v2.4 MUST keep the credits of `IPLS`, the ID3v2.3 form of `TIPL`.
+- **MP4 atoms.** In MP4, a field's home is the atom its `mp4` entry names in
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml); a writer
+  MUST NOT write the field to a second MP4 atom, except a mirror for a specific tool. A writer MUST store the
+  value in exactly one `data` atom, so a multi-value field is one `; ` delimited string there too, including in
+  `©gen` and `MOOD`. Some tools keep only the first `data` atom: MediaMonkey 2024 reads the first one and deletes
+  the others when it saves the file. A reader that finds several `data` atoms in a multi-value field SHOULD treat
+  each as a further value, in file order.
+- **Vorbis comments.** In Vorbis comments (Opus, Ogg Vorbis, FLAC), a field's home is the field name its `vorbis`
+  entry gives in `data/fields.yaml`. `ARTIST`, `ALBUMARTIST`, `COMPOSER`, `LYRICIST`, `LANGUAGE`, `LABEL`, `GENRE`, `MOOD` and the
+  credit fields hold one value per repeated field, as other tools write them; every `SDTS_*` value is one field, `; ` delimited. A reader MUST accept both forms for
+  every multi-value field, because MediaMonkey 2024 splits some delimited values into repeated fields when it saves
+  the file.
+- **Credits.** In ID3, `TMCL` pairs an instrument with a person and `TIPL` pairs a role with a person; the `; ` rule does
+  not apply to them. Vorbis comments and MP4 store the same credits under the names in `credit_tags` of
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml):
+
+  | Credit | ID3 | Vorbis field and MP4 freeform name | Value |
+  |---|---|---|---|
+  | musician | `TMCL` | `PERFORMER` | `Person (instrument)` |
+  | producer | `TIPL` `producer` | `PRODUCER` | `Person` |
+  | arranger | `TIPL` `arranger` | `ARRANGER` | `Person` |
+  | engineer | `TIPL` `engineer` | `ENGINEER` | `Person` |
+  | mixing engineer | `TIPL` `mix` | `MIXER` | `Person` |
+  | DJ mixer | `TIPL` `DJ-mix` | `DJMIXER` | `Person` |
+  | any other role | `TIPL`, the role's own name | `INVOLVEDPEOPLE` | `Person (role)` |
+
+  A role matches a row as a whole, ignoring case; `mixer` and `djmixer` also match. In Vorbis comments each credit is
+  one repeated field, in MP4 all values of one name are one `; ` delimited atom; a reader MUST accept both forms. A
+  `; ` inside the parentheses belongs to the instrument or role and does not split the value. A value without a trailing `(...)` after a space is a person without an instrument or role. A person's name that itself
+  ends in `(...)` therefore reads back as a credit. Writers SHOULD NOT put instrument players in `TIPL`. MediaMonkey
+  2024 deletes `PERFORMER` from `.opus` files when it saves them; in `.flac` files it joins the values into one field.
+- **Record label.** The label is stored in `TPUB` (Vorbis `LABEL`, MP4 `LABEL`). A writer MUST NOT put it in `TALB`,
+  which holds the album title.
+- **Confirmation gates.** A writer MUST use field ids as the tokens of `confirmation_gates` (`bpm:1; genre:2`). A reader
+  MUST also accept the tokens `BPM`, `Key`, `Genres`, `Moods` and `Occasions`, which older files carry, as `bpm`, `key`,
+  `genre`, `mood` and `dance`; when both spellings of one field are present, the field id wins. Every other token MUST
+  be kept as it is.
 - **Time unit.** Every time-valued field MUST be an integer number of milliseconds.
-- **Frozen frames.** An implementation MUST NOT rename the frozen on-disk frames (`SB-*`, `COMM:Songs-DB_*`)
-  on existing files; it reads and writes them under their existing names.
+- **Frozen frames.** An implementation MUST NOT rename a frame it does not own: the `COMM:Songs-DB_*` columns
+  and any private frame of another tool. It reads and writes them under their existing names.
+- **Private frames.** The owner of a private prefix MAY rename its own frames. Its reader MUST accept the new
+  name and every older name; the first non-empty frame wins, newest name first. Its writer MUST write the new
+  name and remove every older name of that frame in the same save. When two names hold different non-empty
+  values, the implementation SHOULD report the value it drops. A frame that records applied migrations is the
+  exception: the writer MUST store the union of the tokens of all names.
 - **Version stamp.** A writer that normalizes a file MUST set `sdts_version` (`TXXX:SDTS_VERSION`) to the SDTS
-  **spec version** it normalized under — a SemVer string equal to the `version` in
+  **spec version** it normalized under, a SemVer string equal to the `version` in
   [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml). A reader MUST
   treat a file whose `sdts_version` is lower than its own spec version as "needs migration", and SHOULD
   re-normalize before relying on derived fields.
 - **Tempo.** A writer MUST NOT place more than one value in `TBPM`; variable tempo is signalled by
-  `tempo_stability` and carried in the beat grid — never as a list or range in `TBPM`.
+  `tempo_stability` and carried in the beat grid, never as a list or range in `TBPM`.
+- **Artist country.** `artist_country` holds the country of each performer as an ISO 3166-1 alpha-2 code. Performers
+  from several countries give several values: a writer MUST write each country once, in the order of the artists. A
+  band counts as one performer, with the country it was formed or is based in. A search for a country MUST match a track
+  when any of its values is that country.
+- **Private fields.** The names `SDTS_*` belong to this standard: a tool MUST NOT write a name with that prefix that the
+  standard does not define. A tool that needs its own field MUST use its own prefix, with one name in every container
+  (`TXXX:NAME`, Vorbis `NAME`, `----:com.apple.iTunes:NAME`), and MUST NOT reuse the prefix of another tool or a
+  `COMM:Songs-DB_*` column that the standard maps. A private field MUST NOT change the meaning of an SDTS field.
+  One older private name has the prefix and stays: `SDTS_MM5_SYNC` of the reference implementation (Appendix B).
+- **Unknown content.** A reader MUST ignore an `SDTS_*` field it does not recognise, and an unrecognised token, grade or
+  trailing part inside a field it does recognise, and MUST still return every other field of the file. A writer MUST
+  leave a field it does not recognise unchanged. `reader/unknown-fields.json` holds the cases.
+- **Tempo bands.** A validator SHOULD report a track whose `bpm` is outside the
+  [bands](#tempo-bands-genre-dance) of all its dances and genres as a warning, and MUST NOT reject the track for it. A
+  consumer MUST NOT use a band to remove a dance from a track.
+- **Star ratings in Vorbis comments.** A `RATING` from 1 to 5 comes from a tool that counts whole stars; a reader SHOULD
+  read it as that many stars.
+- **Presentation of scales.** An application MAY show `energy` and `danceability` as half-stars, and SHOULD NOT show
+  `valence` as stars. The stored value stays the integer.
 - **Packs.** An implementation MAY support only a subset of dance packs (e.g. swing + blues), but MUST NOT
   emit dance values outside the packs it claims to support.
 
@@ -48,40 +117,40 @@ over **`active`** fields only:
 
 - A conforming reader/writer MUST read and write every `active` field according to its constraints in
   `validation/fields.json`.
-- A writer MUST NOT emit a `proposed` field — it has no on-disk home yet. A reader SHOULD ignore any `SDTS_*`
-  field it does not recognise (forward-compatibility) rather than reject the file.
+- A writer MUST NOT emit a `proposed` field under an `SDTS_*` name, because the name may still change. A `proposed`
+  field whose home is a standard frame (`lyric_language` in `TLAN`) MAY be written there.
 - Supporting a `proposed` field is OPTIONAL and experimental: it does not affect conformance, and the field
   MAY change or be dropped before it is promoted to `active` (see [versioning](versioning.md)).
 
 ### What conformance does not require
 
-Conformance is about the SDTS fields and the standard frames — **not** any one implementation's internals. A
+Conformance is about the SDTS fields and the standard frames: **not** any one implementation's internals. A
 conforming implementation is NOT required to produce or understand:
 
-- the reference implementation's private `SB-*` analysis caches (Appendix B) — the **Frozen frames** rule
-  above only means you MUST NOT *rename* an `SB-*` or `COMM:Songs-DB_*` frame you find on a file, **not** that
-  you must write one;
-- the `Sync/` baseline `SyncState` codec, the MediaMonkey `COMM:Songs-DB_*` mirror map, or any .NET API surface
-  — these are how the reference library is built, not what the standard mandates.
+- the reference implementation's private `FS_*` frames (Appendix B): the **Frozen frames** rule above only
+  means you MUST NOT *rename* such a frame or a `COMM:Songs-DB_*` frame you find on a file, **not** that you
+  must write one;
+- the `Sync/` baseline `SyncState` codec, the MediaMonkey `COMM:Songs-DB_*` mirror map, or any .NET API surface,
+  these are how the reference library is built, not what the standard mandates.
 
 Conformance is defined per spec version. Adding a field or a vocabulary term is an additive (minor) change
-that does not break a conforming implementation; removing or renaming one is breaking — see
+that does not break a conforming implementation; removing or renaming one is breaking, see
 [versioning](versioning.md).
 
 ## How to read each field
 
 Each field's own document (see the catalog below) carries these facets:
 
-- **Status** — `active` (used today, stored in a frozen on-disk frame) · `proposed` (new SDTS field, not yet written) · `frozen-legacy`.
-- **ID3 (now → proposed)** — the current frozen frame, then the portable `TXXX:SDTS_*` target. Frozen frames (`SB-*`, `COMM:Songs-DB_*`) are NOT renamed on existing files; where a real standard frame exists it stays canonical and `SDTS_*` is only a mirror (see [Conformance](#conformance)).
-- **Other tools** — how the concept maps across other taggers/players, and whether SDTS aligns with a de-facto name or is SDTS-specific. Full matrix in [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
-- **Authority** — the SDTS baseline vocabulary owns values · `sdts` owns schema/binding · `both` where they meet.
+- **Status**: `active` (written to files today; its name and shape are frozen) · `proposed` (new SDTS field; no `SDTS_*` tag is written for it yet) · `frozen-legacy`.
+- **ID3 (now → proposed)**: the current frozen frame, then the portable `TXXX:SDTS_*` target. Frozen frames (`COMM:Songs-DB_*`) are NOT renamed on existing files; where a real standard frame exists it stays canonical and `SDTS_*` is only a mirror (see [Conformance](#conformance)).
+- **Other tools**: how the concept maps across other taggers/players, and whether SDTS aligns with a de-facto name or is SDTS-specific. Full matrix in [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
+- **Authority**: the SDTS baseline vocabulary owns values · `sdts` owns schema/binding · `both` where they meet.
 
-A tagged file also carries standard music frames and reference-implementation–private analysis frames — catalogued in **Appendix A** and **Appendix B** below (the private ones are not part of the portable standard).
+A tagged file also carries standard music frames and reference-implementation–private analysis frames: catalogued in **Appendix A** and **Appendix B** below (the private ones are not part of the portable standard).
 
 ## Field-id naming
 
-A field id is a wire token — it keys the confirmation-gate ledger and every taxonomy-agnostic field map —
+A field id is a wire token (it keys the confirmation-gate ledger and every taxonomy-agnostic field map)
 so it is spelled by rule, not by ear:
 
 - **A field id names its dimension, in the SINGULAR.** `mood`, `genre`, `dance`, `theme`, `rhythmic_feel`.
@@ -89,16 +158,16 @@ so it is spelled by rule, not by ear:
   putting it in the name too duplicates a fact, and duplicated facts drift. A plural id would also imply the
   cardinality is part of the field's identity, when it is a property that could be widened.
 - **The plural is reserved for fields that are lists of composite RECORDS**, not repeated picks from a
-  dimension — `confirmation_gates` (field·version·hash triples) and `regions` (typed spans). There is no
+  dimension: `confirmation_gates` (field·version·hash triples) and `regions` (typed spans). There is no
   singular dimension behind those, so the plural carries information rather than repeating it.
-- **The C# property is plural where it is a collection** (`SdtsRecord.Dances`, `.Moods`, `.Themes`) — the
+- **The C# property is plural where it is a collection** (`SdtsRecord.Dances`, `.Moods`, `.Themes`): the
   id names the concept, the member names the container. That split is declared once in `gen_ids.py`'s
   `ACCESSOR_OVERRIDE`, not spelled per call site.
 - **Frames are frozen and out of scope.** `TXXX:SDTS_DANCES` stays plural after `dances` → `dance`: a frame
   description has no cardinality column, so on the wire the plural is the only signal that the value is a
   `; `-joined list. A field id and its frame are separate namespaces and may differ.
 - **A field id may differ from the dimension it binds** when the two genuinely disagree: `instrument_led`
-  binds the unified `instrument` dimension, and `dance` binds `dances` — plural there because that dimension
+  binds the unified `instrument` dimension, and `dance` binds `dances`, plural there because that dimension
   is the cross-pack union of every pack's dance list, and it is a user-facing key in overlay files.
 
 *History:* `dances` → `dance` and `routines` → `routine` were renamed under this rule while the SDTS ID3
@@ -108,94 +177,106 @@ would survive on disk while silently no longer matching the field.
 
 ## Field catalog
 
-Each field has its own document, **split by origin** into `fields/id3/` (real ID3-standard frames — incl.
-the **Original-\*** frames `TOPE`/`TOAL`/`TDOR` for covers & reissues — plus the SDTS fields that bind to
+Each field has its own document, **split by origin** into `fields/id3/` (real ID3-standard frames: incl.
+the **Original-\*** frames `TOPE`/`TOAL`/`TDOR` for covers & reissues and the source link `WOAS`, plus the SDTS fields that bind to
 one) and `fields/sdts/` (SDTS-defined fields). Generated from
 [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) (valid + invalid examples; counter-examples in
 `data/field-invalid-examples.yaml`):
 
 **→ [Field catalog index](fields/README.md)**
 
-Categories: Taxonomy — core (A) · Taxonomy — core (B) · Measured & confirmation ·
-Proposed — tempo & structure · Proposed — dance semantics · Proposed — content & provenance.
+Categories: Taxonomy: core (A) · Taxonomy: core (B) · Measured & confirmation ·
+Tempo & structure · Proposed, dance semantics · Proposed, content & provenance.
 
 Time unit: every time-valued field is **integer milliseconds** (matching `TLEN`, the beat grid, and `playback_start`/`playback_stop`); the unit lives in the field's type, not its name.
 
-> The field docs and the catalog index are **generated artifacts** — edit
+> The field docs and the catalog index are **generated artifacts**: edit
 > [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) and run `scripts/gen_field_docs.py`;
 > never hand-edit the files under `fields/`.
 
 ## Variable tempo (multiple BPMs)
 
-There is **no portable standard** for multiple / variable BPM: ID3 `TBPM` (and MP4 `tmpo`, Vorbis `BPM`, …) are single-value by definition — "the BPM of the MAIN PART of the audio". ID3's `SYTC` (synchronised tempo codes) and `MLLT` frames *could* carry a tempo map but are **dead letters** — no mainstream tagger/player reads or writes them (TagLib keeps them only as opaque blobs). DJ tools (Rekordbox, Serato, Traktor) capture variable tempo only in **proprietary per-track beatgrids stored outside the file**, and every one of them still surfaces a single headline BPM.
+There is **no portable standard** for multiple / variable BPM: ID3 `TBPM` (and MP4 `tmpo`, Vorbis `BPM`, …) are single-value by definition, "the BPM of the MAIN PART of the audio". ID3's `SYTC` (synchronised tempo codes) and `MLLT` frames *could* carry a tempo map but are **dead letters**: no mainstream tagger/player reads or writes them (TagLib keeps them only as opaque blobs). DJ tools (Rekordbox, Serato, Traktor) capture variable tempo only in **proprietary per-track beatgrids stored outside the file**, and every one of them still surfaces a single headline BPM.
 
 SDTS therefore notates a tempo-changing track as:
 
-1. **`bpm`** = the single dominant / main-section tempo — the value every tool and every sort relies on. Never a list or range inside `TBPM` (e.g. '120; 180' breaks every reader).
-2. **`tempo_stability`** = `tempo-change` (or `accelerando` / `drift`) — the explicit flag that the tempo varies. This is the heads-up a DJ needs before cueing it.
-3. **Full fidelity** lives in the **beat grid** (`SB-Beats` / `SB-Beatinfos`) — the complete tempo map; the instantaneous BPM at any point is derivable from beat spacing. This is exactly what DJ tools do with their proprietary grids; SDTS already carries its own.
-4. *(optional, if you want it queryable)* **`bpm_min` / `bpm_max`** — a coarse range to find or avoid wide-span tracks. Net-new (no standard for it); not yet a field — add only if the query need is real.
+1. **`bpm`** = the single dominant / main-section tempo: the value every tool and every sort relies on. Never a list or range inside `TBPM` (e.g. '120; 180' breaks every reader).
+2. **`tempo_stability`** = `tempo-change` (or `accelerando` / `drift`): the explicit flag that the tempo varies. This is the heads-up a DJ needs before cueing it.
+3. **Full fidelity** lives in the **beat grid** (`FS_BEATS` / `FS_BEAT_INFOS`): the complete tempo map; the instantaneous BPM at any point is derivable from beat spacing. This is exactly what DJ tools do with their proprietary grids; SDTS already carries its own.
+4. *(optional, if you want it queryable)* **`bpm_min` / `bpm_max`**: a coarse range to find or avoid wide-span tracks. Net-new (no standard for it); not yet a field: add only if the query need is real.
 
 Do **not** rely on `SYTC`/`MLLT` for interop (the single-value `TBPM` rule is normative under [Conformance](#conformance)).
 
 ## Tempo bands (genre & dance)
 
 Each genre carries a `bpm_range` and each dance a `tempo_min`/`tempo_max` in the baseline vocabulary
-(e.g. Lindy Hop 120–240, Balboa 180–300, the Blues genre 50–130). These are **advisory comfort bands** —
-the tempo range at which the genre/dance typically works on a social floor — **not** hard limits and
+(e.g. Lindy Hop 120–200, Balboa 180–300, the Blues genre 50–130). These are **advisory comfort bands**:
+the tempo range at which the genre/dance typically works on a social floor, **not** hard limits and
 **not** a corpus percentile. A `null` `bpm_range` means the genre is not floor music (tempo is not a
 meaningful axis for it).
 
-- A validator **SHOULD** treat a track whose `bpm` falls outside the union of its dances'/genres' bands as
-  a **warning** — an outlier worth a human glance (e.g. a half/double-time detection) — and **MUST NOT**
-  reject the track on that basis: legitimate tracks (half/double-time, edge tempos, multi-genre) routinely
+- A track whose `bpm` falls outside the union of its dances'/genres' bands is an outlier worth a human glance
+  (e.g. a half/double-time detection), not an error: legitimate tracks (half/double-time, edge tempos, multi-genre) routinely
   sit outside a single band.
+- **How a dance band is set.** The band holds the tempos at which ordinary social dancers dance a whole song in
+  comfort at an ordinary social evening. One test sets both ends, so a band is never strict at one end and generous at
+  the other. Extremes exist for every dance and stay outside: shows, contests, jam circles, the one very fast song at
+  the end of a night, and slow practice music. Each end is the widest value that two independent sources (teachers, DJs,
+  dance associations) give for social dancing, rounded to 5 BPM; a range that a source calls extended, advanced or
+  exceptional does not count. The `tempo_note` names the sources, and says so when the band is an estimate.
 - A dance band is a **typical social-floor band**, one per dance. Where a competition body codifies the
   dance (the ballroom pack: WDSF/WDC), the band is that competition tempo, recorded in the dance's
   `tempo_note`, and is narrower than social practice (a social Quickstep at 196 BPM is outside the
-  200–208 band and still a Quickstep). A consumer **MUST NOT** use a dance band to reject or remove a
-  dance from a track; it may use it to rank or to warn. A second, social band is not defined: no source
-  states one, and adding a field later is non-breaking.
+  200–208 band and still a Quickstep). A dance band serves to rank or to warn (the rule is
+  in [Conformance](#conformance)). A second, social band is not defined; adding
+  a field later is non-breaking.
 - The bands are guidance owned by the SDTS baseline vocabulary; a deployment that wants a tighter or looser band
   applies a [vocabulary customization](../model/vocabulary/README.md), not a spec change. The only hard
   tempo bound is the global `bpm` envelope (`min`/`max`) in `validation/fields.json`.
 
-## Perceptual scales — `rating`, `energy`, `valence`, `danceability`
+## Perceptual scales: `rating`, `energy`, `valence`, `danceability`
 
 These four perceptual fields carry a small ordinal scale, but they do **not** share one type: `rating` is the
 standard star rating, while `energy`, `valence` and `danceability` are a plain 1-10 integer.
 
-- **`rating`** is the **standard 5-star rating in half-star steps** — 11 levels (`0, 0.5, 1.0, … 5.0`), where
+- **`rating`** is the **standard 5-star rating in half-star steps**: 11 levels (`0, 0.5, 1.0, … 5.0`), where
   `0` = unrated. It is carried in the standard `POPM` frame (a single popularity byte on disk under owner
   `no@email`), **not** a `TXXX:SDTS_*` field: rating is `POPM`'s defined purpose, so re-minting a custom rating
   tag would shadow it and break every other tagger that reads `POPM`. Because a rating's value is a star
   count carried in `POPM` (not an SDTS field shape), `rating` is deliberately **not** in
-  `data/field-constraints.yaml` or the validation vectors — the POPM-byte ↔ half-star mapping is its contract.
+  `data/field-constraints.yaml` or the validation vectors: the POPM-byte ↔ half-star mapping is its contract.
+  In MP4 the same rating is the `rate` atom, and in Vorbis comments the `RATING` field: an integer 0-100 as text,
+  10 per half-star (3.5 stars = `70`). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
+  64, 118, 128, 186, 192, 242, 255; a reader takes the nearest step.
 - **`energy` / `valence` / `danceability`** are plain integers **1-10** in `TXXX:SDTS_*` (~5-6 = typical). Do
-  **not** copy POPM's 0-255 byte — that is a POPM serialization quirk (lossy, app-specific thresholds,
+  **not** copy POPM's 0-255 byte: that is a POPM serialization quirk (lossy, app-specific thresholds,
   over-granular). The free TXXX field stores the plain number (e.g. `7`), and the conformance vectors validate
   it as an integer in range.
 - **Orientation** differs by field and is part of each field's contract: `energy` and `danceability` run
-  1 = lowest → 10 = highest, while `valence` runs 1 = darkest → 10 = brightest — an *unsigned* axis, not a
+  1 = lowest → 10 = highest, while `valence` runs 1 = darkest → 10 = brightest, an *unsigned* axis, not a
   quality score, so a low valence is a dark record and not a bad one.
+- **Steps.** A field can describe every step of its scale (`scale` in
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml), shown
+  on the field's page). A step names something a person can check by listening, so two tagging sessions give
+  the same number; `scale_note` says what to rate and where the choice stays a judgement. No step refers to
+  BPM or to another scale.
 - **`energy` and `valence` are the two halves of one grid** and share the substrate of the mood vocabulary's
   own `energy`/`valence` axes, so a track's tagged coordinate and its moods' coordinates compare without
   rescaling. They stay **separate fields** rather than one packed value: a DJ tags, searches and sorts on
   drive and brightness independently, and either half is meaningful with the other absent. Discretising the
-  pair into a 3×3 or 5×5 grid is a **consumer** presentation choice — the standard stores the raw 1-10.
-- **Presentation:** `energy` / `danceability` MAY render as half-stars for a uniform UI (1 = ½★, 2 = 1★, … 10 =
-  5★); the *stored* value is the integer (canonical/presentation split). `rating` already is a star value.
-  `valence` SHOULD NOT use stars — a star run reads as better-to-worse, which its orientation is not.
+  pair into a 3×3 or 5×5 grid is a **consumer** presentation choice: the standard stores the raw 1-10.
+- **Presentation:** half-stars suit `energy` / `danceability` (1 = ½★, 2 = 1★, … 10 = 5★); `rating` already is a star
+  value. They do not suit `valence`: a star run reads as better-to-worse, which its orientation is not.
 - Applies only to NUMERIC perceptual fields. Categorical ordinals stay enums (e.g. `tempo_stability`, and the
   inline `dances` purity / `routines` fitness grades).
 
 ## Alignment with public vocabularies
 
-**→ [Vocabulary alignment](spec-alignment.md)** — how SDTS maps to Russell's affect model, the
+**→ [Vocabulary alignment](spec-alignment.md)**: how SDTS maps to Russell's affect model, the
 Spotify/Essentia audio features, Discogs/MusicBrainz genre spellings, MusicBrainz release types, and the
 recognised dance families (and where it deliberately diverges).
 
 ## Frame appendices
 
-**→ [Frame appendices](spec-frames.md)** — Appendix A (standard music frames passed through unchanged) and
-Appendix B (the reference-implementation–private `SB-*` frames a tagged file also carries).
+**→ [Frame appendices](spec-frames.md)**: Appendix A (standard music frames passed through unchanged) and
+Appendix B (the reference-implementation–private `FS_*` frames a tagged file also carries).

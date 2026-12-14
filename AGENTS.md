@@ -13,6 +13,9 @@ dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes
 python scripts/validate_data.py                  # data/ against schemas/ + vocabulary cross-checks
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/
 python scripts/gen_vocab_docs.py                 # data/vocabulary/ -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
+python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
+python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + example tracks + vocabulary -> docs/model/dances/
+python scripts/gen_feel_pages.py                # data/feel-pages.yaml + vocabulary -> docs/model/feels/ + docs/images/feels/
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
 python scripts/gen_overlay_schema.py             # schemas/sdvo.schema.json.in -> schemas/sdvo.schema.json + SdvoFormat.g.cs
@@ -22,9 +25,10 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 ## Generated output
 
-After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all five generators and commit their
+After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all eight generators and commit their
 output. `.github/workflows/ci.yml` regenerates and fails on `git diff`. Never hand-edit generated output:
-`docs/standard/fields/`, `docs/model/vocabulary/`, `conformance/vectors/validation/`,
+`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, the marked parts of `docs/README.md`,
+`conformance/vectors/validation/`,
 `schemas/sdvo.schema.json`, `dotnet/src/*/Generated/`.
 
 A value with a YAML source is generated, never hand-written: extend `scripts/gen_ids.py` or
@@ -45,7 +49,11 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `dotnet/src/SocialDanceTaggingStandard` | `SocialDanceTaggingStandard`: format-neutral model, `Sync/` mirror engine, `Validation/`, `Gates/`. No container dependency, no YAML dependency |
 | `dotnet/src/SocialDanceTaggingStandard.Taxonomy` | `SocialDanceTaggingStandard.Taxonomy`: compiled-in baseline vocabulary, alias and value resolution, overlays and profiles, path ingest. The only package that references YamlDotNet |
 | `dotnet/src/SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3`: ID3v2.4 binding over TagLibSharp. `SdtsFile` is the consumer gateway and exposes no TagLib type |
-| `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey`: mirror of SDTS fields to the `COMM:Songs-DB_*` columns |
+| `dotnet/src/SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4`: MP4 binding over TagLibSharp (`Mp4File`, `SdtsFile.OpenMp4`) |
+| `dotnet/src/SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis`: Vorbis comment binding over TagLibSharp for `.opus`, `.ogg` and `.flac` (`OggFile`, `FlacFile`, `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`) |
+| `dotnet/src/SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files`: opens a file by its extension (`SdtsFile.Open`, `AudioFileFormats`, extensible with a consumer's formats and record type). The only package that references all bindings |
+| `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey`: mirror of SDTS fields to MediaMonkey's columns (`COMM:Songs-DB_*` in MP3, `CUSTOMn` and `OCCASION` in MP4, Ogg and FLAC) |
+| `dotnet/src/Shared` | internal helpers compiled into `.Mp4` and `.Vorbis`, `MultiValueText.cs` also into `.Id3`; not a project |
 | `dotnet/tests` | xUnit test projects and `SocialDanceTaggingStandard.TestKit` |
 | `dotnet/samples` | `SocialDanceTaggingStandard.Samples` (usage scenarios), `SocialDanceTaggingStandard.ConsumerProbe` (compiles only if a consumer needs no TagLib type) |
 
@@ -54,6 +62,7 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 ## Frozen identities
 
 - Package ids and namespaces: `SocialDanceTaggingStandard`, `SocialDanceTaggingStandard.Taxonomy`, `SocialDanceTaggingStandard.Id3`,
+  `SocialDanceTaggingStandard.Mp4`, `SocialDanceTaggingStandard.Vorbis`, `SocialDanceTaggingStandard.Files`,
   `SocialDanceTaggingStandard.MediaMonkey`. Folder and `.csproj` names match the package ids.
 - The standard owns the name space `TXXX:SDTS_*`. One name serves three containers: ID3 `TXXX:SDTS_X`,
   Vorbis `SDTS_X`, MP4 `----:com.apple.iTunes:SDTS_X`.
@@ -61,10 +70,12 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
   defines no `SDTS_*` copy for it.
 - Legacy on-disk frames are never renamed: `COMM:Songs-DB_*` and `TXXX:Quality`
   (`dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated/MmColumns.g.cs`), `MusicMatch_Situation` and the sync-state key
-  `SDTS_MM5_SYNC` (`dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyFrames.cs`), `SB-*` (private analysis caches of
-  consumers, listed in `data/fields.yaml` under `reference_impl_private`; this repository does not write them).
+  `SDTS_MM5_SYNC` (`dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyFrames.cs`).
+- `FS_*` are private frames of the consumers, listed with their older names (`SG_*`, `SB-*`) in `data/fields.yaml`
+  under `reference_impl_private`; this repository does not write them. Their owner may rename them by the
+  Private frames rule (`docs/standard/spec.md` §Conformance).
 - The multi-value delimiter is `"; "`. A time value is an integer number of milliseconds.
-- A writer must not emit a field whose `status` is `proposed` (`docs/standard/spec.md` §Conformance levels).
+- A writer must not emit an `SDTS_*` tag of a field whose `status` is `proposed` (`docs/standard/spec.md` §Conformance levels).
 - Two independent version streams (`docs/standard/versioning.md`): the spec version is `version` in
   `data/fields.yaml` (also the `sdts_version` stamp and every vector's `suite_version`); the package
   version is `<Version>` in `dotnet/Directory.Build.props`.
@@ -76,7 +87,7 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 
 | Term | Meaning |
 |---|---|
-| binding | mapping of the format-neutral taxonomy to one tag container (ID3 today) |
+| binding | mapping of the format-neutral taxonomy to one tag container (ID3, MP4, Vorbis comments) |
 | canonical, mirror | in `Sync/`: the authoritative storage location of a field, and a second location kept in sync with it (for example a MediaMonkey column) |
 | pack | the dance values of one dance family; an implementation may enable a subset |
 | baseline | the vocabulary compiled into `SocialDanceTaggingStandard.Taxonomy` |
@@ -85,12 +96,16 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 
 ## Code rules
 
+- No em dash (U+2014) in a tracked file, generated output included: use a comma, a colon or a new sentence. A CI step
+  greps for it. The only exception is the root `.editorconfig`, a copy of a shared file.
 - Each kind of id has its own type (`FieldId`, `TagKey`, `Id3FrameId`, `Id3UserTextDescription`,
   `Id3CommentDescription`, `DimensionId`, `PackId`); a `FieldId` is not assignable where an `Id3FrameId` is
   expected. A bare literal such as `"COMM"` or `"Songs-DB_Custom7"` at a call site is a defect.
-- `dotnet/src/SocialDanceTaggingStandard.Id3` contains no MediaMonkey identifier in executable code; those live in
+- The container packages (`.Id3`, `.Mp4`, `.Vorbis`) contain no MediaMonkey identifier in executable code; those live in
   `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` (LIB-F-10).
-- A breaking API change in the four `dotnet/src` projects breaks downstream consumers that build them from
+- A change of the public API is recorded in the project's `PublicAPI.Unshipped.txt` (a removed member as
+  `*REMOVED*<line>`); a release moves the lines to `PublicAPI.Shipped.txt`.
+- A breaking API change in the `dotnet/src` projects breaks downstream consumers that build them from
   source. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
   `-p:SdtsArtifactsPath=<dir>` (`dotnet/Directory.Build.props`).
 - The root `.editorconfig` is the shared editor configuration; `dotnet/.editorconfig` adds analyzer

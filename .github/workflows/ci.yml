@@ -16,19 +16,25 @@ jobs:
       - uses: actions/checkout@v7
       - name: No private references in tracked files
         # A regenerated file must not silently reintroduce the private catalog path or the consumer name.
-        # (Legacy on-disk frame names Songs-DB_* / SB-* are interop facts and are intentionally kept.)
+        # (The on-disk frame names Songs-DB_* are interop facts and are intentionally kept.)
         run: |
           if git grep -nI -F -e 'M:\media' -e 'Songoulash' -- . ':!.github/workflows/ci.yml' ':!.gitlab-ci.yml' ; then
             echo "::error::a private reference is present in a tracked file"
             exit 1
           fi
+      - name: No em dash in tracked files
+        run: |
+          if git grep -nI "$(printf '\342\200\224')" -- . ':!.editorconfig' ; then
+            echo "::error::use a comma, a colon or a new sentence in place of the em dash"
+            exit 1
+          fi
       - name: Consumer probe names no TagLib type
         run: |
           if git grep -nI -E 'TagLib' -- 'dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe/*.cs' ; then
-            echo "::error::the consumer probe names a TagLib type — the SdtsFile gateway is leaking"
+            echo "::error::the consumer probe names a TagLib type, the SdtsFile gateway is leaking"
             exit 1
           fi
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: python -m pip install --upgrade pyyaml jsonschema
@@ -36,14 +42,27 @@ jobs:
         run: python scripts/validate_data.py
       - name: Generated docs + vectors are in sync with their sources
         # Generated docs/vectors are derived from data/fields.yaml + data/vocabulary/ (the hand-maintained
-        # normative value sets) — a stale commit must fail the build.
+        # normative value sets): a stale commit must fail the build.
         run: |
           python scripts/gen_field_docs.py
           python scripts/gen_vocab_docs.py
+          python scripts/gen_start_page.py
+          python scripts/gen_dance_pages.py
+          python scripts/gen_feel_pages.py
           python scripts/gen_conformance_vectors.py
           python scripts/gen_ids.py
           python scripts/gen_overlay_schema.py
-          git diff --exit-code docs/standard/fields docs/model/vocabulary conformance/vectors/validation schemas dotnet/src/SocialDanceTaggingStandard/Generated dotnet/src/SocialDanceTaggingStandard.Id3/Generated dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated
+          git add --intent-to-add .   # git diff ignores a new file otherwise
+          git diff --exit-code
+
+  secrets:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.30.1 git --redact --verbose --no-banner --no-color /repo
 
   dotnet:
     name: .NET build + test
@@ -59,7 +78,7 @@ jobs:
           global-json-file: dotnet/global.json
       - run: dotnet build dotnet/SocialDanceTaggingStandard.slnx -c Release
       - name: Verify formatting (.editorconfig)
-        # Formatting is OS-independent (LF enforced via .gitattributes) — check once on Linux.
+        # Formatting is OS-independent (LF enforced via .gitattributes): check once on Linux.
         if: matrix.os == 'ubuntu-latest'
         run: dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes --no-restore
       - run: dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build
@@ -69,7 +88,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: python -m pip install -r requirements-docs.txt

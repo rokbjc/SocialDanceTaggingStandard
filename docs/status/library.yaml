@@ -3,12 +3,12 @@
 # library that has no requirement id (LIB-ROADMAP-01, `release: post-v1.0`).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required behaviour exists; evidence is a file path.
-#   proven = met, and the named automated check passed when run on 2026-10-07 at commit 25b098b
-#            (clean clone, Windows, .NET SDK 10.0.401, Python 3.12).
+#   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
+#            (GitLab pipeline on Linux; the same checks on Windows, .NET SDK 10.0.401, Python 3.12).
 # Checks run: `dotnet build dotnet/SocialDanceTaggingStandard.slnx -c Release` (0 warnings, 0 errors);
-# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (496 passed, 0 failed);
+# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (685 passed, 0 failed);
 # `dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes --no-restore` (exit 0);
-# `dotnet pack dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (4 packages); `python scripts/validate_data.py` (exit 0);
+# `dotnet pack dotnet/SocialDanceTaggingStandard.slnx -c Release --no-build` (run for the tag v0.1.0-beta.3); `python scripts/validate_data.py` (exit 0);
 # the generators of the CI in-sync step followed by `git diff --exit-code` (exit 0);
 # `python -m mkdocs build --strict` (exit 0). The consumer solution was not built or tested.
 
@@ -48,12 +48,11 @@
 - id: LIB-F-04
   kind: requirement
   title: The Id3 binding reads and writes genres, moods, the canonical comment and TXXX:SDTS_* via typed accessors
-  status: met
+  status: proven
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard.Id3/Id3TaxonomyExtensions.cs, Id3UserTextSource.cs, Generated/SdtsFrames.g.cs.
-    CanonicalCommentTests (5), Id3ContainerFramesTests (5) and
-    Id3TagSourceTests.UserTextSource_OverLiveTag_RoundTrips passed. No test round-trips
-    GetGenres/SetGenres or GetMoods/SetMoods over a real tag, so the row is not "proven".
+    CanonicalCommentTests, Id3ContainerFramesTests.MultiValueText_IsOneValuePerString_ExceptTheLabel (a rendered and
+    reparsed tag) and Id3TagSourceTests.UserTextSource_OverLiveTag_RoundTrips passed on 2026-12-13.
   source: requirements/library.md
 
 - id: LIB-F-05
@@ -136,6 +135,59 @@
     TagLib type" (`git grep TagLib` over the probe) found no match.
   source: requirements/library.md
 
+- id: LIB-F-13
+  kind: requirement
+  title: The MP4 binding reads and writes a whole SDTS record through SdtsFile and names no TagLib type
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs; Mp4FileTests passed on 2026-12-13;
+    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
+  source: requirements/library.md
+
+- id: LIB-F-14
+  kind: requirement
+  title: The Vorbis comment binding reads and writes a whole SDTS record in .opus and .ogg and names no TagLib type
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisCommentFile.cs and OggFile.cs; OggFileTests passed on 2026-12-13;
+    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
+  source: requirements/library.md
+
+- id: LIB-F-15
+  kind: requirement
+  title: MediaMonkeyMirror syncs the SDTS fields with MediaMonkey's columns in MP4 and Ogg files
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyMirror.cs and Generated/MediaMonkeyNamedColumnMap.g.cs;
+    MediaMonkeyNamedColumnTests passed on 2026-12-13.
+  source: requirements/library.md
+
+- id: LIB-F-16
+  kind: requirement
+  title: Every container reads and writes credits, composers, lyricists and labels; an MP3 save keeps musician credits
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsContainer.cs and MusicianCreditSaveExtensions.cs,
+    dotnet/src/Shared/CreditFields.cs; MusicianCreditSaveTests, Mp4FileTests.Credits_AreOneJoinedAtomPerName and
+    OggFileTests.Credits_AreRepeatedFields passed on 2026-12-13.
+  source: requirements/library.md
+
+- id: LIB-F-17
+  kind: requirement
+  title: A consumer opens any supported file without naming its format and adds its own formats and record type
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Files/AudioFileFormats.cs; AudioFileFormatsTests passed on 2026-12-13.
+  source: requirements/library.md
+
+- id: LIB-F-18
+  kind: requirement
+  title: The Vorbis comment binding reads and writes a whole SDTS record in .flac
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/FlacFile.cs; FlacFileTests passed on 2026-12-13.
+  source: requirements/library.md
+
 - id: LIB-N-01
   kind: requirement
   title: The generated compile-time catalogs agree with the runtime-loaded vocabulary value for value
@@ -151,7 +203,7 @@
   status: met
   evidence: >-
     dotnet/src/*/*.csproj all set net8.0; dotnet/src/SocialDanceTaggingStandard/SocialDanceTaggingStandard.csproj has no PackageReference; the packed
-    SocialDanceTaggingStandard 0.1.0 nuspec lists no dependency, Id3 and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
+    SocialDanceTaggingStandard 0.1.0 nuspec lists no dependency, Id3, Mp4, Vorbis and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
     YamlDotNet 18.0.0. The Release build succeeded.
   source: requirements/library.md
 
@@ -190,13 +242,11 @@
 - id: LIB-N-06
   kind: requirement
   title: 0 warnings, dotnet format clean, fully tested and CI-gated
-  status: partial
+  status: proven
   evidence: >-
-    Local run: Release build 0 warnings and 0 errors, `dotnet format --verify-no-changes` exit 0, 496 tests
-    passed, validate_data.py and the in-sync gate clean. Open: the CI step "No private references in tracked
-    files" (.github/workflows/ci.yml) fails at this commit - its `git grep` matches CHANGELOG.md,
-    data/vocabulary/packs/blues/dances.yaml and two generated files in dotnet/src/SocialDanceTaggingStandard.Taxonomy/Generated/ -
-    so the data job would not pass. No CI run exists to cite (no git remote is configured).
+    Local run on 2026-12-13: Release build 0 warnings and 0 errors, `dotnet format --verify-no-changes` exit 0, all tests
+    passed. The GitLab pipelines of dev-local at commit 13d248c and of the tag v0.1.0-beta.3 succeeded (validate, generated files in sync,
+    build, format, test, docs).
   source: requirements/library.md
 
 - id: LIB-N-07
@@ -211,21 +261,21 @@
 - id: LIB-N-08
   kind: requirement
   title: No secrets committed, data parsed and never executed, dependency licenses documented
-  status: partial
+  status: met
   evidence: >-
-    NOTICE.md records TagLibSharp 2.3.0 (LGPL-2.1-or-later) and YamlDotNet 18.0.0 (MIT), matching the csproj
-    files; `git grep` finds no dynamic-code API in dotnet/src. No secret scanner was run (none is installed
-    or wired into CI); a pattern grep over the tracked files at this commit found nothing.
+    NOTICE.md records TagLibSharp 2.3.0 (LGPL-2.1-or-later) and YamlDotNet 18.0.0 (MIT), matching the csproj files;
+    `git grep` finds no dynamic-code API in dotnet/src. The CI job "secrets" scanned all 286 commits with
+    gitleaks 8.30.1 at commit 13d248c and found nothing; .gitleaks.toml accepts only the vocabulary names in dsl_key.
   source: requirements/library.md
 
 - id: LIB-N-09
   kind: requirement
   title: The library declares a public API and follows SemVer
-  status: partial
+  status: proven
   evidence: >-
-    PackageId in each dotnet/src/*/*.csproj and `<Version>0.1.0-beta.1</Version>` in dotnet/Directory.Build.props;
-    SemVer rules in docs/standard/versioning.md. No public-API baseline or analyzer exists and no public-API
-    review record was found.
+    PublicAPI.Shipped.txt in each dotnet/src project lists the public API of 0.2.0-beta.1 and later changes are in
+    PublicAPI.Unshipped.txt; Microsoft.CodeAnalysis.PublicApiAnalyzers fails the build on a member that is missing from
+    the lists or from the code (RS0016, RS0017 as errors). SemVer rules in docs/standard/versioning.md.
   source: requirements/library.md
 
 - id: LIB-N-10
@@ -233,8 +283,7 @@
   title: Each package ships as a NuGet package with description and license, restorable from public sources
   status: met
   evidence: >-
-    `dotnet pack` produced SocialDanceTaggingStandard, SocialDanceTaggingStandard.Taxonomy, SocialDanceTaggingStandard.Id3 and SocialDanceTaggingStandard.MediaMonkey
-    0.1.0 (.nupkg and .snupkg), each with a description, license Apache-2.0 and README.md; metadata in
+    `dotnet pack` produced all seven packages (.nupkg and .snupkg), each with a description, license Apache-2.0 and README.md; metadata in
     dotnet/Directory.Build.props; no nuget.config with a private feed is tracked.
   source: requirements/library.md
 
@@ -256,13 +305,3 @@
     CI job "Docs site (mkdocs --strict)" (.github/workflows/ci.yml) reproduced locally with mkdocs 1.6.1 and
     mkdocs-material 9.7.6: `python -m mkdocs build --strict`, exit 0.
   source: requirements/library.md
-
-- id: LIB-ROADMAP-01
-  kind: requirement
-  title: Vorbis and MP4 bindings (`.Vorbis` / `.Mp4` packages) via the cross-format triangle
-  status: gap
-  release: post-v1.0
-  evidence: >-
-    README.md §"Non-goals & roadmap" ("`.Vorbis` / `.Mp4` bindings via the cross-format triangle").
-    dotnet/src holds SocialDanceTaggingStandard, SocialDanceTaggingStandard.Id3, SocialDanceTaggingStandard.MediaMonkey and SocialDanceTaggingStandard.Taxonomy only; no Vorbis or MP4 project exists.
-  source: README.md

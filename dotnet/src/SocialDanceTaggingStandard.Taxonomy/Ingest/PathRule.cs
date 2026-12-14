@@ -10,13 +10,14 @@ public enum RatingScale
     Linear,
 }
 
-/// <summary>What an unrecognised trailing token does. v1 never guesses a dimension for it.</summary>
+/// <summary>What an unrecognised trailing token does. Every policy reports it in <see cref="PathCapture.Unmapped"/>
+/// and never guesses a dimension for it.</summary>
 public enum UnknownTokenPolicy
 {
     /// <summary>Leave it in the title; surface it via the token audit (the default).</summary>
     Flag,
 
-    /// <summary>Same as <see cref="Flag"/> for v1 (no per-file guessing). Reserved for a future strict-tail mode.</summary>
+    /// <summary>The same result as <see cref="Flag"/>; kept because stored profiles name it.</summary>
     Keep,
 }
 
@@ -27,7 +28,7 @@ public sealed record PlusRunRating(string To = "rating", RatingScale Scale = Rat
 public sealed record YearExtractor(string To = "recording_year", string Pattern = @"\b(19|20)\d{2}\b");
 
 /// <summary>One tail-token mapping: a recognised token means a value in a dimension. Doubles as the
-/// recogniser — a trailing token is "tail" iff it appears here (case-insensitive).</summary>
+/// recogniser: a trailing token is "tail" iff it appears here (case-insensitive).</summary>
 public sealed record PathCode(string Token, string ToDimension, string ToValue);
 
 /// <summary>

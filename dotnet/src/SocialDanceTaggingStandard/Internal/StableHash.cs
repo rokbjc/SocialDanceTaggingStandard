@@ -9,7 +9,7 @@ namespace SocialDanceTaggingStandard.Internal;
 /// <para>
 /// Stable across processes, runs, AND languages (unlike <see cref="string.GetHashCode()"/>, which is
 /// randomized). Null and empty hash to the same sentinel, so "absent" round-trips cleanly. This is a
-/// normative cross-language algorithm — see <c>docs/standard/stable-hash.md</c>; any port (Python/TS)
+/// normative cross-language algorithm, see <c>docs/standard/stable-hash.md</c>; any port (Python/TS)
 /// MUST match it byte-for-byte or 3-way sync silently breaks.
 /// </para>
 /// </summary>

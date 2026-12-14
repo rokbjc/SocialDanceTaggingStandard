@@ -3,9 +3,9 @@ using System.Text.Json.Serialization;
 namespace SocialDanceTaggingStandard.Validation;
 
 /// <summary>
-/// Machine-checkable constraints for one field — the value contract the prose <c>allowed_values</c>
+/// Machine-checkable constraints for one field: the value contract the prose <c>allowed_values</c>
 /// describes. Authored in <c>data/field-constraints.yaml</c> and embedded in the validation conformance
-/// vectors; consumed by <see cref="FieldValidator"/>. Per-value only — vocabulary membership
+/// vectors; consumed by <see cref="FieldValidator"/>. Per-value only: vocabulary membership
 /// and cross-field rules are out of scope.
 /// </summary>
 /// <remarks>
@@ -54,7 +54,7 @@ public abstract record ValueListConstraints : FieldConstraints
 /// <summary>
 /// A term from a controlled vocabulary. A present <see cref="Values"/> set is intrinsic and closed; when it
 /// is omitted the value set is owned by the taxonomy vocabulary layer (out of scope for this per-value
-/// validator) and only the shape — inline <c>:grade</c> tokens and an optional trailing <c>?</c> marker —
+/// validator) and only the shape, inline <c>:grade</c> tokens and an optional trailing <c>?</c> marker,
 /// is checked here.
 /// </summary>
 public sealed record EnumConstraint : ValueListConstraints
@@ -74,10 +74,13 @@ public sealed record StringConstraint : ValueListConstraints
 {
     /// <summary>Full-match regex each value (part) must satisfy.</summary>
     public string? Pattern { get; init; }
+
+    /// <summary>Whether no value may occur twice in a multi value.</summary>
+    public bool Unique { get; init; }
 }
 
 /// <summary>
-/// A structured token (e.g. a <c>confirmation_gates</c> entry) whose shape — not membership — is pinned by
+/// A structured token (e.g. a <c>confirmation_gates</c> entry) whose shape, not membership, is pinned by
 /// <see cref="Pattern"/>; each part must match fully.
 /// </summary>
 public sealed record CompositeConstraint : ValueListConstraints

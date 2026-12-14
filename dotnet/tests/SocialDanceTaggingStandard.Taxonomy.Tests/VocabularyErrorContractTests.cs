@@ -83,7 +83,7 @@ public sealed class VocabularyErrorContractTests
     public void TryLoadDefault_CollidingOverlay_IsFalse()
     {
         // "Swing" is another genre's canonical, so this alias could never have resolved. Building
-        // the dimension rejects it — and an unusable overlay is "no overlay" here, not an exception.
+        // the dimension rejects it, and an unusable overlay is "no overlay" here, not an exception.
         var file = WriteTemp(
             """
             add_aliases:

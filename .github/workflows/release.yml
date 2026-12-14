@@ -5,7 +5,7 @@ name: Release
 # notes, and (stable tags only) publishes the packages to nuget.org.
 #
 # Pre-release tags (a SemVer identifier after the '-') are marked as a GitHub pre-release and are NOT
-# pushed to nuget.org — the packages are still built and attached to the GitHub Release for trial.
+# pushed to nuget.org: the packages are still built and attached to the GitHub Release for trial.
 # Stable publishing needs one repository secret: NUGET_API_KEY (nuget.org push key).
 
 on:

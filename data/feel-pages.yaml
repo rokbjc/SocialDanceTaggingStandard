@@ -1,0 +1,851 @@
+# The hand-written part of a rhythmic feel page (scripts/gen_feel_pages.py): every feel of the vocabulary has one entry.
+# `bpm`: the tempo at which the pattern starts to play. `listen` completes the sentence "Listen for: ...".
+# `lanes`: one instrument each. `key: true` = it makes the feel; the others accompany it and can differ from song to song.
+# `hits`: one character for each step (beats_per_bar x bars x steps_per_beat): X loud, x soft, - the stroke goes on,
+# . silence. `notes`: one MIDI number, or a list for a chord, for each stroke of a bass, piano or guitar.
+# `record`: what to listen to in the recording that data/vocabulary/core/rhythmic_feel.yaml names.
+
+- feel: "Jazz Swing 8ths"
+  bpm: 168
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The basic feel of the swing era: a light, bouncing long and short over four even beats."
+  listen: "ding, ding-a, ding, ding-a on the cymbal, light and without a hard clap."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Shuffle", how: "heavier, with a hard clap on 2 and 4"}
+  - {feel: "Straight 4", how: "the notes between the beats are even"}
+  lanes:
+  - {name: "Ride cymbal", role: "the swinging pattern that leads the band", voice: ride, key: true, hits: "X-- X-x X-- X-x", words: ["ding", "ding", "a"]}
+  - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: hat, key: true, hits: "... x-- ... x--", words: ["chick"]}
+  - {name: "Double bass", role: "walks evenly, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 48]}
+  - {name: "Bass drum", role: "a soft pulse, almost only felt", voice: kick, key: false, hits: "x-- x-- x-- x--"}
+  record: "A Lindy Hop favourite. Listen to the cymbal and to the even double bass under it."
+
+- feel: "Walking 4"
+  bpm: 160
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The double bass plays one note on every beat and moves up and down like somebody walking. Four even steps in every bar carry the dancers forward."
+  listen: "the low notes, one on each beat and all equally strong. The bass almost never stops or skips a beat."
+  length: "One bar (4 beats) is drawn. The four orange notes fill it once, and the bass usually chooses new notes in the next bar."
+  unlike:
+  - {feel: "Two-Beat", how: "the bass plays only on 1 and 3"}
+  - {feel: "Stride", how: "low notes and chords take turns in the left hand of a piano"}
+  - {feel: "Jazz Swing 8ths", how: "the name for the long and short notes on top, often heard together with a walking bass"}
+  lanes:
+  - {name: "Double bass", role: "one new note on each beat", voice: bass, key: true, hits: "X-- X-- X-- X--", notes: [41, 45, 48, 50], words: ["walk"]}
+  - {name: "Rhythm guitar", role: "a short soft chord on every beat", voice: guitar, key: false, hits: "x.. x.. x.. x..", notes: [[53, 57, 62], [53, 57, 62], [53, 57, 62], [53, 57, 62]]}
+  - {name: "Hi-hat", role: "the light swing on top", voice: hat, key: false, hits: "x.. X.x x.. X.x"}
+  - {name: "Bass drum", role: "a soft pulse, almost only felt", voice: kick, key: false, hits: "x.. x.. x.. x.."}
+  record: "Listen under the piano at the start and count four even notes in the double bass. The rhythm guitar marks the same four beats with short chords."
+
+- feel: "Shuffle"
+  bpm: 120
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A heavy, bouncing groove: every beat is split into a long and a short part. It is the backbone of jump blues and Chicago blues."
+  listen: "long, short, long, short in the hi-hat, and a hard snare on 2 and 4. Clap with it."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Jazz Swing 8ths", how: "lighter, with less weight on 2 and 4"}
+  - {feel: "Boogie Shuffle", how: "a rolling left hand or bass carries it, eight notes in every bar"}
+  lanes:
+  - {name: "Hi-hat", role: "the uneven long and short", voice: hat, key: true, hits: "x-x x-x x-x x-x", words: ["long", "short"]}
+  - {name: "Snare drum", role: "the clap on 2 and 4", voice: snare, key: true, hits: "... X-- ... X--", words: ["CLAP"]}
+  - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: false, hits: "X-- ... X-- ..."}
+  - {name: "Double bass", role: "the even beat under the uneven hi-hat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 47]}
+  record: "Listen to the opening: long, short, long, short from the first bars. The groove changes for a while in the middle."
+
+- feel: "Boogie Shuffle"
+  bpm: 144
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A low line rolls without a stop, eight notes in every bar. It is the motor of boogie-woogie, and players usually swing the notes a little or a lot."
+  listen: "the low notes that climb and come back down, two for every beat, and never pause."
+  length: "One bar (4 beats) is drawn. The orange pattern is eight notes long and fills it once."
+  unlike:
+  - {feel: "Shuffle", how: "the drums carry the long and short, not a rolling low line"}
+  - {feel: "Walking 4", how: "the bass plays four notes in a bar, not eight"}
+  - {feel: "Jump Shuffle", how: "horns and a hard clap lead, over a walking bass"}
+  lanes:
+  - {name: "Piano, left hand", role: "eight low notes in every bar", voice: piano, key: true, hits: "X-x X-x X-x X-x", notes: [36, 40, 43, 45, 46, 45, 43, 40], words: ["1", "2", "3", "4", "5", "6", "7", "8"]}
+  - {name: "Hi-hat", role: "follows the same long and short", voice: hat, key: false, hits: "x.x x.x x.x x.x"}
+  - {name: "Snare drum", role: "a light stroke on 2 and 4", voice: snare, key: false, hits: "... x.. ... x.."}
+  - {name: "Bass drum", role: "a soft even pulse", voice: kick, key: false, hits: "x.. x.. x.. x.."}
+  record: "The right hand plays a tune that many people know, and the left hand rolls on under it without a pause. Follow the left hand: two notes for every step."
+
+- feel: "Slow Drag"
+  bpm: 60
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A very slow long and short, played softly and a little late. It leaves a lot of room between the beats for close, quiet blues dancing."
+  listen: "a late, soft short note just before each beat, and a quiet click on 2 and 4."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Compound Triplet", how: "all three small notes of each beat are played, so the beat rolls"}
+  - {feel: "Blues Shuffle", how: "faster and bouncier, with a firm clap on 2 and 4"}
+  lanes:
+  - {name: "Hi-hat", role: "the slow long and short", voice: hat, key: true, hits: "x.x x.x x.x x.x", words: ["long", "short"]}
+  - {name: "Snare drum, edge", role: "a soft click on 2 and 4", voice: rim, key: true, hits: "... x.. ... x..", words: ["click"]}
+  - {name: "Double bass", role: "one long note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 47]}
+  - {name: "Bass drum", role: "a soft step on 1 and 3", voice: kick, key: false, hits: "x.. ... x.. ..."}
+  record: "A slow blues with a small band, at about 66 beats per minute. Count four slow beats with the bass and listen for the short note that comes just before the next beat."
+
+- feel: "Compound Triplet"
+  bpm: 72
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "Every slow beat is filled with three equal notes, so the music rolls and sways. You know it from 1950s ballads, gospel and slow blues."
+  listen: "one-two-three, one-two-three in the high piano notes. You can count all three notes of every beat."
+  length: "One bar (4 beats) is drawn. The orange pattern is one beat long and fits into it four times."
+  unlike:
+  - {feel: "Slow Drag", how: "the middle note of each three is missing, so you hear long and short"}
+  - {feel: "Shuffle", how: "faster and bouncier, also without the middle note"}
+  - {feel: "Waltz", how: "three beats in a bar, not three small notes in each of four beats"}
+  lanes:
+  - {name: "Piano, right hand", role: "three equal notes on every beat", voice: piano, key: true, hits: "Xxx Xxx Xxx Xxx", notes: [[59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67]], words: ["1", "2", "3"]}
+  - {name: "Ride cymbal", role: "the same three notes, softly", voice: ride, key: true, hits: "xxx xxx xxx xxx"}
+  - {name: "Double bass", role: "long notes with a small push before 2 and 4", voice: bass, key: false, hits: "X-x X-- X-x X--", notes: [43, 43, 47, 50, 50, 47]}
+  - {name: "Snare drum", role: "marks 2 and 4", voice: snare, key: false, hits: "... x.. ... x.."}
+  - {name: "Bass drum", role: "a step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
+  record: "From the opening, the right hand of the piano plays three equal notes on every beat. Tap them with your fingers and step on the first of each three."
+
+- feel: "Stride"
+  bpm: 160
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "One piano does the work of a whole band. The left hand jumps between a low bass note on 1 and 3 and a chord higher up on 2 and 4."
+  listen: "low, high, low, high in the left hand, like big steps, while the right hand plays the tune."
+  length: "One bar (4 beats) is drawn. The orange pattern of low note and chord fits into it twice."
+  unlike:
+  - {feel: "Two-Beat", how: "the same low and high, but shared between the instruments of a band"}
+  - {feel: "Walking 4", how: "a bass note on every beat, without the jump to a chord"}
+  lanes:
+  - {name: "Left hand, low", role: "a deep note on 1 and 3", voice: piano, key: true, hits: "X-. ... X-. ...", notes: [[36, 48], [31, 43]], words: ["low"]}
+  - {name: "Left hand, chord", role: "a jump up to a chord on 2 and 4", voice: piano, key: true, hits: "... X-. ... X-.", notes: [[55, 60, 64], [55, 59, 65]], words: ["high"]}
+  - {name: "Right hand", role: "the tune", voice: piano, key: false, hits: "x-X --x X-- x-X", notes: [76, 79, 81, 79, 76, 74]}
+  record: "There is only a piano, so nothing covers the left hand. Follow the fast change between the low notes and the chords under the running right hand."
+
+- feel: "Backbeat"
+  bpm: 118
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "The basic beat of rock, soul and pop: four even beats with a loud snare on 2 and 4. The notes between the beats are even, not long and short."
+  listen: "a loud clap of the snare on 2 and 4. If your hands want to clap there, it is a backbeat."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Shuffle", how: "also claps on 2 and 4, but the notes between are long and short"}
+  - {feel: "Straight 4", how: "even as well, but without the loud 2 and 4"}
+  lanes:
+  - {name: "Snare drum", role: "the loud clap on 2 and 4", voice: snare, key: true, hits: ".. X. .. X.", words: ["CLAP"]}
+  - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: true, hits: "X. .. X. ..", words: ["boom"]}
+  - {name: "Hi-hat", role: "even notes, two in each beat", voice: hat, key: false, hits: "xx xx xx xx"}
+  - {name: "Bass", role: "a simple line, different in every song", voice: bass, key: false, hits: "X- .x X- x-", notes: [40, 40, 43, 45]}
+  record: "After the short opening by the horns, wait for the snare on 2 and 4. It comes a tiny bit late, and this makes the beat feel heavy and relaxed."
+
+- feel: "Straight 4"
+  bpm: 112
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "Every beat is split into two equal halves, so nothing swings. In disco and electronic dance music the bass drum also plays on all four beats."
+  listen: "the bass drum on every beat and the even ticking above it, as regular as a clock."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it four times, once in every beat."
+  unlike:
+  - {feel: "Jazz Swing 8ths", how: "the notes between the beats come late, as long and short"}
+  - {feel: "Backbeat", how: "the snare drum on 2 and 4 leads, here the bass drum marks all four beats equally"}
+  lanes:
+  - {name: "Bass drum", role: "the same stroke on every beat", voice: kick, key: true, hits: "X. X. X. X.", words: ["boom"]}
+  - {name: "Hi-hat", role: "even notes, open and louder between the beats", voice: openhat, key: true, hits: "xX xX xX xX", words: ["t", "tss"]}
+  - {name: "Snare drum", role: "marks 2 and 4", voice: snare, key: false, hits: ".. X. .. X."}
+  - {name: "Bass guitar", role: "jumps between low and high", voice: bass, key: false, hits: "XX XX XX XX", notes: [40, 52, 40, 52, 45, 57, 45, 57]}
+  record: "Put a step on every stroke of the bass drum, four in each bar. The notes between your steps stay even, so nothing in the beat swings."
+
+- feel: "Waltz"
+  bpm: 88
+  beats_per_bar: 3
+  bars: 1
+  steps_per_beat: 2
+  about: "Music in threes: one strong beat and two light ones. The bass plays on 1, and the chords answer on 2 and 3."
+  listen: "one, two, three, one, two, three, with the weight on one. The low note tells you where each bar begins."
+  length: "One bar (3 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Viennese Waltz", how: "about twice as fast, made for turning without a stop"}
+  - {feel: "Tango Vals", how: "the Argentine form, faster and played by a tango orchestra"}
+  - {feel: "Compound Triplet", how: "also counts in threes, but inside each beat, with four beats in a bar"}
+  lanes:
+  - {name: "Double bass", role: "the low note on 1", voice: bass, key: true, hits: "X- -- -.", notes: [43], words: ["ONE"]}
+  - {name: "Piano or guitar", role: "two light chords on 2 and 3", voice: piano, key: true, hits: ".. x. x.", notes: [[59, 62, 67], [59, 62, 67]], words: ["two", "three"]}
+  - {name: "Snare drum with brushes", role: "a soft touch on 2 and 3", voice: brush, key: false, hits: ".. x. x."}
+  - {name: "Ride cymbal", role: "one light stroke on each beat", voice: ride, key: false, hits: "x- x- x-"}
+  record: "Slow and plain, so you can count along at once. Find the low note on 1 and the two light strokes on 2 and 3."
+
+- feel: "Two-Beat"
+  bpm: 200
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "A bouncing oom-pah from the time before swing. The bass plays on 1 and 3, and the banjo or another chord instrument answers on 2 and 4."
+  listen: "oom, pah, oom, pah. The low note comes first and the short chord answers it."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Walking 4", how: "the bass plays on all four beats, so the music runs more smoothly"}
+  - {feel: "Stride", how: "one piano plays both the low notes and the chords"}
+  - {feel: "Two-step", how: "a similar bass, but in country music with a steady snare drum"}
+  lanes:
+  - {name: "Tuba or double bass", role: "the low note on 1 and 3", voice: bass, key: true, hits: "X. .. X. ..", notes: [48, 43], words: ["oom"]}
+  - {name: "Banjo", role: "the short answer on 2 and 4", voice: guitar, key: true, hits: ".. X. .. X.", notes: [[60, 64, 67], [60, 64, 67]], words: ["pah"]}
+  - {name: "Bass drum", role: "plays together with the bass", voice: kick, key: false, hits: "X. .. X. .."}
+  - {name: "Woodblock", role: "a dry click together with the banjo", voice: woodblock, key: false, hits: ".. x. .. x."}
+  record: "A polka shows the pattern very plainly. Listen under the tune: the bass plays the low note and a short chord answers it."
+
+- feel: "Latin Clave"
+  bpm: 188
+  beats_per_bar: 4
+  bars: 2
+  steps_per_beat: 2
+  about: "An Afro-Cuban pattern of five strokes over two bars. The whole band arranges itself around it."
+  listen: "three strokes, then two, on the wooden sticks. The distances between them are uneven."
+  length: "Two bars are drawn, because the orange pattern takes 8 beats: three strokes in the first bar, two in the second."
+  unlike:
+  - {feel: "Habanera", how: "a bass figure that repeats in every bar"}
+  - {feel: "Bossa Nova", how: "Brazilian, with a different pattern"}
+  lanes:
+  - {name: "Claves", role: "the pattern that all the others follow", voice: clave, key: true, hits: "X- -X -- X- .. X- X- --", words: ["1", "2", "3", "1", "2"]}
+  - {name: "Congas", role: "a steady pattern, two open tones end each bar", voice: conga, key: false, hits: "x- X- x- XX x- X- x- XX"}
+  - {name: "Bass", role: "plays ahead of the beat and pushes forward", voice: bass, key: false, hits: ".. .X -- X- -- .X -- X-", notes: [50, 43, 50, 43]}
+  record: "Listen to the opening. Later in the song the pattern starts with the two strokes instead of the three."
+
+- feel: "Habanera"
+  bpm: 100
+  beats_per_bar: 2
+  bars: 1
+  steps_per_beat: 4
+  about: "A short bass figure from 19th century Cuba that repeats in every bar. Today dancers know it best from milonga, the quick sister of tango."
+  listen: "four bass notes in every bar, DUM, da DUM dum: a long one, then a quick one that falls into the second beat."
+  length: "One bar (2 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Milonga con Traspié", how: "the same bass, with extra accents between the beats"}
+  - {feel: "Latin Clave", how: "five strokes over two bars, not four notes in one bar"}
+  - {feel: "Tango Marcato", how: "marks every beat evenly"}
+  lanes:
+  - {name: "Bass", role: "the figure that gives the feel its name", voice: bass, key: true, hits: "X--x X-X-", notes: [38, 45, 50, 45], words: ["DUM", "da", "DUM", "dum"]}
+  - {name: "Guitar", role: "often doubles the figure with chords", voice: guitar, key: false, hits: "x..x x.x.", notes: [[57, 62, 65], [57, 62, 65], [57, 62, 65], [57, 62, 65]]}
+  - {name: "Piano", role: "light chords between the beats", voice: piano, key: false, hits: "..x. ..x.", notes: [[62, 65, 69], [62, 65, 69]]}
+  record: "A slow milonga that many teachers use for beginners. Follow the low notes under the tune and look for the same uneven figure again and again. The tempo leaves time to count it."
+
+- feel: "Bossa Nova"
+  bpm: 132
+  beats_per_bar: 4
+  bars: 2
+  steps_per_beat: 2
+  about: "A soft, flowing feel from Brazil that grew out of samba. The bass is calm and even, and quiet guitar chords fall around it in an uneven pattern."
+  listen: "the dry click on the rim of the snare and the guitar chords, which often come just before or after the beat."
+  length: "Two bars are drawn, because the orange pattern takes 8 beats: three strokes in the first bar, two in the second."
+  unlike:
+  - {feel: "Samba (Batucada)", how: "its loud parent, played by many drums"}
+  - {feel: "Latin Clave", how: "Cuban, harder, and the last stroke comes earlier"}
+  - {feel: "Straight 4", how: "even too, but without the repeating pattern of the guitar"}
+  lanes:
+  - {name: "Rim of the snare", role: "five light clicks over two bars", voice: rim, key: true, hits: "X..X ..X. ..X. .X..", words: ["1", "2", "3", "1", "2"]}
+  - {name: "Guitar, fingers", role: "soft chords, here together with the clicks", voice: guitar, key: true, hits: "x--x --x- ..x- -x--", notes: [[60, 64, 67], [60, 64, 67], [60, 64, 67], [60, 64, 67], [60, 64, 67]]}
+  - {name: "Guitar, thumb, or bass", role: "calm low notes on 1 and 3", voice: bass, key: false, hits: "X--- x--- X--- x---", notes: [45, 40, 45, 40]}
+  - {name: "Shaker or hi-hat", role: "even and quiet, two in each beat", voice: shaker, key: false, hits: "xxxx xxxx xxxx xxxx"}
+  record: "A lively bossa nova that works on a dance floor. Listen to the guitar behind the voice: its short chords dodge the beat while the bass stays calm."
+
+- feel: "Second Line"
+  bpm: 110
+  beats_per_bar: 4
+  bars: 2
+  steps_per_beat: 2
+  about: "The street parade beat of New Orleans. A big bass drum marches on, and the snare drum dances around it and lands hard on the last beat of every second bar."
+  listen: "the uneven snare strokes against the steady bass drum, and the heavy accent on the last beat before everything starts again."
+  length: "Two bars (8 beats) are drawn, because the snare pattern needs both. It starts on 2 and ends on the last beat. The notes are drawn even, but a real band plays them a little long and short, and the snare drummer changes the pattern all the time."
+  unlike:
+  - {feel: "Two-Beat", how: "simple oom-pah, without the uneven snare drum"}
+  - {feel: "NOLA Rhumba", how: "a Latin figure in the bass or the left hand of the piano, not a parade drum"}
+  lanes:
+  - {name: "Snare drum", role: "uneven accents that cross the march", voice: snare, key: true, hits: ".. X. .X .. X. .. .. X.", words: ["1", "2", "3", "BIG"]}
+  - {name: "Bass drum", role: "the march on 1 and 3, with a last push on the final 4", voice: kick, key: true, hits: "X. .. X. .. X. .. X. X.", words: ["boom"]}
+  - {name: "Cymbal", role: "a light stroke on 2 and 4", voice: ride, key: false, hits: ".. x. .. x. .. x. .. x."}
+  - {name: "Tambourine", role: "one stroke on every beat", voice: tambourine, key: false, hits: "x. x. x. x. x. x. x. x."}
+  - {name: "Sousaphone", role: "the bass of the street band", voice: bass, key: false, hits: "X- -X -- X. X- -X -- X.", notes: [41, 45, 48, 41, 45, 48]}
+  record: "A carnival song with the parade beat in the drums, under piano and voice. Walk on the steady beat and listen to the drum strokes that fall between your steps."
+
+- feel: "Two-step"
+  bpm: 172
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "The honky-tonk beat for travelling around the floor: boom, chick, boom, chick. The bass plays on 1 and 3, the guitar answers on 2 and 4, and the notes between are even, often as a busy rattle on the snare drum."
+  listen: "boom in the bass and chick in the guitar, with even snare strokes running through them like a train on the rails."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Western Swing Shuffle", how: "the same instruments, but with a bouncing long and short"}
+  - {feel: "Walking 4", how: "the bass plays on all four beats"}
+  - {feel: "Two-Beat", how: "the older jazz and polka form, without the even strokes on the snare drum"}
+  lanes:
+  - {name: "Bass", role: "two notes that take turns, on 1 and 3", voice: bass, key: true, hits: "X- -. X- -.", notes: [43, 38], words: ["boom"]}
+  - {name: "Acoustic guitar", role: "the short answer on 2 and 4", voice: guitar, key: true, hits: ".. X. .. X.", notes: [[59, 62, 67], [59, 62, 67]], words: ["chick"]}
+  - {name: "Snare drum with brushes", role: "even strokes, louder on 2 and 4", voice: brush, key: true, hits: "xx Xx xx Xx"}
+  - {name: "Bass drum", role: "plays together with the bass", voice: kick, key: false, hits: "X. .. X. .."}
+  record: "Brushes run evenly over the snare drum under the voice, with a little more weight on 2 and 4. Step on that even pulse: two quick steps, then two slow ones."
+
+- feel: "Jump Shuffle"
+  bpm: 152
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A fast, driving shuffle with short horn calls over a walking bass. It is the sound between swing and early rock 'n' roll."
+  listen: "claps on 2 and 4, and short horn calls that jump in around the beat."
+  length: "One bar (4 beats) is drawn. The cymbal and the claps fit into it twice, the horn call once. Every song has its own horn call."
+  unlike:
+  - {feel: "Jazz Swing 8ths", how: "lighter, without a hard clap on 2 and 4"}
+  - {feel: "Boogie Shuffle", how: "a low line of eight notes in a bar is the motor"}
+  - {feel: "R&B Shuffle", how: "slower and more relaxed"}
+  lanes:
+  - {name: "Ride cymbal", role: "the fast swinging pattern", voice: ride, key: true, hits: "X.. X.x X.. X.x", words: ["ding", "ding", "a"]}
+  - {name: "Snare drum and claps", role: "a hard hit on 2 and 4", voice: clap, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
+  - {name: "Horns", role: "a short call, different in every song", voice: piano, key: true, hits: "X.X ... ..X X..", notes: [[59, 62, 67], [59, 62, 67], [60, 64, 69], [59, 62, 67]]}
+  - {name: "Double bass", role: "walks, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 52]}
+  - {name: "Bass drum", role: "a light even pulse", voice: kick, key: false, hits: "x.. x.. x.. x.."}
+  record: "Clap along with the band on 2 and 4. The bass walks under the claps and the piano adds the long and short."
+
+- feel: "Manouche Swing"
+  bpm: 190
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "Acoustic guitars take the place of the drums. They strum short, dry chords on all four beats, with more weight on 2 and 4, a way of playing called la pompe, the pump."
+  listen: "boom, chick, boom, chick from the guitars. A very quick stroke upwards leads into 1 and 3."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Jazz Swing 8ths", how: "a cymbal leads the swing, here the guitars do it"}
+  - {feel: "Two-Beat", how: "the bass and the chord take turns, here the guitars play on every beat"}
+  lanes:
+  - {name: "Rhythm guitar", role: "the pump, strongest on 2 and 4", voice: guitar, key: true, hits: "x-. X.x x-. X.x", notes: [[57, 60, 66], [57, 60, 64, 66], [57, 60, 64, 66], [57, 60, 66], [57, 60, 64, 66], [57, 60, 64, 66]], words: ["boom", "CHICK", "up"]}
+  - {name: "Double bass", role: "a deep note on 1 and 3", voice: bass, key: false, hits: "X-- ... X-- ...", notes: [45, 40]}
+  record: "A small group without drums or violin. One guitar plays the tune, so listen behind it to the other guitar and its dry chord on every beat."
+
+- feel: "Chicago Shuffle"
+  bpm: 112
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The tight shuffle of electric blues bands in Chicago. The whole band locks into the same long and short, with guitar and harmonica in front."
+  listen: "the snare drum, which plays the long and short itself and hits harder on 2 and 4."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Blues Shuffle", how: "the general form, where the hi-hat has the long and short and the snare only 2 and 4"}
+  - {feel: "Jump Shuffle", how: "faster, with horns in front"}
+  lanes:
+  - {name: "Snare drum", role: "the long and short, harder on 2 and 4", voice: snare, key: true, hits: "x.x X.x x.x X.x", words: ["da", "da", "DA", "da"]}
+  - {name: "Electric guitar", role: "two low notes on each beat, together with the snare", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47], [40, 47], [40, 49], [40, 49], [40, 47], [40, 47], [40, 49], [40, 49]]}
+  - {name: "Hi-hat", role: "steady, one stroke on each beat", voice: hat, key: false, hits: "x.. x.. x.. x.."}
+  - {name: "Bass", role: "walks, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [40, 44, 47, 49]}
+  - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
+  record: "Listen to the low guitar: it repeats the same long and short on every beat. The harmonica plays over it."
+
+- feel: "NOLA Shuffle"
+  bpm: 120
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A loose, rolling shuffle with the swagger of a New Orleans street parade. The short notes often fall somewhere between even and uneven."
+  listen: "boom-boom, clap, boom-boom, clap: two low notes, then the snare drum."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Chicago Shuffle", how: "tighter, with the same long and short on every beat"}
+  - {feel: "Second Line", how: "the parade beat itself, led by the marching drums"}
+  lanes:
+  - {name: "Bass and piano, left hand", role: "two low notes on 1 and two on 3", voice: bass, key: true, hits: "X-x ... X-x ...", notes: [43, 43, 38, 38], words: ["boom", "boom"]}
+  - {name: "Snare drum", role: "hits 2 and 4, with soft rolling strokes between", voice: snare, key: true, hits: "..x X.x ..x X.x", words: ["a", "CLAP", "a"]}
+  - {name: "Bass drum", role: "a parade step, with a push on 4", voice: kick, key: false, hits: "X.. ... x.. X.."}
+  - {name: "Piano, right hand", role: "light chords that roll along", voice: piano, key: false, hits: "x.x x.x x.x x.x", notes: [[59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67]]}
+  record: "Listen to the low notes that come in pairs and to the snare drum that answers them. The piano bounces on top."
+
+- feel: "Soul Shuffle"
+  bpm: 116
+  beats_per_bar: 4
+  bars: 2
+  steps_per_beat: 3
+  about: "The smooth, relaxed shuffle of 1960s soul. The long and short is light, and a tambourine keeps 2 and 4 clear."
+  listen: "a soft bounce on the hi-hat, with the beat louder than the short note, and a tambourine on 2 and 4."
+  length: "Two bars are drawn, because the bass drum changes in the second one. The orange pattern fits into them four times."
+  unlike:
+  - {feel: "R&B Shuffle", how: "rougher and harder, with a stronger bounce"}
+  - {feel: "Retro Soul Shuffle", how: "the same groove on a modern recording"}
+  - {feel: "Backbeat", how: "also firm on 2 and 4, but without the bounce between the beats"}
+  lanes:
+  - {name: "Hi-hat", role: "a light long and short, the beat is louder", voice: hat, key: true, hits: "X.x X.x X.x X.x X.x X.x X.x X.x", words: ["long", "short"]}
+  - {name: "Tambourine and snare drum", role: "2 and 4, firm but not hard", voice: tambourine, key: true, hits: "... X.. ... X.. ... X.. ... X..", words: ["2", "4"]}
+  - {name: "Bass drum", role: "on 1 and 2, with a push at the end", voice: kick, key: false, hits: "X.. X.. ... ... X.. X.. ... ..x"}
+  - {name: "Bass guitar", role: "a singing line that moves around the beat", voice: bass, key: false, hits: "X-- --x X-- X-x X-- --x X-- X--", notes: [43, 43, 47, 50, 52, 48, 48, 50, 47]}
+  record: "An easy shuffle at a comfortable tempo. Clap on 2 and 4, then notice the short notes that bounce between your claps."
+
+- feel: "Retro Soul Shuffle"
+  bpm: 126
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The 1960s soul shuffle, played again by modern bands that copy the old sound. The rhythm is nearly the same, and the date of the recording makes the difference."
+  listen: "a stamp on every beat, a light bounce between the beats, and a tambourine on 2 and 4."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Soul Shuffle", how: "the same groove on an original record from the 1960s or 1970s"}
+  - {feel: "Backbeat", how: "also firm on 2 and 4, but without the bounce between the beats"}
+  lanes:
+  - {name: "Hi-hat", role: "a light long and short", voice: hat, key: true, hits: "X.x X.x X.x X.x", words: ["long", "short"]}
+  - {name: "Tambourine and snare drum", role: "2 and 4", voice: tambourine, key: true, hits: "... X.. ... X..", words: ["2", "4"]}
+  - {name: "Bass drum", role: "a stamp on every beat", voice: kick, key: true, hits: "X.. X.. X.. X.."}
+  - {name: "Bass guitar", role: "a simple line that pushes into the beat", voice: bass, key: false, hits: "X-- X-x X-- X-x", notes: [43, 43, 47, 50, 50, 47]}
+  record: "A modern band with the sound of a 1960s soul record. The opening is a drum roll and marching steps. When the band comes in, stamp on every beat and listen for the short notes in between."
+
+- feel: "Rock Shuffle"
+  bpm: 116
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The shuffle of a rock band: the same long and short, but louder and heavier. Electric guitar and bass drum push it together."
+  listen: "a heavy snare on 2 and 4, and a guitar that chugs long, short, long, short."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Blues Shuffle", how: "lighter and more relaxed"}
+  - {feel: "Jump Shuffle", how: "faster, with horns and a walking bass"}
+  - {feel: "Backbeat", how: "the same heavy 2 and 4, but with even notes between"}
+  lanes:
+  - {name: "Electric guitar", role: "heavy chords in long and short", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52]], words: ["long", "short"]}
+  - {name: "Snare drum", role: "a very hard hit on 2 and 4", voice: snare, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
+  - {name: "Bass drum", role: "1 and 3, with a push before each", voice: kick, key: true, hits: "X.. ..x X.. ..x"}
+  - {name: "Hi-hat", role: "follows the guitar", voice: hat, key: false, hits: "X.x X.x X.x X.x"}
+  - {name: "Bass guitar", role: "one low note, again and again", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [40, 40, 40, 40]}
+  record: "Once the full band is in, the drums play a clean, steady shuffle. Listen to the long and short between the beats on 2 and 4."
+
+- feel: "R&B Shuffle"
+  bpm: 124
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The easy, bouncing shuffle of 1950s rhythm and blues. The singer is in front and the clap on 2 and 4 is strong, which makes it simple to dance to."
+  listen: "a strong clap on 2 and 4, and a relaxed long and short around it."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Jump Shuffle", how: "faster and wilder, with more horn calls"}
+  - {feel: "Soul Shuffle", how: "smoother and lighter, with a tambourine"}
+  - {feel: "Blues Shuffle", how: "led by a low guitar that rocks between two notes"}
+  lanes:
+  - {name: "Snare drum and claps", role: "a strong hit on 2 and 4", voice: clap, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
+  - {name: "Hi-hat", role: "a relaxed long and short", voice: hat, key: true, hits: "x.x x.x x.x x.x", words: ["long", "short"]}
+  - {name: "Piano", role: "short chords just before the beat", voice: piano, key: false, hits: "..x ..x ..x ..x", notes: [[59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67]]}
+  - {name: "Double bass", role: "walks, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 52]}
+  - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
+  record: "A favourite of Carolina Shag dancers. The low voice leads, and the strong 2 and 4 keep your triple steps in time."
+
+- feel: "Blues Shuffle"
+  bpm: 100
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "The everyday shuffle of the blues, at an easy walking tempo. Use this name when nothing points to one city or region."
+  listen: "a low guitar that rocks between two notes in long and short, with a clap on 2 and 4."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Shuffle", how: "the general name, also used outside the blues"}
+  - {feel: "Chicago Shuffle", how: "tighter, and the snare drum plays the long and short too"}
+  - {feel: "Slow Drag", how: "much slower and softer"}
+  lanes:
+  - {name: "Guitar", role: "rocks between two low chords", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47], [40, 47], [40, 49], [40, 49], [40, 47], [40, 47], [40, 49], [40, 49]], words: ["long", "short"]}
+  - {name: "Snare drum", role: "the clap on 2 and 4", voice: snare, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
+  - {name: "Hi-hat", role: "the same long and short, softly", voice: hat, key: true, hits: "x.x x.x x.x x.x"}
+  - {name: "Bass", role: "one even note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [40, 44, 47, 44]}
+  - {name: "Bass drum", role: "a step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
+  record: "The guitar gives you the long and short first, and the band joins later. At about 100 beats per minute you have time to hear every note."
+
+- feel: "Piedmont Shuffle"
+  bpm: 120
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A light, bouncing shuffle from the blues of the American East Coast. One fingerpicked guitar does two jobs: the thumb plays the bass and the fingers play the tune."
+  listen: "a low and a higher bass note that take turns on the four beats, like boom, chick, boom, chick, with the tune skipping between them."
+  length: "One bar (4 beats) is drawn. The thumb pattern fits into it twice, and the tune on top changes all the time."
+  unlike:
+  - {feel: "Delta Shuffle", how: "darker and heavier, the bass stays on one note"}
+  - {feel: "Stride", how: "the same low and high idea, but in the left hand of a piano"}
+  lanes:
+  - {name: "Guitar, thumb", role: "low and high bass notes take turns", voice: guitar, key: true, hits: "X-- x-- X-- x--", notes: [40, 52, 47, 52], words: ["boom", "chick"]}
+  - {name: "Guitar, fingers", role: "the tune, mostly between the beats", voice: guitar, key: true, hits: "X.x ..X ..X X..", notes: [64, 67, 68, 64, 59]}
+  - {name: "Washboard", role: "scrapes the long and short", voice: guiro, key: false, hits: "x.. X.x x.. X.x"}
+  record: "Follow the guitar under the harmonica and the voice. The thumb keeps the steady low and high beat, and the fingers add the light long and short bounce."
+
+- feel: "Delta Shuffle"
+  bpm: 108
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A raw, heavy shuffle from the Mississippi Delta, often played by one person with a guitar. The low strings hammer a long and short beat, and high notes, often played with a slide, answer the voice."
+  listen: "a low, droning DUM da, DUM da that hardly changes, with sharp high notes above it."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice, and its long and short is the same in every beat."
+  unlike:
+  - {feel: "Piedmont Shuffle", how: "lighter and brighter, the bass jumps between low and high notes"}
+  - {feel: "Chicago Shuffle", how: "the same roots, played by a full electric band with drums"}
+  lanes:
+  - {name: "Guitar, low strings", role: "the droning long and short", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47], [40, 47], [40, 49], [40, 49], [40, 47], [40, 47], [40, 49], [40, 49]], words: ["DUM", "da"]}
+  - {name: "Foot", role: "stamps every beat", voice: kick, key: false, hits: "x.. x.. x.. x.."}
+  - {name: "Guitar, high strings", role: "answers the voice, often with a slide", voice: guitar, key: false, hits: "... ... xxx X--", notes: [68, 68, 68, 71]}
+  record: "Only a slide guitar, a double bass and a voice. Listen to the bass: the strings slap against the wood and make the shuffle without any drums, while the slide guitar whines above."
+
+- feel: "Western Swing Shuffle"
+  bpm: 140
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "Dance band swing with a cowboy hat. A swinging cymbal and a relaxed 2 and 4 on the snare drum carry fiddles and steel guitar."
+  listen: "the bouncing long and short on the cymbal and the easy snare stroke on 2 and 4, under fiddle and steel guitar."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Two-step", how: "the notes between the beats are even, without the bounce"}
+  - {feel: "Jump Shuffle", how: "a similar bounce, but with saxophones and a heavier beat"}
+  - {feel: "Jazz Swing 8ths", how: "lighter, without the snare stroke on 2 and 4"}
+  lanes:
+  - {name: "Ride cymbal", role: "the swinging long and short", voice: ride, key: true, hits: "X-- X-x X-- X-x", words: ["ding", "ding", "a"]}
+  - {name: "Snare drum", role: "a relaxed stroke on 2 and 4", voice: snare, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
+  - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
+  - {name: "Double bass", role: "walks on every beat, in other songs only on 1 and 3", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 52]}
+  - {name: "Rhythm guitar", role: "short chords on every beat", voice: guitar, key: false, hits: "x.. X.. x.. X..", notes: [[55, 59, 64], [55, 59, 64], [55, 59, 64], [55, 59, 64]]}
+  record: "Listen to the drums and the bass first. The beat swings as in a jazz band, while the fiddle and steel guitar give it the country sound."
+
+- feel: "Swamp Shuffle"
+  bpm: 88
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "A slow, lazy shuffle from the swamp blues of Louisiana. Few instruments play, there is a lot of space, and nobody hurries."
+  listen: "a soft long and short on small percussion, a dry snare on 2 and 4, and a guitar that shakes."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Blues Shuffle", how: "fuller and more driving"}
+  - {feel: "NOLA Shuffle", how: "a busier city rhythm that rolls like a street parade"}
+  lanes:
+  - {name: "Maracas", role: "the lazy long and short", voice: shaker, key: true, hits: "X.x X.x X.x X.x", words: ["long", "short"]}
+  - {name: "Snare drum", role: "a dry snap on 2 and 4", voice: rim, key: true, hits: "... X.. ... X..", words: ["SNAP"]}
+  - {name: "Electric guitar", role: "one chord that shakes and rings", voice: guitar, key: false, hits: "X-- --- ..x x--", notes: [[52, 59, 64], [55, 59, 64], [52, 59, 64]]}
+  - {name: "Bass", role: "few notes, close to the bass drum", voice: bass, key: false, hits: "X-- ..x X-- ...", notes: [40, 47, 40]}
+  - {name: "Bass drum", role: "soft on 1 and 3, with a small push before 3", voice: kick, key: false, hits: "x.. ..x x.. ..."}
+  record: "A dance hit with a lazy, loping beat. Listen to the small percussion and the snapping snare, and to how much space the shaking guitar leaves between its notes."
+
+- feel: "NOLA Rhumba"
+  bpm: 120
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "New Orleans piano blues with a Cuban accent, also called rhumba boogie. The left hand plays three uneven notes in each bar, and the right hand rolls over them."
+  listen: "three low notes in every bar with uneven gaps: long, long, short. Then the same again."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Latin Clave", how: "a pattern over two bars that organizes a whole Cuban band"}
+  - {feel: "NOLA Shuffle", how: "a long and short beat, without the Cuban bass"}
+  - {feel: "Habanera", how: "has one more note in the middle of the figure"}
+  lanes:
+  - {name: "Piano, left hand", role: "three uneven low notes", voice: piano, key: true, hits: "X- -X -- X-", notes: [48, 52, 55], words: ["LONG", "LONG", "SHORT"]}
+  - {name: "Bass", role: "the same three notes", voice: bass, key: true, hits: "X- -X -- X-", notes: [36, 40, 43]}
+  - {name: "Piano, right hand", role: "rolling blues chords, different every time", voice: piano, key: false, hits: "x. xx .x x.", notes: [[72, 76], [72, 76], [70, 76], [72, 76], [67, 72]]}
+  - {name: "Snare drum", role: "fills the gaps like in a street parade", voice: snare, key: false, hits: ".x .. x. .x"}
+  - {name: "Bass drum", role: "pushes with the bass", voice: kick, key: false, hits: "X. .x .. x."}
+  record: "Listen to the piano: an uneven Cuban rhythm comes back again and again under the blues. Try to clap the three uneven notes of the pattern along with it."
+
+- feel: "Bebop"
+  bpm: 220
+  beats_per_bar: 4
+  bars: 2
+  steps_per_beat: 3
+  about: "Fast, light swing for a small band. The cymbal keeps the time, and the bass drum and snare drum throw in surprise accents."
+  listen: "the cymbal that runs on without a break, and the sudden drum strokes that fall between the beats."
+  length: "Two bars (8 beats) are drawn. The cymbal pattern fits into them four times. The other drum accents are one example, because they change all the time."
+  unlike:
+  - {feel: "Jazz Swing 8ths", how: "calmer and easier to predict, made for a dancing crowd"}
+  - {feel: "Hard Bop Swing", how: "heavier, with more blues and gospel and a stronger 2 and 4"}
+  lanes:
+  - {name: "Ride cymbal", role: "keeps the time without a break", voice: ride, key: true, hits: "X-- X-x X-- X-x X-- X-x X-- X-x", words: ["ding", "ding", "a"]}
+  - {name: "Bass drum", role: "surprise accents between the beats", voice: kick, key: true, hits: "... ... ... ..X ... ... ..X ...", words: ["BOMB"]}
+  - {name: "Snare drum", role: "short comments from the left hand", voice: snare, key: true, hits: "... ..x ... ... ..x ... ... ..."}
+  - {name: "Double bass", role: "walks quickly on every beat", voice: bass, key: false, hits: "X-- X-- X-- X-- X-- X-- X-- X--", notes: [43, 47, 50, 52, 48, 47, 45, 42]}
+  - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: hat, key: false, hits: "... x.. ... x.. ... x.. ... x.."}
+  record: "Tap your foot to the even bass, then listen to the saxophone. Its quick lines often start and stop between your taps. Good for fast feet."
+
+- feel: "Hard Bop Swing"
+  bpm: 140
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "Small band jazz with the weight of blues and gospel. The cymbal swings as in bebop, but the drummer digs in harder and 2 and 4 are strong."
+  listen: "the firm click on 2 and 4 under the swinging cymbal, and the snare drum that rolls along quietly between them."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Bebop", how: "lighter and faster, with more surprise accents"}
+  - {feel: "Shuffle", how: "the heavy long and short leads, here it stays quiet under the cymbal"}
+  lanes:
+  - {name: "Ride cymbal", role: "the swinging pattern that leads the band", voice: ride, key: true, hits: "X-- X-x X-- X-x", words: ["ding", "ding", "a"]}
+  - {name: "Hi-hat (foot)", role: "a firm click on 2 and 4", voice: hat, key: true, hits: "... X.. ... X..", words: ["CHICK"]}
+  - {name: "Snare drum", role: "a quiet shuffle, louder on 2 and 4", voice: snare, key: true, hits: "x.x X.x x.x X.x"}
+  - {name: "Double bass", role: "walks on every beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [41, 44, 46, 47]}
+  - {name: "Piano", role: "a short gospel chord", voice: piano, key: false, hits: "... ..X --. ...", notes: [[56, 60, 63, 65]]}
+  record: "A relaxed blues, so there is time to hear each part. The drummer is Art Blakey, known for closing the hi-hat hard on 2 and 4. Listen for that click under the swinging cymbal."
+
+- feel: "Rockabilly"
+  bpm: 176
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 3
+  about: "Country music meets rhythm and blues: a quick shuffle with a hard accent on 2 and 4. The strings of the double bass slap against the wood and click like a drum."
+  listen: "the dry click of the double bass, loudest on 2 and 4 together with the snare."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Backbeat", how: "the notes between the beats are even, and no bass slaps"}
+  - {feel: "Boogie Shuffle", how: "a rolling piano or bass line carries it"}
+  lanes:
+  - {name: "Double bass, slap", role: "the strings click on the wood", voice: woodblock, key: true, hits: "..x X.x ..x X.x", words: ["a", "SLAP", "a"]}
+  - {name: "Snare drum", role: "hard on 2 and 4", voice: snare, key: true, hits: "... X.. ... X..", words: ["CRACK"]}
+  - {name: "Double bass, notes", role: "low notes on 1 and 3", voice: bass, key: false, hits: "X-- ... X-- ...", notes: [40, 47]}
+  - {name: "Guitar", role: "strums the long and short", voice: guitar, key: false, hits: "x.x x.x x.x x.x", notes: [[52, 59], [52, 59], [52, 61], [52, 61], [52, 59], [52, 59], [52, 61], [52, 61]]}
+  record: "Listen under the voice: the long and short shuffle runs all the time, and the bass and drums push hard on 2 and 4."
+
+- feel: "Bachata (Derecho)"
+  bpm: 128
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "The basic rhythm of bachata, mostly heard in the verses. Guitars, bongo and a metal scraper fill every half beat, and a low drum note marks beat 4."
+  listen: "the low bongo note on 4, over an even, fast scraping. This is where the dancer taps."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Bolero-Rumba", how: "slower and softer, led by the congas and not by guitars"}
+  - {feel: "Cha-Cha-Chá", how: "squarer, with a long scrape on 1 and 3 in place of the even scraping"}
+  lanes:
+  - {name: "Bongo, small drum", role: "fills the half beats, strong on 1 and 3", voice: bongo, key: true, hits: "Xx xx Xx .x"}
+  - {name: "Bongo, large drum", role: "the low note on 4", voice: conga, key: true, hits: ".. .. .. X.", words: ["tap"]}
+  - {name: "Güira (metal scraper)", role: "even scraping, no accents", voice: guiro, key: true, hits: "xx xx xx xx"}
+  - {name: "Rhythm guitar", role: "low notes on 1, 3 and 4, chords between them", voice: guitar, key: true, hits: "Xx xx Xx Xx", notes: [45, [57, 60, 64], [57, 60, 64], [57, 60, 64], 52, [57, 60, 64], 45, [57, 60, 64]]}
+  - {name: "Bass guitar", role: "follows the low guitar notes", voice: bass, key: false, hits: "X- -x X- X-", notes: [45, 45, 40, 45]}
+  record: "Wait for the first verse, after about 18 seconds: the bongo and the scraper fill every half beat, with the lowest drum note on 4. In the chorus they change to single strokes on the beat."
+
+- feel: "Bolero-Rumba"
+  bpm: 104
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "The slow, gentle rhythm of the Cuban love song. Ballroom rumba is danced to it."
+  listen: "a long bass note at the start of the bar, then low open conga notes just after 3 and just after 4."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Bachata (Derecho)", how: "faster, and led by guitars"}
+  - {feel: "Cha-Cha-Chá", how: "stricter, with a scraper and a bell on the beat"}
+  - {feel: "Compound Triplet", how: "each beat is split into three, here into two"}
+  lanes:
+  - {name: "Conga, higher drum", role: "soft and even, up to the low notes", voice: conga, key: true, hits: "xx xx x. x."}
+  - {name: "Conga, lower drum", role: "open notes just after 3 and just after 4", voice: tambora, key: true, hits: ".. .. .X .X", words: ["doom"]}
+  - {name: "Double bass", role: "one long note, then two short ones", voice: bass, key: true, hits: "X- -- X- X-", notes: [45, 52, 45], words: ["looong", "short", "short"]}
+  - {name: "Bongo", role: "soft steady strokes, the low drum on 4", voice: bongo, key: false, hits: "xx xx xx Xx"}
+  - {name: "Maracas", role: "a soft even rustle", voice: shaker, key: false, hits: "xx xx xx xx"}
+  record: "Listen past the voice to the hand drums and the bass. The beat stays even and gentle, so you can count 2, 3, 4 and let the hip settle on 1."
+
+- feel: "Cha-Cha-Chá"
+  bpm: 118
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "A square, medium fast Cuban rhythm that puts weight on every beat. It leaves room for two slow steps and three quick ones."
+  listen: "long, short, short on the scraper, with a small bell on each beat. The quick steps go on 4, the half beat after it, and 1."
+  length: "One bar (4 beats) is drawn. The orange scraper pattern fits into it twice."
+  unlike:
+  - {feel: "Latin Clave", how: "built on an uneven pattern over two bars"}
+  - {feel: "Bolero-Rumba", how: "slower and softer, without the scraper pattern"}
+  lanes:
+  - {name: "Güiro (scraper)", role: "one long scrape, then two short ones", voice: guiro, key: true, hits: "X- xx X- xx", words: ["long", "short", "short"]}
+  - {name: "Small cowbell", role: "taps every beat", voice: cowbell, key: true, hits: "X- X- X- X-", words: ["1", "2", "3", "4"]}
+  - {name: "Congas", role: "a slap on 2, two open notes from 4 that lead to the next 1", voice: conga, key: false, hits: "xx Xx xx XX"}
+  record: "A short keyboard figure keeps repeating, and the scraper and the bell sit squarely on the beat with it. Say cha cha cha on 4 and 1 and it fits."
+
+- feel: "Kizomba"
+  bpm: 92
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 4
+  about: "A slow, smooth rhythm from Angola. A soft bass drum on every beat gives the walk, and light clicks between the beats give the sway."
+  listen: "the deep, even beat you can walk on, and the uneven clicks that float above it."
+  length: "One bar (4 beats) is drawn. The orange click pattern fits into it twice."
+  unlike:
+  - {feel: "Zouk-Lambada", how: "similar clicks, but the bass drum leaves beats 2 and 4 free"}
+  - {feel: "Straight 4", how: "even between the beats, without the swaying clicks"}
+  lanes:
+  - {name: "Bass drum", role: "a soft step on every beat", voice: kick, key: true, hits: "X... X... X... X...", words: ["step"]}
+  - {name: "Snare rim", role: "light clicks between the beats", voice: rim, key: true, hits: "...x ..x. ...x ..x.", words: ["tak"]}
+  - {name: "Bass", role: "deep and long, lowest on 1", voice: bass, key: false, hits: "X--- ---- x--- --x-", notes: [38, 45, 45]}
+  - {name: "Hi-hat", role: "a quiet, even tick", voice: hat, key: false, hits: "x.x. x.x. x.x. x.x."}
+  record: "Walk one step on each low beat. When the walk feels steady, move your attention to the light clicks that fall between your steps."
+
+- feel: "Merengue"
+  bpm: 132
+  beats_per_bar: 2
+  bars: 2
+  steps_per_beat: 4
+  about: "A fast two-beat march from the Dominican Republic. A metal scraper gallops without a break, and a two-sided drum adds a short roll that pulls you into the next strong beat."
+  listen: "a galloping scrape that is strongest on every beat, and three quick drum strokes that run into the first beat."
+  length: "Two bars (2 beats each) are drawn, because the drum roll comes back after 4 beats, always at the end of the second bar. The scraper pattern fits into them four times."
+  unlike:
+  - {feel: "Two-Beat", how: "jazz, with the bass on one beat and the chord on the other"}
+  - {feel: "Paso Doble March", how: "a Spanish march, without the scraper and the rolling drum"}
+  lanes:
+  - {name: "Güira (metal scraper)", role: "a gallop, strongest on the beat", voice: guiro, key: true, hits: "X.xx X.xx X.xx X.xx", words: ["ONE", "and", "a", "TWO", "and", "a"]}
+  - {name: "Tambora, drum skin", role: "a quick roll that lands on the first beat", voice: tambora, key: true, hits: "X... .... .... .XXX", words: ["DUM", "da", "da", "da"]}
+  - {name: "Tambora, wooden rim", role: "dry strokes between the rolls", voice: rim, key: false, hits: "...x x.xx x.xx x..."}
+  - {name: "Bass drum", role: "the march, one stroke on each beat", voice: kick, key: false, hits: "X... X... X... X..."}
+  - {name: "Bass guitar", role: "simple notes on the beat", voice: bass, key: false, hits: "X--- X--- X--- X---", notes: [48, 43, 43, 48]}
+  record: "March from foot to foot, one step on each beat, and listen for the metal scraper between your steps, under the voices and the horns."
+
+- feel: "Milonga con Traspié"
+  bpm: 100
+  beats_per_bar: 2
+  bars: 1
+  steps_per_beat: 4
+  about: "The playful way to hear a milonga. The bass plays the habanera, and its notes between the beats invite traspié, a quick extra step between two normal ones."
+  listen: "the two bass notes that do not fall on a beat. They are the places for an extra quick step."
+  length: "One bar (2 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Habanera", how: "the same bass figure on its own, also in songs where nobody dances double steps"}
+  - {feel: "Tango Marcato", how: "even beats, with no strokes between them"}
+  lanes:
+  - {name: "Double bass", role: "the habanera figure, four notes in every bar", voice: bass, key: true, hits: "X--x X-x-", notes: [45, 52, 57, 52], words: ["DUM", "da", "DUM", "dum"]}
+  - {name: "Double step", role: "one common way to fit it, a guide for your feet, not an instrument", voice: woodblock, key: true, hits: "X..x X...", words: ["step", "quick", "step"]}
+  - {name: "Piano", role: "short chords on the two beats", voice: piano, key: false, hits: "X... X...", notes: [[57, 60, 64], [57, 60, 64]]}
+  record: "Follow the uneven bass figure, which comes back bar after bar. Put a double step where its short note falls between two beats."
+
+- feel: "Paso Doble March"
+  bpm: 120
+  beats_per_bar: 2
+  bars: 2
+  steps_per_beat: 4
+  about: "A proud Spanish march in two beats, known from the bullring and from village festivals. The first beat of each bar is strong, and the music likes to stop for a pose."
+  listen: "ONE, two, ONE, two like marching feet, with a crisp snare drum that rolls into the next strong beat."
+  length: "Two bars (4 beats) are drawn, because the snare often rolls into a new bar. The march itself fits into them twice."
+  unlike:
+  - {feel: "Two-Beat", how: "a bouncing jazz beat with banjo, not a march"}
+  - {feel: "Tango Marcato", how: "four equal, heavy beats and no marching drum"}
+  lanes:
+  - {name: "Bass drum and cymbals", role: "marching feet, strong on 1", voice: kick, key: true, hits: "X... x... X... x...", words: ["ONE", "two"]}
+  - {name: "Snare drum", role: "crisp march strokes and a short roll, one typical version", voice: snare, key: true, hits: "X.xx x.x. X.xx xxxx"}
+  - {name: "Tuba", role: "low notes on both beats", voice: bass, key: false, hits: "X-.. x-.. X-.. x-..", notes: [40, 47, 40, 47]}
+  - {name: "Horns", role: "short chords between the beats", voice: piano, key: false, hits: "..x. ..x. ..x. ..x.", notes: [[59, 64, 68], [59, 64, 68], [59, 64, 68], [59, 64, 68]]}
+  record: "The party side of the paso doble, for couples at a Spanish festival. Listen to the plain march under the voice and put one step on every beat."
+
+- feel: "Samba (Batucada)"
+  bpm: 112
+  beats_per_bar: 2
+  bars: 2
+  steps_per_beat: 4
+  about: "The drum music of the Brazilian carnival. Big, deep drums mark two beats, the second one stronger, and many small instruments fill all the space between."
+  listen: "tum, TUM, tum, TUM in the big drum, with the heavy one on beat 2, and a nervous high drum on top."
+  length: "Two bars (4 beats) are drawn, because the pattern of the small drum takes two bars. The big drum repeats in every bar."
+  unlike:
+  - {feel: "Bossa Nova", how: "the quiet child of samba, with a guitar instead of many drums"}
+  - {feel: "Merengue", how: "also two quick beats, but square and without the heavy beat 2"}
+  lanes:
+  - {name: "Surdo (big drum)", role: "two beats, the second one heavy", voice: surdo, key: true, hits: "x... X... x... X...", words: ["tum", "TUM"]}
+  - {name: "Tamborim (small high drum)", role: "dances around the beat", voice: bongo, key: true, hits: "X.X. XX.X .X.X .XX.", words: ["te", "te", "te", "le", "te", "te", "te", "te", "le"]}
+  - {name: "Shaker (ganzá)", role: "never stops, four in each beat", voice: shaker, key: false, hits: "Xxxx Xxxx Xxxx Xxxx"}
+  record: "A carnival hit for a whole crowd to sing and dance, with players from a carnival group in Rio. Listen to the low drum for the two beats, and to the small drums and hand drums that fill the space between."
+
+- feel: "Tango Marcato"
+  bpm: 126
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "The walking beat of tango. The orchestra marks all four beats with short, dry strokes, a little stronger on 1 and 3."
+  listen: "four short strokes in every bar, with a small silence after each. You can walk on 1 and 3."
+  length: "One bar (4 beats) is drawn. The orange pattern, one strong and one lighter stroke, fits into it twice."
+  unlike:
+  - {feel: "Tango Síncopa", how: "a stroke between beats 1 and 2 breaks the even walk"}
+  - {feel: "Straight 4", how: "usually carried by drums, which most tango orchestras do not have"}
+  lanes:
+  - {name: "Double bass", role: "short notes on all four beats", voice: bass, key: true, hits: "X. x. X. x.", notes: [45, 45, 40, 40], words: ["STEP", "and"]}
+  - {name: "Piano", role: "dry chords together with the bass", voice: piano, key: true, hits: "X. x. X. x.", notes: [[45, 57, 60, 64], [57, 60, 64], [40, 56, 59, 64], [56, 59, 64]]}
+  - {name: "Bandoneons", role: "can join the beat or play the melody", voice: piano, key: false, hits: "X. x. X. x.", notes: [[69, 72], [69, 72], [68, 71], [68, 71]]}
+  record: "The even beat runs through the whole song, without the breaks that most tangos have. Follow the short, dry strokes under the melody and walk on them."
+
+- feel: "Tango Síncopa"
+  bpm: 124
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 2
+  about: "A short break in the even tango walk. The orchestra strikes on 1 and again half a beat later, holds that note over beat 2, and lands on 3."
+  listen: "two quick strokes, then a gap where you expect beat 2. After a bar or two the even walk usually returns."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Tango Marcato", how: "a stroke on every beat, nothing between them"}
+  - {feel: "Milonga con Traspié", how: "strokes between the beats return in every bar, not only as a surprise"}
+  lanes:
+  - {name: "Piano", role: "strikes early and skips beat 2", voice: piano, key: true, hits: "xX -- X- --", notes: [[45, 57], [57, 60, 64], [40, 56, 59, 64]], words: ["ta", "DUM", "DUM"]}
+  - {name: "Double bass", role: "the same three strokes", voice: bass, key: true, hits: "xX -- X- --", notes: [45, 45, 40]}
+  - {name: "Walking beat", role: "a guide for your feet, not an instrument", voice: woodblock, key: false, hits: "x. x. x. x."}
+  record: "Listen to the opening, where the orchestra strikes between the beats. Tap an even four and notice which strokes miss your foot."
+
+- feel: "Tango Vals"
+  bpm: 210
+  beats_per_bar: 3
+  bars: 1
+  steps_per_beat: 2
+  about: "The waltz of the tango dancer. Three quick beats make one bar, and the strong first one carries the step, so the walk keeps turning without long stops."
+  listen: "one deep bass note, then two short light chords. Step on the deep note."
+  length: "One bar (3 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Waltz", how: "slower, with a step on each of the three beats"}
+  - {feel: "Tango Marcato", how: "four beats in a bar, all with short strokes"}
+  lanes:
+  - {name: "Double bass", role: "one long note on beat 1", voice: bass, key: true, hits: "X- -- --", notes: [45], words: ["STEP"]}
+  - {name: "Piano", role: "short, light chords on 2 and 3", voice: piano, key: true, hits: ".. x. x.", notes: [[57, 60, 64], [57, 60, 64]], words: ["2", "3"]}
+  - {name: "Bandoneons", role: "fast notes that can run over the beat", voice: piano, key: false, hits: "xx xx xx", notes: [69, 71, 72, 71, 69, 68]}
+  record: "Step only on the first beat of each bar until it feels easy. Then add one quick step on beat 2 or 3."
+
+- feel: "Viennese Waltz"
+  bpm: 174
+  beats_per_bar: 3
+  bars: 1
+  steps_per_beat: 2
+  about: "A fast waltz with three beats in a bar, but the body feels only one: the strong first beat, which drives the turn."
+  listen: "one low note and two light ones, OOM pah pah. Count only the low notes, one for each bar."
+  length: "One bar (3 beats) is drawn. The orange pattern fits into it once."
+  unlike:
+  - {feel: "Waltz", how: "slower, with time to feel all three beats"}
+  - {feel: "Tango Vals", how: "the same three beats with tango instruments and tango steps"}
+  lanes:
+  - {name: "Double bass", role: "the strong ONE that drives the turn", voice: bass, key: true, hits: "X- .. ..", notes: [43], words: ["OOM"]}
+  - {name: "Violins and horns", role: "two light chords, in Vienna the first often comes a little early", voice: piano, key: true, hits: ".. x. x.", notes: [[59, 62, 67], [59, 62, 67]], words: ["pah", "pah"]}
+  - {name: "Snare drum", role: "can double the light beats", voice: brush, key: false, hits: ".. x. x."}
+  record: "A dance version at 58 bars a minute, a tempo used in competitions. Listen to the low note that starts every bar."
+
+- feel: "Zouk-Lambada"
+  bpm: 88
+  beats_per_bar: 4
+  bars: 1
+  steps_per_beat: 4
+  about: "The flowing beat of Brazilian zouk and, played faster, of lambada. One low stroke is followed by two clicks between the beats. Dancers usually fit one slow step and two quick ones to it."
+  listen: "boom, chick, chick, with the boom on 1 and 3. The gaps are uneven: the last one, before the next boom, is the shortest."
+  length: "One bar (4 beats) is drawn. The orange pattern fits into it twice."
+  unlike:
+  - {feel: "Kizomba", how: "a bass drum on every beat keeps the walk even and grounded"}
+  - {feel: "Habanera", how: "four notes in the bass, not a drum with two clicks"}
+  lanes:
+  - {name: "Bass drum", role: "the boom, on 1 and 3", voice: kick, key: true, hits: "X... .... X... ....", words: ["boom"]}
+  - {name: "Snare rim", role: "two clicks after each boom", voice: rim, key: true, hits: "...X ..X. ...X ..X.", words: ["chick"]}
+  - {name: "Shaker", role: "a light, uneven rustle that fills the gaps", voice: shaker, key: false, hits: "x.xx .xx. x.xx .xx."}
+  - {name: "Bass", role: "long notes with the boom", voice: bass, key: false, hits: "X--- --x- X--- --x-", notes: [45, 45, 41, 43]}
+  record: "Faster than most zouk. Look past the famous melody to the drums and say boom, chick, chick with them."

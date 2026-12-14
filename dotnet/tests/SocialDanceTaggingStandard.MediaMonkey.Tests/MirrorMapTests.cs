@@ -13,12 +13,12 @@ public sealed class MirrorMapTests
     public void Compose_MergesStandardAndPrivateFields()
     {
         var standard = new[] { F("dances", "SDTS_DANCES", "Songs-DB_Occasion") };
-        var privateFields = new[] { F("sb_energy", "SB-Energy", "Songs-DB_Custom2") };
+        var privateFields = new[] { F("fs_energy", "FS_ENERGY", "Songs-DB_Custom2") };
 
         IReadOnlyList<FieldMirror> merged = MirrorMap.Compose(standard, privateFields);
 
         Assert.Equal(2, merged.Count);
-        Assert.Contains(merged, m => m.Field.Value == "sb_energy");
+        Assert.Contains(merged, m => m.Field.Value == "fs_energy");
     }
 
     [Fact]
@@ -51,7 +51,7 @@ public sealed class MirrorMapTests
     [Fact]
     public void Validate_StandardMediaMonkeyMap_Passes()
     {
-        // Should not throw — the shipped map must be internally consistent.
+        // Should not throw: the shipped map must be internally consistent.
         MirrorMap.Validate(MediaMonkeyFrames.Map);
     }
 }

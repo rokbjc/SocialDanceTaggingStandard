@@ -7,7 +7,7 @@
 #       min/max (int), values (closed intrinsic enum),
 #       grades (inline ':grade' set), allow_validation_marker (trailing '?'), pattern (full-match regex).
 # bad_examples (doc-only, stripped from the emitted constraints) seed the negative vectors.
-# Absent/empty value is always valid (fields are optional). An enum with no `values` is open here —
+# Absent/empty value is always valid (fields are optional). An enum with no `values` is open here:
 # its membership is owned by the taxonomy vocabulary layer, not checked by this per-value validator.
 
 # --- intrinsic numeric (1-10 rating family + raw bpm) ---
@@ -52,14 +52,15 @@ recording_origin: { type: enum, cardinality: single,
 sdts_version:  { type: string, cardinality: single, pattern: "\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?",
                  bad_examples: [ { value: "v1", error: no_match }, { value: "1.0", error: no_match } ] }
 original_title: { type: string, cardinality: single }   # free text: a work title, no pattern to check
-lyric_language: { type: string, cardinality: multi, delimiter: "; ", pattern: "instrumental|[a-z]{2}",
-                  bad_examples: [ { value: "English", error: no_match } ] }
+lyric_language: { type: string, cardinality: multi, delimiter: "; ", pattern: "[a-z]{3}",
+                  bad_examples: [ { value: "English", error: no_match }, { value: "en", error: no_match } ] }
 confirmation_gates: { type: composite, cardinality: multi, delimiter: "; ",
-                      pattern: "[A-Za-z][A-Za-z0-9]*:[0-9]+(:[0-9a-f]{4})?",
-                      bad_examples: [ { value: "BPM", error: no_match }, { value: "BPM:1:ZZZZ", error: no_match } ] }
+                      pattern: "[A-Za-z][A-Za-z0-9_]*:[1-9][0-9]*(:[0-9a-f]{4})?",
+                      bad_examples: [ { value: "bpm", error: no_match }, { value: "bpm:0", error: no_match },
+                                      { value: "bpm:1:ZZZZ", error: no_match } ] }
 # The trailing '(:[^;]*)?' is the reserved per-region source/confidence extension (data/fields.yaml
 # allowed_values): a forward-compatible reader must accept extra ':'-delimited fields, not reject them.
-# Ordering (start < end) is NOT checkable per value here — this validator sees one value's shape only.
+# Ordering (start < end) is NOT checkable per value here: this validator sees one value's shape only.
 regions:            { type: composite, cardinality: multi, delimiter: "; ",
                       pattern: "[0-9]+:[0-9]+:(silence|speech|music-boundary)(:[^;]*)?",
                       bad_examples: [ { value: "0:3200", error: no_match },
@@ -85,4 +86,8 @@ instrumentation:        { type: enum, cardinality: single }
 recording_context:      { type: enum, cardinality: single }
 recording_quality_era:  { type: enum, cardinality: single }
 song_form:              { type: enum, cardinality: single }
-artist_country:         { type: enum, cardinality: single }
+# The pattern checks the shape of the code, not that ISO 3166-1 assigns it.
+artist_country:         { type: string, cardinality: multi, delimiter: "; ", pattern: "[A-Z]{2}", unique: true,
+                          bad_examples: [ { value: "France", error: no_match }, { value: "us", error: no_match },
+                                          { value: "US, GB", error: no_match },
+                                          { value: "US; GB; US", error: duplicate } ] }

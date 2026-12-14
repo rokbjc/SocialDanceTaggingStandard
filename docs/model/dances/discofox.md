@@ -1,0 +1,75 @@
+# Discofox
+
+A partner dance from the discos of Europe in the 1970s, still danced at parties and weddings in Germany, Austria and Switzerland. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/WueLMzIuK5s?start=8" title="Daniel and Angela at the Flames Club, Memmingen (2022)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Daniel and Angela at the Flames Club, Memmingen (2022)</strong><br>Step, step, tap: the couple stays almost on the spot and turns under the joined hands.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A bass drum on every beat**
+
+    The basic pattern is as plain as the drum: step, step, tap. Each part falls on one beat.
+
+-   **Bars of four under a pattern of three**
+
+    The tap moves to a different beat of the bar each time. After twelve beats the pattern and the bar start together again.
+
+-   **A chorus that everybody can sing**
+
+    The melody is simple and comes back often. Couples can save their favourite turns for it and dance the basic step in the verse.
+
+-   **The drum stops for a moment**
+
+    The voice or the keyboards go on alone. The couple can slow down in close hold and start to turn again when the drum returns.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Slow Foxtrot, the numbers are those in ballroom competitions.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Discofox](../../model/dances/discofox.md "A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+- [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
+- [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
+- [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.1%"></span></span> <span>80–128</span>
+- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/ghGiv7YLC7Q?start=0" title="Boney M.: Sunny" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Boney M.: Sunny**<br>Disco from the decade in which the dance began. The drum marks every beat, so a couple can keep the three-beat pattern going without counting the bars.<br>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/lyWqQ4KzlzQ?start=0" title="Modern Talking: Cheri, Cheri Lady" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Modern Talking: Cheri, Cheri Lady**<br>European disco of the 1980s with an even beat and a short melody that keeps coming back. The steps stay simple, so the couple can think about the turns.<br>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/haECT-SerHk?start=0" title="Helene Fischer: Atemlos durch die Nacht" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Helene Fischer: Atemlos durch die Nacht**<br>A German Schlager song with a rhythm that follows this dance. It is near the fast end, so the turns are quick and the steps small.<br>[Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Discofox` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Disco Fox` or `Disco-Fox`. See it in the [list of dances](../../model/vocabulary/dances/disco.md#dance-discofox).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

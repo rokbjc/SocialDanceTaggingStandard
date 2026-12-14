@@ -1,0 +1,69 @@
+# Cha-Cha-Cha (Ballroom)
+
+The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip movement and three quick steps at the end of each bar. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/ys0dUXfTR5I?start=0" title="A ballroom social evening (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: A ballroom social evening (2019)</strong><br>Watch the three quick steps at the end of each bar, and the hips that move as the knees straighten.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **Three quick notes: four-and-one**
+
+    The fourth beat is split in two and leads into the next bar. The three quick steps that gave the dance its name fall there.
+
+-   **A scraping sound**
+
+    It comes from the güiro, a hollow gourd rubbed with a stick. Many people hear the words "cha-cha-cha" in it, and in the shuffle of the dancers' feet.
+
+-   **A modern song with an even beat**
+
+    Ballroom evenings often use Latin pop or rock in place of Cuban music. Any song can fit if the beat is even and there is room for the three quick steps.
+
+-   **The same speed in every song**
+
+    Competition music stays between 120 and 128 beats a minute. Couples can use the steps they practised without a change of speed.
+
+</div>
+
+## How fast
+
+Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Cha-Cha-Cha and Hustle, the numbers are those on a social floor.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+- [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
+- [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
+- [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
+
+</div>
+
+## Which music
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/BpAXzTpANNw?start=0" title="Tito Puente: Oye Como Va" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Tito Puente: Oye Como Va**<br>The steady beat has room for two slow steps and then three quick ones, the "cha-cha-cha". A short piano pattern repeats all the time, so dancers can repeat their basic step with it.<br>[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/U3XPzwjhSZw?start=0" title="Santana: Oye Como Va" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Santana: Oye Como Va**<br>Under the rock sound, the beat is still cha-cha-chá: even and square, with the three quick steps ending on beat one. The heavier drive suits stronger, sharper steps than Puente's version.<br>[Rock](../../model/vocabulary/genre.md#rock "Post-1985 modern rock as an umbrella, distinct from Classic Rock (1965-85) and Early Rock&#x27;n&#x27;Roll (1954-65) in a three-tier era system.") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Cha-Cha-Cha (Ballroom)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `International Cha-Cha-Cha` or `International Cha Cha` or `Ballroom Cha-Cha-Cha` or `Ballroom Cha Cha`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-cha-cha-cha-ballroom).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

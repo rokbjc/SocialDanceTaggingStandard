@@ -7,12 +7,12 @@ schemaVersion: 2
 # or build the same edits programmatically via vocab.Customize()....Build().
 #
 # Keys are dimension names: a core dimension (genre, mood, vocality, …) or "dances", which fans out to
-# every pack. The baseline is never modified — a NEW vocabulary is returned.
+# every pack. The baseline is never modified: a NEW vocabulary is returned.
 #
 # The modeline above gives editor validation and autocomplete. Keep it on line 1.
 
 sdts_vocabulary: 0.1.0-draft        # advisory: which baseline this was authored against
-description: Example overlay — copy, then delete the sections you do not need.
+description: Example overlay, copy, then delete the sections you do not need.
 
 # Add aliases to existing terms (term key = canonical, id, or an existing alias).
 add_aliases:
@@ -20,7 +20,7 @@ add_aliases:
     Swing: [My Swing, Swing Era]
   dances:
     Lindy Hop: [Jitterbug]          # your house shorthand
-    # Personal '#'-prefixed codes are NOT in the baseline — add back only the ones you actually use:
+    # Personal '#'-prefixed codes are NOT in the baseline, add back only the ones you actually use:
     #   Balboa: ["#BLB"]
     # Never migrate an on-disk value by stripping the '#': the namespaces are not parallel
     # ('#SLS' was Salsa, while bare 'SLS' is St. Louis Shag). Resolve through the vocabulary.
@@ -29,7 +29,7 @@ add_aliases:
 remove_aliases:
   dances: [Jitterbug Stroll]
 
-# Add your own terms to a CORE dimension. ("dances" is not accepted here — a new dance needs its own
+# Add your own terms to a CORE dimension. ("dances" is not accepted here: a new dance needs its own
 # pack, because packs are applied with allowAddTerms:false.)
 add_terms:
   genre:
@@ -40,4 +40,4 @@ remove_terms:
   genre: [reggaeton]
 
 # NB: field→frame MAPPING customization (which ID3/MM frame a field reads/writes) lives in the
-# Sync layer — compose it via MirrorMap.Compose / the binding's `additionalFields` parameter.
+# Sync layer: compose it via MirrorMap.Compose / the binding's `additionalFields` parameter.

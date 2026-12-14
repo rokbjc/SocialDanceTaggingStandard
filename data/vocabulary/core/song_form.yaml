@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -284,7 +284,7 @@ values:
   - Folk
   description: 'A 32-bar double-strain form (A8+A8+B8+B8): two themes, each repeated, with no bridge or
     recapitulation, rooted in marching-band, folk, Celtic and western-swing traditions. Distinguished
-    from AABA by the absence of a contrasting bridge/return — the last section is the repeated B, not
+    from AABA by the absence of a contrasting bridge/return: the last section is the repeated B, not
     a return to A.'
   display:
     code: AABB
@@ -329,7 +329,7 @@ values:
   - Vocal Jazz
   description: 'An older Tin Pan Alley convention: a 16-bar narrative ''introductory verse'' (often rubato,
     played only once) preceding a standard 32-bar AABA refrain, for roughly 48 bars total. Distinguished
-    from plain AABA by that one-time sectional verse — not the repeating verse of modern pop, and not
+    from plain AABA by that one-time sectional verse, not the repeating verse of modern pop, and not
     a mere band intro.'
   display:
     code: AABAv
@@ -414,7 +414,7 @@ values:
   tier: 3
   typical_genres:
   - Experimental
-  description: A sentinel catch-all for songs that fit no standard pattern — odd chorus lengths (28, 36,
+  description: A sentinel catch-all for songs that fit no standard pattern, odd chorus lengths (28, 36,
     40 bars), through-composed structures, or odd meters like 5/4, 7/4 and 9/8 (e.g. 'Take Five', 'Blue
     Rondo a la Turk'). Use only after ruling out miscounting, extended variants of standard forms, compound
     forms and medleys; bars=0 means 'variable', not literally zero.

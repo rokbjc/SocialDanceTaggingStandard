@@ -1,6 +1,6 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # SDTS-authored (no catalog source): the common production/technical credit ROLES for the ID3v2.4
-# TIPL (Involved People List) frame — who did WHAT behind the recording. This is an OPEN vocabulary:
+# TIPL (Involved People List) frame, who did WHAT behind the recording. This is an OPEN vocabulary:
 # a role not listed here resolves to the generic term carrying the raw string (typed resolution is a
 # semantic-layer concern; the container keeps TIPL raw). Instruments (TMCL) resolve against the `instrument` dimension.
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
@@ -15,7 +15,7 @@ values:
   - Prod
   - Produced By
   - Production
-  description: Oversaw the recording session and shaped the final sound — the person in charge of the record.
+  description: Oversaw the recording session and shaped the final sound, the person in charge of the record.
   display:
     code: PRD
     emoji: 🎛️
@@ -27,7 +27,7 @@ values:
   - Exec Producer
   - Exec. Producer
   - Executive Production
-  description: Financed or greenlit the project — the business/oversight producer, distinct from the hands-on producer.
+  description: Financed or greenlit the project, the business/oversight producer, distinct from the hands-on producer.
   display:
     code: EXP
     emoji: 💼
@@ -38,7 +38,7 @@ values:
   aliases:
   - Arranged By
   - Arrangement
-  description: Wrote the arrangement — how the tune is voiced across the ensemble — without necessarily composing it.
+  description: Wrote the arrangement (how the tune is voiced across the ensemble) without necessarily composing it.
   display:
     code: ARR
     emoji: 🎼
@@ -61,7 +61,7 @@ values:
   - Band Leader
   - Leader
   - Directed By
-  description: Led the band — the named front of the group whose name the recording usually carries.
+  description: Led the band, the named front of the group whose name the recording usually carries.
   display:
     code: BND
     emoji: 🎺
@@ -73,7 +73,7 @@ values:
   - Engineer
   - Recorded By
   - Recording
-  description: Captured the performance at the session — mic placement, levels, and the tracking chain.
+  description: Captured the performance at the session, mic placement, levels, and the tracking chain.
   display:
     code: ENG
     emoji: 🎚️
@@ -97,7 +97,7 @@ values:
   - Mastered By
   - Master
   - Mastering
-  description: Prepared the final master — level, tone, and consistency across the release.
+  description: Prepared the final master, level, tone, and consistency across the release.
   display:
     code: MST
     emoji: 💿
@@ -120,7 +120,7 @@ values:
   - Writer
   - Written By
   - Words And Music
-  description: Wrote the song — words and/or music — as credited on the recording.
+  description: Wrote the song (words and/or music) as credited on the recording.
   display:
     code: SNG
     emoji: ✍️
@@ -140,7 +140,7 @@ values:
 - id: credit-generic
   canonical: Credit
   aliases: []
-  description: Generic involved-person credit — use when the specific role is unknown, unspecified, or outside the listed set.
+  description: Generic involved-person credit, use when the specific role is unknown, unspecified, or outside the listed set.
   display:
     code: CR
     emoji: 👤

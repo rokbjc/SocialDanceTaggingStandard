@@ -38,6 +38,6 @@ def backing_dimension(field_id: str) -> str | None:
 
 
 def backing_field(dimension: str) -> str | None:
-    """The SDTS field a dimension supplies values to, or None — `credit_role` feeds the standard TIPL frame,
+    """The SDTS field a dimension supplies values to, or None, `credit_role` feeds the standard TIPL frame,
     not an SDTS field."""
     return next((f for f in _field_ids() if backing_dimension(f) == dimension), None)

@@ -59,7 +59,7 @@ public sealed class ConfirmationGatesTests
 
         Assert.False(p.AllRecognized);
         Assert.Equal(["Beats"], p.UnrecognizedTokens);
-        // Preserved verbatim as an opaque field id — round-trips without loss (ordinal: 'B' < 'b').
+        // Preserved verbatim as an opaque field id: round-trips without loss (ordinal: 'B' < 'b').
         Assert.Equal(2, p.Gates.Get(new FieldId("Beats")));
         Assert.Equal("Beats:2; bpm:1", p.Gates.Serialize());
     }
@@ -74,6 +74,36 @@ public sealed class ConfirmationGatesTests
         Assert.True(p.AllRecognized);
         Assert.Equal(1, p.Gates.Get(FieldIds.Genre));
         Assert.Empty(p.UnrecognizedTokens);
+    }
+
+    [Fact]
+    public void Parse_IgnoresPartsAfterTheCrc()
+    {
+        ConfirmationGates gates = ConfirmationGates.Parse("bpm:1:ab12:later").Gates;
+
+        Assert.Equal("ab12", gates.GetCrc(FieldIds.Bpm));
+    }
+
+    [Theory]
+    [InlineData("later_field:v2")]
+    [InlineData("later_field")]
+    public void AnUnreadableEntryOfAnUnknownField_ConfirmsNothing_AndIsKept(string entry)
+    {
+        GateParse parse = ConfirmationGates.Parse($"{entry}; bpm:1; genre:x");
+
+        Assert.Equal([FieldIds.Bpm], parse.Gates.ConfirmedFields);
+        Assert.Equal(["later_field"], parse.UnrecognizedTokens);
+        Assert.Equal($"bpm:1; dance:2; {entry}", parse.Gates.WithGate(FieldIds.Dance, 2).Serialize());
+    }
+
+    [Fact]
+    public void ANewGate_ReplacesAnUnreadableEntryOfItsField()
+    {
+        var field = new FieldId("later_field");
+        ConfirmationGates gates = ConfirmationGates.Parse("later_field:v2").Gates;
+
+        Assert.Equal("later_field:1", gates.WithGate(field, 1).Serialize());
+        Assert.Equal("", gates.WithoutGate(field).Serialize());
     }
 
     [Fact]
@@ -97,5 +127,20 @@ public sealed class ConfirmationGatesTests
 
         Assert.Equal(1, p.Gates.Get(FieldIds.Bpm));
         Assert.Null(p.Gates.GetCrc(FieldIds.Bpm));
+    }
+
+    [Theory]
+    [InlineData("bpm:2; BPM:1")]
+    [InlineData("BPM:1; bpm:2")]
+    public void Parse_PrefersTheCanonicalToken_InAnyOrder(string raw) =>
+        Assert.Equal(2, ConfirmationGates.Parse(raw, LegacyGateTokens.Resolve).Gates.Get(FieldIds.Bpm));
+
+    [Fact]
+    public void LegacyTokens_AreReadAsFieldIds_AndOtherTokensAreKept()
+    {
+        GateParse parse = ConfirmationGates.Parse("BPM:1:a3f2; Genres:1; Moods:2; Key:1; Occasions:1; Beats:3; genres:1", LegacyGateTokens.Resolve);
+
+        Assert.Equal("Beats:3; bpm:1:a3f2; dance:1; genre:1; genres:1; key:1; mood:2", parse.Gates.Serialize());
+        Assert.Equal(["Beats", "genres"], parse.UnrecognizedTokens);
     }
 }

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SocialDanceTaggingStandard.Files</RootNamespace>
+    <AssemblyName>SocialDanceTaggingStandard.Files</AssemblyName>
+    <PackageId>SocialDanceTaggingStandard.Files</PackageId>
+    <Description>One way to open every file format of the Social-Dance Tagging Standard (SDTS): picks the MP3, MP4, Ogg or FLAC binding by file extension, and lets a consumer add formats and open its own record type.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SocialDanceTaggingStandard.Id3\SocialDanceTaggingStandard.Id3.csproj" />
+    <ProjectReference Include="..\SocialDanceTaggingStandard.Mp4\SocialDanceTaggingStandard.Mp4.csproj" />
+    <ProjectReference Include="..\SocialDanceTaggingStandard.Vorbis\SocialDanceTaggingStandard.Vorbis.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Update="Meziantou.Analyzer" Version="3.0.320">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Update="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

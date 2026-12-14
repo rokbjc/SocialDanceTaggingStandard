@@ -1,0 +1,530 @@
+#nullable enable
+SocialDanceTaggingStandard.EndingType
+SocialDanceTaggingStandard.EndingType.ColdStop = 2 -> SocialDanceTaggingStandard.EndingType
+SocialDanceTaggingStandard.EndingType.Definitive = 0 -> SocialDanceTaggingStandard.EndingType
+SocialDanceTaggingStandard.EndingType.Fade = 1 -> SocialDanceTaggingStandard.EndingType
+SocialDanceTaggingStandard.EndingTypeTokens
+SocialDanceTaggingStandard.FieldCatalog
+SocialDanceTaggingStandard.FieldId
+SocialDanceTaggingStandard.FieldId.Deconstruct(out string! Value) -> void
+SocialDanceTaggingStandard.FieldId.Equals(SocialDanceTaggingStandard.FieldId other) -> bool
+SocialDanceTaggingStandard.FieldId.FieldId() -> void
+SocialDanceTaggingStandard.FieldId.FieldId(string! Value) -> void
+SocialDanceTaggingStandard.FieldId.Value.get -> string!
+SocialDanceTaggingStandard.FieldId.Value.init -> void
+SocialDanceTaggingStandard.FieldIds
+SocialDanceTaggingStandard.FieldMetadata
+SocialDanceTaggingStandard.FieldMetadata.<Clone>$() -> SocialDanceTaggingStandard.FieldMetadata!
+SocialDanceTaggingStandard.FieldMetadata.BackingDimension.get -> string?
+SocialDanceTaggingStandard.FieldMetadata.BackingDimension.init -> void
+SocialDanceTaggingStandard.FieldMetadata.Deconstruct(out SocialDanceTaggingStandard.FieldId Id, out string! DisplayName, out string! Description, out string? DjUse, out string! Group, out string! Layer, out string? BackingDimension) -> void
+SocialDanceTaggingStandard.FieldMetadata.Description.get -> string!
+SocialDanceTaggingStandard.FieldMetadata.Description.init -> void
+SocialDanceTaggingStandard.FieldMetadata.DisplayName.get -> string!
+SocialDanceTaggingStandard.FieldMetadata.DisplayName.init -> void
+SocialDanceTaggingStandard.FieldMetadata.DjUse.get -> string?
+SocialDanceTaggingStandard.FieldMetadata.DjUse.init -> void
+SocialDanceTaggingStandard.FieldMetadata.Equals(SocialDanceTaggingStandard.FieldMetadata? other) -> bool
+SocialDanceTaggingStandard.FieldMetadata.FieldMetadata(SocialDanceTaggingStandard.FieldId Id, string! DisplayName, string! Description, string? DjUse, string! Group, string! Layer, string? BackingDimension) -> void
+SocialDanceTaggingStandard.FieldMetadata.Group.get -> string!
+SocialDanceTaggingStandard.FieldMetadata.Group.init -> void
+SocialDanceTaggingStandard.FieldMetadata.Id.get -> SocialDanceTaggingStandard.FieldId
+SocialDanceTaggingStandard.FieldMetadata.Id.init -> void
+SocialDanceTaggingStandard.FieldMetadata.Layer.get -> string!
+SocialDanceTaggingStandard.FieldMetadata.Layer.init -> void
+SocialDanceTaggingStandard.FieldMetadata.Scale.get -> System.Collections.Immutable.ImmutableArray<SocialDanceTaggingStandard.ScaleStep!>
+SocialDanceTaggingStandard.FieldMetadata.Scale.init -> void
+SocialDanceTaggingStandard.FieldMetadata.ScaleNote.get -> string?
+SocialDanceTaggingStandard.FieldMetadata.ScaleNote.init -> void
+SocialDanceTaggingStandard.Gates.ConfirmationGates
+SocialDanceTaggingStandard.Gates.ConfirmationGates.<Clone>$() -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+SocialDanceTaggingStandard.Gates.ConfirmationGates.ConfirmedFields.get -> System.Collections.Generic.IEnumerable<SocialDanceTaggingStandard.FieldId>!
+SocialDanceTaggingStandard.Gates.ConfirmationGates.Entries.get -> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<SocialDanceTaggingStandard.FieldId, int>>!
+SocialDanceTaggingStandard.Gates.ConfirmationGates.Equals(SocialDanceTaggingStandard.Gates.ConfirmationGates? other) -> bool
+SocialDanceTaggingStandard.Gates.ConfirmationGates.Get(SocialDanceTaggingStandard.FieldId field) -> int?
+SocialDanceTaggingStandard.Gates.ConfirmationGates.GetCrc(SocialDanceTaggingStandard.FieldId field) -> string?
+SocialDanceTaggingStandard.Gates.ConfirmationGates.GetEntry(SocialDanceTaggingStandard.FieldId field) -> SocialDanceTaggingStandard.Gates.GateEntry?
+SocialDanceTaggingStandard.Gates.ConfirmationGates.IsConfirmed(SocialDanceTaggingStandard.FieldId field) -> bool
+SocialDanceTaggingStandard.Gates.ConfirmationGates.Serialize() -> string!
+SocialDanceTaggingStandard.Gates.ConfirmationGates.WithGate(SocialDanceTaggingStandard.FieldId field, int version, string? crc = null) -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+SocialDanceTaggingStandard.Gates.ConfirmationGates.WithoutGate(SocialDanceTaggingStandard.FieldId field) -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+SocialDanceTaggingStandard.Gates.GateContentCrc
+SocialDanceTaggingStandard.Gates.GateEntry
+SocialDanceTaggingStandard.Gates.GateEntry.<Clone>$() -> SocialDanceTaggingStandard.Gates.GateEntry!
+SocialDanceTaggingStandard.Gates.GateEntry.Crc.get -> string?
+SocialDanceTaggingStandard.Gates.GateEntry.Crc.init -> void
+SocialDanceTaggingStandard.Gates.GateEntry.Deconstruct(out int Version, out string? Crc) -> void
+SocialDanceTaggingStandard.Gates.GateEntry.Equals(SocialDanceTaggingStandard.Gates.GateEntry? other) -> bool
+SocialDanceTaggingStandard.Gates.GateEntry.GateEntry(int Version, string? Crc) -> void
+SocialDanceTaggingStandard.Gates.GateEntry.Version.get -> int
+SocialDanceTaggingStandard.Gates.GateEntry.Version.init -> void
+SocialDanceTaggingStandard.Gates.GateKeyResolver
+SocialDanceTaggingStandard.Gates.GateParse
+SocialDanceTaggingStandard.Gates.GateParse.<Clone>$() -> SocialDanceTaggingStandard.Gates.GateParse!
+SocialDanceTaggingStandard.Gates.GateParse.AllRecognized.get -> bool
+SocialDanceTaggingStandard.Gates.GateParse.Deconstruct(out SocialDanceTaggingStandard.Gates.ConfirmationGates! Gates, out System.Collections.Generic.IReadOnlyList<string!>! UnrecognizedTokens) -> void
+SocialDanceTaggingStandard.Gates.GateParse.Equals(SocialDanceTaggingStandard.Gates.GateParse? other) -> bool
+SocialDanceTaggingStandard.Gates.GateParse.GateParse(SocialDanceTaggingStandard.Gates.ConfirmationGates! Gates, System.Collections.Generic.IReadOnlyList<string!>! UnrecognizedTokens) -> void
+SocialDanceTaggingStandard.Gates.GateParse.Gates.get -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+SocialDanceTaggingStandard.Gates.GateParse.Gates.init -> void
+SocialDanceTaggingStandard.Gates.GateParse.UnrecognizedTokens.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Gates.GateParse.UnrecognizedTokens.init -> void
+SocialDanceTaggingStandard.Gates.LegacyGateTokens
+SocialDanceTaggingStandard.GroupingTokens
+SocialDanceTaggingStandard.Internal.StableHash
+SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._128 = 7 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._2 = 0 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._24 = 3 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._3 = 1 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._34 = 4 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._4 = 2 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._44 = 5 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.Meter._68 = 6 -> SocialDanceTaggingStandard.Meter
+SocialDanceTaggingStandard.MeterTokens
+SocialDanceTaggingStandard.ScaleStep
+SocialDanceTaggingStandard.ScaleStep.<Clone>$() -> SocialDanceTaggingStandard.ScaleStep!
+SocialDanceTaggingStandard.ScaleStep.Deconstruct(out int Value, out string! Description) -> void
+SocialDanceTaggingStandard.ScaleStep.Description.get -> string!
+SocialDanceTaggingStandard.ScaleStep.Description.init -> void
+SocialDanceTaggingStandard.ScaleStep.Equals(SocialDanceTaggingStandard.ScaleStep? other) -> bool
+SocialDanceTaggingStandard.ScaleStep.ScaleStep(int Value, string! Description) -> void
+SocialDanceTaggingStandard.ScaleStep.Value.get -> int
+SocialDanceTaggingStandard.ScaleStep.Value.init -> void
+SocialDanceTaggingStandard.SdtsStandard
+SocialDanceTaggingStandard.Sync.AbsentMirrorPolicy
+SocialDanceTaggingStandard.Sync.AbsentMirrorPolicy.Cleared = 0 -> SocialDanceTaggingStandard.Sync.AbsentMirrorPolicy
+SocialDanceTaggingStandard.Sync.AbsentMirrorPolicy.Unknown = 1 -> SocialDanceTaggingStandard.Sync.AbsentMirrorPolicy
+SocialDanceTaggingStandard.Sync.ConflictResolution
+SocialDanceTaggingStandard.Sync.ConflictResolution.PreferCanonical = 1 -> SocialDanceTaggingStandard.Sync.ConflictResolution
+SocialDanceTaggingStandard.Sync.ConflictResolution.PreferMirror = 2 -> SocialDanceTaggingStandard.Sync.ConflictResolution
+SocialDanceTaggingStandard.Sync.ConflictResolution.ReportOnly = 0 -> SocialDanceTaggingStandard.Sync.ConflictResolution
+SocialDanceTaggingStandard.Sync.FieldMirror
+SocialDanceTaggingStandard.Sync.FieldMirror.<Clone>$() -> SocialDanceTaggingStandard.Sync.FieldMirror!
+SocialDanceTaggingStandard.Sync.FieldMirror.CanonicalKey.get -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Sync.FieldMirror.Equals(SocialDanceTaggingStandard.Sync.FieldMirror? other) -> bool
+SocialDanceTaggingStandard.Sync.FieldMirror.Field.get -> SocialDanceTaggingStandard.FieldId
+SocialDanceTaggingStandard.Sync.FieldMirror.FieldMirror(SocialDanceTaggingStandard.FieldId field, SocialDanceTaggingStandard.TagKey canonicalKey, SocialDanceTaggingStandard.TagKey mirrorKey) -> void
+SocialDanceTaggingStandard.Sync.FieldMirror.FieldMirror(SocialDanceTaggingStandard.FieldId field, SocialDanceTaggingStandard.TagKey canonicalKey, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>! mirrorKeys) -> void
+SocialDanceTaggingStandard.Sync.FieldMirror.MirrorKey.get -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Sync.FieldMirror.MirrorKeys.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncOutcome.Conflict = 3 -> SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncOutcome.Exported = 2 -> SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncOutcome.Imported = 1 -> SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncOutcome.Skipped = 4 -> SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncOutcome.Unchanged = 0 -> SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncResult
+SocialDanceTaggingStandard.Sync.FieldSyncResult.<Clone>$() -> SocialDanceTaggingStandard.Sync.FieldSyncResult!
+SocialDanceTaggingStandard.Sync.FieldSyncResult.CanonicalValue.get -> string?
+SocialDanceTaggingStandard.Sync.FieldSyncResult.CanonicalValue.init -> void
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Deconstruct(out SocialDanceTaggingStandard.FieldId Field, out SocialDanceTaggingStandard.Sync.FieldSyncOutcome Outcome, out string? CanonicalValue, out string? MirrorValue, out bool Resolved) -> void
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Equals(SocialDanceTaggingStandard.Sync.FieldSyncResult? other) -> bool
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Field.get -> SocialDanceTaggingStandard.FieldId
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Field.init -> void
+SocialDanceTaggingStandard.Sync.FieldSyncResult.FieldSyncResult(SocialDanceTaggingStandard.FieldId Field, SocialDanceTaggingStandard.Sync.FieldSyncOutcome Outcome, string? CanonicalValue, string? MirrorValue, bool Resolved) -> void
+SocialDanceTaggingStandard.Sync.FieldSyncResult.MirrorValue.get -> string?
+SocialDanceTaggingStandard.Sync.FieldSyncResult.MirrorValue.init -> void
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Outcome.get -> SocialDanceTaggingStandard.Sync.FieldSyncOutcome
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Outcome.init -> void
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Resolved.get -> bool
+SocialDanceTaggingStandard.Sync.FieldSyncResult.Resolved.init -> void
+SocialDanceTaggingStandard.Sync.FrameMigration
+SocialDanceTaggingStandard.Sync.FrameMigration.<Clone>$() -> SocialDanceTaggingStandard.Sync.FrameMigration!
+SocialDanceTaggingStandard.Sync.FrameMigration.Accept.get -> System.Func<string!, bool>?
+SocialDanceTaggingStandard.Sync.FrameMigration.Accept.init -> void
+SocialDanceTaggingStandard.Sync.FrameMigration.Deconstruct(out SocialDanceTaggingStandard.TagKey FromKey, out SocialDanceTaggingStandard.TagKey ToKey, out System.Func<string!, bool>? Accept) -> void
+SocialDanceTaggingStandard.Sync.FrameMigration.Equals(SocialDanceTaggingStandard.Sync.FrameMigration? other) -> bool
+SocialDanceTaggingStandard.Sync.FrameMigration.FrameMigration(SocialDanceTaggingStandard.TagKey FromKey, SocialDanceTaggingStandard.TagKey ToKey, System.Func<string!, bool>? Accept = null) -> void
+SocialDanceTaggingStandard.Sync.FrameMigration.FromKey.get -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Sync.FrameMigration.FromKey.init -> void
+SocialDanceTaggingStandard.Sync.FrameMigration.RemoveWhenTargetPresent.get -> bool
+SocialDanceTaggingStandard.Sync.FrameMigration.RemoveWhenTargetPresent.init -> void
+SocialDanceTaggingStandard.Sync.FrameMigration.ToKey.get -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Sync.FrameMigration.ToKey.init -> void
+SocialDanceTaggingStandard.Sync.ISdtsSource
+SocialDanceTaggingStandard.Sync.ISdtsSource.Contains(SocialDanceTaggingStandard.TagKey key) -> bool
+SocialDanceTaggingStandard.Sync.ISdtsSource.Get(SocialDanceTaggingStandard.TagKey key) -> string?
+SocialDanceTaggingStandard.Sync.ISdtsSource.Remove(SocialDanceTaggingStandard.TagKey key) -> void
+SocialDanceTaggingStandard.Sync.ISdtsSource.Set(SocialDanceTaggingStandard.TagKey key, string? value) -> void
+SocialDanceTaggingStandard.Sync.ITagMirror
+SocialDanceTaggingStandard.Sync.ITagMirror.Export() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.ITagMirror.Flush() -> void
+SocialDanceTaggingStandard.Sync.ITagMirror.GetCanonical(string! field) -> string?
+SocialDanceTaggingStandard.Sync.ITagMirror.Import() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.ITagMirror.Sync() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.ITagMirror.WriteCanonical(string! field, string? value) -> void
+SocialDanceTaggingStandard.Sync.IValueTranslator
+SocialDanceTaggingStandard.Sync.IValueTranslator.CanonicalToMirror(SocialDanceTaggingStandard.FieldId field, string? canonicalValue) -> string?
+SocialDanceTaggingStandard.Sync.IValueTranslator.MirrorToCanonical(SocialDanceTaggingStandard.FieldId field, string? mirrorValue) -> string?
+SocialDanceTaggingStandard.Sync.IdentityValueTranslator
+SocialDanceTaggingStandard.Sync.IdentityValueTranslator.CanonicalToMirror(SocialDanceTaggingStandard.FieldId field, string? canonicalValue) -> string?
+SocialDanceTaggingStandard.Sync.IdentityValueTranslator.IdentityValueTranslator() -> void
+SocialDanceTaggingStandard.Sync.IdentityValueTranslator.MirrorToCanonical(SocialDanceTaggingStandard.FieldId field, string? mirrorValue) -> string?
+SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationOutcome.Moved = 0 -> SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationOutcome.RemovedTargetPresent = 4 -> SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationOutcome.SkippedEmpty = 1 -> SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationOutcome.SkippedRejectedValue = 3 -> SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationOutcome.SkippedTargetPresent = 2 -> SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationResult
+SocialDanceTaggingStandard.Sync.MigrationResult.<Clone>$() -> SocialDanceTaggingStandard.Sync.MigrationResult!
+SocialDanceTaggingStandard.Sync.MigrationResult.Deconstruct(out SocialDanceTaggingStandard.TagKey FromKey, out SocialDanceTaggingStandard.TagKey ToKey, out SocialDanceTaggingStandard.Sync.MigrationOutcome Outcome, out string? Value) -> void
+SocialDanceTaggingStandard.Sync.MigrationResult.Equals(SocialDanceTaggingStandard.Sync.MigrationResult? other) -> bool
+SocialDanceTaggingStandard.Sync.MigrationResult.FromKey.get -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Sync.MigrationResult.FromKey.init -> void
+SocialDanceTaggingStandard.Sync.MigrationResult.MigrationResult(SocialDanceTaggingStandard.TagKey FromKey, SocialDanceTaggingStandard.TagKey ToKey, SocialDanceTaggingStandard.Sync.MigrationOutcome Outcome, string? Value) -> void
+SocialDanceTaggingStandard.Sync.MigrationResult.Outcome.get -> SocialDanceTaggingStandard.Sync.MigrationOutcome
+SocialDanceTaggingStandard.Sync.MigrationResult.Outcome.init -> void
+SocialDanceTaggingStandard.Sync.MigrationResult.ToKey.get -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Sync.MigrationResult.ToKey.init -> void
+SocialDanceTaggingStandard.Sync.MigrationResult.Value.get -> string?
+SocialDanceTaggingStandard.Sync.MigrationResult.Value.init -> void
+SocialDanceTaggingStandard.Sync.MigrationRunner
+SocialDanceTaggingStandard.Sync.MirrorDirection
+SocialDanceTaggingStandard.Sync.MirrorDirection.Bidirectional = 0 -> SocialDanceTaggingStandard.Sync.MirrorDirection
+SocialDanceTaggingStandard.Sync.MirrorDirection.ExportOnly = 2 -> SocialDanceTaggingStandard.Sync.MirrorDirection
+SocialDanceTaggingStandard.Sync.MirrorDirection.ImportOnly = 1 -> SocialDanceTaggingStandard.Sync.MirrorDirection
+SocialDanceTaggingStandard.Sync.MirrorDirection.None = 3 -> SocialDanceTaggingStandard.Sync.MirrorDirection
+SocialDanceTaggingStandard.Sync.MirrorMap
+SocialDanceTaggingStandard.Sync.MirrorSyncEngine
+SocialDanceTaggingStandard.Sync.MirrorSyncEngine.MirrorSyncEngine(SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null) -> void
+SocialDanceTaggingStandard.Sync.MirrorSyncEngine.Reconcile(SocialDanceTaggingStandard.Sync.ISdtsSource! canonical, SocialDanceTaggingStandard.Sync.ISdtsSource! mirror, SocialDanceTaggingStandard.Sync.SyncState! state, System.Collections.Generic.IEnumerable<SocialDanceTaggingStandard.Sync.FieldMirror!>! map, SocialDanceTaggingStandard.Sync.MirrorSyncOptions! options) -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.<Clone>$() -> SocialDanceTaggingStandard.Sync.MirrorSyncOptions!
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.AbsentMirror.get -> SocialDanceTaggingStandard.Sync.AbsentMirrorPolicy
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.AbsentMirror.init -> void
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.Direction.get -> SocialDanceTaggingStandard.Sync.MirrorDirection
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.Direction.init -> void
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.Equals(SocialDanceTaggingStandard.Sync.MirrorSyncOptions? other) -> bool
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.MirrorSyncOptions() -> void
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.OnConflict.get -> SocialDanceTaggingStandard.Sync.ConflictResolution
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.OnConflict.init -> void
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.SecondaryMirror.get -> SocialDanceTaggingStandard.Sync.SecondaryMirrorPolicy
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.SecondaryMirror.init -> void
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.WriteThrough.get -> bool
+SocialDanceTaggingStandard.Sync.MirrorSyncOptions.WriteThrough.init -> void
+SocialDanceTaggingStandard.Sync.SecondaryMirrorPolicy
+SocialDanceTaggingStandard.Sync.SecondaryMirrorPolicy.Leave = 1 -> SocialDanceTaggingStandard.Sync.SecondaryMirrorPolicy
+SocialDanceTaggingStandard.Sync.SecondaryMirrorPolicy.Realign = 0 -> SocialDanceTaggingStandard.Sync.SecondaryMirrorPolicy
+SocialDanceTaggingStandard.Sync.SyncReport
+SocialDanceTaggingStandard.Sync.SyncReport.<Clone>$() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.SyncReport.Changed.get -> int
+SocialDanceTaggingStandard.Sync.SyncReport.Conflicts.get -> System.Collections.Generic.IEnumerable<SocialDanceTaggingStandard.Sync.FieldSyncResult!>!
+SocialDanceTaggingStandard.Sync.SyncReport.Deconstruct(out System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldSyncResult!>! Fields) -> void
+SocialDanceTaggingStandard.Sync.SyncReport.Equals(SocialDanceTaggingStandard.Sync.SyncReport? other) -> bool
+SocialDanceTaggingStandard.Sync.SyncReport.Fields.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldSyncResult!>!
+SocialDanceTaggingStandard.Sync.SyncReport.Fields.init -> void
+SocialDanceTaggingStandard.Sync.SyncReport.HasUnresolvedConflicts.get -> bool
+SocialDanceTaggingStandard.Sync.SyncReport.SyncReport(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldSyncResult!>! Fields) -> void
+SocialDanceTaggingStandard.Sync.SyncState
+SocialDanceTaggingStandard.Sync.SyncState.BaselineHash(SocialDanceTaggingStandard.FieldId field) -> string?
+SocialDanceTaggingStandard.Sync.SyncState.Encode() -> string!
+SocialDanceTaggingStandard.Sync.SyncState.Remove(SocialDanceTaggingStandard.FieldId field) -> void
+SocialDanceTaggingStandard.Sync.SyncState.Set(SocialDanceTaggingStandard.FieldId field, string! hash) -> void
+SocialDanceTaggingStandard.Sync.SyncState.SyncState() -> void
+SocialDanceTaggingStandard.Sync.TagMirror
+SocialDanceTaggingStandard.Sync.TagMirror.Export() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.TagMirror.Flush() -> void
+SocialDanceTaggingStandard.Sync.TagMirror.GetCanonical(string! field) -> string?
+SocialDanceTaggingStandard.Sync.TagMirror.Import() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.TagMirror.Sync() -> SocialDanceTaggingStandard.Sync.SyncReport!
+SocialDanceTaggingStandard.Sync.TagMirror.TagMirror(SocialDanceTaggingStandard.Sync.ISdtsSource! canonical, SocialDanceTaggingStandard.Sync.ISdtsSource! mirror, SocialDanceTaggingStandard.Sync.ISdtsSource! stateStore, string! stateKey, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>! map, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? options = null, SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null) -> void
+SocialDanceTaggingStandard.Sync.TagMirror.WriteCanonical(string! field, string? value) -> void
+SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.TagKey.Deconstruct(out string! Value) -> void
+SocialDanceTaggingStandard.TagKey.Equals(SocialDanceTaggingStandard.TagKey other) -> bool
+SocialDanceTaggingStandard.TagKey.TagKey() -> void
+SocialDanceTaggingStandard.TagKey.TagKey(string! Value) -> void
+SocialDanceTaggingStandard.TagKey.Value.get -> string!
+SocialDanceTaggingStandard.TagKey.Value.init -> void
+SocialDanceTaggingStandard.TagNormalizer
+SocialDanceTaggingStandard.TempoStability
+SocialDanceTaggingStandard.TempoStability.Accelerando = 3 -> SocialDanceTaggingStandard.TempoStability
+SocialDanceTaggingStandard.TempoStability.Drift = 1 -> SocialDanceTaggingStandard.TempoStability
+SocialDanceTaggingStandard.TempoStability.Rubato = 2 -> SocialDanceTaggingStandard.TempoStability
+SocialDanceTaggingStandard.TempoStability.Stable = 0 -> SocialDanceTaggingStandard.TempoStability
+SocialDanceTaggingStandard.TempoStability.TempoChange = 4 -> SocialDanceTaggingStandard.TempoStability
+SocialDanceTaggingStandard.TempoStabilityTokens
+SocialDanceTaggingStandard.Validation.CompositeConstraint
+SocialDanceTaggingStandard.Validation.CompositeConstraint.CompositeConstraint() -> void
+SocialDanceTaggingStandard.Validation.CompositeConstraint.Equals(SocialDanceTaggingStandard.Validation.CompositeConstraint? other) -> bool
+SocialDanceTaggingStandard.Validation.CompositeConstraint.Pattern.get -> string?
+SocialDanceTaggingStandard.Validation.CompositeConstraint.Pattern.init -> void
+SocialDanceTaggingStandard.Validation.EnumConstraint
+SocialDanceTaggingStandard.Validation.EnumConstraint.AllowValidationMarker.get -> bool
+SocialDanceTaggingStandard.Validation.EnumConstraint.AllowValidationMarker.init -> void
+SocialDanceTaggingStandard.Validation.EnumConstraint.EnumConstraint() -> void
+SocialDanceTaggingStandard.Validation.EnumConstraint.Equals(SocialDanceTaggingStandard.Validation.EnumConstraint? other) -> bool
+SocialDanceTaggingStandard.Validation.EnumConstraint.Grades.get -> System.Collections.Generic.IReadOnlyList<string!>?
+SocialDanceTaggingStandard.Validation.EnumConstraint.Grades.init -> void
+SocialDanceTaggingStandard.Validation.EnumConstraint.Values.get -> System.Collections.Generic.IReadOnlyList<string!>?
+SocialDanceTaggingStandard.Validation.EnumConstraint.Values.init -> void
+SocialDanceTaggingStandard.Validation.FieldConstraints
+SocialDanceTaggingStandard.Validation.FieldConstraints.FieldConstraints() -> void
+SocialDanceTaggingStandard.Validation.FieldConstraints.FieldConstraints(SocialDanceTaggingStandard.Validation.FieldConstraints! original) -> void
+SocialDanceTaggingStandard.Validation.FieldValidationResult
+SocialDanceTaggingStandard.Validation.FieldValidationResult.Equals(SocialDanceTaggingStandard.Validation.FieldValidationResult other) -> bool
+SocialDanceTaggingStandard.Validation.FieldValidationResult.Error.get -> SocialDanceTaggingStandard.Validation.ValidationError?
+SocialDanceTaggingStandard.Validation.FieldValidationResult.FieldValidationResult() -> void
+SocialDanceTaggingStandard.Validation.FieldValidationResult.IsValid.get -> bool
+SocialDanceTaggingStandard.Validation.FieldValidator
+SocialDanceTaggingStandard.Validation.IntConstraint
+SocialDanceTaggingStandard.Validation.IntConstraint.Equals(SocialDanceTaggingStandard.Validation.IntConstraint? other) -> bool
+SocialDanceTaggingStandard.Validation.IntConstraint.IntConstraint() -> void
+SocialDanceTaggingStandard.Validation.IntConstraint.Max.get -> int?
+SocialDanceTaggingStandard.Validation.IntConstraint.Max.init -> void
+SocialDanceTaggingStandard.Validation.IntConstraint.Min.get -> int?
+SocialDanceTaggingStandard.Validation.IntConstraint.Min.init -> void
+SocialDanceTaggingStandard.Validation.StringConstraint
+SocialDanceTaggingStandard.Validation.StringConstraint.Equals(SocialDanceTaggingStandard.Validation.StringConstraint? other) -> bool
+SocialDanceTaggingStandard.Validation.StringConstraint.Pattern.get -> string?
+SocialDanceTaggingStandard.Validation.StringConstraint.Pattern.init -> void
+SocialDanceTaggingStandard.Validation.StringConstraint.StringConstraint() -> void
+SocialDanceTaggingStandard.Validation.StringConstraint.Unique.get -> bool
+SocialDanceTaggingStandard.Validation.StringConstraint.Unique.init -> void
+SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.BadGrade = 3 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.Duplicate = 5 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.NoMatch = 4 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.NotInEnum = 2 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.NotInteger = 0 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationError.OutOfRange = 1 -> SocialDanceTaggingStandard.Validation.ValidationError
+SocialDanceTaggingStandard.Validation.ValidationErrorExtensions
+SocialDanceTaggingStandard.Validation.ValidationMessage
+SocialDanceTaggingStandard.Validation.ValidationMessage.<Clone>$() -> SocialDanceTaggingStandard.Validation.ValidationMessage!
+SocialDanceTaggingStandard.Validation.ValidationMessage.Deconstruct(out SocialDanceTaggingStandard.Validation.ValidationSeverity Severity, out string! Text) -> void
+SocialDanceTaggingStandard.Validation.ValidationMessage.Equals(SocialDanceTaggingStandard.Validation.ValidationMessage? other) -> bool
+SocialDanceTaggingStandard.Validation.ValidationMessage.Severity.get -> SocialDanceTaggingStandard.Validation.ValidationSeverity
+SocialDanceTaggingStandard.Validation.ValidationMessage.Severity.init -> void
+SocialDanceTaggingStandard.Validation.ValidationMessage.Text.get -> string!
+SocialDanceTaggingStandard.Validation.ValidationMessage.Text.init -> void
+SocialDanceTaggingStandard.Validation.ValidationMessage.ValidationMessage(SocialDanceTaggingStandard.Validation.ValidationSeverity Severity, string! Text) -> void
+SocialDanceTaggingStandard.Validation.ValidationReport
+SocialDanceTaggingStandard.Validation.ValidationReport.<Clone>$() -> SocialDanceTaggingStandard.Validation.ValidationReport!
+SocialDanceTaggingStandard.Validation.ValidationReport.Deconstruct(out System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Validation.ValidationMessage!>! Messages) -> void
+SocialDanceTaggingStandard.Validation.ValidationReport.Equals(SocialDanceTaggingStandard.Validation.ValidationReport? other) -> bool
+SocialDanceTaggingStandard.Validation.ValidationReport.Errors.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Validation.ValidationReport.IsValid.get -> bool
+SocialDanceTaggingStandard.Validation.ValidationReport.Messages.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Validation.ValidationMessage!>!
+SocialDanceTaggingStandard.Validation.ValidationReport.Messages.init -> void
+SocialDanceTaggingStandard.Validation.ValidationReport.ValidationReport(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Validation.ValidationMessage!>! Messages) -> void
+SocialDanceTaggingStandard.Validation.ValidationReport.Warnings.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Validation.ValidationSeverity
+SocialDanceTaggingStandard.Validation.ValidationSeverity.Error = 0 -> SocialDanceTaggingStandard.Validation.ValidationSeverity
+SocialDanceTaggingStandard.Validation.ValidationSeverity.Warning = 1 -> SocialDanceTaggingStandard.Validation.ValidationSeverity
+SocialDanceTaggingStandard.Validation.ValueListConstraints
+SocialDanceTaggingStandard.Validation.ValueListConstraints.Cardinality.get -> string?
+SocialDanceTaggingStandard.Validation.ValueListConstraints.Cardinality.init -> void
+SocialDanceTaggingStandard.Validation.ValueListConstraints.Delimiter.get -> string?
+SocialDanceTaggingStandard.Validation.ValueListConstraints.Delimiter.init -> void
+SocialDanceTaggingStandard.Validation.ValueListConstraints.ValueListConstraints() -> void
+SocialDanceTaggingStandard.Validation.ValueListConstraints.ValueListConstraints(SocialDanceTaggingStandard.Validation.ValueListConstraints! original) -> void
+abstract SocialDanceTaggingStandard.Validation.FieldConstraints.<Clone>$() -> SocialDanceTaggingStandard.Validation.FieldConstraints!
+const SocialDanceTaggingStandard.Gates.GateContentCrc.HexLength = 4 -> int
+const SocialDanceTaggingStandard.SdtsStandard.Version = "0.1.0-draft" -> string!
+override SocialDanceTaggingStandard.FieldId.GetHashCode() -> int
+override SocialDanceTaggingStandard.FieldId.ToString() -> string!
+override SocialDanceTaggingStandard.FieldMetadata.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.FieldMetadata.GetHashCode() -> int
+override SocialDanceTaggingStandard.FieldMetadata.ToString() -> string!
+override SocialDanceTaggingStandard.Gates.ConfirmationGates.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Gates.ConfirmationGates.GetHashCode() -> int
+override SocialDanceTaggingStandard.Gates.ConfirmationGates.ToString() -> string!
+override SocialDanceTaggingStandard.Gates.GateEntry.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Gates.GateEntry.GetHashCode() -> int
+override SocialDanceTaggingStandard.Gates.GateEntry.ToString() -> string!
+override SocialDanceTaggingStandard.Gates.GateParse.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Gates.GateParse.GetHashCode() -> int
+override SocialDanceTaggingStandard.Gates.GateParse.ToString() -> string!
+override SocialDanceTaggingStandard.ScaleStep.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.ScaleStep.GetHashCode() -> int
+override SocialDanceTaggingStandard.ScaleStep.ToString() -> string!
+override SocialDanceTaggingStandard.Sync.FieldMirror.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Sync.FieldMirror.GetHashCode() -> int
+override SocialDanceTaggingStandard.Sync.FieldMirror.ToString() -> string!
+override SocialDanceTaggingStandard.Sync.FieldSyncResult.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Sync.FieldSyncResult.GetHashCode() -> int
+override SocialDanceTaggingStandard.Sync.FieldSyncResult.ToString() -> string!
+override SocialDanceTaggingStandard.Sync.FrameMigration.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Sync.FrameMigration.GetHashCode() -> int
+override SocialDanceTaggingStandard.Sync.FrameMigration.ToString() -> string!
+override SocialDanceTaggingStandard.Sync.MigrationResult.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Sync.MigrationResult.GetHashCode() -> int
+override SocialDanceTaggingStandard.Sync.MigrationResult.ToString() -> string!
+override SocialDanceTaggingStandard.Sync.MirrorSyncOptions.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Sync.MirrorSyncOptions.GetHashCode() -> int
+override SocialDanceTaggingStandard.Sync.MirrorSyncOptions.ToString() -> string!
+override SocialDanceTaggingStandard.Sync.SyncReport.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Sync.SyncReport.GetHashCode() -> int
+override SocialDanceTaggingStandard.Sync.SyncReport.ToString() -> string!
+override SocialDanceTaggingStandard.TagKey.GetHashCode() -> int
+override SocialDanceTaggingStandard.TagKey.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.CompositeConstraint.<Clone>$() -> SocialDanceTaggingStandard.Validation.CompositeConstraint!
+override SocialDanceTaggingStandard.Validation.CompositeConstraint.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.CompositeConstraint.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.CompositeConstraint.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.EnumConstraint.<Clone>$() -> SocialDanceTaggingStandard.Validation.EnumConstraint!
+override SocialDanceTaggingStandard.Validation.EnumConstraint.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.EnumConstraint.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.EnumConstraint.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.FieldConstraints.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.FieldConstraints.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.FieldConstraints.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.FieldValidationResult.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.IntConstraint.<Clone>$() -> SocialDanceTaggingStandard.Validation.IntConstraint!
+override SocialDanceTaggingStandard.Validation.IntConstraint.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.IntConstraint.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.IntConstraint.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.StringConstraint.<Clone>$() -> SocialDanceTaggingStandard.Validation.StringConstraint!
+override SocialDanceTaggingStandard.Validation.StringConstraint.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.StringConstraint.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.StringConstraint.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.ValidationMessage.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.ValidationMessage.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.ValidationMessage.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.ValidationReport.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.ValidationReport.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.ValidationReport.ToString() -> string!
+override SocialDanceTaggingStandard.Validation.ValueListConstraints.EqualityContract.get -> System.Type!
+override SocialDanceTaggingStandard.Validation.ValueListConstraints.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Validation.ValueListConstraints.GetHashCode() -> int
+override SocialDanceTaggingStandard.Validation.ValueListConstraints.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override SocialDanceTaggingStandard.Validation.ValueListConstraints.ToString() -> string!
+override abstract SocialDanceTaggingStandard.Validation.ValueListConstraints.<Clone>$() -> SocialDanceTaggingStandard.Validation.ValueListConstraints!
+override sealed SocialDanceTaggingStandard.Validation.CompositeConstraint.Equals(SocialDanceTaggingStandard.Validation.ValueListConstraints? other) -> bool
+override sealed SocialDanceTaggingStandard.Validation.EnumConstraint.Equals(SocialDanceTaggingStandard.Validation.ValueListConstraints? other) -> bool
+override sealed SocialDanceTaggingStandard.Validation.IntConstraint.Equals(SocialDanceTaggingStandard.Validation.FieldConstraints? other) -> bool
+override sealed SocialDanceTaggingStandard.Validation.StringConstraint.Equals(SocialDanceTaggingStandard.Validation.ValueListConstraints? other) -> bool
+override sealed SocialDanceTaggingStandard.Validation.ValueListConstraints.Equals(SocialDanceTaggingStandard.Validation.FieldConstraints? other) -> bool
+static SocialDanceTaggingStandard.EndingTypeTokens.Parse(string? token) -> SocialDanceTaggingStandard.EndingType?
+static SocialDanceTaggingStandard.EndingTypeTokens.ToToken(this SocialDanceTaggingStandard.EndingType value) -> string!
+static SocialDanceTaggingStandard.FieldCatalog.For(SocialDanceTaggingStandard.FieldId field) -> SocialDanceTaggingStandard.FieldMetadata?
+static SocialDanceTaggingStandard.FieldId.operator !=(SocialDanceTaggingStandard.FieldId left, SocialDanceTaggingStandard.FieldId right) -> bool
+static SocialDanceTaggingStandard.FieldId.operator ==(SocialDanceTaggingStandard.FieldId left, SocialDanceTaggingStandard.FieldId right) -> bool
+static SocialDanceTaggingStandard.FieldMetadata.operator !=(SocialDanceTaggingStandard.FieldMetadata? left, SocialDanceTaggingStandard.FieldMetadata? right) -> bool
+static SocialDanceTaggingStandard.FieldMetadata.operator ==(SocialDanceTaggingStandard.FieldMetadata? left, SocialDanceTaggingStandard.FieldMetadata? right) -> bool
+static SocialDanceTaggingStandard.Gates.ConfirmationGates.Empty.get -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+static SocialDanceTaggingStandard.Gates.ConfirmationGates.Parse(string? raw, SocialDanceTaggingStandard.Gates.GateKeyResolver? aliases = null) -> SocialDanceTaggingStandard.Gates.GateParse!
+static SocialDanceTaggingStandard.Gates.ConfirmationGates.operator !=(SocialDanceTaggingStandard.Gates.ConfirmationGates? left, SocialDanceTaggingStandard.Gates.ConfirmationGates? right) -> bool
+static SocialDanceTaggingStandard.Gates.ConfirmationGates.operator ==(SocialDanceTaggingStandard.Gates.ConfirmationGates? left, SocialDanceTaggingStandard.Gates.ConfirmationGates? right) -> bool
+static SocialDanceTaggingStandard.Gates.GateContentCrc.Crc32(System.ReadOnlySpan<byte> data) -> uint
+static SocialDanceTaggingStandard.Gates.GateContentCrc.Hex(string? canonical) -> string!
+static SocialDanceTaggingStandard.Gates.GateContentCrc.NormalizeSet(string? content) -> string!
+static SocialDanceTaggingStandard.Gates.GateEntry.operator !=(SocialDanceTaggingStandard.Gates.GateEntry? left, SocialDanceTaggingStandard.Gates.GateEntry? right) -> bool
+static SocialDanceTaggingStandard.Gates.GateEntry.operator ==(SocialDanceTaggingStandard.Gates.GateEntry? left, SocialDanceTaggingStandard.Gates.GateEntry? right) -> bool
+static SocialDanceTaggingStandard.Gates.GateParse.operator !=(SocialDanceTaggingStandard.Gates.GateParse? left, SocialDanceTaggingStandard.Gates.GateParse? right) -> bool
+static SocialDanceTaggingStandard.Gates.GateParse.operator ==(SocialDanceTaggingStandard.Gates.GateParse? left, SocialDanceTaggingStandard.Gates.GateParse? right) -> bool
+static SocialDanceTaggingStandard.Gates.LegacyGateTokens.Resolve(string! token) -> SocialDanceTaggingStandard.FieldId?
+static SocialDanceTaggingStandard.GroupingTokens.Has(string? raw, string! token) -> bool
+static SocialDanceTaggingStandard.GroupingTokens.Split(string? raw) -> string![]!
+static SocialDanceTaggingStandard.Internal.StableHash.Of(string? value) -> string!
+static SocialDanceTaggingStandard.MeterTokens.Parse(string? token) -> SocialDanceTaggingStandard.Meter?
+static SocialDanceTaggingStandard.MeterTokens.ToToken(this SocialDanceTaggingStandard.Meter value) -> string!
+static SocialDanceTaggingStandard.ScaleStep.operator !=(SocialDanceTaggingStandard.ScaleStep? left, SocialDanceTaggingStandard.ScaleStep? right) -> bool
+static SocialDanceTaggingStandard.ScaleStep.operator ==(SocialDanceTaggingStandard.ScaleStep? left, SocialDanceTaggingStandard.ScaleStep? right) -> bool
+static SocialDanceTaggingStandard.SdtsStandard.IsCurrent(string? stampedVersion) -> bool
+static SocialDanceTaggingStandard.Sync.FieldMirror.operator !=(SocialDanceTaggingStandard.Sync.FieldMirror? left, SocialDanceTaggingStandard.Sync.FieldMirror? right) -> bool
+static SocialDanceTaggingStandard.Sync.FieldMirror.operator ==(SocialDanceTaggingStandard.Sync.FieldMirror? left, SocialDanceTaggingStandard.Sync.FieldMirror? right) -> bool
+static SocialDanceTaggingStandard.Sync.FieldSyncResult.operator !=(SocialDanceTaggingStandard.Sync.FieldSyncResult? left, SocialDanceTaggingStandard.Sync.FieldSyncResult? right) -> bool
+static SocialDanceTaggingStandard.Sync.FieldSyncResult.operator ==(SocialDanceTaggingStandard.Sync.FieldSyncResult? left, SocialDanceTaggingStandard.Sync.FieldSyncResult? right) -> bool
+static SocialDanceTaggingStandard.Sync.FrameMigration.operator !=(SocialDanceTaggingStandard.Sync.FrameMigration? left, SocialDanceTaggingStandard.Sync.FrameMigration? right) -> bool
+static SocialDanceTaggingStandard.Sync.FrameMigration.operator ==(SocialDanceTaggingStandard.Sync.FrameMigration? left, SocialDanceTaggingStandard.Sync.FrameMigration? right) -> bool
+static SocialDanceTaggingStandard.Sync.MigrationResult.operator !=(SocialDanceTaggingStandard.Sync.MigrationResult? left, SocialDanceTaggingStandard.Sync.MigrationResult? right) -> bool
+static SocialDanceTaggingStandard.Sync.MigrationResult.operator ==(SocialDanceTaggingStandard.Sync.MigrationResult? left, SocialDanceTaggingStandard.Sync.MigrationResult? right) -> bool
+static SocialDanceTaggingStandard.Sync.MigrationRunner.Apply(SocialDanceTaggingStandard.Sync.ISdtsSource! source, System.Collections.Generic.IEnumerable<SocialDanceTaggingStandard.Sync.FrameMigration!>! migrations) -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.MigrationResult!>!
+static SocialDanceTaggingStandard.Sync.MirrorMap.Compose(System.Collections.Generic.IEnumerable<SocialDanceTaggingStandard.Sync.FieldMirror!>! first, System.Collections.Generic.IEnumerable<SocialDanceTaggingStandard.Sync.FieldMirror!>! second) -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>!
+static SocialDanceTaggingStandard.Sync.MirrorMap.Validate(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>! map) -> void
+static SocialDanceTaggingStandard.Sync.MirrorSyncOptions.Default.get -> SocialDanceTaggingStandard.Sync.MirrorSyncOptions!
+static SocialDanceTaggingStandard.Sync.MirrorSyncOptions.operator !=(SocialDanceTaggingStandard.Sync.MirrorSyncOptions? left, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? right) -> bool
+static SocialDanceTaggingStandard.Sync.MirrorSyncOptions.operator ==(SocialDanceTaggingStandard.Sync.MirrorSyncOptions? left, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? right) -> bool
+static SocialDanceTaggingStandard.Sync.SyncReport.operator !=(SocialDanceTaggingStandard.Sync.SyncReport? left, SocialDanceTaggingStandard.Sync.SyncReport? right) -> bool
+static SocialDanceTaggingStandard.Sync.SyncReport.operator ==(SocialDanceTaggingStandard.Sync.SyncReport? left, SocialDanceTaggingStandard.Sync.SyncReport? right) -> bool
+static SocialDanceTaggingStandard.Sync.SyncState.Parse(string? encoded) -> SocialDanceTaggingStandard.Sync.SyncState!
+static SocialDanceTaggingStandard.TagKey.operator !=(SocialDanceTaggingStandard.TagKey left, SocialDanceTaggingStandard.TagKey right) -> bool
+static SocialDanceTaggingStandard.TagKey.operator ==(SocialDanceTaggingStandard.TagKey left, SocialDanceTaggingStandard.TagKey right) -> bool
+static SocialDanceTaggingStandard.TagNormalizer.Join(System.Collections.Generic.IEnumerable<string?>! values) -> string!
+static SocialDanceTaggingStandard.TagNormalizer.NormalizeArray(System.Collections.Generic.IEnumerable<string?>! values) -> string![]!
+static SocialDanceTaggingStandard.TagNormalizer.NormalizeMulti(string? raw) -> string!
+static SocialDanceTaggingStandard.TagNormalizer.Split(string? raw) -> string![]!
+static SocialDanceTaggingStandard.TempoStabilityTokens.Parse(string? token) -> SocialDanceTaggingStandard.TempoStability?
+static SocialDanceTaggingStandard.TempoStabilityTokens.ToToken(this SocialDanceTaggingStandard.TempoStability value) -> string!
+static SocialDanceTaggingStandard.Validation.CompositeConstraint.operator !=(SocialDanceTaggingStandard.Validation.CompositeConstraint? left, SocialDanceTaggingStandard.Validation.CompositeConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.CompositeConstraint.operator ==(SocialDanceTaggingStandard.Validation.CompositeConstraint? left, SocialDanceTaggingStandard.Validation.CompositeConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.EnumConstraint.operator !=(SocialDanceTaggingStandard.Validation.EnumConstraint? left, SocialDanceTaggingStandard.Validation.EnumConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.EnumConstraint.operator ==(SocialDanceTaggingStandard.Validation.EnumConstraint? left, SocialDanceTaggingStandard.Validation.EnumConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.FieldConstraints.operator !=(SocialDanceTaggingStandard.Validation.FieldConstraints? left, SocialDanceTaggingStandard.Validation.FieldConstraints? right) -> bool
+static SocialDanceTaggingStandard.Validation.FieldConstraints.operator ==(SocialDanceTaggingStandard.Validation.FieldConstraints? left, SocialDanceTaggingStandard.Validation.FieldConstraints? right) -> bool
+static SocialDanceTaggingStandard.Validation.FieldValidationResult.Fail(SocialDanceTaggingStandard.Validation.ValidationError error) -> SocialDanceTaggingStandard.Validation.FieldValidationResult
+static SocialDanceTaggingStandard.Validation.FieldValidationResult.Valid.get -> SocialDanceTaggingStandard.Validation.FieldValidationResult
+static SocialDanceTaggingStandard.Validation.FieldValidationResult.operator !=(SocialDanceTaggingStandard.Validation.FieldValidationResult left, SocialDanceTaggingStandard.Validation.FieldValidationResult right) -> bool
+static SocialDanceTaggingStandard.Validation.FieldValidationResult.operator ==(SocialDanceTaggingStandard.Validation.FieldValidationResult left, SocialDanceTaggingStandard.Validation.FieldValidationResult right) -> bool
+static SocialDanceTaggingStandard.Validation.FieldValidator.Validate(string? value, SocialDanceTaggingStandard.Validation.FieldConstraints! constraints) -> SocialDanceTaggingStandard.Validation.FieldValidationResult
+static SocialDanceTaggingStandard.Validation.IntConstraint.operator !=(SocialDanceTaggingStandard.Validation.IntConstraint? left, SocialDanceTaggingStandard.Validation.IntConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.IntConstraint.operator ==(SocialDanceTaggingStandard.Validation.IntConstraint? left, SocialDanceTaggingStandard.Validation.IntConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.StringConstraint.operator !=(SocialDanceTaggingStandard.Validation.StringConstraint? left, SocialDanceTaggingStandard.Validation.StringConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.StringConstraint.operator ==(SocialDanceTaggingStandard.Validation.StringConstraint? left, SocialDanceTaggingStandard.Validation.StringConstraint? right) -> bool
+static SocialDanceTaggingStandard.Validation.ValidationErrorExtensions.ToWireCode(this SocialDanceTaggingStandard.Validation.ValidationError error) -> string!
+static SocialDanceTaggingStandard.Validation.ValidationMessage.operator !=(SocialDanceTaggingStandard.Validation.ValidationMessage? left, SocialDanceTaggingStandard.Validation.ValidationMessage? right) -> bool
+static SocialDanceTaggingStandard.Validation.ValidationMessage.operator ==(SocialDanceTaggingStandard.Validation.ValidationMessage? left, SocialDanceTaggingStandard.Validation.ValidationMessage? right) -> bool
+static SocialDanceTaggingStandard.Validation.ValidationReport.operator !=(SocialDanceTaggingStandard.Validation.ValidationReport? left, SocialDanceTaggingStandard.Validation.ValidationReport? right) -> bool
+static SocialDanceTaggingStandard.Validation.ValidationReport.operator ==(SocialDanceTaggingStandard.Validation.ValidationReport? left, SocialDanceTaggingStandard.Validation.ValidationReport? right) -> bool
+static SocialDanceTaggingStandard.Validation.ValueListConstraints.operator !=(SocialDanceTaggingStandard.Validation.ValueListConstraints? left, SocialDanceTaggingStandard.Validation.ValueListConstraints? right) -> bool
+static SocialDanceTaggingStandard.Validation.ValueListConstraints.operator ==(SocialDanceTaggingStandard.Validation.ValueListConstraints? left, SocialDanceTaggingStandard.Validation.ValueListConstraints? right) -> bool
+static readonly SocialDanceTaggingStandard.FieldCatalog.All -> System.Collections.Frozen.FrozenDictionary<SocialDanceTaggingStandard.FieldId, SocialDanceTaggingStandard.FieldMetadata!>!
+static readonly SocialDanceTaggingStandard.FieldIds.Album -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.AlbumArtist -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Artist -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.ArtistCountry -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Bpm -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.ByValue -> System.Collections.Frozen.FrozenDictionary<string!, SocialDanceTaggingStandard.FieldId>!
+static readonly SocialDanceTaggingStandard.FieldIds.Composer -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.ConfirmationGates -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Dance -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Danceability -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.EndingType -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Energy -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.FadeInDuration -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.FadeOutDuration -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Genre -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Grouping -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.InstrumentLed -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Instrumentation -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.IntroDuration -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Isrc -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Key -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Label -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.LyricLanguage -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Lyricist -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Meter -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Mood -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.OriginalTitle -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.OutroDuration -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.PlaybackStart -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.PlaybackStop -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Rating -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.RecordingContext -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.RecordingOrigin -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.RecordingQualityEra -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Regions -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.RhythmicFeel -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Routine -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.SdtsVersion -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.SongForm -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.SourceLink -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.TempoStability -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Theme -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Title -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Valence -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Vocality -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.Year -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.Sync.IdentityValueTranslator.Instance -> SocialDanceTaggingStandard.Sync.IdentityValueTranslator!
+virtual SocialDanceTaggingStandard.Gates.GateKeyResolver.Invoke(string! token) -> SocialDanceTaggingStandard.FieldId?
+virtual SocialDanceTaggingStandard.Validation.FieldConstraints.EqualityContract.get -> System.Type!
+virtual SocialDanceTaggingStandard.Validation.FieldConstraints.Equals(SocialDanceTaggingStandard.Validation.FieldConstraints? other) -> bool
+virtual SocialDanceTaggingStandard.Validation.FieldConstraints.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual SocialDanceTaggingStandard.Validation.ValueListConstraints.Equals(SocialDanceTaggingStandard.Validation.ValueListConstraints? other) -> bool
+~override SocialDanceTaggingStandard.FieldId.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.TagKey.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Validation.FieldValidationResult.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Validation.FieldValidationResult.ToString() -> string

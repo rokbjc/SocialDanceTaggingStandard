@@ -6,10 +6,10 @@ using SocialDanceTaggingStandard.Taxonomy;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 1 — a consumer's batch "Normalize to SDTS" pass over a swing/blues crate.
+/// Scenario 1: a consumer's batch "Normalize to SDTS" pass over a swing/blues crate.
 /// Pull the legacy MediaMonkey COMM:Songs-DB_* columns into the portable canonical TXXX:SDTS_*
 /// frames, keep MM in step, then canonicalize the imported dances through the taxonomy (the engine
-/// itself only moves raw strings — identity translation is the only translator that exists today).
+/// itself only moves raw strings, identity translation is the only translator that exists today).
 /// </summary>
 internal static class NormalizeToSdts
 {
@@ -34,7 +34,7 @@ internal static class NormalizeToSdts
         };
 
         // MediaMonkeyFrames.Map is the standard 7-field key map (dances, vocality, rhythmic_feel,
-        // instrumentation, song_form, instrument_led, theme). bpm/genre/mood/rating are NOT here —
+        // instrumentation, song_form, instrument_led, theme). bpm/genre/mood/rating are NOT here:
         // they live in standard frames (TBPM/TCON/TMOO/POPM), outside this mirror.
         var engine = new MirrorSyncEngine();
         SyncReport report = engine.Reconcile(canonical, mirror, state, MediaMonkeyFrames.Map, options);

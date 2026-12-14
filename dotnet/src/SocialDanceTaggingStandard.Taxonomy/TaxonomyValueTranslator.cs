@@ -3,7 +3,7 @@ using SocialDanceTaggingStandard.Sync;
 namespace SocialDanceTaggingStandard.Taxonomy;
 
 /// <summary>
-/// The taxonomy-backed <see cref="IValueTranslator"/> — the seam where value-level migration plugs
+/// The taxonomy-backed <see cref="IValueTranslator"/>: the seam where value-level migration plugs
 /// into the <c>Sync</c> engine. Resolves each (multi-)value through the vocabulary:
 /// <list type="bullet">
 ///   <item><description><see cref="MirrorToCanonical"/>: aliases / legacy <c>#</c>-codes → canonical
@@ -42,9 +42,9 @@ public sealed class TaxonomyValueTranslator : IValueTranslator
     private Dimension? DimensionFor(DimensionId dimension)
         => dimension == SocialDanceVocabulary.DancesDimension ? _dances : _vocab.Dimension(dimension);
 
-    // The vocabulary dimension a field draws from. It comes from the generated FieldCatalog — the same
+    // The vocabulary dimension a field draws from. It comes from the generated FieldCatalog, the same
     // data/fields.yaml that names the two deliberate splits (`dance` binds `dances`, the cross-pack union;
-    // `instrument_led` binds the unified `instrument` dimension) — so this mapping has ONE source, not a
+    // `instrument_led` binds the unified `instrument` dimension), so this mapping has ONE source, not a
     // ternary here plus a table there. A field with no vocabulary backing (a number, a cue) falls to its
     // own id, which DimensionFor then resolves to null.
     private static DimensionId BackingDimension(FieldId field)
@@ -74,7 +74,7 @@ public sealed class TaxonomyValueTranslator : IValueTranslator
         // column is scanned at a glance, where a canonical name is too long to be useful.
         //
         // But a code is only safe to WRITE if it reads back as the same term IN THIS vocabulary. An
-        // overlay can bind a code to a different term — a DJ who never dances St. Louis Shag may map
+        // overlay can bind a code to a different term: a DJ who never dances St. Louis Shag may map
         // bare 'SLS' to Salsa, and codes are gap-filled, so the overlay's alias wins. Emitting 'SLS'
         // for St. Louis Shag would then be read back as Salsa: silently the wrong dance, with a
         // correct overlay and a correct baseline. So the code is verified against the resolver it

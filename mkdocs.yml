@@ -6,35 +6,214 @@ docs_dir: docs
 
 theme:
   name: material
+  custom_dir: overrides
+  logo: images/logo.svg
+  favicon: images/favicon.svg
   features:
     - navigation.sections
     - navigation.top
     - navigation.indexes
     - search.suggest
     - content.code.copy
+    - content.tooltips
   palette:
     - scheme: default
       toggle: { icon: material/weather-night, name: Dark }
     - scheme: slate
       toggle: { icon: material/weather-sunny, name: Light }
 
+# The bar at the top of every page links here; {page} becomes the title of the page.
+extra:
+  comment_form: https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page={page}
+
 nav:
   - Home: README.md
-  - Understand the music:
-      - The model: model/index.md
-      - Field reference: standard/fields/README.md
+  - Help us get it right: contribute.md
+  - Dances and music:
+      - Overview: model/index.md
+      - Field reference:
+          - standard/fields/README.md
+          - "Which dance, and when":
+              - Dance: standard/fields/sdts/dance.md
+              - Theme: standard/fields/sdts/theme.md
+              - Routine: standard/fields/sdts/routine.md
+          - Tempo & groove:
+              - BPM: standard/fields/id3/bpm.md
+              - Rhythmic Feel: standard/fields/sdts/rhythmic_feel.md
+              - Meter: standard/fields/sdts/meter.md
+              - Tempo Stability: standard/fields/sdts/tempo_stability.md
+          - Mood & energy:
+              - Mood: standard/fields/id3/mood.md
+              - Energy: standard/fields/sdts/energy.md
+              - Valence: standard/fields/sdts/valence.md
+              - Danceability: standard/fields/sdts/danceability.md
+          - Sound & ensemble:
+              - Genre: standard/fields/id3/genre.md
+              - Vocality: standard/fields/sdts/vocality.md
+              - Instrumentation: standard/fields/sdts/instrumentation.md
+              - Instrument-Led: standard/fields/sdts/instrument_led.md
+          - Recording character:
+              - Recording Context: standard/fields/sdts/recording_context.md
+              - Recording Quality Era: standard/fields/sdts/recording_quality_era.md
+              - Recording Origin: standard/fields/sdts/recording_origin.md
+              - Original Title: standard/fields/sdts/original_title.md
+              - Lyric Language: standard/fields/id3/lyric_language.md
+              - Artist Country: standard/fields/sdts/artist_country.md
+          - Structure & cueing:
+              - Song Form: standard/fields/sdts/song_form.md
+              - Intro Duration: standard/fields/sdts/intro_duration.md
+              - Outro Duration: standard/fields/sdts/outro_duration.md
+              - Ending Type: standard/fields/sdts/ending_type.md
+              - Playback Start: standard/fields/sdts/playback_start.md
+              - Playback Stop: standard/fields/sdts/playback_stop.md
+              - Fade-in: standard/fields/sdts/fade_in_duration.md
+              - Fade-out: standard/fields/sdts/fade_out_duration.md
+              - Regions: standard/fields/sdts/regions.md
+          - Workflow & trust:
+              - Rating: standard/fields/id3/rating.md
+              - Confirmation gates: standard/fields/sdts/confirmation_gates.md
+              - SDTS schema version: standard/fields/sdts/sdts_version.md
+          - Standard ID3 frames:
+              - Title: standard/fields/id3/tit2.md
+              - Artist: standard/fields/id3/tpe1.md
+              - Album: standard/fields/id3/talb.md
+              - Album Artist: standard/fields/id3/tpe2.md
+              - Record Label: standard/fields/id3/tpub.md
+              - Composer: standard/fields/id3/tcom.md
+              - Lyricist: standard/fields/id3/text.md
+              - Comment: standard/fields/id3/comm.md
+              - Grouping: standard/fields/id3/tit1.md
+              - Original Artist: standard/fields/id3/tope.md
+              - Original Album: standard/fields/id3/toal.md
+              - Original Release Date: standard/fields/id3/tdor.md
+              - Source Link: standard/fields/id3/woas.md
+              - Involved People List: standard/fields/id3/tipl.md
+              - Musician Credits List: standard/fields/id3/tmcl.md
       - Vocabulary: model/vocabulary/README.md
+      - Typical tracks: model/typical-tracks.md
       - Dances:
           - Overview: model/vocabulary/dances.md
-          - Swing: model/vocabulary/dances/swing.md
-          - Blues: model/vocabulary/dances/blues.md
-          - Tango (Argentine): model/vocabulary/dances/tango.md
-          - Ballroom (International): model/vocabulary/dances/ballroom.md
-          - Street Latin: model/vocabulary/dances/street-latin.md
-          - West Coast Swing: model/vocabulary/dances/west-coast-swing.md
-          - Carolina Shag: model/vocabulary/dances/carolina-shag.md
-          - Early Social Dances: model/vocabulary/dances/early.md
-          - Routines: model/vocabulary/routine.md
+          - Swing:
+              - model/vocabulary/dances/swing.md
+              - Lindy Hop: model/dances/lindy-hop.md
+              - Balboa: model/dances/balboa.md
+              - Collegiate Shag: model/dances/collegiate-shag.md
+              - St. Louis Shag: model/dances/st-louis-shag.md
+              - Boogie Woogie: model/dances/boogie-woogie.md
+              - Rockabilly Jive: model/dances/rockabilly-jive.md
+              - Solo Jazz: model/dances/solo-jazz.md
+              - Charleston: model/dances/charleston.md
+              - Tap Dance: model/dances/tap-dance.md
+              - Electro Swing: model/dances/electro-swing.md
+              - West Coast Swing: model/dances/west-coast-swing.md
+              - Carolina Shag: model/dances/carolina-shag.md
+              - Pack West Coast Swing: model/vocabulary/dances/west-coast-swing.md
+              - Pack Carolina Shag: model/vocabulary/dances/carolina-shag.md
+          - Blues:
+              - model/vocabulary/dances/blues.md
+              - Blues: model/dances/blues.md
+              - Slow Drag: model/dances/slow-drag.md
+              - Struttin': model/dances/struttin.md
+              - Savoy Walk: model/dances/savoy-walk.md
+              - Texas Shuffle: model/dances/texas-shuffle.md
+              - Chicago Triple: model/dances/chicago-triple.md
+              - Piedmont Triple: model/dances/piedmont-triple.md
+              - Funky Butt: model/dances/funky-butt.md
+          - Tango (Argentine):
+              - model/vocabulary/dances/tango.md
+              - Tango (Argentino): model/dances/tango-argentino.md
+              - Vals: model/dances/vals.md
+              - Milonga: model/dances/milonga.md
+              - Canyengue: model/dances/canyengue.md
+          - Ballroom (International):
+              - model/vocabulary/dances/ballroom.md
+              - Slow Waltz: model/dances/slow-waltz.md
+              - Tango (International): model/dances/tango-international.md
+              - Viennese Waltz: model/dances/viennese-waltz.md
+              - Slow Foxtrot: model/dances/slow-foxtrot.md
+              - Quickstep: model/dances/quickstep.md
+              - Cha-Cha-Cha (Ballroom): model/dances/cha-cha-cha-ballroom.md
+              - Samba (Ballroom): model/dances/samba-ballroom.md
+              - Rumba (Ballroom): model/dances/rumba-ballroom.md
+              - Paso Doble: model/dances/paso-doble.md
+              - Jive (Ballroom): model/dances/jive-ballroom.md
+          - Street Latin:
+              - model/vocabulary/dances/street-latin.md
+              - Salsa: model/dances/salsa.md
+              - Bachata: model/dances/bachata.md
+              - Merengue: model/dances/merengue.md
+              - Kizomba: model/dances/kizomba.md
+              - Zouk: model/dances/zouk.md
+              - Son Cubano: model/dances/son-cubano.md
+              - Cha-Cha-Cha: model/dances/cha-cha-cha.md
+              - Mambo: model/dances/mambo.md
+          - Disco:
+              - model/vocabulary/dances/disco.md
+              - Hustle: model/dances/hustle.md
+              - Discofox: model/dances/discofox.md
+          - Early Social Dances:
+              - model/vocabulary/dances/early.md
+              - One-Step: model/dances/one-step.md
+              - Polka: model/dances/polka.md
+              - Fox Trot: model/dances/fox-trot.md
+      - Rhythmic feels:
+          - Overview: model/vocabulary/rhythmic_feel.md
+          - Swing:
+              - Jazz Swing 8ths: model/feels/jazz-swing-8ths.md
+              - Manouche Swing: model/feels/manouche-swing.md
+              - Bebop: model/feels/bebop.md
+              - Hard Bop Swing: model/feels/hard-bop-swing.md
+          - Bass line:
+              - Walking 4: model/feels/walking-4.md
+              - Boogie Shuffle: model/feels/boogie-shuffle.md
+              - Stride: model/feels/stride.md
+              - Two-Beat: model/feels/two-beat.md
+              - Two-step: model/feels/two-step.md
+          - Shuffle:
+              - Shuffle: model/feels/shuffle.md
+              - Slow Drag: model/feels/slow-drag.md
+              - Jump Shuffle: model/feels/jump-shuffle.md
+              - Chicago Shuffle: model/feels/chicago-shuffle.md
+              - NOLA Shuffle: model/feels/nola-shuffle.md
+              - Soul Shuffle: model/feels/soul-shuffle.md
+              - Retro Soul Shuffle: model/feels/retro-soul-shuffle.md
+              - Rock Shuffle: model/feels/rock-shuffle.md
+              - R&B Shuffle: model/feels/r-b-shuffle.md
+              - Blues Shuffle: model/feels/blues-shuffle.md
+              - Piedmont Shuffle: model/feels/piedmont-shuffle.md
+              - Delta Shuffle: model/feels/delta-shuffle.md
+              - Western Swing Shuffle: model/feels/western-swing-shuffle.md
+              - Swamp Shuffle: model/feels/swamp-shuffle.md
+              - Rockabilly: model/feels/rockabilly.md
+          - Compound triplet:
+              - Compound Triplet: model/feels/compound-triplet.md
+          - Straight:
+              - Backbeat: model/feels/backbeat.md
+              - Straight 4: model/feels/straight-4.md
+          - Waltz:
+              - Waltz: model/feels/waltz.md
+              - Viennese Waltz: model/feels/viennese-waltz.md
+          - Latin:
+              - Latin Clave: model/feels/latin-clave.md
+              - Habanera: model/feels/habanera.md
+              - NOLA Rhumba: model/feels/nola-rhumba.md
+              - Bachata (Derecho): model/feels/bachata-derecho.md
+              - Bolero-Rumba: model/feels/bolero-rumba.md
+              - Cha-Cha-Chá: model/feels/cha-cha-cha.md
+              - Merengue: model/feels/merengue.md
+          - Brazilian:
+              - Bossa Nova: model/feels/bossa-nova.md
+              - Kizomba: model/feels/kizomba.md
+              - Samba (Batucada): model/feels/samba-batucada.md
+              - Zouk-Lambada: model/feels/zouk-lambada.md
+          - March:
+              - Second Line: model/feels/second-line.md
+              - Paso Doble March: model/feels/paso-doble-march.md
+          - Tango:
+              - Milonga con Traspié: model/feels/milonga-con-traspie.md
+              - Tango Marcato: model/feels/tango-marcato.md
+              - Tango Síncopa: model/feels/tango-sincopa.md
+              - Tango Vals: model/feels/tango-vals.md
       - Musical dimensions:
           - Musical character:
               - Genre: model/vocabulary/genre.md
@@ -43,9 +222,7 @@ nav:
               - Vocality: model/vocabulary/vocality.md
               - Instrumentation: model/vocabulary/instrumentation.md
               - Instrument: model/vocabulary/instrument.md
-          - Rhythm & structure:
-              - Rhythmic feel: model/vocabulary/rhythmic_feel.md
-              - Song form: model/vocabulary/song_form.md
+          - Song form: model/vocabulary/song_form.md
           - Recording metadata:
               - Recording context: model/vocabulary/recording_context.md
               - Recording quality era: model/vocabulary/recording_quality_era.md
@@ -55,6 +232,7 @@ nav:
       - Usage scenarios: standard/usage-scenarios.md
       - Sync strategy: sync/sync-strategy.md
       - Tool comparison: sync/tool-comparison.md
+      - Interop check: sync/interop-check.md
       - StableHash (sync baseline): standard/stable-hash.md
       - Versioning & releases: standard/versioning.md
       - Field rationale: standard/field-rationale.md
@@ -63,10 +241,13 @@ nav:
       - Overview: standard/spec.md
       - Vocabulary alignment: standard/spec-alignment.md
       - Frame appendices: standard/spec-frames.md
+      - Private frames: standard/fields/private-frames.md
       - Personal Profile (optional): standard/profile.md
 
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - tables
   - pymdownx.superfences:
       custom_fences:
@@ -76,10 +257,13 @@ markdown_extensions:
   - toc:
       permalink: true
 
-# Upgrades the rhythmic-feel "Hear it" synth-clip LINK into an inline <audio> player on the site
-# (raw GitHub keeps the link). See docs/javascripts/sdt-audio.js.
 extra_javascript:
-  - javascripts/sdt-audio.js
+  - javascripts/sdts-details.js
+  - javascripts/sdts-player.js
+  - javascripts/sdts-rhythm.js
+
+extra_css:
+  - stylesheets/sdts.css
 
 # Strict build: broken links / missing nav fail the build (the docs CI gate). Docs that reference
 # out-of-docs sources (data/, conformance/) link via absolute GitHub URLs so they resolve in both the
@@ -87,14 +271,12 @@ extra_javascript:
 strict: true
 
 # Internal brainstorming/plan scratch (the superpowers skill writes specs/plans under docs/superpowers/
-# by default) is dev-only — never part of the published standard. Excluded from the build so it can never
+# by default) is dev-only, never part of the published standard. Excluded from the build so it can never
 # ship even if the directory is recreated.
 exclude_docs: |
   superpowers/
 
-# The generated per-field catalog (standard/fields/id3/, /sdts/) is browsed via its curated index
-# (standard/fields/README.md, grouped by the question each field answers) rather than the sidebar, so it
-# is intentionally kept out of the nav tree — without tripping --strict's "not in nav" check.
-not_in_nav: |
-  /standard/fields/id3/*
-  /standard/fields/sdts/*
+# A page that the menu does not list has no trail under the header.
+validation:
+  nav:
+    omitted_files: warn

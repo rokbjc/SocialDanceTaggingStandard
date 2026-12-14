@@ -3,12 +3,12 @@ namespace SocialDanceTaggingStandard.Taxonomy;
 /// <summary>
 /// Opt-in string→typed-term resolution over a loaded <see cref="SocialDanceVocabulary"/>. A consumer
 /// glues the storage sibling (<c>SocialDanceTaggingStandard.Id3</c>'s <c>SdtsFile.Genres</c>/<c>Moods</c>/<c>Dances</c>, which
-/// return <see cref="IReadOnlyList{String}"/>) to this semantic layer at the call site —
+/// return <see cref="IReadOnlyList{String}"/>) to this semantic layer at the call site:
 /// e.g. <c>vocab.ResolveDances([.. file.Dances])</c>. This keeps <c>SocialDanceTaggingStandard.Id3</c> vocabulary-free.
 /// <para>
 /// The matching engine is never re-implemented here: every method funnels through the generated
 /// <see cref="VocabularyViews"/> resolvers (<c>vocab.Genre()</c>/<c>.Mood()</c>/<c>.Dance(packs)</c>) →
-/// <c>*View.Resolve</c>. Default policy is <b>keep-unknown</b> (lossless — a miss surfaces as a generic
+/// <c>*View.Resolve</c>. Default policy is <b>keep-unknown</b> (lossless: a miss surfaces as a generic
 /// term carrying its raw text); the <c>*Known</c> variants drop misses.
 /// </para>
 /// </summary>

@@ -1,9 +1,9 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 # Icons chosen via the Iconify search API; tempos are research-backed (WDSF/WDC official
 # competition tempos for ballroom; tango/street-latin community + corpus conventions) with a
-# per-dance tempo_note for provenance — still pending expert sign-off.
+# per-dance tempo_note for provenance: still pending expert sign-off.
 #
 pack: tango
 dimension: dances
@@ -40,7 +40,7 @@ values:
     counter-clockwise around the floor (the ronda) to Golden Age orquestas. Distinguishing trait:
     improvised walking and pauses in close embrace, led from the chest (vs. the staccato, codified
     ballroom International Tango).'
-  disambiguation: Argentine social tango — close embrace, improvised, danced to Golden Age orquestas.
+  disambiguation: Argentine social tango, close embrace, improvised, danced to Golden Age orquestas.
     NOT the ballroom International Tango (ballroom/tango-international), which is staccato and codified.
   display:
     code: TGA
@@ -67,16 +67,16 @@ values:
     vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar
     with a continuous, rotating flow. Distinguishing trait: tango walking in 3/4 with a continuous
     circular flow and few pauses (vs. the paused, 4/4 salon Tango).'
-  disambiguation: Argentine tango waltz in 3/4 — NOT the ballroom Slow Waltz (ballroom/waltz-slow) or
+  disambiguation: Argentine tango waltz in 3/4, NOT the ballroom Slow Waltz (ballroom/waltz-slow) or
     Viennese Waltz (ballroom/waltz-viennese).
   display:
     code: VLS
     emoji: 🪗
     icon: mdi:dance-ballroom
     color: '#FF9CB4'
-  tempo_note: 3/4 per-beat (quarter-note) BPM = measures/min x 3. Golden-Age valses ~50-80 measures/min
-    — lyrical (Fresedo/De Angelis) ~50-55 MPM = 150-165, fast (D'Arienzo/Biagi) ~75-80 MPM = 225-240.
-    Band 150-240 (ceiling raised from 210 — a beat detector reads fast valses at 225-240). Step on the
+  tempo_note: 3/4 per-beat (quarter-note) BPM = measures/min x 3. Golden-Age valses ~50-80 measures/min,
+    lyrical (Fresedo/De Angelis) ~50-55 MPM = 150-165, fast (D'Arienzo/Biagi) ~75-80 MPM = 225-240.
+    Band 150-240 (ceiling raised from 210, a beat detector reads fast valses at 225-240). Step on the
     accented beat 1.
 - id: milonga
   canonical: Milonga
@@ -92,10 +92,11 @@ values:
   - Milonga
   description: 'The brisk tango-family dance to milonga music, rooted in the habanera-based milonga
     rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into
-    traspié (double-time) steps. Distinguishing trait: pause-free rhythmic stepping with traspié (vs.
+    traspié (double-time) steps. The beat is about as fast as in tango, but the rhythm divides it more
+    densely, so the dance feels quicker. Distinguishing trait: pause-free rhythmic stepping with traspié (vs.
     the paused, lyrical Tango).'
   disambiguation: The fast 2/4 tango-family dance (habanera rhythm). 'Milonga' is also the name of a tango
-    social event — here it means the dance/music.
+    social event, here it means the dance/music.
   display:
     code: MLG
     emoji: 🪗
@@ -120,7 +121,7 @@ values:
     Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps
     on a strongly marked 2/4 pulse. Distinguishing trait: bent-knee, grounded, strongly rhythmic early
     style (vs. the upright, flowing salon Tango).'
-  disambiguation: Early (1900s–1940s) close, rhythmic tango style — a niche revival dance, distinct from
+  disambiguation: Early (1900s–1940s) close, rhythmic tango style, a niche revival dance, distinct from
     salon Tango.
   display:
     code: CYG

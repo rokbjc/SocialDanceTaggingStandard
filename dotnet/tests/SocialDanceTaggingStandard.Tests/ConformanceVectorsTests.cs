@@ -7,8 +7,8 @@ using Xunit;
 namespace SocialDanceTaggingStandard.Tests;
 
 /// <summary>
-/// Runs the shared language-neutral vectors under <c>conformance/vectors/</c> — the SAME files the
-/// Python suite consumes — so the two implementations can't silently diverge.
+/// Runs the shared language-neutral vectors under <c>conformance/vectors/</c> (the SAME files the
+/// Python suite consumes) so the two implementations can't silently diverge.
 /// </summary>
 public sealed class ConformanceVectorsTests
 {

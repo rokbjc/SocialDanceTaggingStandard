@@ -6,19 +6,19 @@ namespace SocialDanceTaggingStandard.Sync;
 /// <para>
 /// Absent a value-translation table there is nothing to translate, so the default
 /// implementation is <see cref="IdentityValueTranslator"/> (pure pass-through). A
-/// taxonomy-backed translator can be supplied later without touching the sync engine —
+/// taxonomy-backed translator can be supplied later without touching the sync engine:
 /// it is the single seam where value-level migration will plug in.
 /// </para>
 /// </summary>
 public interface IValueTranslator
 {
     /// <summary>Maps a canonical value to its mirror representation. The return is nullable by contract:
-    /// a null/empty <paramref name="canonicalValue"/> maps to null (the field is absent on that side) —
+    /// a null/empty <paramref name="canonicalValue"/> maps to null (the field is absent on that side),
     /// null is a legitimate "no value" pass-through, never an error.</summary>
     string? CanonicalToMirror(FieldId field, string? canonicalValue);
 
     /// <summary>Maps a mirror value back to its canonical representation. The return is nullable by contract:
-    /// a null/empty <paramref name="mirrorValue"/> maps to null (the field is absent on that side) —
+    /// a null/empty <paramref name="mirrorValue"/> maps to null (the field is absent on that side),
     /// null is a legitimate "no value" pass-through, never an error.</summary>
     string? MirrorToCanonical(FieldId field, string? mirrorValue);
 }

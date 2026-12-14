@@ -5,7 +5,7 @@ using Id3v2Tag = TagLib.Id3v2.Tag;
 namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
-/// Owns a TagLib# file and its ID3v2 tag — the ID3 implementation of <see cref="ISdtsContainer"/>.
+/// Owns a TagLib# file and its ID3v2 tag: the ID3 implementation of <see cref="ISdtsContainer"/>.
 /// Writes ID3v2.4 on save (the SDTS on-disk convention) by setting the version on this file's own tag; the
 /// process-wide TagLib defaults (<c>DefaultVersion</c>, <c>ForceDefaultVersion</c>) are never touched, so a
 /// host that also writes through TagLib keeps its own version. Mutations are in memory until <see cref="Save"/>.
@@ -26,10 +26,11 @@ public sealed class Id3File : ISdtsContainer
 
         _fileInfo = file;
         _file = TagLib.File.Create(file.FullName);
+        _file.RestoreLegacyId3Text();
         Tag = (Id3v2Tag)_file.GetTag(TagTypes.Id3v2, create: true);
     }
 
-    /// <summary>The mutable ID3v2 tag — an advanced escape hatch. The portable, TagLib-free surface is
+    /// <summary>The mutable ID3v2 tag: an advanced escape hatch. The portable, TagLib-free surface is
     /// this container's members (and the <c>SdtsFile</c> gateway); reach for <c>Tag</c> only for frames
     /// SDTS does not model. Requires the consumer to reference TagLibSharp.</summary>
     public Id3v2Tag Tag { get; }
@@ -42,11 +43,19 @@ public sealed class Id3File : ISdtsContainer
     /// <inheritdoc />
     public string? Title { get => Tag.Title; set => Tag.Title = value; }
     /// <inheritdoc />
-    public IReadOnlyList<string> Artists { get => Tag.Performers; set => Tag.Performers = [.. value]; }
+    public IReadOnlyList<string> Artists { get => Tag.GetArtists(); set => Tag.SetArtists(value); }
     /// <inheritdoc />
     public string? Album { get => Tag.Album; set => Tag.Album = value; }
     /// <inheritdoc />
-    public IReadOnlyList<string> AlbumArtists { get => Tag.AlbumArtists; set => Tag.AlbumArtists = [.. value]; }
+    public IReadOnlyList<string> AlbumArtists { get => Tag.GetAlbumArtists(); set => Tag.SetAlbumArtists(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> Composers { get => Tag.GetComposers(); set => Tag.SetComposers(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> Lyricists { get => Tag.GetLyricists(); set => Tag.SetLyricists(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> LyricLanguages { get => Tag.GetLyricLanguages(); set => Tag.SetLyricLanguages(value); }
+    /// <inheritdoc />
+    public IReadOnlyList<string> Labels { get => Tag.GetLabels(); set => Tag.SetLabels(value); }
     /// <inheritdoc />
     public IReadOnlyList<string> Genres { get => [.. Tag.GetGenres()]; set => Tag.SetGenres([.. value]); }
     /// <inheritdoc />
@@ -80,7 +89,7 @@ public sealed class Id3File : ISdtsContainer
     public void Save()
     {
         Tag.Version = Id3v24;
-        _file.Save();
+        _file.SaveKeepingMusicianCredits();
     }
     /// <inheritdoc />
     public void Dispose() => _file.Dispose();

@@ -16,7 +16,7 @@ public sealed class VocabularyTests
         Assert.Contains(DimensionIds.Mood, Vocab.Core.Keys);
         Assert.Contains(DimensionIds.RhythmicFeel, Vocab.Core.Keys);
         Assert.True(Vocab.Dimension(DimensionIds.Genre)!.Terms.Count >= 100);
-        Assert.True(Vocab.Dimension(DimensionIds.Mood)!.Terms.Count >= 21);   // lower bound — the set grows (e.g. proposals)
+        Assert.True(Vocab.Dimension(DimensionIds.Mood)!.Terms.Count >= 21);   // lower bound: the set grows (e.g. proposals)
     }
 
     [Fact]
@@ -35,7 +35,7 @@ public sealed class VocabularyTests
     {
         Assert.Contains(PackIds.Swing, Vocab.Packs.Keys);
         Assert.Contains(PackIds.Blues, Vocab.Packs.Keys);
-        Assert.Equal(12, Vocab.Packs[PackIds.Swing].Dances.Terms.Count);
+        Assert.Equal(13, Vocab.Packs[PackIds.Swing].Dances.Terms.Count);
         Assert.Equal(8, Vocab.Packs[PackIds.Blues].Dances.Terms.Count);
     }
 
@@ -60,7 +60,7 @@ public sealed class VocabularyTests
     public void EnabledDances_MergesPacksDeduped()
     {
         var dances = Vocab.EnabledDances(PackIds.Swing, PackIds.Blues);
-        Assert.Equal(20, dances.Count);
+        Assert.Equal(21, dances.Count);
         Assert.Contains(dances, d => d.Canonical == "Blues");   // "Blues Dancing" is now an alias
         Assert.Contains(dances, d => d.Canonical == "Lindy Hop");
     }
@@ -86,7 +86,7 @@ public sealed class VocabularyTests
     public void Normalize_KeepsUnrelatedTerms()
     {
         var result = Vocab.Normalize(DimensionIds.Genre, ["Hot Jazz", "Chicago Blues"]);
-        Assert.Equal(2, result.Count); // different branches — neither is the other's ancestor
+        Assert.Equal(2, result.Count); // different branches: neither is the other's ancestor
     }
 
     [Fact]
@@ -94,7 +94,7 @@ public sealed class VocabularyTests
     {
         var lindy = Vocab.Packs[PackIds.Swing].Dances.Resolve("Lindy Hop")!;
         Assert.NotNull(lindy.Display);
-        Assert.Equal("LH", lindy.Display!.Code);            // bare — never "#LH"
+        Assert.Equal("LH", lindy.Display!.Code);            // bare, never "#LH"
         Assert.False(string.IsNullOrEmpty(lindy.Display.Emoji));
         Assert.Matches("^[a-z0-9-]+:[a-z0-9-]+$", lindy.Display.Icon!); // Iconify prefix:name (any set)
         Assert.Equal("#E6433B", lindy.Display.Color);        // authored suggested colour (overrides the tradition-derived hue)

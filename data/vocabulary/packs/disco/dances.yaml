@@ -1,0 +1,64 @@
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
+# Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
+#   python scripts/gen_vocab_docs.py
+#
+pack: disco
+dimension: dances
+families:
+- disco
+values:
+- id: hustle
+  canonical: Hustle
+  aliases:
+  - New York Hustle
+  - Latin Hustle
+  - 3-Count Hustle
+  tradition: disco
+  family: disco
+  tempo_min: 100
+  tempo_max: 130
+  meter: 4/4
+  typical_genres:
+  - Disco
+  - Dance Pop
+  - House
+  description: 'A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and
+    house: a pattern of three beats (&1 2 3) that runs across the 4/4 bar, with light leads, many turns and a
+    follower who keeps travelling. Distinguishing trait: the three-beat pattern to a straight, steady beat
+    (vs. the anchored, elastic West Coast Swing at the same tempo).'
+  disambiguation: The partner dance. NOT the line dance to the same music, and NOT Discofox
+    (disco/discofox), its European relative.
+  display:
+    code: HUS
+    emoji: 🪩
+    icon: mdi:dance-ballroom
+    color: '#E05CE6'
+  tempo_note: Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ
+    tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130.
+- id: discofox
+  canonical: Discofox
+  aliases:
+  - Disco Fox
+  - Disco-Fox
+  tradition: disco
+  family: disco
+  tempo_min: 110
+  tempo_max: 130
+  meter: 4/4
+  typical_genres:
+  - Disco
+  - Dance Pop
+  - Pop
+  description: 'A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and
+    Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot,
+    with turns and wrapped arm figures. Distinguishing trait: the plain step, step, tap on the beat (vs. the Hustle,
+    which fits an extra quick step into the same three beats).'
+  disambiguation: The European partner dance. NOT the Hustle, its American relative, NOT the Fox Trot or the Slow
+    Foxtrot, and NOT the music style that is also sold under the name Discofox.
+  display:
+    code: DFX
+    emoji: 🪩
+    icon: mdi:dance-ballroom
+    color: '#B98CFF'
+  tempo_note: The music is typically 112-128 BPM (melodigging.com, a music site); German Wikipedia gives about 120. The
+    fast form of contests (120-140, IDO rule book 2024) and the slow form (80-96, IDO) stay outside. Band 110-130.

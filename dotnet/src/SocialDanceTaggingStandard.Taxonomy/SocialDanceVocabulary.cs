@@ -57,7 +57,7 @@ public sealed class SocialDanceVocabulary
         => Dimension(dimension)?.Normalize(values) ?? [];
 
     /// <summary>A combined <c>dances</c> dimension over the named packs, so dance values can be
-    /// resolved / validated / normalized the same way as a core dimension —
+    /// resolved / validated / normalized the same way as a core dimension:
     /// e.g. <c>Dances(PackIds.Swing, PackIds.Blues).Normalize(track.Dances)</c>.</summary>
     public Dimension Dances(params PackId[] packNames)
         => new Dimension(DancesDimension, "pack", EnabledDances(packNames), grouping: EnabledDanceGrouping(packNames));
@@ -73,7 +73,7 @@ public sealed class SocialDanceVocabulary
 
     /// <summary>Parse a customization overlay from a YAML file.</summary>
     /// <exception cref="SdtsVocabularyException">The file is not parseable YAML.</exception>
-    /// <exception cref="IOException">The file could not be read — deliberately NOT translated;
+    /// <exception cref="IOException">The file could not be read: deliberately NOT translated;
     /// see <see cref="TryLoadOverlay(FileInfo, out VocabularyOverlay)"/> to treat that as absence.</exception>
     public static VocabularyOverlay LoadOverlay(FileInfo file)
     {
@@ -88,7 +88,7 @@ public sealed class SocialDanceVocabulary
         => ReadOverlay(reader, "the overlay reader");
 
     /// <summary>Parse an overlay file, reporting an absent, unreadable, or malformed file as
-    /// <c>false</c> — for the "apply the personal profile if there is one" call site, which has no
+    /// <c>false</c>, for the "apply the personal profile if there is one" call site, which has no
     /// use for the distinction and would otherwise carry a catch.</summary>
     /// <remarks>Unlike <see cref="LoadOverlay(FileInfo)"/> this also absorbs file I/O errors: from
     /// here "no readable overlay" and "no overlay" are the same outcome.</remarks>
@@ -142,7 +142,7 @@ public sealed class SocialDanceVocabulary
 
     /// <summary>Load the baseline and apply <paramref name="overlayFile"/> if it is present and usable;
     /// <c>false</c> leaves the caller to fall back to the bare <see cref="LoadDefault()"/> baseline.
-    /// Unusable covers a colliding overlay as well as an unparseable one — from here both are "no
+    /// Unusable covers a colliding overlay as well as an unparseable one, from here both are "no
     /// overlay".</summary>
     public static bool TryLoadDefault(FileInfo overlayFile, [NotNullWhen(true)] out SocialDanceVocabulary? vocabulary)
     {
@@ -162,8 +162,8 @@ public sealed class SocialDanceVocabulary
         return true;
     }
 
-    // The one parse boundary. YamlDotNet's exception types are this package's private business — a
-    // consumer cannot name them without taking the dependency — so they are translated here. File I/O
+    // The one parse boundary. YamlDotNet's exception types are this package's private business (a
+    // consumer cannot name them without taking the dependency) so they are translated here. File I/O
     // is NOT caught: the caller opened the stream and owns that failure.
     private static VocabularyOverlay ReadOverlay(TextReader reader, string source)
     {
@@ -183,7 +183,7 @@ public sealed class SocialDanceVocabulary
     /// <summary>Bring an overlay document forward to <see cref="SdvoFormat.CurrentVersion"/>, or refuse it.
     /// A missing <c>schemaVersion</c> is the unversioned legacy shape written before the format existed;
     /// v0 → v1 added the version field and the modeline, so no key moves and the migration is a relabel.
-    /// A version this loader does not know is REJECTED rather than partially read — reading a newer file
+    /// A version this loader does not know is REJECTED rather than partially read: reading a newer file
     /// with older rules is the failure mode the version exists to prevent.</summary>
     private static Dictionary<string, object?> Migrate(Dictionary<string, object?> doc, string source)
     {
@@ -208,7 +208,7 @@ public sealed class SocialDanceVocabulary
     }
 
     /// <summary>Serialize a customization overlay to the <c>.sdvo.yaml</c> shape that
-    /// <see cref="LoadOverlay(System.IO.TextReader)"/> reads — the WRITE counterpart, so a personal
+    /// <see cref="LoadOverlay(System.IO.TextReader)"/> reads: the WRITE counterpart, so a personal
     /// profile's custom values and aliases can be persisted and reloaded. Round-trips:
     /// <c>LoadOverlay</c> of the written text reconstructs <paramref name="overlay"/>. To register a
     /// custom value, add it (<see cref="VocabularyOverlay.AddTerm"/>) then save.</summary>
@@ -216,7 +216,7 @@ public sealed class SocialDanceVocabulary
     public static void SaveOverlay(VocabularyOverlay overlay, TextWriter writer)
         => WriteOverlay(overlay, writer, "the overlay writer");
 
-    /// <summary>Persist a customization overlay to a <c>.sdvo.yaml</c> file — the WRITE
+    /// <summary>Persist a customization overlay to a <c>.sdvo.yaml</c> file: the WRITE
     /// counterpart to <see cref="LoadOverlay(System.IO.FileInfo)"/>.</summary>
     /// <remarks>
     /// Each write goes to its OWN scratch file and is published by an atomic replace, so a crash
@@ -224,7 +224,7 @@ public sealed class SocialDanceVocabulary
     /// each other's bytes. The published document is always exactly one writer's complete output; which
     /// writer wins under contention is last-commit-wins, not defined here.
     /// <para>
-    /// A scratch file left behind by a killed process is inert — nothing will ever commit it — but it is
+    /// A scratch file left behind by a killed process is inert (nothing will ever commit it) but it is
     /// discoverable as <c>&lt;name&gt;.tmp*</c>. A sweep that carries sidecars must MATCH that pattern
     /// rather than appending a literal <c>".tmp"</c>, because the name embeds a per-write counter.
     /// </para>
@@ -242,7 +242,7 @@ public sealed class SocialDanceVocabulary
 
     // ── Personal profile (.sdvo) : the overlay PLUS the read-time rule sections ──────────────────────
 
-    /// <summary>Load a full <see cref="PersonalProfile"/> from a <c>.sdvo.yaml</c> file — the vocabulary
+    /// <summary>Load a full <see cref="PersonalProfile"/> from a <c>.sdvo.yaml</c> file: the vocabulary
     /// overlay AND the cross-dimension / colour / from-path rule sections. Older overlay-only files load
     /// as a profile whose rule sections are empty; the write counterpart is <see cref="SaveProfileAsync(PersonalProfile, FileInfo, CancellationToken)"/>.</summary>
     /// <exception cref="SdtsVocabularyException">The file could not be read or is a newer schemaVersion.</exception>
@@ -316,7 +316,7 @@ public sealed class SocialDanceVocabulary
 
     private static int _scratchCounter;
 
-    // A concurrent replace of the same target is contention, not failure — retake it briefly before
+    // A concurrent replace of the same target is contention, not failure: retake it briefly before
     // conceding. The budget is deliberately small: a writer that cannot publish in ~45 ms is contending
     // with something structural, and a personal profile save must not hold its caller.
     private static async Task PublishAsync(FileInfo scratch, FileInfo target, CancellationToken ct)
@@ -354,7 +354,7 @@ public sealed class SocialDanceVocabulary
         }
         catch (IOException)
         {
-            // Best effort — an undeletable scratch is inert, and the original failure is what matters.
+            // Best effort: an undeletable scratch is inert, and the original failure is what matters.
         }
         catch (UnauthorizedAccessException)
         {
@@ -381,7 +381,7 @@ public sealed class SocialDanceVocabulary
         try
         {
             // Line 1 is the editor modeline, so a saved file validates and autocompletes the moment the
-            // DJ opens it — the file describes its own contract (persisted-file-formats.md).
+            // DJ opens it: the file describes its own contract (persisted-file-formats.md).
             text = $"# yaml-language-server: $schema={SdvoFormat.SchemaId}\n"
                    + YamlOut.Serialize(doc);
         }
@@ -393,8 +393,8 @@ public sealed class SocialDanceVocabulary
     }
 
     // Atomic publish of a ready-built document map: write to a per-writer scratch file, then replace the
-    // target. A crash mid-write cannot corrupt an existing file, and — because the scratch name embeds the
-    // process id and a per-write counter — two writers of the same target cannot splice each other's bytes.
+    // target. A crash mid-write cannot corrupt an existing file, and (because the scratch name embeds the
+    // process id and a per-write counter) two writers of the same target cannot splice each other's bytes.
     // A scratch left by a killed process is inert (nothing commits it) but discoverable as <name>.tmp*.
     private static async Task SaveMapAsync(Dictionary<string, object?> doc, FileInfo file, CancellationToken ct)
     {
@@ -416,7 +416,7 @@ public sealed class SocialDanceVocabulary
 
     /// <summary>Return a NEW vocabulary with the overlay applied; the baseline is never mutated.
     /// Core ops apply to the named core dimension; a <c>"dances"</c> key applies to every pack
-    /// (alias add/remove and term removal — add a custom pack for new dances).</summary>
+    /// (alias add/remove and term removal: add a custom pack for new dances).</summary>
     /// <exception cref="SdtsVocabularyException">An added alias or term collides with an existing one
     /// (see <see cref="Dimension"/>), so it could never have resolved.</exception>
     public SocialDanceVocabulary With(VocabularyOverlay overlay)
@@ -483,7 +483,7 @@ public sealed class SocialDanceVocabulary
     private static Dictionary<string, object?> OverlayToMap(VocabularyOverlay o)
     {
         // schemaVersion goes in FIRST so it is the first key in the emitted document, right under the
-        // modeline — a reader (human or tool) sees the contract before the content.
+        // modeline: a reader (human or tool) sees the contract before the content.
         var doc = new Dictionary<string, object?>(StringComparer.Ordinal)
         {
             ["schemaVersion"] = SdvoFormat.CurrentVersion,
@@ -818,7 +818,7 @@ public sealed class SocialDanceVocabulary
             : Array.Empty<string>();
 
     /// <summary>
-    /// All dance terms contributed by the named packs, deduped by id and in pack/catalog order —
+    /// All dance terms contributed by the named packs, deduped by id and in pack/catalog order:
     /// e.g. <c>EnabledDances("swing", "blues")</c> for a swing+blues library.
     /// </summary>
     public IReadOnlyList<VocabularyTerm> EnabledDances(params PackId[] packNames)
@@ -857,8 +857,8 @@ public sealed class SocialDanceVocabulary
     private static readonly ISerializer YamlOut = new SerializerBuilder().Build();
 
     /// <summary>The baseline vocabulary. Compiled in via the generated <c>BaselineVocabulary</c>
-    /// (data/vocabulary/ → C#), so loading touches no embedded resources and parses no YAML — AOT/trim-safe.</summary>
-    /// <exception cref="SdtsVocabularyException">The compiled baseline failed to build — an internal
+    /// (data/vocabulary/ → C#), so loading touches no embedded resources and parses no YAML, AOT/trim-safe.</summary>
+    /// <exception cref="SdtsVocabularyException">The compiled baseline failed to build, an internal
     /// data/codegen defect, surfaced typed so a consumer can degrade instead of catching everything.</exception>
     public static SocialDanceVocabulary LoadDefault()
     {
@@ -1033,7 +1033,7 @@ public sealed class SocialDanceVocabulary
     private static bool IsTrue(object? v)
         => v is not null && bool.TryParse(Convert.ToString(v, CultureInfo.InvariantCulture), out var b) && b;
 
-    // Untyped-scalar readers with an explicit fallback — the YAML graph is string-keyed strings, so a bool
+    // Untyped-scalar readers with an explicit fallback: the YAML graph is string-keyed strings, so a bool
     // arrives as "true"/"false" and an int as "11". A key that is absent, null, or unparseable takes the fallback.
     private static string? GetStringOrNull(IReadOnlyDictionary<string, object?> map, string key)
         => map.TryGetValue(key, out var v) && v is not null ? Convert.ToString(v, CultureInfo.InvariantCulture) : null;

@@ -1,21 +1,21 @@
 # Versioning, deprecation & releases
 
-SDTS keeps **two independent version streams** — don't conflate them.
+SDTS keeps **two independent version streams**: don't conflate them.
 
 ## Spec version vs. implementation version
 
-- **Spec version** — the version of the standard itself (the field schema + vocabulary + binding rules).
+- **Spec version**: the version of the standard itself (the field schema + vocabulary + binding rules).
   The authoritative source is the `version` key in
   [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml). It is the value a
   tagged file records in its `sdts_version` field, and every conformance vector's `suite_version` MUST equal it
   (enforced by `scripts/validate_data.py`). Current spec version: **`0.1.0-draft`**.
-- **Implementation / package versions** — each reference implementation versions independently: the .NET packages
+- **Implementation / package versions**: each reference implementation versions independently: the .NET packages
   (`SocialDanceTaggingStandard*`, sharing one `<Version>`). One library MAY
   ship many releases against a single spec version (e.g. a .NET `0.4.x` implementing spec `0.1.0`). The
-  `sdts_version` on a file always names the **spec** version it was normalized under — never a package version.
+  `sdts_version` on a file always names the **spec** version it was normalized under, never a package version.
 
 Both streams follow [SemVer](https://semver.org/). **Pre-1.0:** while a stream is `0.x`, a minor release MAY
-contain breaking changes (SemVer §4) — pin an exact version if you need stability.
+contain breaking changes (SemVer §4), pin an exact version if you need stability.
 
 ## What counts as a breaking change
 
@@ -34,7 +34,7 @@ contain breaking changes (SemVer §4) — pin an exact version if you need stabi
 | minor (additive) | add a term or an alias |
 | major (breaking) | remove/rename a canonical term, or change what an existing term means |
 
-## Deprecation — mark, don't delete
+## Deprecation: mark, don't delete
 
 Removing a field or term breaks files already tagged with it, so SDTS **deprecates rather than deletes**:
 
@@ -52,7 +52,7 @@ Removing a field or term breaks files already tagged with it, so SDTS **deprecat
 - A release is cut by moving `[Unreleased]` into a dated `[x.y.z]` section and tagging the commit with an
   **annotated git tag** (`vX.Y.Z` for a package release). The spec version in `data/fields.yaml` is bumped only
   when the standard itself changes.
-- No release is tagged yet — the project is pre-publication at spec `0.1.0-draft`.
+- Only pre-releases (`v0.Y.Z-beta.N`) are tagged so far; the spec is at `0.1.0-draft`.
 
 ## Conformance
 

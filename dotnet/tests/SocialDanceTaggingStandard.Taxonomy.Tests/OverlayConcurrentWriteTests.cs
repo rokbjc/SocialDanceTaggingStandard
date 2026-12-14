@@ -53,7 +53,7 @@ public sealed class OverlayConcurrentWriteTests : IDisposable
             Assert.True(failures.IsEmpty, $"round {round}: {failures.Count} writer(s) threw: "
                                           + string.Join(" | ", failures.Select(e => e.Message)));
 
-            // The survivor must be exactly ONE writer's complete document — not a truncation, and not
+            // The survivor must be exactly ONE writer's complete document, not a truncation, and not
             // two writers' bytes spliced together.
             var reloaded = SocialDanceVocabulary.LoadOverlay(file);
             var aliases = reloaded.AddAliases[DimensionIds.Mood]["Joyful"];
@@ -71,7 +71,7 @@ public sealed class OverlayConcurrentWriteTests : IDisposable
             async (i, token) => await SocialDanceVocabulary.SaveOverlayAsync(OverlayFor(i), file, token));
 
         // Scratch names embed a per-write counter, so a sweep must DISCOVER them by pattern rather than
-        // appending a literal ".tmp" — assert the successful path leaves none to discover.
+        // appending a literal ".tmp": assert the successful path leaves none to discover.
         Assert.Empty(_dir.GetFiles($"{file.Name}.tmp*"));
         Assert.Single(_dir.GetFiles($"*{SdvoFormat.Extension}"));
     }

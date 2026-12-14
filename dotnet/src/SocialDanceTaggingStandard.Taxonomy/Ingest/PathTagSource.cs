@@ -3,13 +3,13 @@ using SocialDanceTaggingStandard.Sync;
 namespace SocialDanceTaggingStandard.Taxonomy.Ingest;
 
 /// <summary>
-/// Exposes a path projection as a read-only <see cref="ISdtsSource"/> — so a file PATH becomes "just
+/// Exposes a path projection as a read-only <see cref="ISdtsSource"/>, so a file PATH becomes "just
 /// another tag source", addressed by SDTS field id (the projection's dimension keys), with multi-value
 /// fields joined by the configured delimiter. This lets a path compose with the same <c>Sync</c> seam as a
 /// real tag container: a consumer reads SDTS off a path uniformly, and (the deferred, opt-in concern) a
 /// migration imports FROM it into the file's canonical frames via the mirror engine.
 /// <para>
-/// Read-only by construction: <see cref="Set"/> throws. A path is a projection, not a writable container —
+/// Read-only by construction: <see cref="Set"/> throws. A path is a projection, not a writable container:
 /// migration writes go through the file's own canonical source, never back onto the path.
 /// </para>
 /// </summary>
@@ -43,7 +43,7 @@ public sealed class PathTagSource : ISdtsSource
             ? string.Join(_delimiter, values)
             : null;
 
-    /// <summary>Always throws — a path is a read-only projection (see the type remarks).</summary>
+    /// <summary>Always throws: a path is a read-only projection (see the type remarks).</summary>
     public void Set(TagKey key, string? value)
         => throw new NotSupportedException("PathTagSource is read-only; a path cannot be written through the tag seam.");
 }

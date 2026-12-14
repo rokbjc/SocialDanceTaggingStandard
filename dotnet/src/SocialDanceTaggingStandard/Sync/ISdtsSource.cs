@@ -1,7 +1,7 @@
 namespace SocialDanceTaggingStandard.Sync;
 
 /// <summary>
-/// A minimal read/write view over one "side" of a sync — a tag container addressed by opaque
+/// A minimal read/write view over one "side" of a sync: a tag container addressed by opaque
 /// <see cref="TagKey"/>s. The canonical SDTS fields, an external mirror, and the sync-state store are
 /// each an <see cref="ISdtsSource"/>.
 /// <para>

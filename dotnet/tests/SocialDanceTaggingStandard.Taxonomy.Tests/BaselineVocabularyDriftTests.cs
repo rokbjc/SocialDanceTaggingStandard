@@ -8,7 +8,7 @@ namespace SocialDanceTaggingStandard.Tests;
 /// <summary>
 /// Drift-gate for the compiled baseline. <see cref="SocialDanceVocabulary.LoadDefault()"/> now returns
 /// generated C# (<c>BaselineVocabulary.g.cs</c>); this asserts it is value-for-value identical to PARSING
-/// the on-disk <c>data/vocabulary/</c> YAML (via the internal <c>LoadFromYamlDirectory</c> oracle) — so the
+/// the on-disk <c>data/vocabulary/</c> YAML (via the internal <c>LoadFromYamlDirectory</c> oracle), so the
 /// compiled baseline can only diverge from its source of truth through a generator bug, which fails here.
 /// </summary>
 public sealed class BaselineVocabularyDriftTests

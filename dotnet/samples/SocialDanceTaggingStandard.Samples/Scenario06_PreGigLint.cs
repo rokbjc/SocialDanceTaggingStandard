@@ -4,7 +4,7 @@ using SocialDanceTaggingStandard.Validation;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 6 — a pre-gig lint pass. FieldValidator catches malformed SHAPE (out-of-range bpm, bad
+/// Scenario 6: a pre-gig lint pass. FieldValidator catches malformed SHAPE (out-of-range bpm, bad
 /// inline grade, malformed gates); it deliberately does NOT check vocabulary membership for open enum
 /// fields, so a second pass through the taxonomy canonicalizes DJ shorthand and flags values that no
 /// alias resolves.
@@ -18,7 +18,7 @@ internal static class PreGigLint
         var constraints = new Dictionary<string, FieldConstraints>
         {
             ["bpm"] = new IntConstraint { Min = 1, Max = 330 },
-            ["dances"] = new EnumConstraint
+            ["dance"] = new EnumConstraint
             {
                 Cardinality = "multi",
                 Grades = ["core", "edge", "fusion"],
@@ -28,15 +28,15 @@ internal static class PreGigLint
             {
                 Cardinality = "multi",
                 // Patterns are stored unanchored; FieldValidator wraps them as ^(?:...)$.
-                Pattern = "[A-Za-z][A-Za-z0-9]*:[0-9]+(:[0-9a-f]{4})?",
+                Pattern = "[A-Za-z][A-Za-z0-9_]*:[1-9][0-9]*(:[0-9a-f]{4})?",
             },
         };
 
         var track = new Dictionary<string, string?>
         {
             ["bpm"] = "400",                              // out_of_range
-            ["dances"] = "#LH; Blues:traditional",        // alias to canonicalize + bad_grade
-            ["confirmation_gates"] = "BPM; Genres:1",     // "BPM" alone -> no_match
+            ["dance"] = "#LH; Blues:traditional",        // alias to canonicalize + bad_grade
+            ["confirmation_gates"] = "bpm; genre:1",      // "bpm" alone -> no_match
         };
 
         Console.WriteLine("  shape violations:");
@@ -57,7 +57,7 @@ internal static class PreGigLint
         Console.WriteLine("  vocabulary / alias pass (FieldValidator skips membership for open enums):");
         var vocab = SocialDanceVocabulary.LoadDefault();
         Dimension dances = vocab.Dances(PackIds.Swing, PackIds.Blues);
-        foreach (string token in (track["dances"] ?? string.Empty).Split(["; "], StringSplitOptions.None))
+        foreach (string token in (track["dance"] ?? string.Empty).Split(["; "], StringSplitOptions.None))
         {
             VocabularyTerm? term = dances.Resolve(token);   // strips :grade / trailing '?'
             if (term is null)

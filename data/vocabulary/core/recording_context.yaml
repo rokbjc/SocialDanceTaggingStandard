@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -10,7 +10,7 @@ values:
   aliases:
   - Studio Recording
   - Studio Session
-  description: Standard studio recording — the most polished; most commercial singles, 1925 onward.
+  description: Standard studio recording, the most polished; most commercial singles, 1925 onward.
   display:
     code: STU
     emoji: 🎙️
@@ -23,7 +23,7 @@ values:
   - Concert
   - Live Hall
   musicbrainz_type: Live
-  description: Live recording (concert/hall) — audible crowd reaction and band interaction.
+  description: Live recording (concert/hall), audible crowd reaction and band interaction.
   examples:
   - Carnegie Hall 1938 (Goodman)
   - Ellington at Newport (1956)
@@ -39,7 +39,7 @@ values:
   - Club Date
   - Live in Club
   musicbrainz_type: Live
-  description: Smaller, intimate setting — more intimate than a (concert) Live recording.
+  description: Smaller, intimate setting, more intimate than a (concert) Live recording.
   examples:
   - Jazz at the Philharmonic recordings
   - small combo club dates
@@ -90,7 +90,7 @@ values:
   - Unauthorized
   - Fan Recording
   musicbrainz_type: Bootleg (release status)
-  description: Unauthorized live recording — often lower quality.
+  description: Unauthorized live recording, often lower quality.
   examples:
   - Fan recordings of Parker gigs
   - lost Ellington tours
@@ -104,7 +104,7 @@ values:
   aliases:
   - After-Hours
   - Informal Session
-  description: Informal jam — often after-hours, not a formal concert.
+  description: Informal jam, often after-hours, not a formal concert.
   examples:
   - Minton's Playhouse (bebop birth)
   - Jazz at the Philharmonic afterhours
@@ -119,7 +119,7 @@ values:
   - Transcription
   - Transcription Recording
   musicbrainz_type: Broadcast
-  description: Radio transcription disc — high quality, used for broadcast.
+  description: Radio transcription disc, high quality, used for broadcast.
   examples:
   - Lunceford transcription discs
   - Miller transcription discs

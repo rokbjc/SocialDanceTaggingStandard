@@ -1,0 +1,70 @@
+# Milonga
+
+The quick and playful dance of the tango family, also the name of a tango dance evening. Partners take small steps in a close embrace and seldom pause. Wikipedia: [Milonga (dance)](https://en.wikipedia.org/wiki/Milonga_%28dance%29).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/gwI_Vt47oFs?start=8" title="A couple in a dance hall (2011)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: A couple in a dance hall (2011)</strong><br>Watch the small steps that hardly ever stop. Some of them are doubled to follow the rhythm.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A bass that skips**
+
+    One long note, one short note and two even notes repeat under the tune. This pattern is called habanera, and dancers play with it in their feet.
+
+-   **A beat with hardly a gap**
+
+    The music keeps going, and so do the feet. In the plain form of the dance there is a step on every beat.
+
+-   **Extra notes inside the beat**
+
+    Dancers can fit a quick change of weight between two steps. They call it traspié.
+
+-   **A light, joking tone**
+
+    Milonga has more humour than the serious tango. Dancers keep legs and bodies looser.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:10.0%"></span></span> <span>110–138</span>
+- [Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:10.0%"></span></span> <span>110–138</span>
+- [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:32.1%"></span></span> <span>150–240</span>
+- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:24.3%;width:8.6%"></span></span> <span>108–132</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/Y_g01sGjDe8?start=0" title="Pedro Laurenz: Milonga de mis amores" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Pedro Laurenz: Milonga de mis amores**<br>The habanera, a short uneven bass figure, returns in every bar and keeps the feet moving in small steps. Its extra notes between the beats are the place for traspié, the quick double steps of milonga.<br>[Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).") · [Habanera](../../model/feels/habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/kAY-x1UseuE?start=0" title="Juan D&#x27;Arienzo: La puñalada" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Juan D&#x27;Arienzo: La puñalada**<br>Sharp accents over a driving beat make the steps short, light and playful, with hardly a moment to rest. Play it when the floor wants the fast side of milonga.<br>[Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).") · [Habanera](../../model/feels/habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Milonga` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Milonga (dance)`. See it in the [list of dances](../../model/vocabulary/dances/tango.md#dance-milonga).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

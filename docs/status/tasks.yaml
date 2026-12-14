@@ -1,0 +1,16 @@
+# Planned work that is decided and not started. Requirements are in standard.yaml and library.yaml.
+# `release` is a release label, or `backlog` when no version is chosen.
+
+- id: TASK-01
+  kind: task
+  title: Clean up the instructions for coding agents
+  status: gap
+  release: backlog
+  issue: 2
+  goal: >-
+    The shared rules and the private rules of this repository were split as an interim solution. Give each rule one
+    home, remove what is out of date and keep the published file free of private references.
+  acceptance: |
+    Every rule stands in exactly one of the two files
+    No rule contradicts the current state of the repository, such as its remotes and branches
+    The check for private references in the CI job "data" passes

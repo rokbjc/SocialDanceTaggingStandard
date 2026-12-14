@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -53,7 +53,7 @@ values:
   - Country Blues
   - Piedmont Blues
   description: One person with a guitar and voice (often open-tuning slide/bottleneck plus a moaning,
-    growling vocal) — the most intimate form of blues, with no band and no production. Distinguished by
+    growling vocal), the most intimate form of blues, with no band and no production. Distinguished by
     its non-metronomic, breathing 'human' rhythm and slide guitar that imitates the voice; unlike Vocal
     + Piano, the single performer plays and sings simultaneously rather than being two musicians.
   display:
@@ -67,7 +67,7 @@ values:
   - Solo Performer
   size: solo
   typical_genres: []
-  description: 'A single performer of any kind — the generic catch-all when one musician carries the whole
+  description: 'A single performer of any kind, the generic catch-all when one musician carries the whole
     track but the instrument is unspecified or not piano/guitar. Distinguishing trait: use this only when
     the more specific Solo Piano or Solo Blues Performer does not apply; it asserts ensemble size of one
     without naming the instrument.'
@@ -87,7 +87,7 @@ values:
   - Classic Vaudeville Blues
   - Vocal Jazz
   - Cabaret
-  description: One singer plus one pianist — the smallest ensemble that still gives the vocal full harmonic
+  description: One singer plus one pianist, the smallest ensemble that still gives the vocal full harmonic
     and rhythmic support, with the piano covering bass, chords, fills, and solos so the singer has expressive
     freedom. Distinguished by maximum intimacy and a sparse palette where every word and keystroke is
     audible; unlike Solo Blues Performer it is two distinct musicians, and unlike Jazz Trio it has no
@@ -103,7 +103,7 @@ values:
   - Duet Ensemble
   size: duo
   typical_genres: []
-  description: 'Any two-musician pairing — the generic two-piece when the specific instrument combination
+  description: 'Any two-musician pairing, the generic two-piece when the specific instrument combination
     is unspecified or does not fit Vocal + Piano or Blues Duo. Distinguishing trait: use this only when
     the more specific duo values do not apply; it asserts an ensemble of two without naming the instruments
     or idiom.'
@@ -139,7 +139,7 @@ values:
   - Vocal Jazz
   - Soul Jazz
   - Cool Jazz
-  description: Piano plus double bass plus drums — the most intimate jazz ensemble that still carries
+  description: Piano plus double bass plus drums, the most intimate jazz ensemble that still carries
     a rhythm section, serving either as backing for a vocalist or as a standalone group. Distinguished
     by the 'air' and space that a big band cannot offer, supporting a soloist or singer without competing
     with the voice.
@@ -155,7 +155,7 @@ values:
   typical_genres:
   - Rockabilly
   - Early Rock 'n' Roll
-  description: Guitar plus slap bass plus drums (often drumless) — the minimal lineup that defined the
+  description: Guitar plus slap bass plus drums (often drumless), the minimal lineup that defined the
     Sun Records rockabilly sound, raw and garage-like with slapback echo making a small group sound big.
     Distinguished by the slap bass that is simultaneously bass and percussion, and frequently absent or
     minimal drums.
@@ -202,7 +202,7 @@ values:
   typical_genres:
   - Chicago Blues
   - Blues
-  description: Electric guitar plus amplified harmonica plus rhythm section — the Chicago Blues sound
+  description: Electric guitar plus amplified harmonica plus rhythm section, the Chicago Blues sound
     born when Delta players electrified to cut through loud urban bars. Distinguished by a steady, danceable
     shuffle groove (drums and bass keep the tempo in the pocket) that retains blues rawness, a compromise
     between authenticity and danceability that solo Delta blues lacks.
@@ -221,7 +221,7 @@ values:
   size: small
   typical_genres:
   - Gypsy Jazz
-  description: Acoustic guitars plus violin plus double bass with no drums and no horns — the all-string
+  description: Acoustic guitars plus violin plus double bass with no drums and no horns, the all-string
     Hot Club format Django Reinhardt created, where rhythm comes entirely from 'la pompe' rhythm guitar
     and walking bass. Distinguished by being a unique all-acoustic lineup found in no other jazz genre,
     with the percussive 'la pompe' standing in for drums.
@@ -240,7 +240,7 @@ values:
   - Country
   - Old Time
   - Western Swing
-  description: Fiddle plus guitar plus banjo plus double bass — the original all-acoustic country lineup
+  description: Fiddle plus guitar plus banjo plus double bass, the original all-acoustic country lineup
     from rural American home music-making, rooted in Irish/Scottish (fiddle) and African (banjo) traditions.
     Distinguished by a warm, organic, homemade folk sound where fiddle and banjo create the recognizable
     country character.
@@ -262,7 +262,7 @@ values:
   - Hot Jazz
   - Dixieland
   description: 'A small hot-jazz combo (front-line trumpet, clarinet, trombone over a rhythm section)
-    playing the New Orleans/Dixieland repertoire in a club setting rather than the street — the seated,
+    playing the New Orleans/Dixieland repertoire in a club setting rather than the street, the seated,
     recording-band equivalent of the brass band (New Orleans Rhythm Kings, early Armstrong sides). Distinguishing
     trait: smaller and tighter than the marching New Orleans Brass Band, with a fixed seated rhythm section
     rather than portable tuba-and-banjo, while keeping the same collective front-line improvisation.'
@@ -360,7 +360,7 @@ values:
   - New Orleans Jazz
   - Dixieland
   - Trad Jazz
-  description: A street wind ensemble — the roots of jazz — where three front-line horns (cornet/trumpet,
+  description: A street wind ensemble, the roots of jazz, where three front-line horns (cornet/trumpet,
     clarinet, trombone) collectively improvise over a portable rhythm section of tuba, banjo, and marching
     drums. Distinguished by three-voice collective polyphony ('organized chaos') in which no one solos
     in the modern sense, and a recognizable syncopated second-line rhythm.
@@ -398,7 +398,7 @@ values:
   typical_genres:
   - Soul Blues
   - Rhythm & Blues
-  description: Front-and-center vocal plus horn section plus rhythm section — a more produced sound than
+  description: Front-and-center vocal plus horn section plus rhythm section, a more produced sound than
     the Blues Band, pairing a gospel-trained voice with a polished rhythmic engine and 'glamorous' horns
     (Memphis Stax/Hi style). Distinguished by the vocal as protagonist (not the guitar) and the polish
     of horns and organ, making it the most accessible blues for a wide audience.
@@ -413,7 +413,7 @@ values:
   size: medium
   typical_genres:
   - Western Swing
-  description: Country instruments (fiddle, steel guitar) playing swing jazz — a unique fusion found in
+  description: Country instruments (fiddle, steel guitar) playing swing jazz, a unique fusion found in
     no other genre, with the lineup expanding from 5 to 18+ players and jazz elements (sax, trumpet) added
     on top. Distinguished by jazz sophistication and improvisation in a country form, with steel guitar
     tone and fiddle jazz solos that no jazz big band has, setting it apart from pure country.
@@ -438,7 +438,7 @@ values:
   - Neo-Swing
   - Latin Jazz
   description: A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade
-    and answer each other — the sound that defined the swing era and created the music for Lindy Hop,
+    and answer each other, the sound that defined the swing era and created the music for Lindy Hop,
     built on Fletcher Henderson's arranging template. Distinguished by a 'wall of sound' and huge dynamic
     range (whisper to full-ensemble shout chorus) that no smaller group can reproduce.
   display:
@@ -457,7 +457,7 @@ values:
   - Easy Listening
   - Adult Standards
   description: 'A large ensemble built around a string section, often with woodwinds, brass, and a rhythm
-    section behind a singer — the lush studio backing of vocal-jazz, easy-listening, and pop-standards
+    section behind a singer, the lush studio backing of vocal-jazz, easy-listening, and pop-standards
     sessions (Sinatra-with-strings, Nelson Riddle arrangements). Distinguishing trait: led by bowed strings
     rather than the sax/trumpet/trombone sections that define a Big Band, producing a sweeping, smooth
     backdrop rather than a swinging, sectional shout.'
@@ -497,7 +497,7 @@ values:
   typical_genres:
   - Electro Swing
   description: A DAW-produced format (one or two producers) combining programmed beats, synthesized bass,
-    and sampled vintage big band brass and vocals — not an acoustic ensemble but a production. Distinguished
+    and sampled vintage big band brass and vocals, not an acoustic ensemble but a production. Distinguished
     from every acoustic instrumentation category by being studio production-based rather than a live ensemble.
   display:
     code: ElS

@@ -5,7 +5,7 @@ using SocialDanceTaggingStandard.Validation;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 5 — a re-implementer (Rust/JS) pins their port to the CC0 conformance vectors. The sync
+/// Scenario 5: a re-implementer (Rust/JS) pins their port to the CC0 conformance vectors. The sync
 /// baseline IS a StableHash and the engine compares only by that hash, so a one-bit divergence across
 /// languages silently mis-fires sync. These are the exact reference values from
 /// conformance/vectors/hash.json and the dances/bpm constraints; a faithful port must reproduce them.

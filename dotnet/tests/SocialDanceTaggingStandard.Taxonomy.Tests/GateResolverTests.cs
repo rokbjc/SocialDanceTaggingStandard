@@ -12,7 +12,7 @@ public sealed class GateResolverTests
         var profile = new PersonalProfile(gateAliases:
         [
             new GateAlias("Genres", FieldIds.Genre.Value),      // legacy MM token → "genre"
-            new GateAlias("Occasions", FieldIds.Dance.Value),  // renamed → "dances"
+            new GateAlias("Occasions", FieldIds.Dance.Value),  // renamed → "dance"
         ]);
 
         GateParse p = ConfirmationGates.Parse("Genres:2; Occasions:1", profile.GateResolver());

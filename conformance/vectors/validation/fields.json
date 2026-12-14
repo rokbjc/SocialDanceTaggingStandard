@@ -532,31 +532,36 @@
         "type": "string",
         "cardinality": "multi",
         "delimiter": "; ",
-        "pattern": "instrumental|[a-z]{2}"
+        "pattern": "[a-z]{3}"
       },
       "cases": [
         {
-          "value": "en",
+          "value": "eng",
           "valid": true,
           "error": null
         },
         {
-          "value": "en; fr",
+          "value": "eng; fra",
           "valid": true,
           "error": null
         },
         {
-          "value": "sl",
+          "value": "slv",
           "valid": true,
           "error": null
         },
         {
-          "value": "instrumental",
+          "value": "zxx",
           "valid": true,
           "error": null
         },
         {
           "value": "English",
+          "valid": false,
+          "error": "no_match"
+        },
+        {
+          "value": "en",
           "valid": false,
           "error": "no_match"
         }
@@ -567,31 +572,36 @@
         "type": "composite",
         "cardinality": "multi",
         "delimiter": "; ",
-        "pattern": "[A-Za-z][A-Za-z0-9]*:[0-9]+(:[0-9a-f]{4})?"
+        "pattern": "[A-Za-z][A-Za-z0-9_]*:[1-9][0-9]*(:[0-9a-f]{4})?"
       },
       "cases": [
         {
-          "value": "BPM:1:a3f2; Genres:1; Moods:2",
+          "value": "bpm:1:a3f2; genre:1; mood:2",
           "valid": true,
           "error": null
         },
         {
-          "value": "Beats:1; Structure:1; Segments:1",
+          "value": "dance:1; rhythmic_feel:2:00ff",
           "valid": true,
           "error": null
         },
         {
-          "value": "Occasions:1; Comments:1; Lyrics:1",
+          "value": "key:1",
           "valid": true,
           "error": null
         },
         {
-          "value": "BPM",
+          "value": "bpm",
           "valid": false,
           "error": "no_match"
         },
         {
-          "value": "BPM:1:ZZZZ",
+          "value": "bpm:0",
+          "valid": false,
+          "error": "no_match"
+        },
+        {
+          "value": "bpm:1:ZZZZ",
           "valid": false,
           "error": "no_match"
         }
@@ -706,7 +716,7 @@
           "error": null
         },
         {
-          "value": "Tranky Doo:original",
+          "value": "Shim Sham",
           "valid": true,
           "error": null
         },
@@ -1043,24 +1053,47 @@
     },
     "artist_country": {
       "constraints": {
-        "type": "enum",
-        "cardinality": "single"
+        "type": "string",
+        "cardinality": "multi",
+        "delimiter": "; ",
+        "pattern": "[A-Z]{2}",
+        "unique": true
       },
       "cases": [
         {
+          "value": "FR",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "US",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "SI; HR",
+          "valid": true,
+          "error": null
+        },
+        {
           "value": "France",
-          "valid": true,
-          "error": null
+          "valid": false,
+          "error": "no_match"
         },
         {
-          "value": "United States",
-          "valid": true,
-          "error": null
+          "value": "us",
+          "valid": false,
+          "error": "no_match"
         },
         {
-          "value": "United Kingdom",
-          "valid": true,
-          "error": null
+          "value": "US, GB",
+          "valid": false,
+          "error": "no_match"
+        },
+        {
+          "value": "US; GB; US",
+          "valid": false,
+          "error": "duplicate"
         }
       ]
     }

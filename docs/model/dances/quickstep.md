@@ -1,0 +1,65 @@
+# Quickstep
+
+A fast, light ballroom dance that grew out of the foxtrot and the Charleston in England in the 1920s. Couples run, hop and skip across the floor in ballroom hold. Wikipedia: [Quickstep](https://en.wikipedia.org/wiki/Quickstep).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/fqbWg4T6Yk4?start=15" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Watch how far the couples travel. Long walks change into quick runs and light hops.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A very fast four**
+
+    About 200 beats go by in a minute. Dancers do not step on all of them; a slow step takes two.
+
+-   **A bright swing band**
+
+    The sound is light and cheerful. The feet stay light too, with small hops and skips.
+
+-   **Bursts of quick notes**
+
+    Dancers can put extra steps between two beats. A row of running steps fits there.
+
+-   **A clear pulse under the tune**
+
+    At this speed the couple needs a beat that is easy to find. It carries them in long runs across the floor.
+
+</div>
+
+## How fast
+
+Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Charleston and Balboa and Lindy Hop, the numbers are those on a social floor.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
+- [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
+- [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:35.7%"></span></span> <span>140–240</span>
+- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:42.9%"></span></span> <span>180–300</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+</div>
+
+## Which music
+
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/KsefOgWryjE?start=0" title="Nat King Cole: Let&#x27;s Face the Music and Dance" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Nat King Cole: Let&#x27;s Face the Music and Dance**<br>Fast, light swing keeps the couple bouncing through runs, hops and quick side steps at competition speed. Pauses in the music make it a better choice for experienced dancers than for a first quickstep.<br>[Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Quickstep` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Quick Step`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-quickstep).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

@@ -5,7 +5,7 @@
     <RootNamespace>SocialDanceTaggingStandard.Taxonomy</RootNamespace>
     <AssemblyName>SocialDanceTaggingStandard.Taxonomy</AssemblyName>
     <PackageId>SocialDanceTaggingStandard.Taxonomy</PackageId>
-    <Description>The Social-Dance Tagging Standard (SDTS) baseline taxonomy: the normative value sets (genres, moods, feels, dances by pack, …) plus the loader and alias/value resolution. Self-contained — no audio-tag-container dependency; the baseline vocabulary is compiled in (generated C#, AOT/trim-safe) and loaded via SocialDanceVocabulary.LoadDefault().</Description>
+    <Description>The Social-Dance Tagging Standard (SDTS) baseline taxonomy: the normative value sets (genres, moods, feels, dances by pack, …) plus the loader and alias/value resolution. Self-contained: no audio-tag-container dependency; the baseline vocabulary is compiled in (generated C#, AOT/trim-safe) and loaded via SocialDanceVocabulary.LoadDefault().</Description>
   </PropertyGroup>
 
   <!-- The baseline vocabulary ships COMPILED IN: scripts/gen_vocab_docs.py generates

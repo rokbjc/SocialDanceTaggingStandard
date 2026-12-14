@@ -1,4 +1,4 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 #
@@ -109,7 +109,7 @@ values:
   - 140
   dance_relevance: medium
   description: 'Composed piano music with a syncopated right-hand melody over a steady march-like ''oom-pah''
-    bass — the pre-jazz parlour style of Scott Joplin. Distinguishing trait: everything is written down
+    bass, the pre-jazz parlour style of Scott Joplin. Distinguishing trait: everything is written down
     with no improvisation, in a multi-strain AABBACCDD form (vs. the improvised swing of stride and jazz).'
   display:
     code: RAG
@@ -137,7 +137,7 @@ values:
   dance_relevance: medium
   description: 'A Harlem evolution of ragtime where the left hand ''strides'' between bass note and chord
     while the right hand improvises virtuosic melodies. Distinguishing trait: it added improvisation,
-    faster tempos, and swing feel to ragtime''s structure — these were among the first true jazz improvisers
+    faster tempos, and swing feel to ragtime''s structure, these were among the first true jazz improvisers
     (vs. fully-composed ragtime).'
   display:
     code: STR
@@ -163,7 +163,7 @@ values:
   - 100
   - 180
   dance_relevance: medium
-  description: 'A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments — ceramic
+  description: 'A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments, ceramic
     jug as bass, washboard, kazoo, harmonica, banjo. Distinguishing trait: rustic, playful party feel
     with solos taken on those improvised instruments, often with ''hokum'' (sly/sexual) lyrics.'
   display:
@@ -221,7 +221,7 @@ values:
   - 50
   - 100
   dance_relevance: medium
-  description: 'The oldest, rawest blues form — a lone singer with acoustic (often slide) guitar from
+  description: 'The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from
     the Mississippi Delta, intimate and hypnotic. Distinguishing trait: irregular, ''human'' bar counts
     (13 or 11.5 bars instead of 12) and a moaning slide guitar that answers the voice (vs. the band-driven,
     predictable Chicago Blues).'
@@ -329,7 +329,7 @@ values:
   - 60
   - 130
   dance_relevance: high
-  description: 'Stage blues from 1920s African-American vaudeville shows — powerhouse female vocalists
+  description: 'Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists
     (Bessie Smith, Ma Rainey) backed by a jazz band. Distinguishing trait: a theatrical ''shouting'' vocal
     over a New Orleans-style band, the first commercially successful blues, opening with a Tin Pan Alley
     verse before the 12-bar choruses.'
@@ -359,7 +359,7 @@ values:
   - 180
   dance_relevance: medium
   description: 'A raw, unpolished solo piano style from rough Southern bars (''barrelhouses'') that sold
-    whiskey from barrels — a precursor to boogie woogie. Distinguishing trait: a loose, ''free-form''
+    whiskey from barrels, a precursor to boogie woogie. Distinguishing trait: a loose, ''free-form''
     repeating bass (vs. boogie woogie''s strict ''eight-to-the-bar'' ostinato; vs. the elegant virtuosity
     of stride and the precise composition of ragtime).'
   display:
@@ -417,7 +417,7 @@ values:
   - 130
   - 200
   dance_relevance: high
-  description: 'An energetic, rowdy late-1940s combo style — small band, strong backbeat, honking saxes,
+  description: 'An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes,
     blues shouting, often humorous lyrics; the bridge between Swing and rock''n''roll. Distinguishing
     trait: a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus
     as the climax over the 12-bar form.'
@@ -445,7 +445,7 @@ values:
   - 60
   - 200
   dance_relevance: high
-  description: 'A crossover classification for tunes that are simultaneously jazz and blues — the 12-bar
+  description: 'A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar
     form played with jazz harmony, improvisation, and swing feel. Distinguishing trait: it works on both
     the swing and blues dance floors, sitting in the space between pure jazz (too much blues form/feel)
     and pure blues (too much jazz harmony).'
@@ -474,7 +474,7 @@ values:
   - 70
   - 140
   dance_relevance: high
-  description: 'A fusion of blues with gospel/soul vocals — more polished and melodic than raw Chicago
+  description: 'A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago
     Blues but deeper in the blues than general R&B (Bobby ''Blue'' Bland, Z.Z. Hill). Distinguishing trait:
     gospel vocal technique and horn-section polish, often climaxing in a vocal vamp build rather than
     an instrumental shout.'
@@ -530,7 +530,7 @@ values:
   - 100
   - 220
   dance_relevance: high
-  description: 'The birthplace of jazz — collective improvisation of cornet, clarinet and trombone over
+  description: 'The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over
     a rhythm section with a marching 2-beat ''second line'' feel. Distinguishing trait: three-voice polyphony
     where the whole front line improvises at once toward an ensemble ride-out, rather than individual
     solos.'
@@ -800,7 +800,7 @@ values:
   dance_relevance: medium
   description: 'A romantic, smooth branch of 1920s-40s dance-band music (Guy Lombardo) set against the
     ''hot'' swing of Goodman/Basie. Distinguishing trait: legato, polished, dance-friendly playing with
-    little improvisation, more violins and crooner vocals — built for hotel ballrooms (vs. the punchy,
+    little improvisation, more violins and crooner vocals, built for hotel ballrooms (vs. the punchy,
     solo-driven hot swing).'
   display:
     code: SwB
@@ -828,7 +828,7 @@ values:
   - 60
   - 200
   dance_relevance: high
-  description: 'Vocal interpretation of the Great American Songbook — the voice as an instrument where
+  description: 'Vocal interpretation of the Great American Songbook, the voice as an instrument where
     phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).
     Distinguishing trait: a sung 32-bar AABA chorus, with improvisation pared to a half-chorus scat or
     instrumental solo, and the narrative verse often dropped.'
@@ -855,7 +855,7 @@ values:
   - 50
   - 100
   dance_relevance: medium
-  description: 'A slow, dramatic ballad of unrequited or lost love — a mood/performance category crossing
+  description: 'A slow, dramatic ballad of unrequited or lost love, a mood/performance category crossing
     jazz, blues and pop rather than a strict genre. Distinguishing trait: the singer ''burns'' with emotion
     over minimal accompaniment, with the climax in a final vocal swell rather than any ensemble section.'
   display:
@@ -883,7 +883,7 @@ values:
   dance_relevance: low
   description: 'An intimate vocal-jazz performance style for small supper clubs before a seated audience,
     rooted in European cabaret and Tin Pan Alley. Distinguishing trait: it is primarily listening music
-    focused on lyric interpretation and audience patter, keeping the narrative verse — not dance music
+    focused on lyric interpretation and audience patter, keeping the narrative verse, not dance music
     (vs. dance-friendly vocal jazz).'
   display:
     code: CAB
@@ -911,7 +911,7 @@ values:
   - 60
   - 180
   dance_relevance: medium
-  description: 'The Great American Songbook — the canon of classic American popular songs from the 1920s-60s
+  description: 'The Great American Songbook, the canon of classic American popular songs from the 1920s-60s
     that became enduring jazz standards (Porter, Gershwin, Berlin). Distinguishing trait: as a tag it
     marks these songs regardless of performer or arrangement, typically in 32-bar AABA form with sophisticated
     lyrics and jazz harmony.'
@@ -939,7 +939,7 @@ values:
   - 110
   - 200
   dance_relevance: high
-  description: 'British dance orchestras of the 1920s-40s — the UK equivalent of American swing big bands
+  description: 'British dance orchestras of the 1920s-40s, the UK equivalent of American swing big bands
     but more polished and restrained, distributed via BBC radio and London hotels (Ambrose, Ray Noble).
     Distinguishing trait: more ''sweet'', melodic and elegant with less improvisation than American swing,
     centered on a single vocal refrain chorus.'
@@ -968,7 +968,7 @@ values:
   - 100
   - 200
   dance_relevance: medium
-  description: 'German dance orchestras of the 1920s-40s — the German equivalent of swing big bands, with
+  description: 'German dance orchestras of the 1920s-40s, the German equivalent of swing big bands, with
     a Central European sensibility and German-language vocals. Distinguishing trait: more ''straight''
     and orderly than American swing (German precision), and notably played under Nazi-era pressure where
     jazz was banned as ''degenerate music''.'
@@ -1061,7 +1061,7 @@ values:
   - 220
   dance_relevance: high
   description: 'Contemporary (2000+) bands playing vintage-accurate swing built for Lindy Hop dancers,
-    not rock festivals — the heart of today''s scene. Distinguishing trait: small combos with traditional
+    not rock festivals, the heart of today''s scene. Distinguishing trait: small combos with traditional
     arrangements and a deliberate vintage/analog recording sound (it sounds like 1938 recorded in 2018),
     vs. the rock-infused Neo-Swing.'
   display:
@@ -1116,7 +1116,7 @@ values:
   - 180
   - 320
   dance_relevance: low
-  description: 'An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie) — very
+  description: 'An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), very
     fast tempos, complex harmony and virtuosic improvisation, a reaction against commercial swing. Distinguishing
     trait: a unison head, long open-ended solos and trading fours with no composed shout chorus; it turned
     jazz from dance music into listening art.'
@@ -1146,7 +1146,7 @@ values:
   - 80
   - 160
   dance_relevance: medium
-  description: 'A restrained 1950s reaction to bebop''s intensity — softer sound, relaxed rhythm, sophisticated
+  description: 'A restrained 1950s reaction to bebop''s intensity, softer sound, relaxed rhythm, sophisticated
     arrangements (Miles Davis ''Birth of the Cool'', West Coast scene). Distinguishing trait: contrapuntal
     arrangements with unusual instrumental colors (tuba, French horn) and classical influence, the ''less
     is more'' antithesis of bebop.'
@@ -1174,7 +1174,7 @@ values:
   - 120
   - 240
   dance_relevance: low
-  description: 'A late-1950s East Coast reaction to ''too cool'' jazz — a return to blues and gospel roots
+  description: 'A late-1950s East Coast reaction to ''too cool'' jazz, a return to blues and gospel roots
     while keeping bebop''s complexity (Art Blakey''s Jazz Messengers). Distinguishing trait: more emotional,
     groovy and funky than pure bebop (''bebop with soul''), with more blues forms, gospel harmonies and
     catchier themes.'
@@ -1231,7 +1231,7 @@ values:
   dance_relevance: medium
   description: 'Funky, groove-based jazz rooted in blues, gospel and R&B, with the Hammond B-3 organ as
     its signature sound (Jimmy Smith). Distinguishing trait: emphasis on groove and feel over intellectual
-    complexity — the most danceable post-swing jazz, attempting to bring jazz back to the dance floor
+    complexity, the most danceable post-swing jazz, attempting to bring jazz back to the dance floor
     that bebop abandoned.'
   display:
     code: SoJ
@@ -1254,7 +1254,7 @@ values:
   era_end: null
   bpm_range: null
   dance_relevance: none
-  description: 'A radical 1960s abolition of rules — no fixed tempo, harmony, melody or structure (Ornette
+  description: 'A radical 1960s abolition of rules, no fixed tempo, harmony, melody or structure (Ornette
     Coleman''s ''Free Jazz'', 1961). Distinguishing trait: collective free improvisation and ''energy
     music'' using extended techniques, returning to the New Orleans collective principle but with no harmonic
     rules at all.'
@@ -1361,7 +1361,7 @@ values:
   dance_relevance: medium
   description: 'An umbrella term coined by Billboard in 1949 (replacing ''race music'') for African-American
     popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.
-    Distinguishing trait: the bridge between jump blues and early rock''n''roll — essentially the same
+    Distinguishing trait: the bridge between jump blues and early rock''n''roll, essentially the same
     music that got a new name after 1949.'
   display:
     code: RnB
@@ -1389,7 +1389,7 @@ values:
   - 60
   - 130
   dance_relevance: medium
-  description: 'A 1950s vocal-group style — 4-5 part harmony singing with minimal accompaniment and nonsense
+  description: 'A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment and nonsense
     syllables (''doo-wop'', ''sha-la-la''), born from street-corner singing. Distinguishing trait: the
     vocal harmonies (including a bass voice that mimics drums) carry the song over ''50s changes'' (I-vi-IV-V),
     with a falsetto lead and tag ending.'
@@ -1417,7 +1417,7 @@ values:
   - 80
   - 130
   dance_relevance: medium
-  description: 'Emotional, gospel-infused soul from Southern studios — Stax (Memphis), FAME (Muscle Shoals),
+  description: 'Emotional, gospel-infused soul from Southern studios, Stax (Memphis), FAME (Muscle Shoals),
     Hi Records (Otis Redding, Aretha, Al Green). Distinguishing trait: rawer, more blues-rooted and ''earthy''
     than Northern Motown pop-soul, with an organic ''live'' studio feel, horn riffs, and a long ''preaching''
     vamp build.'
@@ -1445,7 +1445,7 @@ values:
   - 100
   - 130
   dance_relevance: low
-  description: 'A regional genre from the Carolinas — a curated selection of danceable, feel-good R&B,
+  description: 'A regional genre from the Carolinas, a curated selection of danceable, feel-good R&B,
     doo-wop and soul chosen for the Carolina Shag. Distinguishing trait: it is a curation of existing
     music (not a production genre), strongly mid-tempo and vocal-led to keep a steady shag groove rather
     than instrumental virtuosity.'
@@ -1538,7 +1538,7 @@ values:
   - 180
   dance_relevance: medium
   description: 'The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little Richard,
-    Jerry Lee Lewis) — relevant to swing in its pre-1960 form. Distinguishing trait: boogie-woogie piano
+    Jerry Lee Lewis), relevant to swing in its pre-1960 form. Distinguishing trait: boogie-woogie piano
     patterns transferred to guitar over a strong backbeat and 12-bar blues form, still retaining the shuffle
     feel it came from.'
   display:
@@ -1583,7 +1583,7 @@ values:
   - 80
   - 180
   dance_relevance: low
-  description: '1965-1985 era rock — the pivotal period when rock became album-based, mature and guitar-driven
+  description: '1965-1985 era rock, the pivotal period when rock became album-based, mature and guitar-driven
     with longer compositions and concept albums (Beatles late, Stones, Zeppelin). Distinguishing trait:
     defined by its era and longer (5+ min) compositions (vs. Early Rock''n''Roll''s simpler singles and
     post-1985 modern Rock).'
@@ -1625,7 +1625,7 @@ values:
   - 60
   - 130
   dance_relevance: low
-  description: 'Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini) —
+  description: 'Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini),
     polished arrangements for background listening. Distinguishing trait: strings-dominant, largely instrumental
     and arranged (vs. the vocal Adult Standards of the same era, and vs. improvisational cool jazz).'
   display:
@@ -1644,7 +1644,7 @@ values:
   - 70
   - 160
   dance_relevance: medium
-  description: 'Mainstream soul music — gospel-derived secular vocal expressiveness with a tight rhythm
+  description: 'Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm
     section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke). Distinguishing trait: melismatic,
     emotional gospel-rooted vocals over a verse-chorus form that resolves into a vamp with ad-lib and
     fade-out (vs. rhythm-focused Funk).'
@@ -1671,7 +1671,7 @@ values:
   - 60
   - 180
   dance_relevance: low
-  description: 'Post-1970 modern mainstream jazz — the umbrella for jazz after the bebop/cool/hard-bop
+  description: 'Post-1970 modern mainstream jazz, the umbrella for jazz after the bebop/cool/hard-bop
     eras (Pat Metheny, Wynton Marsalis, ECM school). Distinguishing trait: complex harmonies and longer
     (5-10 min) pieces absorbing world, classical and folk influences (vs. rock-influenced Jazz Fusion
     and the specific earlier eras).'
@@ -1723,7 +1723,7 @@ values:
   - 60
   - 200
   dance_relevance: low
-  description: 'An umbrella for post-1980 electronic music — DAW-produced, synth-driven, programmed beats
+  description: 'An umbrella for post-1980 electronic music, DAW-produced, synth-driven, programmed beats
     spanning house, techno, trance and more. Distinguishing trait: synthesized/programmed production rather
     than live performance; not a social-dance floor genre (use the Electro Swing canonical for the swing-relevant
     subset).'
@@ -1744,7 +1744,7 @@ values:
   bpm_range: null
   dance_relevance: medium
   description: 'A regional context marker for songs by Slovenian artists or from Slovenia, not strictly
-    a genre — it coexists with a genre tag. Distinguishing trait: it preserves regional/national-origin
+    a genre, it coexists with a genre tag. Distinguishing trait: it preserves regional/national-origin
     info for filtering and is almost always paired with another genre tag (a sub-set of the broader Yugo
     tag).'
   display:
@@ -1783,7 +1783,7 @@ values:
   era_end: null
   bpm_range: null
   dance_relevance: medium
-  description: 'A regional umbrella for South/Latin American music — Brazilian (bossa nova, samba), Cuban
+  description: 'A regional umbrella for South/Latin American music, Brazilian (bossa nova, samba), Cuban
     (son, salsa, mambo), Argentinian (tango) and more. Distinguishing trait: a broad regional marker almost
     always paired with a genre tag, broader than its specific sub-genres like Latin Jazz or Bossa Nova.'
   display:
@@ -1831,7 +1831,7 @@ values:
   parent: south-america
   family: regional
   dance_relevance: high
-  description: 'Argentine tango — passionate Rioplatense dance music marked by the bandoneon, dramatic
+  description: 'Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic
     rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla). Distinguishing trait: built for
     the tango embrace with its characteristic marcato pulse and bandoneon lead, a specific dance form
     within the broader South America regional marker.'
@@ -1866,7 +1866,7 @@ values:
   parent: hip-hop
   family: urban
   dance_relevance: medium
-  description: 'Rhythmic spoken/chanted vocal delivery over a beat — the vocal element of hip-hop culture.
+  description: 'Rhythmic spoken/chanted vocal delivery over a beat, the vocal element of hip-hop culture.
     Distinguishing trait: refers specifically to the rhymed vocal performance, where Hip Hop (its parent)
     names the broader genre and production; not a social-dance floor genre.'
   display:
@@ -1895,6 +1895,8 @@ values:
   parent: null
   family: dance
   dance_relevance: high
+  typical_rhythmic_feels:
+  - Straight 4
   description: '1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated
     bass and orchestral pop production. Distinguishing trait: an insistent four-on-the-floor pulse with
     off-beat hi-hats built for continuous dancing (vs. the backbeat-driven Soul and Funk it grew from).'
@@ -1910,7 +1912,7 @@ values:
   parent: null
   family: regional
   dance_relevance: medium
-  description: 'A broad marker for Latin American popular and dance music — salsa, mambo, cha-cha, merengue
+  description: 'A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue
     and related Afro-Caribbean styles. Distinguishing trait: a wide regional/stylistic umbrella usually
     paired with a more specific genre, broader than its sub-forms like Salsa or Latin Jazz.'
   display:
@@ -1990,6 +1992,8 @@ values:
   parent: dance
   family: dance
   dance_relevance: high
+  typical_rhythmic_feels:
+  - Straight 4
   description: 'Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around
     120-130 BPM with looped samples and synth basslines. Distinguishing trait: a repetitive four-on-the-floor
     loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).'
@@ -2071,7 +2075,7 @@ values:
   parent: null
   family: regional
   dance_relevance: low
-  description: 'French chanson — lyric-driven French-language song where the words and the singer''s delivery
+  description: 'French chanson, lyric-driven French-language song where the words and the singer''s delivery
     carry the piece (Edith Piaf, Jacques Brel). Distinguishing trait: a regional marker centered on French
     lyrical interpretation rather than a fixed musical form; not a social-dance floor genre.'
   display:
@@ -2153,7 +2157,7 @@ values:
   parent: null
   family: misc
   dance_relevance: low
-  description: 'Songs written and produced for young children — simple melodies, sing-along structure
+  description: 'Songs written and produced for young children, simple melodies, sing-along structure
     and educational or playful lyrics. Distinguishing trait: a miscellaneous, audience-defined category
     (for kids) rather than a musical style.'
   display:
@@ -2222,7 +2226,7 @@ values:
   parent: null
   family: misc
   dance_relevance: low
-  description: 'Music with a deliberately low-fidelity, relaxed aesthetic — soft beats, vinyl crackle
+  description: 'Music with a deliberately low-fidelity, relaxed aesthetic, soft beats, vinyl crackle
     and warm imperfection, typically for study/chill listening. Distinguishing trait: a miscellaneous
     category defined by its intentionally rough, mellow production aesthetic rather than a genre; not
     dance music.'
@@ -2237,7 +2241,7 @@ values:
   parent: pop
   family: pop
   dance_relevance: low
-  description: 'Smooth, melodic mainstream pop aimed at adult listeners — soft ballads and mid-tempo hits
+  description: 'Smooth, melodic mainstream pop aimed at adult listeners, soft ballads and mid-tempo hits
     with polished production. Distinguishing trait: a softer, more mature radio-pop sub-set of Pop, mellower
     and less youth-oriented than mainstream chart pop.'
   display:
@@ -2315,7 +2319,7 @@ values:
   parent: gospel
   family: gospel
   dance_relevance: low
-  description: 'Older African-American religious folk songs that predate and feed into gospel — communal
+  description: 'Older African-American religious folk songs that predate and feed into gospel, communal
     hymns from the slavery and post-emancipation eras. Distinguishing trait: traditional, often a-cappella
     communal sacred song (vs. the band-backed, performed style of its parent Gospel).'
   display:
@@ -2338,7 +2342,7 @@ values:
   parent: rock
   family: rock
   dance_relevance: low
-  description: 'Rock with a strong pop sensibility — guitar-driven but built around catchy, radio-friendly
+  description: 'Rock with a strong pop sensibility, guitar-driven but built around catchy, radio-friendly
     hooks. Distinguishing trait: lighter and more hook-focused than straight Rock while keeping a rock
     instrumentation; not a social-dance floor genre.'
   display:
@@ -2620,7 +2624,7 @@ values:
   parent: country
   family: country
   dance_relevance: low
-  description: 'Pre-bluegrass American rural dance music — fiddle and clawhammer banjo playing repetitive
+  description: 'Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive
     tunes for square dances. Distinguishing trait: a steady, ensemble-driven groove for dancing (no bluegrass-style
     solo breaks), an older Country-family style.'
   display:
@@ -2796,7 +2800,7 @@ values:
   bpm_range:
   - 120
   - 170
-  description: 'The national dance music of the Dominican Republic — a fast, driving 2/4 march built on
+  description: 'The national dance music of the Dominican Republic, a fast, driving 2/4 march built on
     the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded
     into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with
     marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social
@@ -2825,7 +2829,7 @@ values:
   - 110
   - 138
   description: 'The fast, playful member of the Rioplatense tango family, built on the syncopated habanera
-    bass cell in a brisk 2/4 — earthier and more rhythmic than tango, with a teasing, ground-hugging bounce
+    bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce
     (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié
     contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound and quarter-note
     tempo range with its tango sibling. Note: "milonga" also names the tango social event itself; here
@@ -2962,7 +2966,7 @@ values:
   bpm_range:
   - 150
   - 240
-  description: 'The Rioplatense tango waltz — a 3/4 tango-family form (vals criollo) played by the same
+  description: 'The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same
     Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar
     over a strong beat 1. It is one of the three core tanda types spun at every milonga, ranging from
     lyrical Fresedo/De Angelis valses to fast, driving D''Arienzo/Biagi readings. Dancers cross-step and
@@ -2991,7 +2995,7 @@ values:
   - 130
   description: 'The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended
     from the Antillean zouk of Kassav'' and Cape-Verdean coladeira and reshaped through Brazilian lambada
-    into the body-wave "tum-tum-tchi" groove dancers ride today. Its half-time backbeat and floating,
+    into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating,
     melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection
     rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop
     remixes at the same tempo. Distinguishing trait: vs Kizomba it is lambada-derived with a syncopated,

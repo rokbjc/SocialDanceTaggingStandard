@@ -2,7 +2,7 @@ namespace SocialDanceTaggingStandard.TestKit;
 
 /// <summary>
 /// Locates repo-relative test resources (the language-neutral <c>conformance/</c> vectors) from a test
-/// bin directory — the single home for what used to be copy-pasted into each conformance test.
+/// bin directory: the single home for what used to be copy-pasted into each conformance test.
 /// </summary>
 public static class ConformancePaths
 {

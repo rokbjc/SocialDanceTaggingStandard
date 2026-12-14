@@ -7,7 +7,7 @@ namespace SocialDanceTaggingStandard.Tests;
 
 /// <summary>
 /// Runs the validation conformance vectors (<c>conformance/vectors/validation/fields.json</c>) against the
-/// .NET <see cref="FieldValidator"/> — the SAME file the Python validator consumes.
+/// .NET <see cref="FieldValidator"/>: the SAME file the Python validator consumes.
 /// </summary>
 public sealed class ValidationConformanceTests
 {

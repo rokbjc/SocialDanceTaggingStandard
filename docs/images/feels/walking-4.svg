@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 186" font-family="sans-serif">
+<rect width="750" height="186" fill="#1e2129"/>
+<rect x="190" y="26" width="560" height="34" fill="#262a34"/>
+<text x="8" y="48" font-size="14" fill="#e6e6e6">Double bass</text>
+<rect x="190.0" y="26.0" rx="3" fill="#ff9d4d" width="137.0" height="34.0"/>
+<rect x="330.0" y="26.0" rx="3" fill="#ff9d4d" width="137.0" height="34.0"/>
+<rect x="470.0" y="26.0" rx="3" fill="#ff9d4d" width="137.0" height="34.0"/>
+<rect x="610.0" y="26.0" rx="3" fill="#ff9d4d" width="137.0" height="34.0"/>
+<rect x="190" y="66" width="560" height="34" fill="#262a34"/>
+<text x="8" y="88" font-size="14" fill="#e6e6e6">Rhythm guitar</text>
+<rect x="190.0" y="84.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="330.0" y="84.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="470.0" y="84.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="610.0" y="84.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="190" y="106" width="560" height="34" fill="#262a34"/>
+<text x="8" y="128" font-size="14" fill="#e6e6e6">Hi-hat</text>
+<rect x="190.0" y="124.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="330.0" y="106.0" rx="3" fill="#7d8596" width="43.7" height="34.0"/>
+<rect x="423.3" y="124.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="470.0" y="124.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="610.0" y="106.0" rx="3" fill="#7d8596" width="43.7" height="34.0"/>
+<rect x="703.3" y="124.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="190" y="146" width="560" height="34" fill="#262a34"/>
+<text x="8" y="168" font-size="14" fill="#e6e6e6">Bass drum</text>
+<rect x="190.0" y="164.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="330.0" y="164.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="470.0" y="164.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<rect x="610.0" y="164.7" rx="3" fill="#7d8596" width="43.7" height="15.3"/>
+<path d="M190.0 4V186" stroke="#fff" stroke-width="3"/>
+<text x="196.0" y="19" font-size="14" fill="#e6e6e6">1</text>
+<path d="M330.0 4V186" stroke="#aab2c5" stroke-width="1"/>
+<text x="336.0" y="19" font-size="14" fill="#e6e6e6">2</text>
+<path d="M470.0 4V186" stroke="#aab2c5" stroke-width="1"/>
+<text x="476.0" y="19" font-size="14" fill="#e6e6e6">3</text>
+<path d="M610.0 4V186" stroke="#aab2c5" stroke-width="1"/>
+<text x="616.0" y="19" font-size="14" fill="#e6e6e6">4</text>
+</svg>

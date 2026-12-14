@@ -1,0 +1,15 @@
+#nullable enable
+SocialDanceTaggingStandard.Files.AudioFileFormats
+SocialDanceTaggingStandard.Files.AudioFileFormats.Edit<TRecord>(System.IO.FileInfo! file, System.Func<SocialDanceTaggingStandard.Id3.ISdtsContainer!, TRecord>! wrap, System.Action<TRecord>! mutate) -> void
+SocialDanceTaggingStandard.Files.AudioFileFormats.Extensions.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+SocialDanceTaggingStandard.Files.AudioFileFormats.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.ISdtsContainer!
+SocialDanceTaggingStandard.Files.AudioFileFormats.Open<TRecord>(System.IO.FileInfo! file, System.Func<SocialDanceTaggingStandard.Id3.ISdtsContainer!, TRecord>! wrap) -> TRecord
+SocialDanceTaggingStandard.Files.AudioFileFormats.Supports(System.IO.FileInfo! file) -> bool
+SocialDanceTaggingStandard.Files.AudioFileFormats.With(System.Collections.Generic.IEnumerable<string!>! extensions, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormats!
+SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions
+SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!)
+static SocialDanceTaggingStandard.Files.AudioFileFormats.Default.get -> SocialDanceTaggingStandard.Files.AudioFileFormats!
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.Edit(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).Edit(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!

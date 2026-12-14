@@ -37,34 +37,38 @@ dotnet_diagnostic.IDE0301.severity = warning
 dotnet_diagnostic.IDE0010.severity = none
 dotnet_diagnostic.IDE0072.severity = none
 
+# ---- public API baseline (PublicAPI.*.txt) ----
+dotnet_diagnostic.RS0016.severity = error
+dotnet_diagnostic.RS0017.severity = error
+
 # ---- not-null pattern ----
 dotnet_diagnostic.IDE0150.severity = warning
 
 # ---- Meziantou: silence opinionated style, keep only mapped rules ----
 dotnet_diagnostic.MA0048.severity = none       # file name must match type
 dotnet_diagnostic.MA0051.severity = none       # method too long (ceremony)
-dotnet_diagnostic.MA0004.severity = none       # ConfigureAwait(false) — wrong for UI continuations
-dotnet_diagnostic.MA0006.severity = suggestion # string.Equals over == — mostly style
+dotnet_diagnostic.MA0004.severity = none       # ConfigureAwait(false), wrong for UI continuations
+dotnet_diagnostic.MA0006.severity = suggestion # string.Equals over ==, mostly style
 dotnet_diagnostic.MA0049.severity = none       # type name == namespace
-dotnet_diagnostic.VSTHRD200.severity = suggestion # "Async" suffix — style
+dotnet_diagnostic.VSTHRD200.severity = suggestion # "Async" suffix, style
 
-# non-mapped opinionated Meziantou rules (not in the mapped set MA0001/MA0024/MA0011/MA0032/MA0040) —
+# non-mapped opinionated Meziantou rules (not in the mapped set MA0001/MA0024/MA0011/MA0032/MA0040):
 # silenced per the §Analyzers philosophy; keeping them at default warning is exactly the "9000 warnings
 # of noise" the standard warns against.
-dotnet_diagnostic.MA0002.severity = none       # IEqualityComparer for collections — string dicts already default to ordinal
-dotnet_diagnostic.MA0074.severity = none       # StringComparison on Contains/StartsWith — MA0001/MA0024 are the mapped rules
-dotnet_diagnostic.MA0016.severity = none       # prefer collection abstraction over List<> — style
-dotnet_diagnostic.MA0008.severity = none       # StructLayoutAttribute — noise on record structs
-dotnet_diagnostic.MA0015.severity = none       # ArgumentException param name — low value
-dotnet_diagnostic.MA0023.severity = none       # RegexOptions.ExplicitCapture — style
-dotnet_diagnostic.MA0009.severity = none       # regex ReDoS — patterns here are static/controlled, not user input
+dotnet_diagnostic.MA0002.severity = none       # IEqualityComparer for collections: string dicts already default to ordinal
+dotnet_diagnostic.MA0074.severity = none       # StringComparison on Contains/StartsWith, MA0001/MA0024 are the mapped rules
+dotnet_diagnostic.MA0016.severity = none       # prefer collection abstraction over List<>, style
+dotnet_diagnostic.MA0008.severity = none       # StructLayoutAttribute, noise on record structs
+dotnet_diagnostic.MA0015.severity = none       # ArgumentException param name, low value
+dotnet_diagnostic.MA0023.severity = none       # RegexOptions.ExplicitCapture (style
+dotnet_diagnostic.MA0009.severity = none       # regex ReDoS) patterns here are static/controlled, not user input
 
-# ---- Default-ERROR Meziantou rules that would break a fresh build — demote to warning ----
+# ---- Default-ERROR Meziantou rules that would break a fresh build: demote to warning ----
 dotnet_diagnostic.MA0037.severity = warning    # empty statement
 dotnet_diagnostic.MA0039.severity = warning    # own cert validation
 dotnet_diagnostic.VSTHRD011.severity = warning # Lazy<Task>.Value deadlock
 
 # Demo scenario runners wrap file ops in a boundary catch that SURFACES (prints) the error so one bad
-# file variant doesn't abort the demo — a broad-but-not-silent boundary catch, legit per CA1031 above.
+# file variant doesn't abort the demo: a broad-but-not-silent boundary catch, legit per CA1031 above.
 [samples/**/*.cs]
 dotnet_diagnostic.CA1031.severity = none

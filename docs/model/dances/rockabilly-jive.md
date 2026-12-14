@@ -1,0 +1,72 @@
+# Rockabilly Jive
+
+The main partner dance of the rockabilly and rock'n'roll scene; many dancers there simply call it jive. The partners do not mirror each other: one steps from side to side, the other back and forward, and the joined hands pump the beat. Wikipedia: [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29).
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/Xz3DWDMCB-E?start=0" title="A British youth club (1950s)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: A British youth club (1950s)</strong><br>The jive as young people danced it in the youth clubs of the time. The joined hands pump the beat and lead the turns.</figcaption>
+</figure>
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/aGwI5UW4dfo?start=0" title="Micha and Alex at Rock That Swing, Munich (2018)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Micha and Alex at Rock That Swing, Munich (2018)</strong><br>They improvise to a live band. Watch the hands, and how the steps of the two partners differ.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A bass that clicks**
+
+    The player pulls the strings of the double bass so hard that they snap back on the wood. The click drives the music, even without drums.
+
+-   **Accents on two and four**
+
+    Snare drum and guitar push the second and the fourth beat. This backbeat gives the dance its lift.
+
+-   **A band that stops**
+
+    The singer goes on alone for a moment. Some dancers freeze and start again with the band, others dance through.
+
+-   **A guitar solo**
+
+    The singer rests, and the guitar takes over for about a verse. Many dancers answer with livelier moves.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Jive (Ballroom), the numbers are those in ballroom competitions.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Rockabilly Jive](../../model/dances/rockabilly-jive.md "The social jive of the rockabilly and rock&#x27;n&#x27;roll scene, danced to medium and fast records of the 1950s and to the bands that revive them.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:35.7%;width:21.4%"></span></span> <span>140–200</span>
+- [Boogie Woogie](../../model/dances/boogie-woogie.md "An energetic partner dance set to boogie woogie, rock&#x27;n&#x27;roll and rockabilly, with a strong European competitive scene (WRRC).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:32.1%;width:25.0%"></span></span> <span>130–200</span>
+- [Jive (Ballroom)](../../model/dances/jive-ballroom.md "The International Latin competition jive, codified in 1950s Britain from American jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks and flicks under a strict competition technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:45.7%;width:5.7%"></span></span> <span>168–184</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/_C4erCIET8A?start=0" title="Johnny Burnette: Rock Billy Boogie" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Johnny Burnette: Rock Billy Boogie**<br>The long-short beat leans hard on beats two and four, and this push gives the dance its lift. The tempo is quick, so dancers keep their steps short and close to the floor.<br>[Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.") · [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/UhpUO0zCq10?start=0" title="Wanda Jackson: Let&#x27;s Have a Party" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Wanda Jackson: Let&#x27;s Have a Party**<br>A pounding piano marks the beat clearly, so couples stay together through quick turns and changes of place. The song is a little slower than the Burnette record and leaves more time for each step.<br>[Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.") · [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Rockabilly Jive` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Rock'n'Roll Jive` or `Rock 'n' Roll Jive`. See it in the [list of dances](../../model/vocabulary/dances/swing.md#dance-rockabilly-jive).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

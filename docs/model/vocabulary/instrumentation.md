@@ -1,10 +1,10 @@
 # Instrumentation
 
-The **instrumentation** vocabulary — each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
+The **instrumentation** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-→ Field reference: [Instrumentation](../../standard/fields/sdts/instrumentation.md) · [all dimensions](README.md) · [dances](dances.md)
+A track stores them in the field [Instrumentation](../../standard/fields/sdts/instrumentation.md).
 
-Axes — **size** ([solo](#ax-size-solo), [duo](#ax-size-duo), [trio](#ax-size-trio), [small](#ax-size-small), [medium](#ax-size-medium), [large](#ax-size-large)).
+Axes, **size** ([solo](#ax-size-solo), [duo](#ax-size-duo), [trio](#ax-size-trio), [small](#ax-size-small), [medium](#ax-size-medium), [large](#ax-size-large)).
 
 Grouped by **size**.
 
@@ -26,7 +26,7 @@ A single pianist covering every role from one instrument: the left hand is the r
 
 size: [solo](#ax-size-solo)
 
-One person with a guitar and voice (often open-tuning slide/bottleneck plus a moaning, growling vocal) — the most intimate form of blues, with no band and no production. Distinguished by its non-metronomic, breathing 'human' rhythm and slide guitar that imitates the voice; unlike Vocal + Piano, the single performer plays and sings simultaneously rather than being two musicians.
+One person with a guitar and voice (often open-tuning slide/bottleneck plus a moaning, growling vocal), the most intimate form of blues, with no band and no production. Distinguished by its non-metronomic, breathing 'human' rhythm and slide guitar that imitates the voice; unlike Vocal + Piano, the single performer plays and sings simultaneously rather than being two musicians.
 
 <sub>Aliases: Solo Blues · Solo Blues Singer · Solo Blues Guitar</sub>
 
@@ -36,7 +36,7 @@ One person with a guitar and voice (often open-tuning slide/bottleneck plus a mo
 
 size: [solo](#ax-size-solo)
 
-A single performer of any kind — the generic catch-all when one musician carries the whole track but the instrument is unspecified or not piano/guitar.
+A single performer of any kind, the generic catch-all when one musician carries the whole track but the instrument is unspecified or not piano/guitar.
 
 **Distinguishing trait:** use this only when the more specific Solo Piano or Solo Blues Performer does not apply; it asserts ensemble size of one without naming the instrument.
 
@@ -50,7 +50,7 @@ A single performer of any kind — the generic catch-all when one musician carri
 
 size: [duo](#ax-size-duo)
 
-One singer plus one pianist — the smallest ensemble that still gives the vocal full harmonic and rhythmic support, with the piano covering bass, chords, fills, and solos so the singer has expressive freedom. Distinguished by maximum intimacy and a sparse palette where every word and keystroke is audible; unlike Solo Blues Performer it is two distinct musicians, and unlike Jazz Trio it has no bass or drums.
+One singer plus one pianist, the smallest ensemble that still gives the vocal full harmonic and rhythmic support, with the piano covering bass, chords, fills, and solos so the singer has expressive freedom. Distinguished by maximum intimacy and a sparse palette where every word and keystroke is audible; unlike Solo Blues Performer it is two distinct musicians, and unlike Jazz Trio it has no bass or drums.
 
 <sub>Aliases: Vocal and Piano · Voice and Piano · Vocal Piano Duo</sub>
 
@@ -60,7 +60,7 @@ One singer plus one pianist — the smallest ensemble that still gives the vocal
 
 size: [duo](#ax-size-duo)
 
-Any two-musician pairing — the generic two-piece when the specific instrument combination is unspecified or does not fit Vocal + Piano or Blues Duo.
+Any two-musician pairing, the generic two-piece when the specific instrument combination is unspecified or does not fit Vocal + Piano or Blues Duo.
 
 **Distinguishing trait:** use this only when the more specific duo values do not apply; it asserts an ensemble of two without naming the instruments or idiom.
 
@@ -86,7 +86,7 @@ Two musicians playing blues, typically a guitarist and a second guitar, harmonic
 
 size: [trio](#ax-size-trio)
 
-Piano plus double bass plus drums — the most intimate jazz ensemble that still carries a rhythm section, serving either as backing for a vocalist or as a standalone group. Distinguished by the 'air' and space that a big band cannot offer, supporting a soloist or singer without competing with the voice.
+Piano plus double bass plus drums, the most intimate jazz ensemble that still carries a rhythm section, serving either as backing for a vocalist or as a standalone group. Distinguished by the 'air' and space that a big band cannot offer, supporting a soloist or singer without competing with the voice.
 
 <sub>Aliases: Piano Trio · Trio</sub>
 
@@ -96,7 +96,7 @@ Piano plus double bass plus drums — the most intimate jazz ensemble that still
 
 size: [trio](#ax-size-trio)
 
-Guitar plus slap bass plus drums (often drumless) — the minimal lineup that defined the Sun Records rockabilly sound, raw and garage-like with slapback echo making a small group sound big. Distinguished by the slap bass that is simultaneously bass and percussion, and frequently absent or minimal drums.
+Guitar plus slap bass plus drums (often drumless), the minimal lineup that defined the Sun Records rockabilly sound, raw and garage-like with slapback echo making a small group sound big. Distinguished by the slap bass that is simultaneously bass and percussion, and frequently absent or minimal drums.
 
 ## Small ensembles
 
@@ -116,7 +116,7 @@ A small jazz group from trio to octet, most commonly a quintet (trumpet, sax, pi
 
 size: [small](#ax-size-small)
 
-Electric guitar plus amplified harmonica plus rhythm section — the Chicago Blues sound born when Delta players electrified to cut through loud urban bars. Distinguished by a steady, danceable shuffle groove (drums and bass keep the tempo in the pocket) that retains blues rawness, a compromise between authenticity and danceability that solo Delta blues lacks.
+Electric guitar plus amplified harmonica plus rhythm section, the Chicago Blues sound born when Delta players electrified to cut through loud urban bars. Distinguished by a steady, danceable shuffle groove (drums and bass keep the tempo in the pocket) that retains blues rawness, a compromise between authenticity and danceability that solo Delta blues lacks.
 
 <sub>Aliases: Electric Blues Band · Chicago Blues Band</sub>
 
@@ -126,7 +126,7 @@ Electric guitar plus amplified harmonica plus rhythm section — the Chicago Blu
 
 size: [small](#ax-size-small)
 
-Acoustic guitars plus violin plus double bass with no drums and no horns — the all-string Hot Club format Django Reinhardt created, where rhythm comes entirely from 'la pompe' rhythm guitar and walking bass. Distinguished by being a unique all-acoustic lineup found in no other jazz genre, with the percussive 'la pompe' standing in for drums.
+Acoustic guitars plus violin plus double bass with no drums and no horns, the all-string Hot Club format Django Reinhardt created, where rhythm comes entirely from 'la pompe' rhythm guitar and walking bass. Distinguished by being a unique all-acoustic lineup found in no other jazz genre, with the percussive 'la pompe' standing in for drums.
 
 <sub>Aliases: Manouche Ensemble · Gypsy Jazz Ensemble · Manouche Group · Gypsy Jazz</sub>
 
@@ -136,7 +136,7 @@ Acoustic guitars plus violin plus double bass with no drums and no horns — the
 
 size: [small](#ax-size-small)
 
-Fiddle plus guitar plus banjo plus double bass — the original all-acoustic country lineup from rural American home music-making, rooted in Irish/Scottish (fiddle) and African (banjo) traditions. Distinguished by a warm, organic, homemade folk sound where fiddle and banjo create the recognizable country character.
+Fiddle plus guitar plus banjo plus double bass, the original all-acoustic country lineup from rural American home music-making, rooted in Irish/Scottish (fiddle) and African (banjo) traditions. Distinguished by a warm, organic, homemade folk sound where fiddle and banjo create the recognizable country character.
 
 <sub>Aliases: Country String Band · Hillbilly Band</sub>
 
@@ -146,7 +146,7 @@ Fiddle plus guitar plus banjo plus double bass — the original all-acoustic cou
 
 size: [small](#ax-size-small)
 
-A small hot-jazz combo (front-line trumpet, clarinet, trombone over a rhythm section) playing the New Orleans/Dixieland repertoire in a club setting rather than the street — the seated, recording-band equivalent of the brass band (New Orleans Rhythm Kings, early Armstrong sides).
+A small hot-jazz combo (front-line trumpet, clarinet, trombone over a rhythm section) playing the New Orleans/Dixieland repertoire in a club setting rather than the street, the seated, recording-band equivalent of the brass band (New Orleans Rhythm Kings, early Armstrong sides).
 
 **Distinguishing trait:** smaller and tighter than the marching New Orleans Brass Band, with a fixed seated rhythm section rather than portable tuba-and-banjo, while keeping the same collective front-line improvisation.
 
@@ -212,7 +212,7 @@ A vocal-only ensemble of 3-6 voices with no instrumental accompaniment (occasion
 
 size: [small](#ax-size-small)
 
-A DAW-produced format (one or two producers) combining programmed beats, synthesized bass, and sampled vintage big band brass and vocals — not an acoustic ensemble but a production. Distinguished from every acoustic instrumentation category by being studio production-based rather than a live ensemble.
+A DAW-produced format (one or two producers) combining programmed beats, synthesized bass, and sampled vintage big band brass and vocals, not an acoustic ensemble but a production. Distinguished from every acoustic instrumentation category by being studio production-based rather than a live ensemble.
 
 <sub>Aliases: Electronic with Swing Samples · Electroswing Production · Swing Samples</sub>
 
@@ -224,7 +224,7 @@ A DAW-produced format (one or two producers) combining programmed beats, synthes
 
 size: [medium](#ax-size-medium)
 
-A street wind ensemble — the roots of jazz — where three front-line horns (cornet/trumpet, clarinet, trombone) collectively improvise over a portable rhythm section of tuba, banjo, and marching drums. Distinguished by three-voice collective polyphony ('organized chaos') in which no one solos in the modern sense, and a recognizable syncopated second-line rhythm.
+A street wind ensemble, the roots of jazz, where three front-line horns (cornet/trumpet, clarinet, trombone) collectively improvise over a portable rhythm section of tuba, banjo, and marching drums. Distinguished by three-voice collective polyphony ('organized chaos') in which no one solos in the modern sense, and a recognizable syncopated second-line rhythm.
 
 <sub>Aliases: NOLA Brass Band · Brass Band</sub>
 
@@ -246,7 +246,7 @@ A traditional-jazz band built on collective front-line polyphony (cornet/trumpet
 
 size: [medium](#ax-size-medium)
 
-Front-and-center vocal plus horn section plus rhythm section — a more produced sound than the Blues Band, pairing a gospel-trained voice with a polished rhythmic engine and 'glamorous' horns (Memphis Stax/Hi style). Distinguished by the vocal as protagonist (not the guitar) and the polish of horns and organ, making it the most accessible blues for a wide audience.
+Front-and-center vocal plus horn section plus rhythm section, a more produced sound than the Blues Band, pairing a gospel-trained voice with a polished rhythmic engine and 'glamorous' horns (Memphis Stax/Hi style). Distinguished by the vocal as protagonist (not the guitar) and the polish of horns and organ, making it the most accessible blues for a wide audience.
 
 <sub>Aliases: Soul Blues Combo · R&B Band</sub>
 
@@ -256,7 +256,7 @@ Front-and-center vocal plus horn section plus rhythm section — a more produced
 
 size: [medium](#ax-size-medium)
 
-Country instruments (fiddle, steel guitar) playing swing jazz — a unique fusion found in no other genre, with the lineup expanding from 5 to 18+ players and jazz elements (sax, trumpet) added on top. Distinguished by jazz sophistication and improvisation in a country form, with steel guitar tone and fiddle jazz solos that no jazz big band has, setting it apart from pure country.
+Country instruments (fiddle, steel guitar) playing swing jazz, a unique fusion found in no other genre, with the lineup expanding from 5 to 18+ players and jazz elements (sax, trumpet) added on top. Distinguished by jazz sophistication and improvisation in a country form, with steel guitar tone and fiddle jazz solos that no jazz big band has, setting it apart from pure country.
 
 ## Large ensembles
 
@@ -266,7 +266,7 @@ Country instruments (fiddle, steel guitar) playing swing jazz — a unique fusio
 
 size: [large](#ax-size-large)
 
-A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other — the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson's arranging template. Distinguished by a 'wall of sound' and huge dynamic range (whisper to full-ensemble shout chorus) that no smaller group can reproduce.
+A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other, the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson's arranging template. Distinguished by a 'wall of sound' and huge dynamic range (whisper to full-ensemble shout chorus) that no smaller group can reproduce.
 
 <sub>Aliases: Big Band Ensemble · Swing Big Band · Modern Big Band · Big Band Revival · Latin Jazz Big Band</sub>
 
@@ -276,7 +276,7 @@ A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) th
 
 size: [large](#ax-size-large)
 
-A large ensemble built around a string section, often with woodwinds, brass, and a rhythm section behind a singer — the lush studio backing of vocal-jazz, easy-listening, and pop-standards sessions (Sinatra-with-strings, Nelson Riddle arrangements).
+A large ensemble built around a string section, often with woodwinds, brass, and a rhythm section behind a singer, the lush studio backing of vocal-jazz, easy-listening, and pop-standards sessions (Sinatra-with-strings, Nelson Riddle arrangements).
 
 **Distinguishing trait:** led by bowed strings rather than the sax/trumpet/trombone sections that define a Big Band, producing a sweeping, smooth backdrop rather than a swinging, sectional shout.
 
@@ -286,11 +286,11 @@ A large ensemble built around a string section, often with woodwinds, brass, and
 
 **Size**
 
-- <a id="ax-size-solo"></a>`solo` — A single performer — one voice or one instrument carrying the whole track.
-- <a id="ax-size-duo"></a>`duo` — Two performers together, such as a singer with one accompanist or a pairing of two instruments.
-- <a id="ax-size-trio"></a>`trio` — Three performers — a compact group like a piano-bass-drums rhythm section or a vocal-plus-two combo.
-- <a id="ax-size-small"></a>`small` — A small combo of roughly four to six players, fuller than a trio but well short of a full band.
-- <a id="ax-size-medium"></a>`medium` — A mid-sized band of about seven to twelve players, with distinct sections but lighter than a full orchestra.
-- <a id="ax-size-large"></a>`large` — A large ensemble — a full big band, orchestra, or comparable group with multiple full sections and a heavy sound.
+- <a id="ax-size-solo"></a>`solo`, A single performer, one voice or one instrument carrying the whole track.
+- <a id="ax-size-duo"></a>`duo`, Two performers together, such as a singer with one accompanist or a pairing of two instruments.
+- <a id="ax-size-trio"></a>`trio`, Three performers, a compact group like a piano-bass-drums rhythm section or a vocal-plus-two combo.
+- <a id="ax-size-small"></a>`small`, A small combo of roughly four to six players, fuller than a trio but well short of a full band.
+- <a id="ax-size-medium"></a>`medium`, A mid-sized band of about seven to twelve players, with distinct sections but lighter than a full orchestra.
+- <a id="ax-size-large"></a>`large`, A large ensemble, a full big band, orchestra, or comparable group with multiple full sections and a heavy sound.
 
-_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py` — do not hand-edit; edit `data/vocabulary/`, then re-run this._
+_Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

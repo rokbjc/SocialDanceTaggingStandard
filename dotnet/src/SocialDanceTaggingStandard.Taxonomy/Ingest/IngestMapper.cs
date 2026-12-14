@@ -6,7 +6,7 @@ namespace SocialDanceTaggingStandard.Taxonomy.Ingest;
 public sealed record ProjectionResult(IReadOnlyDictionary<string, IReadOnlyList<string>> Projected);
 
 /// <summary>
-/// Read-time ingest resolver — projects a DJ's existing tags onto SDTS for display. It lives strictly
+/// Read-time ingest resolver: projects a DJ's existing tags onto SDTS for display. It lives strictly
 /// ABOVE the sync layer: <see cref="Project"/> is a pure function of (vocabulary, rules, input strings)
 /// and constructs no sync / hash object, so it structurally cannot rewrite files or touch the baseline
 /// (see <c>docs/standard/profile.md</c> §5). Write-time migration is a separate, opt-in concern.
@@ -30,9 +30,9 @@ public sealed class IngestMapper
 
     /// <summary>
     /// Project the DJ's raw per-dimension tags as SDTS: a same-dimension value resolves alias→canonical
-    /// (an unknown value passes through verbatim — never lost); a matching cross-dimension rule emits its
+    /// (an unknown value passes through verbatim, never lost); a matching cross-dimension rule emits its
     /// target value under the target dimension, dropping the source only when <c>KeepSource</c> is false.
-    /// Pure — performs no writes.
+    /// Pure: performs no writes.
     /// </summary>
     public ProjectionResult Project(IReadOnlyDictionary<string, IReadOnlyList<string>> tags)
     {
@@ -73,8 +73,8 @@ public sealed class IngestMapper
     /// <c>Migrate = true</c> that matches a source value contributes a canonical write to its target
     /// dimension (and a removal of the source token when <c>on_source: drop</c>). The consumer APPLIES the
     /// plan through the normal canonical write path, so a migrated value hashes byte-identically to a
-    /// native-canonical write. (Same-dimension alias→canonical migration is plain normalisation — the
-    /// write-side <c>RoundTripMode</c> — not a cross-dimension concern.) Pure: computes a plan, writes nothing.
+    /// native-canonical write. (Same-dimension alias→canonical migration is plain normalisation, the
+    /// write-side <c>RoundTripMode</c>, not a cross-dimension concern.) Pure: computes a plan, writes nothing.
     /// </summary>
     public MigrationPlan PlanMigration(IReadOnlyDictionary<string, IReadOnlyList<string>> tags)
     {

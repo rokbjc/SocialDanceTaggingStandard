@@ -5,8 +5,8 @@ using Xunit;
 namespace SocialDanceTaggingStandard.Tests;
 
 /// <summary>
-/// The expert-review flags in data/vocabulary/ — a pack.yaml <c>validation</c> status and a core file's
-/// <c>validation:</c> map — reach the API, and a vocabulary rebuilt by an overlay or a profile keeps them.
+/// The expert-review flags in data/vocabulary/ (a pack.yaml <c>validation</c> status and a core file's
+/// <c>validation:</c> map) reach the API, and a vocabulary rebuilt by an overlay or a profile keeps them.
 /// </summary>
 public sealed class ReviewStatusTests
 {

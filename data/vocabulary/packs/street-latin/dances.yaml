@@ -1,9 +1,9 @@
-# SDTS baseline vocabulary — hand-maintained normative value set (edit directly).
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
 # Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
 #   python scripts/gen_vocab_docs.py
 # Icons chosen via the Iconify search API; tempos are research-backed (WDSF/WDC official
 # competition tempos for ballroom; tango/street-latin community + corpus conventions) with a
-# per-dance tempo_note for provenance — still pending expert sign-off.
+# per-dance tempo_note for provenance: still pending expert sign-off.
 #
 pack: street-latin
 dimension: dances
@@ -132,8 +132,8 @@ values:
   tradition: street-latin
   family: street-latin
   parent: street-latin
-  tempo_min: 100
-  tempo_max: 130
+  tempo_min: 60
+  tempo_max: 90
   meter: 4/4
   typical_genres:
   - Brazilian Zouk
@@ -146,8 +146,8 @@ values:
     emoji: 🕺
     icon: mdi:human-female-dance
     color: '#9EDAAA'
-  tempo_note: Brazilian Zouk (Lambada-Zouk) danced to zouk/lambada and remixed pop at ~100-130 BPM (4/4);
-    slow flowing body-wave movement spread across the beat, slower than salsa/bachata.
+  tempo_note: Brazilian Zouk (Lambada-Zouk) danced to zouk and remixed pop at ~60-90 BPM (4/4), most often
+    70-85; lambada is faster.
 - id: son-cubano
   canonical: Son Cubano
   aliases:
@@ -156,7 +156,7 @@ values:
   family: street-latin
   parent: street-latin
   tempo_min: 140
-  tempo_max: 180
+  tempo_max: 210
   meter: 4/4
   typical_genres:
   - Latin
@@ -164,14 +164,14 @@ values:
     salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong
     beat) and subtle hip and shoulder movement. Distinguishing trait: syncopated contratiempo stepping
     with little turning (vs. the turn-heavy modern Salsa).'
-  disambiguation: The Cuban son — root of salsa; danced socially. Not the ballroom Rumba.
+  disambiguation: The Cuban son, root of salsa; danced socially. Not the ballroom Rumba.
   display:
     code: SON
     emoji: 🪘
     icon: qlementine-icons:bongos-24
     color: '#50D589'
-  tempo_note: Cuban son, the root of salsa, is danced socially slower than modern salsa at ~140-180 BPM
-    (4/4 clave), with grounded footwork on the contratiempo feel.
+  tempo_note: Cuban son, the root of salsa, is usually danced slower than modern salsa (4/4 clave). Dance sources
+    reach about 190 BPM; the part above rests on recordings used for son, such as El cuarto de Tula at about 210.
 - id: mambo
   canonical: Mambo
   aliases:
@@ -192,7 +192,7 @@ values:
     partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven
     arrangements of Pérez Prado, Machito and Tito Puente. Distinguishing trait: flashy On2 footwork and
     shines of the Palladium big-band era (vs. the later Salsa that absorbed it).'
-  disambiguation: Palladium-era big-band mambo (Prado/Machito/Puente) — the 1940s-50s ancestor that salsa
+  disambiguation: Palladium-era big-band mambo (Prado/Machito/Puente), the 1940s-50s ancestor that salsa
     later absorbed; same 4/4 clave/tumbao lineage as Salsa and Son, not separable by tempo. Danced On2
     (breaks on 2 and 6). NOT the ballroom American Rhythm Mambo (a competition construct, ~47 mpm).
   display:
@@ -202,5 +202,37 @@ values:
     color: '#669F72'
   tempo_note: Stored in the street-latin social-BPM convention (like Salsa/Son). Raw quarter-note pulse
     of real recordings is ~90-115 (songbpm Tito Puente 'Mambo Diablo' = 97, flagged double-time 194);
-    the felt/ballroom rate is 188-204 (47-51 mpm x 4). Same music as Salsa On2 — distinguish by era/genre,
+    the felt/ballroom rate is 188-204 (47-51 mpm x 4). Same music as Salsa On2, distinguish by era/genre,
     not tempo.
+- id: cha-cha
+  canonical: Cha-Cha-Cha
+  aliases:
+  - Cha Cha
+  - Cha-Cha
+  - ChaChaCha
+  - Cha-Cha-Chá
+  - Chachachá
+  - Cuban Cha-Cha-Chá
+  - Latin Cha Cha
+  tradition: street-latin
+  family: street-latin
+  parent: street-latin
+  tempo_min: 110
+  tempo_max: 130
+  meter: 4/4
+  typical_genres:
+  - Cha-Cha-Chá
+  - Latin
+  description: 'The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New
+    York''s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four
+    beats, with turns known from salsa and solo steps. Distinguishing trait: five steps in every four beats, with a
+    quick cha-cha-cha, at a clearly slower tempo (vs. Salsa, with three steps in every four beats).'
+  disambiguation: The social dance of Latin clubs and salsa parties. NOT the competition dance, Cha-Cha-Cha (Ballroom),
+    which has a fixed tempo and a set technique.
+  display:
+    code: CC
+    emoji: 🪇
+    icon: mdi:maracas
+    color: '#3FBF6B'
+  tempo_note: Common studio and social songs are 110-130 BPM (ballroompages.com; danceinnj.com gives the same); the DJ
+    tips of Stanford social dance give 112-126 with 118 as the ideal. Band 110-130.

@@ -79,7 +79,7 @@ def resolution_token_errors(terms):
     codes through ONE case-insensitive lookup, and rejects a token two terms both claim. This holds
     the same line at the source and additionally rejects what the runtime cannot see: a term
     claiming one token twice, which resolves fine and is dead data. The single allowed repeat is a
-    display code equal to its own term's canonical (`Pop` / `POP`) — the term needs both, and the
+    display code equal to its own term's canonical (`Pop` / `POP`): the term needs both, and the
     lookup keeps it reachable either way.
     """
     claims = {}
@@ -100,10 +100,10 @@ def resolution_token_errors(terms):
         where = "; ".join(f"{c.source}:{c.term_id} {c.kind} '{c.token}'" for c in claimants)
         if len({c.term_id for c in claimants}) > 1:
             errors.append(f"{dimension}: '{claimants[0].token}' is claimed by {len(claimants)} terms "
-                          f"({where}) — resolution is case-insensitive, so only one of them is reachable")
+                          f"({where}), resolution is case-insensitive, so only one of them is reachable")
         elif sorted(c.kind for c in claimants) != ["canonical", "display code"]:
             errors.append(f"{dimension}: term '{claimants[0].term_id}' claims '{claimants[0].token}' "
-                          f"more than once ({where}) — only a display code may repeat its own canonical")
+                          f"more than once ({where}), only a display code may repeat its own canonical")
     return errors
 
 
@@ -143,7 +143,7 @@ def typical_reference_errors(terms: list[tuple[str, str, dict]]) -> list[str]:
                     continue
                 canonical = canonical_for.get(str(reference).casefold())
                 fix = f"use '{canonical}'" if canonical else f"it names no {dimension} in core/{dimension}.yaml"
-                errors.append(f"{where} '{reference}' is not a {dimension} canonical — {fix}")
+                errors.append(f"{where} '{reference}' is not a {dimension} canonical, {fix}")
             for repeated in sorted({str(r) for r in references if references.count(r) > 1}):
                 errors.append(f"{where} lists '{repeated}' more than once")
     return errors
@@ -163,10 +163,10 @@ def validation_marker_errors(terms: list[tuple[str, str, dict]], markers: dict[s
     for source, marks in markers.items():
         if source.endswith("/pack.yaml"):
             if marks not in REVIEW_STATUSES:
-                errors.append(f"{source}: validation '{marks}' — expected one of {', '.join(REVIEW_STATUSES)}")
+                errors.append(f"{source}: validation '{marks}', expected one of {', '.join(REVIEW_STATUSES)}")
             continue
         if not source.startswith("core/"):
-            errors.append(f"{source}: validation is rendered for core dimensions only — "
+            errors.append(f"{source}: validation is rendered for core dimensions only, "
                           f"a pack's review status belongs in its pack.yaml")
             continue
         if not isinstance(marks, dict):
@@ -177,7 +177,7 @@ def validation_marker_errors(terms: list[tuple[str, str, dict]], markers: dict[s
             if attribute not in carried:
                 errors.append(f"{source}: validation names '{attribute}', which no term in the file carries")
             if status not in REVIEW_STATUSES:
-                errors.append(f"{source}: validation '{attribute}' has status '{status}' — "
+                errors.append(f"{source}: validation '{attribute}' has status '{status}', "
                               f"expected one of {', '.join(REVIEW_STATUSES)}")
     return errors
 
@@ -353,6 +353,63 @@ def grouping_errors(manifest: dict) -> list[str]:
     return errors
 
 
+def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
+    """Report every field whose `scale` does not describe each step from its constraint's min to its max, in order."""
+    errors = []
+    for field in fields:
+        if "scale" not in field:
+            continue
+        constraint = constraints.get(field["id"]) or {}
+        if "min" not in constraint or "max" not in constraint:
+            errors.append(f"fields.yaml: '{field['id']}' has a scale but no min and max in field-constraints.yaml")
+            continue
+        expected = list(range(constraint["min"], constraint["max"] + 1))
+        described = [step.get("value") for step in field["scale"]]
+        if described != expected:
+            errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected {expected}")
+    return errors
+
+
+def private_frame_errors(frames: list[dict]) -> list[str]:
+    """Report every private frame name, current or older, that is listed more than once."""
+    names = [name for frame in frames for name in [frame.get("frame"), *(frame.get("legacy") or [])] if name]
+    return [f"fields.yaml: reference_impl_private lists '{name}' more than once"
+            for name in sorted({name for name in names if names.count(name) > 1})]
+
+
+# The standard frames that spec.md §Conformance "Binding triangle" names as canonical, with the field each one holds.
+CANONICAL_FRAMES = {"TCON": "genre", "TMOO": "mood", "TBPM": "bpm", "POPM": "rating", "TLAN": "lyric_language",
+                    "TKEY": "key", "TSRC": "isrc"}
+
+NORMATIVE_WORD = re.compile(r"\b(MUST|SHALL|SHOULD|REQUIRED|RECOMMENDED|MAY|OPTIONAL)\b")
+
+
+def standard_home_errors(fields_doc: dict) -> list[str]:
+    """A concept with a standard ID3 frame has that frame as its home and no SDTS_* name."""
+    homes = {f["id"]: f.get("id3_proposed", "") for f in fields_doc.get("fields", [])}
+    homes |= {f["id"]: f["frame"] for f in fields_doc.get("standard_fields", [])}
+    names = {f["id"]: f.get("vorbis", "") for f in fields_doc.get("fields", [])}
+    errors = []
+    for frame, fid in CANONICAL_FRAMES.items():
+        if not homes.get(fid, "").startswith(frame):
+            errors.append(f"fields.yaml: the home of '{fid}' must be the standard frame {frame}")
+        if names.get(fid, "").startswith("SDTS_"):
+            errors.append(f"fields.yaml: '{fid}' has the standard frame {frame} and must not use an SDTS_* name")
+    return errors
+
+
+def normative_text_errors(spec: str) -> list[str]:
+    """RFC 2119 words appear only in the conventions note above the first section and under Conformance."""
+    errors = []
+    section = None
+    for number, line in enumerate(spec.splitlines(), start=1):
+        if line.startswith("## "):
+            section = line[3:].strip()
+        if section not in (None, "Conformance") and (word := NORMATIVE_WORD.search(line)):
+            errors.append(f"spec.md:{number}: '{word.group()}' in the informative section '{section}'")
+    return errors
+
+
 def main():
     errors = []
 
@@ -382,7 +439,7 @@ def main():
             loc = "/".join(str(p) for p in err.absolute_path) or "(root)"
             errors.append(f"{schema_name} @ {loc}: {err.message}")
 
-    # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema — the shipped example and the
+    # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema: the shipped example and the
     # legacy-code fragment are what a DJ copies, so a broken one ships the mistake. Also assert the
     # yaml-language-server modeline on line 1 actually names the schema's $id (the reachability check
     # persisted-file-formats.md asks for: modeline -> shipped schema -> version).
@@ -390,7 +447,7 @@ def main():
     overlay_validator = Draft202012Validator(overlay_schema)
     overlays = sorted(ROOT.glob("**/*.sdvo.yaml"))
     if not overlays:
-        errors.append("no *.sdvo.yaml instances found — the shipped example should be one")
+        errors.append("no *.sdvo.yaml instances found, the shipped example should be one")
     for path in overlays:
         rel = path.relative_to(ROOT).as_posix()
         first = path.read_text(encoding="utf-8").splitlines()[0] if path.read_text(encoding="utf-8") else ""
@@ -404,15 +461,17 @@ def main():
             errors.append(f"sdvo.schema.json @ {rel}:{loc}: {err.message}")
 
     # Cross-checks the schema alone can't express.
+    errors += scale_errors(fields_doc.get("fields", []), constraints_doc)
+    errors += private_frame_errors(fields_doc.get("reference_impl_private", []))
     ids = [f["id"] for f in fields_doc.get("fields", [])]
     seen = set()
-    for fid in ids:
+    for fid in ids + [f["id"] for f in fields_doc.get("standard_fields", [])]:
         if fid in seen:
             errors.append(f"fields.yaml: duplicate field id '{fid}'")
         seen.add(fid)
 
     # Invalid-examples may be keyed by a field id OR by a standard-frame slug
-    # (the generator documents standard frames too — frame_slug = first token, lowercased).
+    # (the generator documents standard frames too: frame_slug = first token, lowercased).
     field_ids = set(ids)
     allowed_keys = set(field_ids)
     for sf in fields_doc.get("standard_frames", []):
@@ -429,15 +488,19 @@ def main():
             errors.append(f"field-constraints.yaml: '{key}' is not a field id in fields.yaml")
 
     # The authoritative SDTS spec version lives in fields.yaml `version`; every conformance vector's
-    # suite_version MUST equal it (single source of truth — see docs/standard/versioning.md).
+    # suite_version MUST equal it (single source of truth, see docs/standard/versioning.md).
     spec_version = fields_doc.get("version")
-    for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json"):
+    for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json",
+                "vectors/reader/unknown-fields.json"):
         vpath = ROOT / "conformance" / rel
         if vpath.exists():
             sv = load_json(vpath).get("suite_version")
             if sv != spec_version:
                 errors.append(
                     f"conformance/{rel}: suite_version '{sv}' != spec version '{spec_version}' (data/fields.yaml)")
+
+    errors += standard_home_errors(fields_doc)
+    errors += normative_text_errors((ROOT / "docs" / "standard" / "spec.md").read_text(encoding="utf-8"))
 
     if errors:
         print("DATA VALIDATION FAILED:")

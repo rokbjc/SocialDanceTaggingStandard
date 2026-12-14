@@ -36,7 +36,7 @@ public sealed class FieldCatalogTests
     public void For_StandardLibraryFieldId_IsNull()
     {
         // A title/artist FieldId exists for keying a taxonomy-agnostic map, but it is not an SDTS field
-        // and carries no spec metadata — the catalog says so by returning null rather than a blank record.
+        // and carries no spec metadata: the catalog says so by returning null rather than a blank record.
         Assert.Null(FieldCatalog.For(FieldIds.Title));
         Assert.Null(FieldCatalog.For(FieldIds.Artist));
     }
@@ -54,4 +54,26 @@ public sealed class FieldCatalogTests
     [InlineData("regions")]  // a composite
     public void BackingDimension_IsNull_ForFieldsWithNoVocabulary(string fieldId)
         => Assert.Null(FieldCatalog.For(new FieldId(fieldId))!.BackingDimension);
+
+    [Theory]
+    [InlineData("energy")]
+    [InlineData("valence")]
+    [InlineData("danceability")]
+    public void Scale_DescribesEveryStepFrom1To10(string fieldId)
+    {
+        var field = FieldCatalog.For(new FieldId(fieldId))!;
+
+        Assert.Equal(Enumerable.Range(1, 10), field.Scale.Select(step => step.Value));
+        Assert.Equal(10, field.Scale.Select(step => step.Description).Distinct().Count());
+        Assert.False(string.IsNullOrWhiteSpace(field.ScaleNote));
+    }
+
+    [Fact]
+    public void Scale_IsEmpty_ForAFieldWithoutStepDescriptions()
+    {
+        var bpm = FieldCatalog.For(FieldIds.Bpm)!;
+
+        Assert.Empty(bpm.Scale);
+        Assert.Null(bpm.ScaleNote);
+    }
 }

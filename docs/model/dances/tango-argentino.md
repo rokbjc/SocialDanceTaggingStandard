@@ -1,0 +1,75 @@
+# Tango (Argentino)
+
+A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise every step. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
+
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango.md#expert-review-pending)
+
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/x7cpQUdYtWM?start=0" title="Naoko Hirai and Carlos Neuman, milonguero style (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Naoko Hirai and Carlos Neuman, milonguero style (2024)</strong><br>The partners walk chest to chest, and the upper body leads. Watch the pauses: they belong to the dance as much as the steps.</figcaption>
+</figure>
+</div>
+
+## What to listen for
+
+<div class="grid cards" markdown="1">
+
+-   **A beat without drums**
+
+    Most tango orchestras have no drummer. Piano, double bass and bandoneons mark the beat, and the dancers walk on it.
+
+-   **The bandoneon**
+
+    This relative of the accordion gives tango its voice. It bites on the beat or holds a long, sad note.
+
+-   **Sharp beats or a singing line**
+
+    Some orchestras play short, sharp beats, others long melodies. Many change within one tango, and the walk changes with them.
+
+-   **Two chords at the end**
+
+    Most tangos close with two chords that dancers call "chan chan". Each orchestra plays them in its own way.
+
+</div>
+
+## How fast
+
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Tango (International), the numbers are those in ballroom competitions.
+
+<div class="sdts-tempo" markdown="1">
+
+- [Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:10.0%"></span></span> <span>110–138</span>
+- [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:32.1%"></span></span> <span>150–240</span>
+- [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:10.0%"></span></span> <span>110–138</span>
+- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:24.3%;width:8.6%"></span></span> <span>108–132</span>
+- [Tango (International)](../../model/dances/tango-international.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+
+</div>
+
+## Which music
+
+Typical genres: [Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")
+
+Recordings that show what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/u2hY2qicINA?start=0" title="Carlos Di Sarli: Bahía Blanca" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Carlos Di Sarli: Bahía Blanca**<br>The orchestra marks a steady walking beat, while the violins join it into long lines. Dancers can take long, smooth steps in close hold. Of the three tangos here, this is the smoothest.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/hLYKt4YMoOI?start=0" title="Francisco Canaro: Poema" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Francisco Canaro: Poema**<br>While the singer holds the line, dancers can step on the beat or follow the soft melody. In the short choruses the beat takes over and the walk becomes more rhythmic, although the speed stays the same.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
+</figure>
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/M8Rf2_hmkhA?start=0" title="Osvaldo Pugliese: La Yumba" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Osvaldo Pugliese: La Yumba**<br>Heavy beats ask for a strong walk, pressed into the floor. At the end of some phrases the music holds back, so the couple waits in the embrace and then moves on with new energy.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
+</figure>
+</div>
+
+## In the tag
+
+Write `Tango (Argentino)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Argentine Tango` or `Tango de Salón` or `Tango Salón` or `Tango`. See it in the [list of dances](../../model/vocabulary/dances/tango.md#dance-tango-argentino).
+
+<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

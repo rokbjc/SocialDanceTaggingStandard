@@ -10,9 +10,55 @@
       "type": "array",
       "minItems": 1,
       "items": { "$ref": "#/$defs/field" }
-    }
+    },
+    "reference_impl_private": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/private_frame" }
+    },
+    "standard_fields": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/standard_field" }
+    },
+    "credit_tags": { "$ref": "#/$defs/credit_tags" }
   },
   "$defs": {
+    "standard_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "display_name", "frame", "description"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "display_name": { "type": "string", "minLength": 1 },
+        "frame": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{3}$" },
+        "vorbis": { "type": "string", "minLength": 1 },
+        "mp4": { "type": "string", "minLength": 4 },
+        "description": { "type": "string", "minLength": 1 }
+      }
+    },
+    "credit_tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["musicians", "other_roles", "roles"],
+      "properties": {
+        "musicians": { "$ref": "#/$defs/credit_name" },
+        "other_roles": { "$ref": "#/$defs/credit_name" },
+        "roles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["role", "name"],
+            "properties": {
+              "role": { "type": "string", "minLength": 1, "description": "The token in the ID3 frame TIPL." },
+              "name": { "$ref": "#/$defs/credit_name" },
+              "aliases": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+            }
+          }
+        }
+      }
+    },
+    "credit_name": { "type": "string", "pattern": "^[A-Z]+$", "description": "The Vorbis field and MP4 freeform name." },
     "field": {
       "type": "object",
       "additionalProperties": true,
@@ -23,7 +69,7 @@
         "group": {
           "enum": [
             "taxonomy-core-a", "taxonomy-core-b", "measured-confirmation",
-            "proposed-tempo-structure", "proposed-dance-semantic", "proposed-content-provenance"
+            "tempo-structure", "proposed-dance-semantic", "proposed-content-provenance"
           ]
         },
         "layer": { "enum": ["taxonomy", "measured", "derived", "confirmation", "meta"] },
@@ -34,11 +80,40 @@
         "authority": { "enum": ["both", "reference-impl", "vocabulary"] },
         "value_source": { "type": "string" },
         "allowed_values": { "type": "string" },
+        "scale_note": { "type": "string", "minLength": 1, "description": "What to rate on the scale, and where the choice stays a judgement." },
+        "scale": {
+          "type": "array",
+          "minItems": 2,
+          "description": "One description per step of an integer scale, lowest first. validate_data.py checks the steps against min/max in field-constraints.yaml.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "description"],
+            "properties": {
+              "value": { "type": "integer" },
+              "description": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
         "id3_current": { "type": "string" },
         "id3_proposed": { "type": "string" },
         "vorbis": { "type": "string" },
         "mp4": { "type": "string" },
+        "popm_bytes": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0, "maximum": 255 },
+          "minItems": 11,
+          "maxItems": 11,
+          "uniqueItems": true,
+          "description": "the POPM byte of each half-star step, index 0 (unrated) to 10 (five stars)"
+        },
         "delimiter": { "type": "string" },
+        "legacy_tokens": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "description": "confirmation_gates only: a gate token found on existing files, mapped to the id of the field it names."
+        },
         "mm5_mirror": { "type": "boolean", "description": "True when this field participates in the MediaMonkey reused-slot sync mirror (canonical TXXX:SDTS_* <-> legacy COMM:Songs-DB_*); drives the generated MediaMonkeyFrames.Map via scripts/gen_ids.py. Requires an SDTS_* vorbis key and a COMM:Songs-DB_* id3_current slot." },
         "description": { "type": "string", "minLength": 1 },
         "rationale": { "type": "string" },
@@ -49,6 +124,23 @@
           "type": "array",
           "items": { "type": ["string", "number"] }
         }
+      },
+      "dependentRequired": { "scale": ["scale_note"], "scale_note": ["scale"] }
+    },
+    "private_frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["frame", "purpose"],
+      "properties": {
+        "frame": { "type": "string", "minLength": 1 },
+        "legacy": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^TXXX:" },
+          "description": "Older names of the same frame, newest first."
+        },
+        "retired": { "const": true, "description": "Found on old files only; read, never written." },
+        "purpose": { "type": "string", "minLength": 1 }
       }
     }
   }

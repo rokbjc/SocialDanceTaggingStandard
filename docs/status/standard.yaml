@@ -2,11 +2,11 @@
 # deferred/roadmap items of the standard that have no requirement id (STD-ROADMAP-01/02, `release: post-v1.0`).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required content exists; evidence is a file path.
-#   proven = met, and the named automated check passed when run on 2026-10-07 at commit 25b098b
-#            (clean clone, Windows, .NET SDK 10.0.401, Python 3.12).
+#   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
+#            (GitLab pipeline on Linux; the same checks on Windows, .NET SDK 10.0.401, Python 3.12).
 # Checks run: `python scripts/validate_data.py` (exit 0); the five generators of the CI step
 # "Generated docs + vectors are in sync with their sources" followed by `git diff --exit-code` (exit 0);
-# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release` (496 passed, 0 failed); `python -m mkdocs build --strict` (exit 0).
+# `dotnet test dotnet/SocialDanceTaggingStandard.slnx -c Release` (685 passed, 0 failed); `python -m mkdocs build --strict` (exit 0).
 
 - id: STD-F-01
   kind: requirement
@@ -23,7 +23,7 @@
   title: Each taxonomy dimension defines a controlled value set with aliases and codes that resolve to one term
   status: proven
   evidence: >-
-    scripts/validate_data.py passed ("364 vocabulary terms claim no token twice");
+    scripts/validate_data.py passed ("372 vocabulary terms claim no token twice");
     VocabularyTests.Core_ResolvesCanonicalAndAlias and DimensionCollisionTests (6 tests) passed.
     Data in data/vocabulary/core/ and data/vocabulary/packs/.
   source: requirements/standard.md
@@ -41,17 +41,15 @@
 - id: STD-F-04
   kind: requirement
   title: Where a real standard frame exists, that frame is canonical and the SDTS_* tag is only a mirror
-  status: partial
+  status: proven
   evidence: >-
-    docs/standard/spec.md §Conformance "Binding triangle" states the rule; data/fields.yaml binds genre to TCON,
-    mood to TMOO, bpm to TBPM, rating to POPM and key to TKEY. Open: lyric_language is bound to
-    TXXX:SDTS_LYRIC_LANGUAGE while its own note recommends the standard frame TLAN, and the registry has no
-    TSRC entry.
+    docs/standard/spec.md §Conformance "Binding triangle"; scripts/validate_data.py (standard_home_errors) fails when
+    genre, mood, bpm, rating, lyric_language, key or isrc leaves its standard frame or gets an SDTS_* name.
   source: requirements/standard.md
 
 - id: STD-F-05
   kind: requirement
-  title: A multi-value field is one "; "-delimited string
+  title: A multi-value field is one "; "-delimited string, except where STD-F-16 to STD-F-18 say otherwise
   status: proven
   evidence: >-
     docs/standard/spec.md §Conformance "Multi-value encoding"; conformance/vectors/validation/fields.json
@@ -81,35 +79,33 @@
 
 - id: STD-F-08
   kind: requirement
-  title: The frozen on-disk frames (SB-*, COMM:Songs-DB_*) are never renamed
+  title: A frame is renamed only by its owner (COMM:Songs-DB_* never; private frames by the private-frame rule)
   status: met
   evidence: >-
-    docs/standard/spec.md §Conformance "Frozen frames"; literal descriptions in
+    docs/standard/spec.md §Conformance "Frozen frames" and "Private frames"; older names in data/fields.yaml
+    reference_impl_private.legacy; PrivateFrameMigrationTests; literal descriptions in
     dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated/MmColumns.g.cs. Not "proven": no test pins the frame names.
     MediaMonkeyFramesTests.MirrorKeys_AreSongsDbFrames asserts only the "Songs-DB_" prefix, so a rename to
     another Songs-DB_* name passes; one literal is pinned (DancesMapping_IsTheOccasionFrame,
-    "Songs-DB_Occasion"); no test in dotnet/tests asserts an SB-* frame name.
+    "Songs-DB_Occasion").
   source: requirements/standard.md
 
 - id: STD-F-09
   kind: requirement
   title: A conforming reader skips SDTS fields it does not recognise instead of failing
-  status: partial
+  status: proven
   evidence: >-
-    docs/standard/spec.md §"Conformance levels" says a reader SHOULD ignore an unrecognised SDTS_* field; the
-    requirement is MUST. No conformance vector with an unknown SDTS_* field exists under conformance/vectors/,
-    and no reader test covers it.
+    docs/standard/spec.md §Conformance "Unknown content" (MUST); conformance/vectors/reader/unknown-fields.json,
+    reproduced by UnknownContentTests in MP3, MP4, Opus and FLAC files (read, write and reread).
   source: requirements/standard.md
 
 - id: STD-F-10
   kind: requirement
   title: The standard defines how a consumer adds private fields without colliding with the SDTS namespace
-  status: partial
+  status: proven
   evidence: >-
-    MirrorMapTests.Compose_DuplicateFieldId_Throws, Compose_DuplicateCanonicalKey_Throws and
-    Compose_DuplicateMirrorKey_Throws passed; README.md §"Extending with private tags (downstream)" and
-    docs/sync/tool-comparison.md §"Collisions & reserved namespaces" describe the convention. The
-    extensibility clause the criterion places in docs/standard/spec.md was not found there.
+    docs/standard/spec.md §Conformance "Private fields"; MirrorMapTests.Compose_DuplicateFieldId_Throws,
+    Compose_DuplicateCanonicalKey_Throws and Compose_DuplicateMirrorKey_Throws passed.
   source: requirements/standard.md
 
 - id: STD-F-11
@@ -146,16 +142,62 @@
 - id: STD-F-14
   kind: requirement
   title: An optional Personal Profile may declare from_path rules; an unrecognised tail token is reported
-  status: partial
+  status: proven
   evidence: >-
-    schemas/profile.schema.json (mapping.from_path); conformance/vectors/profile/path-ingest.json reproduced by
-    PathIngestTests.Conformance_path_ingest_vector_reproduces;
-    PathParserTests.Parse_flags_unrecognised_trailing_token_run_when_OnUnknownToken_is_Flag passed.
-    Open: the report is made only under on_unknown_token "flag". The schema also allows "keep", and
-    dotnet/src/SocialDanceTaggingStandard.Taxonomy/Ingest/PathParser.cs adds to `unmapped` only when the policy is Flag, so under
-    "keep" an unrecognised tail token is not reported (the PathRule.cs doc comment calls Keep "Same as Flag";
-    the code differs). Both cases of the path-ingest vector expect `"unmapped": []` and the conformance test
-    does not read `unmapped`, so no vector exercises the report.
+    schemas/profile.schema.json (mapping.from_path); PathParser reports an unrecognised code-like token at the end of the title under both
+    policies; conformance/vectors/profile/path-ingest.json has a case for each, and
+    PathIngestTests.Conformance_path_ingest_vector_reproduces compares the reported tokens.
+  source: requirements/standard.md
+
+- id: STD-F-15
+  kind: requirement
+  title: In MP4 a field has one home atom and its value is one data atom
+  status: met
+  evidence: >-
+    docs/standard/spec.md §Conformance "MP4 atoms"; the `mp4` entries of genre, mood, bpm and rating in
+    data/fields.yaml name one home atom each. A manual test on 2026-12-13 with MediaMonkey 2024.2.2.3223 showed
+    that it keeps only the first `data` atom on save. Mp4FileTests.EverySdtsField_RoundTrips_InOneAtomWithOneValue
+    and Mp4FileTests.GatewayFields_RoundTrip_InTheirStandardAtoms passed. No conformance vector exercises the rule.
+  source: requirements/standard.md
+
+- id: STD-F-16
+  kind: requirement
+  title: Vorbis comments repeat the multi-value standard fields, keep SDTS_* in one field, and read both forms
+  status: proven
+  evidence: >-
+    docs/standard/spec.md §Conformance "Vorbis comments"; OggFileTests.GatewayFields_RoundTrip_InTheirStandardFields,
+    OggFileTests.EverySdtsField_RoundTrips_InOneField and OggFileTests.RepeatedOrJoinedFields_ReadAsTheSameValues
+    passed on 2026-12-13.
+  source: requirements/standard.md
+
+- id: STD-F-17
+  kind: requirement
+  title: In ID3v2.4 the standard multi-value frames hold one value per text string; a reader accepts both forms
+  status: proven
+  evidence: >-
+    docs/standard/spec.md §Conformance "ID3v2.4 text frames";
+    Id3ContainerFramesTests.MultiValueText_IsOneValuePerString_ExceptTheLabel and
+    Id3ContainerFramesTests.SeparateAndJoinedValues_ReadAlike passed on 2026-12-13.
+  source: requirements/standard.md
+
+- id: STD-F-18
+  kind: requirement
+  title: Musician and production credits have one defined home and text form in each container
+  status: proven
+  evidence: >-
+    docs/standard/spec.md §Conformance "Credits"; credit_tags in data/fields.yaml;
+    Mp4FileTests.Credits_AreOneJoinedAtomPerName, OggFileTests.Credits_AreRepeatedFields and
+    OggFileTests.APerformerField_SplitsIntoPersonAndInstrument passed on 2026-12-13.
+  source: requirements/standard.md
+
+- id: STD-F-19
+  kind: requirement
+  title: Confirmation-gate tokens are field ids; a reader also accepts the listed legacy tokens
+  status: proven
+  evidence: >-
+    docs/standard/spec.md §Conformance "Confirmation gates"; legacy_tokens in data/fields.yaml;
+    ConfirmationGatesTests.LegacyTokens_AreReadAsFieldIds_AndOtherTokensAreKept and
+    ConfirmationGatesTests.Parse_PrefersTheCanonicalToken_InAnyOrder passed on 2026-12-13.
   source: requirements/standard.md
 
 - id: STD-N-01
@@ -171,15 +213,16 @@
 - id: STD-N-02
   kind: requirement
   title: SDTS-tagged files stay readable by mainstream taggers; frames SDTS does not own are left untouched
-  status: partial
+  status: met
   evidence: >-
-    Standard concepts use their real frames (data/fields.yaml; dotnet/src/SocialDanceTaggingStandard.Id3/Id3TaxonomyExtensions.cs).
-    The acceptance check is a manual third-party-tagger interop run; no record of one was found in the repository.
+    docs/sync/interop-check.md records the run of 2026-12-13 with mutagen 1.47.0 and FFmpeg 8.0.1 in five formats:
+    standard frames readable, foreign frames, covers and audio unchanged. Synthetic files; MediaMonkey was not part of
+    this run.
   source: requirements/standard.md
 
 - id: STD-N-03
   kind: requirement
-  title: The SDTS_* namespace and the frozen Songs-DB_*/SB-* frames never collide with private tags
+  title: The SDTS_* namespace and the frozen Songs-DB_* and private FS_* frames never collide with private tags
   status: proven
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard/Sync/MirrorMap.cs (Validate); MirrorMapTests.Validate_StandardMediaMonkeyMap_Passes,
@@ -220,13 +263,10 @@
 - id: STD-N-07
   kind: requirement
   title: The spec separates normative from informative content and the docs site builds clean
-  status: partial
+  status: proven
   evidence: >-
-    Build half: CI job "Docs site (mkdocs --strict)" reproduced locally: `python -m mkdocs build --strict`,
-    exit 0. Open (separation half): docs/standard/spec.md has a §Conformance clause, but RFC 2119 keywords
-    also appear outside it - §"Tempo bands (genre & dance)" ("A validator **SHOULD** ... **MUST NOT**") and
-    §"Perceptual scales" ("MAY render", "SHOULD NOT use stars"). No automated check asserts the
-    normative/informative separation.
+    docs/standard/spec.md keeps every RFC 2119 word under §Conformance; scripts/validate_data.py (normative_text_errors)
+    fails on one elsewhere. `python -m mkdocs build --strict`, exit 0.
   source: requirements/standard.md
 
 - id: STD-N-08
@@ -262,9 +302,9 @@
 - id: STD-ROADMAP-02
   kind: requirement
   title: The `proposed` fields are promoted to `active` once validated and written to disk
-  status: gap
+  status: partial
   release: post-v1.0
   evidence: >-
-    README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 18 of the 33 fields in
-    data/fields.yaml have status "proposed", 15 "active".
+    README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 11 of the 33 fields in
+    data/fields.yaml have status "proposed", 22 "active".
   source: README.md

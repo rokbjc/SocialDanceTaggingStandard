@@ -1,15 +1,16 @@
 using System.Globalization;
 using SocialDanceTaggingStandard.Gates;
+using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 
 namespace SocialDanceTaggingStandard.Id3;
 
 /// <summary>
-/// The typed, storage-agnostic SDTS record — typed per-field accessors (generated in
+/// The typed, storage-agnostic SDTS record: typed per-field accessors (generated in
 /// <c>SdtsRecordAccessors.g.cs</c>) over a backing <see cref="ISdtsSource"/> (the SDTS_* TXXX region).
 /// Container-less: standard frames (genre/mood/bpm/rating), audio, and <c>Save</c> live on the
 /// file-backed <see cref="SdtsFile"/> subtype. Non-sealed so a consumer can derive (e.g. a downstream
-/// <c>SgdtsRecord : SdtsRecord</c>) and add typed accessors over extra <c>TXXX:SG_*</c> keys through the
+/// <c>SgdtsRecord : SdtsRecord</c>) and add typed accessors over extra <c>TXXX:FS_*</c> keys through the
 /// inherited backend.
 /// </summary>
 public partial class SdtsRecord : ISdtsSource
@@ -32,16 +33,16 @@ public partial class SdtsRecord : ISdtsSource
     /// <summary>Writes a field by its <see cref="FieldId"/>.</summary>
     public void SetField(FieldId id, string? value) { if (FieldFrames.TryGetValue(id, out var d)) Source.Set(new TagKey(d.Value), value); }
 
-    // ── reusable typed primitives (base uses them; subclasses reuse for SG_* keys) ──
+    // ── reusable typed primitives (base uses them; subclasses reuse for FS_* keys) ──
     /// <summary>Reads a "; "-joined multi-value field.</summary>
     protected IReadOnlyList<string> GetMulti(Id3UserTextDescription key)
-    {
-        var raw = Source.Get(new TagKey(key.Value));
-        return string.IsNullOrEmpty(raw) ? [] : [.. raw.Split("; ", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)];
-    }
+        => Source.Get(new TagKey(key.Value)) is { } raw ? MultiValueText.Split([raw]) : [];
     /// <summary>Writes a multi-value field, joined with "; " (empty clears).</summary>
     protected void SetMulti(Id3UserTextDescription key, IEnumerable<string> values)
-        => Source.Set(new TagKey(key.Value), string.Join("; ", values));
+        => Source.Set(new TagKey(key.Value), MultiValueText.Join(values));
+
+    private void SetDistinct(Id3UserTextDescription key, IEnumerable<string> values)
+        => SetMulti(key, values.Distinct(StringComparer.Ordinal));
 
     /// <summary>Reads a single-value string field.</summary>
     protected string? GetScalar(Id3UserTextDescription key) => Source.Get(new TagKey(key.Value));
@@ -62,7 +63,7 @@ public partial class SdtsRecord : ISdtsSource
         => SetInt(key, value is { } t ? (int)t.TotalMilliseconds : null);
 
     /// <summary>Reads the confirmation-gate ledger (keyed by field id; unknown tokens preserved).</summary>
-    protected ConfirmationGates GetGates(Id3UserTextDescription key) => ConfirmationGates.Parse(Source.Get(new TagKey(key.Value))).Gates;
+    protected ConfirmationGates GetGates(Id3UserTextDescription key) => ConfirmationGates.Parse(Source.Get(new TagKey(key.Value)), LegacyGateTokens.Resolve).Gates;
     /// <summary>Writes the confirmation-gate ledger.</summary>
     protected void SetGates(Id3UserTextDescription key, ConfirmationGates value)
     {

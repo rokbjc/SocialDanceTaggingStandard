@@ -3,11 +3,11 @@ using SocialDanceTaggingStandard.Taxonomy;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 12 — per-deployment vocabulary customization with the shipped overlay API. Start from the
+/// Scenario 12: per-deployment vocabulary customization with the shipped overlay API. Start from the
 /// immutable baseline and layer edits with the fluent <see cref="VocabularyCustomizer"/>: RemoveAlias to
 /// drop the legacy '#' codes, AddAlias for house shorthand, AddTerm for a core dimension. Build() returns
 /// a NEW vocabulary; the baseline is never mutated. (VALUE customization lives here; field→frame MAPPING
-/// customization stays in the Sync layer — additionalFields / MirrorMap.Compose, scenario 10.)
+/// customization stays in the Sync layer: additionalFields / MirrorMap.Compose, scenario 10.)
 /// </summary>
 internal static class CustomizeVocabulary
 {
@@ -28,6 +28,6 @@ internal static class CustomizeVocabulary
         Console.WriteLine($"  custom:   'My Swing' -> '{custom.Dimension(DimensionIds.Genre)?.Resolve("My Swing")?.Canonical}'");
         Console.WriteLine($"  custom:   added term 'Balkan Brass' present: {custom.Dimension(DimensionIds.Genre)?.Contains("Balkan Brass")}");
         Console.WriteLine($"  baseline still intact: '#LH' -> '{baseline.Dances(PackIds.Swing, PackIds.Blues).Resolve("#LH")?.Canonical}'");
-        Console.WriteLine("  (YAML equivalent: LoadDefault(new FileInfo(\"my.sdvo.yaml\")) — see data/vocabulary/vocabulary.local.example.sdvo.yaml)");
+        Console.WriteLine("  (YAML equivalent: LoadDefault(new FileInfo(\"my.sdvo.yaml\")), see data/vocabulary/vocabulary.local.example.sdvo.yaml)");
     }
 }

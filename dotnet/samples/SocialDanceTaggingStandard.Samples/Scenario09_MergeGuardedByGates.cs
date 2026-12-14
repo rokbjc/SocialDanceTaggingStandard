@@ -5,7 +5,7 @@ using SocialDanceTaggingStandard.Taxonomy;
 namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
-/// Scenario 9 — the same track arrives from two sources (a 320 kbps vinyl rip and a 128 kbps YouTube
+/// Scenario 9: the same track arrives from two sources (a 320 kbps vinyl rip and a 128 kbps YouTube
 /// Music rip). The consumer picks a primary, fills the primary's EMPTY fields from the secondary, and
 /// never overwrites a present or gated field. SDTS supplies the gate ledger + StableHash; the
 /// pick-primary heuristic and the merge policy are the consumer's (this sample shows a minimal one).
@@ -20,7 +20,7 @@ internal static class MergeGuardedByGates
         {
             ["SDTS_DANCES"] = "Lindy Hop",
             ["SDTS_RHYTHMIC_FEEL"] = "Jazz Swing 8ths",
-            ["SDTS_CONFIRMATION_GATES"] = $"Genres:1:{StableHash.Of("Swing; Big Band").Substring(0, 4)}",
+            ["SDTS_CONFIRMATION_GATES"] = $"genre:1:{StableHash.Of("Swing; Big Band").Substring(0, 4)}",
         });
         var youtube = new Copy("YtMusic.mp3", 128, new Dictionary<string, string?>(StringComparer.Ordinal)
         {
