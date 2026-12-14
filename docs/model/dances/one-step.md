@@ -37,6 +37,10 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
 
 </div>
 
+## How fast
+
+115–130 beats per minute on a social floor.
+
 ## Which music
 
 Typical genres: [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")

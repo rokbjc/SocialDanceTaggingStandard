@@ -59,7 +59,7 @@ scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current 
 
 A new pack holds at least two dances. A single dance goes into the pack of its nearest relatives. `west-coast-swing`
 and `carolina-shag` are older than this rule and stay packs, because libraries load them by name; the documentation
-shows both dances under Swing, the group of their `parent`.
+shows both dances on the Swing page, the group of their `parent`.
 
 Every dance family may ship as a pack, because a pack is opt-in: a library never sees a pack's values
 unless it enables that pack. What stays out of scope is scene *machinery*: scene-specific fields and

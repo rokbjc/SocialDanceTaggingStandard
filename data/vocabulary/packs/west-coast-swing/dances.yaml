@@ -15,7 +15,10 @@ values:
   family: west-coast-swing
   parent: swing
   tempo_min: 80
-  tempo_max: 128
+  tempo_max: 130
+  tempo_note: 'Social DJ sources: 80-130 BPM (Koichi Tsunoda, music4dance.blog), 90-130 early in the evening and 90-120
+    late (Robert Cordoba, modernjive.com), 80-115 (udansa DJ guide), 100-120 (Stanford DJ tips). Music today is mostly
+    90-120 (westcoastswingonline.com). Band 80-130.'
   meter: 4/4
   typical_genres:
   - Blues
@@ -33,6 +36,3 @@ values:
     emoji: ↔️
     icon: mdi:dance-ballroom
     color: '#00ACC1'
-  tempo_note: Social WCS DJ guidance runs about 80-120 BPM (westcoastswingonline.com 90-120, 95-105 for
-    newer dancers; udansa DJ guide 80-115); UCWDC 2014-16 contest rules set 102-114 (108 preferred); the
-    historical 'ideal' was 128 BPM (32 mpm). Band 80-128.

@@ -33,6 +33,10 @@ A quick couple dance that came from Bohemia in the nineteenth century and spread
 
 </div>
 
+## How fast
+
+105–125 beats per minute on a social floor.
+
 ## Which music
 
 Typical genres: [Folk](../../model/vocabulary/genre.md#folk "Acoustic, vocal, narrative-driven music rooted in each nation&#x27;s traditional music, plus the 1950s-60s revival (Dylan, Baez, Seeger).")

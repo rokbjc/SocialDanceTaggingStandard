@@ -79,7 +79,7 @@ A track stores them in the field [Genre](../../standard/fields/id3/genre.md).
 
 | Genre | Code | Era | BPM | Family | Danced |
 |---|---|---|---|---|---|
-| [Milonga](#milonga) | `MLG` | 1930– | <span class="sdts-range" style="--from:25%;--to:35%">110–138</span> | regional | high |
+| [Milonga](#milonga) | `MLG` | 1930– | <span class="sdts-range" style="--from:12%;--to:29%">75–120</span> | regional | high |
 | [Tango](#tango) | `TGO` |  |  | regional | high |
 | [Vals](#vals) | `VLS` | 1900– | <span class="sdts-range" style="--from:39%;--to:71%">150–240</span> | regional | high |
 
@@ -1280,9 +1280,9 @@ Loud, heavy guitar rock with distorted riffs, aggressive vocals and powerful dru
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="milonga">🪗 Milonga</h3></summary>
 
-family: [regional](#fam-regional) · era: 1930– · dance: [high](#ax-dance_relevance-high) · bpm: 110–138
+family: [regional](#fam-regional) · era: 1930– · dance: [high](#ax-dance_relevance-high) · bpm: 75–120
 
-The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound and quarter-note tempo range with its tango sibling. Note: "milonga" also names the tango social event itself; here it denotes the music/dance genre.
+The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound with its tango sibling. Note: "milonga" also names the tango social event itself; here it denotes the music/dance genre.
 
 **Distinguishing trait**, 
 

@@ -38,8 +38,8 @@ public sealed class DanceVocabularyGapsTests
         => Assert.Null(Vocab.Packs[PackIds.Blues].Dances.Resolve("Strut"));
 
     [Fact]
-    public void BluesBand_CoversFastBlues()
-        => Assert.Equal(new BpmRange(50, 160), Dances.Blues.BluesDancing.Tempo);
+    public void BluesBand_IsTheComfortableSocialRange()
+        => Assert.Equal(new BpmRange(60, 120), Dances.Blues.BluesDancing.Tempo);
 
     [Fact]
     public void WestCoastSwingAndCarolinaShag_AreOptInPacks_ResolvableByCode()

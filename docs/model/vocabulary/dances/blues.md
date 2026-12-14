@@ -8,7 +8,7 @@ A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md)
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
-| <a id="dance-blues"></a>**[Blues](../../dances/blues.md)** | `BLS` | `Blues Dancing` |  | 50–160 | Chicago Blues, Soul Blues, Delta Blues, Vocal Jazz |
+| <a id="dance-blues"></a>**[Blues](../../dances/blues.md)** | `BLS` | `Blues Dancing` |  | 60–120 | Chicago Blues, Soul Blues, Delta Blues, Vocal Jazz |
 | <a id="dance-slow-drag"></a>**[Slow Drag](../../dances/slow-drag.md)** | `SD` |  | Blues | 40–70 | Delta Blues, Soul Blues |
 
 ## Blues Idiom

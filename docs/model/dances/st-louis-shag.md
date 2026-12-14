@@ -15,7 +15,7 @@ A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in 
 
 -   **A very fast, driving beat**
 
-    At 200 beats a minute and more there is little time to travel. The couple stays on one spot and puts the energy into the legs.
+    At about 200 beats a minute there is little time to travel. The couple stays on one spot and puts the energy into the legs.
 
 -   **Groups of eight beats**
 
@@ -37,10 +37,10 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 <div class="sdts-tempo" markdown="1">
 
-- [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:57.1%;width:35.7%"></span></span> <span>200–300</span>
-- [Collegiate Shag](../../model/dances/collegiate-shag.md "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:25.0%"></span></span> <span>180–250</span>
-- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:42.9%"></span></span> <span>180–300</span>
-- [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:35.7%"></span></span> <span>140–240</span>
+- [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
+- [Collegiate Shag](../../model/dances/collegiate-shag.md "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
+- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
+- [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 
 </div>
