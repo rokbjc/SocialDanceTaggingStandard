@@ -210,7 +210,7 @@ Do **not** rely on `SYTC`/`MLLT` for interop (the single-value `TBPM` rule is no
 ## Tempo bands (genre & dance)
 
 Each genre carries a `bpm_range` and each dance a `tempo_min`/`tempo_max` in the baseline vocabulary
-(e.g. Lindy Hop 120–200, Balboa 180–300, the Blues genre 50–130). These are **advisory comfort bands**:
+(e.g. Lindy Hop 120–200, Balboa 160–220, the Blues genre 50–130). These are **advisory comfort bands**:
 the tempo range at which the genre/dance typically works on a social floor, **not** hard limits and
 **not** a corpus percentile. A `null` `bpm_range` means the genre is not floor music (tempo is not a
 meaningful axis for it).

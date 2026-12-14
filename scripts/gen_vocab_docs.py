@@ -34,7 +34,7 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
-from _vocabulary import VOCAB, is_current_dance, load, slug, value_page
+from _vocabulary import VOCAB, guest_packs, is_current_dance, load, page_pack, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -382,6 +382,9 @@ SECONDARY_NOTE = ("These styles are valid and taggable but sit **outside the pri
                   "peers of the partner dances above.")
 
 
+GUESTS_TITLE = "Scenes of their own"
+GUESTS_NOTE = ("These dances come from swing and have their own music and events. Each is a separate pack, so an "
+               "application can offer it without the others.")
 GROUPS_SECTION = "groups"
 GROUPS_NOTE = ("The name of a group is a tag value too, but not a dance with steps of its own. "
                "Write it when a track suits the whole group and not one dance in particular.")
@@ -501,6 +504,12 @@ def dance_pack_page(pack_name: str) -> str:
             out += [f"### {humanize(fam)}", ""]
             out += dance_table(by_fam[fam], parent_names)
 
+    if guests := guest_packs(pack_name):
+        out += [f"## {GUESTS_TITLE}", "", GUESTS_NOTE, ""]
+        if any(load(f"packs/{guest}/pack.yaml").get("validation") == REVIEW_PENDING for guest in guests):
+            out += review_banner("the dances in this section are")
+        out += dance_table([v for guest in guests for v in load(f"packs/{guest}/dances.yaml")["values"]], parent_names)
+
     out += [GEN_NOTE, ""]
     return "\n".join(out)
 
@@ -531,9 +540,11 @@ def dances_index_page(manifest: dict) -> str:
         meta = load(f"packs/{pack_name}/pack.yaml")
         title = meta.get("display_name", humanize(pack_name))
         desc = cell(meta.get("description")) or ""
-        line = f"- **[{title}](dances/{pack_name}.md)**"
+        page = page_pack(pack_name)
+        anchor = "" if page == pack_name else f"#{slug(GUESTS_TITLE)}"
+        line = f"- **[{title}](dances/{page}.md{anchor})**"
         if meta.get("validation") == REVIEW_PENDING:
-            line += f" [⚠](dances/{pack_name}.md#{slug(REVIEW_PENDING)} \"Expert review pending\")"
+            line += f" [⚠](dances/{page}.md#{slug(REVIEW_PENDING)} \"Expert review pending\")"
         out.append(f"{line}, {desc}" if desc else line)
     deferred = manifest.get("deferred_dance_families", [])
     if deferred:
@@ -1617,7 +1628,7 @@ def main() -> None:
     # Dances: a landing page (dances.md, the "Dances" nav section index) + one page per pack under dances/.
     (OUT / "dances.md").write_text(dances_index_page(manifest), encoding="utf-8", newline="\n")
     (OUT / "dances").mkdir(exist_ok=True)
-    for pack_name in manifest.get("packs", []):
+    for pack_name in (name for name in manifest.get("packs", []) if page_pack(name) == name):
         (OUT / "dances" / f"{pack_name}.md").write_text(dance_pack_page(pack_name), encoding="utf-8", newline="\n")
     for dim in listed_dimensions(manifest):
         (OUT / f"{dim}.md").write_text(dimension_page(dim, load(f"core/{dim}.yaml")), encoding="utf-8", newline="\n")

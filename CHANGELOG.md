@@ -6,6 +6,15 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.2.0-beta.2] - 2026-12-14
+
+### Changed
+- **Tempo bands** of 23 dances follow the rule in the spec: the tempos at which ordinary dancers dance a whole song in
+  comfort. Every band names its sources in `tempo_note` and says when it is an estimate. Examples: `Balboa` 160–220 BPM
+  (it was 180–300), `Salsa` 160–220 (it was 150–250), `Blues` 60–120 (it was 50–160).
+- `Milonga` (dance and genre) is counted by the walking beat: 75–120 BPM (it was 110–138).
+- `One-Step` (115–130), `Fox Trot` (120–185) and `Polka` (105–125) have a band for the first time.
+
 ## [0.2.0-beta.1] - 2026-12-14
 
 ### Added

@@ -21,7 +21,7 @@ The American social dance of 1914 that mixes slow and quick walking steps, still
 
 -   **Four calm beats**
 
-    The music is slower than for the One-Step. There is time for a step that lasts two beats and for a step that lasts one.
+    There is time for a step that lasts two beats and for a step that lasts one.
 
 -   **A strong one and three**
 
@@ -36,6 +36,10 @@ The American social dance of 1914 that mixes slow and quick walking steps, still
     The tune rests and an instrument adds a few quick notes. Two quick steps fit well here.
 
 </div>
+
+## How fast
+
+120–185 beats per minute on a social floor.
 
 ## Which music
 

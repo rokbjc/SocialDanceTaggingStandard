@@ -14,6 +14,11 @@ values:
   - Onestep
   tradition: early-social
   family: early-social
+  tempo_min: 115
+  tempo_max: 130
+  tempo_note: 'Beats per minute, one step on each beat. Sources: Stanford DJ tips by Richard Powers (best 118, range
+    108-132), Kickery historical dance blog (one-step tunes 120-136), Garron social dance tempos (115-130, partly based
+    on Powers). The low end is less certain.'
   typical_genres:
   - Ragtime
   - Dixieland
@@ -29,6 +34,10 @@ values:
   aliases: []
   tradition: early-social
   family: early-social
+  tempo_min: 105
+  tempo_max: 125
+  tempo_note: 'Beats per minute, two beats to a 2/4 bar. Sources: Stanford DJ tips (best 114, range 104-124), Hollywood
+    Ballroom (104-124), SSQQ dance studio (100-110 relaxed, 110-120 experienced, above 126 very hard).'
   meter: 2/4
   typical_genres:
   - Folk
@@ -46,6 +55,11 @@ values:
   - Social Foxtrot
   tradition: early-social
   family: early-social
+  tempo_min: 120
+  tempo_max: 185
+  tempo_note: 'Quarter-note BPM in 4/4; some count half of it (60-92). Sources: Stanford DJ tips (slow fox trot 120-152,
+    faster 136-184), Kickery historical dance blog (1910s style tunes 76-98 = 152-196), Ballroomdancers.com (American
+    style 120-136).'
   meter: 4/4
   typical_genres:
   - Dixieland

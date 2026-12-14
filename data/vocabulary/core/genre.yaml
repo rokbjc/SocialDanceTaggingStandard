@@ -2826,13 +2826,12 @@ values:
   era_start: 1930
   dance_relevance: high
   bpm_range:
-  - 110
-  - 138
+  - 75
+  - 120
   description: 'The fast, playful member of the Rioplatense tango family, built on the syncopated habanera
     bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce
     (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié
-    contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound and quarter-note
-    tempo range with its tango sibling. Note: "milonga" also names the tango social event itself; here
+    contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound with its tango sibling. Note: "milonga" also names the tango social event itself; here
     it denotes the music/dance genre. Distinguishing trait: vs Tango it rides the habanera double-time
     2/4 cell with a light, bouncing swing rather than the grounded marcato 4/4 walking pulse.'
   source: 'SDTS scene-completeness rework (2026-06): the dance-scene genre its scene''s dances are danced

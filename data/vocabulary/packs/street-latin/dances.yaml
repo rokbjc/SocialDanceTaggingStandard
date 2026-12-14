@@ -30,8 +30,11 @@ values:
   tradition: street-latin
   family: street-latin
   parent: street-latin
-  tempo_min: 150
-  tempo_max: 250
+  tempo_min: 160
+  tempo_max: 220
+  tempo_note: 'Beats per minute, full count: a track shown as 80-110 has the same speed. Wikipedia and the school Dance
+    With Me give 160-220 for most dancing. The Dance Dojo calls 180-200 ideal and says that 220+ usually stops being
+    fun. The music itself covers 150-250.'
   meter: 4/4
   typical_genres:
   - Salsa
@@ -48,8 +51,6 @@ values:
     emoji: 🕺
     icon: game-icons:maracas
     color: '#139948'
-  tempo_note: Social-salsa community measures music in BPM (not mpm). Comfortable social range ~160-220
-    BPM; fast Cuban/NY tracks reach 250. Range kept wide to cover LA On1, NY On2 and Cuban casino styles.
 - id: bachata
   canonical: Bachata
   aliases:
@@ -58,8 +59,11 @@ values:
   tradition: street-latin
   family: street-latin
   parent: street-latin
-  tempo_min: 108
-  tempo_max: 152
+  tempo_min: 110
+  tempo_max: 160
+  tempo_note: Dance With Me and Musician Wave give 108-152. Social Dance Community and The Dance Dojo give 120-160 (another
+    Dojo page says 120-150). Modern and sensual bachata is mostly 120-130; traditional Dominican bachata is often 150-160
+    (Social Dance Community).
   meter: 4/4
   typical_genres:
   - Bachata
@@ -73,8 +77,6 @@ values:
     emoji: 🕺
     icon: ph:guitar
     color: '#39D2C3'
-  tempo_note: Bachata is 4/4 at ~108-152 BPM per social-dance DJ convention; modern/sensual bachata clusters
-    ~120-135, traditional Dominicana runs faster toward 150. Signature requinto guitar drives the genre.
 - id: merengue
   canonical: Merengue
   aliases:
@@ -84,6 +86,9 @@ values:
   parent: street-latin
   tempo_min: 120
   tempo_max: 160
+  tempo_note: One step on every beat. The school Dance With Me gives 120-160. Stanford's DJ tips give 112-138 with 120
+    as the best tempo. The Dance Dojo gives 160-200; no second dance source was found for more than 160. Ballroom charts
+    show 58-64 because they count half time (116-128 here).
   meter: 2/4
   typical_genres:
   - Merengue
@@ -97,8 +102,6 @@ values:
     emoji: 🕺
     icon: lucide:drum
     color: '#22ECFA'
-  tempo_note: Merengue is the fastest mainstream Latin social dance, 2/4 at roughly 120-160 BPM in social
-    settings (traditional perico ripiao can exceed 160). Tambora drum sets the marching two-step pulse.
 - id: kizomba
   canonical: Kizomba
   aliases:
@@ -107,7 +110,10 @@ values:
   family: street-latin
   parent: street-latin
   tempo_min: 80
-  tempo_max: 110
+  tempo_max: 100
+  tempo_note: Social Dance Community gives 70-100, the BeatKey music guide 80-100 and Melodigging 86-100; the last two
+    describe the music, not a dance floor. BeatKey lists tarraxinha (60-80), urban kizomba (90-108) and semba (100-125)
+    as separate styles.
   meter: 4/4
   typical_genres:
   - Kizomba
@@ -122,8 +128,6 @@ values:
     emoji: 🫂
     icon: openmoji:people-hugging
     color: '#009585'
-  tempo_note: Angolan close-embrace dance derived from semba/zouk; community tempo ~80-110 BPM (4/4),
-    among the slowest of the Latin socials, emphasizing connection over speed.
 - id: zouk
   canonical: Zouk
   aliases:
@@ -132,8 +136,11 @@ values:
   tradition: street-latin
   family: street-latin
   parent: street-latin
-  tempo_min: 60
-  tempo_max: 90
+  tempo_min: 70
+  tempo_max: 100
+  tempo_note: Brazilian zouk. Global Dance Finder and the BeatKey music guide give 80-100 for zouk tracks; Bath Zouk
+    gives 60-90 for the dance. DJ Sprenk lists a festival set at 68-82. Only one source goes down to 60. Lambazouk is
+    faster, often 100-120 or more.
   meter: 4/4
   typical_genres:
   - Brazilian Zouk
@@ -146,8 +153,6 @@ values:
     emoji: 🕺
     icon: mdi:human-female-dance
     color: '#9EDAAA'
-  tempo_note: Brazilian Zouk (Lambada-Zouk) danced to zouk and remixed pop at ~60-90 BPM (4/4), most often
-    70-85; lambada is faster.
 - id: son-cubano
   canonical: Son Cubano
   aliases:
@@ -157,6 +162,9 @@ values:
   parent: street-latin
   tempo_min: 140
   tempo_max: 210
+  tempo_note: 'Estimate: no dance source with a social tempo for son was found. The band sits a little below salsa (160-220),
+    because son is usually danced slower. BeatKey gives 100-120 for producing son music, but does not say how it counts,
+    so it is not used here.'
   meter: 4/4
   typical_genres:
   - Latin
@@ -170,8 +178,6 @@ values:
     emoji: 🪘
     icon: qlementine-icons:bongos-24
     color: '#50D589'
-  tempo_note: Cuban son, the root of salsa, is usually danced slower than modern salsa (4/4 clave). Dance sources
-    reach about 190 BPM; the part above rests on recordings used for son, such as El cuarto de Tula at about 210.
 - id: mambo
   canonical: Mambo
   aliases:
@@ -184,6 +190,9 @@ values:
   parent: street-latin
   tempo_min: 160
   tempo_max: 210
+  tempo_note: 'Estimate: no source gives a social tempo for Palladium mambo. Ballroom Pages and RPI Ballroom list 188-204
+    for ballroom mambo, a different dance. Salsa, which is also danced On2, is mostly danced at 160-220 (Wikipedia).
+    Full count: a track shown as 97 is 194 here.'
   meter: 4/4
   typical_genres:
   - Mambo
@@ -200,10 +209,6 @@ values:
     emoji: 🎺
     icon: mdi:trumpet
     color: '#669F72'
-  tempo_note: Stored in the street-latin social-BPM convention (like Salsa/Son). Raw quarter-note pulse
-    of real recordings is ~90-115 (songbpm Tito Puente 'Mambo Diablo' = 97, flagged double-time 194);
-    the felt/ballroom rate is 188-204 (47-51 mpm x 4). Same music as Salsa On2, distinguish by era/genre,
-    not tempo.
 - id: cha-cha
   canonical: Cha-Cha-Cha
   aliases:

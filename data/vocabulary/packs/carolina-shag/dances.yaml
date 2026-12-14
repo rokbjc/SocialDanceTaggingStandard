@@ -13,8 +13,10 @@ values:
   tradition: carolina-shag
   family: carolina-shag
   parent: swing
-  tempo_min: 100
-  tempo_max: 132
+  tempo_min: 110
+  tempo_max: 130
+  tempo_note: The Fayetteville Area Shag Association gives 110-135 BPM as the standard range, about 125 on average;
+    SiriusXM gives 108-132 for the music. Wikipedia and CBS News give 100-130, without a source. Band 110-130.
   meter: 4/4
   typical_genres:
   - Beach Music
@@ -34,5 +36,3 @@ values:
     emoji: 🏖️
     icon: mdi:shoe-print
     color: '#FFB300'
-  tempo_note: Beach-music shag runs 100-130+ BPM in 4/4 (Wikipedia, Carolina shag) and 108-132 BPM
-    (SiriusXM beach-music guidance). Band 100-132.

@@ -15,13 +15,13 @@ The name of a group is a tag value too, but not a dance with steps of its own. W
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
 | <a id="dance-lindy-hop"></a>**[Lindy Hop](../../dances/lindy-hop.md)** | `LH` | `Lindy` | Swing | 120–200 | Swing, Big Band, Jump Blues, Kansas City Jazz, Gypsy Jazz, Vocal Jazz |
-| <a id="dance-balboa"></a>**[Balboa](../../dances/balboa.md)** | `BAL` | `BLB` · `Slow Bal` · `SBL` | Swing | 180–300 | Big Band, Swing, Gypsy Jazz |
-| <a id="dance-collegiate-shag"></a>**[Collegiate Shag](../../dances/collegiate-shag.md)** | `CSH` |  | Swing | 180–250 | Swing, Big Band |
-| <a id="dance-st-louis-shag"></a>**[St. Louis Shag](../../dances/st-louis-shag.md)** | `SLS` | `St Louis Shag` · `STLS` | Swing | 200–300 | Swing |
-| <a id="dance-east-coast-swing"></a>**East Coast Swing** ⚠ | `ECS` |  | Swing | 130–180 | Swing, Big Band, Jump Blues |
+| <a id="dance-balboa"></a>**[Balboa](../../dances/balboa.md)** | `BAL` | `BLB` · `Slow Bal` · `SBL` | Swing | 160–220 | Big Band, Swing, Gypsy Jazz |
+| <a id="dance-collegiate-shag"></a>**[Collegiate Shag](../../dances/collegiate-shag.md)** | `CSH` |  | Swing | 180–220 | Swing, Big Band |
+| <a id="dance-st-louis-shag"></a>**[St. Louis Shag](../../dances/st-louis-shag.md)** | `SLS` | `St Louis Shag` · `STLS` | Swing | 180–220 | Swing |
+| <a id="dance-east-coast-swing"></a>**East Coast Swing** ⚠ | `ECS` |  | Swing | 120–200 | Swing, Big Band, Jump Blues |
 | <a id="dance-jive"></a>**Jive** ⚠ | `JV` |  | Swing | 150–210 | Jump Blues, Early Rock 'n' Roll, Rockabilly |
-| <a id="dance-boogie-woogie"></a>**[Boogie Woogie](../../dances/boogie-woogie.md)** | `BW` | `Boogie` · `Boogie Woogie Dance` | Swing | 130–200 | Boogie Woogie, Jump Blues, Early Rock 'n' Roll, Rockabilly |
-| <a id="dance-rockabilly-jive"></a>**[Rockabilly Jive](../../dances/rockabilly-jive.md)** | `RBJ` | `Rock'n'Roll Jive` · `Rock 'n' Roll Jive` | Swing | 140–200 | Rockabilly, Early Rock 'n' Roll, Rhythm & Blues, Jump Blues |
+| <a id="dance-boogie-woogie"></a>**[Boogie Woogie](../../dances/boogie-woogie.md)** | `BW` | `Boogie` · `Boogie Woogie Dance` | Swing | 120–180 | Boogie Woogie, Jump Blues, Early Rock 'n' Roll, Rockabilly |
+| <a id="dance-rockabilly-jive"></a>**[Rockabilly Jive](../../dances/rockabilly-jive.md)** | `RBJ` | `Rock'n'Roll Jive` · `Rock 'n' Roll Jive` | Swing | 140–185 | Rockabilly, Early Rock 'n' Roll, Rhythm & Blues, Jump Blues |
 
 > ⚠ **East Coast Swing** is deprecated → use boogie-woogie-dance.
 
@@ -41,8 +41,21 @@ These styles are valid and taggable but sit **outside the primary partner-dance 
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
-| <a id="dance-solo-jazz"></a>**[Solo Jazz](../../dances/solo-jazz.md)** | `SJ` |  | Swing | 120–220 | Swing, Big Band |
-| <a id="dance-charleston"></a>**[Charleston](../../dances/charleston.md)** | `CH` |  | Swing | 140–240 | Hot Jazz, Stride Piano, Dixieland |
-| <a id="dance-tap-dance"></a>**[Tap Dance](../../dances/tap-dance.md)** | `TAP` |  |  | 80–220 | Swing, Big Band, Ragtime |
+| <a id="dance-solo-jazz"></a>**[Solo Jazz](../../dances/solo-jazz.md)** | `SJ` |  | Swing | 120–200 | Swing, Big Band |
+| <a id="dance-charleston"></a>**[Charleston](../../dances/charleston.md)** | `CH` |  | Swing | 140–220 | Hot Jazz, Stride Piano, Dixieland |
+| <a id="dance-tap-dance"></a>**[Tap Dance](../../dances/tap-dance.md)** | `TAP` |  |  | 80–200 | Swing, Big Band, Ragtime |
+
+## Scenes of their own
+
+These dances come from swing and have their own music and events. Each is a separate pack, so an application can offer it without the others.
+
+<a id="expert-review-pending"></a>
+
+> ⚠ **Expert review pending**: the dances in this section are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
+
+| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
+|---|---|---|---|---|---|
+| <a id="dance-west-coast-swing"></a>**[West Coast Swing](../../dances/west-coast-swing.md)** | `WCS` | `Westie` | Swing | 80–130 | Blues, Rhythm & Blues, Pop, Hip Hop |
+| <a id="dance-carolina-shag"></a>**[Carolina Shag](../../dances/carolina-shag.md)** | `CAS` |  | Swing | 110–130 | Beach Music, Rhythm & Blues, Doo-wop, Soul |
 
 _Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._

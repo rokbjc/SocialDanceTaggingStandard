@@ -29,6 +29,9 @@ values:
   parent: swing
   tempo_min: 120
   tempo_max: 200
+  tempo_note: Social band in beats per minute. The Lindy Hop DJ blog dogpossum calls music over 200 fast; only experienced
+    dancers at big events are comfortable up to 240. bajescu.com calls 210-220 usually the last song of the night. Stanford
+    DJ tips give 116-164 for Lindy Hop and triple swing. Slower and faster Lindy Hop is danced, in lessons and in shows.
   typical_genres:
   - Swing
   - Big Band
@@ -54,8 +57,11 @@ values:
   tradition: swing-vernacular
   family: swing-partner
   parent: swing
-  tempo_min: 180
-  tempo_max: 300
+  tempo_min: 160
+  tempo_max: 220
+  tempo_note: Social band in beats per minute. DJs on swingdjs.dance give 160 as a low end and 180-220 as the best range.
+    Swingcats calls music above 220 fast even for Balboa. Brisbane Balboa Swing says advanced dancers struggle at 230.
+    Faster music is for shows, contests and experts.
   typical_genres:
   - Big Band
   - Swing
@@ -75,7 +81,10 @@ values:
   family: swing-partner
   parent: swing
   tempo_min: 180
-  tempo_max: 250
+  tempo_max: 220
+  tempo_note: 'Social band in beats per minute. DJs on taintwhatyoudo.com give 180 as the low end. The top is an estimate:
+    Hot Rhythm Holiday expects comfort at about 215 from its second highest level and 240 only from the top level. One
+    DJ comment gives 180-240. Lessons can start at 170.'
   typical_genres:
   - Swing
   - Big Band
@@ -95,13 +104,16 @@ values:
   tradition: swing-vernacular
   family: swing-partner
   parent: swing
-  tempo_min: 200
-  tempo_max: 300
+  tempo_min: 180
+  tempo_max: 220
+  tempo_note: Social band in beats per minute. DanceVision, as cited by LODance, gives 45-55 bars per minute, which
+    is 180-220 beats. The music list on stlouisshag.com runs from 150 to 275, with most songs at 180-220. LODance itself
+    gives 170-240. Few sources exist for this dance.
   typical_genres:
   - Swing
   description: A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with
     strong stomping footwork. Its distinguishing trait is staying in place (no travel across the floor)
-    at extreme tempos of 200-300 BPM (vs Collegiate Shag, which hops and travels).
+    at high tempos of about 180-220 BPM (vs Collegiate Shag, which hops and travels).
   display:
     code: SLS
     emoji: 🌉
@@ -112,8 +124,11 @@ values:
   tradition: swing-vernacular
   family: swing-partner
   parent: swing
-  tempo_min: 130
-  tempo_max: 180
+  tempo_min: 120
+  tempo_max: 200
+  tempo_note: 'Social sources: triple swing 116-164 and fast East Coast Swing 160-200 (Stanford DJ tips); 120-250 (Princeton
+    swing club). A teacher gives triple step 100-150 and single step 140-190 (dancetime.com). Contests use 136-144.
+    Band 120-200.'
   typical_genres:
   - Swing
   - Big Band
@@ -123,7 +138,7 @@ values:
   description: A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools
     in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern. Distinguished
     by being more upright, structured and predictable with far less improvisation and bounce than its
-    Lindy Hop parent, and a narrower tempo range (~130-180 BPM).
+    Lindy Hop parent.
   display:
     code: ECS
     emoji: 🔄
@@ -160,8 +175,11 @@ values:
   tradition: swing-vernacular
   family: boogie-rocknroll
   parent: swing
-  tempo_min: 130
-  tempo_max: 200
+  tempo_min: 120
+  tempo_max: 180
+  tempo_note: 'Estimate: no social range was found. Swiss sport office BASPO advises 104-152 BPM for schools. Dutch
+    Boogie Association contests (bars x 4): slow 108-120, recreational fast 160-168, main class fast 184-192. Band 120-180,
+    with the top just below main class contest speed.'
   typical_genres:
   - Boogie Woogie
   - Jump Blues
@@ -184,7 +202,10 @@ values:
   family: boogie-rocknroll
   parent: swing
   tempo_min: 140
-  tempo_max: 200
+  tempo_max: 185
+  tempo_note: 'Estimate: no source gives a tempo for this dance itself. Jive to 1950s music is given as 144-192 BPM
+    (Ballatino studios, 36-48 bars) and 140-184 (Wikipedia, Single-time swing, 35-46 bars); social jive in general as
+    128-165 (dancewithmeusa.com). Band 140-185.'
   typical_genres:
   - Rockabilly
   - Early Rock 'n' Roll
@@ -201,15 +222,16 @@ values:
     emoji: 🎲
     icon: mdi:dice-5
     color: '#B8463E'
-  tempo_note: No published range was found for this dance. Band 140-200 is an estimate from general social jive (from
-    128 BPM) and from the 171-180 BPM of records that UK jive sources name.
 - id: solo-jazz
   canonical: Solo Jazz
   tradition: swing-vernacular
   family: solo-rhythmic
   parent: swing
   tempo_min: 120
-  tempo_max: 220
+  tempo_max: 200
+  tempo_note: 'Estimate: no published social range was found. The band follows Lindy Hop, because both use the same
+    floor music. Shim Sham records are at 166-171 (Rusty''s Swing Dancing). Contest rounds run at 120-210 (Camp Hollywood,
+    ILHC Europe); 220-230 is for finals and challenges.'
   typical_genres:
   - Swing
   - Big Band
@@ -228,7 +250,10 @@ values:
   family: solo-rhythmic
   parent: swing
   tempo_min: 140
-  tempo_max: 240
+  tempo_max: 220
+  tempo_note: Estimate for social dancing, in beats per minute. Danza Academy's table gives 140-200 and LODance gives
+    180-220. ISTD, as cited by LODance, gives 120-160 for Charleston and 160-260 for Lindy Charleston. Wikipedia puts
+    solo 1920s Charleston above 200, without a source.
   typical_genres:
   - Hot Jazz
   - Stride Piano
@@ -247,7 +272,10 @@ values:
   tradition: swing-vernacular
   family: solo-rhythmic
   tempo_min: 80
-  tempo_max: 220
+  tempo_max: 200
+  tempo_note: Estimate from class and exam music in beats per minute, because tap has no published social range. A class
+    CD from danceclassmusic.com runs at 80-170. ISTD tap exam playlists run from a blues at 77 to quick jazz at 185-202.
+    Swingtap calls a swing track at 208 very fast.
   typical_genres:
   - Swing
   - Big Band
@@ -270,6 +298,9 @@ values:
   parent: swing
   tempo_min: 110
   tempo_max: 140
+  tempo_note: 'Estimate: no source gives a social tempo for the dance, only for the music. Electro swing typically runs
+    at 110-128 BPM (melodigging.com) or 120-130 (acestudio.ai, thecatrave.com). Band 110-140 follows the tempo range
+    of the genre in this standard.'
   typical_genres:
   - Electro Swing
   description: An uncodified freestyle dance done to electro swing music, mixing Lindy Hop, solo jazz,

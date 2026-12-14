@@ -31,7 +31,10 @@ values:
   family: argentine
   parent: argentine-tango-family
   tempo_min: 110
-  tempo_max: 138
+  tempo_max: 140
+  tempo_note: 'Quarter-note BPM in 4/4; the walking beat is half of it. Sources: Tango Voice, common tangos at a milonga
+    (57-71 steps a minute = 114-142); artinfo.is study of 4,847 tangos (from 110, average 137 in 1941); Paul Lohman
+    (56-68 = 112-136).'
   meter: 4/4
   typical_genres:
   - Tango
@@ -47,9 +50,6 @@ values:
     emoji: 🪗
     icon: game-icons:accordion
     color: '#FA6A94'
-  tempo_note: 4/4 quarter-note BPM. Golden-Age de-facto standard ~120-130 bpm (Helgason corpus of 4,847
-    tangos, 16 orquestas 1926-1956); early period 110-125, D'Arienzo intensity spike (1940-42) up to ~143.
-    Band rounded to 110-138.
 - id: vals
   canonical: Vals
   aliases:
@@ -58,8 +58,10 @@ values:
   tradition: argentine-tango
   family: argentine
   parent: argentine-tango-family
-  tempo_min: 150
+  tempo_min: 180
   tempo_max: 240
+  tempo_note: 'Quarter-note BPM in 3/4 = bars a minute x 3. Sources: Tango Voice, common valses at a milonga (62-77
+    bars = 186-231); Tango and Chaos (most valses 70-80 = 210-240); Tango-L list (slow Canaro valses about 60 = 180).'
   meter: 3/4
   typical_genres:
   - Vals
@@ -74,10 +76,6 @@ values:
     emoji: 🪗
     icon: mdi:dance-ballroom
     color: '#FF9CB4'
-  tempo_note: 3/4 per-beat (quarter-note) BPM = measures/min x 3. Golden-Age valses ~50-80 measures/min,
-    lyrical (Fresedo/De Angelis) ~50-55 MPM = 150-165, fast (D'Arienzo/Biagi) ~75-80 MPM = 225-240.
-    Band 150-240 (ceiling raised from 210, a beat detector reads fast valses at 225-240). Step on the
-    accented beat 1.
 - id: milonga
   canonical: Milonga
   aliases:
@@ -85,15 +83,17 @@ values:
   tradition: argentine-tango
   family: argentine
   parent: argentine-tango-family
-  tempo_min: 110
-  tempo_max: 138
+  tempo_min: 75
+  tempo_max: 120
+  tempo_note: 'Quarter-note BPM in 2/4, the walking beat; software may report double (150-240). Sources: DJ Tomas Kohl
+    (ideal 100, lower limit 80, upper limit 115-120), Tango Voice (common milongas 76-115), Neun Mal Sechs (traditional
+    milongas 74-120).'
   meter: 2/4
   typical_genres:
   - Milonga
   description: 'The brisk tango-family dance to milonga music, rooted in the habanera-based milonga
     rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into
-    traspié (double-time) steps. The beat is about as fast as in tango, but the rhythm divides it more
-    densely, so the dance feels quicker. Distinguishing trait: pause-free rhythmic stepping with traspié (vs.
+    traspié (double-time) steps. The steps follow each other faster than in tango, and the rhythm divides the beat more densely. Distinguishing trait: pause-free rhythmic stepping with traspié (vs.
     the paused, lyrical Tango).'
   disambiguation: The fast 2/4 tango-family dance (habanera rhythm). 'Milonga' is also the name of a tango
     social event, here it means the dance/music.
@@ -102,9 +102,6 @@ values:
     emoji: 🪗
     icon: game-icons:metronome
     color: '#C27BA0'
-  tempo_note: 2/4 quarter-note BPM, same quarter-note tempo family as tango; perceived speed comes from
-    the habanera double-time 2/4 subdivision, not a higher quarter-note BPM (DJ '75-105 measures/min'
-    = ~150-210 at the subdivision). Brisk end of the Golden-Age range.
 - id: canyengue
   canonical: Canyengue
   aliases:
@@ -112,8 +109,11 @@ values:
   tradition: argentine-tango
   family: argentine
   parent: argentine-tango-family
-  tempo_min: 108
-  tempo_max: 132
+  tempo_min: 110
+  tempo_max: 130
+  tempo_note: Estimate. Quarter-note BPM, same count as tango. Only Dance Seekers gives a tempo for the dance (100-130).
+    The artinfo.is study of recordings gives 110-125 for most tangos of 1926-31 and 115-132 after 1933, the music often
+    used for canyengue.
   meter: 2/4
   typical_genres:
   - Tango
@@ -128,5 +128,3 @@ values:
     emoji: 🪗
     icon: mdi:shoe-heel
     color: '#E666B3'
-  tempo_note: 2/4 quarter-note BPM. Early/guardia-vieja close rhythmic style; Helgason 1926-31 ~110-125,
-    rising to ~132 by 1933. Floor raised to 108 (slower grounded interpretations); band 108-132.

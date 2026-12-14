@@ -17,6 +17,9 @@ values:
   family: disco
   tempo_min: 100
   tempo_max: 130
+  tempo_note: Teachers give 100-130 BPM (swingshoes.net) and 120-150 (Dance Vision, whose top stands alone). Social
+    DJ range 110-125 with 118 as the ideal (Stanford DJ tips); normal range 110-124, still comfortable near 100 (eijkhout.net).
+    Band 100-130.
   meter: 4/4
   typical_genres:
   - Disco
@@ -33,8 +36,6 @@ values:
     emoji: 🪩
     icon: mdi:dance-ballroom
     color: '#E05CE6'
-  tempo_note: Social DJ guidance is 110-125 BPM with 118 as the ideal (Stanford, socialdance.stanford.edu DJ
-    tips); teachers give 100-130 (swingshoes.net) and low 100s to mid 120s (ballroompages.com). Band 100-130.
 - id: discofox
   canonical: Discofox
   aliases:

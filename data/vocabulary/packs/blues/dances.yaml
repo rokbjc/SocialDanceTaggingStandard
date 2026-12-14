@@ -14,11 +14,11 @@ values:
   - Blues Dancing
   tradition: blues-vernacular
   family: blues-partner
-  tempo_min: 50
-  tempo_max: 160
-  tempo_note: 'Upper bound raised from 120 to 160 so fast blues (struttin'', uptempo shuffles) is not
-    excluded; per the consumer''s dance-taxonomy research (2026-06-19), the scene dances fast blues at
-    120-160+ BPM. The idioms below carry no tempo: no blues-dance source gives them BPM figures.'
+  tempo_min: 60
+  tempo_max: 120
+  tempo_note: 'Blues DJs: Daniel Sandars gives 60-120, dogpossum 45-115, Nigel Anderson 80-130; Charlie Fuller averages
+    100-120. Fuller also mixes in songs at 170-180. Such fast blues is danced, but it is the exception and stays outside
+    the band.'
   typical_genres:
   - Chicago Blues
   - Soul Blues
@@ -40,6 +40,8 @@ values:
   parent: blues-dancing
   tempo_min: 40
   tempo_max: 70
+  tempo_note: 'Estimate: no source gives a tempo for dancing slow drag; Atomic Ballroom only calls the music slow. Soundbrenner
+    gives 40-70 for a slow blues shuffle, which is music, not dance. The blues DJ dogpossum goes down to about 45.'
   typical_genres:
   - Delta Blues
   - Soul Blues

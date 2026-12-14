@@ -273,7 +273,7 @@
   title: The library declares a public API and follows SemVer
   status: proven
   evidence: >-
-    PublicAPI.Shipped.txt in each dotnet/src project lists the public API of 0.2.0-beta.1 and later changes are in
+    PublicAPI.Shipped.txt in each dotnet/src project lists the public API of 0.2.0-beta.2 and later changes are in
     PublicAPI.Unshipped.txt; Microsoft.CodeAnalysis.PublicApiAnalyzers fails the build on a member that is missing from
     the lists or from the code (RS0016, RS0017 as errors). SemVer rules in docs/standard/versioning.md.
   source: requirements/library.md
