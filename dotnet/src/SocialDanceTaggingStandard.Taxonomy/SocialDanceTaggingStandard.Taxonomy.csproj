@@ -13,12 +13,12 @@
        resources and parses no YAML (AOT/trim-safe). YamlDotNet remains only for runtime user OVERLAYS
        (vocabulary.local.yaml) and for the drift-gate's on-disk YAML oracle. -->
   <ItemGroup>
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
-    <PackageReference Update="Meziantou.Analyzer" Version="3.0.320">
+    <PackageReference Include="YamlDotNet" Version="18.1.1" />
+    <PackageReference Update="Meziantou.Analyzer" Version="3.0.355">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Update="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1">
+    <PackageReference Update="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
