@@ -15,11 +15,11 @@
 
   <ItemGroup>
     <PackageReference Include="TagLibSharp" Version="2.3.0" />
-    <PackageReference Update="Meziantou.Analyzer" Version="3.0.320">
+    <PackageReference Update="Meziantou.Analyzer" Version="3.0.355">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Update="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1">
+    <PackageReference Update="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
