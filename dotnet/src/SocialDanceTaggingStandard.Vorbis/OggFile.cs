@@ -1,6 +1,9 @@
+using SocialDanceTaggingStandard.Id3;
+
 namespace SocialDanceTaggingStandard.Vorbis;
 
-/// <summary>An Ogg file: <c>.opus</c> or <c>.ogg</c>.</summary>
+/// <summary>An Ogg file: <c>.opus</c> or <c>.ogg</c>. Its audio is known for a single Opus or Vorbis stream; a file
+/// with another codec or more than one logical stream has none.</summary>
 public sealed class OggFile : VorbisCommentFile
 {
     private const int BitsPerByte = 8;
@@ -18,4 +21,17 @@ public sealed class OggFile : VorbisCommentFile
     private int AverageBitrate => Duration > TimeSpan.Zero
         ? (int)Math.Round(AudioLength * BitsPerByte / Duration.TotalMilliseconds)
         : 0;
+
+    private protected override SdtsAudioRange? FindAudioRange(FileStream stream) => OggAudioLayout.FindRange(stream);
+
+    private protected override Stream? OpenAudio(FileStream stream)
+    {
+        if (OggAudioLayout.FindRange(stream) is not null)
+        {
+            return new OggPacketStream(stream);
+        }
+
+        stream.Dispose();
+        return null;
+    }
 }

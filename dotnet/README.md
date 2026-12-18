@@ -15,7 +15,7 @@ Full documentation: **https://rokbjc.github.io/SocialDanceTaggingStandard/**
 | `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp): the `SdtsFile` gateway for a whole SDTS record + low-level `ISdtsSource` over `TXXX` + `COMM` frames. |
 | `SocialDanceTaggingStandard.Mp4` | MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`: `SdtsFile.OpenMp4`. |
 | `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus`, `.ogg` and `.flac`: `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`. |
-| `SocialDanceTaggingStandard.Files` | Opens any of these files by its extension: `SdtsFile.Open`, `SdtsFile.Edit`, `AudioFileFormats`. |
+| `SocialDanceTaggingStandard.Files` | Opens any of these files by its extension: `SdtsFile.Open`, `SdtsFile.Edit`, `AudioFileFormats`; `SdtsAudioDigest` hashes the audio without tags. |
 | `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3, MP4, Ogg and FLAC files. |
 
 All target `net8.0`.
@@ -47,6 +47,12 @@ track.Save();
 ```
 
 `Open` is a C# 14 extension member. In an older language version write `SdtsFileFormatExtensions.Open(file)`.
+
+A digest of the audio alone stays the same when the tags change, so it finds a file again after a retag:
+
+```csharp
+string? digest = SdtsAudioDigest.Compute(track.Container);   // "sha256:...", "sha256-packets:..." for Ogg; null if unknown
+```
 
 For tag read/write and sync against real files, see the
 [usage scenarios](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/docs/standard/usage-scenarios.md)

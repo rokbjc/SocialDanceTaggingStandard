@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard.Id3;
+using SocialDanceTaggingStandard.Shared;
 using TagLib;
 using TagLib.Ogg;
 using Id3v2Tag = TagLib.Id3v2.Tag;
@@ -7,7 +8,8 @@ namespace SocialDanceTaggingStandard.Vorbis;
 
 /// <summary>A FLAC file. Values are read from and written to its Vorbis comments. When it has none, the values of
 /// <see cref="ISdtsContainer"/> start from its ID3 tag; an <c>SDTS_*</c> value in an ID3 tag is not read. Existing ID3
-/// tags are kept and not updated; an ID3v2.2 or ID3v2.3 tag is saved as ID3v2.4 with the same values.</summary>
+/// tags are kept and not updated; an ID3v2.2 or ID3v2.3 tag is saved as ID3v2.4 with the same values. Its audio is
+/// found without the ID3v2 and APEv2 tags in front and the APEv2, ID3v2 and ID3v1 tags at the end.</summary>
 public sealed class FlacFile : VorbisCommentFile
 {
     private const string TagLibBpmField = "TEMPO";
@@ -58,6 +60,10 @@ public sealed class FlacFile : VorbisCommentFile
             MusicianCredits = id3.GetMusicianCredits();
         }
     }
+
+    private protected override SdtsAudioRange? FindAudioRange(FileStream stream) => FlacAudioLayout.Find(stream);
+
+    private protected override Stream? OpenAudio(FileStream stream) => AudioFileBytes.OpenRange(stream, FlacAudioLayout.Find(stream));
 
     private static IReadOnlyList<string> Prefer(IReadOnlyList<string> values, IReadOnlyList<string> otherwise) =>
         values.Count > 0 ? values : otherwise;

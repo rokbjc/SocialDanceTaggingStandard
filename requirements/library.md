@@ -40,6 +40,7 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 | LIB-F-16 | MUST | Every container reads and writes musician credits, production credits, composers, lyricists and labels through `ISdtsContainer`, and saving an MP3 file never loses a musician credit. | `MusicianCreditSaveTests`, `Mp4FileTests`, `OggFileTests`. |
 | LIB-F-17 | MUST | A consumer opens, edits and saves any supported file without naming its format, and adds its own formats and its own record type without changing the library or affecting other users of it. | `AudioFileFormatsTests`. |
 | LIB-F-18 | MUST | The `.Vorbis` binding reads and writes a complete SDTS record in `.flac` files as in `.ogg` files; audio, pictures and every foreign metadata block stay unchanged. | `FlacFileTests`. |
+| LIB-F-19 | MUST | A consumer gets the audio byte range and a read-only stream of the audio of an opened MP3, MP4, FLAC or Ogg file (`ISdtsAudioData`), and an audio digest that a tag-only change leaves unchanged (`SdtsAudioDigest`), without naming a `TagLib` type. When the audio cannot be told apart from the metadata, range, stream and digest are unknown (null), never the whole file in place of the audio; an MP3 without any tag is all audio, so its range is the whole file. | `SdtsAudioDigestTests` (incl. equality with the consumer's own digest, `ConsumerAudioDigest`), `SdtsAudioRangeTests`. |
 
 ## 3. Non-functional requirements (ISO/IEC 25010)
 
@@ -62,7 +63,8 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 These do not apply to an offline reference library and are excluded so the document is not padded:
 
 - **Audio analysis / beat-grid / key detection / playback**: the private `FS_*` analysis caches stay in
-  the consumer; the library moves tags, it does not analyse audio.
+  the consumer; the library moves tags, it does not analyse audio. The audio digest of LIB-F-19 is not
+  analysis: it hashes the stored bytes (or Ogg packets) of the audio and never decodes them.
 - **UI / rendering**: the docs site is separate; the library is headless.
 - **Server, multi-tenancy, authentication/authorization, high-availability/uptime SLAs, horizontal
   scaling, concurrency at scale**: there is no service; the library is a single-process dependency.
@@ -90,6 +92,7 @@ The release gate is the conjunction of these (all MUST hold; each is one of the 
 | LIB-F-01..09, LIB-N-01/05 | `dotnet/tests/SocialDanceTaggingStandard.Tests` (vocab, sync, drift-gate, conformance) |
 | LIB-F-04..07, LIB-N-03 | The consumer's `Audio.Tests` (round-trip / sync) |
 | LIB-F-13..15 | `dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests`, `.Vorbis.Tests`, `.MediaMonkey.Tests` |
+| LIB-F-19 | `dotnet/tests/SocialDanceTaggingStandard.Files.Tests` (`SdtsAudioDigestTests`), `.Id3.Tests` (`SdtsAudioRangeTests`) |
 | LIB-F-03/08/10, LIB-N-06 | CI dotnet + data jobs; `git grep` / code-review gate |
 | LIB-N-02/07/10 | `*.csproj` (TFMs, deps, package metadata); CI matrix (Linux+Windows) |
 | LIB-N-08, LIB-N-09 | `NOTICE.md`; public-API review at release |

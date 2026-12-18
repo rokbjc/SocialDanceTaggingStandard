@@ -1,1 +1,3 @@
 #nullable enable
+SocialDanceTaggingStandard.Mp4.Mp4File.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
+SocialDanceTaggingStandard.Mp4.Mp4File.OpenAudio() -> System.IO.Stream?

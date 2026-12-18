@@ -1,1 +1,3 @@
 #nullable enable
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.OpenAudio() -> System.IO.Stream?

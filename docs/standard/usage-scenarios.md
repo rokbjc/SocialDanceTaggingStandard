@@ -39,7 +39,7 @@ The scenarios:
 | [6](#6-pre-gig-tag-audit) | Pre-gig tag audit / lint | Validation · Taxonomy |
 | [7](#7-portable-cue-points) | Portable cue points & playback automation | Id3 |
 | [8](#8-the-confirmation-gate-trust-boundary) | Audio enrichment + gate trust boundary | Sync (StableHash) |
-| [9](#9-cross-source-duplicate-merge) | Cross-source duplicate merge | Taxonomy (StableHash) |
+| [9](#9-cross-source-duplicate-merge) | Cross-source duplicate merge | Taxonomy (StableHash) · Files (audio digest) |
 | [10](#10-how-a-consumer-app-consumes-sdts) | How a consumer app consumes SDTS (integration view) | Sync · Taxonomy · MediaMonkey |
 | [11](#11-add-a-new-dance-to-the-vocabulary) | Add a new dance (vocabulary extension) | direct vocabulary edit · scripts |
 | [12](#12-customize-the-vocabulary-for-your-deployment) | Customize the vocabulary for your deployment | Taxonomy (overlay API) |
@@ -338,9 +338,25 @@ foreach (var (key, value) in secondary.Tags)
 **Outcome.** The primary keeps its present values and gains the secondary's missing ones; the merged
 `dance` is canonicalized the same way as a normalize pass.
 
-**What SDTS actually provides here.** The gate ledger + `StableHash` (for the content CRC) and the taxonomy
-canonicalization. The pick-primary heuristic and the merge policy are the consumer's: SDTS does not ship a
-merger.
+**Same audio, different tags.** Two files whose audio digests are equal hold the same audio bytes, whatever their
+tags say:
+
+```csharp
+using SocialDanceTaggingStandard.Files;
+using SocialDanceTaggingStandard.Id3;
+
+using SdtsFile a = SdtsFile.Open(first);
+using SdtsFile b = SdtsFile.Open(second);
+string? digestA = SdtsAudioDigest.Compute(a.Container);  // null when the audio cannot be told apart from the tags
+bool sameAudio = digestA is not null && digestA == SdtsAudioDigest.Compute(b.Container);
+```
+
+The digest is `sha256:` over the audio byte range of MP3, MP4 and FLAC and `sha256-packets:` over the audio packets of
+Ogg, so a retag never changes it. It is not a fingerprint: two rips of one recording have different digests.
+
+**What SDTS actually provides here.** The gate ledger + `StableHash` (for the content CRC), the audio digest
+(`SdtsAudioDigest`) and the taxonomy canonicalization. The pick-primary heuristic and the merge policy are the
+consumer's: SDTS does not ship a merger.
 
 ---
 

@@ -11,13 +11,14 @@ namespace SocialDanceTaggingStandard.Vorbis;
 /// value is one field joined with <c>"; "</c>. Reading accepts both forms. Changes stay in memory until <see cref="Save"/>,
 /// which also writes every field name in upper case and drops fields without a value.
 /// </summary>
-public abstract class VorbisCommentFile : ISdtsContainer
+public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
 {
     private static readonly VorbisFieldName CommentField = new("COMMENT");
 
     private readonly TagLib.File _file;
     private readonly XiphComment _comment;
     private readonly CreditFields _credits;
+    private bool _isDisposed;
 
     private protected VorbisCommentFile(FileInfo file, Func<FileInfo, TagLib.File> open)
     {
@@ -218,11 +219,31 @@ public abstract class VorbisCommentFile : ISdtsContainer
     public void Save() => _file.SaveKeepingMusicianCredits();
 
     /// <inheritdoc />
+    public SdtsAudioRange? FindAudioRange()
+    {
+        ObjectDisposedException.ThrowIf(_isDisposed, this);
+        return AudioFileBytes.Find(File, FindAudioRange);
+    }
+
+    /// <inheritdoc />
+    public Stream? OpenAudio()
+    {
+        ObjectDisposedException.ThrowIf(_isDisposed, this);
+        return AudioFileBytes.Open(File, OpenAudio);
+    }
+
+    /// <inheritdoc />
     public void Dispose()
     {
+        _isDisposed = true;
         _file.Dispose();
         GC.SuppressFinalize(this);
     }
+
+    private protected abstract SdtsAudioRange? FindAudioRange(FileStream stream);
+
+    /// <summary>A stream that owns <paramref name="stream"/>, or null after disposing it.</summary>
+    private protected abstract Stream? OpenAudio(FileStream stream);
 
     private protected TagLib.File TagFile => _file;
 

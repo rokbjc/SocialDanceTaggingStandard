@@ -110,7 +110,7 @@ sibling `js/`, … folders, and the spec stays language-neutral. Folder, `.cspro
 | `SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp). The `SdtsFile` typed gateway reads/writes a whole SDTS record (SDTS TXXX fields + standard frames + audio + arbitrary TXXX) without naming a TagLib type; low-level `ISdtsSource` frame sources remain for advanced use. |
 | `SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4` | MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`: `SdtsFile.OpenMp4`. Fragmented files are read-only. |
 | `SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus`, `.ogg` and `.flac`: `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`. |
-| `SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files` | opens any of these files without naming its format: `SdtsFile.Open`, `SdtsFile.Edit`, and `AudioFileFormats`, to which a consumer adds its own formats and record type. |
+| `SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files` | opens any of these files without naming its format: `SdtsFile.Open`, `SdtsFile.Edit`, and `AudioFileFormats`, to which a consumer adds its own formats and record type; `SdtsAudioDigest` hashes the audio without tags. |
 | `SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3 (`COMM:Songs-DB_*`), MP4, Ogg and FLAC files |
 
 ## Extending with private tags (downstream)

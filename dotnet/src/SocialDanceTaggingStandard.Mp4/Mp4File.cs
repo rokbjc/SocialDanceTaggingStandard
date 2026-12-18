@@ -9,7 +9,7 @@ namespace SocialDanceTaggingStandard.Mp4;
 /// exactly one <c>data</c> atom, because some tools keep only the first one. Changes stay in memory until
 /// <see cref="Save"/>.
 /// </summary>
-public sealed class Mp4File : ISdtsContainer
+public sealed class Mp4File : ISdtsContainer, ISdtsAudioData
 {
     private static readonly Mp4AtomType CommentAtom = new("©cmt");
     private static readonly Mp4AtomType NumericGenreAtom = new("gnre");
@@ -244,6 +244,21 @@ public sealed class Mp4File : ISdtsContainer
         // access opens it again.
         _file = null;
         file.Dispose();
+    }
+
+    /// <summary>The whole <c>mdat</c> box, header included. Null for a file with more than one <c>mdat</c> box and for a
+    /// fragmented file, whose audio is spread over several boxes.</summary>
+    public SdtsAudioRange? FindAudioRange()
+    {
+        ObjectDisposedException.ThrowIf(_isDisposed, this);
+        return AudioFileBytes.Find(File, stream => Mp4AudioLayout.Find(File, stream));
+    }
+
+    /// <inheritdoc />
+    public Stream? OpenAudio()
+    {
+        ObjectDisposedException.ThrowIf(_isDisposed, this);
+        return AudioFileBytes.Open(File, stream => AudioFileBytes.OpenRange(stream, Mp4AudioLayout.Find(File, stream)));
     }
 
     /// <inheritdoc />

@@ -6,6 +6,22 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- **Audio range and audio digest.** `ISdtsAudioData` (`FindAudioRange()`, `OpenAudio()`) and `SdtsAudioRange` in
+  `SocialDanceTaggingStandard.Id3`, implemented by `Id3File`, `Mp4File` and `VorbisCommentFile` (`OggFile`, `FlacFile`):
+  the byte range of the audio without tags and a read-only stream of it. `SdtsAudioDigest.Compute(ISdtsContainer)` in
+  `SocialDanceTaggingStandard.Files` returns a SHA-256 digest that a tag-only change leaves unchanged: `sha256:` over the
+  audio range of MP3, MP4 and FLAC, `sha256-packets:` over the audio packets of Ogg (Opus and Vorbis), because a writer
+  renumbers Ogg pages on a tag change. `ComputeWhole` and `ComputeSampled` (`sha256-sampled:`, for an uncompressed range
+  over 16 MiB) serve a consumer's own containers. The result is null when the audio cannot be told apart from the
+  metadata. An MP3 without any tag is all audio, so its digest covers the whole file and stays the same after a first
+  save adds tags. A `sha256:` value on an Ogg file is the older form over the audio pages (`ComputeWhole` over
+  `FindAudioRange()`), which a tag change can alter; a consumer checks it that way and replaces it with the
+  `sha256-packets:` value. A FLAC file's trailing APEv2, ID3v2 and ID3v1 tags are found in any order and number, as
+  TagLib finds them, and an APEv2 tag in front of the stream is skipped like an ID3v2 tag.
+- The private frames `TXXX:FS_AUDIO_HASH` (the audio digest) and `TXXX:FS_DUPLICATE_GROUP` (duplicate grouping) in the
+  catalog of private frames.
+
 ## [0.2.0-beta.2] - 2026-12-14
 
 ### Changed

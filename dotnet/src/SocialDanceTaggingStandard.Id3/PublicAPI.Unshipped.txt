@@ -1,1 +1,18 @@
 #nullable enable
+SocialDanceTaggingStandard.Id3.Id3File.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
+SocialDanceTaggingStandard.Id3.Id3File.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Id3.ISdtsAudioData
+SocialDanceTaggingStandard.Id3.ISdtsAudioData.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
+SocialDanceTaggingStandard.Id3.ISdtsAudioData.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Id3.SdtsAudioRange
+SocialDanceTaggingStandard.Id3.SdtsAudioRange.End.get -> long
+SocialDanceTaggingStandard.Id3.SdtsAudioRange.Equals(SocialDanceTaggingStandard.Id3.SdtsAudioRange other) -> bool
+SocialDanceTaggingStandard.Id3.SdtsAudioRange.Length.get -> long
+SocialDanceTaggingStandard.Id3.SdtsAudioRange.SdtsAudioRange() -> void
+SocialDanceTaggingStandard.Id3.SdtsAudioRange.SdtsAudioRange(long start, long end) -> void
+SocialDanceTaggingStandard.Id3.SdtsAudioRange.Start.get -> long
+override SocialDanceTaggingStandard.Id3.SdtsAudioRange.GetHashCode() -> int
+static SocialDanceTaggingStandard.Id3.SdtsAudioRange.operator !=(SocialDanceTaggingStandard.Id3.SdtsAudioRange left, SocialDanceTaggingStandard.Id3.SdtsAudioRange right) -> bool
+static SocialDanceTaggingStandard.Id3.SdtsAudioRange.operator ==(SocialDanceTaggingStandard.Id3.SdtsAudioRange left, SocialDanceTaggingStandard.Id3.SdtsAudioRange right) -> bool
+~override SocialDanceTaggingStandard.Id3.SdtsAudioRange.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Id3.SdtsAudioRange.ToString() -> string

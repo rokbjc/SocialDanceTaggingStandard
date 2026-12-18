@@ -188,6 +188,17 @@
     dotnet/src/SocialDanceTaggingStandard.Vorbis/FlacFile.cs; FlacFileTests passed on 2026-12-13.
   source: requirements/library.md
 
+- id: LIB-F-19
+  kind: requirement
+  title: A consumer gets the audio range, an audio stream and a retag-invariant audio digest without TagLib
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsAudioData.cs and SdtsAudioRange.cs,
+    dotnet/src/SocialDanceTaggingStandard.Files/SdtsAudioDigest.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Files.Tests/SdtsAudioDigestTests.cs and ConsumerAudioDigest.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/SdtsAudioRangeTests.cs.
+  source: requirements/library.md
+
 - id: LIB-N-01
   kind: requirement
   title: The generated compile-time catalogs agree with the runtime-loaded vocabulary value for value

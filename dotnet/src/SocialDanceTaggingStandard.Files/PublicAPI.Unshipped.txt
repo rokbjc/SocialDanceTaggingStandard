@@ -1,1 +1,11 @@
 #nullable enable
+const SocialDanceTaggingStandard.Files.SdtsAudioDigest.PacketsPrefix = "sha256-packets:" -> string!
+const SocialDanceTaggingStandard.Files.SdtsAudioDigest.SampleBlockBytes = 65536 -> int
+const SocialDanceTaggingStandard.Files.SdtsAudioDigest.SampleBlockCount = 32 -> int
+const SocialDanceTaggingStandard.Files.SdtsAudioDigest.SampledPrefix = "sha256-sampled:" -> string!
+const SocialDanceTaggingStandard.Files.SdtsAudioDigest.SampleThresholdBytes = 16777216 -> long
+const SocialDanceTaggingStandard.Files.SdtsAudioDigest.WholePrefix = "sha256:" -> string!
+SocialDanceTaggingStandard.Files.SdtsAudioDigest
+static SocialDanceTaggingStandard.Files.SdtsAudioDigest.Compute(SocialDanceTaggingStandard.Id3.ISdtsContainer! container) -> string?
+static SocialDanceTaggingStandard.Files.SdtsAudioDigest.ComputeSampled(System.IO.Stream! audio, long start, long end) -> string?
+static SocialDanceTaggingStandard.Files.SdtsAudioDigest.ComputeWhole(System.IO.Stream! audio) -> string!

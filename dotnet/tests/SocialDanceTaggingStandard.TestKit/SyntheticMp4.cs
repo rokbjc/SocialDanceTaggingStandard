@@ -20,25 +20,25 @@ public static class SyntheticMp4
     /// <summary>Writes ftyp, moov, optional boxes and mdat, with <c>stco</c> pointing at <see cref="Audio"/>.</summary>
     public static void Write(FileInfo file, byte[][] movieBoxes, byte[][] trackBoxes, byte[][] boxesBeforeAudio)
     {
-        byte[] Movie(uint audioOffset) => Box("moov",
+        byte[] type = FileType();
+        int audioStart = type.Length + Movie(0, movieBoxes, trackBoxes).Length + boxesBeforeAudio.Sum(box => box.Length) + HeaderLength;
+        byte[] content =
         [
-            Box("mvhd", [.. new byte[12], .. UInt(TicksPerSecond), .. UInt((uint)Duration.TotalSeconds * TicksPerSecond), .. new byte[80]]),
-            Box("trak",
-            [
-                Box("mdia", [Box("minf", [Box("stbl", [Box("stco", [.. UInt(0), .. UInt(1), .. UInt(audioOffset)])])])]),
-                .. trackBoxes,
-            ]),
-            .. movieBoxes,
-        ]);
-
-        byte[] type = Box("ftyp", Encoding.ASCII.GetBytes("M4A \0\0\0\0"));
-        int audioStart = type.Length + Movie(0).Length + boxesBeforeAudio.Sum(box => box.Length) + HeaderLength;
-        byte[] content = [.. type, .. Movie((uint)audioStart), .. boxesBeforeAudio.SelectMany(box => box), .. Box("mdat", Audio)];
+            .. type, .. Movie((uint)audioStart, movieBoxes, trackBoxes), .. boxesBeforeAudio.SelectMany(box => box), .. Box("mdat", Audio),
+        ];
         File.WriteAllBytes(file.FullName, content);
     }
 
     public static void Write(FileInfo file, params byte[][] items) =>
         Write(file, items.Length == 0 ? [] : [UserData(items)], [], []);
+
+    /// <summary>Writes ftyp, mdat and then moov, the layout of a file that is not optimized for streaming.</summary>
+    public static void WriteMovieLast(FileInfo file, params byte[][] items)
+    {
+        byte[] type = FileType();
+        byte[] movie = Movie((uint)(type.Length + HeaderLength), items.Length == 0 ? [] : [UserData(items)], []);
+        File.WriteAllBytes(file.FullName, [.. type, .. Box("mdat", Audio), .. movie]);
+    }
 
     public static byte[] UserData(params byte[][] items) =>
         Box("udta", [Box("meta", [.. UInt(0), .. Box("hdlr", new byte[25]), .. Box("ilst", items)])]);
@@ -100,6 +100,19 @@ public static class SyntheticMp4
         int offset = (int)BinaryPrimitives.ReadUInt32BigEndian(payload.AsSpan(ChunkTableHeaderLength));
         return content[offset..(offset + Audio.Length)];
     }
+
+    private static byte[] FileType() => Box("ftyp", Encoding.ASCII.GetBytes("M4A \0\0\0\0"));
+
+    private static byte[] Movie(uint audioOffset, byte[][] movieBoxes, byte[][] trackBoxes) => Box("moov",
+    [
+        Box("mvhd", [.. new byte[12], .. UInt(TicksPerSecond), .. UInt((uint)Duration.TotalSeconds * TicksPerSecond), .. new byte[80]]),
+        Box("trak",
+        [
+            Box("mdia", [Box("minf", [Box("stbl", [Box("stco", [.. UInt(0), .. UInt(1), .. UInt(audioOffset)])])])]),
+            .. trackBoxes,
+        ]),
+        .. movieBoxes,
+    ]);
 
     private static IReadOnlyList<(string Type, byte[] Payload)> Children(byte[] content)
     {
