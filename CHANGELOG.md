@@ -6,7 +6,7 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
-## [0.3.0-beta.1] - 2026-12-18
+## [0.3.0-beta.2] - 2026-12-18
 
 ### Added
 - **Audio range and audio digest.** `ISdtsAudioData` (`FindAudioRange()`, `OpenAudio()`) and `SdtsAudioRange` in
