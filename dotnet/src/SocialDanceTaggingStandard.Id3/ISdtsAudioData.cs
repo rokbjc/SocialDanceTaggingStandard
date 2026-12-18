@@ -3,9 +3,10 @@ namespace SocialDanceTaggingStandard.Id3;
 /// <summary>
 /// The audio of a file apart from its tags, read from the file as it is on disk now: changes not yet saved are not
 /// seen, and a call before or after <see cref="ISdtsContainer.Save"/> on the same instance reads what is on disk at
-/// that moment. A member of a disposed container throws <see cref="ObjectDisposedException"/>; a file that another
-/// process holds open for writing throws <see cref="IOException"/>. Unknown is null, never the whole file in place of
-/// the audio.
+/// that moment. A member of a disposed container throws <see cref="ObjectDisposedException"/>. The file is opened for
+/// reading with read sharing, so a file that another handle locks throws <see cref="IOException"/>: on Windows a handle
+/// with write access or without read sharing, on Linux and macOS only an exclusive one (<see cref="FileShare.None"/>),
+/// because .NET locks there are advisory. Unknown is null, never the whole file in place of the audio.
 /// </summary>
 /// <remarks>Separate from <see cref="ISdtsContainer"/>, so a consumer's own container does not have to implement
 /// it.</remarks>

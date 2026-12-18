@@ -61,6 +61,59 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
         Assert.Equal("bpm:1; genre:2", read.UserText.Get(MmNamedColumns.Custom10));
     }
 
+    // MediaMonkey 5 writes and reads only the exact upper-case names under this mean; it neither reads nor removes
+    // an atom of another case or under another mean.
+    private const string MediaMonkeyMean = "com.apple.iTunes";
+
+    [Fact]
+    public void Mp4_ColumnsAsMediaMonkeyWritesThem_ReadBack()
+    {
+        var file = new FileInfo(Path.Join(_directory.FullName, "song.m4a"));
+        SyntheticMp4.Write(
+            file,
+            SyntheticMp4.Freeform(MediaMonkeyMean, "OCCASION", "LH"),
+            SyntheticMp4.Freeform(MediaMonkeyMean, "CUSTOM3", "Instrumental"),
+            SyntheticMp4.Freeform(MediaMonkeyMean, "CUSTOM8", "Live"),
+            SyntheticMp4.Freeform(MediaMonkeyMean, "CUSTOM10", "bpm:1"));
+
+        using var mp4 = new Mp4File(file);
+
+        Assert.Equal(MediaMonkeyMean, Mp4FreeformName.Mean);
+        Assert.Equal("LH", mp4.UserText.Get(MmNamedColumns.Occasion));
+        Assert.Equal("Instrumental", mp4.UserText.Get(MmNamedColumns.Custom3));
+        Assert.Equal("Live", mp4.UserText.Get(MmNamedColumns.Custom8));
+        Assert.Equal("bpm:1", mp4.UserText.Get(MmNamedColumns.Custom10));
+    }
+
+    [Fact]
+    public void Mp4_AtomsOfAnotherCaseOrMean_AreNotColumns_AndSurviveAWrite()
+    {
+        var file = new FileInfo(Path.Join(_directory.FullName, "song.m4a"));
+        SyntheticMp4.Write(
+            file,
+            SyntheticMp4.Freeform(MediaMonkeyMean, "occasion", "lower"),
+            SyntheticMp4.Freeform(MediaMonkeyMean, "Custom3", "mixed"),
+            SyntheticMp4.Freeform(MediaMonkeyMean, "CUSTOM3", "upper"),
+            SyntheticMp4.Freeform("com.mediamonkey", "CUSTOM4", "other mean"));
+
+        using (var mp4 = new Mp4File(file))
+        {
+            Assert.Null(mp4.UserText.Get(MmNamedColumns.Occasion));
+            Assert.Equal("upper", mp4.UserText.Get(MmNamedColumns.Custom3));
+            Assert.Null(mp4.UserText.Get(MmNamedColumns.Custom4));
+
+            mp4.UserText.Set(MmNamedColumns.Occasion, "LH");
+            mp4.UserText.Set(MmNamedColumns.Custom3, "Vocal");
+            mp4.Save();
+        }
+
+        Assert.Equal([["LH"]], SyntheticMp4.ReadFreeform(file, "OCCASION"));
+        Assert.Equal([["lower"]], SyntheticMp4.ReadFreeform(file, "occasion"));
+        Assert.Equal([["Vocal"]], SyntheticMp4.ReadFreeform(file, "CUSTOM3"));
+        Assert.Equal([["mixed"]], SyntheticMp4.ReadFreeform(file, "Custom3"));
+        Assert.Equal([["other mean"]], SyntheticMp4.ReadFreeform(file, "CUSTOM4"));
+    }
+
     [Fact]
     public void Mp4_ExportsAndImportsMediaMonkeyColumns()
     {

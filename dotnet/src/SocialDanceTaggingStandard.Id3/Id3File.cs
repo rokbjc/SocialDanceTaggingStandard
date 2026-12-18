@@ -31,8 +31,8 @@ public sealed class Id3File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     private bool _isDisposed;
 
     /// <summary>Opens <paramref name="file"/> for tag read/write and ensures an ID3v2 tag exists. Bytes that are not MPEG
-    /// audio with readable tags throw <see cref="SdtsUnreadableFileException"/>; a file that another process holds open for
-    /// writing throws <see cref="IOException"/>.</summary>
+    /// audio with readable tags throw <see cref="SdtsUnreadableFileException"/>; a locked file throws
+    /// <see cref="IOException"/>, as <see cref="ISdtsAudioData"/> tells.</summary>
     public Id3File(FileInfo file)
         : this(file, ReadStyle.Average)
     {

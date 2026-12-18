@@ -9,8 +9,8 @@ public sealed class OggFile : VorbisCommentFile
     private const int BitsPerByte = 8;
 
     /// <summary>Opens <paramref name="file"/> for tag reading and writing. Bytes that are not an Ogg stream with Vorbis
-    /// comments throw <see cref="SdtsUnreadableFileException"/>; a file that another process holds open for writing
-    /// throws <see cref="IOException"/>.</summary>
+    /// comments throw <see cref="SdtsUnreadableFileException"/>; a locked file throws <see cref="IOException"/>, as
+    /// <see cref="ISdtsAudioData"/> tells.</summary>
     public OggFile(FileInfo file)
         : this(file, TagLib.ReadStyle.Average)
     {

@@ -237,18 +237,6 @@ public sealed class Mp4FileTests : IDisposable
     }
 
     [Fact]
-    public void FragmentedFile_IsReadable_ButRefusesToSave()
-    {
-        SyntheticMp4.Write(_file, [SyntheticMp4.UserData(SyntheticMp4.Freeform(Mean, "SDTS_DANCES", "Balboa"))], [], [SyntheticMp4.Empty("moof")]);
-        byte[] before = File.ReadAllBytes(_file.FullName);
-        using SdtsFile sdts = SdtsFile.OpenMp4(_file);
-
-        Assert.Equal(["Balboa"], sdts.Dances);
-        Assert.Throws<NotSupportedException>(sdts.Save);
-        Assert.Equal(before, File.ReadAllBytes(_file.FullName));
-    }
-
-    [Fact]
     public void IsFragmented_IsTrue_ForAFileWithAMovieFragment()
     {
         SyntheticMp4.Write(_file, [SyntheticMp4.UserData()], [], [SyntheticMp4.Empty("moof")]);

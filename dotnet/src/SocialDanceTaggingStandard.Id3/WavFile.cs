@@ -40,8 +40,8 @@ public sealed class WavFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     private bool _isDisposed;
 
     /// <summary>Reads <paramref name="file"/>. A file that is not RIFF WAVE (RIFX and RF64 are not) or whose ID3 chunk
-    /// is not an ID3v2 tag throws <see cref="SdtsUnreadableFileException"/>; a file another process holds open for
-    /// writing throws <see cref="IOException"/>. A missing <c>fmt </c> chunk leaves the audio properties unknown.</summary>
+    /// is not an ID3v2 tag throws <see cref="SdtsUnreadableFileException"/>; a locked file throws
+    /// <see cref="IOException"/>, as <see cref="ISdtsAudioData"/> tells. A missing <c>fmt </c> chunk leaves the audio properties unknown.</summary>
     public WavFile(FileInfo file)
         : this(file, readsAudioProperties: true)
     {

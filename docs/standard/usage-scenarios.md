@@ -570,9 +570,9 @@ the codec, channels and bits per sample (`ISdtsStreamFacts`).
 `Rating` is a POPM byte on every container. MP4, Ogg and FLAC files store half-star steps, so a byte between two steps
 reads back as the byte of the nearest step.
 
-**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`, and
-`Mp4File.IsFragmented` tells it in advance. WAV and AIFF files are read-only. Only
-MP3 has a home for a comment with a description; writing one elsewhere throws the same exception. An `SDTS_*` value in an
+**Gaps.** A fragmented MP4 (a streaming download, `Mp4File.IsFragmented`) is written with its fragment offsets moved,
+but its audio range is unknown, so `SdtsAudioDigest` returns null for it. WAV and AIFF files are read-only. Only
+MP3 has a home for a comment with a description; writing one elsewhere throws `NotSupportedException`. An `SDTS_*` value in an
 ID3 tag at the start of a FLAC file is not read. Code that saves through TagLib# itself must call
 `SaveKeepingMusicianCredits()` instead of `Save()`, because TagLib# 2.3.0 drops the `TMCL` frame.
 

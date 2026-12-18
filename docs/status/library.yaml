@@ -138,10 +138,12 @@
 - id: LIB-F-13
   kind: requirement
   title: The MP4 binding reads and writes a whole SDTS record through SdtsFile and names no TagLib type
-  status: proven
+  status: met
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs; Mp4FileTests passed on 2026-12-13;
-    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
+    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type;
+    the fragmented-file clause: dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4FragmentOffsets.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4FragmentedSaveTests.cs (not yet run by the pipeline).
   source: requirements/library.md
 
 - id: LIB-F-14

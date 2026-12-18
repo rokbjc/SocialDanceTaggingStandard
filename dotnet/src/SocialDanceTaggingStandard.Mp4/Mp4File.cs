@@ -7,7 +7,7 @@ namespace SocialDanceTaggingStandard.Mp4;
 /// <summary>
 /// The MP4 implementation of <see cref="ISdtsContainer"/> (<c>.m4a</c>, <c>.m4b</c>, <c>.mp4</c>). Every value goes to
 /// exactly one <c>data</c> atom, because some tools keep only the first one. Changes stay in memory until
-/// <see cref="Save"/>.
+/// <see cref="Save()"/>.
 /// </summary>
 public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, ISdtsKeyAndGain, ISdtsLyrics
 {
@@ -23,8 +23,8 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     private bool _isDisposed;
 
     /// <summary>Opens <paramref name="file"/> for tag reading and writing. Bytes that are not an MP4 file throw
-    /// <see cref="SdtsUnreadableFileException"/>; a file that another process holds open for writing throws
-    /// <see cref="IOException"/>.</summary>
+    /// <see cref="SdtsUnreadableFileException"/>; a locked file throws <see cref="IOException"/>, as
+    /// <see cref="ISdtsAudioData"/> tells.</summary>
     public Mp4File(FileInfo file)
         : this(file, TagLib.ReadStyle.Average)
     {
@@ -268,27 +268,43 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     /// <inheritdoc />
     public int SampleRate => Opened.Properties?.AudioSampleRate ?? 0;
 
-    /// <summary>True when the file holds a movie fragment (<c>moof</c>) box at its top level. Such a file reads, but
-    /// <see cref="Save"/> refuses it.</summary>
+    /// <summary>True when the file holds a movie fragment (<c>moof</c>) box at its top level. <see cref="Save()"/> then
+    /// also moves the absolute offsets of the fragments, and <see cref="FindAudioRange"/> returns null.</summary>
     public bool IsFragmented => Opened.IsFragmented;
 
-    /// <summary>Writes the tags to the file. A fragmented file throws <see cref="NotSupportedException"/>, because
-    /// moving its audio would break playback; remux it to a plain MP4 first.</summary>
-    public void Save()
+    /// <summary>
+    /// Writes the tags to the file, holding it exclusively while it writes. When the movie box changes size, a fragmented
+    /// file also gets every <c>tfhd</c> base data offset and <c>tfra</c> fragment offset moved with the box its data or
+    /// fragment lies in. A fragmented file whose offsets cannot be kept is refused before anything is written:
+    /// <see cref="SdtsUnreadableFileException"/> for boxes or offsets that do not fit the file,
+    /// <see cref="NotSupportedException"/> for a layout the move does not cover (not exactly one movie box, a <c>sidx</c>
+    /// before it, an offset or fragment data in it, the data of one track fragment on both sides of it, a tag list in a
+    /// <c>udta</c> outside it). When a moved offset does not fit its field (a 32-bit <c>tfra</c> offset), the save is
+    /// undone and <see cref="NotSupportedException"/> follows, the file as it was. <see cref="InvalidOperationException"/>
+    /// means that TagLib changed a top-level box other than the movie box: the tags are written and the fragment offsets
+    /// are not, so the file may not play. No layout that passes the checks above is known to reach it with TagLib# 2.3.0.
+    /// After a refusal before writing, the changes stay in memory; once writing has started, the next access reads the
+    /// file again.
+    /// </summary>
+    public void Save() => Save(Mp4FragmentOffsets.NarrowOffsetLimit);
+
+    /// <summary><see cref="Save()"/> with a lower limit for a 32-bit <c>tfra</c> offset, so that a test reaches the
+    /// limit without a 4 GiB file.</summary>
+    internal void Save(long narrowOffsetLimit)
     {
         Mp4TagFile file = Opened;
-        if (file.IsFragmented)
+        try
         {
-            throw new NotSupportedException(
-                $"'{File.FullName}' is a fragmented MP4; its tags cannot be written. Remux it first (for example ffmpeg -c copy).");
+            file.SaveTags(narrowOffsetLimit);
         }
-
-        file.Save();
-
-        // TagLib keeps the box positions from the time of reading, so a second save would damage the file. The next
-        // access opens it again.
-        _file = null;
-        file.Dispose();
+        finally
+        {
+            if (file.HasStartedWriting)
+            {
+                _file = null;
+                file.Dispose();
+            }
+        }
     }
 
     /// <summary>The whole <c>mdat</c> box, header included. Null for a file with more than one <c>mdat</c> box and for a

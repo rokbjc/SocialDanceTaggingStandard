@@ -31,4 +31,8 @@
     <Compile Include="..\Shared\**\*.cs" LinkBase="Shared" />
   </ItemGroup>
 
+  <ItemGroup>
+    <InternalsVisibleTo Include="SocialDanceTaggingStandard.Mp4.Tests" />
+  </ItemGroup>
+
 </Project>

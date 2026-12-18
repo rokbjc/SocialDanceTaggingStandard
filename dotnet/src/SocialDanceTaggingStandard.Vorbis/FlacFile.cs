@@ -20,8 +20,8 @@ public sealed class FlacFile : VorbisCommentFile, ISdtsId3Tagged
     private const string TagLibRoleField = "ARTISTROLE";
 
     /// <summary>Opens <paramref name="file"/> for tag reading and writing. Bytes that are not a FLAC stream throw
-    /// <see cref="SdtsUnreadableFileException"/>; a file that another process holds open for writing throws
-    /// <see cref="IOException"/>.</summary>
+    /// <see cref="SdtsUnreadableFileException"/>; a locked file throws <see cref="IOException"/>, as
+    /// <see cref="ISdtsAudioData"/> tells.</summary>
     public FlacFile(FileInfo file)
         : this(file, ReadStyle.Average)
     {

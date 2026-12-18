@@ -6,6 +6,24 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.3.0-beta.4] - 2026-12-18
+
+### Changed
+- **Fragmented MP4 is writable.** `Mp4File.Save` no longer throws `NotSupportedException` for a fragmented file. When the
+  movie box changes size, it moves every absolute offset that TagLib leaves behind: the `base_data_offset` of each `tfhd`
+  and the `moof_offset` of each `tfra` entry. A `moof_offset` moves by the shift of the top-level box it points into, a
+  `base_data_offset` by the shift of the box its data lies in (the base plus the `trun` data offset). A file whose
+  offsets a save could not keep is refused before anything is written: `SdtsUnreadableFileException` for boxes or
+  offsets that do not fit the file, `NotSupportedException` for more or fewer than one movie box, a `sidx` before it, an
+  offset or fragment data in it, the data of one track fragment on both sides of it, or a tag list in a `udta` outside
+  it. A 32-bit `tfra` offset that cannot hold its moved value undoes the save and throws `NotSupportedException`, the
+  file as it was. `InvalidOperationException` means that TagLib changed a top-level box other than the movie box: the
+  tags are written and the fragment offsets are not; no layout that passes the checks is known to reach it with
+  TagLib# 2.3.0. `Save` holds the file exclusively from the read of the offsets to the last write.
+  `FindAudioRange` stays null for a fragmented file.
+- The docs of the openers and of `ISdtsAudioData` say which lock makes an open throw `IOException`: on Windows another
+  handle with write access or without read sharing, on Linux and macOS only an exclusive one (`FileShare.None`).
+
 ## [0.3.0-beta.3] - 2026-12-18
 
 ### Added

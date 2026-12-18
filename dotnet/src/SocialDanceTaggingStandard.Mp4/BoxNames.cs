@@ -9,5 +9,6 @@ internal static class BoxNames
     internal static readonly ByteVector Freeform = "----";
     internal static readonly ByteVector Mean = "mean";
     internal static readonly ByteVector Name = "name";
+    internal static readonly ByteVector Movie = "moov";
     internal static readonly ByteVector MovieFragment = "moof";
 }

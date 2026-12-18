@@ -28,8 +28,8 @@ public sealed class AiffFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts,
     private bool _isDisposed;
 
     /// <summary>Reads <paramref name="file"/>. A file that is not FORM AIFF or whose ID3 chunk is not an ID3v2 tag
-    /// throws <see cref="SdtsUnreadableFileException"/>; a file another process holds open for writing throws
-    /// <see cref="IOException"/>. A missing <c>COMM</c> chunk, or one whose sample rate is below 1 Hz, leaves the audio
+    /// throws <see cref="SdtsUnreadableFileException"/>; a locked file throws <see cref="IOException"/>, as
+    /// <see cref="ISdtsAudioData"/> tells. A missing <c>COMM</c> chunk, or one whose sample rate is below 1 Hz, leaves the audio
     /// properties unknown.</summary>
     public AiffFile(FileInfo file)
         : this(file, readsAudioProperties: true)
