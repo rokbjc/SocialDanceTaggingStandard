@@ -41,6 +41,13 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 | LIB-F-17 | MUST | A consumer opens, edits and saves any supported file without naming its format, and adds its own formats and its own record type without changing the library or affecting other users of it. | `AudioFileFormatsTests`. |
 | LIB-F-18 | MUST | The `.Vorbis` binding reads and writes a complete SDTS record in `.flac` files as in `.ogg` files; audio, pictures and every foreign metadata block stay unchanged. | `FlacFileTests`. |
 | LIB-F-19 | MUST | A consumer gets the audio byte range and a read-only stream of the audio of an opened MP3, MP4, FLAC or Ogg file (`ISdtsAudioData`), and an audio digest that a tag-only change leaves unchanged (`SdtsAudioDigest`), without naming a `TagLib` type. When the audio cannot be told apart from the metadata, range, stream and digest are unknown (null), never the whole file in place of the audio; an MP3 without any tag is all audio, so its range is the whole file. | `SdtsAudioDigestTests` (incl. equality with the consumer's own digest, `ConsumerAudioDigest`), `SdtsAudioRangeTests`. |
+| LIB-F-20 | MUST | `.wav` and `.aif`/`.aiff` files open read-only through `AudioFileFormats.Default` (`WavFile`, `AiffFile`): the tag of the ID3 chunk, in WAV with the RIFF `INFO` values where it leaves a field empty, the audio properties, and the audio range and digest (`sha256-data:` over the WAV `data` payload, `sha256:` over the AIFF sound data). `Edit` refuses a read-only format before it opens the file, and `Save` throws. A damaged or missing format or sound chunk leaves the properties or the range unknown, but the file opens. | `WavFileTests`, `AiffFileTests`, `ReadOnlyFormatTests`. |
+| LIB-F-21 | MUST | Every container reports the stream facts of its audio (`ISdtsStreamFacts`): codec, container, channels, bits per sample of a lossless codec, and a description, without naming a `TagLib` type; a codec it cannot tell is `Unknown`, never a guess from the file extension. | `StreamFactsTests`, `Mp4KeyLyricsAndFactsTests`, `VorbisKeyLyricsAndFactsTests`. |
+| LIB-F-22 | MUST | A consumer reads, writes, copies and removes the frames of an ID3v2 tag (text, `TXXX`, `COMM`, `USLT`, `PRIV`, `POPM`) through `Id3Tag` and `ISdtsId3Tagged` in MP3, WAV, AIFF and FLAC files, with the taxonomy accessors of `Id3TaxonomyExtensions` as `Id3Tag` members, without referencing TagLibSharp. | `Id3TagTests`, `Id3FallbackTagTests`; `ConsumerTests` (`Id3FramesWithoutTagLibTests`) compiles without a TagLibSharp reference. |
+| LIB-F-23 | MUST | Opening a file tells its outcome without a `TagLib` exception: `AudioFileFormats.Load` and `LoadTagsOnly` return opened, unsupported, missing, damaged or timed out within a parse budget; a locked or denied file throws its `IOException` or `UnauthorizedAccessException`; every container constructor throws `SdtsUnreadableFileException` for bytes that are not its format. `OpenTagsOnly` reads and saves the tags without parsing the audio, and an ID3v2.2 or ID3v2.3 tag reads the same in every container that carries ID3. | `AudioOpenTests`, `LegacyId3TextTests`. |
+| LIB-F-24 | MUST | Saving an ID3v2 tag keeps what it did not change: a stored ID3v2.4 frame whose value is unchanged is written back byte for byte, a Latin-1 frame keeps Latin-1 while its text fits and is widened to UTF-8 instead of losing a letter, and a frame that cannot be parsed or has size 0 does not stop the save. | `Id3TagSaveTests`. |
+| LIB-F-25 | MUST | Every container reads and writes the initial key and the lyrics and reads the ReplayGain track gain as a typed `Decibels` value (`ISdtsKeyAndGain`, `ISdtsLyrics`), each in the home a player reads it from; a FLAC file falls back to its ID3 tag field by field. | `Id3KeyAndLyricsTests`, `Mp4KeyLyricsAndFactsTests`, `VorbisKeyLyricsAndFactsTests`, `DecibelsTests`. |
+| LIB-F-26 | MUST | The user-text source of an MP3, MP4, Ogg or FLAC file lists the keys it holds in file order (`ISdtsKeyedSource`), `Mp4File.IsFragmented` tells in advance that `Save` refuses a file, and `MmNamedColumns` names every MediaMonkey comment column, `CUSTOM8` and `CUSTOM10` included. | `Mp4FileTests`, `VorbisKeyLyricsAndFactsTests`, `Id3TagTests`, `MediaMonkeyNamedColumnTests`. |
 
 ## 3. Non-functional requirements (ISO/IEC 25010)
 
@@ -64,7 +71,9 @@ These do not apply to an offline reference library and are excluded so the docum
 
 - **Audio analysis / beat-grid / key detection / playback**: the private `FS_*` analysis caches stay in
   the consumer; the library moves tags, it does not analyse audio. The audio digest of LIB-F-19 is not
-  analysis: it hashes the stored bytes (or Ogg packets) of the audio and never decodes them.
+  analysis: it hashes the stored bytes (or Ogg packets) of the audio and never decodes them. The stream facts of
+  LIB-F-21 come from the container headers, and the key and ReplayGain gain of LIB-F-25 are read from tags, never
+  computed.
 - **UI / rendering**: the docs site is separate; the library is headless.
 - **Server, multi-tenancy, authentication/authorization, high-availability/uptime SLAs, horizontal
   scaling, concurrency at scale**: there is no service; the library is a single-process dependency.
@@ -93,6 +102,7 @@ The release gate is the conjunction of these (all MUST hold; each is one of the 
 | LIB-F-04..07, LIB-N-03 | The consumer's `Audio.Tests` (round-trip / sync) |
 | LIB-F-13..15 | `dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests`, `.Vorbis.Tests`, `.MediaMonkey.Tests` |
 | LIB-F-19 | `dotnet/tests/SocialDanceTaggingStandard.Files.Tests` (`SdtsAudioDigestTests`), `.Id3.Tests` (`SdtsAudioRangeTests`) |
+| LIB-F-20..26 | `dotnet/tests/SocialDanceTaggingStandard.Id3.Tests`, `.Files.Tests`, `.Mp4.Tests`, `.Vorbis.Tests`, `.MediaMonkey.Tests`, `.ConsumerTests` (no TagLibSharp reference) |
 | LIB-F-03/08/10, LIB-N-06 | CI dotnet + data jobs; `git grep` / code-review gate |
 | LIB-N-02/07/10 | `*.csproj` (TFMs, deps, package metadata); CI matrix (Linux+Windows) |
 | LIB-N-08, LIB-N-09 | `NOTICE.md`; public-API review at release |

@@ -1,3 +1,11 @@
 #nullable enable
 SocialDanceTaggingStandard.Mp4.Mp4File.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
 SocialDanceTaggingStandard.Mp4.Mp4File.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Mp4.Mp4File.InitialKey.get -> string?
+SocialDanceTaggingStandard.Mp4.Mp4File.InitialKey.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.Lyrics.get -> string?
+SocialDanceTaggingStandard.Mp4.Mp4File.Lyrics.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Mp4.Mp4File.StreamFacts.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+static SocialDanceTaggingStandard.Mp4.Mp4File.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Mp4.Mp4File!
+SocialDanceTaggingStandard.Mp4.Mp4File.IsFragmented.get -> bool

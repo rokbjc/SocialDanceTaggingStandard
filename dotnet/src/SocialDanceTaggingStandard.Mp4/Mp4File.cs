@@ -9,22 +9,34 @@ namespace SocialDanceTaggingStandard.Mp4;
 /// exactly one <c>data</c> atom, because some tools keep only the first one. Changes stay in memory until
 /// <see cref="Save"/>.
 /// </summary>
-public sealed class Mp4File : ISdtsContainer, ISdtsAudioData
+public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, ISdtsKeyAndGain, ISdtsLyrics
 {
     private static readonly Mp4AtomType CommentAtom = new("©cmt");
     private static readonly Mp4AtomType NumericGenreAtom = new("gnre");
+    private static readonly Mp4AtomType LyricsAtom = new("©lyr");
+    private static readonly Mp4FreeformName InitialKeyName = new("initialkey");
+    private static readonly Mp4FreeformName ReplayGainTrackGainName = new("REPLAYGAIN_TRACK_GAIN");
 
     private readonly CreditFields _credits;
+    private readonly TagLib.ReadStyle _style;
     private Mp4TagFile? _file;
     private bool _isDisposed;
 
-    /// <summary>Opens <paramref name="file"/> for tag reading and writing.</summary>
+    /// <summary>Opens <paramref name="file"/> for tag reading and writing. Bytes that are not an MP4 file throw
+    /// <see cref="SdtsUnreadableFileException"/>; a file that another process holds open for writing throws
+    /// <see cref="IOException"/>.</summary>
     public Mp4File(FileInfo file)
+        : this(file, TagLib.ReadStyle.Average)
+    {
+    }
+
+    private Mp4File(FileInfo file, TagLib.ReadStyle style)
     {
         ArgumentNullException.ThrowIfNull(file);
 
         File = file;
-        _file = new Mp4TagFile(file);
+        _style = style;
+        _file = Mp4TagFile.Open(file, style);
         UserText = new Mp4FreeformSource(this);
         Comments = new SingleCommentSource(this);
         _credits = new CreditFields(
@@ -39,12 +51,17 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData
         get
         {
             ObjectDisposedException.ThrowIf(_isDisposed, this);
-            return _file ??= new Mp4TagFile(File);
+            return _file ??= Mp4TagFile.Open(File, _style);
         }
     }
 
+    /// <summary>Opens <paramref name="file"/> like the constructor, but without reading the audio track: the tags are
+    /// read and can be saved, <see cref="Duration"/>, <see cref="AudioBitrate"/> and <see cref="SampleRate"/> are 0 and the
+    /// codec of the stream facts is unknown.</summary>
+    public static Mp4File OpenTagsOnly(FileInfo file) => new(file, TagLib.ReadStyle.None);
+
     /// <summary>The freeform atoms <c>----:com.apple.iTunes:NAME</c>, keyed by name: the home of <c>SDTS_*</c>,
-    /// private keys and the columns of MediaMonkey.</summary>
+    /// private keys and the columns of MediaMonkey. It is an <see cref="ISdtsKeyedSource"/>.</summary>
     public ISdtsSource UserText { get; }
 
     /// <summary>The single MP4 comment, under the empty key. Writing a comment with a description throws
@@ -215,6 +232,30 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData
         }
     }
 
+    /// <summary>The freeform atom <c>initialkey</c>, its name matched ignoring case, as TagLib matches it; several data
+    /// atoms read joined with <c>"; "</c>. A set writes the name in lower case, as TagLib does.</summary>
+    public string? InitialKey
+    {
+        get => ReadJoined(Items.ReadTextIgnoringCase(InitialKeyName));
+        set => Items.WriteTextIgnoringCase(InitialKeyName, string.IsNullOrWhiteSpace(value) ? null : value);
+    }
+
+    /// <inheritdoc />
+    public Decibels? ReplayGainTrackGain =>
+        Id3KeyFrames.Gain(Items.ReadTextIgnoringCase(ReplayGainTrackGainName).FirstOrDefault(text => !string.IsNullOrWhiteSpace(text)));
+
+    /// <summary>The <c>©lyr</c> atom; several data atoms read joined with <c>"; "</c>.</summary>
+    public string? Lyrics
+    {
+        get => ReadJoined(LyricsAtom);
+        set => Items.WriteText(LyricsAtom, string.IsNullOrWhiteSpace(value) ? null : value);
+    }
+
+    /// <summary>The audio sample entry of the movie: <c>alac</c> is ALAC with its sample size; <c>mp4a</c> is AAC or
+    /// MP3 by the object type of its <c>esds</c> descriptor, and AAC without one. Read from the file as it was opened
+    /// or last saved.</summary>
+    public SdtsStreamFacts StreamFacts => TagLibStreamFacts.Of(Opened);
+
     /// <inheritdoc />
     public FileInfo File { get; }
 
@@ -226,6 +267,10 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData
 
     /// <inheritdoc />
     public int SampleRate => Opened.Properties?.AudioSampleRate ?? 0;
+
+    /// <summary>True when the file holds a movie fragment (<c>moof</c>) box at its top level. Such a file reads, but
+    /// <see cref="Save"/> refuses it.</summary>
+    public bool IsFragmented => Opened.IsFragmented;
 
     /// <summary>Writes the tags to the file. A fragmented file throws <see cref="NotSupportedException"/>, because
     /// moving its audio would break playback; remux it to a plain MP4 first.</summary>
@@ -269,8 +314,10 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData
     }
 
     // A write replaces every data atom, so the caller has to see them all.
-    private string? ReadJoined(Mp4AtomType type) =>
-        MultiValueText.JoinOrNull([.. Items.ReadText(type).Distinct(StringComparer.Ordinal)]);
+    private string? ReadJoined(Mp4AtomType type) => ReadJoined(Items.ReadText(type));
+
+    private static string? ReadJoined(IReadOnlyList<string> values) =>
+        MultiValueText.JoinOrNull([.. values.Distinct(StringComparer.Ordinal)]);
 
     private string? ReadFirst(Mp4AtomType type) => Items.ReadText(type) is [var first, ..] ? first : null;
 

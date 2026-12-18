@@ -48,13 +48,13 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `scripts/` | Python generators and `validate_data.py` |
 | `dotnet/src/SocialDanceTaggingStandard` | `SocialDanceTaggingStandard`: format-neutral model, `Sync/` mirror engine, `Validation/`, `Gates/`. No container dependency, no YAML dependency |
 | `dotnet/src/SocialDanceTaggingStandard.Taxonomy` | `SocialDanceTaggingStandard.Taxonomy`: compiled-in baseline vocabulary, alias and value resolution, overlays and profiles, path ingest. The only package that references YamlDotNet |
-| `dotnet/src/SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3`: ID3v2.4 binding over TagLibSharp. `SdtsFile` is the consumer gateway and exposes no TagLib type |
+| `dotnet/src/SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3`: ID3v2.4 binding over TagLibSharp. `SdtsFile` is the consumer gateway and exposes no TagLib type; `Id3Tag` edits ID3 frames without TagLib types; `WavFile` and `AiffFile` open WAV and AIFF read-only through their ID3 chunk |
 | `dotnet/src/SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4`: MP4 binding over TagLibSharp (`Mp4File`, `SdtsFile.OpenMp4`) |
 | `dotnet/src/SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis`: Vorbis comment binding over TagLibSharp for `.opus`, `.ogg` and `.flac` (`OggFile`, `FlacFile`, `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`) |
-| `dotnet/src/SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files`: opens a file by its extension (`SdtsFile.Open`, `AudioFileFormats`, extensible with a consumer's formats and record type). The only package that references all bindings |
+| `dotnet/src/SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files`: opens a file by its extension (`SdtsFile.Open`, `AudioFileFormats`, extensible with a consumer's read-write or read-only formats and record type; `Load` returns an `AudioOpenResult` within a parse budget), and `SdtsAudioDigest`. The only package that references all bindings |
 | `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey`: mirror of SDTS fields to MediaMonkey's columns (`COMM:Songs-DB_*` in MP3, `CUSTOMn` and `OCCASION` in MP4, Ogg and FLAC) |
-| `dotnet/src/Shared` | internal helpers compiled into `.Mp4` and `.Vorbis`, `MultiValueText.cs` also into `.Id3`; not a project |
-| `dotnet/tests` | xUnit test projects and `SocialDanceTaggingStandard.TestKit` |
+| `dotnet/src/Shared` | internal helpers compiled into `.Mp4` and `.Vorbis`, the files listed in `SocialDanceTaggingStandard.Id3.csproj` also into `.Id3`; not a project |
+| `dotnet/tests` | xUnit test projects and `SocialDanceTaggingStandard.TestKit`; `SocialDanceTaggingStandard.ConsumerTests` has no TagLibSharp reference, so what compiles there needs no TagLib type |
 | `dotnet/samples` | `SocialDanceTaggingStandard.Samples` (usage scenarios), `SocialDanceTaggingStandard.ConsumerProbe` (compiles only if a consumer needs no TagLib type) |
 
 A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manifest.yaml`.

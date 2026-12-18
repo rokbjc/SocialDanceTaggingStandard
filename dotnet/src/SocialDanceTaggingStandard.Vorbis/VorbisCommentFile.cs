@@ -11,12 +11,17 @@ namespace SocialDanceTaggingStandard.Vorbis;
 /// value is one field joined with <c>"; "</c>. Reading accepts both forms. Changes stay in memory until <see cref="Save"/>,
 /// which also writes every field name in upper case and drops fields without a value.
 /// </summary>
-public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
+public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, ISdtsKeyAndGain, ISdtsLyrics
 {
     private static readonly VorbisFieldName CommentField = new("COMMENT");
+    private static readonly VorbisFieldName DescriptionField = new("DESCRIPTION");
+    private static readonly VorbisFieldName InitialKeyField = new("INITIALKEY");
+    private static readonly VorbisFieldName LyricsField = new("LYRICS");
+    private static readonly VorbisFieldName ReplayGainTrackGainField = new("REPLAYGAIN_TRACK_GAIN");
 
     private readonly TagLib.File _file;
     private readonly XiphComment _comment;
+    private readonly IReadOnlyList<VorbisFieldName> _fieldNamesAsRead;
     private readonly CreditFields _credits;
     private bool _isDisposed;
 
@@ -26,8 +31,14 @@ public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
 
         File = file;
         _file = open(file);
-        _comment = _file.GetTag(TagLib.TagTypes.Xiph, create: false) as XiphComment
-            ?? throw new InvalidOperationException($"'{file.FullName}' has no Vorbis comment header.");
+        if (_file.GetTag(TagLib.TagTypes.Xiph, create: false) is not XiphComment comment)
+        {
+            _file.Dispose();
+            throw new SdtsUnreadableFileException(file, $"'{file.FullName}' has no Vorbis comment header.");
+        }
+
+        _comment = comment;
+        _fieldNamesAsRead = [.. FieldNames()];
         UserText = new VorbisFieldSource(this);
         Comments = new SingleCommentSource(this);
         _credits = new CreditFields(
@@ -36,7 +47,7 @@ public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
     }
 
     /// <summary>Every Vorbis comment field, keyed by name: the home of <c>SDTS_*</c>, private keys and the columns of
-    /// MediaMonkey.</summary>
+    /// MediaMonkey. It is an <see cref="ISdtsKeyedSource"/>.</summary>
     public ISdtsSource UserText { get; }
 
     /// <summary>The <c>COMMENT</c> field, under the empty key. Writing a comment with a description throws
@@ -167,6 +178,39 @@ public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
     /// <inheritdoc />
     public string? Comment { get => ReadJoined(CommentField); set => WriteSingle(CommentField, value); }
 
+    /// <summary><see cref="Comment"/> when it is not blank, else the first non-blank <c>DESCRIPTION</c> field, which
+    /// ffmpeg writes in place of <c>COMMENT</c>; null when neither has text. Read only: a set of
+    /// <see cref="Comment"/> leaves <c>DESCRIPTION</c> as it is.</summary>
+    public string? CommentOrDescription =>
+        Comment is { } comment && !string.IsNullOrWhiteSpace(comment) ? comment : FirstNonBlank(DescriptionField);
+
+    /// <summary>The <c>INITIALKEY</c> field; several fields read joined with <c>"; "</c>. A set writes only that field.</summary>
+    public string? InitialKey
+    {
+        get => ReadJoined(InitialKeyField) ?? InitialKeyOfOtherTags;
+        set => WriteSingle(InitialKeyField, NullIfBlank(value));
+    }
+
+    /// <inheritdoc />
+    public Decibels? ReplayGainTrackGain => Id3KeyFrames.Gain(FirstNonBlank(ReplayGainTrackGainField) ?? ReplayGainTrackGainOfOtherTags);
+
+    /// <summary>The <c>LYRICS</c> field; several fields read joined with <c>"; "</c>. A set writes only that field.</summary>
+    public string? Lyrics
+    {
+        get => ReadJoined(LyricsField) ?? LyricsOfOtherTags;
+        set => WriteSingle(LyricsField, NullIfBlank(value));
+    }
+
+    /// <inheritdoc />
+    public SdtsStreamFacts StreamFacts
+    {
+        get
+        {
+            ObjectDisposedException.ThrowIf(_isDisposed, this);
+            return TagLibStreamFacts.Of(_file);
+        }
+    }
+
     /// <summary>
     /// The rating as a POPM byte, as on every container. The <c>RATING</c> field holds half-star steps on a 0-100
     /// scale, so a byte between two steps reads back as the byte of the nearest step (<see cref="PopmRating"/>).
@@ -245,9 +289,22 @@ public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
     /// <summary>A stream that owns <paramref name="stream"/>, or null after disposing it.</summary>
     private protected abstract Stream? OpenAudio(FileStream stream);
 
+    /// <summary>The ReplayGain track gain of a tag other than the Vorbis comments, read when they have none.</summary>
+    private protected virtual string? ReplayGainTrackGainOfOtherTags => null;
+
+    /// <summary>The key of a tag other than the Vorbis comments, read when they have none.</summary>
+    private protected virtual string? InitialKeyOfOtherTags => null;
+
+    /// <summary>The lyrics of a tag other than the Vorbis comments, read when they have none.</summary>
+    private protected virtual string? LyricsOfOtherTags => null;
+
     private protected TagLib.File TagFile => _file;
 
     private protected long AudioLength => _file.InvariantEndPosition - _file.InvariantStartPosition;
+
+    /// <summary>The field names as the file was read, then the names added since, each once.</summary>
+    internal IEnumerable<VorbisFieldName> FieldNamesInFileOrder() =>
+        _fieldNamesAsRead.Concat(FieldNames()).DistinctBy(name => name.Value, StringComparer.OrdinalIgnoreCase);
 
     internal IReadOnlyList<string> ReadField(VorbisFieldName name) =>
         [.. _comment.GetField(name.Value).Where(value => value.Length > 0)];
@@ -255,7 +312,14 @@ public abstract class VorbisCommentFile : ISdtsContainer, ISdtsAudioData
     internal void WriteField(VorbisFieldName name, IEnumerable<string> values) =>
         _comment.SetField(name.Value, [.. values]);
 
+    // TagLib keeps the fields in a dictionary, whose order is only the order of reading until a field is removed.
+    private IEnumerable<VorbisFieldName> FieldNames() => _comment.Select(name => new VorbisFieldName(name));
+
     private string? ReadFirst(VorbisFieldName name) => ReadField(name) is [var first, ..] ? first : null;
+
+    private string? FirstNonBlank(VorbisFieldName name) => ReadField(name).FirstOrDefault(value => !string.IsNullOrWhiteSpace(value));
+
+    private static string? NullIfBlank(string? value) => string.IsNullOrWhiteSpace(value) ? null : value;
 
     // A write replaces every repetition of the field, so the caller has to see them all.
     private string? ReadJoined(VorbisFieldName name) =>

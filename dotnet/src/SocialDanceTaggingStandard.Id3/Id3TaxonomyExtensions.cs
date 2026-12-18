@@ -1,3 +1,4 @@
+using System.Globalization;
 using SocialDanceTaggingStandard.Shared;
 using TagLib;
 using TagLib.Id3v2;
@@ -8,6 +9,7 @@ namespace SocialDanceTaggingStandard.Id3;
 /// <summary>
 /// Portable ID3v2 tag accessors for the SDTS standard-frame surface, as extension members on the TagLib#
 /// <c>Tag</c>: the multi-value text frames, the credits and the canonical user comment (the empty-description COMM slot).
+/// <see cref="Id3Tag"/> offers the same members without a TagLib# type.
 /// MediaMonkey-specific columns (<c>COMM:Songs-DB_*</c>) live in <c>SocialDanceTaggingStandard.MediaMonkey</c>
 /// (the generated mirror map), this layer carries no MM5 knowledge.
 /// </summary>
@@ -34,27 +36,29 @@ public static class Id3TaxonomyExtensions
 
         /// <summary>
         /// Writes the canonical user-comment COMM frame (empty description, language "XXX"). Drops any
-        /// pre-existing empty-description COMM frames in other languages first, so a single canonical frame
+        /// pre-existing empty-description COMM frames in other languages, so a single canonical frame
         /// remains (TagLib's <c>Get</c> matches by (description, language) and would otherwise add a twin that
-        /// readers pick non-deterministically). Empty <paramref name="value"/> creates an empty canonical frame
-        /// so a deliberate clear persists.
+        /// readers pick non-deterministically). An existing "XXX" frame is kept in place. Empty
+        /// <paramref name="value"/> creates an empty canonical frame so a deliberate clear persists.
         /// </summary>
         public void SetCanonicalComment(string value)
         {
-            var stale = tag.GetFrames<CommentsFrame>(Id3Frames.COMM.Value)
-                .Where(f => string.IsNullOrEmpty(f.Description))
-                .ToList();
-            foreach (var f in stale)
+            string text = value ?? "";
+            CommentsFrame[] canonical = [.. tag.GetFrames<CommentsFrame>(Id3Frames.COMM.Value).Where(f => string.IsNullOrEmpty(f.Description))];
+            CommentsFrame? kept = canonical.FirstOrDefault(f => string.Equals(f.Language, Id3Language.Unspecified.Value, StringComparison.Ordinal));
+            foreach (CommentsFrame stale in canonical.Where(f => !ReferenceEquals(f, kept)))
             {
-                tag.RemoveFrame(f);
+                tag.RemoveFrame(stale);
             }
 
-            var frame = CommentsFrame.Get(tag,
-                Id3CommentDescription.Canonical.Value,
-                Id3Language.Unspecified.Value,
-                true);
-            frame.TextEncoding = StringType.UTF8;
-            frame.Text = value ?? "";
+            if (kept is null)
+            {
+                kept = new CommentsFrame(Id3CommentDescription.Canonical.Value, Id3Language.Unspecified.Value, StringType.UTF8);
+                tag.AddFrame(kept);
+            }
+
+            kept.TextEncoding = Id3TextEncodings.For(kept.TextEncoding, text);
+            kept.Text = text;
         }
 
         /// <summary>
@@ -173,7 +177,7 @@ public static class Id3TaxonomyExtensions
 
         /// <summary>Writes BPM to TBPM (0/negative/null clears it).</summary>
         public void SetBpm(int? value)
-            => tag.BeatsPerMinute = value is > 0 ? (uint)value.Value : 0u;
+            => Id3TextFrames.SetSingle(tag, Id3Frames.TBPM, value is > 0 ? value.Value.ToString(CultureInfo.InvariantCulture) : null);
 
         /// <summary>The raw 0–255 POPM byte for owner <paramref name="owner"/> (default <c>no@email</c>);
         /// null when no such POPM frame exists.</summary>
@@ -247,8 +251,7 @@ public static class Id3TaxonomyExtensions
     private static void WriteText(Tag tag, Id3FrameId frameId, string[] text)
     {
         TextInformationFrame frame = TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, create: true);
-        // An existing frame keeps its own encoding, and Latin-1 loses letters such as ř.
-        frame.TextEncoding = StringType.UTF8;
+        frame.TextEncoding = Id3TextEncodings.For(frame.TextEncoding, text);
         frame.Text = text;
     }
 

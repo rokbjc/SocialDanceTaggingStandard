@@ -199,6 +199,85 @@
     dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/SdtsAudioRangeTests.cs.
   source: requirements/library.md
 
+- id: LIB-F-20
+  kind: requirement
+  title: WAV and AIFF files open read-only with their tag, audio properties, audio range and digest
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/WavFile.cs, AiffFile.cs and RiffInfo.cs,
+    dotnet/src/SocialDanceTaggingStandard.Files/AudioFileFormat.cs and SdtsAudioDigest.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/WavFileTests.cs and AiffFileTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Files.Tests/ReadOnlyFormatTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-21
+  kind: requirement
+  title: Every container reports the stream facts of its audio without TagLib
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/SdtsStreamFacts.cs and ISdtsStreamFacts.cs,
+    dotnet/src/Shared/TagLibStreamFacts.cs; dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/StreamFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4KeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-22
+  kind: requirement
+  title: A consumer edits the frames of an ID3v2 tag without referencing TagLibSharp
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3Tag.cs, Id3Frame.cs and ISdtsId3Tagged.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagTests.cs and Id3FallbackTagTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.ConsumerTests/Id3FramesWithoutTagLibTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-23
+  kind: requirement
+  title: Opening a file reports opened, unsupported, missing, damaged or timed out without a TagLib exception
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Files/AudioOpenResult.cs and AudioFileFormats.cs,
+    dotnet/src/SocialDanceTaggingStandard.Id3/SdtsUnreadableFileException.cs, dotnet/src/Shared/TagLibFileOpen.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Files.Tests/AudioOpenTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/LegacyId3TextTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-24
+  kind: requirement
+  title: Saving an ID3v2 tag keeps unchanged frames byte for byte and never loses a letter to Latin-1
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3TagSave.cs, dotnet/src/Shared/Id3TextEncodings.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagSaveTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-25
+  kind: requirement
+  title: Every container reads and writes the key and lyrics and reads the ReplayGain track gain
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsKeyAndGain.cs and ISdtsLyrics.cs,
+    dotnet/src/SocialDanceTaggingStandard/Decibels.cs, dotnet/src/Shared/Id3KeyFrames.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3KeyAndLyricsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4KeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Tests/DecibelsTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-26
+  kind: requirement
+  title: User-text keys are listed, a fragmented MP4 is told in advance and every MediaMonkey comment column is named
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Sync/ISdtsKeyedSource.cs,
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs,
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated/MmNamedColumns.g.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4FileTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyNamedColumnTests.cs.
+  source: requirements/library.md
+
 - id: LIB-N-01
   kind: requirement
   title: The generated compile-time catalogs agree with the runtime-loaded vocabulary value for value

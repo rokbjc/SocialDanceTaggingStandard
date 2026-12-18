@@ -89,10 +89,10 @@ public sealed class AudioFileFormatsTests : IDisposable
     [Fact]
     public void With_AddsAFormat_WithoutChangingTheOriginal()
     {
-        var file = new FileInfo(Path.Join(_directory.FullName, "song.aiff"));
+        var file = new FileInfo(Path.Join(_directory.FullName, "song.wma"));
         var opened = new ContainerDouble();
 
-        AudioFileFormats extended = AudioFileFormats.Default.With([".aiff"], _ => opened);
+        AudioFileFormats extended = AudioFileFormats.Default.With([".wma"], _ => opened);
 
         Assert.Same(opened, extended.Open(file));
         Assert.True(extended.Supports(file));

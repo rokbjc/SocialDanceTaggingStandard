@@ -5,7 +5,7 @@
     <RootNamespace>SocialDanceTaggingStandard.Id3</RootNamespace>
     <AssemblyName>SocialDanceTaggingStandard.Id3</AssemblyName>
     <PackageId>SocialDanceTaggingStandard.Id3</PackageId>
-    <Description>ID3v2.4 binding for the Social-Dance Tagging Standard (SDTS): reads and writes the SDTS model to and from MP3 ID3 tags via TagLibSharp.</Description>
+    <Description>ID3v2.4 binding for the Social-Dance Tagging Standard (SDTS): reads and writes the SDTS model to and from MP3 ID3 tags via TagLibSharp, edits ID3 frames without TagLib types, and reads WAV and AIFF files.</Description>
   </PropertyGroup>
 
   <ItemGroup>
@@ -32,6 +32,10 @@
     <Compile Include="..\Shared\Generated\CreditTagNames.g.cs" LinkBase="Shared\Generated" />
     <Compile Include="..\Shared\AudioFileBytes.cs" LinkBase="Shared" />
     <Compile Include="..\Shared\HeldFileAbstraction.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\Id3KeyFrames.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\Id3TextEncodings.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\TagLibStreamFacts.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\TagLibFileOpen.cs" LinkBase="Shared" />
   </ItemGroup>
 
 </Project>

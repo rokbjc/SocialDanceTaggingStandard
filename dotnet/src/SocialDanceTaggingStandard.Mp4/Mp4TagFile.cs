@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Shared;
 using TagLib.Mpeg4;
 
 namespace SocialDanceTaggingStandard.Mp4;
@@ -7,8 +8,8 @@ internal sealed class Mp4TagFile : TagLib.Mpeg4.File
 {
     private const int MovieLevelDepth = 2;
 
-    internal Mp4TagFile(FileInfo file)
-        : base(file.FullName)
+    private Mp4TagFile(FileInfo file, TagLib.ReadStyle style)
+        : base(file.FullName, style)
     {
         IsoUserDataBox home = SelectTagHome();
 
@@ -21,6 +22,9 @@ internal sealed class Mp4TagFile : TagLib.Mpeg4.File
     }
 
     internal Mp4ItemList Items { get; }
+
+    internal static Mp4TagFile Open(FileInfo file, TagLib.ReadStyle style) =>
+        TagLibFileOpen.Parse(file, () => new Mp4TagFile(file, style));
 
     /// <summary>Such a file can hold absolute audio offsets that TagLib does not move when the tags grow.</summary>
     internal bool IsFragmented { get; }

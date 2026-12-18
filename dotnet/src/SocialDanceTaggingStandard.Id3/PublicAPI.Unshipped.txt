@@ -16,3 +16,310 @@ static SocialDanceTaggingStandard.Id3.SdtsAudioRange.operator !=(SocialDanceTagg
 static SocialDanceTaggingStandard.Id3.SdtsAudioRange.operator ==(SocialDanceTaggingStandard.Id3.SdtsAudioRange left, SocialDanceTaggingStandard.Id3.SdtsAudioRange right) -> bool
 ~override SocialDanceTaggingStandard.Id3.SdtsAudioRange.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.Id3.SdtsAudioRange.ToString() -> string
+SocialDanceTaggingStandard.Id3.AiffFile
+SocialDanceTaggingStandard.Id3.AiffFile.AiffFile(System.IO.FileInfo! file) -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Album.get -> string?
+SocialDanceTaggingStandard.Id3.AiffFile.Album.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.AlbumArtists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.AlbumArtists.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Artists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.Artists.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.AudioBitrate.get -> int
+SocialDanceTaggingStandard.Id3.AiffFile.Bpm.get -> int?
+SocialDanceTaggingStandard.Id3.AiffFile.Bpm.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Comment.get -> string?
+SocialDanceTaggingStandard.Id3.AiffFile.Comment.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Comments.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Id3.AiffFile.Composers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.Composers.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Dispose() -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Duration.get -> System.TimeSpan
+SocialDanceTaggingStandard.Id3.AiffFile.File.get -> System.IO.FileInfo!
+SocialDanceTaggingStandard.Id3.AiffFile.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
+SocialDanceTaggingStandard.Id3.AiffFile.Genres.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.Genres.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Grouping.get -> string?
+SocialDanceTaggingStandard.Id3.AiffFile.Grouping.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.InvolvedPeople.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
+SocialDanceTaggingStandard.Id3.AiffFile.InvolvedPeople.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.Labels.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.LyricLanguages.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.Lyricists.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.AiffFile.Moods.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.MusicianCredits.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
+SocialDanceTaggingStandard.Id3.AiffFile.MusicianCredits.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Id3.AiffFile.Rating.get -> int?
+SocialDanceTaggingStandard.Id3.AiffFile.Rating.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.SampleRate.get -> int
+SocialDanceTaggingStandard.Id3.AiffFile.Save() -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Title.get -> string?
+SocialDanceTaggingStandard.Id3.AiffFile.Title.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.UserText.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Id3.AiffFile.Year.get -> int?
+SocialDanceTaggingStandard.Id3.AiffFile.Year.set -> void
+SocialDanceTaggingStandard.Id3.RiffInfo
+SocialDanceTaggingStandard.Id3.RiffInfo.First(SocialDanceTaggingStandard.Id3.RiffInfoId id) -> string?
+SocialDanceTaggingStandard.Id3.RiffInfo.Ids.get -> System.Collections.Generic.IReadOnlyCollection<SocialDanceTaggingStandard.Id3.RiffInfoId>!
+SocialDanceTaggingStandard.Id3.RiffInfo.Values(SocialDanceTaggingStandard.Id3.RiffInfoId id) -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.RiffInfoId
+SocialDanceTaggingStandard.Id3.RiffInfoId.Equals(SocialDanceTaggingStandard.Id3.RiffInfoId other) -> bool
+SocialDanceTaggingStandard.Id3.RiffInfoId.RiffInfoId() -> void
+SocialDanceTaggingStandard.Id3.RiffInfoId.RiffInfoId(string! value) -> void
+SocialDanceTaggingStandard.Id3.RiffInfoId.Value.get -> string!
+SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException
+SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException.File.get -> System.IO.FileInfo!
+SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException.SdtsUnreadableFileException(System.IO.FileInfo! file, string! message) -> void
+SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException.SdtsUnreadableFileException(System.IO.FileInfo! file, string! message, System.Exception! innerException) -> void
+SocialDanceTaggingStandard.Id3.WavFile
+SocialDanceTaggingStandard.Id3.WavFile.Album.get -> string?
+SocialDanceTaggingStandard.Id3.WavFile.Album.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.AlbumArtists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.AlbumArtists.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Artists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.Artists.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.AudioBitrate.get -> int
+SocialDanceTaggingStandard.Id3.WavFile.Bpm.get -> int?
+SocialDanceTaggingStandard.Id3.WavFile.Bpm.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Comment.get -> string?
+SocialDanceTaggingStandard.Id3.WavFile.Comment.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Comments.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Id3.WavFile.Composers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.Composers.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Dispose() -> void
+SocialDanceTaggingStandard.Id3.WavFile.Duration.get -> System.TimeSpan
+SocialDanceTaggingStandard.Id3.WavFile.File.get -> System.IO.FileInfo!
+SocialDanceTaggingStandard.Id3.WavFile.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
+SocialDanceTaggingStandard.Id3.WavFile.Genres.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.Genres.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Grouping.get -> string?
+SocialDanceTaggingStandard.Id3.WavFile.Grouping.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Info.get -> SocialDanceTaggingStandard.Id3.RiffInfo!
+SocialDanceTaggingStandard.Id3.WavFile.InvolvedPeople.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
+SocialDanceTaggingStandard.Id3.WavFile.InvolvedPeople.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.Labels.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.LyricLanguages.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.Lyricists.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.WavFile.Moods.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.MusicianCredits.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
+SocialDanceTaggingStandard.Id3.WavFile.MusicianCredits.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Id3.WavFile.Rating.get -> int?
+SocialDanceTaggingStandard.Id3.WavFile.Rating.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.SampleRate.get -> int
+SocialDanceTaggingStandard.Id3.WavFile.Save() -> void
+SocialDanceTaggingStandard.Id3.WavFile.Title.get -> string?
+SocialDanceTaggingStandard.Id3.WavFile.Title.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.UserText.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Id3.WavFile.WavFile(System.IO.FileInfo! file) -> void
+SocialDanceTaggingStandard.Id3.WavFile.Year.get -> int?
+SocialDanceTaggingStandard.Id3.WavFile.Year.set -> void
+override SocialDanceTaggingStandard.Id3.RiffInfoId.GetHashCode() -> int
+override SocialDanceTaggingStandard.Id3.RiffInfoId.ToString() -> string!
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Artist.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Comment.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.CreationDate.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Director.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Genre.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Product.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Starring.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Title.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.TrackPart.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.Writer.get -> SocialDanceTaggingStandard.Id3.RiffInfoId
+static SocialDanceTaggingStandard.Id3.RiffInfoId.operator !=(SocialDanceTaggingStandard.Id3.RiffInfoId left, SocialDanceTaggingStandard.Id3.RiffInfoId right) -> bool
+static SocialDanceTaggingStandard.Id3.RiffInfoId.operator ==(SocialDanceTaggingStandard.Id3.RiffInfoId left, SocialDanceTaggingStandard.Id3.RiffInfoId right) -> bool
+~override SocialDanceTaggingStandard.Id3.RiffInfoId.Equals(object obj) -> bool
+SocialDanceTaggingStandard.Id3.AiffFile.InitialKey.get -> string?
+SocialDanceTaggingStandard.Id3.AiffFile.InitialKey.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.Lyrics.get -> string?
+SocialDanceTaggingStandard.Id3.AiffFile.Lyrics.set -> void
+SocialDanceTaggingStandard.Id3.AiffFile.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Id3.AiffFile.StreamFacts.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+SocialDanceTaggingStandard.Id3.ISdtsKeyAndGain
+SocialDanceTaggingStandard.Id3.ISdtsKeyAndGain.InitialKey.get -> string?
+SocialDanceTaggingStandard.Id3.ISdtsKeyAndGain.InitialKey.set -> void
+SocialDanceTaggingStandard.Id3.ISdtsKeyAndGain.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Id3.ISdtsLyrics
+SocialDanceTaggingStandard.Id3.ISdtsLyrics.Lyrics.get -> string?
+SocialDanceTaggingStandard.Id3.ISdtsLyrics.Lyrics.set -> void
+SocialDanceTaggingStandard.Id3.ISdtsStreamFacts
+SocialDanceTaggingStandard.Id3.ISdtsStreamFacts.StreamFacts.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+SocialDanceTaggingStandard.Id3.Id3File.InitialKey.get -> string?
+SocialDanceTaggingStandard.Id3.Id3File.InitialKey.set -> void
+SocialDanceTaggingStandard.Id3.Id3File.Lyrics.get -> string?
+SocialDanceTaggingStandard.Id3.Id3File.Lyrics.set -> void
+SocialDanceTaggingStandard.Id3.Id3File.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Id3.Id3File.StreamFacts.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Aac = 2 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Alac = 3 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Flac = 4 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.IeeeFloat = 8 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Mp3 = 1 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Opus = 6 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Pcm = 7 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Unknown = 0 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioCodec.Vorbis = 5 -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.Aiff = 6 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.Flac = 4 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.Mp4 = 2 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.MpegAudio = 1 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.Ogg = 3 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.Unknown = 0 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsAudioContainer.Wav = 5 -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.<Clone>$() -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.BitsPerSample.get -> int?
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.BitsPerSample.init -> void
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Channels.get -> int?
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Channels.init -> void
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Codec.get -> SocialDanceTaggingStandard.Id3.SdtsAudioCodec
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Codec.init -> void
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.CodecDescription.get -> string!
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.CodecDescription.init -> void
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Container.get -> SocialDanceTaggingStandard.Id3.SdtsAudioContainer
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Container.init -> void
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Deconstruct(out SocialDanceTaggingStandard.Id3.SdtsAudioCodec Codec, out SocialDanceTaggingStandard.Id3.SdtsAudioContainer Container, out int? Channels, out int? BitsPerSample, out string! CodecDescription) -> void
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Equals(SocialDanceTaggingStandard.Id3.SdtsStreamFacts? other) -> bool
+SocialDanceTaggingStandard.Id3.SdtsStreamFacts.SdtsStreamFacts(SocialDanceTaggingStandard.Id3.SdtsAudioCodec Codec, SocialDanceTaggingStandard.Id3.SdtsAudioContainer Container, int? Channels, int? BitsPerSample, string! CodecDescription) -> void
+SocialDanceTaggingStandard.Id3.WavFile.InitialKey.get -> string?
+SocialDanceTaggingStandard.Id3.WavFile.InitialKey.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.Lyrics.get -> string?
+SocialDanceTaggingStandard.Id3.WavFile.Lyrics.set -> void
+SocialDanceTaggingStandard.Id3.WavFile.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Id3.WavFile.StreamFacts.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+override SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Id3.SdtsStreamFacts.GetHashCode() -> int
+override SocialDanceTaggingStandard.Id3.SdtsStreamFacts.ToString() -> string!
+static SocialDanceTaggingStandard.Id3.SdtsStreamFacts.Unknown.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+static SocialDanceTaggingStandard.Id3.SdtsStreamFacts.operator !=(SocialDanceTaggingStandard.Id3.SdtsStreamFacts? left, SocialDanceTaggingStandard.Id3.SdtsStreamFacts? right) -> bool
+static SocialDanceTaggingStandard.Id3.SdtsStreamFacts.operator ==(SocialDanceTaggingStandard.Id3.SdtsStreamFacts? left, SocialDanceTaggingStandard.Id3.SdtsStreamFacts? right) -> bool
+SocialDanceTaggingStandard.Id3.AiffFile.Id3Tag.get -> SocialDanceTaggingStandard.Id3.Id3Tag?
+SocialDanceTaggingStandard.Id3.ISdtsId3Tagged
+SocialDanceTaggingStandard.Id3.ISdtsId3Tagged.Id3Tag.get -> SocialDanceTaggingStandard.Id3.Id3Tag?
+SocialDanceTaggingStandard.Id3.Id3CommentFrame
+SocialDanceTaggingStandard.Id3.Id3CommentFrame.Description.get -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
+SocialDanceTaggingStandard.Id3.Id3CommentFrame.Encoding.get -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3CommentFrame.Language.get -> SocialDanceTaggingStandard.Id3.Id3Language
+SocialDanceTaggingStandard.Id3.Id3CommentFrame.Text.get -> string!
+SocialDanceTaggingStandard.Id3.Id3File.Id3Tag.get -> SocialDanceTaggingStandard.Id3.Id3Tag!
+SocialDanceTaggingStandard.Id3.Id3Frame
+SocialDanceTaggingStandard.Id3.Id3Frame.Id.get -> SocialDanceTaggingStandard.Id3.Id3FrameId
+SocialDanceTaggingStandard.Id3.Id3LyricsFrame
+SocialDanceTaggingStandard.Id3.Id3LyricsFrame.Description.get -> string!
+SocialDanceTaggingStandard.Id3.Id3LyricsFrame.Encoding.get -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3LyricsFrame.Language.get -> SocialDanceTaggingStandard.Id3.Id3Language
+SocialDanceTaggingStandard.Id3.Id3LyricsFrame.Text.get -> string!
+SocialDanceTaggingStandard.Id3.Id3OtherFrame
+SocialDanceTaggingStandard.Id3.Id3PopularimeterFrame
+SocialDanceTaggingStandard.Id3.Id3PopularimeterFrame.Owner.get -> SocialDanceTaggingStandard.Id3.PopmOwner
+SocialDanceTaggingStandard.Id3.Id3PopularimeterFrame.PlayCount.get -> ulong
+SocialDanceTaggingStandard.Id3.Id3PopularimeterFrame.Rating.get -> byte
+SocialDanceTaggingStandard.Id3.Id3PrivateFrame
+SocialDanceTaggingStandard.Id3.Id3PrivateFrame.Data.get -> System.ReadOnlyMemory<byte>
+SocialDanceTaggingStandard.Id3.Id3PrivateFrame.Owner.get -> SocialDanceTaggingStandard.Id3.Id3PrivateOwner
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Deconstruct(out string! Value) -> void
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Equals(SocialDanceTaggingStandard.Id3.Id3PrivateOwner other) -> bool
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Id3PrivateOwner() -> void
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Id3PrivateOwner(string! Value) -> void
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Value.get -> string!
+SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Value.init -> void
+SocialDanceTaggingStandard.Id3.Id3Tag
+SocialDanceTaggingStandard.Id3.Id3Tag.AddComment(SocialDanceTaggingStandard.Id3.Id3CommentDescription description, SocialDanceTaggingStandard.Id3.Id3Language language, string! text) -> SocialDanceTaggingStandard.Id3.Id3CommentFrame!
+SocialDanceTaggingStandard.Id3.Id3Tag.AddCopy(SocialDanceTaggingStandard.Id3.Id3Frame! frame) -> SocialDanceTaggingStandard.Id3.Id3Frame!
+SocialDanceTaggingStandard.Id3.Id3Tag.AddUserTextIfAbsent(SocialDanceTaggingStandard.Id3.Id3UserTextDescription description, System.Collections.Generic.IEnumerable<string!>! values) -> bool
+SocialDanceTaggingStandard.Id3.Id3Tag.CommentFrames.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3CommentFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.FindPopularimeter(SocialDanceTaggingStandard.Id3.PopmOwner owner) -> SocialDanceTaggingStandard.Id3.Id3PopularimeterFrame?
+SocialDanceTaggingStandard.Id3.Id3Tag.FindUserText(SocialDanceTaggingStandard.Id3.Id3UserTextDescription description) -> SocialDanceTaggingStandard.Id3.Id3UserTextFrame?
+SocialDanceTaggingStandard.Id3.Id3Tag.FindUserText(SocialDanceTaggingStandard.Id3.Id3UserTextDescription description, System.StringComparison comparison) -> SocialDanceTaggingStandard.Id3.Id3UserTextFrame?
+SocialDanceTaggingStandard.Id3.Id3Tag.Frames.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3Frame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetPrivate(SocialDanceTaggingStandard.Id3.Id3PrivateOwner owner) -> System.ReadOnlyMemory<byte>?
+SocialDanceTaggingStandard.Id3.Id3Tag.GetText(SocialDanceTaggingStandard.Id3.Id3FrameId id) -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.Id3Tag(TagLib.Id3v2.Tag! tag) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.Lyrics.get -> string?
+SocialDanceTaggingStandard.Id3.Id3Tag.Lyrics.set -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.LyricsFrames.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3LyricsFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.Popularimeters.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3PopularimeterFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.PrivateFrames.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3PrivateFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.Remove(SocialDanceTaggingStandard.Id3.Id3Frame! frame) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.RemoveFrames(SocialDanceTaggingStandard.Id3.Id3FrameId id) -> int
+SocialDanceTaggingStandard.Id3.Id3Tag.RemovePopularimeters() -> int
+SocialDanceTaggingStandard.Id3.Id3Tag.RemovePopularimeters(SocialDanceTaggingStandard.Id3.PopmOwner owner) -> int
+SocialDanceTaggingStandard.Id3.Id3Tag.RemovePrivate(SocialDanceTaggingStandard.Id3.Id3PrivateOwner owner) -> int
+SocialDanceTaggingStandard.Id3.Id3Tag.RemoveUserText(SocialDanceTaggingStandard.Id3.Id3UserTextDescription description) -> int
+SocialDanceTaggingStandard.Id3.Id3Tag.SetCommentLanguage(SocialDanceTaggingStandard.Id3.Id3CommentFrame! frame, SocialDanceTaggingStandard.Id3.Id3Language language) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetCommentText(SocialDanceTaggingStandard.Id3.Id3CommentFrame! frame, string! text) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetPopularimeter(SocialDanceTaggingStandard.Id3.PopmOwner owner, byte rating) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetPrivate(SocialDanceTaggingStandard.Id3.Id3PrivateOwner owner, System.ReadOnlySpan<byte> data) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetText(SocialDanceTaggingStandard.Id3.Id3FrameId id, System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetUserText(SocialDanceTaggingStandard.Id3.Id3UserTextDescription description, System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.TextFrames() -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3TextFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.TextFrames(SocialDanceTaggingStandard.Id3.Id3FrameId id) -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3TextFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.UserTextFrames.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.Id3UserTextFrame!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.Version.get -> int
+SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3TextEncoding.Latin1 = 0 -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3TextEncoding.Utf16 = 1 -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3TextEncoding.Utf16BigEndian = 2 -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3TextEncoding.Utf8 = 3 -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3TextFrame
+SocialDanceTaggingStandard.Id3.Id3TextFrame.Encoding.get -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3TextFrame.Values.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3UserTextFrame
+SocialDanceTaggingStandard.Id3.Id3UserTextFrame.Description.get -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
+SocialDanceTaggingStandard.Id3.Id3UserTextFrame.Encoding.get -> SocialDanceTaggingStandard.Id3.Id3TextEncoding
+SocialDanceTaggingStandard.Id3.Id3UserTextFrame.Values.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3UserTextSource.Id3UserTextSource(SocialDanceTaggingStandard.Id3.Id3Tag! tag) -> void
+SocialDanceTaggingStandard.Id3.WavFile.Id3Tag.get -> SocialDanceTaggingStandard.Id3.Id3Tag?
+override SocialDanceTaggingStandard.Id3.Id3PrivateOwner.GetHashCode() -> int
+override SocialDanceTaggingStandard.Id3.Id3PrivateOwner.ToString() -> string!
+static SocialDanceTaggingStandard.Id3.Id3CommentSource.Over(SocialDanceTaggingStandard.Id3.Id3Tag! tag) -> SocialDanceTaggingStandard.Id3.Id3CommentSource!
+static SocialDanceTaggingStandard.Id3.Id3CommentSource.Over(SocialDanceTaggingStandard.Id3.Id3Tag! tag, SocialDanceTaggingStandard.Id3.Id3Language language) -> SocialDanceTaggingStandard.Id3.Id3CommentSource!
+static SocialDanceTaggingStandard.Id3.Id3PrivateOwner.operator !=(SocialDanceTaggingStandard.Id3.Id3PrivateOwner left, SocialDanceTaggingStandard.Id3.Id3PrivateOwner right) -> bool
+static SocialDanceTaggingStandard.Id3.Id3PrivateOwner.operator ==(SocialDanceTaggingStandard.Id3.Id3PrivateOwner left, SocialDanceTaggingStandard.Id3.Id3PrivateOwner right) -> bool
+static SocialDanceTaggingStandard.Id3.Id3Tag.CreateDetached() -> SocialDanceTaggingStandard.Id3.Id3Tag!
+~override SocialDanceTaggingStandard.Id3.Id3PrivateOwner.Equals(object obj) -> bool
+static SocialDanceTaggingStandard.Id3.AiffFile.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.AiffFile!
+static SocialDanceTaggingStandard.Id3.Id3File.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.Id3File!
+static SocialDanceTaggingStandard.Id3.WavFile.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.WavFile!
+SocialDanceTaggingStandard.Id3.Id3UserTextSource.Keys.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TDRC -> SocialDanceTaggingStandard.Id3.Id3FrameId
+static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TKEY -> SocialDanceTaggingStandard.Id3.Id3FrameId
+static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TSRC -> SocialDanceTaggingStandard.Id3.Id3FrameId
+SocialDanceTaggingStandard.Id3.Id3Tag.AppendCanonicalComment(string! note) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.GetAlbumArtists() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetArtists() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetBpm() -> int?
+SocialDanceTaggingStandard.Id3.Id3Tag.GetCanonicalComment() -> string!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetComposers() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetGenres() -> System.Collections.Generic.IEnumerable<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetInvolvedPeople() -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetLabels() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetLyricLanguages() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetLyricists() -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetMoods() -> System.Collections.Generic.IEnumerable<string!>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetMusicianCredits() -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
+SocialDanceTaggingStandard.Id3.Id3Tag.GetRating(SocialDanceTaggingStandard.Id3.PopmOwner? owner = null) -> int?
+SocialDanceTaggingStandard.Id3.Id3Tag.SetAlbumArtists(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetArtists(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetBpm(int? value) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetCanonicalComment(string! value) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetComposers(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetGenres(params System.Collections.Generic.IEnumerable<string!>! genres) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetInvolvedPeople(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>! people) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetLabels(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetLyricLanguages(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetLyricists(System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetMoods(params System.Collections.Generic.IEnumerable<string!>! moods) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetMusicianCredits(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>! credits) -> void
+SocialDanceTaggingStandard.Id3.Id3Tag.SetRating(int? value, SocialDanceTaggingStandard.Id3.PopmOwner? owner = null) -> void

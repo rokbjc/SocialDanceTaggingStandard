@@ -186,7 +186,7 @@ def emit_field_catalog(fields) -> int:
     return len(fields)
 
 
-def emit_id3_frames(fields, std_frames) -> int:
+def emit_id3_frames(fields, std_frames, std_fields) -> int:
     seen: set[str] = set()
     rows: list[str] = []
     for f in fields:
@@ -200,6 +200,15 @@ def emit_id3_frames(fields, std_frames) -> int:
         if tok and tok[0] not in seen:
             seen.add(tok[0])
             rows.append(tok[0])
+    # The ID3 home of every standard-library field (data/fields.yaml `standard_fields`), e.g. TKEY and TDRC.
+    std_field_by_frame: dict[str, dict] = {}
+    for sf in std_fields:
+        tok = str(sf.get("frame", "")).split()
+        if tok:
+            std_field_by_frame.setdefault(tok[0], sf)
+            if tok[0] not in seen:
+                seen.add(tok[0])
+                rows.append(tok[0])
     body = [
         header("gen_ids.py"),
         "namespace SocialDanceTaggingStandard.Id3;\n\n",
@@ -216,10 +225,15 @@ def emit_id3_frames(fields, std_frames) -> int:
     std_by_frame = {str(sf.get("frame", "")).split()[0]: sf for sf in std_frames if sf.get("frame")}
     for frame in rows:
         bound = frame_field.get(frame)
+        std_bound = std_field_by_frame.get(frame)
         if bound:
             summary = (f"ID3 standard frame <c>{frame}</c>, canonical home for the "
                        f'<see cref="SocialDanceTaggingStandard.FieldIds.{pascal_case(bound["id"])}"/> field '
                        f"({xml_escape(bound.get('display_name', bound['id']))}).")
+        elif frame not in std_by_frame and std_bound:
+            summary = (f"ID3 standard frame <c>{frame}</c>, home of the "
+                       f'<see cref="SocialDanceTaggingStandard.FieldIds.{pascal_case(std_bound["id"])}"/> '
+                       f"standard-library field ({xml_escape(std_bound.get('display_name', std_bound['id']))}).")
         else:
             sf = std_by_frame.get(frame)
             concept = xml_escape(sf.get("field", "")) if sf else ""
@@ -336,8 +350,20 @@ def emit_mm_mirror_map(fields) -> int:
     return len(rows)
 
 
-def emit_mm_named_columns(fields: list[dict]) -> int:
-    """MediaMonkey names the column `Songs-DB_Custom3` of ID3 `CUSTOM3` in MP4 files and Vorbis comments."""
+def mm_comment_columns(fields: list[dict]) -> list[tuple[str, str]]:
+    """(FieldIds member, MM5 column description) of every field whose id3_current is a COMM:Songs-DB_* column."""
+    rows: list[tuple[str, str]] = []
+    for f in fields:
+        current = clean_frame(f.get("id3_current", ""))
+        if current.startswith(f"COMM:{MM_COLUMN_PREFIX}"):
+            rows.append((pascal_case(f["id"]), current[len("COMM:"):]))
+    return rows
+
+
+def emit_mm_named_columns(fields: list[dict]) -> tuple[int, int]:
+    """MediaMonkey names the column `Songs-DB_Custom3` of ID3 `CUSTOM3` in MP4 files and Vorbis comments. Every
+    COMM:Songs-DB_* column gets its name; only the `mm5_mirror` fields get a row in the map."""
+    named = [(name, column[len(MM_COLUMN_PREFIX):]) for name, column in mm_comment_columns(fields)]
     rows = [(name, column[len(MM_COLUMN_PREFIX):]) for name, column in mm_mirrored_columns(fields)]
     columns = [
         header("gen_ids.py"),
@@ -356,9 +382,10 @@ def emit_mm_named_columns(fields: list[dict]) -> int:
         "    /// <summary>The mm5_mirror field set, in data/fields.yaml document order.</summary>\n",
         "    public static readonly IReadOnlyList<FieldMirror> Map =\n    [\n",
     ]
-    for name, column in rows:
+    for name, column in named:
         columns.append(xmldoc(f'Holds the <see cref="SocialDanceTaggingStandard.FieldIds.{name}"/> field.'))
         columns.append(f"    public static readonly TagKey {column} = new({cs_string(column.upper())});\n")
+    for name, column in rows:
         mirror.append(f"        new FieldMirror(FieldIds.{name}, new TagKey(SdtsFrames.{name}.Value), "
                       f"MmNamedColumns.{column}),\n")
     columns.append("}\n")
@@ -366,7 +393,7 @@ def emit_mm_named_columns(fields: list[dict]) -> int:
     generated = SRC / "SocialDanceTaggingStandard.MediaMonkey" / "Generated"
     write_cs(generated / "MmNamedColumns.g.cs", "".join(columns))
     write_cs(generated / "MediaMonkeyNamedColumnMap.g.cs", "".join(mirror))
-    return len(rows)
+    return len(named), len(rows)
 
 
 def check_binding_triangle(fields: list[dict]) -> None:
@@ -629,11 +656,11 @@ def main() -> None:
     nv = emit_standard_version(data)
     nf = emit_field_ids(fields, std_fields)
     nc = emit_field_catalog(fields)
-    ni = emit_id3_frames(fields, std)
+    ni = emit_id3_frames(fields, std, std_fields)
     ns = emit_sdt(fields)
     nm = emit_mm_columns(fields)
     nmm = emit_mm_mirror_map(fields)
-    nmn = emit_mm_named_columns(fields)
+    nmn, nmr = emit_mm_named_columns(fields)
     check_binding_triangle(fields)
     n4 = emit_mp4_atoms(standard_homes(fields, std_fields, "mp4"))
     nvf = emit_vorbis_fields(standard_homes(fields, std_fields, "vorbis"))
@@ -645,7 +672,7 @@ def main() -> None:
     na = emit_file_accessors(fields)
     print(f"Wrote SdtsStandard ({nv}), FieldIds ({nf}), FieldCatalog ({nc}), Id3Frames ({ni}), Sdt ({ns}), "
           f"MmColumns ({nm}), MediaMonkeyMirrorMap ({nmm}), SdtsFieldEnums ({ne}), SdtsRecordAccessors ({nr}), "
-          f"SdtsFileAccessors ({na}), MmNamedColumns + MediaMonkeyNamedColumnMap ({nmn}), "
+          f"SdtsFileAccessors ({na}), MmNamedColumns ({nmn}), MediaMonkeyNamedColumnMap ({nmr}), "
           f"Mp4Atoms ({n4}), VorbisFields ({nvf}), PopmHalfStars ({nh}), "
           f"LegacyGateTokens ({ng}), CreditTagNames ({nct})")
 

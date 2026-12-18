@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 using TagLib.Id3v2;
 using Id3v2Tag = TagLib.Id3v2.Tag;
@@ -37,6 +38,16 @@ public sealed class Id3CommentSource : ISdtsSource
     public Id3CommentSource(Id3File file, Id3Language? language = null)
         : this((file ?? throw new ArgumentNullException(nameof(file))).Tag, language)
     {
+    }
+
+    /// <summary>The source over the frames of <paramref name="tag"/>, preferring <see cref="Id3Language.Unspecified"/>.</summary>
+    public static Id3CommentSource Over(Id3Tag tag) => Over(tag, Id3Language.Unspecified);
+
+    /// <summary>The source over the frames of <paramref name="tag"/>, preferring <paramref name="language"/>.</summary>
+    public static Id3CommentSource Over(Id3Tag tag, Id3Language language)
+    {
+        ArgumentNullException.ThrowIfNull(tag);
+        return new Id3CommentSource(tag.Inner, language);
     }
 
     /// <inheritdoc />
@@ -92,8 +103,7 @@ public sealed class Id3CommentSource : ISdtsSource
 
     private static void WriteText(CommentsFrame frame, string value)
     {
-        // An existing frame keeps its own encoding, and Latin-1 loses letters such as ř.
-        frame.TextEncoding = TagLib.StringType.UTF8;
+        frame.TextEncoding = Id3TextEncodings.For(frame.TextEncoding, frame.Description, value);
         frame.Text = value;
     }
 

@@ -18,7 +18,6 @@ public static class LegacyId3TextExtensions
     private const string InvolvedPeople23 = "IPLS";
     private const string Grouping22 = "GP1";
     private const string Grouping = "GRP1";
-    private const string Date = "TDRC";
     private const string DayAndMonth = "TDAT";
     private const string Time = "TIME";
 
@@ -26,7 +25,7 @@ public static class LegacyId3TextExtensions
     private static readonly string[] DayAndMonthFormats = ["yyyyddMM", "yyyyMMdd"];
 
     private static readonly FrozenSet<string> DateFrames =
-        new[] { Date, DayAndMonth, Time }.ToFrozenSet(StringComparer.Ordinal);
+        new[] { Id3Frames.TDRC.Value, DayAndMonth, Time }.ToFrozenSet(StringComparer.Ordinal);
 
     // TagLib maps TXT to TOLY, the original lyricist, and does not know the sort fields of iTunes.
     private static readonly FrozenDictionary<string, string> CorrectedIds = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -52,36 +51,13 @@ public static class LegacyId3TextExtensions
         {
             ArgumentNullException.ThrowIfNull(file);
 
-            if (file.GetTag(TagTypes.Id3v2, create: false) is not Tag tag || ReadTagAtStart(file) is not var (header, data))
+            if (file.GetTag(TagTypes.Id3v2, create: false) is not Tag tag
+                || Id3TagSave.ReadTagAtStart(file, header => header.MajorVersion < Id3v24) is not var (header, data))
             {
                 return;
             }
 
-            StoredFrame[] stored = [.. ReadFrames(header, data)];
-            foreach (IGrouping<string, StoredFrame> sameId in stored.GroupBy(frame => frame.Id, StringComparer.Ordinal))
-            {
-                Frame[] parsed = [.. tag.GetFrames().Where(frame => IdOf(frame) == sameId.Key)];
-                StoredFrame[] originals = [.. sameId];
-                if (parsed.Length == originals.Length)
-                {
-                    foreach ((Frame frame, StoredFrame original) in parsed.Zip(originals))
-                    {
-                        Restore(tag, frame, original);
-                    }
-                }
-            }
-
-            RestoreDate(tag, stored);
-            MoveInvolvedPeople(tag);
-            foreach (Frame frame in tag.GetFrames().Where(frame => frame.FrameId.Count != FrameIdLength).ToArray())
-            {
-                tag.RemoveFrame(frame);
-            }
-
-            tag.Version = Id3v24;
-
-            // With this flag TagLib changes the stored bytes of a frame again on every save.
-            tag.Flags &= ~HeaderFlags.Unsynchronisation;
+            Restore(tag, header, data);
 
             if (!file.TagTypesOnDisk.HasFlag(TagTypes.Id3v1) && file.GetTag(TagTypes.Id3v1, create: false) is { } added)
             {
@@ -90,29 +66,54 @@ public static class LegacyId3TextExtensions
         }
     }
 
-    private static string IdOf(Frame frame) => frame.FrameId.ToString(StringType.Latin1);
-
-    private static (Header Header, ByteVector Data)? ReadTagAtStart(File file)
+    /// <summary>Applies <c>RestoreLegacyId3Text</c> to <paramref name="tag"/>, parsed by TagLib from
+    /// <paramref name="tagBytes"/>, which hold a whole ID3v2 tag from its header on, as an ID3 chunk of a WAV or AIFF
+    /// file does.</summary>
+    internal static void RestoreLegacyText(Tag tag, ByteVector tagBytes)
     {
-        File.AccessMode mode = file.Mode;
-        file.Mode = File.AccessMode.Read;
-        try
+        if (tagBytes.Count < Header.Size || !tagBytes.StartsWith(Header.FileIdentifier))
         {
-            file.Seek(0);
-            ByteVector start = file.ReadBlock((int)Header.Size);
-            if (start.Count < Header.Size || !start.StartsWith(Header.FileIdentifier))
-            {
-                return null;
-            }
-
-            var header = new Header(start);
-            return header.MajorVersion < Id3v24 ? (header, file.ReadBlock((int)header.TagSize)) : null;
+            return;
         }
-        finally
+
+        var header = new Header(tagBytes.Mid(0, (int)Header.Size));
+        if (header.MajorVersion < Id3v24)
         {
-            file.Mode = mode;
+            int bodyBytes = (int)Math.Min(header.TagSize, (uint)(tagBytes.Count - (int)Header.Size));
+            Restore(tag, header, tagBytes.Mid((int)Header.Size, bodyBytes));
         }
     }
+
+    private static void Restore(Tag tag, Header header, ByteVector data)
+    {
+        StoredFrame[] stored = [.. ReadFrames(header, data)];
+        foreach (IGrouping<string, StoredFrame> sameId in stored.GroupBy(frame => frame.Id, StringComparer.Ordinal))
+        {
+            Frame[] parsed = [.. tag.GetFrames().Where(frame => IdOf(frame) == sameId.Key)];
+            StoredFrame[] originals = [.. sameId];
+            if (parsed.Length == originals.Length)
+            {
+                foreach ((Frame frame, StoredFrame original) in parsed.Zip(originals))
+                {
+                    Restore(tag, frame, original);
+                }
+            }
+        }
+
+        RestoreDate(tag, stored);
+        MoveInvolvedPeople(tag);
+        foreach (Frame frame in tag.GetFrames().Where(frame => frame.FrameId.Count != FrameIdLength).ToArray())
+        {
+            tag.RemoveFrame(frame);
+        }
+
+        tag.Version = Id3v24;
+
+        // With this flag TagLib changes the stored bytes of a frame again on every save.
+        tag.Flags &= ~HeaderFlags.Unsynchronisation;
+    }
+
+    private static string IdOf(Frame frame) => frame.FrameId.ToString(StringType.Latin1);
 
     private static IEnumerable<StoredFrame> ReadFrames(Header header, ByteVector data)
     {
@@ -200,9 +201,9 @@ public static class LegacyId3TextExtensions
     /// month first; here that is only the second choice. An impossible day or time is left out.</summary>
     private static void RestoreDate(Tag tag, IReadOnlyList<StoredFrame> stored)
     {
-        if (FirstText(stored, Date) is not { Length: 4 } year
+        if (FirstText(stored, Id3Frames.TDRC.Value) is not { Length: 4 } year
             || FirstText(stored, DayAndMonth) is not { } dayAndMonth
-            || TextInformationFrame.Get(tag, Date, StringType.UTF8, create: false) is not { } frame)
+            || TextInformationFrame.Get(tag, Id3Frames.TDRC.Value, StringType.UTF8, create: false) is not { } frame)
         {
             return;
         }

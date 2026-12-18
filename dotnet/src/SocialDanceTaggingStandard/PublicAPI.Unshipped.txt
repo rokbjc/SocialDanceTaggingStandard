@@ -1,1 +1,13 @@
 #nullable enable
+SocialDanceTaggingStandard.Sync.ISdtsKeyedSource
+SocialDanceTaggingStandard.Sync.ISdtsKeyedSource.Keys.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+override SocialDanceTaggingStandard.Decibels.ToString() -> string!
+SocialDanceTaggingStandard.Decibels
+SocialDanceTaggingStandard.Decibels.Decibels() -> void
+SocialDanceTaggingStandard.Decibels.Value.get -> double
+static SocialDanceTaggingStandard.Decibels.TryParse(string? text, out SocialDanceTaggingStandard.Decibels value) -> bool
+SocialDanceTaggingStandard.Decibels.Equals(SocialDanceTaggingStandard.Decibels other) -> bool
+override SocialDanceTaggingStandard.Decibels.GetHashCode() -> int
+static SocialDanceTaggingStandard.Decibels.operator !=(SocialDanceTaggingStandard.Decibels left, SocialDanceTaggingStandard.Decibels right) -> bool
+static SocialDanceTaggingStandard.Decibels.operator ==(SocialDanceTaggingStandard.Decibels left, SocialDanceTaggingStandard.Decibels right) -> bool
+~override SocialDanceTaggingStandard.Decibels.Equals(object obj) -> bool

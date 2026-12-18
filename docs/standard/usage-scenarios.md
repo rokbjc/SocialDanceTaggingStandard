@@ -43,7 +43,7 @@ The scenarios:
 | [10](#10-how-a-consumer-app-consumes-sdts) | How a consumer app consumes SDTS (integration view) | Sync · Taxonomy · MediaMonkey |
 | [11](#11-add-a-new-dance-to-the-vocabulary) | Add a new dance (vocabulary extension) | direct vocabulary edit · scripts |
 | [12](#12-customize-the-vocabulary-for-your-deployment) | Customize the vocabulary for your deployment | Taxonomy (overlay API) |
-| [13](#13-read-and-write-any-supported-file) | One code path for MP3, MP4 and Opus files | Mp4 · Vorbis · MediaMonkey |
+| [13](#13-read-and-write-any-supported-file) | One code path for MP3, MP4, Opus, FLAC, WAV and AIFF files | Files · Mp4 · Vorbis · MediaMonkey |
 
 ---
 
@@ -489,7 +489,7 @@ not a runtime term. Display customization is generate-time only (no runtime over
 
 ## 13. Read and write any supported file
 
-**Who:** an app whose library holds `.m4a`, `.opus` and `.flac` files next to MP3.
+**Who:** an app whose library holds `.m4a`, `.opus`, `.flac`, `.wav` and `.aiff` files next to MP3.
 
 ```csharp
 using SocialDanceTaggingStandard.Files;
@@ -515,18 +515,63 @@ mediaMonkey.Sync();
 mediaMonkey.Flush();
 ```
 
-**Own formats and own record type.** A standard that builds on SDTS adds a format by implementing `ISdtsContainer`, and
-opens every file as its own class. `With` returns a copy, so nothing global changes:
+**WAV and AIFF are read-only.** `.wav`, `.aif` and `.aiff` files open with the tag of their ID3 chunk (in WAV, the RIFF
+`INFO` values fill the fields the chunk leaves empty), their audio properties and their audio digest. `Edit` refuses
+them before it opens the file:
 
 ```csharp
-AudioFileFormats formats = AudioFileFormats.Default.With([".wav"], file => new WavContainer(file));
-formats.Edit(file, container => new MyRecord(container), record => record.Dances = ["Blues"]);
+if (AudioFileFormats.Default.TryGet(file, out AudioFileFormat? format) && !format.IsReadOnly)
+{
+    SdtsFile.Edit(file, sdts => sdts.Dances = ["Blues"]);
+}
 ```
+
+**A scan that does not stop.** `Load` reports a file that is missing, damaged or slower to parse than its budget as a
+case of the result; only a locked or denied file throws, because a retry can succeed. `LoadTagsOnly` skips the audio and
+is faster when only the tags are needed:
+
+```csharp
+switch (AudioFileFormats.Default.LoadTagsOnly(file, TimeSpan.FromSeconds(5)))
+{
+    case AudioOpenResult.Opened(var container):
+        using (container) { index.Add(file, container.Title, container.Artists); }
+        break;
+    case AudioOpenResult.Damaged(_, var error):
+        report.Add(file, error.Message);
+        break;
+    case AudioOpenResult.TimedOut timedOut:
+        report.Add(file, $"not parsed within {timedOut.Budget}");
+        break;
+}   // Unsupported and Missing are the other cases
+```
+
+**Own formats and own record type.** A standard that builds on SDTS adds a format by implementing `ISdtsContainer`, as
+read-write or read-only, and opens every file as its own class. `With` returns a copy, so nothing global changes:
+
+```csharp
+AudioFileFormats formats = AudioFileFormats.Default.With([".dsf"], AudioFileFormat.ReadOnly(file => new DsfContainer(file)));
+using MyRecord record = formats.Open(file, container => new MyRecord(container));   // MyRecord derives from SdtsFile
+```
+
+**Frames that the record has no field for.** A container that carries ID3 (MP3, WAV, AIFF, and FLAC with an ID3 tag)
+gives its tag as `Id3Tag` through `ISdtsId3Tagged`, without a TagLib type:
+
+```csharp
+if (container is ISdtsId3Tagged { Id3Tag: { } tag })
+{
+    IReadOnlyList<string> grouping = tag.GetText(Id3Frames.TIT1);
+    tag.SetPrivate(new Id3PrivateOwner("com.example.app"), payload);
+}
+```
+
+Every container also gives the key, the lyrics and the ReplayGain track gain (`ISdtsKeyAndGain`, `ISdtsLyrics`) and
+the codec, channels and bits per sample (`ISdtsStreamFacts`).
 
 `Rating` is a POPM byte on every container. MP4, Ogg and FLAC files store half-star steps, so a byte between two steps
 reads back as the byte of the nearest step.
 
-**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`. Only
+**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`, and
+`Mp4File.IsFragmented` tells it in advance. WAV and AIFF files are read-only. Only
 MP3 has a home for a comment with a description; writing one elsewhere throws the same exception. An `SDTS_*` value in an
 ID3 tag at the start of a FLAC file is not read. Code that saves through TagLib# itself must call
 `SaveKeepingMusicianCredits()` instead of `Save()`, because TagLib# 2.3.0 drops the `TMCL` frame.

@@ -8,11 +8,23 @@ public sealed class OggFile : VorbisCommentFile
 {
     private const int BitsPerByte = 8;
 
-    /// <summary>Opens <paramref name="file"/> for tag reading and writing.</summary>
+    /// <summary>Opens <paramref name="file"/> for tag reading and writing. Bytes that are not an Ogg stream with Vorbis
+    /// comments throw <see cref="SdtsUnreadableFileException"/>; a file that another process holds open for writing
+    /// throws <see cref="IOException"/>.</summary>
     public OggFile(FileInfo file)
-        : base(file, static path => new OggTagFile(path))
+        : this(file, TagLib.ReadStyle.Average)
     {
     }
+
+    private OggFile(FileInfo file, TagLib.ReadStyle style)
+        : base(file, path => OggTagFile.Open(path, style))
+    {
+    }
+
+    /// <summary>Opens <paramref name="file"/> like the constructor, but without reading the stream headers: the tags
+    /// are read and can be saved, <see cref="VorbisCommentFile.Duration"/>, <see cref="AudioBitrate"/> and
+    /// <see cref="VorbisCommentFile.SampleRate"/> are 0 and the codec of the stream facts is unknown.</summary>
+    public static OggFile OpenTagsOnly(FileInfo file) => new(file, TagLib.ReadStyle.None);
 
     /// <summary>The bitrate in kbps. Opus headers do not state one, so for Opus it is the average over the audio
     /// pages.</summary>

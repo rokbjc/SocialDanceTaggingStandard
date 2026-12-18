@@ -6,6 +6,8 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.3.0-beta.1] - 2026-12-18
+
 ### Added
 - **Audio range and audio digest.** `ISdtsAudioData` (`FindAudioRange()`, `OpenAudio()`) and `SdtsAudioRange` in
   `SocialDanceTaggingStandard.Id3`, implemented by `Id3File`, `Mp4File` and `VorbisCommentFile` (`OggFile`, `FlacFile`):
@@ -21,6 +23,83 @@ All notable changes are documented here. Format follows
   TagLib finds them, and an APEv2 tag in front of the stream is skipped like an ID3v2 tag.
 - The private frames `TXXX:FS_AUDIO_HASH` (the audio digest) and `TXXX:FS_DUPLICATE_GROUP` (duplicate grouping) in the
   catalog of private frames.
+- **WAV and AIFF, read-only.** `WavFile` and `AiffFile` in `SocialDanceTaggingStandard.Id3` open `.wav` and `.aif`/`.aiff`
+  files, and `AudioFileFormats.Default` opens them by extension. They read the tag of the ID3 chunk (`id3 `, `ID3 ` or
+  `ID32`); in WAV, a field the chunk leaves empty falls back to the RIFF `INFO` list (`WavFile.Info`, `RiffInfo`,
+  `RiffInfoId`). An ID3v2.2 or ID3v2.3 chunk is read with its legacy text restored, so "AC/DC" stays one artist.
+  Duration, sample rate and bitrate come from the `fmt ` or `COMM` chunk; a missing one leaves them 0. A missing, empty or
+  cut-short `data` or `SSND` chunk leaves the audio range null, but the file opens. A set changes only memory, and `Save`
+  throws `NotSupportedException`. `SdtsAudioDigest.Compute` hashes the WAV `data` payload as `sha256-data:` (or
+  `sha256-data-sampled:` over 16 MiB, constants `DataPrefix` and `DataSampledPrefix`) and the AIFF sound data as
+  `sha256:` (or `sha256-sampled:`).
+- **Format descriptor.** `AudioFileFormat` with the factories `ReadWrite` and `ReadOnly` (each with an optional tags-only
+  opener), `AudioFileFormats.With(extensions, AudioFileFormat)` and `AudioFileFormats.TryGet`. `Edit` refuses a read-only
+  format with `NotSupportedException` before it opens the file.
+- **Tolerant open.** `AudioFileFormats.Load(file, parseBudget)` and `LoadTagsOnly` return an `AudioOpenResult`: `Opened`,
+  `Unsupported`, `Missing`, `Damaged` (with the `SdtsUnreadableFileException`) or `TimedOut` (the parse goes on in the
+  background; `Abandoned` completes when it ends and never faults). A locked or denied file still throws its
+  `IOException` or `UnauthorizedAccessException`, because a retry can succeed. `Timeout.InfiniteTimeSpan` parses on the
+  calling thread.
+- **Tags-only open.** `OpenTagsOnly` on `Id3File`, `WavFile`, `AiffFile`, `Mp4File`, `FlacFile`, `OggFile`,
+  `AudioFileFormat` and `AudioFileFormats` reads and saves the tags without parsing the audio; duration, bitrate, sample
+  rate and codec are then unknown.
+- **`SdtsUnreadableFileException`** (`File`, the TagLib exception as `InnerException`) in `SocialDanceTaggingStandard.Id3`.
+  It derives from `Exception`, not `IOException`, so that a retry handler does not retry a damaged file.
+- **Stream facts.** `ISdtsStreamFacts.StreamFacts` (`SdtsStreamFacts`: `SdtsAudioCodec`, `SdtsAudioContainer`, channels,
+  bits per sample of a lossless codec, `CodecDescription`) on every container. MP4 tells AAC, MP3 and ALAC by the sample
+  entry and its `esds` object type; WAV tells PCM and IEEE float, also inside `WAVE_FORMAT_EXTENSIBLE`; a codec it cannot
+  tell is `Unknown`. The wording of `CodecDescription` is TagLib's and may change.
+- **Key, lyrics and ReplayGain.** `ISdtsKeyAndGain` (`InitialKey`, `ReplayGainTrackGain`) and `ISdtsLyrics` (`Lyrics`) on
+  every container: ID3 `TKEY`, `USLT` and `TXXX:REPLAYGAIN_TRACK_GAIN`; Vorbis `INITIALKEY`, `LYRICS` and
+  `REPLAYGAIN_TRACK_GAIN`; MP4 `----:com.apple.iTunes:initialkey`, `©lyr` and the `REPLAYGAIN_TRACK_GAIN` freeform atom.
+  The ReplayGain name and the MP4 key name match in any case. A FLAC file reads a value its Vorbis comments lack from its
+  ID3 tag, field by field. `ReplayGainTrackGain` is a `Decibels` value (new in the core package: `TryParse` reads the
+  invariant culture with an optional `dB` suffix; `ToString` gives `-6.50 dB`); a first value that does not parse reads
+  as null. `VorbisCommentFile.CommentOrDescription` falls back from `COMMENT` to `DESCRIPTION`.
+- **ID3 frames without TagLib.** `Id3Tag` lists, reads, writes, copies and removes the frames of an ID3v2 tag: text
+  frames, `TXXX`, `COMM`, `USLT`, `PRIV` and `POPM` (`Id3Frame` and its sealed subclasses, `Id3TextEncoding`,
+  `Id3PrivateOwner`), plus the taxonomy accessors of `Id3TaxonomyExtensions` as members. `ISdtsId3Tagged.Id3Tag` gives it
+  for `Id3File`, `WavFile`, `AiffFile` (null without an ID3 chunk) and `FlacFile` (null without an ID3v2 tag).
+  `Id3Tag.CreateDetached()` makes an empty ID3v2.4 tag. `Id3UserTextSource` and `Id3CommentSource.Over` also take an
+  `Id3Tag`. A consumer needs no TagLibSharp reference for any of it.
+- `Id3Frames.TKEY`, `Id3Frames.TDRC` and `Id3Frames.TSRC`, generated from the standard-library fields of
+  `data/fields.yaml`.
+- `ISdtsKeyedSource.Keys` in the core package lists the keys of a user-text source in file order; the TXXX source of an
+  MP3, the freeform source of an MP4 file and the field source of an Ogg or FLAC file implement it.
+- `Mp4File.IsFragmented` tells before a `Save` that the file is fragmented and cannot be written.
+- `MmNamedColumns.Custom8` and `MmNamedColumns.Custom10`: every MediaMonkey comment column has a name, also when it is not
+  mirrored.
+
+### Changed
+- **Breaking:** the constructors of `Id3File`, `Mp4File`, `OggFile` and `FlacFile`, and `AudioFileFormats.Open` and
+  `SdtsFile.Open`, throw `SdtsUnreadableFileException` where they threw TagLib's `CorruptFileException`,
+  `UnsupportedFormatException` or `EndOfStreamException`, which is now its `InnerException`. A catch of a TagLib
+  exception no longer runs.
+- **Breaking:** `Id3File` sets the tag version to 4 when it opens a file, so `Save` writes an ID3v2.3 tag as ID3v2.4.
+  A host that sets TagLib's `Id3v2.Tag.ForceDefaultVersion` overrides this, and with ID3v2.3 the `TMCL` credits are lost.
+- `AudioFileFormats.Default` supports `.wav`, `.aif` and `.aiff`; `Supports` and `Open` accepted none of them before.
+  `Edit` and `SdtsFile.Edit` on them throw `NotSupportedException` without opening the file. A consumer that registered
+  its own WAV or AIFF format with `With` keeps it. A WAV digest of the built-in container starts with `sha256-data:`
+  and does not equal a `sha256:` or `sha256-sampled:` value a consumer computed over its own WAV range; an AIFF digest
+  covers the same bytes as before.
+- ID3 text is written with one encoding rule: an SDTS writer keeps a frame's encoding while the new text fits it and
+  writes UTF-8 otherwise; a new frame is UTF-8. The `Title`, `Album`, `Grouping`, `Year` and `Bpm` setters and the `TXXX`
+  and `COMM` sources no longer force UTF-8 on a Latin-1 frame.
+- A save through `Id3File`, `FlacFile` or `SaveKeepingMusicianCredits` widens a Latin-1 frame whose text no longer fits
+  to UTF-8, also one edited through the TagLib `Tag` (text, `TXXX`, `COMM`, `USLT`, `SYLT`, `USER`, `APIC`, `GEOB`);
+  before, the letters became `?`. `WXXX` is left as it is, because TagLib# 2.3.0 loses its URL once its fields are read.
+- A save writes every stored ID3v2.4 frame whose value did not change back byte for byte (text frames, `TXXX`, `COMM`,
+  `USLT`, `PRIV`), when the tag on disk is ID3v2.4 without tag-level unsynchronisation. A frame of size 0 or one that
+  cannot be parsed no longer makes the save throw; it is rendered from the tag, or dropped at size 0, as TagLib does.
+- An MP3's `Title`, `Artists`, `Album`, `Year`, `Comment` and `Genres` fall back to an APE tag, then to ID3v1, when the
+  ID3v2 value is empty, as TagLib's combined tag reads them. Once set, even to null, such a field reads only ID3v2.
+  The fallback tags are never written.
+- `SetCanonicalComment` keeps an existing empty-description `XXX` comment frame in place instead of replacing it.
+- A `Year` above 9999 removes `TDRC`.
+- Frame handles and the `Tag` stay valid after `Save`.
+- A FLAC file with only an ID3 tag copies `TKEY` to `INITIALKEY` and `USLT` to `LYRICS` when it is saved.
+- An MP4 `initialkey` atom is matched in any case; setting the key collapses `INITIALKEY` and `initialkey` atoms into one
+  `initialkey`.
 
 ## [0.2.0-beta.2] - 2026-12-14
 

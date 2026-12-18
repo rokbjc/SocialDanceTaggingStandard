@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 using TagLib.Id3v2;
 using Id3v2Tag = TagLib.Id3v2.Tag;
@@ -11,7 +12,7 @@ namespace SocialDanceTaggingStandard.Id3;
 /// Wraps a live <see cref="Id3v2Tag"/> so a caller that already owns an open tag (e.g. inside its
 /// own race-safe save wrapper) stays in control of file lifetime.
 /// </summary>
-public sealed class Id3UserTextSource : ISdtsSource
+public sealed class Id3UserTextSource : ISdtsKeyedSource
 {
     private readonly Id3v2Tag _tag;
 
@@ -24,6 +25,20 @@ public sealed class Id3UserTextSource : ISdtsSource
         : this((file ?? throw new ArgumentNullException(nameof(file))).Tag)
     {
     }
+
+    /// <summary>Creates the source over the frames of <paramref name="tag"/>.</summary>
+    public Id3UserTextSource(Id3Tag tag)
+        : this((tag ?? throw new ArgumentNullException(nameof(tag))).Inner)
+    {
+    }
+
+    /// <inheritdoc />
+    public IReadOnlyList<TagKey> Keys =>
+        [.. _tag.GetFrames<UserTextInformationFrame>()
+            .Where(frame => frame.Description is not null
+                && ReferenceEquals(UserTextInformationFrame.Get(_tag, frame.Description, create: false), frame))
+            .Select(frame => new TagKey(frame.Description))
+            .Where(key => Get(key) is not null)];
 
     /// <inheritdoc />
     public string? Get(TagKey key)
@@ -49,8 +64,7 @@ public sealed class Id3UserTextSource : ISdtsSource
         }
 
         var frame = UserTextInformationFrame.Get(_tag, key.Value, create: true);
-        // An existing frame keeps its own encoding, and Latin-1 loses letters such as ř.
-        frame.TextEncoding = TagLib.StringType.UTF8;
+        frame.TextEncoding = Id3TextEncodings.For(frame.TextEncoding, key.Value, value);
         frame.Text = [value];
     }
 }

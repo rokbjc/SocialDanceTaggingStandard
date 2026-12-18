@@ -1,1 +1,3 @@
 #nullable enable
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom10 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom8 -> SocialDanceTaggingStandard.TagKey

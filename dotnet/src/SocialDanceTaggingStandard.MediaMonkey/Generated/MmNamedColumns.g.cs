@@ -19,8 +19,12 @@ public static class MmNamedColumns
     public static readonly TagKey Custom5 = new("CUSTOM5");
     /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> field.</summary>
     public static readonly TagKey Custom7 = new("CUSTOM7");
+    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> field.</summary>
+    public static readonly TagKey Custom8 = new("CUSTOM8");
     /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> field.</summary>
     public static readonly TagKey Custom9 = new("CUSTOM9");
     /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> field.</summary>
     public static readonly TagKey Custom6 = new("CUSTOM6");
+    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> field.</summary>
+    public static readonly TagKey Custom10 = new("CUSTOM10");
 }

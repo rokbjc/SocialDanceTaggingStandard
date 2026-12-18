@@ -1,6 +1,7 @@
 using System.Reflection;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Mp4;
+using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.TestKit;
 using Xunit;
 
@@ -245,6 +246,59 @@ public sealed class Mp4FileTests : IDisposable
         Assert.Equal(["Balboa"], sdts.Dances);
         Assert.Throws<NotSupportedException>(sdts.Save);
         Assert.Equal(before, File.ReadAllBytes(_file.FullName));
+    }
+
+    [Fact]
+    public void IsFragmented_IsTrue_ForAFileWithAMovieFragment()
+    {
+        SyntheticMp4.Write(_file, [SyntheticMp4.UserData()], [], [SyntheticMp4.Empty("moof")]);
+
+        using var mp4 = new Mp4File(_file);
+
+        Assert.True(mp4.IsFragmented);
+    }
+
+    [Fact]
+    public void IsFragmented_IsFalse_ForAPlainFile_BeforeAndAfterSave()
+    {
+        SyntheticMp4.Write(_file);
+        using var mp4 = new Mp4File(_file);
+
+        Assert.False(mp4.IsFragmented);
+        mp4.Title = "Saved";
+        mp4.Save();
+        Assert.False(mp4.IsFragmented);
+    }
+
+    [Fact]
+    public void UserTextKeys_ListTheFreeformAtoms_InFileOrder()
+    {
+        SyntheticMp4.Write(_file,
+            SyntheticMp4.Freeform(Mean, "ZETA", "1"),
+            SyntheticMp4.Text("©nam", "Title"),
+            SyntheticMp4.Freeform(Mean, "CUSTOM8", "Live"),
+            SyntheticMp4.Freeform("com.example", "OTHER", "x"),
+            SyntheticMp4.Freeform(Mean, "ALPHA", "2"),
+            SyntheticMp4.Freeform(Mean, "ZETA", "3"));
+
+        using var mp4 = new Mp4File(_file);
+        var keyed = Assert.IsAssignableFrom<ISdtsKeyedSource>(mp4.UserText);
+
+        Assert.Equal(["ZETA", "CUSTOM8", "ALPHA"], keyed.Keys.Select(key => key.Value));
+        Assert.All(keyed.Keys, key => Assert.True(keyed.Contains(key)));
+    }
+
+    [Fact]
+    public void UserTextKeys_FollowEdits_ANewKeyComingLast()
+    {
+        SyntheticMp4.Write(_file, SyntheticMp4.Freeform(Mean, "ZETA", "1"), SyntheticMp4.Freeform(Mean, "ALPHA", "2"));
+        using var mp4 = new Mp4File(_file);
+        var keyed = (ISdtsKeyedSource)mp4.UserText;
+
+        keyed.Remove(new TagKey("ZETA"));
+        keyed.Set(new TagKey("NEW"), "3");
+
+        Assert.Equal(["ALPHA", "NEW"], keyed.Keys.Select(key => key.Value));
     }
 
     [Fact]

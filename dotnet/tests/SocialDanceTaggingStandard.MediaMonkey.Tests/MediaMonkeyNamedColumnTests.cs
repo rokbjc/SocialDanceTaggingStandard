@@ -25,6 +25,43 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
     }
 
     [Fact]
+    public void NamedColumns_HoldEveryCommentColumn_IncludingTheUnmirroredCustom8AndCustom10()
+    {
+        Assert.Equal(
+            typeof(MmColumns).GetFields()
+                .Where(field => field.FieldType == typeof(Id3CommentDescription))
+                .Select(field => ((Id3CommentDescription)field.GetValue(null)!).Value)
+                .Where(column => column.StartsWith("Songs-DB_", StringComparison.Ordinal))
+                .Select(column => column["Songs-DB_".Length..].ToUpperInvariant())
+                .Order(StringComparer.Ordinal),
+            typeof(MmNamedColumns).GetFields()
+                .Select(field => ((TagKey)field.GetValue(null)!).Value)
+                .Order(StringComparer.Ordinal));
+        Assert.Equal("CUSTOM8", MmNamedColumns.Custom8.Value);
+        Assert.Equal("CUSTOM10", MmNamedColumns.Custom10.Value);
+    }
+
+    [Fact]
+    public void Custom8AndCustom10_WrittenUnderAnM4a_ReadBack()
+    {
+        var file = new FileInfo(Path.Join(_directory.FullName, "song.m4a"));
+        SyntheticMp4.Write(file);
+
+        using (var mp4 = new Mp4File(file))
+        {
+            mp4.UserText.Set(MmNamedColumns.Custom8, "Live");
+            mp4.UserText.Set(MmNamedColumns.Custom10, "bpm:1; genre:2");
+            mp4.Save();
+        }
+
+        Assert.Equal([["Live"]], SyntheticMp4.ReadFreeform(file, "CUSTOM8"));
+        Assert.Equal([["bpm:1; genre:2"]], SyntheticMp4.ReadFreeform(file, "CUSTOM10"));
+        using var read = new Mp4File(file);
+        Assert.Equal("Live", read.UserText.Get(MmNamedColumns.Custom8));
+        Assert.Equal("bpm:1; genre:2", read.UserText.Get(MmNamedColumns.Custom10));
+    }
+
+    [Fact]
     public void Mp4_ExportsAndImportsMediaMonkeyColumns()
     {
         var file = new FileInfo(Path.Join(_directory.FullName, "song.m4a"));

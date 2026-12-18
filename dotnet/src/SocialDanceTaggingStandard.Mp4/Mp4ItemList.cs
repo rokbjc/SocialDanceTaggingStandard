@@ -17,7 +17,20 @@ internal sealed class Mp4ItemList(AppleItemListBox list)
     internal IReadOnlyList<string> ReadText(Mp4AtomType type) => TextOf(Find(type));
 
     /// <inheritdoc cref="ReadText(Mp4AtomType)" />
-    internal IReadOnlyList<string> ReadText(Mp4FreeformName name) => TextOf(Find(name));
+    internal IReadOnlyList<string> ReadText(Mp4FreeformName name) => TextOf(Find(name, StringComparison.Ordinal));
+
+    /// <summary>The text of every freeform atom whose name equals <paramref name="name"/> in any case, in file
+    /// order.</summary>
+    internal IReadOnlyList<string> ReadTextIgnoringCase(Mp4FreeformName name) => TextOf(Find(name, StringComparison.OrdinalIgnoreCase));
+
+    /// <summary>The name of every freeform atom under <see cref="Mp4FreeformName.Mean"/>, in file order, with
+    /// repeats.</summary>
+    internal IEnumerable<Mp4FreeformName> FreeformNames() =>
+        list.Children
+            .Where(IsITunesFreeform)
+            .Select(item => LabelOf(item, BoxNames.Name))
+            .OfType<string>()
+            .Select(name => new Mp4FreeformName(name));
 
     internal uint? ReadInteger(Mp4AtomType type) =>
         DataOf(Find(type))
@@ -28,10 +41,12 @@ internal sealed class Mp4ItemList(AppleItemListBox list)
     internal void WriteText(Mp4AtomType type, string? value) =>
         Replace(Find(type), BytesOf(type), string.IsNullOrEmpty(value) ? [] : [TextData(value)]);
 
-    internal void WriteText(Mp4FreeformName name, string? value) =>
-        Replace(Find(name), BoxNames.Freeform, string.IsNullOrEmpty(value)
-            ? []
-            : [Label(BoxNames.Mean, Mp4FreeformName.Mean), Label(BoxNames.Name, name.Value), TextData(value)]);
+    internal void WriteText(Mp4FreeformName name, string? value) => WriteFreeform(name, value, StringComparison.Ordinal);
+
+    /// <summary>Replaces every freeform atom whose name equals <paramref name="name"/> in any case with one atom named
+    /// exactly <paramref name="name"/>.</summary>
+    internal void WriteTextIgnoringCase(Mp4FreeformName name, string? value) =>
+        WriteFreeform(name, value, StringComparison.OrdinalIgnoreCase);
 
     internal void WriteInteger(Mp4AtomType type, ushort? value) =>
         Replace(Find(type), BytesOf(type), value is { } number
@@ -46,10 +61,18 @@ internal sealed class Mp4ItemList(AppleItemListBox list)
         return [.. list.Children.Where(item => item.BoxType.Equals(bytes))];
     }
 
-    private List<Box> Find(Mp4FreeformName name) =>
-        [.. list.Children.Where(item => item.BoxType.Equals(BoxNames.Freeform)
-            && string.Equals(LabelOf(item, BoxNames.Mean), Mp4FreeformName.Mean, StringComparison.Ordinal)
-            && string.Equals(LabelOf(item, BoxNames.Name), name.Value, StringComparison.Ordinal))];
+    private List<Box> Find(Mp4FreeformName name, StringComparison nameComparison) =>
+        [.. list.Children.Where(item => IsITunesFreeform(item)
+            && string.Equals(LabelOf(item, BoxNames.Name), name.Value, nameComparison))];
+
+    private static bool IsITunesFreeform(Box item) =>
+        item.BoxType.Equals(BoxNames.Freeform)
+        && string.Equals(LabelOf(item, BoxNames.Mean), Mp4FreeformName.Mean, StringComparison.Ordinal);
+
+    private void WriteFreeform(Mp4FreeformName name, string? value, StringComparison nameComparison) =>
+        Replace(Find(name, nameComparison), BoxNames.Freeform, string.IsNullOrEmpty(value)
+            ? []
+            : [Label(BoxNames.Mean, Mp4FreeformName.Mean), Label(BoxNames.Name, name.Value), TextData(value)]);
 
     private void Replace(List<Box> existing, ByteVector type, IReadOnlyList<Box> content)
     {

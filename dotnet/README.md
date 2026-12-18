@@ -12,10 +12,10 @@ Full documentation: **https://rokbjc.github.io/SocialDanceTaggingStandard/**
 |---|---|
 | `SocialDanceTaggingStandard` | Format-neutral SDTS model + the `Sync/` 3-way reconcile engine. No taxonomy values, no container deps. |
 | `SocialDanceTaggingStandard.Taxonomy` | The normative baseline vocabulary (value sets) + loader + alias/value resolution. Load via `SocialDanceVocabulary.LoadDefault()`. |
-| `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp): the `SdtsFile` gateway for a whole SDTS record + low-level `ISdtsSource` over `TXXX` + `COMM` frames. |
+| `SocialDanceTaggingStandard.Id3` | ID3v2.4 binding (TagLibSharp): the `SdtsFile` gateway for a whole SDTS record, `Id3Tag` for the frames of an ID3 tag without TagLib types, low-level `ISdtsSource` over `TXXX` + `COMM` frames, and read-only `.wav` and `.aif`/`.aiff` files (`WavFile`, `AiffFile`). |
 | `SocialDanceTaggingStandard.Mp4` | MP4 binding (TagLibSharp) for `.m4a`, `.m4b` and `.mp4`: `SdtsFile.OpenMp4`. |
 | `SocialDanceTaggingStandard.Vorbis` | Vorbis comment binding (TagLibSharp) for `.opus`, `.ogg` and `.flac`: `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`. |
-| `SocialDanceTaggingStandard.Files` | Opens any of these files by its extension: `SdtsFile.Open`, `SdtsFile.Edit`, `AudioFileFormats`; `SdtsAudioDigest` hashes the audio without tags. |
+| `SocialDanceTaggingStandard.Files` | Opens any of these files by its extension: `SdtsFile.Open`, `SdtsFile.Edit`, `AudioFileFormats` (`Load` reports a missing, damaged or too slow file as a result, `OpenTagsOnly` skips the audio); `SdtsAudioDigest` hashes the audio without tags. |
 | `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3, MP4, Ogg and FLAC files. |
 
 All target `net8.0`.
@@ -41,7 +41,7 @@ One gateway reads and writes every supported file; the program does not need to 
 using SocialDanceTaggingStandard.Files;
 using SocialDanceTaggingStandard.Id3;
 
-using SdtsFile track = SdtsFile.Open(new FileInfo("track.flac"));   // or .mp3, .m4a, .m4b, .mp4, .opus, .ogg
+using SdtsFile track = SdtsFile.Open(new FileInfo("track.flac"));   // or .mp3, .m4a, .m4b, .mp4, .opus, .ogg; .wav, .aif, .aiff read-only
 track.Dances = ["Lindy Hop"];
 track.Save();
 ```
@@ -52,6 +52,20 @@ A digest of the audio alone stays the same when the tags change, so it finds a f
 
 ```csharp
 string? digest = SdtsAudioDigest.Compute(track.Container);   // "sha256:...", "sha256-packets:..." for Ogg; null if unknown
+```
+
+A library scan opens many files and must not stop at a damaged one:
+
+```csharp
+switch (AudioFileFormats.Default.Load(file, TimeSpan.FromSeconds(5)))
+{
+    case AudioOpenResult.Opened(var container):
+        using (container) { /* read the tags */ }
+        break;
+    case AudioOpenResult.Damaged(_, var error):
+        Console.WriteLine($"{file.Name}: {error.Message}");
+        break;
+}   // Unsupported, Missing and TimedOut are the other cases; a locked file still throws IOException
 ```
 
 For tag read/write and sync against real files, see the

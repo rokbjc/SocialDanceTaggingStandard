@@ -1,3 +1,13 @@
 #nullable enable
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.FindAudioRange() -> SocialDanceTaggingStandard.Id3.SdtsAudioRange?
 SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.CommentOrDescription.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.InitialKey.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.InitialKey.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Lyrics.get -> string?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.Lyrics.set -> void
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Vorbis.VorbisCommentFile.StreamFacts.get -> SocialDanceTaggingStandard.Id3.SdtsStreamFacts!
+SocialDanceTaggingStandard.Vorbis.FlacFile.Id3Tag.get -> SocialDanceTaggingStandard.Id3.Id3Tag?
+static SocialDanceTaggingStandard.Vorbis.FlacFile.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Vorbis.FlacFile!
+static SocialDanceTaggingStandard.Vorbis.OggFile.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Vorbis.OggFile!
