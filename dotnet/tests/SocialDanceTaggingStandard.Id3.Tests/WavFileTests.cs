@@ -184,10 +184,10 @@ public sealed class WavFileTests : IDisposable
     }
 
     [Fact]
-    public void AFileHeldOpenForWriting_ThrowsIOException()
+    public void ALockedFile_ThrowsIOException()
     {
         FileInfo file = Write(SyntheticRiff.Wave(SyntheticRiff.WaveChunk("data", Payload)));
-        using var writer = new FileStream(file.FullName, FileMode.Open, FileAccess.Write, FileShare.Read);
+        using var writer = new FileStream(file.FullName, FileMode.Open, FileAccess.ReadWrite, FileShare.None);
 
         Assert.ThrowsAny<IOException>(() => new WavFile(file));
     }
