@@ -7,7 +7,7 @@ obligations, so they get different documents:
 - [`standard.md`](standard.md): the format-neutral standard (spec + field registry + vocabulary +
   conformance vectors + cross-format bindings). What it means to *be* SDTS and to *conform* to it.
 - [`library.md`](library.md): the `SocialDanceTaggingStandard.*` .NET packages. What the reference
-  implementation must *do*, and the definition-of-done for a v1.0 / public release.
+  implementation must *do*, and the definition-of-done for the first public release.
 
 These are the contract behind the project's acceptance tests. They are deliberately scoped: per
 RFC 2119, requirement keywords are used *sparingly*, only where genuinely needed for interoperation
@@ -31,7 +31,7 @@ proves it. A requirement you cannot write a test assertion for is a design smell
 
 - **Conformance**: `conformance/vectors/` (the language-neutral contract) reproduced by the reference implementation.
 - **Consumer integration**: the downstream consumer builds against the packages and its tag read/write/sync path passes (`Audio.Tests`).
-- **Publication readiness (v1.0)**: the CI gates: `scripts/validate_data.py`, the generated-artifacts in-sync gate (`git diff --exit-code`), a 0-warning `dotnet build`, `dotnet format --verify-no-changes`, the full test suite incl. the codegen drift-gate, and `mkdocs build --strict`.
+- **Publication readiness**: the CI gates: `scripts/validate_data.py`, the generated-artifacts in-sync gate (`git diff --exit-code`), a 0-warning `dotnet build`, `dotnet format --verify-no-changes`, the full test suite incl. the codegen drift-gate, and `mkdocs build --strict`.
 
 ## NFR taxonomy
 

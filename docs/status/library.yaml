@@ -1,5 +1,5 @@
 # Status ledger - the .NET reference library. One row per requirement id in requirements/library.md,
-# plus the one v1.0 checklist item (§5) that no LIB row covers (LIB-DOD-05).
+# plus the one public-release checklist item (§5) that no LIB row covers (LIB-DOD-05).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required behaviour exists; evidence is a file path.
 #   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
@@ -491,7 +491,7 @@
 
 - id: LIB-DOD-05
   kind: requirement
-  title: mkdocs build --strict is clean (v1.0 checklist item 5)
+  title: mkdocs build --strict is clean (public-release checklist item 5)
   status: proven
   evidence: >-
     CI job "Docs site (mkdocs --strict)" (.github/workflows/ci.yml) reproduced locally with mkdocs 1.6.1 and

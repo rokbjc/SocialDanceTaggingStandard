@@ -88,7 +88,7 @@ These do not apply to an offline reference library and are excluded so the docum
   scaling, concurrency at scale**: there is no service; the library is a single-process dependency.
 - **Telemetry / analytics**: none collected.
 
-## 5. Acceptance / Definition of Done (v1.0 / public release)
+## 5. Acceptance / Definition of Done (first public release)
 
 The release gate is the conjunction of these (all MUST hold; each is one of the requirements above):
 

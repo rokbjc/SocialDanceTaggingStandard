@@ -42,7 +42,7 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `data/fields.yaml` | field registry: schema, bindings, field `status`, spec `version` |
 | `data/vocabulary/` | hand-maintained values: `core/` = music dimensions, `packs/<name>/` = dances of one family, `manifest.yaml` = index. Rules: `data/vocabulary/README.md` |
 | `docs/standard/spec.md` | the spec; normative rules are in §Conformance |
-| `requirements/` | `standard.md` (STD-*), `library.md` (LIB-* and the v1.0 checklist) |
+| `requirements/` | `standard.md` (STD-*), `library.md` (LIB-* and the public-release checklist) |
 | `conformance/vectors/` | language-neutral vectors that the .NET tests reproduce |
 | `schemas/` | JSON Schemas for the data, overlay and profile files |
 | `scripts/` | Python generators and `validate_data.py` |
