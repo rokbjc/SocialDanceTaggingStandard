@@ -1,6 +1,5 @@
 # Status ledger - the .NET reference library. One row per requirement id in requirements/library.md,
-# plus the one v1.0 checklist item (§5) that no LIB row covers (LIB-DOD-05) and the one roadmap item of the
-# library that has no requirement id (LIB-ROADMAP-01, `release: post-v1.0`).
+# plus the one v1.0 checklist item (§5) that no LIB row covers (LIB-DOD-05).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required behaviour exists; evidence is a file path.
 #   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c

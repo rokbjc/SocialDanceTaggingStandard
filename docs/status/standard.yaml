@@ -1,5 +1,5 @@
 # Status ledger - the SDTS standard. One row per requirement id in requirements/standard.md, plus the two
-# deferred/roadmap items of the standard that have no requirement id (STD-ROADMAP-01/02, `release: post-v1.0`).
+# deferred/roadmap items of the standard that have no requirement id (STD-ROADMAP-01/02, `release: backlog`).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required content exists; evidence is a file path.
 #   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
@@ -292,7 +292,7 @@
   kind: requirement
   title: Dance pack for the deferred `niche` family
   status: gap
-  release: post-v1.0
+  release: backlog
   evidence: >-
     data/vocabulary/manifest.yaml `deferred_dance_families` lists only niche; `early` is authored, and the
     Latin ballroom dances are the `ballroom-latin` group inside the `ballroom` pack. No directory for niche
@@ -303,7 +303,7 @@
   kind: requirement
   title: The `proposed` fields are promoted to `active` once validated and written to disk
   status: partial
-  release: post-v1.0
+  release: backlog
   evidence: >-
     README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 11 of the 33 fields in
     data/fields.yaml have status "proposed", 22 "active".
