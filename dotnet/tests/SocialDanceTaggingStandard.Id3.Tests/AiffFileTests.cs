@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.TestKit;
 using Xunit;
@@ -129,7 +130,7 @@ public sealed class AiffFileTests : IDisposable
         using var aiff = new AiffFile(file);
         aiff.Title = "Changed";
 
-        Assert.Throws<NotSupportedException>(aiff.Save);
+        Assert.Equal(RefusalReason.ReadOnlyFormat, Assert.Throws<SdtsFieldNotSupportedException>(aiff.Save).Reason);
         Assert.Equal(before, File.ReadAllBytes(file.FullName));
     }
 

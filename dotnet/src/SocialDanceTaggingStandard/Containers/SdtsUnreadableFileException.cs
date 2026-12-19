@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>A file whose bytes are not the format its container reads: a wrong signature, a structure that ends early,
 /// or a tag that cannot be parsed. Retrying does not help, unlike an <see cref="IOException"/>, which this is not. The

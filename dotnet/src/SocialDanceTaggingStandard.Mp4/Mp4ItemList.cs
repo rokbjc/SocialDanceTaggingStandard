@@ -1,3 +1,5 @@
+using System.Collections.Immutable;
+using SocialDanceTaggingStandard.Containers;
 using TagLib;
 using TagLib.Mpeg4;
 
@@ -12,6 +14,7 @@ internal sealed class Mp4ItemList(AppleItemListBox list)
     private const uint ImplicitFlag = (uint)AppleDataBox.FlagType.ContainsData;
     private const uint TextFlag = (uint)AppleDataBox.FlagType.ContainsText;
     private const uint IntegerFlag = (uint)AppleDataBox.FlagType.ForTempo;
+    private const int IndexOffset = 2;
 
     /// <summary>The non-empty text of every <c>data</c> atom, in file order.</summary>
     internal IReadOnlyList<string> ReadText(Mp4AtomType type) => TextOf(Find(type));
@@ -32,11 +35,54 @@ internal sealed class Mp4ItemList(AppleItemListBox list)
             .OfType<string>()
             .Select(name => new Mp4FreeformName(name));
 
+    /// <summary>The text of every text <c>data</c> atom of the freeform atoms named exactly <paramref name="name"/>, or
+    /// when there is none, named <paramref name="name"/> in another case; in file order with empty texts kept. Atoms
+    /// whose every text is empty read as no values; null when there is no such atom.</summary>
+    internal IReadOnlyList<string>? ReadValues(Mp4FreeformName name)
+    {
+        List<Box> items = Find(name, StringComparison.Ordinal) is { Count: > 0 } exact ? exact : Find(name, StringComparison.OrdinalIgnoreCase);
+        if (items.Count == 0)
+        {
+            return null;
+        }
+
+        string[] texts = [.. DataOf(items).Where(data => data.Flags == TextFlag).Select(data => data.Data.Count == 0 ? string.Empty : data.Text)];
+        return texts.All(text => text.Length == 0) ? [] : texts;
+    }
+
+    /// <summary>Replaces the freeform atoms named <paramref name="name"/> in any case with one atom named exactly
+    /// <paramref name="name"/> that holds one <c>data</c> atom per value: null removes them, an empty list leaves one
+    /// empty <c>data</c> atom.</summary>
+    internal void WriteValues(Mp4FreeformName name, IReadOnlyList<string>? values) =>
+        Replace(Find(name, StringComparison.OrdinalIgnoreCase), BoxNames.Freeform, values is null
+            ? []
+            :
+            [
+                Label(BoxNames.Mean, Mp4FreeformName.Mean),
+                Label(BoxNames.Name, name.Value),
+                .. values.Count == 0 ? [TextData(string.Empty)] : values.Select(TextData),
+            ]);
+
+    /// <summary>Every atom of the list in file order: the text of each text <c>data</c> atom, empty texts kept, and the
+    /// body of an atom that holds any other <c>data</c> atom.</summary>
+    internal ImmutableArray<RawTagEntry> RawEntries(Mp4AtomType commentAtom) =>
+        [.. list.Children.Select(item => RawEntry(item, commentAtom))];
+
     internal uint? ReadInteger(Mp4AtomType type) =>
         DataOf(Find(type))
             .Where(data => data.Flags is ImplicitFlag or IntegerFlag && data.Data.Count is > 0 and <= sizeof(uint))
             .Select(data => (uint?)data.Data.ToUInt())
             .FirstOrDefault();
+
+    /// <summary>The number of a <c>trkn</c> or <c>disk</c> atom, the 16 bits after two reserved bytes and before the
+    /// total; null when there is none or it is 0.</summary>
+    internal int? ReadIndex(Mp4AtomType type) =>
+        DataOf(Find(type))
+            .Where(data => data.Flags == ImplicitFlag && data.Data.Count >= IndexOffset + sizeof(ushort))
+            .Select(data => (int)data.Data.Mid(IndexOffset, sizeof(ushort)).ToUShort())
+            .FirstOrDefault() is > 0 and var index
+            ? index
+            : null;
 
     internal void WriteText(Mp4AtomType type, string? value) =>
         Replace(Find(type), BytesOf(type), string.IsNullOrEmpty(value) ? [] : [TextData(value)]);
@@ -99,6 +145,35 @@ internal sealed class Mp4ItemList(AppleItemListBox list)
             item.AddChild(child);
         }
     }
+
+    private static RawTagEntry RawEntry(Box item, Mp4AtomType commentAtom)
+    {
+        AppleDataBox[] data = [.. (item.Children ?? []).OfType<AppleDataBox>()];
+        ImmutableArray<string> texts = [.. data.Where(box => box.Flags == TextFlag).Select(box => box.Text ?? string.Empty)];
+        ReadOnlyMemory<byte>? binary = data.Any(box => box.Flags != TextFlag) ? BodyOf(item) : null;
+        (SourceKey key, TagRegion region) = KeyOf(item, commentAtom);
+        return new RawTagEntry(key, texts, binary, region);
+    }
+
+    private static (SourceKey Key, TagRegion Region) KeyOf(Box item, Mp4AtomType commentAtom)
+    {
+        string type = item.BoxType.ToString(StringType.Latin1);
+        if (!item.BoxType.Equals(BoxNames.Freeform))
+        {
+            return (SourceKey.Mp4Atom(type), string.Equals(type, commentAtom.Value, StringComparison.Ordinal) ? TagRegion.Comments : TagRegion.None);
+        }
+
+        if (LabelOf(item, BoxNames.Mean) is not { } mean || string.IsNullOrWhiteSpace(mean)
+            || LabelOf(item, BoxNames.Name) is not { } name || string.IsNullOrWhiteSpace(name))
+        {
+            return (SourceKey.Mp4Atom(type), TagRegion.None);
+        }
+
+        return (SourceKey.Mp4Freeform(mean, name), IsITunesFreeform(item) ? TagRegion.UserText : TagRegion.None);
+    }
+
+    private static ReadOnlyMemory<byte>? BodyOf(Box item) =>
+        (byte[])[.. (item.Children ?? []).SelectMany(child => child.Render().Data)];
 
     private static IReadOnlyList<string> TextOf(List<Box> items) =>
         [.. DataOf(items).Where(data => data.Flags == TextFlag && data.Data.Count > 0).Select(data => data.Text)];

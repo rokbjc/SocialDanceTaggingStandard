@@ -342,8 +342,8 @@ foreach (var (key, value) in secondary.Tags)
 tags say:
 
 ```csharp
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Files;
-using SocialDanceTaggingStandard.Id3;
 
 using SdtsFile a = SdtsFile.Open(first);
 using SdtsFile b = SdtsFile.Open(second);
@@ -492,8 +492,8 @@ not a runtime term. Display customization is generate-time only (no runtime over
 **Who:** an app whose library holds `.m4a`, `.opus`, `.flac`, `.wav` and `.aiff` files next to MP3.
 
 ```csharp
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Files;
-using SocialDanceTaggingStandard.Id3;
 
 if (AudioFileFormats.Default.Supports(file))             // by file extension; the file is not read
 {

@@ -6,6 +6,91 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+Package version 0.4.0-beta.1. A consumer reads and writes MP3, MP4, FLAC and Opus files through `ISdtsContainer` alone,
+without naming a type of `.Id3`, `.Mp4` or `.Vorbis`.
+
+### Changed (breaking)
+- **The spec version is 0.2.0-draft** (it was 0.1.0-draft): new standard fields `original_artist`, `original_album` and
+  `original_release_date`, and the rules for rating owners and MediaMonkey columns. `SdtsStandard.Version`, the
+  `sdts_version` stamp and every conformance vector's `suite_version` change with it, so a file stamped
+  `sdts_version=0.1.0-draft` no longer compares as current.
+- **The container contract moved to the core package**, namespace `SocialDanceTaggingStandard.Containers`:
+  `ISdtsContainer`, `ISdtsLyrics`, `ISdtsKeyAndGain`, `ISdtsAudioData`, `ISdtsStreamFacts` and their value types,
+  `SdtsRecord`, `SdtsFile`, `InvolvedPerson`, `MusicianCredit`, `PopmRating`, `PopmOwner`, `SdtsAudioRange`,
+  `SdtsStreamFacts`, `Region` and `SdtsUnreadableFileException`. Replace `using SocialDanceTaggingStandard.Id3;` with
+  `using SocialDanceTaggingStandard.Containers;` where only these types are used. `ISdtsId3Tagged` and `Id3Tag` stay
+  in `.Id3`; `SdtsFile.OpenId3` and `EditId3` are now an extension block in `.Id3`, like `OpenMp4`, `OpenOgg`,
+  `OpenFlac` and the `.Files` openers. The protected helpers of `SdtsRecord` take a `TagKey`.
+- **`ISdtsContainer.UserText` is an `ISdtsListSource`** (it was an `ISdtsSource`): `GetValues(TagKey)` and
+  `SetValues(TagKey, IReadOnlyList<string>?)` read and write one value per element, so `"; "` inside a value is kept;
+  `[]` keeps a key present without a value, `null` removes it, and `PresentKeys` lists the present-empty keys that
+  `Keys` leaves out. MP3 writes one `TXXX` with several strings, MP4 one `----` item with one `data` atom per value,
+  Vorbis one field per value. An implementation of `ISdtsContainer` outside the library adds the new members below.
+- `ISdtsContainer` gains `Format`, `Capabilities`, `Ratings`, `SetRating(PopmOwner, int?)`, `OriginalArtists`,
+  `OriginalAlbum`, `OriginalReleaseDate` and `RawEntries`.
+- A value a format cannot hold is refused with `SdtsFieldNotSupportedException` (a `NotSupportedException`, with
+  `Format`, `Field`, `FieldId` and `Reason`) when it is set, before anything changes; the untyped
+  `NotSupportedException` of a comment with a description in MP4 and Vorbis comments, and the `ArgumentException` of a
+  Vorbis field name that cannot be written, are replaced by it. `Save` of WAV and AIFF throws it with
+  `RefusalReason.ReadOnlyFormat`.
+- `MediaMonkeyMirror` chooses its map by `ISdtsContainer.Format`: an Ogg file named `.mp3` mirrors to the Vorbis
+  columns instead of throwing, and a WAV or AIFF file mirrors to the `COMM:Songs-DB_*` frames like an MP3.
+
+### Added
+- **MediaMonkey columns on every container.** `MediaMonkeyColumns.Open(ISdtsContainer)` reads and writes Occasion,
+  Custom1 to Custom10 and Quality by `MmNamedColumns` id: `COMM:Songs-DB_*` and `TXXX:Quality` in ID3 (Occasion also
+  writes its `MusicMatch_Situation` twin), `----:com.apple.iTunes:<NAME>` in MP4, the field `<NAME>` in Vorbis
+  comments. Quality in Vorbis comments has no known home and is refused with `RefusalReason.NoHome`.
+  `MediaMonkeyColumns.KeyOf(column, TagFormat)` names where a column is stored.
+- **Ratings by owner.** `Ratings` lists `OwnedRating` (owner, POPM byte, source); `SetRating` writes ID3
+  `POPM:<owner>` and Vorbis `RATING:<owner>` as a fraction from 0.0 to 1.0. A bare Vorbis `RATING` with a `.` reads as
+  a fraction. MP4 keeps only the `no@email` rating and refuses another owner (`ContainerCapabilities.HasRatingOwners`).
+- **Original release fields.** `original_artist`, `original_album` and `original_release_date` are standard-library
+  fields: ID3 `TOPE`, `TOAL`, `TDOR` (`TORY` read in ID3v2.3), Vorbis `ORIGINALARTIST`, `ORIGINALALBUM`,
+  `ORIGINALDATE` (also reading `ORIGARTIST`, `ORIGALBUM`, `ORIGINALYEAR`, `ORIGYEAR`), MP4
+  `----:com.apple.iTunes:ORIGINAL ARTIST`, `ORIGINAL ALBUM`, `ORIGINAL DATE`, the names MediaMonkey 2024 writes (also
+  reading the names without a space, in any case). MediaMonkey writes the original title into `TOAL`. Vorbis comments
+  also read `UNSYNCEDLYRICS` when `LYRICS` is absent.
+- **Provenance.** `TagFormat`, `SourceKey` (`ForUserText`, `ForComment`, `Id3Frame`, `Mp4Atom`, `Mp4Freeform`,
+  `VorbisField`, `Matches`) and `FieldSources.Of(FieldId, TagFormat)`, generated from `data/fields.yaml`, name where a
+  value is stored. `data/fields.yaml` now names the Vorbis and MP4 homes of `key` and `isrc`; `source_link` has none and
+  says why.
+- **Raw view.** `ISdtsContainer.RawEntries` lists every ID3v2 frame, MP4 `ilst` atom or Vorbis comment field (and the
+  ID3 chunk frames of a FLAC file) in file order, duplicates and empty values kept, with the binary payload of a binary
+  entry and the region it can be written through (`RawTagEntry`, `TagRegion`, `IsPrivate`, `IsUserText`,
+  `IsComment`).
+- `ContainerCapabilities` tells whether a container saves, keeps comment descriptions and keeps ratings of other
+  owners. A file that TagLib# reads as possibly corrupt is not writable, and its `Save` throws
+  `SdtsUnreadableFileException` before anything is written (it was TagLib's `InvalidOperationException`).
+- `RawTagEntry.RegionKey`: the key of `UserText` or `Comments` that a writable raw entry is written through.
+- `ISdtsContainer.StoredGenres`: the genres of the container's own tag, without the ID3v1, APEv2 or RIFF INFO genres
+  that `Genres` falls back to in an ID3 container.
+- `ISdtsContainer.TrackNumber` and `DiscNumber`, read-only: the number before the total of ID3 `TRCK`/`TPOS`, MP4
+  `trkn`/`disk` and Vorbis `TRACKNUMBER`/`DISCNUMBER`; null when absent or 0.
+- `dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests`: a consumer of the core, `.Files` and `.MediaMonkey`
+  only, whose tests run on MP3, M4A, FLAC and Opus and whose metadata names no binding type.
+
+### Fixed
+- **Saving keeps what it did not change.** An MP3 whose tag is stored as ID3v2.4 writes every unchanged frame back
+  byte for byte, now also `APIC`, `POPM`, `UFID`, `GEOB`, `PCNT` and unknown frames; the tag is still saved as
+  ID3v2.4, so a file stored as ID3v2.3 is rewritten. A Vorbis comment keeps the spelling of its field names, its empty
+  fields and its vendor string; an Ogg file keeps the comment packet, while TagLib may lay out the header pages anew.
+- Saving an MP3 through `Id3File` no longer appends an ID3v1 tag (or any tag) behind the audio of a file that had
+  none; TagLib# 2.3.0 creates an ID3v1 tag in memory when it opens an MPEG file. An ID3v1 or APEv2 tag on disk stays
+  byte for byte.
+- The raw view of an MP3 gives the URL of a `WXXX` frame and the stored body as `Binary`, and the next save writes
+  the frame back unchanged; TagLib# lost its description and URL once it parsed the frame.
+- `UserText.SetValues(key, null)` and `SetValues(key, [])` remove a Vorbis field present only with empty values, and
+  setting `Lyrics` to null removes an empty `UNSYNCEDLYRICS`.
+- MP4 freeform items keep an empty value in a list as an empty `data` atom; a list of only empty values is refused
+  with `SdtsFieldNotSupportedException` (`ValueNotRepresentable`), since it would read back as no values. A key reads
+  an item named in another case when none has the exact name, and a write replaces every case variant with one item of
+  the given name. Before, a variant in another case was a separate key and was left beside the written item.
+- A FLAC file whose tags are only in an ID3v2 tag in front of the stream seeds the Vorbis comments also with the
+  original artist, album and release date and with every rating that has an owner.
+- `MediaMonkeyColumns` reads an ID3 column from a `COMM:Songs-DB_*` frame of any language, preferring the first
+  non-empty one; a write leaves one frame of the description, in the language `XXX`.
+
 ## [0.3.0-beta.4] - 2026-12-18
 
 ### Changed

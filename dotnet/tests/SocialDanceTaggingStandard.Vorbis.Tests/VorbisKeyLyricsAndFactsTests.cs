@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.TestKit;
@@ -123,6 +124,44 @@ public sealed class VorbisKeyLyricsAndFactsTests : IDisposable
         Assert.Equal(-3.2, read.ReplayGainTrackGain?.Value);
         using var tagLib = new TagLib.Flac.File(_flac.FullName);
         Assert.Empty(((TagLib.Ogg.XiphComment)tagLib.GetTag(TagLib.TagTypes.Xiph)).GetField("REPLAYGAIN_TRACK_GAIN"));
+    }
+
+    [Fact]
+    public void AnId3OnlyFlac_GivesTheOriginalReleaseAndEveryRating_AndASaveCopiesThem()
+    {
+        var bob = new PopmOwner("bob");
+        SyntheticFlac.WriteWithoutComments(_flac, Picture);
+        File.WriteAllBytes(_flac.FullName, [.. SyntheticId3v24.Build(
+            ("TIT2", SyntheticId3v24.Text(SyntheticId3v24.Utf8, "T")),
+            ("TOPE", SyntheticId3v24.Text(SyntheticId3v24.Utf8, "OA")),
+            ("TOAL", SyntheticId3v24.Text(SyntheticId3v24.Utf8, "OT")),
+            ("TDOR", SyntheticId3v24.Text(SyntheticId3v24.Utf8, "1955")),
+            ("POPM", [.. "bob\0"u8, 64, 0, 0, 0, 0]),
+            ("POPM", [.. "no@email\0"u8, 255, 0, 0, 0, 0])),
+            .. File.ReadAllBytes(_flac.FullName)]);
+
+        using (var flac = new FlacFile(_flac))
+        {
+            AssertOriginalsAndRatings(flac);
+            flac.Save();
+        }
+
+        using var read = new FlacFile(_flac);
+        AssertOriginalsAndRatings(read);
+        using var tagLib = new TagLib.Flac.File(_flac.FullName);
+        Assert.NotEmpty(((TagLib.Ogg.XiphComment)tagLib.GetTag(TagLib.TagTypes.Xiph)).GetField("RATING:bob"));
+        Assert.NotEmpty(((TagLib.Ogg.XiphComment)tagLib.GetTag(TagLib.TagTypes.Xiph)).GetField("ORIGINALDATE"));
+
+        void AssertOriginalsAndRatings(FlacFile flac)
+        {
+            Assert.Equal("T", flac.Title);
+            Assert.Equal(["OA"], flac.OriginalArtists);
+            Assert.Equal("OT", flac.OriginalAlbum);
+            Assert.Equal("1955", flac.OriginalReleaseDate);
+            Assert.Equal(2, flac.Ratings.Count);
+            Assert.Contains((PopmOwner.Default, 255), flac.Ratings.Select(rating => (rating.Owner, rating.PopmByte)));
+            Assert.Contains((bob, 64), flac.Ratings.Select(rating => (rating.Owner, rating.PopmByte)));
+        }
     }
 
     [Theory]

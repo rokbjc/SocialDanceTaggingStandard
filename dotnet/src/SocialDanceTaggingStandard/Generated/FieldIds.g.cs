@@ -102,6 +102,12 @@ public static class FieldIds
     public static readonly FieldId Isrc = new("isrc");
     /// <summary>The <c>source_link</c> standard-library field, Source Link. The web page this recording's audio was obtained from, as one absolute https URL, standard library metadata (ID3 WOAS).</summary>
     public static readonly FieldId SourceLink = new("source_link");
+    /// <summary>The <c>original_artist</c> standard-library field, Original Artist. The original performer(s) of the work when this recording is a cover or a tribute, standard library metadata (ID3 TOPE).</summary>
+    public static readonly FieldId OriginalArtist = new("original_artist");
+    /// <summary>The <c>original_album</c> standard-library field, Original Album. The album, show or film the work originally appeared on, when this release differs, standard library metadata (ID3 TOAL).</summary>
+    public static readonly FieldId OriginalAlbum = new("original_album");
+    /// <summary>The <c>original_release_date</c> standard-library field, Original Release Date. The original release date of the work, distinct from the date of this release, standard library metadata (ID3 TDOR).</summary>
+    public static readonly FieldId OriginalReleaseDate = new("original_release_date");
 
     /// <summary>Every <see cref="FieldId"/> keyed by its raw <c>Value</c> (ordinal): the canonical
     /// wire-token lookup (e.g. confirmation-gate key resolution); legacy/alias spellings resolve above it.</summary>
@@ -152,5 +158,8 @@ public static class FieldIds
         Label,
         Isrc,
         SourceLink,
+        OriginalArtist,
+        OriginalAlbum,
+        OriginalReleaseDate,
     }.ToFrozenDictionary(id => id.Value, StringComparer.Ordinal);
 }

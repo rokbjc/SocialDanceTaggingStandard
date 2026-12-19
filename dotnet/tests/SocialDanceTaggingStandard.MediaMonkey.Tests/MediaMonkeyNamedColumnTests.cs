@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.MediaMonkey;
 using SocialDanceTaggingStandard.Mp4;
@@ -25,20 +26,30 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
     }
 
     [Fact]
-    public void NamedColumns_HoldEveryCommentColumn_IncludingTheUnmirroredCustom8AndCustom10()
+    public void NamedColumns_HoldEveryColumn_IncludingTheUnmirroredOnes()
     {
+        string[] named = [.. typeof(MmNamedColumns).GetFields()
+            .Where(field => field.FieldType == typeof(TagKey))
+            .Select(field => ((TagKey)field.GetValue(null)!).Value)
+            .Order(StringComparer.Ordinal)];
+
         Assert.Equal(
             typeof(MmColumns).GetFields()
-                .Where(field => field.FieldType == typeof(Id3CommentDescription))
-                .Select(field => ((Id3CommentDescription)field.GetValue(null)!).Value)
-                .Where(column => column.StartsWith("Songs-DB_", StringComparison.Ordinal))
-                .Select(column => column["Songs-DB_".Length..].ToUpperInvariant())
+                .Select(field => field.GetValue(null) switch
+                {
+                    Id3CommentDescription comment => comment.Value["Songs-DB_".Length..],
+                    Id3UserTextDescription userText => userText.Value,
+                    var other => throw new InvalidOperationException($"MmColumns holds a {other?.GetType()}"),
+                })
+                .Select(column => column.ToUpperInvariant())
                 .Order(StringComparer.Ordinal),
-            typeof(MmNamedColumns).GetFields()
-                .Select(field => ((TagKey)field.GetValue(null)!).Value)
-                .Order(StringComparer.Ordinal));
+            named);
+        Assert.Equal(named, MmNamedColumns.All.Select(column => column.Value).Order(StringComparer.Ordinal));
+        Assert.Equal("CUSTOM1", MmNamedColumns.Custom1.Value);
+        Assert.Equal("CUSTOM2", MmNamedColumns.Custom2.Value);
         Assert.Equal("CUSTOM8", MmNamedColumns.Custom8.Value);
         Assert.Equal("CUSTOM10", MmNamedColumns.Custom10.Value);
+        Assert.Equal("QUALITY", MmNamedColumns.Quality.Value);
     }
 
     [Fact]
@@ -86,7 +97,7 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
     }
 
     [Fact]
-    public void Mp4_AtomsOfAnotherCaseOrMean_AreNotColumns_AndSurviveAWrite()
+    public void Mp4_AnotherCaseIsReadWithoutTheExactName_AndAWriteReplacesIt_WhileAnotherMeanSurvives()
     {
         var file = new FileInfo(Path.Join(_directory.FullName, "song.m4a"));
         SyntheticMp4.Write(
@@ -98,7 +109,7 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
 
         using (var mp4 = new Mp4File(file))
         {
-            Assert.Null(mp4.UserText.Get(MmNamedColumns.Occasion));
+            Assert.Equal("lower", mp4.UserText.Get(MmNamedColumns.Occasion));
             Assert.Equal("upper", mp4.UserText.Get(MmNamedColumns.Custom3));
             Assert.Null(mp4.UserText.Get(MmNamedColumns.Custom4));
 
@@ -108,9 +119,9 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
         }
 
         Assert.Equal([["LH"]], SyntheticMp4.ReadFreeform(file, "OCCASION"));
-        Assert.Equal([["lower"]], SyntheticMp4.ReadFreeform(file, "occasion"));
+        Assert.Empty(SyntheticMp4.ReadFreeform(file, "occasion"));
         Assert.Equal([["Vocal"]], SyntheticMp4.ReadFreeform(file, "CUSTOM3"));
-        Assert.Equal([["mixed"]], SyntheticMp4.ReadFreeform(file, "Custom3"));
+        Assert.Empty(SyntheticMp4.ReadFreeform(file, "Custom3"));
         Assert.Equal([["other mean"]], SyntheticMp4.ReadFreeform(file, "CUSTOM4"));
     }
 
@@ -148,17 +159,6 @@ public sealed class MediaMonkeyNamedColumnTests : IDisposable
 
         Assert.Contains("SDTS_VOCALITY=Edited in MediaMonkey", SyntheticFlac.ReadComments(file));
         Assert.Contains("CUSTOM3=Edited in MediaMonkey", SyntheticFlac.ReadComments(file));
-    }
-
-    [Fact]
-    public void Mp3File_NeedsAnId3File()
-    {
-        var file = new FileInfo(Path.Join(_directory.FullName, "song.mp3"));
-        SyntheticOpus.Write(new FileInfo(Path.Join(_directory.FullName, "song.opus")));
-        File.Move(Path.Join(_directory.FullName, "song.opus"), file.FullName);
-        using var container = new OggFile(file);
-
-        Assert.Throws<ArgumentException>(() => new MediaMonkeyMirror(container));
     }
 
     private static void AssertColumnsFollow(Func<ISdtsContainer> open)

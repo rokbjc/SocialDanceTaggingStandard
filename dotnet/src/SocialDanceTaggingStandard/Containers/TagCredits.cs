@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>One TIPL (Involved People List) entry: a production/technical function and the person who
 /// performed it (e.g. <c>("producer", "John Hammond")</c>). Its own type, distinct from

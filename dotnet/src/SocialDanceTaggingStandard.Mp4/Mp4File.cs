@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
@@ -6,15 +7,17 @@ namespace SocialDanceTaggingStandard.Mp4;
 
 /// <summary>
 /// The MP4 implementation of <see cref="ISdtsContainer"/> (<c>.m4a</c>, <c>.m4b</c>, <c>.mp4</c>). Every value goes to
-/// exactly one <c>data</c> atom, because some tools keep only the first one. Changes stay in memory until
-/// <see cref="Save()"/>.
+/// exactly one <c>data</c> atom, joined with <c>"; "</c>, because some tools keep only the first one; only
+/// <see cref="ISdtsListSource.SetValues"/> on <see cref="UserText"/> writes one <c>data</c> atom per value. Changes stay in
+/// memory until <see cref="Save()"/>.
 /// </summary>
 public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, ISdtsKeyAndGain, ISdtsLyrics
 {
     private static readonly Mp4AtomType CommentAtom = new("©cmt");
     private static readonly Mp4AtomType NumericGenreAtom = new("gnre");
     private static readonly Mp4AtomType LyricsAtom = new("©lyr");
-    private static readonly Mp4FreeformName InitialKeyName = new("initialkey");
+    private static readonly Mp4AtomType TrackNumberAtom = new("trkn");
+    private static readonly Mp4AtomType DiscNumberAtom = new("disk");
     private static readonly Mp4FreeformName ReplayGainTrackGainName = new("REPLAYGAIN_TRACK_GAIN");
 
     private readonly CreditFields _credits;
@@ -37,6 +40,7 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
         File = file;
         _style = style;
         _file = Mp4TagFile.Open(file, style);
+        Capabilities = _file.PossiblyCorrupt ? ContainerCapabilities.ReadOnly(TagFormat.Mp4) : ContainerCapabilities.Writable(TagFormat.Mp4);
         UserText = new Mp4FreeformSource(this);
         Comments = new SingleCommentSource(this);
         _credits = new CreditFields(
@@ -60,9 +64,18 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     /// codec of the stream facts is unknown.</summary>
     public static Mp4File OpenTagsOnly(FileInfo file) => new(file, TagLib.ReadStyle.None);
 
+    /// <inheritdoc />
+    public TagFormat Format => TagFormat.Mp4;
+
+    /// <inheritdoc />
+    public ContainerCapabilities Capabilities { get; }
+
     /// <summary>The freeform atoms <c>----:com.apple.iTunes:NAME</c>, keyed by name: the home of <c>SDTS_*</c>,
-    /// private keys and the columns of MediaMonkey. It is an <see cref="ISdtsKeyedSource"/>.</summary>
-    public ISdtsSource UserText { get; }
+    /// private keys and the columns of MediaMonkey. A list is one atom with one <c>data</c> atom per value, empty values
+    /// included; no values is one empty <c>data</c> atom, and a list of only empty values throws
+    /// <see cref="SdtsFieldNotSupportedException"/>. A key also reads a name in another case when no atom has the exact
+    /// name, and a write replaces every case variant.</summary>
+    public ISdtsListSource UserText { get; }
 
     /// <summary>The single MP4 comment, under the empty key. Writing a comment with a description throws
     /// <see cref="NotSupportedException"/>.</summary>
@@ -164,6 +177,12 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
         }
     }
 
+    /// <inheritdoc />
+    public int? TrackNumber => Items.ReadIndex(TrackNumberAtom);
+
+    /// <inheritdoc />
+    public int? DiscNumber => Items.ReadIndex(DiscNumberAtom);
+
     /// <summary>Release year, the first four digits of <c>©day</c>. Writing the year the file already has keeps a
     /// full date.</summary>
     public int? Year
@@ -211,6 +230,56 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     }
 
     /// <inheritdoc />
+    /// <summary>The rating of <see cref="PopmOwner.Default"/>, the only owner the <c>rate</c> atom keeps.</summary>
+    public IReadOnlyList<OwnedRating> Ratings =>
+        Rating is { } rating ? [new OwnedRating(PopmOwner.Default, rating, SourceKey.Mp4Atom(Mp4Atoms.Rating.Value))] : [];
+
+    /// <summary>Sets <see cref="Rating"/>. Any owner other than <see cref="PopmOwner.Default"/> throws
+    /// <see cref="SdtsFieldNotSupportedException"/> with <see cref="RefusalReason.ValueNotRepresentable"/>.</summary>
+    public void SetRating(PopmOwner owner, int? popmByte)
+    {
+        if (owner != PopmOwner.Default)
+        {
+            throw new SdtsFieldNotSupportedException(Format, FieldIds.Rating, RefusalReason.ValueNotRepresentable);
+        }
+
+        Rating = popmByte;
+    }
+
+    /// <summary>The freeform atom <c>ORIGINAL ARTIST</c>, or else <c>ORIGINALARTIST</c>, names
+    /// matched ignoring case. A set writes <c>ORIGINAL ARTIST</c> and removes the other spelling.</summary>
+    public IReadOnlyList<string> OriginalArtists
+    {
+        get => MultiValueText.Split(ReadOriginal(Mp4Atoms.OriginalArtist, Mp4Atoms.OriginalArtistReadAliases));
+        set
+        {
+            ArgumentNullException.ThrowIfNull(value);
+            WriteOriginal(Mp4Atoms.OriginalArtist, Mp4Atoms.OriginalArtistReadAliases, MultiValueText.Join(value));
+        }
+    }
+
+    /// <summary>The freeform atom <c>ORIGINAL ALBUM</c>, or else <c>ORIGINALALBUM</c>, as
+    /// <see cref="OriginalArtists"/>. MediaMonkey writes the original title there.</summary>
+    public string? OriginalAlbum
+    {
+        get => ReadJoined(ReadOriginal(Mp4Atoms.OriginalAlbum, Mp4Atoms.OriginalAlbumReadAliases));
+        set => WriteOriginal(Mp4Atoms.OriginalAlbum, Mp4Atoms.OriginalAlbumReadAliases, value);
+    }
+
+    /// <summary>The freeform atom <c>ORIGINAL DATE</c>, or else <c>ORIGINALDATE</c>, as <see cref="OriginalArtists"/>;
+    /// the first value.</summary>
+    public string? OriginalReleaseDate
+    {
+        get => ReadOriginal(Mp4Atoms.OriginalReleaseDate, Mp4Atoms.OriginalReleaseDateReadAliases) is [var first, ..] ? first : null;
+        set => WriteOriginal(Mp4Atoms.OriginalReleaseDate, Mp4Atoms.OriginalReleaseDateReadAliases, value);
+    }
+
+    /// <summary>Every atom of the item list in file order. A text <c>data</c> atom gives one value, an empty one
+    /// included; an atom with any other <c>data</c> atom (a cover, <c>trkn</c>, <c>tmpo</c>) also gives its body, the
+    /// child boxes after its header, as <see cref="RawTagEntry.Binary"/>.</summary>
+    public IReadOnlyList<RawTagEntry> RawEntries => Items.RawEntries(CommentAtom);
+
+    /// <inheritdoc />
     public IReadOnlyList<InvolvedPerson> InvolvedPeople
     {
         get => _credits.ReadInvolvedPeople();
@@ -236,8 +305,8 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     /// atoms read joined with <c>"; "</c>. A set writes the name in lower case, as TagLib does.</summary>
     public string? InitialKey
     {
-        get => ReadJoined(Items.ReadTextIgnoringCase(InitialKeyName));
-        set => Items.WriteTextIgnoringCase(InitialKeyName, string.IsNullOrWhiteSpace(value) ? null : value);
+        get => ReadJoined(Items.ReadTextIgnoringCase(Mp4Atoms.Key));
+        set => Items.WriteTextIgnoringCase(Mp4Atoms.Key, string.IsNullOrWhiteSpace(value) ? null : value);
     }
 
     /// <inheritdoc />
@@ -273,7 +342,9 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     public bool IsFragmented => Opened.IsFragmented;
 
     /// <summary>
-    /// Writes the tags to the file, holding it exclusively while it writes. When the movie box changes size, a fragmented
+    /// Writes the tags to the file, holding it exclusively while it writes. A file that TagLib# read as possibly corrupt
+    /// (<see cref="Capabilities"/> not writable) is refused with <see cref="SdtsUnreadableFileException"/> before anything
+    /// is written. When the movie box changes size, a fragmented
     /// file also gets every <c>tfhd</c> base data offset and <c>tfra</c> fragment offset moved with the box its data or
     /// fragment lies in. A fragmented file whose offsets cannot be kept is refused before anything is written:
     /// <see cref="SdtsUnreadableFileException"/> for boxes or offsets that do not fit the file,
@@ -334,6 +405,19 @@ public sealed class Mp4File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
 
     private static string? ReadJoined(IReadOnlyList<string> values) =>
         MultiValueText.JoinOrNull([.. values.Distinct(StringComparer.Ordinal)]);
+
+    private IReadOnlyList<string> ReadOriginal(Mp4FreeformName home, IReadOnlyList<Mp4FreeformName> aliases) =>
+        aliases.Prepend(home).Select(Items.ReadTextIgnoringCase).FirstOrDefault(values => values.Count > 0) ?? [];
+
+    private void WriteOriginal(Mp4FreeformName home, IReadOnlyList<Mp4FreeformName> aliases, string? value)
+    {
+        foreach (Mp4FreeformName alias in aliases)
+        {
+            Items.WriteTextIgnoringCase(alias, null);
+        }
+
+        Items.WriteTextIgnoringCase(home, string.IsNullOrWhiteSpace(value) ? null : value);
+    }
 
     private string? ReadFirst(Mp4AtomType type) => Items.ReadText(type) is [var first, ..] ? first : null;
 

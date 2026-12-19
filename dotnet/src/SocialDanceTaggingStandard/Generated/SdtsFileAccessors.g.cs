@@ -4,7 +4,7 @@
 #pragma warning disable CS1591  // generated members; doc source of truth is data/fields.yaml
 #nullable enable
 
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>Generated container-backed accessors for the file-backed <see cref="SdtsFile"/> gateway
 /// (data/fields.yaml): genre/mood/bpm/rating/lyric_language delegate to the non-null <see cref="ISdtsContainer"/>.</summary>

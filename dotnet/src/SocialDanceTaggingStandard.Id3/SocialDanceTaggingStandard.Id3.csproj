@@ -32,7 +32,9 @@
     <Compile Include="..\Shared\Generated\CreditTagNames.g.cs" LinkBase="Shared\Generated" />
     <Compile Include="..\Shared\AudioFileBytes.cs" LinkBase="Shared" />
     <Compile Include="..\Shared\HeldFileAbstraction.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\Id3ContainerReads.cs" LinkBase="Shared" />
     <Compile Include="..\Shared\Id3KeyFrames.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\Id3RawFrames.cs" LinkBase="Shared" />
     <Compile Include="..\Shared\Id3TextEncodings.cs" LinkBase="Shared" />
     <Compile Include="..\Shared\TagLibStreamFacts.cs" LinkBase="Shared" />
     <Compile Include="..\Shared\TagLibFileOpen.cs" LinkBase="Shared" />

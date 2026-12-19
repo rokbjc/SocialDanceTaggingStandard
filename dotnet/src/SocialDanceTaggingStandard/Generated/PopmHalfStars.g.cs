@@ -4,7 +4,7 @@
 #pragma warning disable CS1591  // generated members; doc source of truth is data/fields.yaml
 #nullable enable
 
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 internal static class PopmHalfStars
 {

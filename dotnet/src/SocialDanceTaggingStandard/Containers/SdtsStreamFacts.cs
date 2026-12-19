@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>The coding of an audio stream.</summary>
 public enum SdtsAudioCodec

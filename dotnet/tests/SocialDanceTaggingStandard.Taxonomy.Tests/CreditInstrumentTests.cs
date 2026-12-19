@@ -1,4 +1,5 @@
 using System.Linq;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Taxonomy;
 using Xunit;
 

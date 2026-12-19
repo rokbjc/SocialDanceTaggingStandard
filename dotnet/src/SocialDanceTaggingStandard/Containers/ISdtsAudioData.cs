@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>
 /// The audio of a file apart from its tags, read from the file as it is on disk now: changes not yet saved are not

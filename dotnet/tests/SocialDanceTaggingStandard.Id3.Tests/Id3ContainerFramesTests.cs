@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using TagLib.Id3v2;
 using Xunit;

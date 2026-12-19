@@ -1,4 +1,4 @@
-using SocialDanceTaggingStandard.Id3;
+using SocialDanceTaggingStandard.Containers;
 using TagLib;
 
 namespace SocialDanceTaggingStandard.Shared;
@@ -25,6 +25,17 @@ internal static class TagLibFileOpen
         {
             opened.Dispose();
             throw;
+        }
+    }
+
+    /// <summary>Refuses the save of a file that TagLib# read as possibly corrupt, before anything is written: TagLib#
+    /// refuses every save of such a file with an <see cref="InvalidOperationException"/>.</summary>
+    internal static void ThrowIfPossiblyCorrupt(TagLib.File opened, FileInfo file)
+    {
+        if (opened.PossiblyCorrupt)
+        {
+            throw new SdtsUnreadableFileException(file,
+                $"'{file.FullName}' may be damaged, so its tags are not saved: {string.Join("; ", opened.CorruptionReasons ?? [])}");
         }
     }
 

@@ -6,7 +6,8 @@
 
 namespace SocialDanceTaggingStandard.Vorbis;
 
-/// <summary>The Vorbis comment fields of the standard fields (data/fields.yaml <c>vorbis</c>).</summary>
+/// <summary>The Vorbis comment fields of the standard fields (data/fields.yaml <c>vorbis</c>), and the further
+/// names a reader accepts (<c>read_aliases</c>).</summary>
 public static class VorbisFields
 {
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Genre"/> field.</summary>
@@ -25,6 +26,8 @@ public static class VorbisFields
     public static readonly VorbisFieldName Artist = new("ARTIST");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Album"/> field.</summary>
     public static readonly VorbisFieldName Album = new("ALBUM");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Key"/> field.</summary>
+    public static readonly VorbisFieldName Key = new("INITIALKEY");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Grouping"/> field.</summary>
     public static readonly VorbisFieldName Grouping = new("GROUPING");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Year"/> field.</summary>
@@ -37,4 +40,18 @@ public static class VorbisFields
     public static readonly VorbisFieldName Lyricist = new("LYRICIST");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Label"/> field.</summary>
     public static readonly VorbisFieldName Label = new("LABEL");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Isrc"/> field.</summary>
+    public static readonly VorbisFieldName Isrc = new("ISRC");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalArtist"/> field.</summary>
+    public static readonly VorbisFieldName OriginalArtist = new("ORIGINALARTIST");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalAlbum"/> field.</summary>
+    public static readonly VorbisFieldName OriginalAlbum = new("ORIGINALALBUM");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate"/> field.</summary>
+    public static readonly VorbisFieldName OriginalReleaseDate = new("ORIGINALDATE");
+    /// <summary>Further names a reader accepts for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalArtist"/> field; a writer uses <see cref="OriginalArtist"/>.</summary>
+    public static readonly IReadOnlyList<VorbisFieldName> OriginalArtistReadAliases = [new("ORIGARTIST")];
+    /// <summary>Further names a reader accepts for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalAlbum"/> field; a writer uses <see cref="OriginalAlbum"/>.</summary>
+    public static readonly IReadOnlyList<VorbisFieldName> OriginalAlbumReadAliases = [new("ORIGALBUM")];
+    /// <summary>Further names a reader accepts for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate"/> field; a writer uses <see cref="OriginalReleaseDate"/>.</summary>
+    public static readonly IReadOnlyList<VorbisFieldName> OriginalReleaseDateReadAliases = [new("ORIGINALYEAR"), new("ORIGYEAR")];
 }

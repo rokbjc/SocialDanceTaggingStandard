@@ -1,4 +1,5 @@
 using System.Text;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.TestKit;

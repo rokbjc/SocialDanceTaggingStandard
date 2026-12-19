@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>A byte range of a file: from <see cref="Start"/> inclusive to <see cref="End"/> exclusive, never empty.</summary>
 public readonly record struct SdtsAudioRange

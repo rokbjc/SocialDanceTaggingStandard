@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>The unsynchronised lyrics of a container: ID3 <c>USLT</c>, Vorbis <c>LYRICS</c>, MP4 <c>©lyr</c>.</summary>
 /// <remarks>Separate from <see cref="ISdtsContainer"/>, so a consumer's own container does not have to implement

@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.TestKit;
@@ -16,7 +17,9 @@ internal sealed class InMemoryContainer : ISdtsContainer
         SampleRate = sampleRate;
     }
 
-    public ISdtsSource UserText { get; } = new InMemoryTagSource();
+    public TagFormat Format => TagFormat.Id3v2;
+    public ContainerCapabilities Capabilities { get; } = ContainerCapabilities.Writable(TagFormat.Id3v2);
+    public ISdtsListSource UserText { get; } = new InMemoryListSource();
     public ISdtsSource Comments { get; } = new InMemoryTagSource();
 
     public string? Title { get; set; }
@@ -30,10 +33,18 @@ internal sealed class InMemoryContainer : ISdtsContainer
     public IReadOnlyList<string> Genres { get; set; } = [];
     public IReadOnlyList<string> Moods { get; set; } = [];
     public int? Year { get; set; }
+
+    public int? TrackNumber { get; set; }
+
+    public int? DiscNumber { get; set; }
     public int? Bpm { get; set; }
     public string? Grouping { get; set; }
     public string? Comment { get; set; }
     public int? Rating { get; set; }
+    public IReadOnlyList<OwnedRating> Ratings => [];
+    public IReadOnlyList<string> OriginalArtists { get; set; } = [];
+    public string? OriginalAlbum { get; set; }
+    public string? OriginalReleaseDate { get; set; }
     public IReadOnlyList<InvolvedPerson> InvolvedPeople { get; set; } = [];
     public IReadOnlyList<MusicianCredit> MusicianCredits { get; set; } = [];
 
@@ -41,6 +52,10 @@ internal sealed class InMemoryContainer : ISdtsContainer
     public TimeSpan Duration { get; }
     public int AudioBitrate { get; }
     public int SampleRate { get; }
+    public IReadOnlyList<RawTagEntry> RawEntries => [];
+
+    public void SetRating(PopmOwner owner, int? popmByte) =>
+        Rating = owner == PopmOwner.Default ? popmByte : throw new SdtsFieldNotSupportedException(Format, owner.Value, RefusalReason.ValueNotRepresentable);
 
     public bool Saved { get; private set; }
     public void Save() => Saved = true;

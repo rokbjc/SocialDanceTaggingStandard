@@ -1,6 +1,7 @@
 using System.Buffers.Binary;
 using System.Globalization;
 using System.Text;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 
@@ -89,7 +90,12 @@ public sealed class WavFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     public RiffInfo Info { get; }
 
     /// <inheritdoc />
-    public ISdtsSource UserText => _fields.UserText;
+    public TagFormat Format => TagFormat.Id3v2;
+    /// <inheritdoc />
+    public ContainerCapabilities Capabilities { get; } = ContainerCapabilities.ReadOnly(TagFormat.Id3v2);
+
+    /// <inheritdoc />
+    public ISdtsListSource UserText => _fields.UserText;
     /// <inheritdoc />
     public ISdtsSource Comments => _fields.Comments;
 
@@ -112,6 +118,12 @@ public sealed class WavFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     /// <inheritdoc />
     public IReadOnlyList<string> Genres { get => _fields.Genres; set => _fields.Genres = value; }
     /// <inheritdoc />
+    public IReadOnlyList<string> StoredGenres => _fields.StoredGenres;
+    /// <inheritdoc />
+    public int? TrackNumber => _fields.TrackNumber;
+    /// <inheritdoc />
+    public int? DiscNumber => _fields.DiscNumber;
+    /// <inheritdoc />
     public IReadOnlyList<string> Moods { get => _fields.Moods; set => _fields.Moods = value; }
     /// <inheritdoc />
     public int? Year { get => _fields.Year; set => _fields.Year = value; }
@@ -123,6 +135,24 @@ public sealed class WavFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     public string? Comment { get => _fields.Comment; set => _fields.Comment = value; }
     /// <inheritdoc />
     public int? Rating { get => _fields.Rating; set => _fields.Rating = value; }
+
+    /// <inheritdoc />
+    public IReadOnlyList<OwnedRating> Ratings => _fields.Ratings;
+
+    /// <inheritdoc />
+    public void SetRating(PopmOwner owner, int? popmByte) => _fields.SetRating(owner, popmByte);
+
+    /// <inheritdoc />
+    public IReadOnlyList<string> OriginalArtists { get => _fields.OriginalArtists; set => _fields.OriginalArtists = value; }
+
+    /// <inheritdoc />
+    public string? OriginalAlbum { get => _fields.OriginalAlbum; set => _fields.OriginalAlbum = value; }
+
+    /// <summary>The text of <c>TDOR</c> in the ID3 chunk, else of the ID3v2.3 frame <c>TORY</c>.</summary>
+    public string? OriginalReleaseDate { get => _fields.OriginalReleaseDate; set => _fields.OriginalReleaseDate = value; }
+
+    /// <inheritdoc />
+    public IReadOnlyList<RawTagEntry> RawEntries => _fields.RawEntries;
 
     /// <inheritdoc />
     public IReadOnlyList<InvolvedPerson> InvolvedPeople { get => _fields.InvolvedPeople; set => _fields.InvolvedPeople = value; }
@@ -163,9 +193,14 @@ public sealed class WavFile : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     /// <inheritdoc />
     public int SampleRate { get; }
 
-    /// <summary>Throws <see cref="NotSupportedException"/> and writes nothing: SDTS reads WAV files only.</summary>
+    /// <summary>Throws <see cref="SdtsFieldNotSupportedException"/> with <see cref="RefusalReason.ReadOnlyFormat"/> and
+    /// writes nothing: SDTS reads WAV files only.</summary>
     public void Save() =>
-        throw new NotSupportedException($"'{_fileInfo.FullName}' is a WAV file, which SDTS reads only; nothing was written.");
+        throw new SdtsFieldNotSupportedException(
+            Format,
+            nameof(Save),
+            RefusalReason.ReadOnlyFormat,
+            $"'{_fileInfo.FullName}' is a WAV file, which SDTS reads only; nothing was written.");
 
     /// <summary>The payload of the first <c>data</c> chunk, without its 8-byte header. Null when there is no such
     /// chunk, it is empty, or the file ends before its declared size.</summary>

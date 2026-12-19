@@ -1,4 +1,5 @@
 using System.Reflection;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Mp4;
 using SocialDanceTaggingStandard.Sync;
@@ -111,7 +112,6 @@ public sealed class Mp4FileTests : IDisposable
         [
             Cover,
             SyntheticMp4.Freeform("com.serato.dj", "SDTS_DANCES", "other mean"),
-            SyntheticMp4.Freeform(Mean, "sdts_dances", "other case"),
             SyntheticMp4.Freeform(Mean, "BARCODE", "1", "2"),
             SyntheticMp4.Text("©day", "1938-05-01"),
             SyntheticMp4.Box("trkn", [SyntheticMp4.Data(0, [0, 0, 0, 3, 0, 9, 0, 0])]),
@@ -309,7 +309,8 @@ public sealed class Mp4FileTests : IDisposable
         SyntheticMp4.Write(_file);
         using var file = new Mp4File(_file);
 
-        Assert.Throws<NotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
+        var refusal = Assert.Throws<SdtsFieldNotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
+        Assert.Equal(RefusalReason.KeyNotRepresentable, refusal.Reason);
         Assert.Throws<ArgumentOutOfRangeException>(() => file.Bpm = ushort.MaxValue + 1);
         Assert.Null(file.Comments.Get(new TagKey("Songs-DB_Custom3")));
     }

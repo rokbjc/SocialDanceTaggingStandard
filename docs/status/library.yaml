@@ -130,7 +130,7 @@
   title: SdtsFile is a whole-record gateway; a consumer names no TagLib type
   status: proven
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/SdtsFile.cs; SdtsFileTests.Container_Backed_Fields_And_Save_RoundTrip passed;
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsFile.cs; SdtsFileTests.Container_Backed_Fields_And_Save_RoundTrip passed;
     dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled in the Release build and the CI check "Consumer probe names no
     TagLib type" (`git grep TagLib` over the probe) found no match.
   source: requirements/library.md
@@ -169,7 +169,8 @@
   title: Every container reads and writes credits, composers, lyricists and labels; an MP3 save keeps musician credits
   status: proven
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsContainer.cs and MusicianCreditSaveExtensions.cs,
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsContainer.cs,
+    dotnet/src/SocialDanceTaggingStandard.Id3/MusicianCreditSaveExtensions.cs,
     dotnet/src/Shared/CreditFields.cs; MusicianCreditSaveTests, Mp4FileTests.Credits_AreOneJoinedAtomPerName and
     OggFileTests.Credits_AreRepeatedFields passed on 2026-12-13.
   source: requirements/library.md
@@ -195,7 +196,7 @@
   title: A consumer gets the audio range, an audio stream and a retag-invariant audio digest without TagLib
   status: met
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsAudioData.cs and SdtsAudioRange.cs,
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsAudioData.cs and SdtsAudioRange.cs,
     dotnet/src/SocialDanceTaggingStandard.Files/SdtsAudioDigest.cs;
     dotnet/tests/SocialDanceTaggingStandard.Files.Tests/SdtsAudioDigestTests.cs and ConsumerAudioDigest.cs,
     dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/SdtsAudioRangeTests.cs.
@@ -217,7 +218,7 @@
   title: Every container reports the stream facts of its audio without TagLib
   status: met
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/SdtsStreamFacts.cs and ISdtsStreamFacts.cs,
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsStreamFacts.cs and ISdtsStreamFacts.cs,
     dotnet/src/Shared/TagLibStreamFacts.cs; dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/StreamFactsTests.cs,
     dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4KeyLyricsAndFactsTests.cs,
     dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs.
@@ -239,7 +240,7 @@
   status: met
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard.Files/AudioOpenResult.cs and AudioFileFormats.cs,
-    dotnet/src/SocialDanceTaggingStandard.Id3/SdtsUnreadableFileException.cs, dotnet/src/Shared/TagLibFileOpen.cs;
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsUnreadableFileException.cs, dotnet/src/Shared/TagLibFileOpen.cs;
     dotnet/tests/SocialDanceTaggingStandard.Files.Tests/AudioOpenTests.cs,
     dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/LegacyId3TextTests.cs.
   source: requirements/library.md
@@ -258,7 +259,7 @@
   title: Every container reads and writes the key and lyrics and reads the ReplayGain track gain
   status: met
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsKeyAndGain.cs and ISdtsLyrics.cs,
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsKeyAndGain.cs and ISdtsLyrics.cs,
     dotnet/src/SocialDanceTaggingStandard/Decibels.cs, dotnet/src/Shared/Id3KeyFrames.cs;
     dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3KeyAndLyricsTests.cs,
     dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4KeyLyricsAndFactsTests.cs,
@@ -278,6 +279,106 @@
     dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs,
     dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagTests.cs,
     dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyNamedColumnTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-27
+  kind: requirement
+  title: The container contract is in the core, so a consumer reads and writes every format without a binding type
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsContainer.cs and SdtsFile.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/NamesNoBindingTypeTests.cs and the other tests of that
+    project, which reference only the core, .Files, .MediaMonkey and the TestKit.
+  source: requirements/library.md
+
+- id: LIB-F-28
+  kind: requirement
+  title: MediaMonkey columns are read and written over any container, chosen by its tag format
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyColumns.cs and MediaMonkeyMirror.cs;
+    dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyColumnsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/MediaMonkeyColumnTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-29
+  kind: requirement
+  title: User text is a list source with present-empty keys and removal on every container
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Sync/ISdtsListSource.cs, dotnet/src/SocialDanceTaggingStandard.Id3/Id3UserTextSource.cs,
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4FreeformSource.cs, dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisFieldSource.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3ContainerMembersTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4ContainerContractTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisContainerTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-30
+  kind: requirement
+  title: Ratings are listed and set by owner; MP4 refuses an owner other than no@email
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/OwnedRating.cs and ISdtsContainer.cs,
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3ContainerFrames.cs, dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs,
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisCommentFile.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and the container tests of
+    LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-31
+  kind: requirement
+  title: Lyrics, lyric languages, credits and the original artist, album and date on every container
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsContainer.cs and ISdtsLyrics.cs, data/fields.yaml
+    (original_artist, original_album, original_release_date);
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and the container tests of
+    LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-32
+  kind: requirement
+  title: Every value names its source key, which equals the key of its raw entry
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/SourceKey.cs and TagFormat.cs,
+    dotnet/src/SocialDanceTaggingStandard/Generated/FieldSources.g.cs (scripts/gen_ids.py),
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyColumns.cs (KeyOf);
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and MediaMonkeyColumnTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-33
+  kind: requirement
+  title: The raw view lists every frame, atom or comment field in file order
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/RawTagEntry.cs, dotnet/src/Shared/Id3RawFrames.cs,
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4ItemList.cs, dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisCommentFile.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/RawViewAndSaveTests.cs and TagOracle.cs and the
+    container tests of LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-34
+  kind: requirement
+  title: Saving one changed field keeps every other entry and the audio
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3TagSave.cs, dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4ItemList.cs,
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisComments.cs, VorbisCommentHeader.cs, FlacCommentHeader.cs and
+    OggCommentHeader.cs; dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/RawViewAndSaveTests.cs and the
+    container tests of LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-35
+  kind: requirement
+  title: A value a format cannot hold is refused with a typed exception before anything changes
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsFieldNotSupportedException.cs and ContainerCapabilities.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and MediaMonkeyColumnTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyColumnsTests.cs and the container tests of
+    LIB-F-29.
   source: requirements/library.md
 
 - id: LIB-N-01

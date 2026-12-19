@@ -1,4 +1,5 @@
 using System.Globalization;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Shared;
 using TagLib;
 using TagLib.Id3v2;
@@ -233,10 +234,10 @@ public static class Id3TaxonomyExtensions
             ? value.Chunk(LanguageCodeLength).Select(code => new string(code))
             : [value];
 
-    private static IReadOnlyList<string> ReadValues(Tag tag, Id3FrameId frameId) =>
+    internal static IReadOnlyList<string> ReadValues(Tag tag, Id3FrameId frameId) =>
         MultiValueText.Split(TextInformationFrame.Get(tag, frameId.Value, StringType.UTF8, create: false)?.Text ?? []);
 
-    private static void WriteValues(Tag tag, Id3FrameId frameId, IEnumerable<string> values)
+    internal static void WriteValues(Tag tag, Id3FrameId frameId, IEnumerable<string> values)
     {
         string[] text = [.. values.Where(value => !string.IsNullOrEmpty(value))];
         if (text.Length == 0)

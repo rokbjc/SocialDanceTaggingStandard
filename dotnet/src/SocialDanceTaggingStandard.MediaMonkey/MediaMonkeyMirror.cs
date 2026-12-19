@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Sync;
 
@@ -6,8 +7,8 @@ namespace SocialDanceTaggingStandard.MediaMonkey;
 /// <summary>
 /// Bridges the canonical SDTS fields against MediaMonkey's columns: <see cref="Import"/> (MM5 → canonical),
 /// <see cref="Export"/> (canonical → MM5), and the smart 3-way <see cref="Sync"/>. The columns are the
-/// <c>COMM:Songs-DB_*</c> frames in an MP3 file (<see cref="MediaMonkeyFrames"/>) and the
-/// <see cref="MmNamedColumns"/> keys in every other container. Change detection uses a per-field baseline stored under
+/// <c>COMM:Songs-DB_*</c> frames in an ID3v2 tag (<see cref="MediaMonkeyFrames"/>) and the
+/// <see cref="MmNamedColumns"/> keys in MP4 files and Vorbis comments. Change detection uses a per-field baseline stored under
 /// <see cref="MediaMonkeyFrames.SyncStateKey"/>; conflicts are handled per <see cref="MirrorSyncOptions"/>.
 /// <para>
 /// Values are moved verbatim until a taxonomy-backed <see cref="IValueTranslator"/> is supplied. Mutations are in
@@ -16,16 +17,14 @@ namespace SocialDanceTaggingStandard.MediaMonkey;
 /// </summary>
 public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
 {
-    private const string Mp3Extension = ".mp3";
-
     private readonly ISdtsContainer _file;
     private readonly bool _ownsFile;
     private readonly TagMirror _inner;
 
     /// <summary>Bridges an already-open file.</summary>
-    /// <param name="file">The open file: an <see cref="Id3File"/> or a container that keeps MediaMonkey's columns in
-    /// its <see cref="ISdtsContainer.UserText"/> region (MP4, Ogg, FLAC). Any other container of an MP3 file throws
-    /// <see cref="ArgumentException"/>.</param>
+    /// <param name="file">The open file. Its <see cref="ISdtsContainer.Format"/> picks where MediaMonkey's columns are:
+    /// the <see cref="ISdtsContainer.Comments"/> region of an ID3v2 tag (MP3, WAV, AIFF), the
+    /// <see cref="ISdtsContainer.UserText"/> region of MP4 files and Vorbis comments.</param>
     /// <param name="options">Sync policy; defaults to <see cref="MirrorSyncOptions.Default"/>.</param>
     /// <param name="translator">Value translator; defaults to identity (pass-through, no taxonomy).</param>
     /// <param name="ownsFile">When true, <see cref="Dispose"/> also disposes <paramref name="file"/>.</param>
@@ -43,18 +42,16 @@ public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
     {
         ArgumentNullException.ThrowIfNull(file);
 
-        if (file is not Id3File && string.Equals(file.File?.Extension, Mp3Extension, StringComparison.OrdinalIgnoreCase))
+        ISdtsSource canonical = file.UserText;
+        (ISdtsSource mirror, IReadOnlyList<FieldMirror> map) = file.Format switch
         {
-            throw new ArgumentException($"MediaMonkey's columns in an MP3 file need an {nameof(Id3File)}.", nameof(file));
-        }
+            TagFormat.Id3v2 => (file.Comments, MediaMonkeyFrames.Map),
+            TagFormat.Mp4 or TagFormat.VorbisComment => (canonical, MediaMonkeyNamedColumnMap.Map),
+            _ => throw new ArgumentException($"The container has no defined tag format: {file.Format}.", nameof(file)),
+        };
 
         _file = file;
         _ownsFile = ownsFile;
-
-        ISdtsSource canonical = file.UserText;
-        (ISdtsSource mirror, IReadOnlyList<FieldMirror> map) = file is Id3File id3
-            ? (new Id3CommentSource(id3, MediaMonkeyFrames.Language), MediaMonkeyFrames.Map)
-            : (canonical, MediaMonkeyNamedColumnMap.Map);
 
         // The baseline is a user-text value too, so the canonical source doubles as the state store.
         _inner = new TagMirror(

@@ -1,4 +1,5 @@
 using System.Buffers.Binary;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Shared;
 
@@ -75,7 +76,7 @@ internal static class FlacAudioLayout
 
     /// <summary>The position after the ID3v2 and APEv2 tags at the start of the file, as TagLib's start tag skips them;
     /// null when no stream marker follows them.</summary>
-    private static long? StreamMarkerPosition(FileStream stream)
+    internal static long? StreamMarkerPosition(FileStream stream)
     {
         long position = 0;
         Span<byte> header = stackalloc byte[ApeFooterBytes];

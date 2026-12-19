@@ -51,6 +51,7 @@ internal sealed class Mp4TagFile : TagLib.Mpeg4.File
     {
         try
         {
+            TagLibFileOpen.ThrowIfPossiblyCorrupt(this, _file);
             if (IsFragmented && _isTagHomeOutsideMovie)
             {
                 throw new NotSupportedException($"'{_file.FullName}' is a fragmented MP4 whose tags cannot be saved: its tag "

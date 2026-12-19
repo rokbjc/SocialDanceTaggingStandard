@@ -4,7 +4,7 @@
 # status: active = written to files today, shape frozen | proposed = new SDTS field, not yet written | frozen-legacy
 # Binding triangle: ID3 TXXX:NAME = Vorbis NAME = MP4 ----:com.apple.iTunes:NAME
 # other_tools: how the field compares across other taggers/players (see docs/sync/tool-comparison.md)
-version: 0.1.0-draft
+version: 0.2.0-draft
 fields:
   - id: "dance"
     display_name: "Dance"
@@ -336,10 +336,12 @@ fields:
     allowed_values: "0-5 stars in half-star steps internally (0, 0.5 … 5.0 → 11 levels); on disk a single POPM popularimeter byte 0-255 (the canonical MM-compatible mapping in `popm_bytes`: a writer uses that byte, a reader takes the nearest one; byte 32 reads as 1.5 stars)"
     # Index = half-stars (0 = unrated, 10 = five stars).
     popm_bytes: [0, 13, 1, 54, 64, 118, 128, 186, 192, 242, 255]
+    # The POPM owner whose byte is the rating; the Vorbis RATING and the MP4 rate atom hold this owner's rating.
+    popm_owner: "no@email"
     id3_current: "POPM with email/owner 'no@email' (frozen), the popularity byte is the on-disk source of truth"
     id3_proposed: "POPM (keep). A 0-5 star rating is the POPM frame's defined purpose; do NOT reinvent it as TXXX:SDTS_RATING, it would shadow a real frame and break every other tagger that reads POPM."
-    vorbis: "RATING (de-facto 0-100; map the 11 half-star levels onto the 0-100 convention on write)"
-    mp4: "rate (text atom, integer 0-100, 10 per half-star), the only home; do NOT write a freeform ----:com.apple.iTunes:RATING, MediaMonkey ignores it"
+    vorbis: "RATING (de-facto 0-100, the rating of the owner no@email; map the 11 half-star levels onto the 0-100 convention on write). RATING:<owner> holds the rating of another POPM owner as a fraction 0.0-1.0 (the Quod Libet and Picard form)"
+    mp4: "rate (text atom, integer 0-100, 10 per half-star), the only home; do NOT write a freeform ----:com.apple.iTunes:RATING, MediaMonkey ignores it. MP4 holds one rating only, that of the owner no@email (MediaMonkey 2024.2 writes rate as text, measured in .m4a)"
     delimiter: "- (single value, no delimiter)"
     authority: "reference-impl"
     description: "The DJ's quality/usability rating of the track on a 0-5 scale in half-star increments. Internally carried as half-stars; on disk it is a single POPM popularity byte under owner 'no@email' so MediaMonkey and JRiver read the same stars. It is a workflow judgement (is this track worth playing), distinct from danceability or energy."
@@ -909,6 +911,8 @@ fields:
 # FieldId so a consumer can key a taxonomy-agnostic field map without magic strings, but no spec section, no
 # field doc, and no SDTS_ frame. Each names the standard ID3 frame it derives from where one exists, and the
 # Vorbis field and MP4 atom the reference implementation reads and writes; the id itself is frame-independent.
+# `read_aliases` lists further names a reader accepts in each container (a writer uses only the home name);
+# MP4 freeform names are matched ignoring case. `unbound` gives the reason a container has no name for the field.
 standard_fields:
   - id: "title"
     display_name: "Title"
@@ -931,6 +935,9 @@ standard_fields:
   - id: "key"
     display_name: "Key"
     frame: "TKEY"
+    vorbis: "INITIALKEY"
+    mp4: "----:com.apple.iTunes:initialkey"
+    notes: "The MP4 name is lower case as Picard and TagLib write it; a reader matches it ignoring case."
     description: "Musical key, standard library metadata (ID3 TKEY)."
   - id: "grouping"
     display_name: "Grouping"
@@ -971,11 +978,48 @@ standard_fields:
   - id: "isrc"
     display_name: "ISRC"
     frame: "TSRC"
+    vorbis: "ISRC"
+    mp4: "----:com.apple.iTunes:ISRC"
+    notes: "ISRC is the Vorbis field the Xiph comment recommendation lists; the MP4 freeform name is the one Picard and TagLib write."
     description: "The International Standard Recording Code of this recording, standard library metadata (ID3 TSRC)."
   - id: "source_link"
     display_name: "Source Link"
     frame: "WOAS"
+    unbound:
+      vorbis: "No Vorbis comment name for the ID3 frame WOAS is in common use; the standard defines none until one is."
+      mp4: "No MP4 atom or freeform name for the ID3 frame WOAS is in common use; the standard defines none until one is."
     description: "The web page this recording's audio was obtained from, as one absolute https URL, standard library metadata (ID3 WOAS)."
+  - id: "original_artist"
+    display_name: "Original Artist"
+    frame: "TOPE"
+    vorbis: "ORIGINALARTIST"
+    mp4: "----:com.apple.iTunes:ORIGINAL ARTIST"
+    read_aliases:
+      vorbis: ["ORIGARTIST"]
+      mp4: ["----:com.apple.iTunes:ORIGINALARTIST"]
+    notes: "The MP4 name with a space is the one MediaMonkey 2024.2 writes (measured in .m4a); Picard and TagLib write ORIGINALARTIST, which a reader also accepts. ORIGARTIST is the Mp3tag name. Several performers are separate values, as in TPE1."
+    description: "The original performer(s) of the work when this recording is a cover or a tribute, standard library metadata (ID3 TOPE)."
+  - id: "original_album"
+    display_name: "Original Album"
+    frame: "TOAL"
+    vorbis: "ORIGINALALBUM"
+    mp4: "----:com.apple.iTunes:ORIGINAL ALBUM"
+    read_aliases:
+      vorbis: ["ORIGALBUM"]
+      mp4: ["----:com.apple.iTunes:ORIGINALALBUM"]
+    notes: "MediaMonkey writes its original TITLE here, in ID3 TOAL and in MP4 ORIGINAL ALBUM alike (measured in .m4a with MediaMonkey 2024.2), not the original album. A reader cannot tell the two meanings apart from the value; the original title has its own field, original_title. Copying such a value to another container carries the ambiguity with it. ORIGALBUM is the Mp3tag name."
+    description: "The album, show or film the work originally appeared on, when this release differs, standard library metadata (ID3 TOAL)."
+  - id: "original_release_date"
+    display_name: "Original Release Date"
+    frame: "TDOR"
+    vorbis: "ORIGINALDATE"
+    mp4: "----:com.apple.iTunes:ORIGINAL DATE"
+    read_aliases:
+      id3: ["TORY"]
+      vorbis: ["ORIGINALYEAR", "ORIGYEAR"]
+      mp4: ["----:com.apple.iTunes:ORIGINALDATE"]
+    notes: "A full date (YYYY-MM-DD) or a bare year. TORY is the year-only ID3v2.3 frame. The MP4 name with a space is the one MediaMonkey 2024.2 writes (measured in .m4a, as 1956-03-12); Picard writes originaldate, Kodi reads only that lower-case name."
+    description: "The original release date of the work, distinct from the date of this release, standard library metadata (ID3 TDOR)."
 
 # The Vorbis field and MP4 freeform name (the same text in both) of each credit in the ID3 frames TIPL and TMCL.
 # A value is the person alone under a role's own name, and "Person (role)" or "Person (instrument)" under the two
@@ -996,6 +1040,39 @@ credit_tags:
     - role: "DJ-mix"
       name: "DJMIXER"
       aliases: ["djmixer"]
+
+# MediaMonkey 5's own columns, the slots MediaMonkey sorts and filters on. `id3` is the frame of the column in ID3,
+# `name` its Vorbis field and MP4 freeform name (under com.apple.iTunes), the same text in both. A column a field of
+# the standard reuses is named by that field's `id3_current`. `unbound` gives the reason a container has no name.
+# The MP4 names were measured with MediaMonkey 2024.2 in .m4a files, the Opus and Ogg names are in
+# docs/sync/sync-strategy.md; the FLAC names are not measured.
+mediamonkey_columns:
+  - id3: "COMM:Songs-DB_Occasion"
+    name: "OCCASION"
+  - id3: "COMM:Songs-DB_Custom1"
+    name: "CUSTOM1"
+  - id3: "COMM:Songs-DB_Custom2"
+    name: "CUSTOM2"
+  - id3: "COMM:Songs-DB_Custom3"
+    name: "CUSTOM3"
+  - id3: "COMM:Songs-DB_Custom4"
+    name: "CUSTOM4"
+  - id3: "COMM:Songs-DB_Custom5"
+    name: "CUSTOM5"
+  - id3: "COMM:Songs-DB_Custom6"
+    name: "CUSTOM6"
+  - id3: "COMM:Songs-DB_Custom7"
+    name: "CUSTOM7"
+  - id3: "COMM:Songs-DB_Custom8"
+    name: "CUSTOM8"
+  - id3: "COMM:Songs-DB_Custom9"
+    name: "CUSTOM9"
+  - id3: "COMM:Songs-DB_Custom10"
+    name: "CUSTOM10"
+  - id3: "TXXX:Quality"
+    name: "QUALITY"
+    unbound:
+      vorbis: "Not measured: MediaMonkey writes QUALITY in MP4 files, its name in Vorbis comments is unknown."
 
 standard_frames:
   - frame: "TIT2"

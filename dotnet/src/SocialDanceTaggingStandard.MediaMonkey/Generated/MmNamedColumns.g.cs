@@ -4,27 +4,87 @@
 #pragma warning disable CS1591  // generated members; doc source of truth is data/fields.yaml
 #nullable enable
 
+using System.Collections.Frozen;
+
 namespace SocialDanceTaggingStandard.MediaMonkey;
 
-/// <summary>The keys of MediaMonkey's own columns in MP4 files and Vorbis comments.</summary>
+/// <summary>MediaMonkey 5's columns, each under its name in MP4 files (a <c>----:com.apple.iTunes</c>
+/// freeform item) and in Vorbis comments (data/fields.yaml <c>mediamonkey_columns</c>). The name is the
+/// format-neutral id of the column; <see cref="MmColumns"/> holds its ID3 frame.</summary>
 public static class MmNamedColumns
 {
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.Dance"/> field.</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Occasion</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Dance"/> field (Dance).</summary>
     public static readonly TagKey Occasion = new("OCCASION");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> field.</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom1</c>, which holds no field of the standard.</summary>
+    public static readonly TagKey Custom1 = new("CUSTOM1");
+    /// <summary>The column <c>COMM:Songs-DB_Custom2</c>, which holds no field of the standard.</summary>
+    public static readonly TagKey Custom2 = new("CUSTOM2");
+    /// <summary>The column <c>COMM:Songs-DB_Custom3</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> field (Vocality).</summary>
     public static readonly TagKey Custom3 = new("CUSTOM3");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> field.</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom4</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> field (Rhythmic Feel).</summary>
     public static readonly TagKey Custom4 = new("CUSTOM4");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> field.</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom5</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> field (Instrumentation (Ensemble)).</summary>
     public static readonly TagKey Custom5 = new("CUSTOM5");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> field.</summary>
-    public static readonly TagKey Custom7 = new("CUSTOM7");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> field.</summary>
-    public static readonly TagKey Custom8 = new("CUSTOM8");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> field.</summary>
-    public static readonly TagKey Custom9 = new("CUSTOM9");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> field.</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom6</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> field (Song Form).</summary>
     public static readonly TagKey Custom6 = new("CUSTOM6");
-    /// <summary>Holds the <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> field.</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom7</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> field (Instrument-Led).</summary>
+    public static readonly TagKey Custom7 = new("CUSTOM7");
+    /// <summary>The column <c>COMM:Songs-DB_Custom8</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> field (Recording Context).</summary>
+    public static readonly TagKey Custom8 = new("CUSTOM8");
+    /// <summary>The column <c>COMM:Songs-DB_Custom9</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> field (Theme (Listening / Event Context)).</summary>
+    public static readonly TagKey Custom9 = new("CUSTOM9");
+    /// <summary>The column <c>COMM:Songs-DB_Custom10</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> field (Confirmation gates (Custom10)).</summary>
     public static readonly TagKey Custom10 = new("CUSTOM10");
+    /// <summary>The column <c>TXXX:Quality</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingQualityEra"/> field (Recording Quality Era).</summary>
+    public static readonly TagKey Quality = new("QUALITY");
+
+    /// <summary>Every column, in data/fields.yaml order.</summary>
+    public static readonly IReadOnlyList<TagKey> All =
+    [
+        Occasion,
+        Custom1,
+        Custom2,
+        Custom3,
+        Custom4,
+        Custom5,
+        Custom6,
+        Custom7,
+        Custom8,
+        Custom9,
+        Custom10,
+        Quality,
+    ];
+
+    /// <summary>The COMM description of each column that MP3 files store as a comment.</summary>
+    internal static readonly FrozenDictionary<TagKey, TagKey> Id3CommentDescriptions = new Dictionary<TagKey, TagKey>
+    {
+        [Occasion] = new TagKey(MmColumns.SongsDBOccasion.Value),
+        [Custom1] = new TagKey(MmColumns.SongsDBCustom1.Value),
+        [Custom2] = new TagKey(MmColumns.SongsDBCustom2.Value),
+        [Custom3] = new TagKey(MmColumns.SongsDBCustom3.Value),
+        [Custom4] = new TagKey(MmColumns.SongsDBCustom4.Value),
+        [Custom5] = new TagKey(MmColumns.SongsDBCustom5.Value),
+        [Custom6] = new TagKey(MmColumns.SongsDBCustom6.Value),
+        [Custom7] = new TagKey(MmColumns.SongsDBCustom7.Value),
+        [Custom8] = new TagKey(MmColumns.SongsDBCustom8.Value),
+        [Custom9] = new TagKey(MmColumns.SongsDBCustom9.Value),
+        [Custom10] = new TagKey(MmColumns.SongsDBCustom10.Value),
+    }.ToFrozenDictionary();
+
+    /// <summary>The TXXX description of each column that MP3 files store as user text.</summary>
+    internal static readonly FrozenDictionary<TagKey, TagKey> Id3UserTextDescriptions = new Dictionary<TagKey, TagKey>
+    {
+        [Quality] = new TagKey(MmColumns.Quality.Value),
+    }.ToFrozenDictionary();
+
+    /// <summary>The columns with no name in Vorbis comments, each with the reason.</summary>
+    internal static readonly FrozenDictionary<TagKey, string> NotInVorbisComments = new Dictionary<TagKey, string>
+    {
+        [Quality] = "Not measured: MediaMonkey writes QUALITY in MP4 files, its name in Vorbis comments is unknown.",
+    }.ToFrozenDictionary();
+
+    /// <summary>The columns with no name in MP4 files, each with the reason.</summary>
+    internal static readonly FrozenDictionary<TagKey, string> NotInMp4 = new Dictionary<TagKey, string>
+    {
+    }.ToFrozenDictionary();
 }

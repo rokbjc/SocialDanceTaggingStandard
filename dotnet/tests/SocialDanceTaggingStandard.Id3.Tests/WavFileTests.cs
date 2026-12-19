@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.TestKit;
@@ -179,7 +180,7 @@ public sealed class WavFileTests : IDisposable
         Assert.Equal("In memory", wav.Title);
         Assert.Empty(wav.Artists);
         Assert.Equal(["Artist"], wav.AlbumArtists);
-        Assert.Throws<NotSupportedException>(wav.Save);
+        Assert.Equal(RefusalReason.ReadOnlyFormat, Assert.Throws<SdtsFieldNotSupportedException>(wav.Save).Reason);
         Assert.Equal(before, File.ReadAllBytes(file.FullName));
     }
 

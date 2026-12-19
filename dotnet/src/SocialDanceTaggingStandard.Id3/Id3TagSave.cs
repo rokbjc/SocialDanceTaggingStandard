@@ -9,8 +9,8 @@ namespace SocialDanceTaggingStandard.Id3;
 /// <summary>
 /// Saves a TagLib# file so that its ID3v2 tag loses nothing. A Latin-1 text, user text, comment, lyrics, synchronised
 /// lyrics, terms of use or attachment frame whose text no longer fits Latin-1 is written as UTF-8; a <c>WXXX</c> frame is
-/// not read, because TagLib# 2.3.0 loses its fields once it parses them. A text, comment, lyrics or private frame whose
-/// values equal those of the ID3v2.4 tag on disk is written back with the stored bytes, and <c>TMCL</c> is kept although
+/// not read, because TagLib# 2.3.0 loses its fields once it parses them. A frame whose values equal those of the frame
+/// at its place in the ID3v2.4 tag on disk is written back with the stored bytes, and <c>TMCL</c> is kept although
 /// TagLib# 2.3.0 drops it.
 /// </summary>
 internal static class Id3TagSave
@@ -133,11 +133,7 @@ internal static class Id3TagSave
         var seen = new Dictionary<string, int>(StringComparer.Ordinal);
         foreach (Frame frame in frames)
         {
-            if (KeyOrNull(frame) is not { } key)
-            {
-                continue;
-            }
-
+            string key = KeyOf(frame);
             int index = seen.GetValueOrDefault(key);
             seen[key] = index + 1;
             if (stored[key].ElementAtOrDefault(index) is { } bytes
@@ -195,38 +191,43 @@ internal static class Id3TagSave
         LyricsId => new UnsynchronisedLyricsFrame(bytes, Id3v24),
         PrivateId => new PrivateFrame(bytes, Id3v24),
         ['T', _, _, _] => new TextInformationFrame(bytes, Id3v24),
-        _ => null,
+        _ => ParseAny(bytes),
     };
 
-    private static Frame Parse(Frame inMemory, ByteVector bytes) => inMemory switch
+    private static Frame? Parse(Frame inMemory, ByteVector bytes) => inMemory switch
     {
         UserTextInformationFrame => new UserTextInformationFrame(bytes, Id3v24),
         TextInformationFrame => new TextInformationFrame(bytes, Id3v24),
         CommentsFrame => new CommentsFrame(bytes, Id3v24),
         PrivateFrame => new PrivateFrame(bytes, Id3v24),
-        _ => new UnsynchronisedLyricsFrame(bytes, Id3v24),
+        UnsynchronisedLyricsFrame => new UnsynchronisedLyricsFrame(bytes, Id3v24),
+        _ => ParseAny(bytes),
     };
 
-    private static string KeyOf(Frame frame) =>
-        KeyOrNull(frame) ?? throw new InvalidOperationException($"A stored {IdOf(frame)} frame was parsed as a frame without values.");
+    private static Frame? ParseAny(ByteVector bytes)
+    {
+        int offset = 0;
+        return FrameFactory.CreateFrame(bytes, null, ref offset, Id3v24, alreadyUnsynched: false);
+    }
 
-    private static string? KeyOrNull(Frame frame) => frame switch
+    private static string KeyOf(Frame frame) => frame switch
     {
         UserTextInformationFrame userText => string.Join(KeySeparator, UserTextId, userText.Description ?? ""),
         TextInformationFrame text => IdOf(text),
         CommentsFrame comment => string.Join(KeySeparator, IdOf(comment), comment.Description ?? "", comment.Language ?? ""),
         UnsynchronisedLyricsFrame lyrics => string.Join(KeySeparator, IdOf(lyrics), lyrics.Description ?? "", lyrics.Language ?? ""),
         PrivateFrame privateData => string.Join(KeySeparator, PrivateId, privateData.Owner ?? ""),
-        _ => null,
+        _ => IdOf(frame),
     };
 
-    private static bool SameValues(Frame inMemory, Frame stored) => (inMemory, stored) switch
+    private static bool SameValues(Frame inMemory, Frame? stored) => (inMemory, stored) switch
     {
         (TextInformationFrame text, TextInformationFrame other) => text.Text.SequenceEqual(other.Text, StringComparer.Ordinal),
         (CommentsFrame comment, CommentsFrame other) => string.Equals(comment.Text ?? "", other.Text ?? "", StringComparison.Ordinal),
         (UnsynchronisedLyricsFrame lyrics, UnsynchronisedLyricsFrame other) => string.Equals(lyrics.Text ?? "", other.Text ?? "", StringComparison.Ordinal),
         (PrivateFrame privateData, PrivateFrame other) => (privateData.PrivateData ?? new ByteVector()) == (other.PrivateData ?? new ByteVector()),
-        _ => false,
+        (_, null) => false,
+        _ => inMemory.GetType() == stored.GetType() && inMemory.Render(Id3v24) == stored.Render(Id3v24),
     };
 
     private static string IdOf(Frame frame) => frame.FrameId.ToString(StringType.Latin1);

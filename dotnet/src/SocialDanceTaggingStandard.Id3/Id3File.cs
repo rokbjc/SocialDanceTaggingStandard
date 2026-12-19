@@ -1,4 +1,5 @@
 using System.Globalization;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 using TagLib;
@@ -14,12 +15,14 @@ namespace SocialDanceTaggingStandard.Id3;
 /// this file's version too: a save then writes <c>DefaultVersion</c>, and with ID3v2.3 the <c>TMCL</c> musician credits
 /// are lost. Mutations are in memory until <see cref="Save"/>.
 /// Title, artists, album, year, comment and genres that the ID3v2 tag leaves empty are read from an APEv2 tag, then an
-/// ID3v1 tag, until that field is set; those tags are never written.
+/// ID3v1 tag, until that field is set; a save leaves those tags as they are and adds none.
 /// </summary>
 public sealed class Id3File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, ISdtsKeyAndGain, ISdtsLyrics, ISdtsId3Tagged
 {
     private const byte Id3v24 = 4;
     private const uint LastYear = 9999;
+
+    private const TagTypes FallbackTagTypes = TagTypes.Ape | TagTypes.Id3v1;
 
     private static readonly TagTypes[] FallbackTags = [TagTypes.Ape, TagTypes.Id3v1];
 
@@ -73,7 +76,14 @@ public sealed class Id3File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     public Id3Tag Id3Tag { get; }
 
     /// <inheritdoc />
-    public ISdtsSource UserText => _userText ??= new Id3UserTextSource(Tag);
+    public TagFormat Format => TagFormat.Id3v2;
+    /// <inheritdoc />
+    public ContainerCapabilities Capabilities => _file.PossiblyCorrupt
+        ? ContainerCapabilities.ReadOnly(TagFormat.Id3v2)
+        : ContainerCapabilities.Writable(TagFormat.Id3v2);
+
+    /// <inheritdoc />
+    public ISdtsListSource UserText => _userText ??= new Id3UserTextSource(Tag);
     /// <inheritdoc />
     public ISdtsSource Comments => _comments ??= new Id3CommentSource(Tag);
 
@@ -115,6 +125,15 @@ public sealed class Id3File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     }
 
     /// <inheritdoc />
+    public IReadOnlyList<string> StoredGenres => [.. Tag.GetGenres()];
+
+    /// <inheritdoc />
+    public int? TrackNumber => Id3ContainerReads.TrackNumber(Tag);
+
+    /// <inheritdoc />
+    public int? DiscNumber => Id3ContainerReads.DiscNumber(Tag);
+
+    /// <inheritdoc />
     public IReadOnlyList<string> Moods { get => [.. Tag.GetMoods()]; set => Tag.SetMoods([.. value]); }
 
     /// <inheritdoc />
@@ -138,6 +157,37 @@ public sealed class Id3File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     }
     /// <inheritdoc />
     public int? Rating { get => Tag.GetRating(); set => Tag.SetRating(value); }
+
+    /// <inheritdoc />
+    public IReadOnlyList<OwnedRating> Ratings => Id3ContainerReads.Ratings(Tag);
+
+    /// <inheritdoc />
+    public void SetRating(PopmOwner owner, int? popmByte) => Id3ContainerFrames.SetRating(Tag, owner, popmByte);
+
+    /// <inheritdoc />
+    public IReadOnlyList<string> OriginalArtists
+    {
+        get => Id3ContainerReads.OriginalArtists(Tag);
+        set => Id3ContainerFrames.SetOriginalArtists(Tag, value);
+    }
+
+    /// <inheritdoc />
+    public string? OriginalAlbum
+    {
+        get => Id3ContainerReads.OriginalAlbum(Tag);
+        set => Id3ContainerFrames.SetOriginalAlbum(Tag, value);
+    }
+
+    /// <summary>The text of <c>TDOR</c>, else of the ID3v2.3 frame <c>TORY</c>; a set writes <c>TDOR</c> and removes
+    /// <c>TORY</c>.</summary>
+    public string? OriginalReleaseDate
+    {
+        get => Id3ContainerReads.OriginalReleaseDate(Tag);
+        set => Id3ContainerFrames.SetOriginalReleaseDate(Tag, value);
+    }
+
+    /// <inheritdoc />
+    public IReadOnlyList<RawTagEntry> RawEntries => Id3RawFrames.Read(Tag);
 
     /// <inheritdoc />
     public IReadOnlyList<InvolvedPerson> InvolvedPeople { get => Tag.GetInvolvedPeople(); set => Tag.SetInvolvedPeople(value); }
@@ -179,7 +229,11 @@ public sealed class Id3File : ISdtsContainer, ISdtsAudioData, ISdtsStreamFacts, 
     /// <inheritdoc />
     public void Save()
     {
+        TagLibFileOpen.ThrowIfPossiblyCorrupt(_file, _fileInfo);
         Tag.Version = Id3v24;
+
+        // TagLib# creates an ID3v1 tag in memory when it opens an MPEG file, and its save would append it.
+        _file.RemoveTags(FallbackTagTypes & ~_file.TagTypesOnDisk);
         _file.SaveKeepingMusicianCredits();
     }
 

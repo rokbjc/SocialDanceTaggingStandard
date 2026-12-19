@@ -69,6 +69,17 @@ satisfies all of the following:
   2024 deletes `PERFORMER` from `.opus` files when it saves them; in `.flac` files it joins the values into one field.
 - **Record label.** The label is stored in `TPUB` (Vorbis `LABEL`, MP4 `LABEL`). A writer MUST NOT put it in `TALB`,
   which holds the album title.
+- **Original release.** The original performer, album and release date of the work are stored in `TOPE`, `TOAL` and
+  `TDOR` (in ID3v2.3 `TORY`, a year only), in Vorbis comments as `ORIGINALARTIST`, `ORIGINALALBUM` and
+  `ORIGINALDATE`, and in MP4 as the freeform items `----:com.apple.iTunes:ORIGINAL ARTIST`, `ORIGINAL ALBUM` and
+  `ORIGINAL DATE`, the names MediaMonkey 2024 writes. A writer MUST use these names. A reader MUST also accept the
+  names in `read_aliases` of
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml): Vorbis
+  `ORIGARTIST`, `ORIGALBUM`, `ORIGINALYEAR` and `ORIGYEAR`, MP4 `ORIGINALARTIST`, `ORIGINALALBUM` and `ORIGINALDATE`.
+  It MUST match MP4 freeform names ignoring case. The date is a full date (`1956-03-12`) or a year. MediaMonkey writes
+  the original *title* into `TOAL` and into MP4 `ORIGINAL ALBUM`; a reader cannot tell it from an album title, and a
+  tool that copies such a value to another container carries the ambiguity with it. The original title has its own
+  field, `original_title`.
 - **Confirmation gates.** A writer MUST use field ids as the tokens of `confirmation_gates` (`bpm:1; genre:2`). A reader
   MUST also accept the tokens `BPM`, `Key`, `Genres`, `Moods` and `Occasions`, which older files carry, as `bpm`, `key`,
   `genre`, `mood` and `dance`; when both spellings of one field are present, the field id wins. Every other token MUST
@@ -103,8 +114,23 @@ satisfies all of the following:
 - **Tempo bands.** A validator SHOULD report a track whose `bpm` is outside the
   [bands](#tempo-bands-genre-dance) of all its dances and genres as a warning, and MUST NOT reject the track for it. A
   consumer MUST NOT use a band to remove a dance from a track.
-- **Star ratings in Vorbis comments.** A `RATING` from 1 to 5 comes from a tool that counts whole stars; a reader SHOULD
-  read it as that many stars.
+- **Ratings in Vorbis comments and MP4.** A `RATING` field without an owner holds the rating of the POPM owner
+  `no@email` (`popm_owner` in `data/fields.yaml`) as an integer from 0 to 100. A `RATING` from 1 to 5 comes from a
+  tool that counts whole stars; a reader SHOULD read it as that many stars. A `RATING` that contains a `.` is a
+  fraction of five stars from 0.0 to 1.0; a reader SHOULD read it so. `RATING:<owner>` holds the rating of the POPM
+  owner `<owner>` as a fraction from 0.0 to 1.0, the form of Quod Libet and Picard; a writer that keeps the rating of
+  another owner MUST use that form and MUST NOT write it to the field without an owner. MP4 holds one rating, the
+  `rate` atom of `no@email`; a writer MUST NOT store the rating of another owner in an MP4 file.
+- **MediaMonkey columns.** MediaMonkey 5 sorts and filters on its columns Occasion, Custom1 to Custom10 and Quality
+  (`mediamonkey_columns` in `data/fields.yaml`). In ID3 they are `COMM:Songs-DB_Occasion` and `COMM:Songs-DB_Custom1`
+  to `COMM:Songs-DB_Custom10`, in the language `XXX`, and `TXXX:Quality`. In MP4 they are the freeform items
+  `----:com.apple.iTunes:OCCASION`, `CUSTOM1` to `CUSTOM10` and `QUALITY`; MediaMonkey 2024 reads them only in upper
+  case under that mean. A reader SHOULD read such an item in another case when none has the exact name; a writer MUST
+  write the upper-case name and SHOULD remove the items of the same name in another case. In ID3 a reader SHOULD read
+  the column from a `COMM` frame of another language when none is in `XXX`, and a writer SHOULD leave one frame of the
+  description, in `XXX`. In Vorbis comments they are the fields `OCCASION` and `CUSTOM1` to `CUSTOM10`. The Vorbis name
+  of Quality is not known, so a writer MUST NOT write Quality to Vorbis comments. A column is a mirror for MediaMonkey;
+  a field that the standard maps to a column keeps its own home (see **Frozen frames** and **Private fields**).
 - **Presentation of scales.** An application MAY show `energy` and `danceability` as half-stars, and SHOULD NOT show
   `valence` as stars. The stored value stays the integer.
 - **Packs.** An implementation MAY support only a subset of dance packs (e.g. swing + blues), but MUST NOT
@@ -246,7 +272,8 @@ standard star rating, while `energy`, `valence` and `danceability` are a plain 1
   count carried in `POPM` (not an SDTS field shape), `rating` is deliberately **not** in
   `data/field-constraints.yaml` or the validation vectors: the POPM-byte ↔ half-star mapping is its contract.
   In MP4 the same rating is the `rate` atom, and in Vorbis comments the `RATING` field: an integer 0-100 as text,
-  10 per half-star (3.5 stars = `70`). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
+  10 per half-star (3.5 stars = `70`); the ratings of other POPM owners follow the rule **Ratings in Vorbis comments
+  and MP4** in [Conformance](#conformance). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
   64, 118, 128, 186, 192, 242, 255; a reader takes the nearest step.
 - **`energy` / `valence` / `danceability`** are plain integers **1-10** in `TXXX:SDTS_*` (~5-6 = typical). Do
   **not** copy POPM's 0-255 byte: that is a POPM serialization quirk (lossy, app-specific thresholds,

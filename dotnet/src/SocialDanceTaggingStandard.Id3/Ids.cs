@@ -59,21 +59,6 @@ public readonly record struct Id3Language(string Value)
     public static readonly Id3Language Unspecified = new("XXX");
 }
 
-/// <summary>
-/// A POPM frame owner identifier: the email/owner key that selects which application's popularimeter
-/// (rating) byte to read or write (e.g. <c>no@email</c>). Typed so it cannot collide with a frame id or a
-/// TXXX description.
-/// </summary>
-/// <param name="Value">The POPM owner/email identifier.</param>
-public readonly record struct PopmOwner(string Value)
-{
-    /// <summary>The raw POPM owner string.</summary>
-    public override string ToString() => Value;
-
-    /// <summary>The reference implementation's POPM owner (<c>no@email</c>): the MM5/JRiver-compatible slot.</summary>
-    public static readonly PopmOwner Default = new("no@email");
-}
-
 /// <summary>The owner identifier of a PRIV frame, which names the application whose private data the frame holds. Typed
 /// so it cannot be confused with a POPM owner or a TXXX description.</summary>
 /// <param name="Value">The PRIV owner identifier.</param>

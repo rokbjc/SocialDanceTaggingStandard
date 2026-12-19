@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>A typed on-disk region kind for the <c>SDTS_REGIONS</c> frame: a closed set. Wire tokens:
 /// <c>silence</c> / <c>speech</c> / <c>music-boundary</c>.</summary>
@@ -30,7 +30,7 @@ public partial class SdtsRecord
         get
         {
             var list = new List<Region>();
-            foreach (var token in GetMulti(SdtsFrames.Regions))
+            foreach (var token in GetMulti(SdtsKeys.Regions))
             {
                 if (TryParseRegion(token, out var region))
                 {
@@ -49,7 +49,7 @@ public partial class SdtsRecord
                           + $"{r.EndMs.ToString(CultureInfo.InvariantCulture)}:{RegionKindToken(r.Kind)}");
             }
 
-            SetMulti(SdtsFrames.Regions, parts);
+            SetMulti(SdtsKeys.Regions, parts);
         }
     }
 

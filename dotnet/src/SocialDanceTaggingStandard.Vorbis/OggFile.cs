@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 
 namespace SocialDanceTaggingStandard.Vorbis;
@@ -17,7 +18,7 @@ public sealed class OggFile : VorbisCommentFile
     }
 
     private OggFile(FileInfo file, TagLib.ReadStyle style)
-        : base(file, path => OggTagFile.Open(path, style))
+        : base(file, path => OggTagFile.Open(path, style), OggCommentHeader.Instance)
     {
     }
 

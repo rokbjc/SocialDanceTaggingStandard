@@ -1,3 +1,14 @@
 #nullable enable
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom10 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom8 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom1 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom2 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom1 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom2 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Quality -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.MediaMonkeyMirror(SocialDanceTaggingStandard.Containers.ISdtsContainer! file, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? options = null, SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null, bool ownsFile = false, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>? additionalFields = null) -> void
+*REMOVED*SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.MediaMonkeyMirror(SocialDanceTaggingStandard.Id3.ISdtsContainer! file, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? options = null, SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null, bool ownsFile = false, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>? additionalFields = null) -> void
+SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns
+static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns.Open(SocialDanceTaggingStandard.Containers.ISdtsContainer! container) -> SocialDanceTaggingStandard.Sync.ISdtsKeyedSource!
+static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns.KeyOf(SocialDanceTaggingStandard.TagKey column, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey?

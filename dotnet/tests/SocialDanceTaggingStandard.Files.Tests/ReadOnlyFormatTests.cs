@@ -1,4 +1,5 @@
 using System.Security.Cryptography;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Files;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.TestKit;

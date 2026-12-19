@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>A container that tells the codec, format, channels and sample size of its audio.</summary>
 /// <remarks>Separate from <see cref="ISdtsContainer"/>, so a consumer's own container does not have to implement

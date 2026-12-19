@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>Converts between the POPM rating byte and half-stars (0 = unrated, 10 = five stars).</summary>
 public static class PopmRating

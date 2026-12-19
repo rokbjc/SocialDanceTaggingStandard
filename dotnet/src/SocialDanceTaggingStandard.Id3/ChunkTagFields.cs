@@ -1,4 +1,5 @@
 using System.Globalization;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Shared;
 using SocialDanceTaggingStandard.Sync;
 using TagLib;
@@ -42,7 +43,7 @@ internal sealed class ChunkTagFields
 
     internal Id3Tag? Id3Tag { get; }
 
-    internal ISdtsSource UserText { get; }
+    internal ISdtsListSource UserText { get; }
 
     internal ISdtsSource Comments { get; }
 
@@ -88,6 +89,12 @@ internal sealed class ChunkTagFields
         set => Replace(InfoField.Genres, () => _tag.SetGenres([.. value]));
     }
 
+    internal IReadOnlyList<string> StoredGenres => [.. _tag.GetGenres()];
+
+    internal int? TrackNumber => Id3ContainerReads.TrackNumber(_tag);
+
+    internal int? DiscNumber => Id3ContainerReads.DiscNumber(_tag);
+
     internal IReadOnlyList<string> Moods { get => [.. _tag.GetMoods()]; set => _tag.SetMoods([.. value]); }
 
     /// <summary>The ID3 year, else the whole <c>ICRD</c> value when it is a positive whole number, as TagLib reads it, so
@@ -109,6 +116,26 @@ internal sealed class ChunkTagFields
     }
 
     internal int? Rating { get => _tag.GetRating(); set => _tag.SetRating(value); }
+
+    internal IReadOnlyList<OwnedRating> Ratings => Id3ContainerReads.Ratings(_tag);
+
+    internal IReadOnlyList<string> OriginalArtists
+    {
+        get => Id3ContainerReads.OriginalArtists(_tag);
+        set => Id3ContainerFrames.SetOriginalArtists(_tag, value);
+    }
+
+    internal string? OriginalAlbum { get => Id3ContainerReads.OriginalAlbum(_tag); set => Id3ContainerFrames.SetOriginalAlbum(_tag, value); }
+
+    internal string? OriginalReleaseDate
+    {
+        get => Id3ContainerReads.OriginalReleaseDate(_tag);
+        set => Id3ContainerFrames.SetOriginalReleaseDate(_tag, value);
+    }
+
+    internal IReadOnlyList<RawTagEntry> RawEntries => Id3RawFrames.Read(_tag);
+
+    internal void SetRating(PopmOwner owner, int? popmByte) => Id3ContainerFrames.SetRating(_tag, owner, popmByte);
 
     internal string? InitialKey { get => Id3KeyFrames.InitialKey(_tag); set => Id3KeyFrames.SetInitialKey(_tag, value); }
 

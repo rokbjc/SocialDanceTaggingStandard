@@ -1,4 +1,4 @@
-namespace SocialDanceTaggingStandard.Id3;
+namespace SocialDanceTaggingStandard.Containers;
 
 /// <summary>The musical key and the ReplayGain track gain of a container. The key is text that SDTS neither parses nor
 /// normalises: <c>Abm</c> and <c>8A</c> read back as they were written.</summary>

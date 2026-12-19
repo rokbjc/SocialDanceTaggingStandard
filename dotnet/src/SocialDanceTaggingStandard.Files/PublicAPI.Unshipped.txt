@@ -6,24 +6,16 @@ const SocialDanceTaggingStandard.Files.SdtsAudioDigest.SampledPrefix = "sha256-s
 const SocialDanceTaggingStandard.Files.SdtsAudioDigest.SampleThresholdBytes = 16777216 -> long
 const SocialDanceTaggingStandard.Files.SdtsAudioDigest.WholePrefix = "sha256:" -> string!
 SocialDanceTaggingStandard.Files.SdtsAudioDigest
-static SocialDanceTaggingStandard.Files.SdtsAudioDigest.Compute(SocialDanceTaggingStandard.Id3.ISdtsContainer! container) -> string?
 static SocialDanceTaggingStandard.Files.SdtsAudioDigest.ComputeSampled(System.IO.Stream! audio, long start, long end) -> string?
 static SocialDanceTaggingStandard.Files.SdtsAudioDigest.ComputeWhole(System.IO.Stream! audio) -> string!
 SocialDanceTaggingStandard.Files.AudioFileFormat
 SocialDanceTaggingStandard.Files.AudioFileFormat.IsReadOnly.get -> bool
-SocialDanceTaggingStandard.Files.AudioFileFormat.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.ISdtsContainer!
 SocialDanceTaggingStandard.Files.AudioFileFormats.TryGet(System.IO.FileInfo! file, out SocialDanceTaggingStandard.Files.AudioFileFormat? format) -> bool
 SocialDanceTaggingStandard.Files.AudioFileFormats.With(System.Collections.Generic.IEnumerable<string!>! extensions, SocialDanceTaggingStandard.Files.AudioFileFormat! format) -> SocialDanceTaggingStandard.Files.AudioFileFormats!
 const SocialDanceTaggingStandard.Files.SdtsAudioDigest.DataPrefix = "sha256-data:" -> string!
 const SocialDanceTaggingStandard.Files.SdtsAudioDigest.DataSampledPrefix = "sha256-data-sampled:" -> string!
-static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadOnly(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
-static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadWrite(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
-SocialDanceTaggingStandard.Files.AudioFileFormat.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.ISdtsContainer!
 SocialDanceTaggingStandard.Files.AudioFileFormats.Load(System.IO.FileInfo! file, System.TimeSpan parseBudget) -> SocialDanceTaggingStandard.Files.AudioOpenResult!
 SocialDanceTaggingStandard.Files.AudioFileFormats.LoadTagsOnly(System.IO.FileInfo! file, System.TimeSpan parseBudget) -> SocialDanceTaggingStandard.Files.AudioOpenResult!
-SocialDanceTaggingStandard.Files.AudioFileFormats.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.ISdtsContainer!
-static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadOnly(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! open, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! openTagsOnly) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
-static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadWrite(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! open, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! openTagsOnly) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
 SocialDanceTaggingStandard.Files.AudioOpenResult
 abstract SocialDanceTaggingStandard.Files.AudioOpenResult.<Clone>$() -> SocialDanceTaggingStandard.Files.AudioOpenResult!
 virtual SocialDanceTaggingStandard.Files.AudioOpenResult.Equals(SocialDanceTaggingStandard.Files.AudioOpenResult? other) -> bool
@@ -33,8 +25,6 @@ override SocialDanceTaggingStandard.Files.AudioOpenResult.ToString() -> string!
 static SocialDanceTaggingStandard.Files.AudioOpenResult.operator !=(SocialDanceTaggingStandard.Files.AudioOpenResult? left, SocialDanceTaggingStandard.Files.AudioOpenResult? right) -> bool
 static SocialDanceTaggingStandard.Files.AudioOpenResult.operator ==(SocialDanceTaggingStandard.Files.AudioOpenResult? left, SocialDanceTaggingStandard.Files.AudioOpenResult? right) -> bool
 SocialDanceTaggingStandard.Files.AudioOpenResult.Opened
-SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Opened(SocialDanceTaggingStandard.Id3.ISdtsContainer! Container) -> void
-SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Deconstruct(out SocialDanceTaggingStandard.Id3.ISdtsContainer! Container) -> void
 SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Equals(SocialDanceTaggingStandard.Files.AudioOpenResult.Opened? other) -> bool
 override SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.<Clone>$() -> SocialDanceTaggingStandard.Files.AudioOpenResult.Opened!
 override SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Equals(object? obj) -> bool
@@ -43,7 +33,6 @@ override SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.ToString() -> s
 override sealed SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Equals(SocialDanceTaggingStandard.Files.AudioOpenResult? other) -> bool
 static SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.operator !=(SocialDanceTaggingStandard.Files.AudioOpenResult.Opened? left, SocialDanceTaggingStandard.Files.AudioOpenResult.Opened? right) -> bool
 static SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.operator ==(SocialDanceTaggingStandard.Files.AudioOpenResult.Opened? left, SocialDanceTaggingStandard.Files.AudioOpenResult.Opened? right) -> bool
-SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Container.get -> SocialDanceTaggingStandard.Id3.ISdtsContainer!
 SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Container.init -> void
 SocialDanceTaggingStandard.Files.AudioOpenResult.Unsupported
 SocialDanceTaggingStandard.Files.AudioOpenResult.Unsupported.Unsupported(System.IO.FileInfo! File) -> void
@@ -72,8 +61,6 @@ static SocialDanceTaggingStandard.Files.AudioOpenResult.Missing.operator ==(Soci
 SocialDanceTaggingStandard.Files.AudioOpenResult.Missing.File.get -> System.IO.FileInfo!
 SocialDanceTaggingStandard.Files.AudioOpenResult.Missing.File.init -> void
 SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged
-SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Damaged(System.IO.FileInfo! File, SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException! Error) -> void
-SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Deconstruct(out System.IO.FileInfo! File, out SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException! Error) -> void
 SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Equals(SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged? other) -> bool
 override SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.<Clone>$() -> SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged!
 override SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Equals(object? obj) -> bool
@@ -84,7 +71,6 @@ static SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.operator !=(Soci
 static SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.operator ==(SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged? left, SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged? right) -> bool
 SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.File.get -> System.IO.FileInfo!
 SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.File.init -> void
-SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Error.get -> SocialDanceTaggingStandard.Id3.SdtsUnreadableFileException!
 SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Error.init -> void
 SocialDanceTaggingStandard.Files.AudioOpenResult.TimedOut
 SocialDanceTaggingStandard.Files.AudioOpenResult.TimedOut.TimedOut(System.IO.FileInfo! File, System.TimeSpan Budget, System.Threading.Tasks.Task<System.Exception?>! Abandoned) -> void
@@ -106,3 +92,35 @@ SocialDanceTaggingStandard.Files.AudioOpenResult.TimedOut.Abandoned.init -> void
 SocialDanceTaggingStandard.Files.AudioOpenResult.AudioOpenResult(SocialDanceTaggingStandard.Files.AudioOpenResult! original) -> void
 virtual SocialDanceTaggingStandard.Files.AudioOpenResult.EqualityContract.get -> System.Type!
 virtual SocialDanceTaggingStandard.Files.AudioOpenResult.PrintMembers(System.Text.StringBuilder! builder) -> bool
+SocialDanceTaggingStandard.Files.AudioFileFormat.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.ISdtsContainer!
+SocialDanceTaggingStandard.Files.AudioFileFormat.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.ISdtsContainer!
+SocialDanceTaggingStandard.Files.AudioFileFormats.Edit<TRecord>(System.IO.FileInfo! file, System.Func<SocialDanceTaggingStandard.Containers.ISdtsContainer!, TRecord>! wrap, System.Action<TRecord>! mutate) -> void
+SocialDanceTaggingStandard.Files.AudioFileFormats.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.ISdtsContainer!
+SocialDanceTaggingStandard.Files.AudioFileFormats.Open<TRecord>(System.IO.FileInfo! file, System.Func<SocialDanceTaggingStandard.Containers.ISdtsContainer!, TRecord>! wrap) -> TRecord
+SocialDanceTaggingStandard.Files.AudioFileFormats.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.ISdtsContainer!
+SocialDanceTaggingStandard.Files.AudioFileFormats.With(System.Collections.Generic.IEnumerable<string!>! extensions, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormats!
+SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Damaged(System.IO.FileInfo! File, SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException! Error) -> void
+SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Deconstruct(out System.IO.FileInfo! File, out SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException! Error) -> void
+SocialDanceTaggingStandard.Files.AudioOpenResult.Damaged.Error.get -> SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException!
+SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Container.get -> SocialDanceTaggingStandard.Containers.ISdtsContainer!
+SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Deconstruct(out SocialDanceTaggingStandard.Containers.ISdtsContainer! Container) -> void
+SocialDanceTaggingStandard.Files.AudioOpenResult.Opened.Opened(SocialDanceTaggingStandard.Containers.ISdtsContainer! Container) -> void
+SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Containers.SdtsFile!)
+static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadOnly(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
+static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadOnly(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! open, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! openTagsOnly) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
+static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadWrite(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
+static SocialDanceTaggingStandard.Files.AudioFileFormat.ReadWrite(System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! open, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Containers.ISdtsContainer!>! openTagsOnly) -> SocialDanceTaggingStandard.Files.AudioFileFormat!
+static SocialDanceTaggingStandard.Files.SdtsAudioDigest.Compute(SocialDanceTaggingStandard.Containers.ISdtsContainer! container) -> string?
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.Edit(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Containers.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.SdtsFile!
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Containers.SdtsFile!).Edit(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Containers.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Containers.SdtsFile!).Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.SdtsFile!
+*REMOVED*SocialDanceTaggingStandard.Files.AudioFileFormats.Edit<TRecord>(System.IO.FileInfo! file, System.Func<SocialDanceTaggingStandard.Id3.ISdtsContainer!, TRecord>! wrap, System.Action<TRecord>! mutate) -> void
+*REMOVED*SocialDanceTaggingStandard.Files.AudioFileFormats.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.ISdtsContainer!
+*REMOVED*SocialDanceTaggingStandard.Files.AudioFileFormats.Open<TRecord>(System.IO.FileInfo! file, System.Func<SocialDanceTaggingStandard.Id3.ISdtsContainer!, TRecord>! wrap) -> TRecord
+*REMOVED*SocialDanceTaggingStandard.Files.AudioFileFormats.With(System.Collections.Generic.IEnumerable<string!>! extensions, System.Func<System.IO.FileInfo!, SocialDanceTaggingStandard.Id3.ISdtsContainer!>! open) -> SocialDanceTaggingStandard.Files.AudioFileFormats!
+*REMOVED*SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!)
+*REMOVED*static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.Edit(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+*REMOVED*static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+*REMOVED*static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).Edit(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
+*REMOVED*static SocialDanceTaggingStandard.Files.SdtsFileFormatExtensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).Open(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!

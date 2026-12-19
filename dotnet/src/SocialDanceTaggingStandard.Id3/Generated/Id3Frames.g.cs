@@ -56,4 +56,6 @@ public static class Id3Frames
     public static readonly Id3FrameId TDRC = new("TDRC");
     /// <summary>ID3 standard frame <c>TSRC</c>, home of the <see cref="SocialDanceTaggingStandard.FieldIds.Isrc"/> standard-library field (ISRC).</summary>
     public static readonly Id3FrameId TSRC = new("TSRC");
+    /// <summary>ID3 frame <c>TORY</c>, read as the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate"/> standard-library field (Original Release Date); a writer uses <c>TDOR</c>.</summary>
+    public static readonly Id3FrameId TORY = new("TORY");
 }

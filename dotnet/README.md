@@ -38,8 +38,8 @@ Console.WriteLine(lindy?.Canonical);                // → "Lindy Hop"
 One gateway reads and writes every supported file; the program does not need to know its format:
 
 ```csharp
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Files;
-using SocialDanceTaggingStandard.Id3;
 
 using SdtsFile track = SdtsFile.Open(new FileInfo("track.flac"));   // or .mp3, .m4a, .m4b, .mp4, .opus, .ogg; .wav, .aif, .aiff read-only
 track.Dances = ["Lindy Hop"];
