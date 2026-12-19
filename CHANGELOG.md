@@ -32,6 +32,11 @@ All notable changes are documented here. Format follows
   A value translator sees each part in its own field, and `WriteCanonical` and `GetCanonical` take `lead_vocal` too.
 
 ### Added
+- Dances Laminu and Slow Balboa in the swing pack. `Slow Bal` and `SBL` now name Slow Balboa (70-110 BPM), no longer
+  Balboa, whose band stays 160-220.
+- The pack `country` (Country Western): Country Two-Step, Triple Two-Step, Country Waltz, Country Cha-Cha, Country
+  Swing, Nightclub Two-Step and Line Dance. Line Dance has no tempo band: a line dance's choreography goes into
+  `routine`. Polka takes the aliases `Country Polka` and `Western Polka`. `DanceTradition.CountryWestern`.
 - `lead_vocal`: the field, its vocabulary (`LeadVocals`, `Vocab.LeadVocal()`), `FieldIds.LeadVocal`,
   `SdtsKeys.LeadVocal` and `SdtsRecord.LeadVocal`.
 - `VocalityColumn.Join` and `VocalityColumn.Split` for the text of MediaMonkey's column Custom3.

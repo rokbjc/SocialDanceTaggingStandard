@@ -98,6 +98,8 @@ nav:
               - model/vocabulary/dances/swing.md
               - Lindy Hop: model/dances/lindy-hop.md
               - Balboa: model/dances/balboa.md
+              - Slow Balboa: model/dances/slow-balboa.md
+              - Laminu: model/dances/laminu.md
               - Collegiate Shag: model/dances/collegiate-shag.md
               - St. Louis Shag: model/dances/st-louis-shag.md
               - Boogie Woogie: model/dances/boogie-woogie.md
@@ -155,6 +157,15 @@ nav:
               - One-Step: model/dances/one-step.md
               - Polka: model/dances/polka.md
               - Fox Trot: model/dances/fox-trot.md
+          - Country Western:
+              - model/vocabulary/dances/country.md
+              - Country Two-Step: model/dances/country-two-step.md
+              - Triple Two-Step: model/dances/triple-two-step.md
+              - Country Waltz: model/dances/country-waltz.md
+              - Country Cha-Cha: model/dances/country-cha-cha.md
+              - Country Swing: model/dances/country-swing.md
+              - Nightclub Two-Step: model/dances/nightclub-two-step.md
+              - Line Dance: model/dances/line-dance.md
       - Rhythmic feels:
           - Overview: model/vocabulary/rhythmic_feel.md
           - Swing:

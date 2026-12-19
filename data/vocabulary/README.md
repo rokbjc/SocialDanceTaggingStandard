@@ -55,7 +55,7 @@ docs flag the pack's page and its line in the dances index. .NET exposes both as
 A pack is a hand-authored dance set for a scene: `packs/<scene>/dances.yaml` (the dances) plus
 `pack.yaml` (its metadata, `display_name`, `description`, `extends: core`, dance `families`). To add a
 scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current packs: `swing`,
-`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `disco`, `early`.
+`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `disco`, `early`, `country`.
 
 A new pack holds at least two dances. A single dance goes into the pack of its nearest relatives. `west-coast-swing`
 and `carolina-shag` are older than this rule and stay packs, because libraries load them by name; the documentation
@@ -71,15 +71,16 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
 - **`parent` is a strict tree.** A dance has at most one `parent`, the id of a dance in the same
   dimension, and a term is a *group* exactly when another term names it as `parent`. Groups: `swing` (the
   swing-era dances, West Coast Swing and Carolina Shag), `ballroom-standard`, `ballroom-latin`,
-  `street-latin`, `argentine-tango-family`; the blues idioms and Slow Drag hang under the dance `blues-dancing`
-  (Blues). A group value has no `family`, `tradition` or tempo. `tap-dance` has no parent: it is a
+  `street-latin`, `argentine-tango-family`, `country-western`; the blues idioms and Slow Drag hang under the dance `blues-dancing`
+  (Blues). A group value has no `family` or tempo; it may carry the `tradition` of its members. `tap-dance` has no parent: it is a
   stage form. A dance that seems to belong to two groups gets two ids instead: `rockabilly-jive` (swing) and
   `jive-ballroom` (Ballroom Latin) are separate dances. `scripts/validate_data.py` rejects an unknown parent, a
   self-parent and a loop.
 - **A dance colour is the dance's own.** No two dances share a `display.color`, none sits within 0.04 of
   another in OKLab, and every one keeps 3:1 contrast against `#121212`, so a chip stays readable on the
   dark theme. The colour still follows the tradition's hue band, but no longer repeats inside it.
-- **`tempo_min`/`tempo_max` is a typical social-floor band, not a limit** (spec: Tempo bands). The
+- **`tempo_min`/`tempo_max` is a typical social-floor band, not a limit** (spec: Tempo bands). A dance whose tempo
+  belongs to each choreography has no band: `Line Dance`, where the `routine` names the sequence. The
   ballroom pack records the WDSF/WDC competition tempo, which is narrower than social practice; its
   `tempo_note` says so.
 - **`tier` on a rhythmic feel ranks it inside its cluster** (1 = the general feel). The 13 feels without

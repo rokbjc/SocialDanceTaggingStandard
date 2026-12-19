@@ -18,6 +18,7 @@ Dances are partitioned into **packs**, one per dance scene (Swing, Blues, …), 
 - **[West Coast Swing](dances/swing.md#scenes-of-their-own)** [⚠](dances/swing.md#expert-review-pending "Expert review pending"), West Coast Swing, the slotted, swing-descended partner dance of its own contemporary-music scene.
 - **[Carolina Shag](dances/swing.md#scenes-of-their-own)** [⚠](dances/swing.md#expert-review-pending "Expert review pending"), Carolina Shag, the slotted beach-music partner dance of the Carolina coast.
 - **[Disco](dances/disco.md)** [⚠](dances/disco.md#expert-review-pending "Expert review pending"), The partner dances to disco and the club music that followed it, the New York Hustle and the European Discofox.
+- **[Country Western](dances/country.md)** [⚠](dances/country.md#expert-review-pending "Expert review pending"), The dances of the country dance hall, the partner dances that UCWDC codifies and the line dance. Polka is in the early pack.
 - **[Early Social Dances](dances/early.md)** [⚠](dances/early.md#expert-review-pending "Expert review pending"), The pre-swing social couple dances of the 1900s-1920s that DJs still play for vintage and historical dance floors, One-Step, Polka and the social Fox Trot.
 
 Deferred dance families (not yet built): Niche.

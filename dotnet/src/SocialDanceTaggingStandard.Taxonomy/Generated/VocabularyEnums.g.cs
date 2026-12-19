@@ -258,6 +258,8 @@ public enum DanceTradition
     WestCoastSwing,
     /// <summary><c>disco</c></summary>
     Disco,
+    /// <summary><c>country-western</c></summary>
+    CountryWestern,
 }
 
 /// <summary>YAML-token round-trip for <see cref="DanceTradition"/>.</summary>
@@ -276,6 +278,7 @@ public static class DanceTraditionTokens
         DanceTradition.SwingVernacular => "swing-vernacular",
         DanceTradition.WestCoastSwing => "west-coast-swing",
         DanceTradition.Disco => "disco",
+        DanceTradition.CountryWestern => "country-western",
         _ => throw new System.ArgumentOutOfRangeException(nameof(value)),
     };
 
@@ -292,6 +295,7 @@ public static class DanceTraditionTokens
         "swing-vernacular" => DanceTradition.SwingVernacular,
         "west-coast-swing" => DanceTradition.WestCoastSwing,
         "disco" => DanceTradition.Disco,
+        "country-western" => DanceTradition.CountryWestern,
         _ => null,
     };
 }

@@ -11,7 +11,7 @@ schemaVersion: 2
 # READ. It does not affect what gets WRITTEN: the MediaMonkey mirror emits each term's display code
 # (LH, BAL, SLS, …), which is short enough to scan in the Occasion column and is part of the standard.
 #
-# TWO CODES ARE READ-ONLY: '#SBL' (Balboa) and '#BL' (Blues) were never emitted by the mirror even
+# TWO CODES ARE READ-ONLY: '#SBL' (Slow Balboa) and '#BL' (Blues) were never emitted by the mirror even
 # before the relocation, because it only ever wrote the FIRST '#' alias on a term. They are listed so
 # existing values still resolve.
 #
@@ -26,7 +26,8 @@ add_aliases:
   dances:
     # ── swing pack ───────────────────────────────────────────────────────────
     Lindy Hop:        ["#LH"]
-    Balboa:           ["#BLB", "#SBL"]      # #SBL read-only
+    Balboa:           ["#BLB"]
+    Slow Balboa:      ["#SBL"]              # read-only
     Collegiate Shag:  ["#CSH"]
     St. Louis Shag:   ["#STLS"]
     East Coast Swing: ["#ECS"]

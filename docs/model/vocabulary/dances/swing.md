@@ -8,14 +8,16 @@ A track stores them in the field [Dance](../../../standard/fields/sdts/dance.md)
 
 The name of a group is a tag value too, but not a dance with steps of its own. Write it when a track suits the whole group and not one dance in particular.
 
-- <a id="dance-swing"></a>**Swing** `SWG`: [Lindy Hop](../../dances/lindy-hop.md), [Balboa](../../dances/balboa.md), [Collegiate Shag](../../dances/collegiate-shag.md), [St. Louis Shag](../../dances/st-louis-shag.md), [Boogie Woogie](../../dances/boogie-woogie.md), [Rockabilly Jive](../../dances/rockabilly-jive.md), [Solo Jazz](../../dances/solo-jazz.md), [Charleston](../../dances/charleston.md), [Electro Swing](../../dances/electro-swing.md), [West Coast Swing](../../dances/west-coast-swing.md), [Carolina Shag](../../dances/carolina-shag.md)
+- <a id="dance-swing"></a>**Swing** `SWG`: [Lindy Hop](../../dances/lindy-hop.md), [Balboa](../../dances/balboa.md), [Laminu](../../dances/laminu.md), [Slow Balboa](../../dances/slow-balboa.md), [Collegiate Shag](../../dances/collegiate-shag.md), [St. Louis Shag](../../dances/st-louis-shag.md), [Boogie Woogie](../../dances/boogie-woogie.md), [Rockabilly Jive](../../dances/rockabilly-jive.md), [Solo Jazz](../../dances/solo-jazz.md), [Charleston](../../dances/charleston.md), [Electro Swing](../../dances/electro-swing.md), [West Coast Swing](../../dances/west-coast-swing.md), [Carolina Shag](../../dances/carolina-shag.md)
 
 ## Swing Partner
 
 | Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
 |---|---|---|---|---|---|
 | <a id="dance-lindy-hop"></a>**[Lindy Hop](../../dances/lindy-hop.md)** | `LH` | `Lindy` | Swing | 120–200 | Swing, Big Band, Jump Blues, Kansas City Jazz, Gypsy Jazz, Vocal Jazz |
-| <a id="dance-balboa"></a>**[Balboa](../../dances/balboa.md)** | `BAL` | `BLB` · `Slow Bal` · `SBL` | Swing | 160–220 | Big Band, Swing, Gypsy Jazz |
+| <a id="dance-balboa"></a>**[Balboa](../../dances/balboa.md)** | `BAL` | `BLB` | Swing | 160–220 | Big Band, Swing, Gypsy Jazz |
+| <a id="dance-laminu"></a>**[Laminu](../../dances/laminu.md)** | `LMN` | `Laminoo` · `Lamineaux` | Swing | 70–95 | Swing, Big Band, Vocal Jazz |
+| <a id="dance-slow-balboa"></a>**[Slow Balboa](../../dances/slow-balboa.md)** | `SBL` | `Slow Bal` | Swing | 70–110 | Swing, Big Band, Vocal Jazz |
 | <a id="dance-collegiate-shag"></a>**[Collegiate Shag](../../dances/collegiate-shag.md)** | `CSH` |  | Swing | 180–220 | Swing, Big Band |
 | <a id="dance-st-louis-shag"></a>**[St. Louis Shag](../../dances/st-louis-shag.md)** | `SLS` | `St Louis Shag` · `STLS` | Swing | 180–220 | Swing |
 | <a id="dance-east-coast-swing"></a>**East Coast Swing** ⚠ | `ECS` |  | Swing | 120–200 | Swing, Big Band, Jump Blues |

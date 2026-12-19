@@ -31,16 +31,20 @@ values:
     color: '#B0B082'
 - id: polka
   canonical: Polka
-  aliases: []
+  aliases:
+  - Country Polka
+  - Western Polka
   tradition: early-social
   family: early-social
   tempo_min: 105
   tempo_max: 125
   tempo_note: 'Beats per minute, two beats to a 2/4 bar. Sources: Stanford DJ tips (best 114, range 104-124), Hollywood
-    Ballroom (104-124), SSQQ dance studio (100-110 relaxed, 110-120 experienced, above 126 very hard).'
+    Ballroom (104-124), SSQQ dance studio (100-110 relaxed, 110-120 experienced, above 126 very hard). Country polka in UCWDC competition:
+    106-120.'
   meter: 2/4
   typical_genres:
   - Folk
+  - Country
   description: 'A lively couple dance in 2/4 that spread from Bohemia across Europe and the Americas in the nineteenth century, built on a hop-step-close pattern turned around the floor. Distinguishing trait: the bouncy two-beat pulse (vs. the walking One-Step and the gliding Fox Trot).'
   disambiguation: 'The couple dance in 2/4. Also the name of a music form that is not a genre value in this vocabulary.'
   display:

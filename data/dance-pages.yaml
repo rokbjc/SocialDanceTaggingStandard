@@ -58,6 +58,38 @@
     - hear: Quick runs of notes
       dance: In a solo, clarinet or piano often puts two or more notes on one beat. The feet can answer with extra small steps while the bodies stay calm.
 
+- dance: Laminu
+  intro: >-
+    A slow partner dance from Long Beach, California, in the 1940s and 1950s. Partners stay in a close hold, as in
+    Balboa, but take larger steps and travel and turn around the floor to slow swing songs.
+  beside: [Slow Balboa, Balboa, Slow Drag, Blues]
+  videos: {}
+  listen:
+    - hear: A slow, unhurried beat
+      dance: Most music for this dance runs at about 70 to 95 beats a minute. The couple has time for a full step on each beat and lets the body move with it.
+    - hear: A soft swing in the rhythm section
+      dance: Brushes, bass and piano or guitar keep a gentle, swinging pulse. The couple rocks and turns on it without bouncing.
+    - hear: A singer or a horn holding long notes
+      dance: The melody moves slowly. Partners can stretch a step or a turn across a long note and stay close together.
+    - hear: Two short notes before a beat
+      dance: "The typical step ball-change fits these small pickups: two quick weight changes, then a longer step in a new direction."
+
+- dance: Slow Balboa
+  intro: >-
+    A slow form of Balboa. Partners stay chest to chest as in Balboa, but on slow music they have time for extra small
+    steps and long, smooth turns, so the couple seems to glide across the floor.
+  beside: [Laminu, Balboa, Blues, Fox Trot]
+  videos: {}
+  listen:
+    - hear: A slow beat that still swings
+      dance: Most music for this dance runs below about 100 beats a minute. Each step has time, and partners fill it with small triple steps.
+    - hear: Long, short, long, short
+      dance: The notes between the beats are uneven. The triple steps take the same uneven rhythm, so the feet swing with the band.
+    - hear: A long melody from a saxophone or a voice
+      dance: The tune moves slowly and smoothly. The couple turns with it in one long, gliding movement and does not bounce.
+    - hear: A held note or a short pause
+      dance: Ballads often stretch a note at the end of a phrase. The couple can slow down or stop with it and start again together.
+
 - dance: Collegiate Shag
   intro: >-
     A lively partner dance of the 1930s, named after the college students who made it popular. Partners stay close,
@@ -1116,3 +1148,106 @@
       dance: The melody flows over the beat without hard accents. Couples answer with a smooth walk and few sudden moves.
     - hear: A short fill at the end of a line
       dance: The tune rests and an instrument adds a few quick notes. Two quick steps fit well here.
+
+- dance: Country Two-Step
+  intro: >-
+    The best-known dance of the country dance hall. Couples walk counterclockwise around the floor in a close hold,
+    with two quick steps and two slow ones, and turn under joined hands as they travel.
+  beside: [Triple Two-Step, Country Swing, Polka, Quickstep]
+  videos: {}
+  listen:
+    - hear: A bass on one and three, a snare on two and four
+      dance: The beat goes boom, chick, boom, chick. Dancers step on each sound, two quick steps, then two slow steps of two beats each.
+    - hear: A brisk, even tempo
+      dance: Most two-step songs run at 160 to 190 beats a minute. The couple covers a lot of floor, so they need room to travel.
+    - hear: Fiddle and steel guitar
+      dance: These instruments mark the song as a country dance record. The long steel notes invite a smooth walk without bounce.
+    - hear: A new verse or a solo
+      dance: Leaders often start a turn or a wrap where a new section begins and settle back into the walk after it.
+
+- dance: Triple Two-Step
+  intro: >-
+    A two-step for slower country songs. Where the ordinary two-step takes two slow walking steps, the couple fits a
+    small triple step, so they keep moving when the beat is slower.
+  beside: [Country Two-Step, Country Swing, Nightclub Two-Step]
+  videos: {}
+  listen:
+    - hear: A relaxed, mid-tempo beat
+      dance: The song is slower than a usual two-step. The extra small steps fill the time that a slow walk would leave empty.
+    - hear: A steady backbeat on two and four
+      dance: Each triple step ends on a strong beat, so the couple lands together.
+    - hear: Long sung phrases
+      dance: The couple travels in wide, curving lines around the floor that follow the shape of the verse.
+
+- dance: Country Waltz
+  intro: >-
+    The waltz of the country dance hall. Couples glide around the floor in boots, one step on each beat of three, and
+    turn under joined hands without the high rise and fall of the ballroom.
+  beside: [Slow Waltz, Viennese Waltz, Vals]
+  videos: {}
+  listen:
+    - hear: One strong beat, two light ones
+      dance: Every group of three starts with a heavy beat. The longer first step lands there and the two smaller ones follow.
+    - hear: A slow, swaying tempo
+      dance: Most country waltzes are slow enough for long, smooth steps. When a waltz is much faster, dancers turn more and travel less.
+    - hear: Fiddle or steel guitar holding long notes
+      dance: The long notes match the glide. Couples keep their heads level and let the music carry them along.
+
+- dance: Country Cha-Cha
+  intro: >-
+    A slow, playful cha-cha danced to country songs. Couples take a small triple step, cha-cha-cha, in every bar and
+    add turns.
+  beside: [Cha-Cha-Cha, Polka, Country Swing, Nightclub Two-Step]
+  videos: {}
+  listen:
+    - hear: A relaxed beat of about 100
+      dance: The tempo is slower than a Latin cha-cha. It leaves time for the three quick steps and a little hip motion.
+    - hear: A strong snare on two and four
+      dance: The quick cha-cha-cha steps fit between the snare hits. Dancers count it as one, two, cha-cha-cha.
+    - hear: A sung hook that returns
+      dance: Couples often save a turn or a pose for the chorus.
+
+- dance: Country Swing
+  intro: >-
+    Swing danced to country songs. Instead of travelling around the room, the couple stays in one spot, rocks back,
+    steps in triples and spins through turns, wraps and dips.
+  beside: [Country Two-Step, Lindy Hop, Rockabilly Jive, Triple Two-Step]
+  videos: {}
+  listen:
+    - hear: A strong backbeat
+      dance: The snare on two and four drives the rock step and the triple steps that follow.
+    - hear: A bouncy, mid-tempo beat
+      dance: Most songs for it run at about 120 to 150 beats a minute. Faster songs make dancers drop the triples and take single steps.
+    - hear: Guitar or fiddle breaks
+      dance: A solo between verses is the place for a spin or a dip.
+
+- dance: Nightclub Two-Step
+  intro: >-
+    A slow, smooth partner dance for love songs. The couple steps sideways, rocks on two quick steps, and flows
+    through gentle turns, staying in one place on the floor.
+  beside: [West Coast Swing, Kizomba, Country Cha-Cha, Laminu]
+  videos: {}
+  listen:
+    - hear: A slow ballad beat
+      dance: Songs of about 75 to 90 beats a minute leave time for a long side step and an easy rock.
+    - hear: A soft backbeat
+      dance: The quick-quick rock lands between the snare hits, then the next slow step starts.
+    - hear: A swelling chorus
+      dance: Couples open into a turn or a long sway where the singer holds the big notes.
+
+- dance: Line Dance
+  intro: >-
+    A dance in rows, without a partner. Everybody does the same short sequence of steps together and repeats it to the
+    end of the song, often turning to face a new wall each time. Each line dance has its own name and is made for one
+    song.
+  beside: []
+  videos: {}
+  listen:
+    - hear: A steady beat with no surprises
+      dance: The whole room steps together. A clear, even drum and bass let a beginner find the first count and stay with everyone else.
+    - hear: Sections of eight beats
+      dance: Steps are taught and counted in eights. Most sequences are four or more eights long, then they start again, a quarter turn further.
+    - hear: A verse and chorus that come back the same way
+      dance: The sequence is made to fit the song's sections, so the turns and stomps land with the music. When a song adds a few extra beats, the dancers add a short extra part or start the sequence again early.
+    - hear: The rhythm of a partner dance
+      dance: "Every line dance is made for one rhythm: a two-step, a cha-cha, a waltz or a swing. The feet use that dance's steps, so a waltz line dance rises and falls, and a cha-cha one has its quick triple steps."

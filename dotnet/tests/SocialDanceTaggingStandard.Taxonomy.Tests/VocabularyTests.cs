@@ -35,7 +35,7 @@ public sealed class VocabularyTests
     {
         Assert.Contains(PackIds.Swing, Vocab.Packs.Keys);
         Assert.Contains(PackIds.Blues, Vocab.Packs.Keys);
-        Assert.Equal(13, Vocab.Packs[PackIds.Swing].Dances.Terms.Count);
+        Assert.Equal(15, Vocab.Packs[PackIds.Swing].Dances.Terms.Count);
         Assert.Equal(8, Vocab.Packs[PackIds.Blues].Dances.Terms.Count);
     }
 
@@ -60,7 +60,7 @@ public sealed class VocabularyTests
     public void EnabledDances_MergesPacksDeduped()
     {
         var dances = Vocab.EnabledDances(PackIds.Swing, PackIds.Blues);
-        Assert.Equal(21, dances.Count);
+        Assert.Equal(23, dances.Count);
         Assert.Contains(dances, d => d.Canonical == "Blues");   // "Blues Dancing" is now an alias
         Assert.Contains(dances, d => d.Canonical == "Lindy Hop");
     }

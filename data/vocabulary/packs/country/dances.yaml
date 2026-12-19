@@ -1,0 +1,241 @@
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
+# Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
+#   python scripts/gen_vocab_docs.py
+# Researched 2026-12-19: UCWDC competition sheets, teacher and DJ pages; each tempo_note names its sources.
+#
+pack: country
+dimension: dances
+families:
+- country-partner
+- country-line
+values:
+- id: country-western
+  canonical: Country Western
+  aliases:
+  - Country & Western
+  - C&W Dance
+  - Country-Western Dance
+  tradition: country-western
+  description: 'The country dance-hall group: Country Two-Step, Triple Two-Step, Country Waltz, Country Cha-Cha, Country
+    Swing, Nightclub Two-Step and the Line Dance, danced in Texas honky-tonks and codified by UCWDC competitions. A group
+    value, not a dance with its own steps: tag it when a track suits a country dance hall without singling out one dance.
+    Fixed group sequences such as the Cotton-Eyed Joe, the Ten-Step and the Cowboy Cha Cha are routines (field routine).'
+  display:
+    code: CW
+    emoji: 🤠
+    icon: mdi:account-group
+    color: '#E2C29E'
+- id: country-two-step
+  canonical: Country Two-Step
+  aliases:
+  - Texas Two-Step
+  - Texas Two Step
+  - Two-Step
+  - Two Step
+  - Progressive Two-Step
+  - Country Western Two-Step
+  tradition: country-western
+  family: country-partner
+  parent: country-western
+  tempo_min: 160
+  tempo_max: 190
+  tempo_note: 'Beats per minute, full count: a track shown as 80-95 has the same speed. The teacher site dancetime.com gives
+    160-192. Country Dancing Tonight gives about 160-190 (slow 147-160, medium 161-177, fast 178-192). SSQQ, a Houston studio,
+    calls 90 (180) perfect, with slow two-steps at 80 (160) and fast ones up to perhaps 110 (220). Wikipedia gives 130 to
+    over 200 and calls anything over 185 advanced. Competition: the UCWDC 2023-2025 sheet gives 168-192 (Wikipedia quotes
+    UCWDC as 180-210 and CWDI as 160-192). Band 160-190.'
+  typical_genres:
+  - Country
+  - Western Swing
+  - String Band
+  description: 'The national dance of the Texas dance hall: a couple travels counterclockwise in closed hold with quick,
+    quick, slow, slow steps, the leader walking forward, with turns and wraps worked into the travel. Distinguishing trait:
+    the travelling quick-quick-slow-slow walk at about 160-190 BPM (vs. the Triple Two-Step, which replaces the slows with
+    triples to slower songs, and vs. the turning Polka).'
+  display:
+    code: TWS
+    emoji: 🤠
+    icon: ph:cowboy-hat
+    color: '#B8582E'
+- id: triple-two-step
+  canonical: Triple Two-Step
+  aliases:
+  - Triple Two
+  - Double Two-Step
+  - Triple 2-Step
+  tradition: country-western
+  family: country-partner
+  parent: country-western
+  tempo_min: 150
+  tempo_max: 170
+  tempo_note: Estimate, beats per minute in full count. The only figure found is the UCWDC competition range of 76-84 (2023-2025
+    sheet), read here as half count, because UCWDC lists 'She Ain't In It' (Jon Pardi) at 83 and songbpm.com gives the record
+    93. Wikipedia says the dance is usually danced to slower music than the Two-Step. No social teacher or DJ source was
+    found.
+  typical_genres:
+  - Country
+  description: 'The UCWDC two-step for slower country songs: the two slow walks of the two-step become triple steps (1 and
+    2, 3 and 4) and the quick steps become walks, as the couple weaves around the floor. Distinguishing trait: triple steps
+    instead of slow walks, to music slower than the Country Two-Step.'
+  disambiguation: A distinct UCWDC couples division. NOT the Country Two-Step itself, and NOT the blues dance Texas Shuffle.
+  display:
+    code: TTS
+    emoji: 👢
+    icon: mdi:shoe-cleat
+    color: '#A06438'
+- id: country-waltz
+  canonical: Country Waltz
+  aliases:
+  - Western Waltz
+  - Country Western Waltz
+  - C&W Waltz
+  - Cowboy Waltz
+  tradition: country-western
+  family: country-partner
+  parent: country-western
+  tempo_min: 85
+  tempo_max: 100
+  tempo_note: Estimate, beats per minute (three to a bar). Dance With Me gives 84-90 for the country western waltz, and
+    the UCWDC competition range is 84-90. SSQQ (Houston) says the majority of Western waltzes are recorded at 84-130. Stanford
+    DJ tips give 80-100 for the slow American ballroom waltz; no country source names an upper social limit. Library of
+    Dance says country dancers switch to Rotary Waltz when the waltz is fast. Band 85-100; the top needs a country teacher
+    or DJ source.
+  meter: 3/4
+  typical_genres:
+  - Country
+  - Western Swing
+  - Bluegrass
+  - Old Time
+  description: 'The country dance-hall waltz: a couple travels counterclockwise in a relaxed closed or open hold with smooth,
+    gliding steps suited to boots, one step on each of the three beats, with turns under the arm. Distinguishing trait:
+    relaxed posture and steady travel without the rise and fall of competition (vs. Slow Waltz, the WDSF/WDC dance).'
+  disambiguation: The social waltz of country dance halls. NOT the International Standard Slow Waltz (ballroom pack) and
+    NOT the Viennese Waltz.
+  display:
+    code: CWZ
+    emoji: 🌵
+    icon: mdi:dance-ballroom
+    color: '#E39A6C'
+- id: country-cha-cha
+  canonical: Country Cha-Cha
+  aliases:
+  - Country Cha Cha
+  - Western Cha-Cha
+  - Western Cha Cha
+  - C&W Cha-Cha
+  tradition: country-western
+  family: country-partner
+  parent: country-western
+  tempo_min: 100
+  tempo_max: 115
+  tempo_note: 'Beats per minute. Country Dancing Tonight calls country cha-cha songs fairly slow, around 100, gives 100-116
+    for the Denver Cha Cha, and lists songs from 95 to 123. SSQQ (Houston) calls many songs in its 100-110 zone excellent
+    Western cha-chas. UCWDC competition: 102-116. Band 100-115, slower than the street-latin Cha-Cha-Cha (110-130).'
+  meter: 4/4
+  typical_genres:
+  - Country
+  - Pop
+  description: 'The cha-cha of the country dance hall, danced freestyle by couples to mid-tempo country songs, with a triple
+    step (cha-cha-cha) in every bar and turns. Distinguishing trait: country songs with a straight backbeat at about 100-115
+    BPM (vs. the street-latin Cha-Cha-Cha danced to Cuban music with clave at 110-130).'
+  disambiguation: The freestyle country partner dance. The fixed couple sequences Cowboy (Traveling), Denver, El Paso and
+    California Cha Cha are routines (field routine), not this value. NOT Cha-Cha-Cha (street-latin) and NOT Cha-Cha-Cha
+    (Ballroom).
+  display:
+    code: CCH
+    emoji: 🌵
+    icon: game-icons:maracas
+    color: '#8A5E3E'
+- id: country-swing
+  canonical: Country Swing
+  aliases:
+  - Country East Coast Swing
+  - C&W Swing
+  tradition: country-western
+  family: country-partner
+  parent: country-western
+  tempo_min: 115
+  tempo_max: 150
+  tempo_note: 'Beats per minute. SSQQ (Houston) gives a triple-step range of 100-150. Stanford DJ tips give 116-164 for
+    triple swing (counted there as 58-82). UCWDC competition East Coast Swing: 126-144. Band 115-150. Faster single-step
+    country swing above 150 stays outside; no source with a social range for it was found.'
+  meter: 4/4
+  typical_genres:
+  - Country
+  - Western Swing
+  - Rockabilly
+  description: 'The swing of the country dance hall: East Coast Swing technique (rock step and triple steps) danced on the
+    spot to country songs, with many turns, wraps, dips and tricks. Distinguishing trait: a rotating, on-the-spot swing
+    to country music with a backbeat (vs. the travelling Country Two-Step, and vs. Lindy Hop danced to swing jazz).'
+  disambiguation: East Coast Swing as danced in country halls and UCWDC competitions. NOT West Coast Swing (slotted). NOT
+    the genre Western Swing, which carries 'Country Swing' as an alias in the genre dimension.
+  display:
+    code: CSW
+    emoji: 🐎
+    icon: mdi:rotate-3d-variant
+    color: '#B28E62'
+- id: nightclub-two-step
+  canonical: Nightclub Two-Step
+  aliases:
+  - Nightclub Two Step
+  - Night Club Two-Step
+  - NC2S
+  - California Two-Step
+  - Disco Two-Step
+  - Club Two-Step
+  - Nightclub
+  tradition: country-western
+  family: country-partner
+  parent: country-western
+  tempo_min: 75
+  tempo_max: 90
+  tempo_note: Beats per minute. Stanford DJ tips (Richard Powers) give Club Two-Step 76-88 with 82 as the best tempo; Wikipedia
+    cites Powers for 72-92. My Wedding Songs gives 70-85, too fast above 90 and hard to balance below 65. UCWDC lists 54-60
+    (2023-2025 sheet; Wikipedia quotes 54-64), apparently counted differently, since its example songs all sit at 60. Band
+    75-90.
+  meter: 4/4
+  typical_genres:
+  - Country
+  - Pop
+  - Soft Rock
+  description: 'A smooth partner dance to slow and mid-tempo ballads, developed by Buddy Schwimmer in California in the
+    mid-1960s and now one of the UCWDC couples dances: a side step and a rock step (quick-quick-slow, or slow-quick-quick)
+    with flowing turns. Distinguishing trait: the sideways rock-and-step basic to ballads at about 75-90 BPM (vs. the travelling
+    Country Two-Step to brisk songs).'
+  disambiguation: 'Not a dance of country origin: it came from California club dancing and is also danced in ballroom and
+    West Coast Swing scenes. Placed here because UCWDC codifies it and country DJs play for it. NOT the Country Two-Step.'
+  display:
+    code: NTS
+    emoji: 🌃
+    icon: mdi:city-variant-outline
+    color: '#7F7560'
+- id: line-dance
+  canonical: Line Dance
+  aliases:
+  - Country Line Dance
+  - Line Dancing
+  - Linedance
+  - Western Line Dance
+  - Modern Line Dance
+  tradition: country-western
+  family: country-line
+  tempo_note: 'No band: the tempo belongs to each choreography, not to line dancing. BootStepper''s level guide gives 68-100
+    for absolute beginner dances, 100-160 for beginner and improver and 160-200+ for intermediate and advanced. UCWDC sets
+    line dances to waltz, polka, night club, cha-cha, hip hop and foxtrot music. One band would be too wide to warn about
+    anything. Tag the choreography in `routine`: its tempo is the tempo of its song.'
+  typical_genres:
+  - Country
+  - Pop
+  - Dance Pop
+  description: 'A group dance in rows without partners. Everybody dances the same set sequence of steps, usually 16 to 64
+    counts long, and repeats it for the whole song, often turning a quarter to face a new wall. It grew in the country-western
+    dance halls, and the country hits of the early 1990s made it a craze. Today it is danced to country and just as often
+    to pop, disco and Latin music. Each choreography is made for one song and one rhythm (two-step, cha-cha, waltz, polka,
+    night club, street). Distinguishing trait: a fixed sequence shared by the whole floor, with no partner (vs. the country
+    partner dances such as the Two-Step, where a couple leads and follows, vs. the Hustle, a partner dance to the same disco
+    music, and vs. Solo Jazz, where dancers improvise and only a routine such as the Shim Sham is fixed).'
+  display:
+    code: LD
+    emoji: 👢
+    icon: mdi:human-queue
+    color: '#94825C'

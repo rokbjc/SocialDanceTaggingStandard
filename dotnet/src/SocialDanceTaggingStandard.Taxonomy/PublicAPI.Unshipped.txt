@@ -85,3 +85,17 @@ static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.Male -> SocialDan
 ~override SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.ToString() -> string
+SocialDanceTaggingStandard.Taxonomy.DanceTradition.CountryWestern = 10 -> SocialDanceTaggingStandard.Taxonomy.DanceTradition
+SocialDanceTaggingStandard.Taxonomy.Dances.Country
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.Dance!>!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.CountryChaCha -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.CountrySwing -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.CountryTwoStep -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.CountryWaltz -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.CountryWestern -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.LineDance -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.NightclubTwoStep -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Country.TripleTwoStep -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.Laminu -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.Dances.Swing.SlowBalboa -> SocialDanceTaggingStandard.Taxonomy.Dance!
+static readonly SocialDanceTaggingStandard.Taxonomy.PackIds.Country -> SocialDanceTaggingStandard.Taxonomy.PackId
