@@ -175,6 +175,22 @@ def invalid_block(items: list) -> list:
     return ["", "**Invalid (don't do this).**"] + [f"- {it}" for it in items]
 
 
+def scale_table(f: dict) -> list[str]:
+    """The five anchors of a scale field with the position each is shown at, and the half-step rule (spec: Scales)."""
+    match f["scale_kind"]:
+        case "unipolar":
+            head, position = "Stars", lambda value: f"{value // 2}"
+            rule = "An odd value lies between its two neighbours; 1 is half a star, below the first anchor."
+        case "bipolar":
+            head, position = "Position", lambda value: f"{(value - 5) // 2:+d}" if value != 5 else "0"
+            rule = "An even value lies between its two neighbours."
+        case other:
+            raise ValueError(f"field '{f['id']}': unknown scale_kind {other!r}")
+    rows = [f"| {position(step['value'])} | {step['value']} | {cell(step['description'])} |" for step in f["scale"]]
+    return [f"| {head} | Value | Meaning |", "|---|---|---|", *rows, "",
+            f"{rule} [How scales work](../../spec.md#scales)."]
+
+
 def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
     fid = f["id"]
     name = f.get("display_name", fid)
@@ -231,8 +247,7 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         ("**Examples.** ✓ " + valid) if valid else "**Examples.** none",
     ]
     if f.get("scale"):
-        lines += ["", f"**Scale.** {f['scale_note'].strip()}", "", "| Step | Meaning |", "|---|---|"]
-        lines += [f"| {step['value']} | {cell(step['description'])} |" for step in f["scale"]]
+        lines += ["", f"**Scale.** {f['scale_note'].strip()}", "", *scale_table(f)]
     invs = invalid.get(fid, [])
     if invs:
         lines += ["", "**Avoid.**"] + [f"- {it}" for it in invs]

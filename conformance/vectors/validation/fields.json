@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.2.0-draft",
+  "suite_version": "0.3.0-draft",
   "doc": "../../README.md",
   "fields": {
     "bpm": {
@@ -82,7 +82,7 @@
         "type": "int",
         "cardinality": "single",
         "min": 1,
-        "max": 10
+        "max": 9
       },
       "cases": [
         {
@@ -106,7 +106,7 @@
           "error": "out_of_range"
         },
         {
-          "value": "11",
+          "value": "10",
           "valid": false,
           "error": "out_of_range"
         },

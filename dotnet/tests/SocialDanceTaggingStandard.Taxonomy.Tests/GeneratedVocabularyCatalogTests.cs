@@ -91,18 +91,17 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void BallroomDances_MatchRuntime() => AssertCatalog(Dances.Ballroom.All, PackDances(PackIds.Ballroom), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void StreetLatinDances_MatchRuntime() => AssertCatalog(Dances.StreetLatin.All, PackDances(PackIds.StreetLatin), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
 
-    // The widened mood axes: every catalog mood carries a 1–10 energy×valence coordinate and the level
-    // type orders ordinally. Guards the range + type contract only: placement is hand-owned and free to
-    // re-tune (a moved value stays in range), so this deliberately does NOT lock specific coordinates.
+    // Guards the range + type contract only: placement is hand-owned and free to re-tune (a moved value
+    // stays in range), so this deliberately does NOT lock specific coordinates.
     [Fact]
-    public void Moods_carry_ordinal_1to10_coordinates()
+    public void Moods_carry_energy_1to10_and_valence_1to9_coordinates()
     {
         foreach (var m in Moods.All)
         {
             Assert.NotNull(m.Energy);
             Assert.NotNull(m.Valence);
-            Assert.InRange(m.Energy!.Value.Value, 1, 10);
-            Assert.InRange(m.Valence!.Value.Value, 1, 10);
+            Assert.InRange(m.Energy!.Value.Value, 1, ScaleKind.Unipolar.MaxValue);
+            Assert.InRange(m.Valence!.Value.Value, 1, ScaleKind.Bipolar.MaxValue);
         }
 
         Assert.True(new EnergyLevel(3).CompareTo(new EnergyLevel(7)) < 0);

@@ -556,8 +556,9 @@ def dances_index_page(manifest: dict) -> str:
 
 
 def _band3(n, axis):
-    """Fold a 1–10 mood axis coordinate to its 3-bucket band ([1-4]/[5-6]/[7-10]) for the docs grid.
-    The stored value is the 1–10 number; 3×3 and 5×5 are non-normative consumer discretisations."""
+    """Fold a mood axis coordinate to its 3-bucket band ([1-4]/[5-6]/[7-hi]) for the docs grid. Valence 4 is
+    half a step to the dark side and stays dark, as the moods placed there read dark.
+    The stored value is the number; 3×3 and 5×5 are non-normative consumer discretisations."""
     if n is None:
         return None
     n = int(n)
@@ -572,9 +573,9 @@ def mood_grid(values: list) -> list[str]:
     for v in values:
         key = (_band3(v.get("energy"), "energy"), _band3(v.get("valence"), "valence"))
         cellmap.setdefault(key, []).append(cell(v.get("canonical")))
-    out = ["Each value carries a 1–10 **energy × valence** coordinate on the "
+    out = ["Each value carries an **energy** (1–10) × **valence** (1–9, neutral 5) coordinate on the "
            "[Russell circumplex](https://en.wikipedia.org/wiki/Emotion_classification#Circumplex_model) "
-           "plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same 1–10, since "
+           "plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same numbers, since "
            "discretisation is the consumer's choice, not the standard's:", "",
            "| energy ↓ / valence → | " + " | ".join(humanize(x) for x in valence) + " |",
            "|---|" + "---|" * len(valence)]
@@ -1346,11 +1347,22 @@ ENUM_DEFS = {
 # a typed int wrapper, its own type so an EnergyLevel is never assignable where a ValenceLevel is expected
 # (guideline 1). Range is enforced at generation time: a value outside [lo, hi] fails loudly. The stored
 # value is the raw 1..N number; 3×3 / 5×5 grids are non-normative CONSUMER discretisations, not in the type.
-# name -> (lo, hi, yaml_axis, blurb).
-LEVEL_DEFS = {
-    "EnergyLevel": (1, 10, "energy", "arousal / activation (1 = lowest, 10 = highest)"),
-    "ValenceLevel": (1, 10, "valence", "musical brightness (1 = darkest, 10 = brightest)"),
+# name -> (dimension, yaml_axis); the range and orientation come from that axis in core/<dimension>.yaml.
+LEVEL_AXES = {
+    "EnergyLevel": ("mood", "energy"),
+    "ValenceLevel": ("mood", "valence"),
 }
+
+
+@functools.cache
+def level_def(name: str) -> tuple[int, int, str, str]:
+    """(lo, hi, axis, orientation) of a level type, read from the `range` axis that declares it."""
+    dim, axis = LEVEL_AXES[name]
+    declared = next((a for a in load(f"core/{dim}.yaml").get("axes") or [] if a.get("name") == axis), None)
+    if declared is None or len(declared.get("range") or []) != 2:
+        raise SystemExit(f"gen_vocab_docs: core/{dim}.yaml declares no `range: [lo, hi]` axis '{axis}' for {name}")
+    lo, hi = (int(x) for x in declared["range"])
+    return lo, hi, axis, str(declared.get("orientation", ""))
 
 # dimension -> [(yaml_key, cs_property, kind)]; kind: str|int|double|list|bpm|audio|enum:<Name>|level:<Name>.
 ATTR_SCHEMA = {
@@ -1414,7 +1426,7 @@ def _attr_value_expr(kind: str, v) -> str:
         return f"{kind[5:]}.{_enum_member(kind[5:], v)}"
     if kind.startswith("level:"):
         name = kind[6:]
-        iv, (lo, hi, *_rest) = int(v), LEVEL_DEFS[name]
+        iv, (lo, hi, *_rest) = int(v), level_def(name)
         if not lo <= iv <= hi:
             raise SystemExit(f"gen_vocab_docs: {name} value {v!r} out of range {lo}..{hi}")
         return f"new {name}({iv})"
@@ -1490,8 +1502,9 @@ def emit_vocab_enums() -> int:
         body.append(f"    public static {enum}? Parse(string? token) => token switch\n    {{\n")
         body += [f"        {cs_string(tok)} => {enum}.{m},\n" for m, tok in members]
         body.append("        _ => null,\n    };\n}\n\n")
-    for name, (lo, hi, axis, blurb) in LEVEL_DEFS.items():
-        body.append(f"/// <summary>An ordinal <c>{axis}</c> level {lo}–{hi} (data/vocabulary/), {blurb}. Its own\n")
+    for name in LEVEL_AXES:
+        lo, hi, axis, orientation = level_def(name)
+        body.append(f"/// <summary>An ordinal <c>{axis}</c> level {lo}–{hi} (data/vocabulary/), {xml_escape(orientation)}. Its own\n")
         body.append(f"/// type so a {name} is never assignable where another axis level is expected (CLAUDE.md guideline 1).</summary>\n")
         body.append(f"public readonly record struct {name}(int Value) : System.IComparable<{name}>\n{{\n")
         body.append("    /// <summary>Ordinal comparison by <see cref=\"Value\"/>.</summary>\n")
@@ -1500,7 +1513,7 @@ def emit_vocab_enums() -> int:
         body.append("    public override string ToString() => Value.ToString(System.Globalization.CultureInfo.InvariantCulture);\n")
         body.append("}\n\n")
     write_cs(tax / "VocabularyEnums.g.cs", "".join(body))
-    return len(ENUM_DEFS) + len(LEVEL_DEFS)
+    return len(ENUM_DEFS) + len(LEVEL_AXES)
 
 
 def _drift_checks(schema: list) -> list[str]:

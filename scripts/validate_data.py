@@ -353,20 +353,32 @@ def grouping_errors(manifest: dict) -> list[str]:
     return errors
 
 
+# The stored range of each scale kind (spec: Scales); the five anchors are every second value ending at the top.
+SCALE_RANGES = {"unipolar": (1, 10), "bipolar": (1, 9)}
+
+
 def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
-    """Report every field whose `scale` does not describe each step from its constraint's min to its max, in order."""
+    """Report every field whose `scale` does not describe the five anchors of its `scale_kind`, in order,
+    or whose min and max in field-constraints.yaml are not the range of that kind."""
     errors = []
     for field in fields:
         if "scale" not in field:
             continue
-        constraint = constraints.get(field["id"]) or {}
-        if "min" not in constraint or "max" not in constraint:
-            errors.append(f"fields.yaml: '{field['id']}' has a scale but no min and max in field-constraints.yaml")
+        kind = field.get("scale_kind")
+        if kind not in SCALE_RANGES:
+            errors.append(f"fields.yaml: '{field['id']}' has a scale but scale_kind {kind!r} is not one of {sorted(SCALE_RANGES)}")
             continue
-        expected = list(range(constraint["min"], constraint["max"] + 1))
+        constraint = constraints.get(field["id"]) or {}
+        declared = (constraint.get("min"), constraint.get("max"))
+        if declared != SCALE_RANGES[kind]:
+            errors.append(f"field-constraints.yaml: '{field['id']}' is a {kind} scale, so min and max must be "
+                          f"{SCALE_RANGES[kind]}, not {declared}")
+            continue
+        top = SCALE_RANGES[kind][1]
+        expected = list(range(top - 8, top + 1, 2))
         described = [step.get("value") for step in field["scale"]]
         if described != expected:
-            errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected {expected}")
+            errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected the anchors {expected}")
     return errors
 
 

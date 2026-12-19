@@ -16,7 +16,7 @@ internal static class BaselineVocabulary
 {
     /// <summary>The baseline vocabulary (core music dimensions + dance packs).</summary>
     public static SocialDanceVocabulary Build() => new(
-        "0.1.0-draft",
+        "0.2.0-draft",
         new Dictionary<DimensionId, Dimension>
         {
             [DimensionIds.Genre] = BuildGenre(),
@@ -441,7 +441,7 @@ internal static class BaselineVocabulary
     private static Dimension BuildMood() => new(DimensionIds.Mood, "core",
     [
         new VocabularyTerm("joyful", "Joyful", ["Exuberant", "Celebratory", "Jubilant", "Happy", "Cheerful"], false,
-            new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["energy"] = "8", ["valence"] = "10", ["tags"] = new object?[] { }, ["description"] = "Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony, bright major-key high energy. Distinguishing trait: it gladdens rather than amuses (vs Playful, which has humor) and conveys joy rather than power (vs Confident)." },
+            new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["energy"] = "8", ["valence"] = "9", ["tags"] = new object?[] { }, ["description"] = "Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony, bright major-key high energy. Distinguishing trait: it gladdens rather than amuses (vs Playful, which has humor) and conveys joy rather than power (vs Confident)." },
             new TermDisplay("JOY", "😄", "tabler:mood-happy", "#FFB300")),
         new VocabularyTerm("playful", "Playful", ["Fun", "Humorous", "Witty", "Cheeky", "Quirky", "Sassy"], false,
             new Dictionary<string, object?>(System.StringComparer.Ordinal) { ["energy"] = "7", ["valence"] = "9", ["tags"] = new object?[] { }, ["description"] = "Lighthearted, humorous music with a 'wink' that makes you smile or laugh, via witty lyrics, performance asides, or surprising musical turns. Distinguishing trait: it has an explicit humor/comedy element (it makes you laugh), unlike Joyful's straight gladness." },

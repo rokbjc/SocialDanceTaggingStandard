@@ -12,12 +12,13 @@ granularity, which is the reason SDTS exists.
   supports, the ID3 `TXXX` frame, via the portable triangle (defined in [`spec.md`](spec.md#binding-model-two-layers)).
 - **Mood = the standard affect model.** The Energy × Valence grid is the valence–arousal plane of
   **Russell's circumplex model of affect** (1980); **Thayer's** energy×stress model (1989) is the same
-  plane relabeled. SDTS stores a 1–10 coordinate on each axis and leaves discretisation (3×3, 5×5, …)
+  plane relabeled. SDTS stores an energy coordinate 1–10 and a valence coordinate 1–9 (neutral 5) and leaves discretisation (3×3, 5×5, …)
   to the consumer.
-- **Energy / valence / danceability = published audio features.** They are the human-confirmed 1-10
-  analogues (the [1-10 perceptual scale](spec.md#perceptual-scales-rating-energy-valence-danceability)) of the
+- **Energy / valence / danceability = published audio features.** They are the human-confirmed
+  analogues (five-step [scales](spec.md#scales)) of the
   Spotify / Echo Nest audio features of the same names: `valence` is a first-class SDTS field, not only
-  the mood vocabulary's own axis.
+  the mood vocabulary's own axis. Like the computed scores, `danceability` measures beat regularity, not the urge
+  to move; `valence` uses the nine points of the Self-Assessment Manikin of music-emotion research.
   Spotify deprecated the audio-features endpoint for new apps on **2024-11-27**, which is the practical
   reason SDTS stores them as first-class tags rather than depending on a computed source (open
   alternative: Essentia / AcousticBrainz). `energy` also aligns to the Mixed In Key `ENERGYLEVEL` 1-10.

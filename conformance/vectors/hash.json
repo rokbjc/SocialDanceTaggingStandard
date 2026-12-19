@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.2.0-draft",
+  "suite_version": "0.3.0-draft",
   "algorithm": "fnv1a-32-utf8-hex8",
   "doc": "../../docs/standard/stable-hash.md",
   "cases": [

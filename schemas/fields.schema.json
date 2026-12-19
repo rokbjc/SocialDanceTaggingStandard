@@ -122,11 +122,16 @@
         "authority": { "enum": ["both", "reference-impl", "vocabulary"] },
         "value_source": { "type": "string" },
         "allowed_values": { "type": "string" },
+        "scale_kind": {
+          "enum": ["unipolar", "bipolar"],
+          "description": "The field is a five-step scale (spec: Scales). unipolar: stored 1-10, shown as half stars (value / 2). bipolar: stored 1-9 around a neutral 5, shown as -2 to +2 ((value - 5) / 2)."
+        },
         "scale_note": { "type": "string", "minLength": 1, "description": "What to rate on the scale, and where the choice stays a judgement." },
         "scale": {
           "type": "array",
-          "minItems": 2,
-          "description": "One description per step of an integer scale, lowest first. validate_data.py checks the steps against min/max in field-constraints.yaml.",
+          "minItems": 5,
+          "maxItems": 5,
+          "description": "The five anchors of the scale, lowest first. validate_data.py checks their values against scale_kind and min/max in field-constraints.yaml.",
           "items": {
             "type": "object",
             "additionalProperties": false,
@@ -168,7 +173,7 @@
           "items": { "type": ["string", "number"] }
         }
       },
-      "dependentRequired": { "scale": ["scale_note"], "scale_note": ["scale"] }
+      "dependentRequired": { "scale": ["scale_note", "scale_kind"], "scale_note": ["scale"] }
     },
     "private_frame": {
       "type": "object",

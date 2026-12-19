@@ -4,7 +4,7 @@
 # status: active = written to files today, shape frozen | proposed = new SDTS field, not yet written | frozen-legacy
 # Binding triangle: ID3 TXXX:NAME = Vorbis NAME = MP4 ----:com.apple.iTunes:NAME
 # other_tools: how the field compares across other taggers/players (see docs/sync/tool-comparison.md)
-version: 0.2.0-draft
+version: 0.3.0-draft
 fields:
   - id: "dance"
     display_name: "Dance"
@@ -68,7 +68,7 @@ fields:
     data_type: "enum"
     cardinality: "multi"
     value_source: "SDTS baseline vocabulary -> Moods (canonical names on the Energy x Valence grid)"
-    allowed_values: "Closed enum, multi-value; values joined with '; '. Stored as canonical text; each value carries an Energy axis and a Valence axis, each a 1-10 ordinal on the vocabulary's energy×valence mood model (the consumer discretises to a 3×3 / 5×5 grid). Multi-value captures tracks that shift or sit between cells."
+    allowed_values: "Closed enum, multi-value; values joined with '; '. Stored as canonical text; each value carries an Energy axis and a Valence axis, an Energy ordinal 1-10 and a Valence ordinal 1-9 (neutral 5) on the vocabulary's energy×valence mood model (the consumer discretises to a 3×3 / 5×5 grid). Multi-value captures tracks that shift or sit between cells."
     id3_current: "TMOO"
     id3_proposed: "TMOO, keep the standard frame; do NOT mint TXXX:SDTS_MOOD (routing rule 1: standard concept with a real ID3 frame uses the frame)."
     vorbis: "MOOD"
@@ -344,7 +344,7 @@ fields:
     mp4: "rate (text atom, integer 0-100, 10 per half-star), the only home; do NOT write a freeform ----:com.apple.iTunes:RATING, MediaMonkey ignores it. MP4 holds one rating only, that of the owner no@email (MediaMonkey 2024.2 writes rate as text, measured in .m4a)"
     delimiter: "- (single value, no delimiter)"
     authority: "reference-impl"
-    description: "The DJ's quality/usability rating of the track on a 0-5 scale in half-star increments. Internally carried as half-stars; on disk it is a single POPM popularity byte under owner 'no@email' so MediaMonkey and JRiver read the same stars. It is a workflow judgement (is this track worth playing), distinct from danceability or energy."
+    description: "The DJ's quality/usability rating of the track on a 0-5 scale in half-star increments. Internally carried as half-stars; on disk it is a single POPM popularity byte under owner 'no@email' so MediaMonkey and JRiver read the same stars. It is a workflow judgement (is this track worth playing), distinct from danceability or energy, and it is where a DJ records how strongly a track pulls dancers onto the floor, which danceability does not rate. Its stars are the DJ's own judgement: the standard defines no anchors for them."
     rationale: "A DJ prunes a large library down to gig-ready tracks; the star rating is the at-a-glance keep/skip signal surfaced next to the Custom2 pool marker in the editor. POPM (not a custom TXXX) is mandatory because MM5 and JRiver both sort and filter on the native rating column."
     type: "rating"
     dj_use: "Your fastest trust signal mid-set, 'which of my 150-BPM tracks is actually a killer'."
@@ -414,38 +414,29 @@ fields:
     status: "active"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range (1-10); human-set, optionally seeded from audio energy estimate"
-    allowed_values: "discrete integer 1-10 (1 = softest playing, 10 = full force; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte."
-    scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Where normal playing becomes hard playing stays a judgement, above all on old recordings: judge the playing, not the loudness of the transfer."
+    value_source: "numeric range (1-10, shown as half stars); human-set, optionally seeded from audio energy estimate"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): stars = value / 2, so 2 = 1 star, 10 = 5 stars and 1 = half a star. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte. There is no 0: an absent tag means unknown."
+    scale_kind: "unipolar"
+    scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Listen for how much of the track is played hard and where the rests fall. Judge the playing, not the loudness of the transfer, above all on old recordings. Where normal playing becomes hard playing stays a judgement."
     scale:
-      - value: 1
-        description: "Soft throughout; one or two parts, with gaps of silence."
       - value: 2
-        description: "Soft throughout; several parts, no gaps."
-      - value: 3
-        description: "Held back throughout; no accent stands out."
+        description: "Soft from start to end, nothing rises; dancers move small, with almost no push."
       - value: 4
-        description: "Held back, with a few gentle accents or one small lift."
-      - value: 5
-        description: "Normal force throughout; no section rises above the rest."
+        description: "Mostly held back with a few gentle accents; dancers mark them but stay small."
       - value: 6
-        description: "Normal force, with one or two sections clearly above the rest."
-      - value: 7
-        description: "Hard playing for about half of the track."
+        description: "Medium force with one or two harder sections where dancers can go bigger."
       - value: 8
-        description: "Hard playing for most of the track, with short rests."
-      - value: 9
-        description: "Hard playing throughout, and it keeps building."
+        description: "Hard for most of the track, with short rests; dancers move big and grounded."
       - value: 10
-        description: "Full force from the first bars to the last; no section could be played harder."
+        description: "Full force throughout, nothing could be played harder; dancers never settle."
     id3_current: "n/a (new field): today only implicit in TMOO via the mood's energy axis"
     id3_proposed: "TXXX:SDTS_ENERGY (docs previously floated TXXX:SB_ENERGY to avoid the contested bare ENERGYLEVEL; SDTS uses SDTS_ENERGY)"
     vorbis: "SDTS_ENERGY"
     mp4: "----:com.apple.iTunes:SDTS_ENERGY"
     delimiter: "- (single value)"
     authority: "reference-impl"
-    description: "A standalone 1-10 rating of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness)."
-    rationale: "Energy is THE set-pacing lever for building and releasing a night's arc, but the mood grid welds energy to valence (you cannot say 'high energy, dark') and offers only three steps. A 1-10 standalone field lets the DJ sequence opener→builder→peak→cooldown by drive rather than by tempo or mood. Chosen as 1-10 (not 1-5 or 0-100): ten steps give finer set-pacing granularity than five, and it aligns with Mixed In Key's ENERGYLEVEL 1-10 read-alias."
+    description: "A standalone five-step rating (1 to 5 stars in half steps) of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness)."
+    rationale: "Energy is THE set-pacing lever for building and releasing a night's arc, but the mood grid welds energy to valence (you cannot say 'high energy, dark') and offers only three steps. A standalone field lets the DJ sequence opener→builder→peak→cooldown by drive rather than by tempo or mood. Five defined steps are few enough that two taggings of one track agree; the half steps keep the set-pacing granularity of ten values, and the stored 1-10 aligns with Mixed In Key's ENERGYLEVEL 1-10 read-alias."
     type: "rating"
     dj_use: "Build the night's energy arc and contrast, pull an opener, a builder, a peak, a cool-down."
     other_tools: "No standardized energy frame. Mixed In Key writes energy as TXXX:EnergyLevel / ENERGYLEVEL (casing inconsistent across versions; some versions push 'Energy N' into the COMM comment), read by Serato/Traktor; beaTunes/Spotify expose computed values. SDTS uses a clean structured TXXX:SDTS_ENERGY (consider documenting ENERGYLEVEL as a read alias) rather than overloading COMM. The 1-10 is the human analogue of the Spotify/Echo Nest 'energy' (arousal/intensity) audio feature (0.0-1.0); Spotify deprecated that endpoint for new apps on 2024-11-27: a practical reason to store it as a first-class tag."
@@ -460,41 +451,32 @@ fields:
     status: "active"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range (1-10); human-set, optionally seeded from the track's moods or an audio valence estimate"
-    allowed_values: "discrete integer 1-10 (1 = darkest, 10 = brightest; ~5-6 typical). Part of the 1-10 rating-scale family, and the same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte."
-    scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count. The border between 4 and 6, and step 9, stay a judgement."
+    value_source: "numeric range (1-9, centred on 5); human-set, optionally seeded from the track's moods or an audio valence estimate"
+    allowed_values: "discrete integer 1-9 on a bipolar five-step scale (spec: Scales): 1 = darkest, 5 = neutral, 9 = brightest, shown as -2 to +2 in half steps (position = (value - 5) / 2). The anchors are 1, 3, 5, 7 and 9; an even value lies between its two neighbours. The same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte. There is no 0: an absent tag means unknown. A file tagged before spec 0.3.0 may hold 10, which means 9."
+    scale_kind: "bipolar"
+    scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count, so a quiet song can be as dark or as bright as a loud one. A low value means a dark record, not a bad one. Where one colour stops prevailing stays a judgement."
     scale:
       - value: 1
-        description: "Bleak throughout; nothing in the melody, harmony or voice brightens it."
-      - value: 2
-        description: "Dark throughout, with one or two brief lighter moments."
+        description: "Dark throughout: minor or brooding harmony, sad or bitter melody; dancers feel the ache."
       - value: 3
-        description: "Dark for most of the track; a minor or heavy blues colour prevails and lighter passages are short."
-      - value: 4
-        description: "More dark than bright; lighter passages are clear, but the music keeps returning to the dark."
+        description: "Mostly dark: brighter passages occur, but it keeps returning to dark; dancers stay serious."
       - value: 5
-        description: "Neither dark nor bright; neither side prevails."
-      - value: 6
-        description: "Slightly more bright than dark; a wistful or blue colour returns in places."
+        description: "Dark and bright balance, or the mood stays plain; neither colour prevails."
       - value: 7
-        description: "Bright for most of the track; darker passages are short."
-      - value: 8
-        description: "Bright throughout and warm; no passage turns dark."
+        description: "Mostly bright: darker passages occur, but it keeps returning to bright; dancers feel good."
       - value: 9
-        description: "Bright throughout and cheerful; the voice or the soloists sound as if they smile."
-      - value: 10
-        description: "Openly joyful from the first bars to the last; nothing could sound brighter."
+        description: "Bright throughout: major harmony, a warm or smiling melody; dancers feel glad."
     id3_current: "n/a (new field), today only implicit in TMOO via the mood's valence axis"
     id3_proposed: "TXXX:SDTS_VALENCE"
     vorbis: "SDTS_VALENCE"
     mp4: "----:com.apple.iTunes:SDTS_VALENCE"
     delimiter: "- (single value)"
     authority: "reference-impl"
-    description: "A standalone 1-10 brightness rating, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged."
-    rationale: "Energy became a standalone field because the mood grid welds drive to brightness; the identical argument holds for the other axis, and leaving it out left the grid half-tagged. A track carries zero or more moods, so a consumer wanting one valence coordinate must fold a multi-value set through a rule the standard does not define, and gets nothing at all for an untagged track. A first-class field makes the coordinate a stated fact instead of a per-consumer inference. Kept at 1-10 so track valence, track energy and the vocabulary's own energy/valence axes share one substrate and can be compared without rescaling; any 3x3 / 5x5 discretisation stays a consumer choice."
+    description: "A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged."
+    rationale: "Energy became a standalone field because the mood grid welds drive to brightness; the identical argument holds for the other axis, and leaving it out left the grid half-tagged. A track carries zero or more moods, so a consumer wanting one valence coordinate must fold a multi-value set through a rule the standard does not define, and gets nothing at all for an untagged track. A first-class field makes the coordinate a stated fact instead of a per-consumer inference. Stored as 1-9 because valence has two poles and needs a true neutral middle, which a scale with an even number of values lacks; the vocabulary's own valence axis uses the same 1-9, so track valence and mood valence compare without rescaling. Any 3x3 / 5x5 discretisation stays a consumer choice."
     type: "rating"
     dj_use: "Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records."
-    other_tools: "No tagger has a valence frame: Mixed In Key writes energy only, beaTunes and MediaMonkey expose mood text. The 1-10 is the human analogue of the Spotify/Echo Nest 'valence' audio feature (0.0-1.0, deprecated for new apps 2024-11-27) and of Essentia's valence models: a practical reason to store it as a first-class tag rather than re-derive it. The axis itself is the valence dimension of Russell's circumplex model of affect (1980), the same plane the mood vocabulary is placed on."
+    other_tools: "No tagger has a valence frame: Mixed In Key writes energy only, beaTunes and MediaMonkey expose mood text. The 1-9 has the nine points of the Self-Assessment Manikin used in music-emotion research, and is the human analogue of the Spotify/Echo Nest 'valence' audio feature (0.0-1.0, deprecated for new apps 2024-11-27) and of Essentia's valence models: a practical reason to store it as a first-class tag rather than re-derive it. The axis itself is the valence dimension of Russell's circumplex model of affect (1980), the same plane the mood vocabulary is placed on."
     examples:
       - "3"
       - "6"
@@ -746,41 +728,32 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range 1–10; human-set, optionally seeded from beat-clarity in FS_BEATS analysis then human-confirmed"
-    allowed_values: "discrete integer 1-10 (1 = barely danceable / listening-only, 10 = irresistible floor track). Part of the 1-10 rating-scale family. Plain integer in TXXX:SDTS_DANCEABILITY."
-    scale_note: "Rate how easily a dancer finds the beat and stays with it over most of the track; a short intro or ending does not count. Steps 1 to 7 can be checked by stepping to the track; 8 to 10 stay a judgement."
+    value_source: "numeric range 1-10, shown as half stars; human-set, optionally seeded from beat clarity in FS_BEATS analysis then human-confirmed"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): stars = value / 2, so 2 = 1 star (listening music), 8 = 4 stars (a beginner is never caught out), 10 = 5 stars (a class can drill a figure) and 1 = half a star. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Plain integer in TXXX:SDTS_DANCEABILITY. There is no 0: an absent tag means unknown."
+    scale_kind: "unipolar"
+    scale_note: "Rate how clearly and predictably the music shows a dancer the beat and the phrase over most of the track; a short intro or ending does not count. Count along or step to the track. Do not rate how strongly the track pulls people onto the floor. What counts as a break the band sets up stays a judgement."
     scale:
-      - value: 1
-        description: "No steady pulse to step to."
       - value: 2
-        description: "A pulse in some passages only; most of the track cannot be stepped to."
-      - value: 3
-        description: "A pulse is there, but it takes several bars to find and gets lost again."
+        description: "Most of the track has no beat to clap, so dancers stand or guess."
       - value: 4
-        description: "The beat is easy to find, but stops, tempo changes or long passages without rhythm interrupt it."
-      - value: 5
-        description: "A clear beat from start to end, with some irregular phrases or breaks that catch a dancer out."
+        description: "A clear beat mostly, but stops, tempo changes or beatless passages lose dancers."
       - value: 6
-        description: "A clear beat and regular phrases; an experienced dancer predicts every change."
-      - value: 7
-        description: "As 6, and a beginner keeps the beat without help."
+        description: "Steady beat throughout; experienced dancers predict every break or odd phrase, beginners miss some."
       - value: 8
-        description: "As 7, and the groove holds and pulls you along throughout."
-      - value: 9
-        description: "As 8, and the breaks and accents invite a dancer to play with them."
+        description: "Beginners never lose beat or phrase; few breaks, each set up at a phrase end."
       - value: 10
-        description: "As 9, and people get up to dance within the first phrase."
+        description: "A class can drill a figure throughout: one phrase length, no breaks or stops."
     id3_current: "n/a (new field)"
     id3_proposed: "TXXX:SDTS_DANCEABILITY"
     vorbis: "SDTS_DANCEABILITY"
     mp4: "----:com.apple.iTunes:SDTS_DANCEABILITY"
     delimiter: "-"
     authority: "reference-impl"
-    description: "A 1–10 beat-clarity / floor-readiness score answering \"is this danceable, or is it a listening track?\", the single dimension DJ guides rank above genre and BPM. It decouples \"good music\" from \"good FLOOR music\": a beloved torch ballad can be a 2, an average jump tune a 7. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
-    rationale: "Per handoff section B (medium priority): \"DJ guides rank danceability above genre/BPM.\" The current taxonomy has no way to flag a track as listening-only versus floor-filling; energy and BPM both miss it (high-energy listening pieces exist). A confirmable numeric makes \"pull me only 8 and up\" possible."
+    description: "A five-step score (1 to 5 stars in half steps) of how clearly and predictably the music shows a dancer the beat and the phrase, answering \"is this a listening track, and can a beginner or a class dance it without being caught out?\". It is not how strongly the track pulls people onto the floor: groove research finds the strongest pull at moderate syncopation, which makes a track less predictable, so one number cannot hold both. Floor pull belongs to the DJ's rating. A beloved floor-filler full of breaks can be 3 stars, an average steady tune 4. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
+    rationale: "DJ guides rank a clearly heard beat above genre and BPM, and a beginner set or a class needs tracks without surprises. Energy and BPM both miss it (high-energy listening pieces exist). Keeping floor pull out makes every step checkable by counting along, and \"4 stars and up\" becomes the beginner filter."
     type: "rating"
-    dj_use: "Separate genuine floor tracks from listening-only music."
-    other_tools: "No native tag field in any tagger; exists only as a computed value (Echo Nest 0-1 / Essentia / Spotify Audio Features), stored ad-hoc in TXXX or a DB. SDTS defines TXXX:SDTS_DANCEABILITY as the human-confirmed 1-10 analogue; Spotify deprecated its audio-features endpoint for new apps on 2024-11-27, so the open computed source is Essentia/AcousticBrainz."
+    dj_use: "Separate floor tracks from listening music, and find the tracks a beginner or a class can dance without being caught out."
+    other_tools: "No native tag field in any tagger; exists only as a computed value (Echo Nest 0-1 / Essentia / Spotify Audio Features), stored ad-hoc in TXXX or a DB. Those scores also measure beat regularity rather than the urge to move, and BallroomDJ likewise keeps a song's dance Level apart from its Rating. SDTS defines TXXX:SDTS_DANCEABILITY as the human-confirmed analogue; Spotify deprecated its audio-features endpoint for new apps on 2024-11-27, so the open computed source is Essentia/AcousticBrainz."
     examples:
       - "10"
       - "5"

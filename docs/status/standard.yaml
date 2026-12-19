@@ -274,7 +274,7 @@
   title: The standard is versioned; additive changes are minor; conformance is defined per version
   status: met
   evidence: >-
-    docs/standard/versioning.md; CHANGELOG.md; `version: 0.2.0-draft` in data/fields.yaml and
+    docs/standard/versioning.md; CHANGELOG.md; `version: 0.3.0-draft` in data/fields.yaml and
     `vocabulary_version: 0.1.0-draft` in data/vocabulary/manifest.yaml; scripts/validate_data.py checks that
     every vector's suite_version equals the spec version.
   source: requirements/standard.md

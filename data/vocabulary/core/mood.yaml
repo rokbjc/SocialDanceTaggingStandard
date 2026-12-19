@@ -10,8 +10,8 @@ axes:
   orientation: "1 = lowest arousal, 10 = highest"
   description: Arousal / activation, tempo, dynamics, rhythmic density, articulation.
 - name: valence
-  range: [1, 10]
-  orientation: "1 = darkest, 10 = brightest"
+  range: [1, 9]
+  orientation: "1 = darkest, 5 = neutral, 9 = brightest"
   description: Musical brightness, mode, timbre, harmonic complexity, emotional field. Correlates
     with, but is not identical to, affective pleasantness (a smoky-but-pleasant Sultry reads dark).
 values:
@@ -24,7 +24,7 @@ values:
   - Happy
   - Cheerful
   energy: 8
-  valence: 10
+  valence: 9
   tags: []
   description: 'Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony,
     bright major-key high energy. Distinguishing trait: it gladdens rather than amuses (vs Playful,

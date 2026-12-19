@@ -28,12 +28,16 @@ public sealed record FieldMetadata(
     string Layer,
     string? BackingDimension)
 {
-    /// <summary>One description per step, lowest first; empty for a field whose steps the standard does not describe.</summary>
+    /// <summary>How the field's stored integer is shown; null for a field that is not a scale.</summary>
+    public ScaleKind? ScaleKind { get; init; }
+
+    /// <summary>The five anchors of the scale, lowest first; a value between two anchors means "between the two".
+    /// Empty for a field whose anchors the standard does not describe (<c>rating</c> is the DJ's own judgement).</summary>
     public ImmutableArray<ScaleStep> Scale { get; init; } = [];
 
     /// <summary>What to rate on <see cref="Scale"/> and where the choice stays a judgement; null when the scale is empty.</summary>
     public string? ScaleNote { get; init; }
 }
 
-/// <summary>One step of an integer scale and what a listener hears at it.</summary>
+/// <summary>One anchor of a scale: its stored value and what a listener hears and a dancer feels at it.</summary>
 public sealed record ScaleStep(int Value, string Description);

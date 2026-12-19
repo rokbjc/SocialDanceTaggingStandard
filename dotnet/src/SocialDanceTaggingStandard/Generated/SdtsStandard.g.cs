@@ -13,7 +13,7 @@ public static class SdtsStandard
 {
     /// <summary>The current standard version string (semver, from data/fields.yaml <c>version</c>).
     /// Stamp it into the <c>sdts_version</c> field on write; compare a file's stamped value on load.</summary>
-    public const string Version = "0.2.0-draft";
+    public const string Version = "0.3.0-draft";
 
     /// <summary>The compare-on-load contract: a file is current iff its stamped <c>sdts_version</c>
     /// EQUALS <see cref="Version"/> (ordinal). Any other value, including none, means the file was

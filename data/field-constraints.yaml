@@ -10,13 +10,13 @@
 # Absent/empty value is always valid (fields are optional). An enum with no `values` is open here:
 # its membership is owned by the taxonomy vocabulary layer, not checked by this per-value validator.
 
-# --- intrinsic numeric (1-10 rating family + raw bpm) ---
+# --- intrinsic numeric (five-step scales: unipolar 1-10, bipolar 1-9; raw bpm) ---
 bpm:           { type: int, cardinality: single, min: 1, max: 330,
                  bad_examples: [ { value: "400", error: out_of_range }, { value: "fast", error: not_integer } ] }
 energy:        { type: int, cardinality: single, min: 1, max: 10,
                  bad_examples: [ { value: "0", error: out_of_range }, { value: "11", error: out_of_range }, { value: "hot", error: not_integer } ] }
-valence:       { type: int, cardinality: single, min: 1, max: 10,
-                 bad_examples: [ { value: "0", error: out_of_range }, { value: "11", error: out_of_range }, { value: "bright", error: not_integer } ] }
+valence:       { type: int, cardinality: single, min: 1, max: 9,
+                 bad_examples: [ { value: "0", error: out_of_range }, { value: "10", error: out_of_range }, { value: "bright", error: not_integer } ] }
 danceability:  { type: int, cardinality: single, min: 1, max: 10,
                  bad_examples: [ { value: "0", error: out_of_range }, { value: "11", error: out_of_range } ] }
 

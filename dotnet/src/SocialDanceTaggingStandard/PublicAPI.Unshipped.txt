@@ -23,7 +23,7 @@ SocialDanceTaggingStandard.Containers.TagFormat
 SocialDanceTaggingStandard.Containers.TagFormat.Id3v2 = 1 -> SocialDanceTaggingStandard.Containers.TagFormat
 SocialDanceTaggingStandard.Containers.TagFormat.Mp4 = 2 -> SocialDanceTaggingStandard.Containers.TagFormat
 SocialDanceTaggingStandard.Containers.TagFormat.VorbisComment = 3 -> SocialDanceTaggingStandard.Containers.TagFormat
-const SocialDanceTaggingStandard.SdtsStandard.Version = "0.2.0-draft" -> string!
+const SocialDanceTaggingStandard.SdtsStandard.Version = "0.3.0-draft" -> string!
 override SocialDanceTaggingStandard.Containers.SourceKey.GetHashCode() -> int
 override SocialDanceTaggingStandard.Containers.SourceKey.ToString() -> string!
 static SocialDanceTaggingStandard.Containers.FieldSources.Of(SocialDanceTaggingStandard.FieldId field, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey?
@@ -421,3 +421,14 @@ static readonly SocialDanceTaggingStandard.Containers.PopmOwner.Default -> Socia
 ~override SocialDanceTaggingStandard.Containers.Region.ToString() -> string
 ~override SocialDanceTaggingStandard.Containers.SdtsAudioRange.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.Containers.SdtsAudioRange.ToString() -> string
+SocialDanceTaggingStandard.FieldMetadata.ScaleKind.get -> SocialDanceTaggingStandard.ScaleKind?
+SocialDanceTaggingStandard.FieldMetadata.ScaleKind.init -> void
+SocialDanceTaggingStandard.ScaleKind
+SocialDanceTaggingStandard.ScaleKind.Bipolar = 1 -> SocialDanceTaggingStandard.ScaleKind
+SocialDanceTaggingStandard.ScaleKind.Unipolar = 0 -> SocialDanceTaggingStandard.ScaleKind
+SocialDanceTaggingStandard.ScaleKindExtensions
+SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind)
+SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind).MaxValue.get -> int
+SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind).Position(int value) -> double
+static SocialDanceTaggingStandard.ScaleKindExtensions.get_MaxValue(SocialDanceTaggingStandard.ScaleKind kind) -> int
+static SocialDanceTaggingStandard.ScaleKindExtensions.Position(this SocialDanceTaggingStandard.ScaleKind kind, int value) -> double

@@ -180,10 +180,15 @@ def emit_field_catalog(fields) -> int:
             f"{cs_string(f.get('group', ''))}, "
             f"{cs_string(f.get('layer', ''))}, "
             f"{cs_string(backing) if backing else 'null'})")
+        init: list[str] = []
+        if f.get("scale_kind"):
+            init.append(f"            ScaleKind = ScaleKind.{pascal_case(f['scale_kind'])},\n")
         if f.get("scale"):
-            body.append(f"\n        {{\n            ScaleNote = {cs_string(f['scale_note'])},\n            Scale =\n            [\n")
-            body += [f"                new ScaleStep({step['value']}, {cs_string(step['description'])}),\n" for step in f["scale"]]
-            body.append("            ],\n        }")
+            init.append(f"            ScaleNote = {cs_string(f['scale_note'])},\n            Scale =\n            [\n")
+            init += [f"                new ScaleStep({step['value']}, {cs_string(step['description'])}),\n" for step in f["scale"]]
+            init.append("            ],\n")
+        if init:
+            body += ["\n        {\n", *init, "        }"]
         body.append(",\n")
     body.append("    }.ToFrozenDictionary(m => m.Id);\n\n")
     body.append('    /// <summary>The <see cref="FieldMetadata"/> for <paramref name="field"/>, or null if it\n')

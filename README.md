@@ -50,7 +50,7 @@ flowchart LR
 ```
 
 > [!NOTE]
-> **Early: seeking feedback.** SDTS is a **draft standard** (spec `0.2.0-draft`, pre-1.0) published for
+> **Early: seeking feedback.** SDTS is a **draft standard** (spec `0.3.0-draft`, pre-1.0) published for
 > review: the field set and vocabulary may still change before the first stable release. Feedback is very
 > welcome: open an [issue](https://github.com/rokbjc/SocialDanceTaggingStandard/issues) or start a
 > [discussion](https://github.com/rokbjc/SocialDanceTaggingStandard/discussions). The NuGet packages are **not published yet**;

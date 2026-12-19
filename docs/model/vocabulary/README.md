@@ -1,6 +1,6 @@
 # Vocabulary
 
-The normative value sets a track is tagged with (baseline `0.1.0-draft`). This is a generated, browsable view of the hand-maintained value sets in `data/vocabulary/`.
+The normative value sets a track is tagged with (baseline `0.2.0-draft`). This is a generated, browsable view of the hand-maintained value sets in `data/vocabulary/`.
 
 - **[Dances](dances.md)**, the dance packs (Swing, Blues, Tango, Ballroom, Street Latin, West Coast Swing, Carolina Shag, Disco, Early): each dance with its tempo band, aliases, and typical genres.
 - **Musical dimensions**, the shared music vocabulary, one page per dimension:

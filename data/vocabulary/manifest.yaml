@@ -2,7 +2,7 @@
 # Bindings in data/fields.yaml; field docs in docs/standard/fields/.
 # Regenerate derived artifacts: python scripts/gen_vocab_docs.py
 #
-vocabulary_version: 0.1.0-draft
+vocabulary_version: 0.2.0-draft
 core:
   dimensions:
   - genre

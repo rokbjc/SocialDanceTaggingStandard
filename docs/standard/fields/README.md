@@ -34,7 +34,7 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | [Mood](id3/mood.md) `mood` | `TMOO` | Steer the room's affect, pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps. |
 | [Energy](sdts/energy.md) `energy` | `TXXX:SDTS_ENERGY` | Build the night's energy arc and contrast, pull an opener, a builder, a peak, a cool-down. |
 | [Valence](sdts/valence.md) `valence` | `TXXX:SDTS_VALENCE` | Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records. |
-| [Danceability](sdts/danceability.md) `danceability` | `TXXX:SDTS_DANCEABILITY` | Separate genuine floor tracks from listening-only music. · _proposed_ |
+| [Danceability](sdts/danceability.md) `danceability` | `TXXX:SDTS_DANCEABILITY` | Separate floor tracks from listening music, and find the tracks a beginner or a class can dance without being caught out. · _proposed_ |
 
 <a id="sound-and-ensemble"></a>
 

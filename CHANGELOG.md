@@ -6,6 +6,27 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Changed
+- **Breaking, spec `0.3.0-draft`: five-step scales.** Every scale field (`rating`, `energy`, `valence`, `danceability`)
+  is defined and shown in five steps with half steps between them (spec: Scales). A unipolar scale stores 1 to 10
+  and is shown as half stars (value / 2); a bipolar scale stores 1 to 9 around a neutral 5 and is shown as -2 to +2.
+  A scale has no `0`: an absent tag means unknown.
+- `energy`, `valence` and `danceability` define five anchors each, worded by what a dancer feels and what a DJ hears
+  (`scale` in `data/fields.yaml`, shown on the field pages). The anchors of `energy` keep the meaning of its old
+  even steps.
+- **Breaking:** `valence` is bipolar and stores 1 to 9 with 5 neutral; values 1 to 9 keep their number and a `10`
+  written before `0.3.0-draft` means `9`. The mood vocabulary's valence axis is 1 to 9 too (`Joyful` 10 → 9), and
+  `ValenceLevel` covers 1 to 9.
+- **Breaking:** `danceability` rates only how clearly and predictably the music shows a dancer the beat and the
+  phrase (4 stars: a beginner is never caught out; 5 stars: a class can drill a figure). Floor pull belongs to
+  `rating`. Tracks rated 8 to 10 for floor pull need a new value.
+
+### Added
+- `ScaleKind` (`Unipolar`, `Bipolar`), `FieldMetadata.ScaleKind`, and `ScaleKind.MaxValue` and
+  `ScaleKind.Position(value)` for the stars or position a stored value is shown at.
+
+## [0.4.0-beta.1] - 2026-12-19
+
 Package version 0.4.0-beta.1. A consumer reads and writes MP3, MP4, FLAC and Opus files through `ISdtsContainer` alone,
 without naming a type of `.Id3`, `.Mp4` or `.Vorbis`.
 
