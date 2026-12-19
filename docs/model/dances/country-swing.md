@@ -40,6 +40,15 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")
 
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/IH1Z9DEDqpk?start=0" title="Josh Turner: Why Don&#x27;t We Just Dance" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Josh Turner: Why Don&#x27;t We Just Dance**<br>A steady middle tempo of about 121 beats a minute gives the couple time for the triple steps and rock steps of swing. The drums keep a clear two and four that partners can turn on.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
+</figure>
+</div>
+
 ## In the tag
 
 Write `Country Swing` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Country East Coast Swing` or `C&W Swing`. See it in the [list of dances](../../model/vocabulary/dances/country.md#dance-country-swing).

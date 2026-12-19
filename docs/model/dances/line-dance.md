@@ -30,6 +30,15 @@ A dance in rows, without a partner. Everybody does the same short sequence of st
 
 Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.")
 
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/d05tQrhNMkA?start=0" title="Brooks &amp; Dunn: Boot Scootin&#x27; Boogie" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Brooks &amp; Dunn: Boot Scootin&#x27; Boogie**<br>A line dance with the same name is done to this song. The beat stays even at about 131 beats a minute with no breaks, so a full room can count in eights and step together.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
+</figure>
+</div>
+
 ## In the tag
 
 Write `Line Dance` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Country Line Dance` or `Line Dancing` or `Linedance` or `Western Line Dance` or `Modern Line Dance`. See it in the [list of dances](../../model/vocabulary/dances/country.md#dance-line-dance).

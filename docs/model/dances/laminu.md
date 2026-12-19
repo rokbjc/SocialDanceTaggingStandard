@@ -2,6 +2,13 @@
 
 A slow partner dance from Long Beach, California, in the 1940s and 1950s. Partners stay in a close hold, as in Balboa, but take larger steps and travel and turn around the floor to slow swing songs. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/nYGqZW0DvAo?start=0" title="Ray Cunningham and Darleene Lind (2004)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Then: Ray Cunningham and Darleene Lind (2004)</strong><br>Ray Cunningham was one of the Long Beach dancers who danced Laminu in its own time. Watch the close hold and the larger steps that travel and turn around the floor.</figcaption>
+</figure>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -41,6 +48,15 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 ## Which music
 
 Typical genres: [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")
+
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/egX4LdHtWXg?start=0" title="Artie Shaw and His Orchestra: Star Dust" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Artie Shaw and His Orchestra: Star Dust**<br>The band swings softly at about 85 beats a minute, so the couple has time for a full step on each beat. The long melody of the clarinet and the trumpet lets the partners stretch a turn across a phrase and stay close.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
+</figure>
+</div>
 
 ## In the tag
 

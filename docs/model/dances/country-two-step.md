@@ -44,6 +44,15 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [String Band](../../model/vocabulary/genre.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.")
 
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/b6ZnjrvRu6Y?start=0" title="George Strait: The Fireman" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**George Strait: The Fireman**<br>The bass marks every other beat and the snare the beats between, at about 167 beats a minute. The quick-quick-slow-slow of the dance sits on this even beat, and couples travel steadily around the floor.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Two-step](../../model/feels/two-step.md "A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.")</figcaption>
+</figure>
+</div>
+
 ## In the tag
 
 Write `Country Two-Step` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Texas Two-Step` or `Texas Two Step` or `Two-Step` or `Two Step` or `Progressive Two-Step` or `Country Western Two-Step`. See it in the [list of dances](../../model/vocabulary/dances/country.md#dance-country-two-step).

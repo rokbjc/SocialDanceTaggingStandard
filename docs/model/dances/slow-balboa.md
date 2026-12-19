@@ -2,6 +2,13 @@
 
 A slow form of Balboa. Partners stay chest to chest as in Balboa, but on slow music they have time for extra small steps and long, smooth turns, so the couple seems to glide across the floor. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
+<div class="sdts-videos">
+<figure>
+<iframe src="https://www.youtube-nocookie.com/embed/4OWmLVFW1KE?start=0" title="Olga and Andreas at Bal-Love (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption><strong>Now: Olga and Andreas at Bal-Love (2024)</strong><br>The partners keep the chest-to-chest hold of Balboa. Watch the small extra steps that the slow music leaves time for, and the long turns in which the couple glides without bouncing.</figcaption>
+</figure>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -41,6 +48,15 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 ## Which music
 
 Typical genres: [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")
+
+A recording that shows what dancers look for:
+
+<div class="sdts-videos" markdown="1">
+<figure markdown="1">
+<iframe src="https://www.youtube-nocookie.com/embed/mjtlyqwQ4OY?start=0" title="Duke Ellington and His Orchestra: Never No Lament" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption markdown="span">**Duke Ellington and His Orchestra: Never No Lament**<br>A relaxed swing at about 80 beats a minute leaves room for small triple steps on each beat. Johnny Hodges plays a long, smooth saxophone line, and the couple glides through its turns with it.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
+</figure>
+</div>
 
 ## In the tag
 

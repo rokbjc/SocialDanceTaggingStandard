@@ -79,6 +79,18 @@ typical:
      genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
      why: "The beat is too quick for big steps, so partners stay in a close hold and shuffle their feet near the floor. Balboa dancers know this recording well and also use it in competitions.",
      links: ["https://www.youtube.com/watch?v=55n45nDEz8Y"]}
+- dance: "Laminu"
+  tracks:
+  - {artist: "Artie Shaw and His Orchestra", title: "Star Dust",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "The band swings softly at about 85 beats a minute, so the couple has time for a full step on each beat. The long melody of the clarinet and the trumpet lets the partners stretch a turn across a phrase and stay close.",
+     links: ["https://www.youtube.com/watch?v=egX4LdHtWXg"]}
+- dance: "Slow Balboa"
+  tracks:
+  - {artist: "Duke Ellington and His Orchestra", title: "Never No Lament",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "A relaxed swing at about 80 beats a minute leaves room for small triple steps on each beat. Johnny Hodges plays a long, smooth saxophone line, and the couple glides through its turns with it.",
+     links: ["https://www.youtube.com/watch?v=mjtlyqwQ4OY"]}
 - dance: "St. Louis Shag"
   tracks:
   - {artist: "Benny Goodman", title: "Benny's Bugle",
@@ -456,3 +468,27 @@ typical:
      genre: "Sweet Band", rhythmic_feel: "Two-Beat",
      why: "Over this regular two-beat, a couple can mix slow walking steps of two beats with quick steps of one. The gentle tune suits a relaxed, smooth walk in hold, without hops.",
      links: ["https://www.youtube.com/watch?v=rdL7IcIamu0"]}
+- dance: "Country Two-Step"
+  tracks:
+  - {artist: "George Strait", title: "The Fireman",
+     genre: "Country", rhythmic_feel: "Two-step",
+     why: "The bass marks every other beat and the snare the beats between, at about 167 beats a minute. The quick-quick-slow-slow of the dance sits on this even beat, and couples travel steadily around the floor.",
+     links: ["https://www.youtube.com/watch?v=b6ZnjrvRu6Y"]}
+- dance: "Country Cha-Cha"
+  tracks:
+  - {artist: "Brooks & Dunn", title: "Neon Moon",
+     genre: "Country", rhythmic_feel: "Backbeat",
+     why: "An even ballad beat at about 102 beats a minute leaves time for two slow steps and the quick triple of the cha-cha. The eighth notes are straight, not swung, so the three quick steps stay even.",
+     links: ["https://www.youtube.com/watch?v=8IjOQmwlGmk"]}
+- dance: "Country Swing"
+  tracks:
+  - {artist: "Josh Turner", title: "Why Don't We Just Dance",
+     genre: "Country", rhythmic_feel: "Backbeat",
+     why: "A steady middle tempo of about 121 beats a minute gives the couple time for the triple steps and rock steps of swing. The drums keep a clear two and four that partners can turn on.",
+     links: ["https://www.youtube.com/watch?v=IH1Z9DEDqpk"]}
+- dance: "Line Dance"
+  tracks:
+  - {artist: "Brooks & Dunn", title: "Boot Scootin' Boogie",
+     genre: "Country", rhythmic_feel: "Backbeat",
+     why: "A line dance with the same name is done to this song. The beat stays even at about 131 beats a minute with no breaks, so a full room can count in eights and step together.",
+     links: ["https://www.youtube.com/watch?v=d05tQrhNMkA"]}
