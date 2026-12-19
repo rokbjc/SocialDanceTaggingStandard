@@ -1,4 +1,5 @@
 #nullable enable
+SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyFrames
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.Dispose() -> void
@@ -6,22 +7,29 @@ SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.Export() -> SocialDance
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.Flush() -> void
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.GetCanonical(string! field) -> string?
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.Import() -> SocialDanceTaggingStandard.Sync.SyncReport!
-SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.MediaMonkeyMirror(SocialDanceTaggingStandard.Id3.ISdtsContainer! file, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? options = null, SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null, bool ownsFile = false, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>? additionalFields = null) -> void
+SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.MediaMonkeyMirror(SocialDanceTaggingStandard.Containers.ISdtsContainer! file, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? options = null, SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null, bool ownsFile = false, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>? additionalFields = null) -> void
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.Sync() -> SocialDanceTaggingStandard.Sync.SyncReport!
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.WriteCanonical(string! field, string? value) -> void
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirrorMap
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyNamedColumnMap
 SocialDanceTaggingStandard.MediaMonkey.MmColumns
 SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns
+SocialDanceTaggingStandard.MediaMonkey.VocalityColumn
 const SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyFrames.MusicMatchSituation = "MusicMatch_Situation" -> string!
 const SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyFrames.SyncStateKey = "SDTS_MM5_SYNC" -> string!
+static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns.KeyOf(SocialDanceTaggingStandard.TagKey column, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey?
+static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns.Open(SocialDanceTaggingStandard.Containers.ISdtsContainer! container) -> SocialDanceTaggingStandard.Sync.ISdtsKeyedSource!
 static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyFrames.Map.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>!
 static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.Open(System.IO.FileInfo! file, SocialDanceTaggingStandard.Sync.MirrorSyncOptions? options = null, SocialDanceTaggingStandard.Sync.IValueTranslator? translator = null, System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>? additionalFields = null) -> SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror!
+static SocialDanceTaggingStandard.MediaMonkey.VocalityColumn.Join(string? vocality, string? leadVocal) -> string?
+static SocialDanceTaggingStandard.MediaMonkey.VocalityColumn.Split(string? column) -> (string? Vocality, string? LeadVocal)
 static readonly SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyFrames.Language -> SocialDanceTaggingStandard.Id3.Id3Language
 static readonly SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirrorMap.Map -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>!
 static readonly SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyNamedColumnMap.Map -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Sync.FieldMirror!>!
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.Quality -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom1 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom10 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom2 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom3 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom4 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom5 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
@@ -30,10 +38,16 @@ static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom7 
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom8 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBCustom9 -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmColumns.SongsDBOccasion -> SocialDanceTaggingStandard.Id3.Id3CommentDescription
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom1 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom10 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom2 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom3 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom4 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom5 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom6 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom7 -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom8 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Custom9 -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Occasion -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.MediaMonkey.MmNamedColumns.Quality -> SocialDanceTaggingStandard.TagKey

@@ -17,38 +17,60 @@ SocialDanceTaggingStandard.Mp4.Mp4File.Artists.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.AudioBitrate.get -> int
 SocialDanceTaggingStandard.Mp4.Mp4File.Bpm.get -> int?
 SocialDanceTaggingStandard.Mp4.Mp4File.Bpm.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.Capabilities.get -> SocialDanceTaggingStandard.Containers.ContainerCapabilities!
 SocialDanceTaggingStandard.Mp4.Mp4File.Comment.get -> string?
 SocialDanceTaggingStandard.Mp4.Mp4File.Comment.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Comments.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
 SocialDanceTaggingStandard.Mp4.Mp4File.Composers.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Composers.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.DiscNumber.get -> int?
 SocialDanceTaggingStandard.Mp4.Mp4File.Dispose() -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Duration.get -> System.TimeSpan
 SocialDanceTaggingStandard.Mp4.Mp4File.File.get -> System.IO.FileInfo!
+SocialDanceTaggingStandard.Mp4.Mp4File.FindAudioRange() -> SocialDanceTaggingStandard.Containers.SdtsAudioRange?
+SocialDanceTaggingStandard.Mp4.Mp4File.Format.get -> SocialDanceTaggingStandard.Containers.TagFormat
 SocialDanceTaggingStandard.Mp4.Mp4File.Genres.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Genres.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Grouping.get -> string?
 SocialDanceTaggingStandard.Mp4.Mp4File.Grouping.set -> void
-SocialDanceTaggingStandard.Mp4.Mp4File.InvolvedPeople.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.InvolvedPerson>!
+SocialDanceTaggingStandard.Mp4.Mp4File.InitialKey.get -> string?
+SocialDanceTaggingStandard.Mp4.Mp4File.InitialKey.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.InvolvedPeople.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.InvolvedPerson>!
 SocialDanceTaggingStandard.Mp4.Mp4File.InvolvedPeople.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.IsFragmented.get -> bool
 SocialDanceTaggingStandard.Mp4.Mp4File.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Labels.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.LyricLanguages.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Lyricists.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.Lyrics.get -> string?
+SocialDanceTaggingStandard.Mp4.Mp4File.Lyrics.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Mp4.Mp4File.Moods.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Mp4File(System.IO.FileInfo! file) -> void
-SocialDanceTaggingStandard.Mp4.Mp4File.MusicianCredits.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Id3.MusicianCredit>!
+SocialDanceTaggingStandard.Mp4.Mp4File.MusicianCredits.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.MusicianCredit>!
 SocialDanceTaggingStandard.Mp4.Mp4File.MusicianCredits.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Mp4.Mp4File.OriginalAlbum.get -> string?
+SocialDanceTaggingStandard.Mp4.Mp4File.OriginalAlbum.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.OriginalArtists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Mp4.Mp4File.OriginalArtists.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.OriginalReleaseDate.get -> string?
+SocialDanceTaggingStandard.Mp4.Mp4File.OriginalReleaseDate.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4File.Rating.get -> int?
 SocialDanceTaggingStandard.Mp4.Mp4File.Rating.set -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.Ratings.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.OwnedRating>!
+SocialDanceTaggingStandard.Mp4.Mp4File.RawEntries.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.RawTagEntry!>!
+SocialDanceTaggingStandard.Mp4.Mp4File.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
 SocialDanceTaggingStandard.Mp4.Mp4File.SampleRate.get -> int
 SocialDanceTaggingStandard.Mp4.Mp4File.Save() -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.SetRating(SocialDanceTaggingStandard.Containers.PopmOwner owner, int? popmByte) -> void
+SocialDanceTaggingStandard.Mp4.Mp4File.StreamFacts.get -> SocialDanceTaggingStandard.Containers.SdtsStreamFacts!
 SocialDanceTaggingStandard.Mp4.Mp4File.Title.get -> string?
 SocialDanceTaggingStandard.Mp4.Mp4File.Title.set -> void
-SocialDanceTaggingStandard.Mp4.Mp4File.UserText.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Mp4.Mp4File.TrackNumber.get -> int?
+SocialDanceTaggingStandard.Mp4.Mp4File.UserText.get -> SocialDanceTaggingStandard.Sync.ISdtsListSource!
 SocialDanceTaggingStandard.Mp4.Mp4File.Year.get -> int?
 SocialDanceTaggingStandard.Mp4.Mp4File.Year.set -> void
 SocialDanceTaggingStandard.Mp4.Mp4FreeformName
@@ -59,7 +81,7 @@ SocialDanceTaggingStandard.Mp4.Mp4FreeformName.Mp4FreeformName(string! Value) ->
 SocialDanceTaggingStandard.Mp4.Mp4FreeformName.Value.get -> string!
 SocialDanceTaggingStandard.Mp4.Mp4FreeformName.Value.init -> void
 SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions
-SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!)
+SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.extension(SocialDanceTaggingStandard.Containers.SdtsFile!)
 const SocialDanceTaggingStandard.Mp4.Mp4FreeformName.Mean = "com.apple.iTunes" -> string!
 override SocialDanceTaggingStandard.Mp4.Mp4AtomType.GetHashCode() -> int
 override SocialDanceTaggingStandard.Mp4.Mp4AtomType.ToString() -> string!
@@ -67,12 +89,13 @@ override SocialDanceTaggingStandard.Mp4.Mp4FreeformName.GetHashCode() -> int
 override SocialDanceTaggingStandard.Mp4.Mp4FreeformName.ToString() -> string!
 static SocialDanceTaggingStandard.Mp4.Mp4AtomType.operator !=(SocialDanceTaggingStandard.Mp4.Mp4AtomType left, SocialDanceTaggingStandard.Mp4.Mp4AtomType right) -> bool
 static SocialDanceTaggingStandard.Mp4.Mp4AtomType.operator ==(SocialDanceTaggingStandard.Mp4.Mp4AtomType left, SocialDanceTaggingStandard.Mp4.Mp4AtomType right) -> bool
+static SocialDanceTaggingStandard.Mp4.Mp4File.OpenTagsOnly(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Mp4.Mp4File!
 static SocialDanceTaggingStandard.Mp4.Mp4FreeformName.operator !=(SocialDanceTaggingStandard.Mp4.Mp4FreeformName left, SocialDanceTaggingStandard.Mp4.Mp4FreeformName right) -> bool
 static SocialDanceTaggingStandard.Mp4.Mp4FreeformName.operator ==(SocialDanceTaggingStandard.Mp4.Mp4FreeformName left, SocialDanceTaggingStandard.Mp4.Mp4FreeformName right) -> bool
-static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.EditMp4(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
-static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.OpenMp4(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
-static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).EditMp4(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Id3.SdtsFile!>! mutate) -> void
-static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.extension(SocialDanceTaggingStandard.Id3.SdtsFile!).OpenMp4(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Id3.SdtsFile!
+static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.EditMp4(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Containers.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.OpenMp4(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.SdtsFile!
+static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.extension(SocialDanceTaggingStandard.Containers.SdtsFile!).EditMp4(System.IO.FileInfo! file, System.Action<SocialDanceTaggingStandard.Containers.SdtsFile!>! mutate) -> void
+static SocialDanceTaggingStandard.Mp4.SdtsFileMp4Extensions.extension(SocialDanceTaggingStandard.Containers.SdtsFile!).OpenMp4(System.IO.FileInfo! file) -> SocialDanceTaggingStandard.Containers.SdtsFile!
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Album -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.AlbumArtist -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Artist -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
@@ -80,10 +103,18 @@ static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Bpm -> SocialDanceTaggin
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Composer -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Genre -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Grouping -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Isrc -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Key -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Label -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.LyricLanguage -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Lyricist -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Mood -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalAlbum -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalAlbumReadAliases -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Mp4.Mp4FreeformName>!
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalArtist -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalArtistReadAliases -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Mp4.Mp4FreeformName>!
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalReleaseDate -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalReleaseDateReadAliases -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Mp4.Mp4FreeformName>!
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Rating -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Title -> SocialDanceTaggingStandard.Mp4.Mp4AtomType
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Year -> SocialDanceTaggingStandard.Mp4.Mp4AtomType

@@ -6,6 +6,8 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.5.0-beta.1] - 2026-12-19
+
 ### Changed
 - **Breaking, spec `0.3.0-draft`: five-step scales.** Every scale field (`rating`, `energy`, `valence`, `danceability`)
   is defined and shown in five steps with half steps between them (spec: Scales). A unipolar scale stores 1 to 10
