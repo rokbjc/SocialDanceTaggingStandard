@@ -12,28 +12,28 @@ namespace SocialDanceTaggingStandard.MediaMonkey;
 /// COMM:Songs-DB_* and TXXX:Quality frames that guideline 3 keeps OUT of the portable .Id3 binding.</summary>
 public static class MmColumns
 {
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Occasion</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.Dance"/> field (Dance).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Occasion</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.Dance"/> (Dance).</summary>
     public static readonly Id3CommentDescription SongsDBOccasion = new("Songs-DB_Occasion");
     /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom1</c>, holds no field of the standard.</summary>
     public static readonly Id3CommentDescription SongsDBCustom1 = new("Songs-DB_Custom1");
     /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom2</c>, holds no field of the standard.</summary>
     public static readonly Id3CommentDescription SongsDBCustom2 = new("Songs-DB_Custom2");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom3</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> field (Vocality).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom3</c>, holds the fields <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> (Vocality) and <see cref="SocialDanceTaggingStandard.FieldIds.LeadVocal"/> (Lead Vocal) as one text.</summary>
     public static readonly Id3CommentDescription SongsDBCustom3 = new("Songs-DB_Custom3");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom4</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> field (Rhythmic Feel).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom4</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> (Rhythmic Feel).</summary>
     public static readonly Id3CommentDescription SongsDBCustom4 = new("Songs-DB_Custom4");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom5</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> field (Instrumentation (Ensemble)).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom5</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> (Instrumentation (Ensemble)).</summary>
     public static readonly Id3CommentDescription SongsDBCustom5 = new("Songs-DB_Custom5");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom6</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> field (Song Form).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom6</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> (Song Form).</summary>
     public static readonly Id3CommentDescription SongsDBCustom6 = new("Songs-DB_Custom6");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom7</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> field (Instrument-Led).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom7</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> (Instrument-Led).</summary>
     public static readonly Id3CommentDescription SongsDBCustom7 = new("Songs-DB_Custom7");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom8</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> field (Recording Context).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom8</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> (Recording Context).</summary>
     public static readonly Id3CommentDescription SongsDBCustom8 = new("Songs-DB_Custom8");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom9</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> field (Theme (Listening / Event Context)).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom9</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> (Theme (Listening / Event Context)).</summary>
     public static readonly Id3CommentDescription SongsDBCustom9 = new("Songs-DB_Custom9");
-    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom10</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> field (Confirmation gates (Custom10)).</summary>
+    /// <summary>MediaMonkey column <c>COMM:Songs-DB_Custom10</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> (Confirmation gates (Custom10)).</summary>
     public static readonly Id3CommentDescription SongsDBCustom10 = new("Songs-DB_Custom10");
-    /// <summary>MediaMonkey column <c>TXXX:Quality</c>, holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingQualityEra"/> field (Recording Quality Era).</summary>
+    /// <summary>MediaMonkey column <c>TXXX:Quality</c>, holds the field <see cref="SocialDanceTaggingStandard.FieldIds.RecordingQualityEra"/> (Recording Quality Era).</summary>
     public static readonly Id3UserTextDescription Quality = new("Quality");
 }

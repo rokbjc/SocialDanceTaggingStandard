@@ -15,7 +15,7 @@ You are helping a social-dance DJ turn their filename/folder tagging convention 
 SDTS Personal Profile `from_path` rule set.
 
 INPUTS
-- SDTS dimensions to map values onto: dances, genre, mood, rhythmic_feel, vocality,
+- SDTS dimensions to map values onto: dances, genre, mood, rhythmic_feel, vocality, lead_vocal,
   instrumentation, instrument_led, recording_context, recording_quality_era, theme
   (plus standard targets: rating [1-10], recording_year).
 - Profile schema: schemas/profile.schema.json: emit schema-valid YAML.

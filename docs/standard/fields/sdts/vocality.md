@@ -1,6 +1,6 @@
 # Vocality &nbsp;·&nbsp; `vocality`
 
-> Alternate instrumental vs vocal and male vs female leads for variety; pull instrumentals for classes/jams or vocals to draw the crowd.
+> Alternate instrumental and vocal tracks; pull instrumentals for classes and jams, or vocals to draw the crowd.
 
 | | |
 |---|---|
@@ -9,26 +9,26 @@
 | **Tag** | `TXXX:SDTS_VOCALITY`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | active · Sound & ensemble · SDTS-defined |
 
-Captures whether anyone sings and in what role, instrumental versus a lead singer, an ensemble vocal, an occasional vocal feature over an otherwise instrumental track, or non-lyric voice like scat or spoken word, including the singer's gender where it applies. It describes the presence and character of the voice, not the words sung (lyric language is a separate field).
+How much of the track is sung and how: instrumental, a mostly instrumental track with one sung part (Feature), or a vocal track, sung, scatted or spoken. It does not say who sings (lead_vocal) or in which language (lyric_language).
 
 ## Values
 
-9 values. Select one to read what it means, or open [all of them on one page](../../../model/vocabulary/vocality.md).
+5 values. Select one to read what it means, or open [all of them on one page](../../../model/vocabulary/vocality.md).
 
-[Instrumental](../../../model/vocabulary/vocality.md#instrumental "No vocals.") · [Male](../../../model/vocabulary/vocality.md#male "Male vocal-led, a male singer is the main voice through most of the track.") · [Female](../../../model/vocabulary/vocality.md#female "Female vocal-led, a female singer is the lead.") · [Group](../../../model/vocabulary/vocality.md#group "Several singers at once (doo-wop, harmony trio/quartet, gospel choir).") · [Duet](../../../model/vocabulary/vocality.md#duet "Two singers (M+F, M+M, or F+F) both equal vocal leads.") · [Feature](../../../model/vocabulary/vocality.md#feature "A largely instrumental track with a vocal part (verse/chorus) but mostly instrumental.") · [Scat](../../../model/vocabulary/vocality.md#scat "The singer uses scat instead of lyrics through the main part of the track.") · [Spoken](../../../model/vocabulary/vocality.md#spoken "The performer speaks the lyrics rather than singing them.") · [Vocal](../../../model/vocabulary/vocality.md#vocal "Generic vocal, use when the specific form (Male/Female/Group/Feature/Scat/Spoken) is unknown or unspecified, or when vocality is mixed/uncertain.")
+[Instrumental](../../../model/vocabulary/vocality.md#instrumental "No one sings or speaks through the track.") · [Vocal](../../../model/vocabulary/vocality.md#vocal "Sung lyrics carry most of the track; instrumental choruses between the verses do not change that.") · [Feature](../../../model/vocabulary/vocality.md#feature "A mostly instrumental track with one sung part, such as a vocal chorus in a big-band arrangement.") · [Scat](../../../model/vocabulary/vocality.md#scat "Vocal, sung mostly in scat syllables instead of lyrics.") · [Spoken](../../../model/vocabulary/vocality.md#spoken "Vocal, with the words mostly spoken instead of sung.")
 
-**Rules.** Single canonical value per track (enum, cardinality single). Must resolve to a canonical Vocality name; one designated generic value serves as the fallback for mixed/uncertain tracks. Legacy free-text comment-tag forms (e.g. 'Vocal Male' / 'VM' / '(vm)') resolve to canonical values via aliases.
+**Rules.** Single canonical value per track (enum, cardinality single): Instrumental, Feature or Vocal, with Scat and Spoken as kinds of Vocal. Who sings is the separate field lead_vocal. The values Male, Female, Duet and Group written before spec 0.3.0 are aliases of Vocal; a reader that finds one also reads it as that lead_vocal value (spec: Conformance). Legacy comment-tag forms (e.g. 'Vocal Male' / 'VM') resolve via aliases in both fields.
 
-**Examples.** ✓ `Instrumental` · `Female` · `Male` · `Group` · `Feature`
+**Examples.** ✓ `Instrumental` · `Vocal` · `Feature` · `Scat`
 
 **Avoid.**
-- `Instrumental; Male`: single-valued; pick the one dominant vocality
-- `(vm)`: legacy comment form; it resolves to `Male`, don't store the raw token
-- `Vocals`, not canonical; use `Vocal` as the generic fallback
+- `Instrumental; Vocal`: single-valued; pick the one that holds for most of the track
+- `Male`: who sings is `lead_vocal`; write `Vocal` here and `Male` there
+- `Vocals`, not canonical; use `Vocal`
 
 **Notes.** Legacy on-disk mirror `COMM:Songs-DB_Custom3`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
 
-**Related.** [Lyric Language](../id3/lyric_language.md) · [Instrument-Led](instrument_led.md)
+**Related.** [Lead Vocal](lead_vocal.md) · [Lyric Language](../id3/lyric_language.md) · [Instrument-Led](instrument_led.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

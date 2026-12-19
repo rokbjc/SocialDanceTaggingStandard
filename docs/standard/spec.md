@@ -131,6 +131,17 @@ satisfies all of the following:
   description, in `XXX`. In Vorbis comments they are the fields `OCCASION` and `CUSTOM1` to `CUSTOM10`. The Vorbis name
   of Quality is not known, so a writer MUST NOT write Quality to Vorbis comments. A column is a mirror for MediaMonkey;
   a field that the standard maps to a column keeps its own home (see **Frozen frames** and **Private fields**).
+- **The column Custom3 holds two fields.** MediaMonkey has no free column for `lead_vocal`, so Custom3 holds
+  `vocality` and `lead_vocal` as one text: the canonical name of `vocality`, a space and the canonical name of
+  `lead_vocal` (`Vocal Male`, `Feature Female`, `Scat Duet`), or the name of `vocality` alone when `lead_vocal` is
+  absent. A writer of the column MUST write that form. A reader of the column SHOULD split it at the last space
+  when the last word is a canonical name of `lead_vocal`, read such a name alone as `Vocal` with that lead, and
+  SHOULD otherwise resolve the whole text in both dimensions, since a legacy form such as `Vocal Female (featured)`
+  is an alias in each. The two `SDTS_*` fields
+  stay separate; only the column joins them.
+- **Vocality written before spec 0.3.0.** `vocality` once held who sings. A reader that finds `Male`, `Female`,
+  `Duet` or `Group` in `vocality` SHOULD read it as `vocality` `Vocal` and that value of `lead_vocal`, unless the
+  file has its own `lead_vocal`. A tool that rewrites the file SHOULD store both fields in the new form.
 - **Scales.** A writer MUST store a [scale](#scales) field in `TXXX:SDTS_*` as its plain integer, never as a star
   count or a position. An application SHOULD show a unipolar scale as half stars (stars = value / 2) and a bipolar scale as
   a position from -2 to +2 around a neutral middle (position = (value - 5) / 2), and SHOULD NOT show a bipolar

@@ -1,1 +1,87 @@
 #nullable enable
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Vocalities.VocalMale -> SocialDanceTaggingStandard.Taxonomy.Vocality!
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Vocalities.VocalGroup -> SocialDanceTaggingStandard.Taxonomy.Vocality!
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Vocalities.VocalFemale -> SocialDanceTaggingStandard.Taxonomy.Vocality!
+*REMOVED*static readonly SocialDanceTaggingStandard.Taxonomy.Vocalities.Duet -> SocialDanceTaggingStandard.Taxonomy.Vocality!
+SocialDanceTaggingStandard.Taxonomy.LeadVocal
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.<Clone>$() -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Aliases.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Aliases.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Canonical.get -> string!
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Canonical.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Code.get -> SocialDanceTaggingStandard.Taxonomy.LeadVocalCode
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Code.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Deconstruct(out SocialDanceTaggingStandard.Taxonomy.LeadVocalCode Code, out string! Canonical, out System.Collections.Generic.IReadOnlyList<string!>! Aliases, out string! Description) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Description.get -> string!
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Description.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Equals(SocialDanceTaggingStandard.Taxonomy.LeadVocal? other) -> bool
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Examples.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.Examples.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocal.LeadVocal(SocialDanceTaggingStandard.Taxonomy.LeadVocalCode Code, string! Canonical, System.Collections.Generic.IReadOnlyList<string!>! Aliases, string! Description) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.Deconstruct(out string! Value) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.Equals(SocialDanceTaggingStandard.Taxonomy.LeadVocalCode other) -> bool
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.LeadVocalCode() -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.LeadVocalCode(string! Value) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.Value.get -> string!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.Value.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.<Clone>$() -> SocialDanceTaggingStandard.Taxonomy.LeadVocalField!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.Deconstruct(out System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.LeadVocalValue>! Values, out string! RawFrame) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.Equals(SocialDanceTaggingStandard.Taxonomy.LeadVocalField? other) -> bool
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.LeadVocalField(System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.LeadVocalValue>! Values, string! RawFrame) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.RawFrame.get -> string!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.RawFrame.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.Values.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.LeadVocalValue>!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalField.Values.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Canonical.get -> string!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Deconstruct(out SocialDanceTaggingStandard.Taxonomy.LeadVocal! Term, out string! StoredValue, out SocialDanceTaggingStandard.Taxonomy.ValueOrigin Origin) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Equals(SocialDanceTaggingStandard.Taxonomy.LeadVocalValue other) -> bool
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.IsKnown.get -> bool
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.LeadVocalValue() -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.LeadVocalValue(SocialDanceTaggingStandard.Taxonomy.LeadVocal! Term, string! StoredValue, SocialDanceTaggingStandard.Taxonomy.ValueOrigin Origin = SocialDanceTaggingStandard.Taxonomy.ValueOrigin.Stored) -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Origin.get -> SocialDanceTaggingStandard.Taxonomy.ValueOrigin
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Origin.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.StoredValue.get -> string!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.StoredValue.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Term.get -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Term.init -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalView
+SocialDanceTaggingStandard.Taxonomy.LeadVocalView.Generic.get -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalView.LeadVocalView(SocialDanceTaggingStandard.Taxonomy.Dimension! dimension, string! delimiter = "; ") -> void
+SocialDanceTaggingStandard.Taxonomy.LeadVocalView.Read(string? rawFrame) -> SocialDanceTaggingStandard.Taxonomy.LeadVocalField!
+SocialDanceTaggingStandard.Taxonomy.LeadVocalView.Resolve(string! token) -> SocialDanceTaggingStandard.Taxonomy.LeadVocalValue
+SocialDanceTaggingStandard.Taxonomy.LeadVocals
+SocialDanceTaggingStandard.Taxonomy.VocabularyViews.extension(SocialDanceTaggingStandard.Taxonomy.SocialDanceVocabulary!).LeadVocal() -> SocialDanceTaggingStandard.Taxonomy.LeadVocalView!
+override SocialDanceTaggingStandard.Taxonomy.LeadVocal.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Taxonomy.LeadVocal.GetHashCode() -> int
+override SocialDanceTaggingStandard.Taxonomy.LeadVocal.ToString() -> string!
+override SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.GetHashCode() -> int
+override SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.ToString() -> string!
+override SocialDanceTaggingStandard.Taxonomy.LeadVocalField.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Taxonomy.LeadVocalField.GetHashCode() -> int
+override SocialDanceTaggingStandard.Taxonomy.LeadVocalField.ToString() -> string!
+override SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.GetHashCode() -> int
+static SocialDanceTaggingStandard.Taxonomy.CatalogAttributeDrift.Check(this SocialDanceTaggingStandard.Taxonomy.LeadVocal! c, SocialDanceTaggingStandard.Taxonomy.VocabularyTerm! t) -> System.Collections.Generic.IEnumerable<string!>!
+static SocialDanceTaggingStandard.Taxonomy.LeadVocal.operator !=(SocialDanceTaggingStandard.Taxonomy.LeadVocal? left, SocialDanceTaggingStandard.Taxonomy.LeadVocal? right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocal.operator ==(SocialDanceTaggingStandard.Taxonomy.LeadVocal? left, SocialDanceTaggingStandard.Taxonomy.LeadVocal? right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.operator !=(SocialDanceTaggingStandard.Taxonomy.LeadVocalCode left, SocialDanceTaggingStandard.Taxonomy.LeadVocalCode right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.operator ==(SocialDanceTaggingStandard.Taxonomy.LeadVocalCode left, SocialDanceTaggingStandard.Taxonomy.LeadVocalCode right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocalField.operator !=(SocialDanceTaggingStandard.Taxonomy.LeadVocalField? left, SocialDanceTaggingStandard.Taxonomy.LeadVocalField? right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocalField.operator ==(SocialDanceTaggingStandard.Taxonomy.LeadVocalField? left, SocialDanceTaggingStandard.Taxonomy.LeadVocalField? right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.operator !=(SocialDanceTaggingStandard.Taxonomy.LeadVocalValue left, SocialDanceTaggingStandard.Taxonomy.LeadVocalValue right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.operator ==(SocialDanceTaggingStandard.Taxonomy.LeadVocalValue left, SocialDanceTaggingStandard.Taxonomy.LeadVocalValue right) -> bool
+static SocialDanceTaggingStandard.Taxonomy.LeadVocals.FromTerm(SocialDanceTaggingStandard.Taxonomy.VocabularyTerm! t) -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+static SocialDanceTaggingStandard.Taxonomy.VocabularyViews.LeadVocal(this SocialDanceTaggingStandard.Taxonomy.SocialDanceVocabulary! vocab) -> SocialDanceTaggingStandard.Taxonomy.LeadVocalView!
+static readonly SocialDanceTaggingStandard.Taxonomy.DimensionIds.LeadVocal -> SocialDanceTaggingStandard.Taxonomy.DimensionId
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.All -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.LeadVocal!>!
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.ById -> System.Collections.Generic.IReadOnlyDictionary<string!, SocialDanceTaggingStandard.Taxonomy.LeadVocal!>!
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.Duet -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.Female -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.Generic -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.Group -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+static readonly SocialDanceTaggingStandard.Taxonomy.LeadVocals.Male -> SocialDanceTaggingStandard.Taxonomy.LeadVocal!
+~override SocialDanceTaggingStandard.Taxonomy.LeadVocalCode.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Taxonomy.LeadVocalValue.ToString() -> string

@@ -116,6 +116,13 @@ public static class CatalogAttributeDrift
         foreach (var m in Unexpected(t, new HashSet<string> { "parent", "examples", "description" })) yield return m;
     }
 
+    /// <summary>Drift-check one LeadVocal catalog term against its runtime term.</summary>
+    public static IEnumerable<string> Check(this LeadVocal c, VocabularyTerm t)
+    {
+        foreach (var m in List(t, "examples", c.Examples)) yield return m;
+        foreach (var m in Unexpected(t, new HashSet<string> { "examples", "description" })) yield return m;
+    }
+
     /// <summary>Drift-check one Instrumentation catalog term against its runtime term.</summary>
     public static IEnumerable<string> Check(this Instrumentation c, VocabularyTerm t)
     {

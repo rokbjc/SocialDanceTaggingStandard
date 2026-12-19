@@ -21,7 +21,20 @@ All notable changes are documented here. Format follows
   phrase (4 stars: a beginner is never caught out; 5 stars: a class can drill a figure). Floor pull belongs to
   `rating`. Tracks rated 8 to 10 for floor pull need a new value.
 
+- **Breaking:** `vocality` holds only how much of the track is sung: `Instrumental`, `Feature` or `Vocal`, with `Scat`
+  and `Spoken` as kinds of `Vocal`. Who sings is the new field `lead_vocal` (`SDTS_LEAD_VOCAL`: `Male`, `Female`,
+  `Duet`, `Group`), so a big-band track with a male vocal chorus is `Feature` and `Male` at once. The old values
+  and legacy forms (`Vocal Male`, `VXF`, `Vocal Female (featured)`) are aliases in both dimensions; a reader that
+  finds `Male`, `Female`, `Duet` or `Group` in `vocality` reads it as `Vocal` with that lead vocal.
+  `Vocalities.VocalMale`, `VocalFemale`, `VocalGroup` and `Duet` are removed; use `LeadVocals`.
+- **MediaMonkey:** the column Custom3 holds both fields as one text (`Vocal Male`, `Feature Female`), because
+  MediaMonkey has no free column. `MediaMonkeyMirror` joins them on export and splits them on import.
+  A value translator sees each part in its own field, and `WriteCanonical` and `GetCanonical` take `lead_vocal` too.
+
 ### Added
+- `lead_vocal`: the field, its vocabulary (`LeadVocals`, `Vocab.LeadVocal()`), `FieldIds.LeadVocal`,
+  `SdtsKeys.LeadVocal` and `SdtsRecord.LeadVocal`.
+- `VocalityColumn.Join` and `VocalityColumn.Split` for the text of MediaMonkey's column Custom3.
 - `ScaleKind` (`Unipolar`, `Bipolar`), `FieldMetadata.ScaleKind`, and `ScaleKind.MaxValue` and
   `ScaleKind.Position(value)` for the stars or position a stored value is shown at.
 

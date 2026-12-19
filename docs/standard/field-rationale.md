@@ -7,7 +7,7 @@ _Non-normative companion to the spec: **why** each field exists, **where** its v
 ## Worth: which fields to build, which to reconsider
 
 - **Core (build first):** `bpm`, `energy`, `genre`, `mood`, `dance`, `rating`
-- **Recommended (clear value):** `recording_origin`, `theme`, `instrumentation`, `intro_duration`, `outro_duration`, `ending_type`, `playback_start`, `playback_stop`, `recording_quality_era`, `routine`, `vocality`, `confirmation_gates`, `rhythmic_feel`
+- **Recommended (clear value):** `recording_origin`, `theme`, `instrumentation`, `intro_duration`, `outro_duration`, `ending_type`, `playback_start`, `playback_stop`, `recording_quality_era`, `routine`, `vocality`, `lead_vocal`, `confirmation_gates`, `rhythmic_feel`
 - **Optional (nice-to-have):** `danceability`, `fade_in_duration`, `fade_out_duration`, `recording_context`, `meter`, `tempo_stability`
 - **Marginal (reconsider / defer: AI-slop risk):** `instrument_led`, `lyric_language`, `song_form`
 
@@ -47,7 +47,7 @@ The reference implementation mirrors some `active` fields into MediaMonkey's fro
 |---|---|---|
 | `COMM:Songs-DB_Occasion` | Occasion | `dance` |
 | `COMM:Songs-DB_Custom1` | Custom Field 2 | `decade` (field removed: legacy data only; derive era from the year) |
-| `COMM:Songs-DB_Custom3` | Custom Field 4 \* | `vocality` |
+| `COMM:Songs-DB_Custom3` | Custom Field 4 \* | `vocality` and `lead_vocal` as one text, e.g. `Vocal Male` |
 | `COMM:Songs-DB_Custom4` | Custom Field 5 \* | `rhythmic_feel` |
 | `COMM:Songs-DB_Custom5` | Custom Field 6 | `instrumentation` |
 | `COMM:Songs-DB_Custom6` | Custom Field 7 | `song_form` ‡ |
@@ -97,7 +97,7 @@ Open discovery across DJ/dancer/tagger communities surfaced a few genuinely repe
 - **teachability / dancer-level**: beginner-suitability: predictable phrasing, clear uncomplicated rhythm.
 - **energy ARC**: start-energy / end-energy / transition, rather than the single `energy` scalar; a real WCS DJ tracks all three.
 
-Already covered (considered, no new field needed): acousticness → `instrumentation` + `recording_quality_era` + `recording_origin`; vocal-gender / artist-rotation variety → `vocality` + artist metadata.
+Already covered (considered, no new field needed): acousticness → `instrumentation` + `recording_quality_era` + `recording_origin`; vocal-gender / artist-rotation variety → `lead_vocal` + artist metadata.
 
 Out: musical key / Camelot mixing (not useful for swing+blues); crowd-response log and play-history / per-venue memory are player/session features, not portable file tags (they belong in the consumer's session model, not SDTS).
 

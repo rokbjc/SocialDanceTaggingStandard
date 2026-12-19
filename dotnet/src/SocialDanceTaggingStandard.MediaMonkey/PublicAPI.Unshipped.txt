@@ -12,3 +12,6 @@ SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyMirror.MediaMonkeyMirror(Socia
 SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns
 static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns.Open(SocialDanceTaggingStandard.Containers.ISdtsContainer! container) -> SocialDanceTaggingStandard.Sync.ISdtsKeyedSource!
 static SocialDanceTaggingStandard.MediaMonkey.MediaMonkeyColumns.KeyOf(SocialDanceTaggingStandard.TagKey column, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey?
+SocialDanceTaggingStandard.MediaMonkey.VocalityColumn
+static SocialDanceTaggingStandard.MediaMonkey.VocalityColumn.Join(string? vocality, string? leadVocal) -> string?
+static SocialDanceTaggingStandard.MediaMonkey.VocalityColumn.Split(string? column) -> (string? Vocality, string? LeadVocal)

@@ -17,8 +17,8 @@ two separate vocabularies: they share all of `core/` and differ only in their da
 
 ```
 core/                       shared MUSIC dimensions (one set, every pack reuses)
-  genre.yaml  mood.yaml  rhythmic_feel.yaml  vocality.yaml  instrumentation.yaml
-  instrument.yaml  recording_context.yaml  recording_quality_era.yaml
+  genre.yaml  mood.yaml  rhythmic_feel.yaml  vocality.yaml  lead_vocal.yaml
+  instrumentation.yaml  instrument.yaml  recording_context.yaml  recording_quality_era.yaml
   theme.yaml  song_form.yaml  credit_role.yaml  routine.yaml
 packs/<scene>/              DANCE dimension, partitioned by dance `family`
   swing/  dances.yaml  pack.yaml

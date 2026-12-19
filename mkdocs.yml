@@ -50,6 +50,7 @@ nav:
           - Sound & ensemble:
               - Genre: standard/fields/id3/genre.md
               - Vocality: standard/fields/sdts/vocality.md
+              - Lead Vocal: standard/fields/sdts/lead_vocal.md
               - Instrumentation: standard/fields/sdts/instrumentation.md
               - Instrument-Led: standard/fields/sdts/instrument_led.md
           - Recording character:
@@ -218,6 +219,7 @@ nav:
               - Mood: model/vocabulary/mood.md
           - Ensemble & voice:
               - Vocality: model/vocabulary/vocality.md
+              - Lead vocal: model/vocabulary/lead_vocal.md
               - Instrumentation: model/vocabulary/instrumentation.md
               - Instrument: model/vocabulary/instrument.md
           - Song form: model/vocabulary/song_form.md

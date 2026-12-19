@@ -62,6 +62,7 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void MoodAttrs_MatchRuntime() => AssertAttrs(Moods.All, Dim("mood"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void RhythmicFeelAttrs_MatchRuntime() => AssertAttrs(RhythmicFeels.All, Dim("rhythmic_feel"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void VocalityAttrs_MatchRuntime() => AssertAttrs(Vocalities.All, Dim("vocality"), x => x.Canonical, (x, t) => x.Check(t));
+    [Fact] public void LeadVocalAttrs_MatchRuntime() => AssertAttrs(LeadVocals.All, Dim("lead_vocal"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void InstrumentationAttrs_MatchRuntime() => AssertAttrs(Instrumentations.All, Dim("instrumentation"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void InstrumentLedAttrs_MatchRuntime() => AssertAttrs(Instruments.All, Dim("instrument"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void RecordingContextAttrs_MatchRuntime() => AssertAttrs(RecordingContexts.All, Dim("recording_context"), x => x.Canonical, (x, t) => x.Check(t));
@@ -78,6 +79,7 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void Moods_MatchRuntime() => AssertCatalog(Moods.All, Dim("mood"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void RhythmicFeels_MatchRuntime() => AssertCatalog(RhythmicFeels.All, Dim("rhythmic_feel"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void Vocalities_MatchRuntime() => AssertCatalog(Vocalities.All, Dim("vocality"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
+    [Fact] public void LeadVocals_MatchRuntime() => AssertCatalog(LeadVocals.All, Dim("lead_vocal"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void Instrumentations_MatchRuntime() => AssertCatalog(Instrumentations.All, Dim("instrumentation"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void Instruments_MatchRuntime() => AssertCatalog(Instruments.All, Dim("instrument"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void RecordingContexts_MatchRuntime() => AssertCatalog(RecordingContexts.All, Dim("recording_context"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));

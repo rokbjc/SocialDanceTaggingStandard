@@ -536,3 +536,4 @@ SocialDanceTaggingStandard.Id3.Id3File.DiscNumber.get -> int?
 SocialDanceTaggingStandard.Id3.WavFile.StoredGenres.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Id3.WavFile.TrackNumber.get -> int?
 SocialDanceTaggingStandard.Id3.WavFile.DiscNumber.get -> int?
+static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.LeadVocal -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription

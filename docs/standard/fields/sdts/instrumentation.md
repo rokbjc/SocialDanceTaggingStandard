@@ -9,7 +9,7 @@
 | **Tag** | `TXXX:SDTS_INSTRUMENTATION`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
 | **Status** | active · Sound & ensemble · SDTS-defined |
 
-The performing-ensemble format of the recording, its size tier (solo through large) and idiom. Distinct from instrument_led (which lead voice carries the track) and vocality (presence and gender of vocals): instrumentation is about the shape and weight of the whole group, not who fronts it or whether anyone sings.
+The performing-ensemble format of the recording, its size tier (solo through large) and idiom. Distinct from instrument_led (which lead voice carries the track), vocality (how much is sung) and lead_vocal (who sings): instrumentation is about the shape and weight of the whole group, not who fronts it or whether anyone sings.
 
 ## Values
 

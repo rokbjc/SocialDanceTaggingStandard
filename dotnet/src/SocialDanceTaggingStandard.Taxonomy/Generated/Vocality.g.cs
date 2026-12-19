@@ -33,37 +33,25 @@ public sealed record Vocality(VocalityCode Code, string Canonical, IReadOnlyList
 /// against the runtime <see cref="SocialDanceVocabulary"/>.</summary>
 public static class Vocalities
 {
-    /// <summary>Instrumental (<c>INS</c>): No vocals.</summary>
-    public static readonly Vocality Instrumental = new(new VocalityCode("INS"), "Instrumental", ["No Vocal"], "No vocals. Pure instrumental, no one sings through the track.") { Examples = ["Sing Sing Sing (Goodman)", "Take the A Train (Ellington instr)", "One O'Clock Jump (Basie)", "Body and Soul (Hawkins)"] };
-    /// <summary>Male (<c>VM</c>): Male vocal-led, a male singer is the main voice through most of the track.</summary>
-    public static readonly Vocality VocalMale = new(new VocalityCode("VM"), "Male", ["Vocal Male", "Vocal Male Lead", "Vocal Male (lead)", "Male Vocal", "Male Lead", "Vocal M"], "Male vocal-led, a male singer is the main voice through most of the track.") { Parent = "vocal-generic", Examples = ["Sinatra", "Elvis", "Louis Armstrong", "Big Joe Turner"] };
-    /// <summary>Female (<c>VF</c>): Female vocal-led, a female singer is the lead.</summary>
-    public static readonly Vocality VocalFemale = new(new VocalityCode("VF"), "Female", ["Vocal Female", "Vocal Female Lead", "Vocal Female (lead)", "Female Vocal", "Female Lead", "Vocal F"], "Female vocal-led, a female singer is the lead.") { Parent = "vocal-generic", Examples = ["Ella Fitzgerald", "Billie Holiday", "Peggy Lee", "Bessie Smith"] };
-    /// <summary>Group (<c>VG</c>): Several singers at once (doo-wop, harmony trio/quartet, gospel choir).</summary>
-    public static readonly Vocality VocalGroup = new(new VocalityCode("VG"), "Group", ["Vocal Group", "Vocal Ensemble", "Vocal Ensemble (Male)", "Vocal Ensemble (Female)", "Vocal Trio", "Vocal Trio (Female)", "Vocal Trio (Male)", "Vocal Quartet"], "Several singers at once (doo-wop, harmony trio/quartet, gospel choir).") { Parent = "vocal-generic", Examples = ["The Andrews Sisters", "The Ink Spots", "The Mills Brothers", "The Boswell Sisters", "The Five Satins"] };
-    /// <summary>Duet (<c>VD</c>): Two singers (M+F, M+M, or F+F) both equal vocal leads.</summary>
-    public static readonly Vocality Duet = new(new VocalityCode("VD"), "Duet", ["Vocal Duet"], "Two singers (M+F, M+M, or F+F) both equal vocal leads.") { Parent = "vocal-generic", Examples = ["Ella + Louis Armstrong duets", "Baby It's Cold Outside", "Louis Prima + Keely Smith"] };
-    /// <summary>Feature (<c>VX</c>): A largely instrumental track with a vocal part (verse/chorus) but mostly instrumental.</summary>
-    public static readonly Vocality VocalFeature = new(new VocalityCode("VX"), "Feature", ["Vocal Feature", "Vocal Male (featured)", "Vocal Female (featured)", "Vocal (featured)", "Vocal Featured", "Featured Vocal", "Vocal Cameo"], "A largely instrumental track with a vocal part (verse/chorus) but mostly instrumental.") { Parent = "vocal-generic", Examples = ["Minnie the Moocher (vocal in responses, long instrumental sections)", "St. Louis Blues (varies)"] };
-    /// <summary>Scat (<c>VS</c>): The singer uses scat instead of lyrics through the main part of the track.</summary>
-    public static readonly Vocality ScatLed = new(new VocalityCode("VS"), "Scat", ["Scat Led", "Scat Vocal", "Vocal Scat", "Vocal Male (featured as Scat)", "Vocal Female (featured as Scat)"], "The singer uses scat instead of lyrics through the main part of the track.") { Parent = "vocal-generic", Examples = ["How High the Moon (Ella scat version)", "Flat Foot Floogie (Slim Gaillard)"] };
-    /// <summary>Spoken (<c>VW</c>): The performer speaks the lyrics rather than singing them.</summary>
-    public static readonly Vocality SpokenWord = new(new VocalityCode("VW"), "Spoken", ["Spoken Word", "Talking", "Vocal Spoken"], "The performer speaks the lyrics rather than singing them.") { Parent = "vocal-generic", Examples = ["Is That All There Is? (Peggy Lee)", "Minnie the Moocher intro (Cab Calloway)", "60s R&B intros"] };
-    /// <summary>Vocal (<c>V</c>): Generic vocal, use when the specific form (Male/Female/Group/Feature/Scat/Spoken) is unknown or unspecified, or when vocality is mixed/uncertain.</summary>
-    public static readonly Vocality VocalGeneric = new(new VocalityCode("V"), "Vocal", [], "Generic vocal, use when the specific form (Male/Female/Group/Feature/Scat/Spoken) is unknown or unspecified, or when vocality is mixed/uncertain.") { Examples = ["Multi-vocal pieces with mixed M/F", "Uncertain triage cases", "Specific vocality not yet catalogued"] };
+    /// <summary>Instrumental (<c>INS</c>): No one sings or speaks through the track.</summary>
+    public static readonly Vocality Instrumental = new(new VocalityCode("INS"), "Instrumental", ["No Vocal"], "No one sings or speaks through the track.") { Examples = ["Sing Sing Sing (Goodman)", "Take the A Train (Ellington instr)", "One O'Clock Jump (Basie)", "Body and Soul (Hawkins)"] };
+    /// <summary>Vocal (<c>V</c>): Sung lyrics carry most of the track; instrumental choruses between the verses do not change that.</summary>
+    public static readonly Vocality VocalGeneric = new(new VocalityCode("V"), "Vocal", ["Male", "Female", "Duet", "Group", "Vocal Male", "Vocal Male Lead", "Vocal Male (lead)", "Male Vocal", "Male Lead", "Vocal M", "VM", "Vocal Female", "Vocal Female Lead", "Vocal Female (lead)", "Female Vocal", "Female Lead", "Vocal F", "VF", "Vocal Duet", "VD", "Vocal Group", "Vocal Ensemble", "Vocal Ensemble (Male)", "Vocal Ensemble (Female)", "Vocal Trio", "Vocal Trio (Female)", "Vocal Trio (Male)", "Vocal Quartet", "VG"], "Sung lyrics carry most of the track; instrumental choruses between the verses do not change that.") { Examples = ["Ella Fitzgerald, A-Tisket, A-Tasket", "The Andrews Sisters, Boogie Woogie Bugle Boy", "Big Joe Turner, Shake, Rattle and Roll"] };
+    /// <summary>Feature (<c>VX</c>): A mostly instrumental track with one sung part, such as a vocal chorus in a big-band arrangement.</summary>
+    public static readonly Vocality VocalFeature = new(new VocalityCode("VX"), "Feature", ["Vocal Feature", "Vocal Male (featured)", "Vocal Female (featured)", "Vocal (featured)", "Vocal Featured", "Featured Vocal", "Vocal Cameo", "VXM", "VXF"], "A mostly instrumental track with one sung part, such as a vocal chorus in a big-band arrangement.") { Examples = ["Minnie the Moocher (vocal in responses, long instrumental sections)", "St. Louis Blues (varies)"] };
+    /// <summary>Scat (<c>VS</c>): Vocal, sung mostly in scat syllables instead of lyrics.</summary>
+    public static readonly Vocality ScatLed = new(new VocalityCode("VS"), "Scat", ["Scat Led", "Scat Vocal", "Vocal Scat", "Vocal Male (featured as Scat)", "Vocal Female (featured as Scat)", "VSM", "VSF"], "Vocal, sung mostly in scat syllables instead of lyrics.") { Parent = "vocal-generic", Examples = ["How High the Moon (Ella scat version)", "Flat Foot Floogie (Slim Gaillard)"] };
+    /// <summary>Spoken (<c>VW</c>): Vocal, with the words mostly spoken instead of sung.</summary>
+    public static readonly Vocality SpokenWord = new(new VocalityCode("VW"), "Spoken", ["Spoken Word", "Talking", "Vocal Spoken", "VWM", "VWF"], "Vocal, with the words mostly spoken instead of sung.") { Parent = "vocal-generic", Examples = ["Is That All There Is? (Peggy Lee)", "Minnie the Moocher intro (Cab Calloway)"] };
 
-    /// <summary>All 9 vocality terms, in catalog order.</summary>
+    /// <summary>All 5 vocality terms, in catalog order.</summary>
     public static readonly IReadOnlyList<Vocality> All =
     [
         Instrumental,
-        VocalMale,
-        VocalFemale,
-        VocalGroup,
-        Duet,
+        VocalGeneric,
         VocalFeature,
         ScatLed,
         SpokenWord,
-        VocalGeneric,
     ];
 
     /// <summary>The generic representative for a vocality not in the catalog (null-object term).</summary>
@@ -74,14 +62,10 @@ public static class Vocalities
         new Dictionary<string, Vocality>(System.StringComparer.OrdinalIgnoreCase)
         {
             ["instrumental"] = Instrumental,
-            ["vocal-male"] = VocalMale,
-            ["vocal-female"] = VocalFemale,
-            ["vocal-group"] = VocalGroup,
-            ["duet"] = Duet,
+            ["vocal-generic"] = VocalGeneric,
             ["vocal-feature"] = VocalFeature,
             ["scat-led"] = ScatLed,
             ["spoken-word"] = SpokenWord,
-            ["vocal-generic"] = VocalGeneric,
         };
 
     /// <summary>Project a runtime term (e.g. a custom/overlay term absent from this baseline

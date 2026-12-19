@@ -43,7 +43,8 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | Field | Tag | What it does |
 |---|---|---|
 | [Genre](id3/genre.md) `genre` | `TCON` | Reason about a track's era/character, seed dance + mood expectations, and build style-coherent or deliberately-contrasting blocks. |
-| [Vocality](sdts/vocality.md) `vocality` | `TXXX:SDTS_VOCALITY` | Alternate instrumental vs vocal and male vs female leads for variety; pull instrumentals for classes/jams or vocals to draw the crowd. |
+| [Vocality](sdts/vocality.md) `vocality` | `TXXX:SDTS_VOCALITY` | Alternate instrumental and vocal tracks; pull instrumentals for classes and jams, or vocals to draw the crowd. |
+| [Lead Vocal](sdts/lead_vocal.md) `lead_vocal` | `TXXX:SDTS_LEAD_VOCAL` | Alternate male and female leads for variety, and spread duets and vocal groups through a set. |
 | [Instrumentation (Ensemble)](sdts/instrumentation.md) `instrumentation` | `TXXX:SDTS_INSTRUMENTATION` | Balance big-band 'meat' against small-combo texture and alternate ensemble size for variety. |
 | [Instrument-Led](sdts/instrument_led.md) `instrument_led` | `TXXX:SDTS_INSTRUMENT_LED` | Spot or avoid clustering similar-sounding lead instruments across a block. |
 

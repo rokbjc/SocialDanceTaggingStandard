@@ -17,8 +17,10 @@ public static class FieldIds
     public static readonly FieldId Genre = new("genre");
     /// <summary>The <c>mood</c> field, Mood. The track's emotional feel, placed on the vocabulary's Energy × Valence mood model.</summary>
     public static readonly FieldId Mood = new("mood");
-    /// <summary>The <c>vocality</c> field, Vocality. Captures whether anyone sings and in what role, instrumental versus a lead singer, an ensemble vocal, an occasional vocal feature over an otherwise instrumental track, or non-lyric voice like scat or spoken word, including the singer's gender where it applies.</summary>
+    /// <summary>The <c>vocality</c> field, Vocality. How much of the track is sung and how: instrumental, a mostly instrumental track with one sung part (Feature), or a vocal track, sung, scatted or spoken.</summary>
     public static readonly FieldId Vocality = new("vocality");
+    /// <summary>The <c>lead_vocal</c> field, Lead Vocal. Who sings the lead: one male singer, one female singer, two equal leads (Duet), or several singers together (Group).</summary>
+    public static readonly FieldId LeadVocal = new("lead_vocal");
     /// <summary>The <c>rhythmic_feel</c> field, Rhythmic Feel. The dominant rhythmic groove a dancer locks into, the pre-tempo axis (swung vs straight vs shuffle vs slow-drag) that separates two records at the same BPM and genre into different dances and floor energies.</summary>
     public static readonly FieldId RhythmicFeel = new("rhythmic_feel");
     /// <summary>The <c>instrumentation</c> field, Instrumentation (Ensemble). The performing-ensemble format of the recording, its size tier (solo through large) and idiom.</summary>
@@ -117,6 +119,7 @@ public static class FieldIds
         Genre,
         Mood,
         Vocality,
+        LeadVocal,
         RhythmicFeel,
         Instrumentation,
         InstrumentLed,

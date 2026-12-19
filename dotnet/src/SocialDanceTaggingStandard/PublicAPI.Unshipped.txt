@@ -432,3 +432,7 @@ SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStand
 SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind).Position(int value) -> double
 static SocialDanceTaggingStandard.ScaleKindExtensions.get_MaxValue(SocialDanceTaggingStandard.ScaleKind kind) -> int
 static SocialDanceTaggingStandard.ScaleKindExtensions.Position(this SocialDanceTaggingStandard.ScaleKind kind, int value) -> double
+static readonly SocialDanceTaggingStandard.FieldIds.LeadVocal -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.LeadVocal -> SocialDanceTaggingStandard.TagKey
+SocialDanceTaggingStandard.Containers.SdtsRecord.LeadVocal.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.LeadVocal.set -> void

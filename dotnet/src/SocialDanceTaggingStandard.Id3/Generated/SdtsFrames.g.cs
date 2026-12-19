@@ -14,6 +14,8 @@ public static class SdtsFrames
     public static readonly Id3UserTextDescription Dance = new("SDTS_DANCES");
     /// <summary><c>TXXX:SDTS_VOCALITY</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> field (Vocality).</summary>
     public static readonly Id3UserTextDescription Vocality = new("SDTS_VOCALITY");
+    /// <summary><c>TXXX:SDTS_LEAD_VOCAL</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.LeadVocal"/> field (Lead Vocal).</summary>
+    public static readonly Id3UserTextDescription LeadVocal = new("SDTS_LEAD_VOCAL");
     /// <summary><c>TXXX:SDTS_RHYTHMIC_FEEL</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> field (Rhythmic Feel).</summary>
     public static readonly Id3UserTextDescription RhythmicFeel = new("SDTS_RHYTHMIC_FEEL");
     /// <summary><c>TXXX:SDTS_INSTRUMENTATION</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> field (Instrumentation (Ensemble)).</summary>

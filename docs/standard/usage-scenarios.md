@@ -56,7 +56,8 @@ at 250) and genre. The command must lift the legacy columns into portable `TXXX:
 in step, and **not** clobber the confirmed BPM/genre.
 
 **Fields.** `dance`, `rhythmic_feel`, `instrumentation`, `song_form`, `instrument_led`, `theme`,
-`vocality` (the 7 mirrored fields): `bpm`/`genre` are handled outside the mirror.
+`vocality` with `lead_vocal` (the 7 mirrored columns; `Custom3` holds the last two as one text): `bpm`/`genre`
+are handled outside the mirror.
 
 ```csharp
 var options = MirrorSyncOptions.Default with

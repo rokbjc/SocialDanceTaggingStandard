@@ -13,29 +13,29 @@ namespace SocialDanceTaggingStandard.MediaMonkey;
 /// format-neutral id of the column; <see cref="MmColumns"/> holds its ID3 frame.</summary>
 public static class MmNamedColumns
 {
-    /// <summary>The column <c>COMM:Songs-DB_Occasion</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Dance"/> field (Dance).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Occasion</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.Dance"/> (Dance).</summary>
     public static readonly TagKey Occasion = new("OCCASION");
     /// <summary>The column <c>COMM:Songs-DB_Custom1</c>, which holds no field of the standard.</summary>
     public static readonly TagKey Custom1 = new("CUSTOM1");
     /// <summary>The column <c>COMM:Songs-DB_Custom2</c>, which holds no field of the standard.</summary>
     public static readonly TagKey Custom2 = new("CUSTOM2");
-    /// <summary>The column <c>COMM:Songs-DB_Custom3</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> field (Vocality).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom3</c>, which holds the fields <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> (Vocality) and <see cref="SocialDanceTaggingStandard.FieldIds.LeadVocal"/> (Lead Vocal) as one text.</summary>
     public static readonly TagKey Custom3 = new("CUSTOM3");
-    /// <summary>The column <c>COMM:Songs-DB_Custom4</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> field (Rhythmic Feel).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom4</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> (Rhythmic Feel).</summary>
     public static readonly TagKey Custom4 = new("CUSTOM4");
-    /// <summary>The column <c>COMM:Songs-DB_Custom5</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> field (Instrumentation (Ensemble)).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom5</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> (Instrumentation (Ensemble)).</summary>
     public static readonly TagKey Custom5 = new("CUSTOM5");
-    /// <summary>The column <c>COMM:Songs-DB_Custom6</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> field (Song Form).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom6</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.SongForm"/> (Song Form).</summary>
     public static readonly TagKey Custom6 = new("CUSTOM6");
-    /// <summary>The column <c>COMM:Songs-DB_Custom7</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> field (Instrument-Led).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom7</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.InstrumentLed"/> (Instrument-Led).</summary>
     public static readonly TagKey Custom7 = new("CUSTOM7");
-    /// <summary>The column <c>COMM:Songs-DB_Custom8</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> field (Recording Context).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom8</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.RecordingContext"/> (Recording Context).</summary>
     public static readonly TagKey Custom8 = new("CUSTOM8");
-    /// <summary>The column <c>COMM:Songs-DB_Custom9</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> field (Theme (Listening / Event Context)).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom9</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.Theme"/> (Theme (Listening / Event Context)).</summary>
     public static readonly TagKey Custom9 = new("CUSTOM9");
-    /// <summary>The column <c>COMM:Songs-DB_Custom10</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> field (Confirmation gates (Custom10)).</summary>
+    /// <summary>The column <c>COMM:Songs-DB_Custom10</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.ConfirmationGates"/> (Confirmation gates (Custom10)).</summary>
     public static readonly TagKey Custom10 = new("CUSTOM10");
-    /// <summary>The column <c>TXXX:Quality</c>, which holds the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingQualityEra"/> field (Recording Quality Era).</summary>
+    /// <summary>The column <c>TXXX:Quality</c>, which holds the field <see cref="SocialDanceTaggingStandard.FieldIds.RecordingQualityEra"/> (Recording Quality Era).</summary>
     public static readonly TagKey Quality = new("QUALITY");
 
     /// <summary>Every column, in data/fields.yaml order.</summary>

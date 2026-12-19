@@ -20,9 +20,14 @@ mood:
   - "`Joyful/Hot`: use `; ` → `Joyful; Hot`"
   - "writing it to `TXXX:MOOD` instead of `TMOO`, that shadows the real standard frame"
 vocality:
-  - "`Instrumental; Male`: single-valued; pick the one dominant vocality"
-  - "`(vm)`: legacy comment form; it resolves to `Male`, don't store the raw token"
-  - "`Vocals`, not canonical; use `Vocal` as the generic fallback"
+  - "`Instrumental; Vocal`: single-valued; pick the one that holds for most of the track"
+  - "`Male`: who sings is `lead_vocal`; write `Vocal` here and `Male` there"
+  - "`Vocals`, not canonical; use `Vocal`"
+lead_vocal:
+  - "`Male; Female`: single-valued; two equal leads are `Duet`"
+  - "`Group` for one lead with backing singers: the lead decides, e.g. `Female`"
+  - "`Ella Fitzgerald`: a singer's name is a credit (TMCL), not a lead-vocal category"
+  - "any value on an instrumental track: leave the field absent"
 rhythmic_feel:
   - "`Swing`: too vague; use a catalog feel like `Jazz Swing 8ths`"
   - "`Jazz Swing 8ths; Shuffle`: single-valued; one primary feel"

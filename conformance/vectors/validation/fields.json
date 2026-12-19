@@ -870,6 +870,29 @@
           "error": null
         },
         {
+          "value": "Vocal",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "Feature",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "Scat",
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    "lead_vocal": {
+      "constraints": {
+        "type": "enum",
+        "cardinality": "single"
+      },
+      "cases": [
+        {
           "value": "Female",
           "valid": true,
           "error": null
@@ -880,12 +903,12 @@
           "error": null
         },
         {
-          "value": "Group",
+          "value": "Duet",
           "valid": true,
           "error": null
         },
         {
-          "value": "Feature",
+          "value": "Group",
           "valid": true,
           "error": null
         }

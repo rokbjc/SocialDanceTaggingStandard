@@ -81,6 +81,7 @@ mood:                   { type: enum, cardinality: multi, delimiter: "; " }
 theme:                  { type: enum, cardinality: multi, delimiter: "; " }
 instrument_led:         { type: enum, cardinality: multi, delimiter: "; " }
 vocality:               { type: enum, cardinality: single }
+lead_vocal:             { type: enum, cardinality: single }
 rhythmic_feel:          { type: enum, cardinality: single }
 instrumentation:        { type: enum, cardinality: single }
 recording_context:      { type: enum, cardinality: single }

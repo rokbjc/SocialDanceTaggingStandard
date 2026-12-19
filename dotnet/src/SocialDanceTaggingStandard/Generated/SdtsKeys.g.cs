@@ -14,6 +14,8 @@ public static class SdtsKeys
     public static readonly TagKey Dance = new("SDTS_DANCES");
     /// <summary><c>SDTS_VOCALITY</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Vocality"/> field (Vocality).</summary>
     public static readonly TagKey Vocality = new("SDTS_VOCALITY");
+    /// <summary><c>SDTS_LEAD_VOCAL</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.LeadVocal"/> field (Lead Vocal).</summary>
+    public static readonly TagKey LeadVocal = new("SDTS_LEAD_VOCAL");
     /// <summary><c>SDTS_RHYTHMIC_FEEL</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.RhythmicFeel"/> field (Rhythmic Feel).</summary>
     public static readonly TagKey RhythmicFeel = new("SDTS_RHYTHMIC_FEEL");
     /// <summary><c>SDTS_INSTRUMENTATION</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Instrumentation"/> field (Instrumentation (Ensemble)).</summary>

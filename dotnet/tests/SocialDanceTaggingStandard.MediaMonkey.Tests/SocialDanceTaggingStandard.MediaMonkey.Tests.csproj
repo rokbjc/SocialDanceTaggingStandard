@@ -15,6 +15,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.MediaMonkey\SocialDanceTaggingStandard.MediaMonkey.csproj" />
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Mp4\SocialDanceTaggingStandard.Mp4.csproj" />
+    <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Taxonomy\SocialDanceTaggingStandard.Taxonomy.csproj" />
     <ProjectReference Include="..\..\src\SocialDanceTaggingStandard.Vorbis\SocialDanceTaggingStandard.Vorbis.csproj" />
     <ProjectReference Include="..\SocialDanceTaggingStandard.TestKit\SocialDanceTaggingStandard.TestKit.csproj" />
   </ItemGroup>

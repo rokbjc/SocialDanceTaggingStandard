@@ -28,6 +28,10 @@ public static class VocabularyViews
         public VocalityView Vocality() =>
             new(vocab.Dimension(DimensionIds.Vocality) ?? throw new System.InvalidOperationException(
                 "vocabulary has no 'vocality' dimension"));
+        /// <summary>Typed resolver for the lead vocal dimension.</summary>
+        public LeadVocalView LeadVocal() =>
+            new(vocab.Dimension(DimensionIds.LeadVocal) ?? throw new System.InvalidOperationException(
+                "vocabulary has no 'lead_vocal' dimension"));
         /// <summary>Typed resolver for the instrumentation dimension.</summary>
         public InstrumentationView Instrumentation() =>
             new(vocab.Dimension(DimensionIds.Instrumentation) ?? throw new System.InvalidOperationException(

@@ -14,12 +14,18 @@ namespace SocialDanceTaggingStandard.MediaMonkey;
 /// Values are moved verbatim until a taxonomy-backed <see cref="IValueTranslator"/> is supplied. Mutations are in
 /// memory until <see cref="Flush"/>.
 /// </para>
+/// <para>
+/// Custom3 holds <c>vocality</c> and <c>lead_vocal</c> as one text (<see cref="VocalityColumn"/>). The mirror joins
+/// them on export and splits the column on import; the translator sees each part in its own field. Both fields are
+/// written through <see cref="WriteCanonical"/>, and a lead vocal without a vocality is stored as a vocal track.
+/// </para>
 /// </summary>
 public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
 {
     private readonly ISdtsContainer _file;
     private readonly bool _ownsFile;
     private readonly TagMirror _inner;
+    private readonly ISdtsSource _fields;
 
     /// <summary>Bridges an already-open file.</summary>
     /// <param name="file">The open file. Its <see cref="ISdtsContainer.Format"/> picks where MediaMonkey's columns are:
@@ -42,16 +48,17 @@ public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
     {
         ArgumentNullException.ThrowIfNull(file);
 
-        ISdtsSource canonical = file.UserText;
+        ISdtsSource canonical = new VocalityColumnSource(file.UserText);
         (ISdtsSource mirror, IReadOnlyList<FieldMirror> map) = file.Format switch
         {
             TagFormat.Id3v2 => (file.Comments, MediaMonkeyFrames.Map),
-            TagFormat.Mp4 or TagFormat.VorbisComment => (canonical, MediaMonkeyNamedColumnMap.Map),
+            TagFormat.Mp4 or TagFormat.VorbisComment => (file.UserText, MediaMonkeyNamedColumnMap.Map),
             _ => throw new ArgumentException($"The container has no defined tag format: {file.Format}.", nameof(file)),
         };
 
         _file = file;
         _ownsFile = ownsFile;
+        _fields = file.UserText;
 
         // The baseline is a user-text value too, so the canonical source doubles as the state store.
         _inner = new TagMirror(
@@ -61,7 +68,7 @@ public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
             stateKey: MediaMonkeyFrames.SyncStateKey,
             map: additionalFields is { Count: > 0 } ? MirrorMap.Compose(map, additionalFields) : map,
             options: options,
-            translator: translator);
+            translator: new VocalityColumnTranslator(translator ?? IdentityValueTranslator.Instance));
     }
 
     /// <summary>Opens the MP3 <paramref name="file"/> and bridges it; the returned mirror owns and saves the file.</summary>
@@ -86,10 +93,27 @@ public sealed class MediaMonkeyMirror : ITagMirror, IDisposable
     public SyncReport Sync() => _inner.Sync();
 
     /// <inheritdoc />
-    public void WriteCanonical(string field, string? value) => _inner.WriteCanonical(field, value);
+    public void WriteCanonical(string field, string? value)
+    {
+        if (field == FieldIds.Vocality.Value)
+        {
+            _inner.WriteCanonical(field, VocalityColumn.Join(value, _fields.Get(SdtsKeys.LeadVocal)));
+        }
+        else if (field == FieldIds.LeadVocal.Value)
+        {
+            _inner.WriteCanonical(FieldIds.Vocality.Value, VocalityColumn.Join(_fields.Get(SdtsKeys.Vocality), value));
+        }
+        else
+        {
+            _inner.WriteCanonical(field, value);
+        }
+    }
 
     /// <inheritdoc />
-    public string? GetCanonical(string field) => _inner.GetCanonical(field);
+    public string? GetCanonical(string field) =>
+        field == FieldIds.Vocality.Value ? _fields.Get(SdtsKeys.Vocality)
+        : field == FieldIds.LeadVocal.Value ? _fields.Get(SdtsKeys.LeadVocal)
+        : _inner.GetCanonical(field);
 
     /// <summary>Writes the baseline back and saves the file to disk.</summary>
     public void Flush()

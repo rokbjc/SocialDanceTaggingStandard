@@ -18,6 +18,8 @@ public partial class SdtsRecord
     public IReadOnlyList<string> Dances { get => GetMulti(SdtsKeys.Dance); set => SetMulti(SdtsKeys.Dance, value); }
     /// <summary>Vocality, single-value SDTS_* string field.</summary>
     public string? Vocality { get => GetScalar(SdtsKeys.Vocality); set => SetScalar(SdtsKeys.Vocality, value); }
+    /// <summary>Lead Vocal, single-value SDTS_* string field.</summary>
+    public string? LeadVocal { get => GetScalar(SdtsKeys.LeadVocal); set => SetScalar(SdtsKeys.LeadVocal, value); }
     /// <summary>Rhythmic Feel, single-value SDTS_* string field.</summary>
     public string? RhythmicFeel { get => GetScalar(SdtsKeys.RhythmicFeel); set => SetScalar(SdtsKeys.RhythmicFeel, value); }
     /// <summary>Instrumentation (Ensemble), single-value SDTS_* string field.</summary>
@@ -75,6 +77,7 @@ public partial class SdtsRecord
         {
         [FieldIds.Dance] = SdtsKeys.Dance,
         [FieldIds.Vocality] = SdtsKeys.Vocality,
+        [FieldIds.LeadVocal] = SdtsKeys.LeadVocal,
         [FieldIds.RhythmicFeel] = SdtsKeys.RhythmicFeel,
         [FieldIds.Instrumentation] = SdtsKeys.Instrumentation,
         [FieldIds.InstrumentLed] = SdtsKeys.InstrumentLed,

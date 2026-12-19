@@ -64,6 +64,7 @@ CHIP_LABEL = {"dance_relevance": "dance", "bpm_range": "bpm", "subdivision": "su
 # Columns for the TABLE-layout (short) dimensions: between Code and Description.
 COLS = {
     "vocality": ["aliases"],
+    "lead_vocal": ["aliases"],
     "theme": ["aliases"],
     "recording_context": ["aliases"],
     "recording_quality_era": ["era", "aliases"],
@@ -94,11 +95,12 @@ TIER_LEGEND = {
 
 # Optional per-dimension explanatory note rendered under the axes legend.
 DIM_NOTE = {
-    "vocality": "Codes read as `V` (vocal) + an optional **type** (`X` featured · `S` scat · `W` "
-                "spoken · `G` group · `D` duet; omit for a plain lead) + an optional **gender suffix** "
-                "(`M` male · `F` female). So `VM` = male lead, `VX` = featured (any gender), `VXM` = "
-                "featured male, `VSF` = scat female; `V` alone is a generic vocal and `INS` is "
-                "instrumental. Gendered variants are well-formed even where no separate value exists yet.",
+    "vocality": "Codes read as `V` (vocal) + an optional **kind** (`X` featured · `S` scat · `W` spoken); "
+                "`INS` is instrumental. Who sings is the separate dimension "
+                "[Lead vocal](lead_vocal.md). The combined codes of earlier versions (`VM` male lead, `VXF` "
+                "featured female, `VSM` scat male) resolve in both dimensions.",
+    "lead_vocal": "Split from [Vocality](vocality.md) in spec 0.3.0. A combined value of earlier versions such as "
+                  "`Vocal Male` or `VXF` resolves here to who sings and in Vocality to how much is sung.",
 }
 
 
@@ -882,6 +884,7 @@ DIM_TYPES = {
     "mood": ("Mood", "Moods"),
     "rhythmic_feel": ("RhythmicFeel", "RhythmicFeels"),
     "vocality": ("Vocality", "Vocalities"),
+    "lead_vocal": ("LeadVocal", "LeadVocals"),
     "instrumentation": ("Instrumentation", "Instrumentations"),
     "instrument": ("Instrument", "Instruments"),
     "recording_context": ("RecordingContext", "RecordingContexts"),
@@ -1379,6 +1382,7 @@ ATTR_SCHEMA = {
                       ("tier", "Tier", "int"), ("bpm_range", "BpmRange", "bpm"), ("audio", "Audio", "audio"),
                       ("source", "Source", "str")],
     "vocality": [("parent", "Parent", "str"), ("examples", "Examples", "list")],
+    "lead_vocal": [("examples", "Examples", "list")],
     "instrumentation": [("size", "Size", "enum:EnsembleSize"), ("typical_genres", "TypicalGenres", "list")],
     "instrument": [("tier", "Scope", "enum:InstrumentScope"), ("parent", "Parent", "str"),
                        ("typical_examples", "TypicalExamples", "list"),

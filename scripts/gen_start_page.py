@@ -36,13 +36,14 @@ FIELD_QUESTIONS = {
     "genre": "What is it?",
     "instrument_led": "Who leads?",
     "vocality": "Does anyone sing?",
+    "lead_vocal": "Who sings?",
     "song_form": "How is it built?",
 }
 
 # Most useful to a dance DJ first: the order is an editorial choice, and a group stands where its first field stands.
 OVERVIEW_ORDER = (
     "bpm rhythmic_feel meter tempo_stability "
-    "genre vocality instrument_led instrumentation "
+    "genre vocality lead_vocal instrument_led instrumentation "
     "energy mood danceability valence "
     "theme routine "
     "song_form intro_duration ending_type playback_start playback_stop fade_out_duration outro_duration "
