@@ -16,7 +16,7 @@
     <PackageReference Include="TagLibSharp" Version="2.3.0">
       <PrivateAssets>compile</PrivateAssets>
     </PackageReference>
-    <PackageReference Update="Meziantou.Analyzer" Version="3.0.355">
+    <PackageReference Update="Meziantou.Analyzer" Version="3.0.359">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
