@@ -57,10 +57,13 @@ values:
   parent: swing
   tempo_min: 160
   tempo_max: 220
+  tempo_wide_min: 150
+  tempo_wide_max: 240
   tempo_note: Social band in beats per minute. DJs on swingdjs.dance give 160 as a low end and 180-220 as the best range.
     Swingcats calls music above 220 fast even for Balboa. Brisbane Balboa Swing says advanced dancers struggle at 230.
     Faster music is for shows, contests and experts. Brisbane keeps 150-170 for beginners, and at 120-150 some dancers
-    switch to Lindy Hop. Below about 110 the dance is Slow Balboa.
+    switch to Lindy Hop. The wide band runs from Brisbane's beginners at 150 to 240, the top level of Hot Rhythm Holiday.
+    Below about 110 the dance is Slow Balboa.
   typical_genres:
   - Big Band
   - Swing

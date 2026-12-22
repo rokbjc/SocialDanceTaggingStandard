@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/rokbjc/SocialDanceTaggingStandard/HEAD/schemas/selection-rules.schema.json",
+  "title": "SDTS selection rules (data/vocabulary/selection_rules.yaml)",
+  "description": "Map of dance id -> the tags that say whether a song suits the dance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rules"
+  ],
+  "properties": {
+    "rules": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/rule"
+      }
+    }
+  },
+  "$defs": {
+    "field": {
+      "enum": [
+        "bpm",
+        "rhythmic_feel",
+        "genre"
+      ]
+    },
+    "fields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/field"
+      },
+      "uniqueItems": true
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decides"
+      ],
+      "properties": {
+        "decides": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/field"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "first_of"
+                ],
+                "properties": {
+                  "first_of": {
+                    "$ref": "#/$defs/fields",
+                    "minItems": 2
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "helps": {
+          "$ref": "#/$defs/fields",
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

@@ -9,6 +9,13 @@ All notable changes are documented here. Format follows
 ### Changed
 - **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
   application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
+- The page of Balboa has one section "How to choose a song" in place of "How fast" and "Which music".
+
+### Added
+- `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. The
+  first rule is for Balboa.
+- The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
+  `Dance.TempoWide`. Balboa: 150–240 BPM.
 
 ## [0.5.0-beta.1] - 2026-12-19
 

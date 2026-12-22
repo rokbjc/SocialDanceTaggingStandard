@@ -25,6 +25,9 @@ VIDEO_KINDS = {"authentic": "Then", "modern": "Now"}
 TEMPO_SCALE = (40, 320)
 PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
 VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
+# (field, its role in the selection rule) -> how the line of the page starts.
+IMPORTANCE = {("bpm", "decides"): "Tempo decides.", ("rhythmic_feel", "first"): "Rhythm must fit too.",
+              ("genre", "helps"): "Genre helps."}
 YOUTUBE_LINK = re.compile(r"https://www\.youtube\.com/watch\?v=([\w-]{11})")
 
 
@@ -66,6 +69,13 @@ def tempo_chart(dance: dict, compared: list[dict]) -> list[str]:
     return [*rows, "", "</div>"]
 
 
+def core_feels(dance: dict) -> list[str]:
+    """The rhythmic feels that the vocabulary names as the core of this dance."""
+    anchored = load("feel_scenes.yaml")["feels"]
+    return [feel["canonical"] for feel in load("core/rhythmic_feel.yaml")["values"]
+            if dance["id"] in (anchored.get(feel["id"], {}).get("anchors") or [])]
+
+
 def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
     out = [f"{entry['intro']} Wikipedia: {wikipedia_link(dance['canonical'])}.", ""]
     if load(f"packs/{pack}/pack.yaml").get("validation") == REVIEW_PENDING:
@@ -100,17 +110,27 @@ def neighbours(dance: dict, entry: dict, dances: dict[str, dict]) -> list[dict]:
     return [dances[n] for n in entry["beside"]]
 
 
-def tempo(dance: dict, compared: list[dict]) -> list[str]:
-    if "tempo_min" not in dance:
-        return []
+def tempo_places(dance: dict) -> tuple[str, str]:
+    """Where the tempo of this dance is counted, and where that of a dance of the other kind is."""
     competition, social = "in ballroom competitions", "on a social floor"
-    here, elsewhere = (competition, social) if is_ballroom(dance) else (social, competition)
-    if not compared:
-        return ["## How fast", "", f"{dance['tempo_min']}–{dance['tempo_max']} beats per minute {here}.", ""]
+    return (competition, social) if is_ballroom(dance) else (social, competition)
+
+
+def tempo_comparison(dance: dict, compared: list[dict]) -> list[str]:
+    here, elsewhere = tempo_places(dance)
     note = f"Beats per minute {here}, beside dances that share music or dancers with it."
     if others := [v["canonical"] for v in compared if is_ballroom(v) != is_ballroom(dance)]:
         note += f" For {' and '.join(others)}, the numbers are those {elsewhere}."
-    return ["## How fast", "", note, "", *tempo_chart(dance, compared), ""]
+    return [note, "", *tempo_chart(dance, compared), ""]
+
+
+def tempo(dance: dict, compared: list[dict]) -> list[str]:
+    if "tempo_min" not in dance:
+        return []
+    if not compared:
+        band = f"{dance['tempo_min']}–{dance['tempo_max']} beats per minute {tempo_places(dance)[0]}."
+        return ["## How fast", "", band, ""]
+    return ["## How fast", "", *tempo_comparison(dance, compared)]
 
 
 def track_frame(track: dict) -> list[str]:
@@ -126,16 +146,50 @@ def track_frame(track: dict) -> list[str]:
             f'<figcaption markdown="span">**{name}**<br>{why}<br>{tags}</figcaption>', "</figure>"]
 
 
+def recordings(example: dict | None) -> list[str]:
+    if not example:
+        return []
+    frames = [line for track in example["tracks"] for line in track_frame(track)]
+    lead = "A recording that shows" if len(example["tracks"]) == 1 else "Recordings that show"
+    return [f"{lead} what dancers look for:", "", '<div class="sdts-videos" markdown="1">', *frames, "</div>", ""]
+
+
 def music(dance: dict, example: dict | None) -> list[str]:
-    out = []
+    out = recordings(example)
     if genres := dance.get("typical_genres"):
-        out += [f"Typical genres: {' · '.join(value_link('genre', g, DOCS_ROOT) for g in genres)}", ""]
-    if example:
-        frames = [line for track in example["tracks"] for line in track_frame(track)]
-        lead = "A recording that shows" if len(example["tracks"]) == 1 else "Recordings that show"
-        out += [f"{lead} what dancers look for:", "",
-                '<div class="sdts-videos" markdown="1">', *frames, "</div>", ""]
+        out = [f"Typical genres: {' · '.join(value_link('genre', g, DOCS_ROOT) for g in genres)}", "", *out]
     return ["## Which music", "", *out] if out else []
+
+
+def role(field: str, rule: dict) -> str | None:
+    """How much the field counts in the rule."""
+    if field in rule.get("helps", []):
+        return "helps"
+    for step in rule["decides"]:
+        if field == step:
+            return "decides"
+        if isinstance(step, dict) and field in step["first_of"]:
+            return "first" if field == step["first_of"][0] else "next"
+    return None
+
+
+def one_of(field: str, values: list[str]) -> str:
+    *others, last = [value_link(field, value, DOCS_ROOT) for value in values]
+    return f"{', '.join(others)} or {last}." if others else f"{last}."
+
+
+def how_to_choose(dance: dict, rule: dict, compared: list[dict], example: dict | None) -> list[str]:
+    """The selection rule in words, then the tempo chart and the recordings."""
+    if unworded := [f for f in ("bpm", "rhythmic_feel", "genre") if (f, role(f, rule)) not in IMPORTANCE]:
+        sys.exit(f"selection_rules.yaml: {dance['canonical']} gives {', '.join(unworded)} a role that has no page text")
+    pace = f"{dance['tempo_min']} to {dance['tempo_max']} beats a minute is comfortable."
+    if "tempo_wide_min" in dance:
+        pace += f" The dance also works from {dance['tempo_wide_min']} to {dance['tempo_wide_max']}."
+    rhythm = f"{one_of('rhythmic_feel', core_feels(dance))} If the rhythm is not tagged, look at the genre."
+    details = {"bpm": pace, "rhythmic_feel": rhythm, "genre": one_of("genre", dance["typical_genres"])}
+    lines = [f"- **{IMPORTANCE[field, role(field, rule)]}** {detail}" for field, detail in details.items()]
+    return ["## How to choose a song", "", *lines, "",
+            *(tempo_comparison(dance, compared) if compared else []), *recordings(example)]
 
 
 def in_the_tag(dance: dict, pack: str) -> list[str]:
@@ -148,12 +202,14 @@ def in_the_tag(dance: dict, pack: str) -> list[str]:
 
 
 def dance_page(dance: dict, pack: str, entry: dict, example: dict | None, dances: dict[str, dict]) -> str:
+    compared = neighbours(dance, entry, dances)
+    rule = load("selection_rules.yaml")["rules"].get(dance["id"])
     return "\n".join([
         f"# {dance['canonical']}", "",
         *introduction(dance, entry, pack),
         *videos_and_listening(entry),
-        *tempo(dance, neighbours(dance, entry, dances)),
-        *music(dance, example),
+        *(how_to_choose(dance, rule, compared, example) if rule
+          else [*tempo(dance, compared), *music(dance, example)]),
         *in_the_tag(dance, pack),
         "<!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->", ""])
 

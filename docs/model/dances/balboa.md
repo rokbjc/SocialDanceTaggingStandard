@@ -15,7 +15,7 @@ A close partner dance from Southern California in the 1930s. Partners stand ches
 
 -   **A fast beat that stays even**
 
-    The music often runs at 180 beats a minute or more. Small steps let the dancers keep up with less effort.
+    Small steps let the dancers keep up with less effort.
 
 -   **A rhythm guitar**
 
@@ -31,7 +31,11 @@ A close partner dance from Southern California in the 1930s. Partners stand ches
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 160 to 220 beats a minute is comfortable. The dance also works from 150 to 240.
+- **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era."), [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.") or [Manouche Swing](../../model/feels/manouche-swing.md "The gypsy-jazz &#x27;la pompe&#x27; rhythm-guitar technique: two or more rhythm guitars strum all four beats with an alternating down-up chop and more weight on 2 and 4, to create nonstop drive without drums."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era."), [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") or [Gypsy Jazz](../../model/vocabulary/genre.md#gypsy-jazz "A uniquely European acoustic style created by Django Reinhardt in 1930s France, fusing Roma (manouche) tradition with American jazz.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.
 
@@ -44,10 +48,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
 
 </div>
-
-## Which music
-
-Typical genres: [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Gypsy Jazz](../../model/vocabulary/genre.md#gypsy-jazz "A uniquely European acoustic style created by Django Reinhardt in 1930s France, fusing Roma (manouche) tradition with American jazz.")
 
 A recording that shows what dancers look for:
 
