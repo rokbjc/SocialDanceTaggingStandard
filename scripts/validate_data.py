@@ -462,7 +462,8 @@ def main():
     # persisted-file-formats.md asks for: modeline -> shipped schema -> version).
     overlay_schema = load_json(ROOT / "schemas" / "sdvo.schema.json")
     overlay_validator = Draft202012Validator(overlay_schema)
-    overlays = sorted(ROOT.glob("**/*.sdvo.yaml"))
+    # A folder whose name starts with a dot is not shipped; .claude/worktrees/ holds other checkouts of this repository.
+    overlays = sorted(ROOT.glob("[!.]*/**/*.sdvo.yaml"))
     if not overlays:
         errors.append("no *.sdvo.yaml instances found, the shipped example should be one")
     for path in overlays:

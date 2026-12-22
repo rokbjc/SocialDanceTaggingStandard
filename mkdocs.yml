@@ -22,6 +22,22 @@ theme:
     - scheme: slate
       toggle: { icon: material/weather-sunny, name: Light }
 
+# A group with one dance opens that dance in the menu; its own page is linked from the dance and the list of dances.
+not_in_nav: |
+  /model/vocabulary/dances/west-coast-swing/index.md
+  /model/vocabulary/dances/carolina-shag/index.md
+
+# A page that was published and then renamed keeps its old address: old file -> new file.
+plugins:
+  - search
+  - redirects:
+      redirect_maps:
+        model/dances/cha-cha-cha-ballroom.md: model/dances/cha-cha-intl.md
+        model/dances/jive-ballroom.md: model/dances/jive-intl.md
+        model/dances/rumba-ballroom.md: model/dances/rumba-intl.md
+        model/dances/samba-ballroom.md: model/dances/samba-intl.md
+        model/dances/tango-international.md: model/dances/tango-intl.md
+
 # The bar at the top of every page links here; {page} becomes the title of the page.
 extra:
   comment_form: https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page={page}
@@ -108,8 +124,6 @@ nav:
               - Charleston: model/dances/charleston.md
               - Tap Dance: model/dances/tap-dance.md
               - Electro Swing: model/dances/electro-swing.md
-              - West Coast Swing: model/dances/west-coast-swing.md
-              - Carolina Shag: model/dances/carolina-shag.md
           - Blues:
               - model/vocabulary/dances/blues/index.md
               - Blues: model/dances/blues.md
@@ -148,6 +162,8 @@ nav:
               - Son Cubano: model/dances/son-cubano.md
               - Cha-Cha-Cha: model/dances/cha-cha-cha.md
               - Mambo: model/dances/mambo.md
+          - West Coast Swing: model/dances/west-coast-swing.md
+          - Carolina Shag: model/dances/carolina-shag.md
           - Disco:
               - model/vocabulary/dances/disco/index.md
               - Hustle: model/dances/hustle.md

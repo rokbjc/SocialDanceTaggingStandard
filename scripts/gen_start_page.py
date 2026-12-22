@@ -16,7 +16,7 @@ from urllib.parse import urlsplit
 import yaml
 from _field_dimensions import backing_dimension
 from _track_picture import record_picture, track_picture
-from _vocabulary import is_current_dance, link, load, pack_file, page_pack, value_page
+from _vocabulary import is_current_dance, link, load, pack_file, value_page
 from _vocabulary import slug as term_slug
 from gen_field_docs import FIELDS_YAML, QGROUP_OF, QUESTION_GROUPS, ROOT, first_sentence, folder_for, scale_image
 from gen_field_docs import slug as group_slug
@@ -93,7 +93,7 @@ def terms(dimension: str) -> dict[str, tuple[str, str]]:
         for v in load(f"packs/{pack}/dances.yaml")["values"]:
             tempo = f"{v['tempo_min']} to {v['tempo_max']} BPM" if v.get("tempo_min") and v.get("tempo_max") else ""
             page = value_page(dimension, v) if is_current_dance(v) else (
-                f"vocabulary/{pack_file(page_pack(pack))}#dance-{term_slug(v['canonical'])}")
+                f"vocabulary/{pack_file(pack)}#dance-{term_slug(v['canonical'])}")
             found[v["canonical"]] = (page, v.get("description") or f"A dance. {tempo}".strip())
     return found
 
@@ -166,11 +166,8 @@ def dance_table(examples: list[dict], docs_root: str = "") -> str:
 @functools.cache
 def dances_by_pack() -> dict[str, list[str]]:
     """The current dances of each pack page."""
-    groups: dict[str, list[str]] = {}
-    for pack in load("manifest.yaml")["packs"]:
-        dances = [v["canonical"] for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)]
-        groups.setdefault(page_pack(pack), []).extend(dances)
-    return groups
+    return {pack: [v["canonical"] for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)]
+            for pack in load("manifest.yaml")["packs"]}
 
 
 def dance_families() -> str:

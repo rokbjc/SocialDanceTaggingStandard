@@ -22,7 +22,9 @@ All notable changes are documented here. Format follows
   The stored numbers do not change.
 - The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short
   list of facts, the start page lists the dances by family, and tables and rhythm grids fit a phone. In the menu
-  the name of a dance group opens the page of the group.
+  the name of a dance group opens the page of the group, and West Coast Swing and Carolina Shag stand beside Swing,
+  because each has its own music and events; their tags still belong to the group `Swing`. The old addresses of the
+  five renamed dance pages lead to the new pages.
 
 ## [0.5.0-beta.1] - 2026-12-19
 

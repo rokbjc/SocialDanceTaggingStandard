@@ -47,17 +47,4 @@ These styles are valid and taggable but sit **outside the primary partner-dance 
 | <a id="dance-charleston"></a>**[Charleston](../../../dances/charleston.md)** | `CH` |  | Swing | 140–220 | Hot Jazz, Stride Piano, Dixieland |
 | <a id="dance-tap-dance"></a>**[Tap Dance](../../../dances/tap-dance.md)** | `TAP` |  |  | 80–200 | Swing, Big Band, Ragtime |
 
-## Scenes of their own
-
-These dances come from swing and have their own music and events. Each is a separate pack, so an application can offer it without the others.
-
-<a id="expert-review-pending"></a>
-
-> ⚠ **Expert review pending**: the dances in this section are SDTS-authored drafts that a domain expert has not confirmed yet; treat them as a starting point, not as authoritative.
-
-| Dance | Code | Aliases | Group | Tempo (BPM) | Typical genres |
-|---|---|---|---|---|---|
-| <a id="dance-west-coast-swing"></a>**[West Coast Swing](../../../dances/west-coast-swing.md)** | `WCS` | `Westie` | Swing | 80–130 | Blues, Rhythm & Blues, Pop, Hip Hop |
-| <a id="dance-carolina-shag"></a>**[Carolina Shag](../../../dances/carolina-shag.md)** | `CAS` |  | Swing | 110–130 | Beach Music, Rhythm & Blues, Doo-wop, Soul |
-
 _Generated from [`data/vocabulary/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/data/vocabulary) by `scripts/gen_vocab_docs.py`: do not hand-edit; edit `data/vocabulary/`, then re-run this._
