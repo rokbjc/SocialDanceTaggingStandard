@@ -3290,3 +3290,404 @@
       title: SalsaVida, dance site
       url: https://www.salsavida.com/dancepedia/jive/
       read: '2026-12-22'
+
+- dance: Country Two-Step
+  place: Texas
+  start:
+    maybe: true
+    what:
+      - dance: Fox Trot
+      - outside: Waltz
+        kind: dance
+      - dance: Polka
+    text: >-
+      Sources do not agree. Many point to the foxtrot. A Texas historian says it likely starts with the waltz and other
+      dances from Europe. It is also said to be related to the polka.
+    source: [library, tpr, highways, sosebee, wikitwo]
+  then:
+    - add:
+        genre: Western Swing
+      when: late 1930s to 1950s
+      text: At Western swing dances, people dance foxtrots and simple two-steps.
+      source: [wikiwestern, highways]
+    - when: '1980'
+      text: >-
+        Until then the country two-step is mainly a Texas dance. The film Urban Cowboy makes country dancing popular far
+        beyond Texas.
+      source: [library, highways]
+  result:
+    text: A couple dance that goes around the floor in quick and slow steps.
+    source: [wikitwo]
+  fact:
+    text: >-
+      An older ballroom dance was also called the two-step. In Europe people named it after an American march, The
+      Washington Post.
+    source: [marine]
+  unsettled:
+    text: >-
+      What it grew from, and its name. A Texas dance writer, Betty Casey, is quoted as saying that the step was first
+      called a foxtrot and is wrongly called the Texas Two-Step.
+    source: [wikitwo, sosebee]
+  sources:
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/country/
+      read: '2026-12-22'
+    highways:
+      title: Texas Highways magazine
+      url: https://texashighways.com/culture/texas-two-step/
+      read: '2026-12-22'
+    tpr:
+      title: Texas Public Radio
+      url: https://www.tpr.org/arts-culture/2023-04-06/why-is-the-two-step-danced-differently-in-austin-than-in-other-parts-of-texas-and-the-u-s
+      read: '2026-12-22'
+    sosebee:
+      title: Scott Sosebee, Texas history professor
+      url: https://www.easttexashistorical.org/ath/dancin-texas-style-the-origin-of-the-texas-two-step-jan-19-2025
+      read: '2026-12-22'
+    wikitwo:
+      title: Wikipedia, two-step
+      url: https://en.wikipedia.org/wiki/Country-western_two-step
+      read: '2026-12-22'
+    wikiwestern:
+      title: Wikipedia, western dance
+      url: https://en.wikipedia.org/wiki/Country%E2%80%93western_dance
+      read: '2026-12-22'
+    marine:
+      title: United States Marine Band
+      url: https://www.marineband.marines.mil/News/Article/494880/web-exclusive-the-washington-post-turns-125
+      read: '2026-12-22'
+
+- dance: Triple Two-Step
+  place: Dallas and Fort Worth, Texas
+  start:
+    maybe: true
+    what:
+      - dance: Country Two-Step
+    text: >-
+      It can be seen as a two-step in which each slow step becomes three small ones. But one account says that the
+      cowboy two-step with triple steps is the older one.
+    source: [store, faq]
+  then:
+    - add:
+        outside: East Coast Swing
+        kind: dance
+      text: >-
+        The steps follow nearly the same rhythm as in this dance, and some moves are borrowed from swing. People often
+        call it "swing on the move".
+      source: [store]
+    - when: from the 1970s
+      text: >-
+        A dance shop page says that the dance is mainly developed around Dallas and Fort Worth and changes a lot
+        from the 1970s on.
+      source: [store]
+    - when: after 1989
+      text: More people dance it, and a country dance council adds it to its competitions.
+      source: [council]
+  result:
+    text: A dance around the floor. Twice the couple takes three small steps, then two walking steps follow.
+    source: [store]
+  unsettled:
+    text: >-
+      How old it is and which two-step came first. The names are not clear either. Some say that the Fort Worth Shuffle
+      is the same dance, others that it differs a little.
+    source: [faq, store, highways, wikitwo]
+  sources:
+    store:
+      title: The Dance Store, a dance video shop
+      url: http://www.thedancestoreonline.com/ballroom-dance-instruction/triple-two-step-free-lessons.htm
+      read: '2026-12-22'
+    faq:
+      title: Questions and answers of an old dance newsgroup
+      url: https://www.eijkhout.net/rad/dance_specific/twostep.html
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    highways:
+      title: Texas Highways magazine
+      url: https://texashighways.com/culture/texas-two-step/
+      read: '2026-12-22'
+    wikitwo:
+      title: Wikipedia, two-step
+      url: https://en.wikipedia.org/wiki/Country-western_two-step
+      read: '2026-12-22'
+
+- dance: Country Waltz
+  place: Texas and the American West
+  start:
+    when: 1800s
+    what:
+      - outside: Waltz
+        kind: dance
+    text: A dance from Europe. Settlers bring it with them to the American West.
+    source: [plains, duree]
+  then:
+    - when: before cars were common
+      text: In ranch country, cowboys dance to a fiddle. The evening usually starts with a waltz.
+      source: [craddock]
+    - add:
+        genre: Western Swing
+      when: late 1930s to 1950s
+      text: At Western swing dances, people dance "cowboy" and "Mexican" waltzes.
+      source: [wikiwestern]
+    - when: '1989'
+      text: A new country dance council takes the waltz from ballroom dancing into its competitions.
+      source: [council]
+  result:
+    text: A waltz with gliding steps that suit cowboy boots.
+    source: [wikiwestern]
+  fact:
+    text: >-
+      A cowboy held a large handkerchief in his right hand while he danced, so that he did not soil the lady's dress.
+    source: [craddock]
+  unsettled:
+    text: >-
+      When it became slower than the old waltz. The dance writer Richard Duree says once that this happened in the Old
+      West, and elsewhere that the waltz stayed quick into the 1930s.
+    source: [duree, dureewaltz]
+  sources:
+    plains:
+      title: Encyclopedia of the Great Plains, University of Nebraska
+      url: https://plainshumanities.unl.edu/encyclopedia/doc/egp.fol.014.html
+      read: '2026-12-22'
+    duree:
+      title: Richard Duree, dance writer, on the Old West
+      url: https://socalfolkdance.org/articles/dance_old_west_duree.htm
+      read: '2026-12-22'
+    dureewaltz:
+      title: Richard Duree, on the cowboy waltz
+      url: https://socalfolkdance.org/articles/cowboy_waltz_duree.htm
+      read: '2026-12-22'
+    craddock:
+      title: J. R. Craddock, in a book of Texas folklore
+      url: https://sacred-texts.com/ame/cig/cig09.htm
+      read: '2026-12-22'
+    wikiwestern:
+      title: Wikipedia, western dance
+      url: https://en.wikipedia.org/wiki/Country%E2%80%93western_dance
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+
+- dance: Country Cha-Cha
+  place: United States
+  start:
+    what:
+      - dance: Cha-Cha-Cha
+    when: 1950s
+    text: The Cuban cha-cha is popular in the United States by 1955.
+    source: [wikicha]
+  then:
+    - when: '1989'
+      text: >-
+        A new country dance council takes popular ballroom dances into its competitions. The cha-cha is one of them.
+      source: [council]
+  result:
+    text: A cha-cha danced to country music.
+    source: [bella, council]
+  unsettled:
+    text: >-
+      When and where people first danced a cha-cha to country songs. We found no source that tells it.
+    source: [council, bella]
+  sources:
+    wikicha:
+      title: Wikipedia, cha-cha-cha
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    bella:
+      title: Bella Ballroom, a dance studio
+      url: https://www.bellaballroom.com/dance-lessons/latin-dance/cha-cha/
+      read: '2026-12-22'
+
+- dance: Country Swing
+  place: United States
+  start:
+    what:
+      - dance: Lindy Hop
+    text: >-
+      The older swing dances, the Lindy Hop and the jitterbug that comes from it. Their spins and turns live on in
+      country swing.
+    source: [heikkila, outlaw, stephanie]
+  then:
+    - add:
+        genre: Western Swing
+      when: 1930s and 1940s
+      text: Dancers in western dance halls fit swing moves to Western swing music.
+      source: [heikkila, outlaw]
+    - add:
+        dance: Hustle
+      when: late 1970s
+      text: >-
+        Disco fades and country music gets popular. People come back to country dancing, and use swing and disco dances
+        such as the Hustle as a model.
+      source: [stephanie, outlaw, heikkila]
+    - add:
+        outside: East Coast Swing
+        kind: dance
+      when: '1989'
+      text: A new country dance council takes this ballroom kind of swing into its competitions.
+      source: [council]
+  result:
+    text: A swing dance for country music that stays on one spot, with turns, dips and tricks.
+    source: [library, outlaw]
+  unsettled:
+    text: >-
+      When these dances came together. One country swing teacher writes that it is hard to say when or why.
+    source: [stephanie]
+  sources:
+    heikkila:
+      title: Lori Heikkila, on the DanceFest pages
+      url: https://www.oocities.org/dancefest/Articles/CWhist.html
+      read: '2026-12-22'
+    outlaw:
+      title: Outlaw Dance, a country swing school
+      url: https://www.outlawdance.com/post/modern-country-swing
+      read: '2026-12-22'
+    stephanie:
+      title: Country Swing AZ, a teacher named Stephanie
+      url: https://countryswingaz.com/about/
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/country/
+      read: '2026-12-22'
+
+- dance: Nightclub Two-Step
+  place: California
+  start:
+    when: mid-1960s
+    text: >-
+      Buddy Schwimmer, a young dancer, wants a dance for slow love songs and makes one.
+    source: [library, council, fame]
+  then:
+    - add:
+        outside: Surfer Stomp
+        kind: dance
+      when: 1960s
+      text: Schwimmer says that one of its moves comes from this dance of simple steps to the side.
+      source: [wikinight]
+    - when: late 1990s
+      text: Country dance competitions and festivals take it in.
+      source: [dancetime, ucwdc]
+  result:
+    text: A smooth couple dance for slow songs, with side steps and small rock steps.
+    source: [dancetime, wikinight]
+  unsettled:
+    text: >-
+      When it was made. The California Swing Dance Hall of Fame says 1964, but other pages say the 1970s. One of them
+      says that Schwimmer made it together with others in crowded dance clubs.
+    source: [fame, dancetime, rounds]
+  sources:
+    library:
+      title: Library of Dance
+      url: https://libraryofdance.org/dances/nightclub
+      read: '2026-12-22'
+    council:
+      title: World Swing Dance Council
+      url: https://worldsdc.com/hall-of-fame/buddy-schwimmer-2006/
+      read: '2026-12-22'
+    fame:
+      title: California Swing Dance Hall of Fame
+      url: https://csdhof.com/hof-inductees/buddy-schwimmer
+      read: '2026-12-22'
+    wikinight:
+      title: Wikipedia, nightclub two-step
+      url: https://en.wikipedia.org/wiki/Nightclub_two_step
+      read: '2026-12-22'
+    dancetime:
+      title: DanceTime, a dance site by Pattie Wells
+      url: https://www.dancetime.com/?p=2504
+      read: '2026-12-22'
+    ucwdc:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    rounds:
+      title: A history of dance rhythms for round dancers
+      url: https://rounddancing.net/dance/articles/whererhythmshistory.html
+      read: '2026-12-22'
+
+- dance: Line Dance
+  place: United States
+  start:
+    maybe: true
+    what:
+      - outside: European folk dances
+        kind: dance
+      - outside: African dance traditions
+        kind: dance
+    text: >-
+      The first steps are not clear. Some point to folk dances that came from Europe, others to dances that enslaved
+      Africans brought to America.
+    source: [wikiline, fase, newsone]
+  then:
+    - add:
+        genre: Disco
+      when: 1970s
+      text: >-
+        Many line dances are made for disco songs. Some say that the line dance of today is born on the disco floors.
+      source: [wikiline, kool, fase]
+    - add:
+        genre: Country
+      when: 1970s and 1980s
+      text: >-
+        People line dance to country music too. New line dances are made for country songs and danced in country bars.
+      source: [wikiline, fase]
+    - when: '1992'
+      text: >-
+        Billy Ray Cyrus has a hit with Achy Breaky Heart. Its video shows a line dance, and a line dance craze follows.
+      source: [monthly, cbc]
+  result:
+    text: A dance in rows, without partners, in which everybody does the same steps over and over.
+    source: [wikiline]
+  fact:
+    text: >-
+      The Achy Breaky dance helped to sell the song. A month before the music video was on television, country clubs got
+      a video that taught the steps.
+    source: [et]
+  unsettled:
+    text: >-
+      Where and when it began. A line dance writer, Christy Lane, is quoted as saying that ten people would probably
+      give ten different answers.
+    source: [wikiline]
+  sources:
+    wikiline:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Line_dance
+      read: '2026-12-22'
+    kool:
+      title: Kool Kickers, a line dance group
+      url: https://www.koolkickerslinedancing.com/history/
+      read: '2026-12-22'
+    fase:
+      title: Fase, University of the Arts London
+      url: https://fase.arts.ac.uk/?p=844
+      read: '2026-12-22'
+    newsone:
+      title: NewsOne, on the Black history of line dancing
+      url: https://newsone.com/6047917/family-reunion-vibes-the-black-history-of-line-dancing
+      read: '2026-12-22'
+    et:
+      title: Entertainment Tonight
+      url: https://www.etonline.com/music/213498_achy_breaky_heart_by_billy_ray_cyrus_turns_25
+      read: '2026-12-22'
+    monthly:
+      title: Texas Monthly magazine
+      url: https://www.texasmonthly.com/arts-entertainment/come-dancing/
+      read: '2026-12-22'
+    cbc:
+      title: CBC, Canadian public broadcaster
+      url: https://www.cbc.ca/archives/the-achy-breaky-heart-dance-craze-of-1992-revisited-1.4873445
+      read: '2026-12-22'

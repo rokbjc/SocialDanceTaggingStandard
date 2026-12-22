@@ -39,6 +39,25 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 
 </div>
 
+## How it came about
+
+Texas
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.") <span class="sdts-recipe__outside">Waltz</span> [Polka](../../model/dances/polka.md "A lively couple dance in 2/4 that spread from Bohemia across Europe and the Americas in the nineteenth century, built on a hop-step-close pattern turned around the floor.") **?**<br>Sources do not agree. Many point to the foxtrot. A Texas historian says it likely starts with the waltz and other dances from Europe. It is also said to be related to the polka.</span>
+- **Add** <span>[Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") <span class="sdts-recipe__when">late 1930s to 1950s</span><br>At Western swing dances, people dance foxtrots and simple two-steps.</span>
+- **Mix** <span><span class="sdts-recipe__when">1980</span><br>Until then the country two-step is mainly a Texas dance. The film Urban Cowboy makes country dancing popular far beyond Texas.</span>
+- **Result** <span><span class="sdts-recipe__result">Country Two-Step</span><br>A couple dance that goes around the floor in quick and slow steps.</span>
+
+</div>
+
+**Did you know?** An older ballroom dance was also called the two-step. In Europe people named it after an American march, The Washington Post.
+
+**Not settled:** What it grew from, and its name. A Texas dance writer, Betty Casey, is quoted as saying that the step was first called a foxtrot and is wrongly called the Texas Two-Step.
+
+<small>Sources: [Library of Dance](https://www.libraryofdance.org/dances/country/) · [Texas Highways magazine](https://texashighways.com/culture/texas-two-step/) · [Texas Public Radio](https://www.tpr.org/arts-culture/2023-04-06/why-is-the-two-step-danced-differently-in-austin-than-in-other-parts-of-texas-and-the-u-s) · [Scott Sosebee, Texas history professor](https://www.easttexashistorical.org/ath/dancin-texas-style-the-origin-of-the-texas-two-step-jan-19-2025) · [Wikipedia, two-step](https://en.wikipedia.org/wiki/Country-western_two-step) · [Wikipedia, western dance](https://en.wikipedia.org/wiki/Country%E2%80%93western_dance) · [United States Marine Band](https://www.marineband.marines.mil/News/Article/494880/web-exclusive-the-washington-post-turns-125)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.

@@ -37,6 +37,26 @@ A dance in rows, without a partner. Everybody does the same short sequence of st
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European folk dances</span> <span class="sdts-recipe__outside">African dance traditions</span> **?**<br>The first steps are not clear. Some point to folk dances that came from Europe, others to dances that enslaved Africans brought to America.</span>
+- **Add** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") <span class="sdts-recipe__when">1970s</span><br>Many line dances are made for disco songs. Some say that the line dance of today is born on the disco floors.</span>
+- **Add** <span>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") <span class="sdts-recipe__when">1970s and 1980s</span><br>People line dance to country music too. New line dances are made for country songs and danced in country bars.</span>
+- **Mix** <span><span class="sdts-recipe__when">1992</span><br>Billy Ray Cyrus has a hit with Achy Breaky Heart. Its video shows a line dance, and a line dance craze follows.</span>
+- **Result** <span><span class="sdts-recipe__result">Line Dance</span><br>A dance in rows, without partners, in which everybody does the same steps over and over.</span>
+
+</div>
+
+**Did you know?** The Achy Breaky dance helped to sell the song. A month before the music video was on television, country clubs got a video that taught the steps.
+
+**Not settled:** Where and when it began. A line dance writer, Christy Lane, is quoted as saying that ten people would probably give ten different answers.
+
+<small>Sources: [Wikipedia](https://en.wikipedia.org/wiki/Line_dance) · [Kool Kickers, a line dance group](https://www.koolkickerslinedancing.com/history/) · [Fase, University of the Arts London](https://fase.arts.ac.uk/?p=844) · [NewsOne, on the Black history of line dancing](https://newsone.com/6047917/family-reunion-vibes-the-black-history-of-line-dancing) · [Entertainment Tonight](https://www.etonline.com/music/213498_achy_breaky_heart_by_billy_ray_cyrus_turns_25) · [Texas Monthly magazine](https://www.texasmonthly.com/arts-entertainment/come-dancing/) · [CBC, Canadian public broadcaster](https://www.cbc.ca/archives/the-achy-breaky-heart-dance-craze-of-1992-revisited-1.4873445)</small>
+
 ## Which music
 
 Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.")
