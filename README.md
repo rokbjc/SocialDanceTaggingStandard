@@ -202,7 +202,7 @@ values by field id (`ITagMirror.GetCanonical`), run idempotent, value-validating
 (`MigrationRunner` / `FrameMigration`), and drive the Id3 sources over an **already-open** `TagLib.Id3v2.Tag`
 (not just an `Id3File`) so its own save/locking machinery stays in control.
 
-All build on `net8.0` and are covered by .NET (xUnit) tests, including the
+All build on `net10.0` and are covered by .NET (xUnit) tests, including the
 language-neutral conformance vectors in [`conformance/`](conformance/): the cross-language contract any
 future port must satisfy.
 

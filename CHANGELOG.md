@@ -12,6 +12,8 @@ All notable changes are documented here. Format follows
   `docs/images/scales/`.
 
 ### Changed
+- **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
+  application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
 - An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.
   The stored numbers do not change.
 - The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short
