@@ -2602,3 +2602,332 @@
       title: Carnegie Hall, by the music scholar Portia Maultsby
       url: https://timeline.carnegiehall.org/genres/disco
       read: '2026-12-22'
+
+- dance: Bachata
+  place: Dominican Republic
+  start:
+    what:
+      - outside: Bolero dancing
+        kind: dance
+    text: Couples dance the bolero in a close hold. The bachata step seems to grow out of it.
+    source: [bachatawiki, salsavida]
+  then:
+    - add:
+        genre: Bachata
+      when: 1960s
+      text: People dance to this new guitar music at parties, in bars and at family gatherings.
+      source: [salsavida, bachatawiki]
+    - when: late 1990s
+      text: Dance schools abroad start to teach steps from side to side. Dominicans dance in a small square.
+      source: [bachatawiki, library]
+    - add:
+        dance: Zouk
+      when: 2000s
+      text: In Spain a new style grows, called sensual bachata. It takes flowing body moves from Brazilian zouk.
+      source: [wlrn, salsavida, bachatawiki]
+  result:
+    text: A partner dance with three steps and a tap or a hip move, now danced all over the world.
+    source: [bachatawiki, library]
+  fact:
+    text: At first the word bachata meant a backyard party with food, drink, music and dancing.
+    source: [pacini]
+  sources:
+    bachatawiki:
+      title: Wikipedia, Bachata dance
+      url: https://en.wikipedia.org/wiki/Bachata_%28dance%29
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/articles/history-of-bachata-dance-music/
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/bachata
+      read: '2026-12-22'
+    wlrn:
+      title: Wilfredo José Burgos Matos, scholar of Dominican culture
+      url: https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation
+      read: '2026-12-22'
+    pacini:
+      title: Deborah Pacini Hernandez, anthropologist
+      url: https://revista.drclas.harvard.edu/book/dominican-bachata
+      read: '2026-12-22'
+
+- genre: Bachata
+  place: Dominican Republic
+  start:
+    what:
+      - genre: Bolero
+      - genre: Son Cubano
+    text: Guitar songs from the countryside, shaped by Cuban bolero and son.
+    source: [unesco, wlrn, pacini]
+  then:
+    - when: '1962'
+      text: José Manuel Calderón records songs that are often called the first bachata records.
+      source: [wlrn, diario, controversy]
+    - add:
+        outside: Electric guitars and the güira
+        kind: other
+      text: Players bring in electric guitars. A metal scraper, the güira, takes the place of the maracas.
+      source: [pacini]
+    - when: '1990'
+      text: Juan Luis Guerra's album Bachata Rosa brings the music to listeners who looked down on it.
+      source: [pacini, wlrn]
+  result:
+    text: Guitar music about love and heartbreak, known around the world.
+    source: [wlrn, unesco]
+  fact:
+    text: For years only one radio station in the capital, Radio Guarachita, played bachata.
+    source: [pacini, wlrn]
+  unsettled:
+    text: >-
+      When it became a style of its own. Many point to the records of 1962, but the sociologist Tommy García calls those
+      boleros. García and the anthropologist Deborah Pacini Hernandez see a style of its own in the 1980s.
+    source: [controversy, diario, pacini]
+  sources:
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514
+      read: '2026-12-22'
+    wlrn:
+      title: Wilfredo José Burgos Matos, scholar of Dominican culture
+      url: https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation
+      read: '2026-12-22'
+    pacini:
+      title: Deborah Pacini Hernandez, anthropologist
+      url: https://revista.drclas.harvard.edu/book/dominican-bachata
+      read: '2026-12-22'
+    diario:
+      title: Diario Libre, José Manuel Calderón speaks
+      url: https://www.diariolibre.com/revista/musica/jose-manuel-calderon-la-bachata-es-el-unico-fenomeno-musical-con-fecha-de-nacimiento-GJ15850547
+      read: '2026-12-22'
+    controversy:
+      title: Diario Libre, on the dispute
+      url: https://diariolibre.com/revista/musica/el-origen-de-la-bachata-genera-controversia-KE15884187
+      read: '2026-12-22'
+
+- dance: Merengue
+  place: Dominican Republic
+  start:
+    maybe: true
+    what:
+      - outside: European contradance
+        kind: dance
+      - outside: African dance traditions
+        kind: other
+    text: Couples take their hold from European ballroom dances. African influences mix in.
+    source: [afropop, salsavida]
+  then:
+    - when: '1854'
+      text: A newspaper prints the word merengue. People of the time find fault with the dance.
+      source: [ministry, salsavida, acento]
+    - when: 1930s
+      text: The ruler Rafael Trujillo has merengue played at balls of the rich.
+      source: [austerlitz, afropop]
+  result:
+    text: The national dance of the Dominican Republic, danced in pairs who move in circles.
+    source: [unesco, salsavida]
+  fact:
+    text: A legend says that the step copies a wounded soldier who limped. It is folklore, not proven history.
+    source: [salsavida, library]
+  unsettled:
+    text: >-
+      Where and when it began. Some say that people knew it before 1844, but the word is first found in print in 1854.
+      The scholar Paul Austerlitz says that merengue was played all over the Caribbean in the 1800s, and people argue
+      about its link to the meringue of Haiti.
+    source: [eldia, ministry, afropop, acento]
+  sources:
+    afropop:
+      title: Paul Austerlitz, music scholar, on Afropop
+      url: https://afropop.org/articles/10658
+      read: '2026-12-22'
+    austerlitz:
+      title: Paul Austerlitz, essay on merengue
+      url: https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/dancepedia/merengue-dance/
+      read: '2026-12-22'
+    ministry:
+      title: Foreign Ministry of the Dominican Republic
+      url: https://mirex.gob.do/wp-content/uploads/2025/02/brochure_merengue.pdf
+      read: '2026-12-22'
+    acento:
+      title: Acento, Dominican newspaper
+      url: https://acento.com.do/cultura/merengue-un-ritmo-que-abrazo-la-dominicanidad-9779648.html
+      read: '2026-12-22'
+    eldia:
+      title: El Día, Dominican newspaper
+      url: https://eldia.com.do/el-merengue-dominicano/
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/vintage-merengue
+      read: '2026-12-22'
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162
+      read: '2026-12-22'
+
+- genre: Merengue
+  place: Dominican Republic
+  start:
+    maybe: true
+    what:
+      - outside: European contradance music
+        kind: genre
+      - outside: African music
+        kind: other
+    text: Dance music in three parts, like the European contradance, with African influences. Guitars lead it.
+    source: [afropop]
+  then:
+    - add:
+        outside: Accordion
+        kind: other
+      when: late 1800s
+      text: The accordion comes from Germany and takes over from the string instruments.
+      source: [afropop, eldia]
+    - add:
+        genre: Jazz
+      when: 1930s
+      text: Big bands play it with a touch of jazz, and a radio station helps to spread it.
+      source: [afropop, austerlitz]
+    - when: after 1961
+      text: Smaller bands with horns take over and play it fast.
+      source: [afropop, eldia]
+  result:
+    text: Music with a strong, steady beat from a drum and a metal scraper, led by an accordion or by horns.
+    source: [salsavida]
+  fact:
+    text: The accordion player Nico Lora made up songs about the news, so people said he was like a journalist.
+    source: [afropop]
+  sources:
+    afropop:
+      title: Paul Austerlitz, music scholar, on Afropop
+      url: https://afropop.org/articles/10658
+      read: '2026-12-22'
+    austerlitz:
+      title: Paul Austerlitz, essay on merengue
+      url: https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf
+      read: '2026-12-22'
+    eldia:
+      title: El Día, Dominican newspaper
+      url: https://eldia.com.do/el-merengue-dominicano/
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/dancepedia/merengue-dance/
+      read: '2026-12-22'
+
+- dance: Zouk
+  place: Brazil
+  start:
+    what:
+      - outside: Lambada
+        kind: dance
+    when: 1980s
+    text: A close Brazilian partner dance that becomes a craze around the world.
+    source: [council, navarro]
+  then:
+    - add:
+        outside: French Caribbean zouk
+        kind: genre
+      when: early 1990s
+      text: The lambada craze fades. Dancers carry on to slower zouk records and change their moves to fit.
+      source: [council, navarro, fox]
+    - add:
+        outside: Samba de Gafieira
+        kind: dance
+      text: Teachers in Rio make the dance easier to learn. They borrow from other Brazilian dances.
+      source: [navarro]
+    - when: '2006'
+      text: Teachers meet and vote for the name Brazilian zouk.
+      source: [council]
+  result:
+    text: A smooth partner dance with flowing body moves and rolls of the head.
+    source: [fox, council]
+  fact:
+    text: >-
+      Rio had an event called the Burial of Lambada. The first zouk teachers say that DJs were unhappy because so many
+      people wanted lambada.
+    source: [navarro]
+  unsettled:
+    text: >-
+      Where it was born and whether it is new. A council of zouk teachers names Rio, while others name Porto Seguro.
+      Some say that it is still lambada, danced to other music.
+    source: [council, fox, revista]
+  sources:
+    council:
+      title: Brazilian Zouk Dance Council
+      url: https://www.brazilianzoukcouncil.com/educational/history/origin-bzdc
+      read: '2026-12-22'
+    navarro:
+      title: Navarro, Buarque and Menegaldo, university researchers
+      url: https://seer.ufrgs.br/index.php/presenca/article/download/134784/90183
+      read: '2026-12-22'
+    fox:
+      title: Fox News
+      url: https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s
+      read: '2026-12-22'
+    revista:
+      title: Revista FT, article defending lambada
+      url: https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/
+      read: '2026-12-22'
+
+- genre: Brazilian Zouk
+  place: French Caribbean, Paris and Brazil
+  start:
+    what:
+      - outside: French Caribbean zouk
+        kind: genre
+    when: around 1980
+    text: In Paris, the band Kassav' mixes Caribbean rhythms with drum machines and synthesizers.
+    source: [redbull, fox]
+  then:
+    - when: 1980s
+      text: The new music spreads in the Caribbean and also plays on the radio in northern Brazil.
+      source: [fox]
+    - when: 1990s
+      text: Slower and more romantic zouk songs appear. It seems that they suit the dancers in Brazil well.
+      source: [discovering]
+    - add:
+        genre: Rhythm & Blues
+      text: Dancers also bring in R&B, pop and hip hop.
+      source: [wikipedia, salsavida]
+  result:
+    text: A mix for the zouk dance floor, from Caribbean zouk to pop songs and remixes by DJs.
+    source: [salsavida, revista]
+  fact:
+    text: A 1984 hit by Kassav' says in Creole that zouk is the only medicine we have.
+    source: [redbull, discovering]
+  unsettled:
+    text: >-
+      Whether this is a style of music at all. A dance blog says that Brazilian zouk is a dance without its own music.
+      We found no source that describes a Brazilian style of zouk music.
+    source: [discovering]
+  sources:
+    redbull:
+      title: Red Bull Music Academy
+      url: https://daily.redbullmusicacademy.com/2015/12/zouk-feature
+      read: '2026-12-22'
+    fox:
+      title: Fox News
+      url: https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s
+      read: '2026-12-22'
+    discovering:
+      title: Discovering Kizomba, dance blog
+      url: https://discoveringkizomba.com/zouk-caribbean-brazilian/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia, Brazilian Zouk
+      url: https://en.wikipedia.org/wiki/Brazilian_Zouk
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/dancepedia/brazilian-zouk/
+      read: '2026-12-22'
+    revista:
+      title: Revista FT, article defending lambada
+      url: https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/
+      read: '2026-12-22'

@@ -1,6 +1,6 @@
 # Bachata
 
-A partner dance from the Dominican Republic, created in the 1960s to guitar music of the same name. Partners take three steps to one side and mark the fourth beat with a tap or a hip movement, then go back. Wikipedia: [Bachata (dance)](https://en.wikipedia.org/wiki/Bachata_%28dance%29).
+Partners take three steps to one side, mark the fourth beat with a tap or a hip movement, and go back. Wikipedia: [Bachata (dance)](https://en.wikipedia.org/wiki/Bachata_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
@@ -42,6 +42,24 @@ A partner dance from the Dominican Republic, created in the 1960s to guitar musi
     The verse is calm, the chorus has a heavier beat, and then the guitar takes over. Couples stay close in the first, turn more in the second and play with their feet in the third.
 
 </div>
+
+## How it came about
+
+Dominican Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Bolero dancing</span><br>Couples dance the bolero in a close hold. The bachata step seems to grow out of it.</span>
+- **Add** <span>[Bachata (music)](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") <span class="sdts-recipe__when">1960s</span><br>People dance to this new guitar music at parties, in bars and at family gatherings.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1990s</span><br>Dance schools abroad start to teach steps from side to side. Dominicans dance in a small square.</span>
+- **Add** <span>[Zouk](../../model/dances/zouk.md "Brazilian zouk: a partner dance that evolved in 1990s Brazil from the lambada, danced to zouk and remixed pop, with flowing body waves, follower head movements and circular upper-body rotations over a slow, spread-out basic.") <span class="sdts-recipe__when">2000s</span><br>In Spain a new style grows, called sensual bachata. It takes flowing body moves from Brazilian zouk.</span>
+- **Result** <span><span class="sdts-recipe__result">Bachata</span><br>A partner dance with three steps and a tap or a hip move, now danced all over the world.</span>
+
+</div>
+
+**Did you know?** At first the word bachata meant a backyard party with food, drink, music and dancing.
+
+<small>Sources: [Wikipedia, Bachata dance](https://en.wikipedia.org/wiki/Bachata_%28dance%29) · [SalsaVida, dance website](https://www.salsavida.com/articles/history-of-bachata-dance-music/) · [Library of Dance](https://www.libraryofdance.org/dances/bachata) · [Wilfredo José Burgos Matos, scholar of Dominican culture](https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation) · [Deborah Pacini Hernandez, anthropologist](https://revista.drclas.harvard.edu/book/dominican-bachata)</small>
 
 ## How fast
 

@@ -1,6 +1,6 @@
 # Merengue
 
-The national dance of the Dominican Republic. Partners hold each other, step on every beat and turn slowly, and their bending knees make the hips swing from side to side. Wikipedia: [Merengue (dance)](https://en.wikipedia.org/wiki/Merengue_%28dance%29).
+Partners hold each other, step on every beat and turn slowly. Their bending knees make the hips swing from side to side. Wikipedia: [Merengue (dance)](https://en.wikipedia.org/wiki/Merengue_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
@@ -42,6 +42,25 @@ The national dance of the Dominican Republic. Partners hold each other, step on 
     In the second part of the song the band plays the same quick phrases again and again. They are there to keep people dancing.
 
 </div>
+
+## How it came about
+
+Dominican Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European contradance</span> <span class="sdts-recipe__outside">African dance traditions</span> **?**<br>Couples take their hold from European ballroom dances. African influences mix in.</span>
+- **Mix** <span><span class="sdts-recipe__when">1854</span><br>A newspaper prints the word merengue. People of the time find fault with the dance.</span>
+- **Mix** <span><span class="sdts-recipe__when">1930s</span><br>The ruler Rafael Trujillo has merengue played at balls of the rich.</span>
+- **Result** <span><span class="sdts-recipe__result">Merengue</span><br>The national dance of the Dominican Republic, danced in pairs who move in circles.</span>
+
+</div>
+
+**Did you know?** A legend says that the step copies a wounded soldier who limped. It is folklore, not proven history.
+
+**Not settled:** Where and when it began. Some say that people knew it before 1844, but the word is first found in print in 1854. The scholar Paul Austerlitz says that merengue was played all over the Caribbean in the 1800s, and people argue about its link to the meringue of Haiti.
+
+<small>Sources: [Paul Austerlitz, music scholar, on Afropop](https://afropop.org/articles/10658) · [Paul Austerlitz, essay on merengue](https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf) · [SalsaVida, dance website](https://www.salsavida.com/dancepedia/merengue-dance/) · [Foreign Ministry of the Dominican Republic](https://mirex.gob.do/wp-content/uploads/2025/02/brochure_merengue.pdf) · [Acento, Dominican newspaper](https://acento.com.do/cultura/merengue-un-ritmo-que-abrazo-la-dominicanidad-9779648.html) · [El Día, Dominican newspaper](https://eldia.com.do/el-merengue-dominicano/) · [Library of Dance](https://www.libraryofdance.org/dances/vintage-merengue) · [UNESCO](https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162)</small>
 
 ## How fast
 

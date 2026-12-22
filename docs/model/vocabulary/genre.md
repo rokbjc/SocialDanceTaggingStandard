@@ -290,6 +290,24 @@ Dominican guitar-based dance music descended from bolero and son, defined by a l
 |---|---|
 | **Salsa** | requinto-guitar lead and a closed four-count tap-on-four step, where Salsa is horn-and-piano (montuno) driven and locked to the eight-count clave. |
 
+**How it came about:** Dominican Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Bolero](../../model/vocabulary/genre.md#bolero "A slow, romantic Latin-American ballad born in late-19th-century Santiago de Cuba and spread across the Hispanic world by the guitar trios romanticos and orchestral crooners.") [Son Cubano](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).")<br>Guitar songs from the countryside, shaped by Cuban bolero and son.</span>
+- **Mix** <span><span class="sdts-recipe__when">1962</span><br>José Manuel Calderón records songs that are often called the first bachata records.</span>
+- **Add** <span><span class="sdts-recipe__outside">Electric guitars and the güira</span><br>Players bring in electric guitars. A metal scraper, the güira, takes the place of the maracas.</span>
+- **Mix** <span><span class="sdts-recipe__when">1990</span><br>Juan Luis Guerra's album Bachata Rosa brings the music to listeners who looked down on it.</span>
+- **Result** <span><span class="sdts-recipe__result">Bachata</span><br>Guitar music about love and heartbreak, known around the world.</span>
+
+</div>
+
+**Did you know?** For years only one radio station in the capital, Radio Guarachita, played bachata.
+
+**Not settled:** When it became a style of its own. Many point to the records of 1962, but the sociologist Tommy García calls those boleros. García and the anthropologist Deborah Pacini Hernandez see a style of its own in the 1980s.
+
+<small>Sources: [UNESCO](https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514) · [Wilfredo José Burgos Matos, scholar of Dominican culture](https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation) · [Deborah Pacini Hernandez, anthropologist](https://revista.drclas.harvard.edu/book/dominican-bachata) · [Diario Libre, José Manuel Calderón speaks](https://www.diariolibre.com/revista/musica/jose-manuel-calderon-la-bachata-es-el-unico-fenomeno-musical-con-fecha-de-nacimiento-GJ15850547) · [Diario Libre, on the dispute](https://diariolibre.com/revista/musica/el-origen-de-la-bachata-genera-controversia-KE15884187)</small>
+
 <sub>Aliases: Bachata Dominicana</sub>
 
 </details>
@@ -468,6 +486,24 @@ The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineag
 | vs | how it differs |
 |---|---|
 | **Kizomba** | it is lambada-derived with a syncopated, count-and-a body-wave groove and floating melodic phrasing, where Kizomba is Angolan semba-derived with a grounded, steady African pulse. |
+
+**How it came about:** French Caribbean, Paris and Brazil
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">French Caribbean zouk</span> <span class="sdts-recipe__when">around 1980</span><br>In Paris, the band Kassav' mixes Caribbean rhythms with drum machines and synthesizers.</span>
+- **Mix** <span><span class="sdts-recipe__when">1980s</span><br>The new music spreads in the Caribbean and also plays on the radio in northern Brazil.</span>
+- **Mix** <span><span class="sdts-recipe__when">1990s</span><br>Slower and more romantic zouk songs appear. It seems that they suit the dancers in Brazil well.</span>
+- **Add** <span>[Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.")<br>Dancers also bring in R&amp;B, pop and hip hop.</span>
+- **Result** <span><span class="sdts-recipe__result">Brazilian Zouk</span><br>A mix for the zouk dance floor, from Caribbean zouk to pop songs and remixes by DJs.</span>
+
+</div>
+
+**Did you know?** A 1984 hit by Kassav' says in Creole that zouk is the only medicine we have.
+
+**Not settled:** Whether this is a style of music at all. A dance blog says that Brazilian zouk is a dance without its own music. We found no source that describes a Brazilian style of zouk music.
+
+<small>Sources: [Red Bull Music Academy](https://daily.redbullmusicacademy.com/2015/12/zouk-feature) · [Fox News](https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s) · [Discovering Kizomba, dance blog](https://discoveringkizomba.com/zouk-caribbean-brazilian/) · [Wikipedia, Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk) · [SalsaVida, dance website](https://www.salsavida.com/dancepedia/brazilian-zouk/) · [Revista FT, article defending lambada](https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/)</small>
 
 <sub>Aliases: Zouk · Lambada-Zouk · Zouk-Lambada</sub>
 
@@ -1323,6 +1359,22 @@ The national dance music of the Dominican Republic, a fast, driving 2/4 march bu
 | vs | how it differs |
 |---|---|
 | **Bachata** | it is a fast 2/4 march on tambora and güira rather than a slower 4/4 ballad led by the requinto guitar. |
+
+**How it came about:** Dominican Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European contradance music</span> <span class="sdts-recipe__outside">African music</span> **?**<br>Dance music in three parts, like the European contradance, with African influences. Guitars lead it.</span>
+- **Add** <span><span class="sdts-recipe__outside">Accordion</span> <span class="sdts-recipe__when">late 1800s</span><br>The accordion comes from Germany and takes over from the string instruments.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.") <span class="sdts-recipe__when">1930s</span><br>Big bands play it with a touch of jazz, and a radio station helps to spread it.</span>
+- **Mix** <span><span class="sdts-recipe__when">after 1961</span><br>Smaller bands with horns take over and play it fast.</span>
+- **Result** <span><span class="sdts-recipe__result">Merengue</span><br>Music with a strong, steady beat from a drum and a metal scraper, led by an accordion or by horns.</span>
+
+</div>
+
+**Did you know?** The accordion player Nico Lora made up songs about the news, so people said he was like a journalist.
+
+<small>Sources: [Paul Austerlitz, music scholar, on Afropop](https://afropop.org/articles/10658) · [Paul Austerlitz, essay on merengue](https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf) · [El Día, Dominican newspaper](https://eldia.com.do/el-merengue-dominicano/) · [SalsaVida, dance website](https://www.salsavida.com/dancepedia/merengue-dance/)</small>
 
 <sub>Aliases: Merengue Típico · Perico Ripiao · Merengue Dominicano</sub>
 

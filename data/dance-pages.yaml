@@ -808,8 +808,7 @@
 
 - dance: Bachata
   intro: >-
-    A partner dance from the Dominican Republic, created in the 1960s to guitar music of the same name. Partners take
-    three steps to one side and mark the fourth beat with a tap or a hip movement, then go back.
+    Partners take three steps to one side, mark the fourth beat with a tap or a hip movement, and go back.
   beside: [Merengue, Salsa, Zouk]
   videos:
     modern:
@@ -831,8 +830,8 @@
 
 - dance: Merengue
   intro: >-
-    The national dance of the Dominican Republic. Partners hold each other, step on every beat and turn slowly, and
-    their bending knees make the hips swing from side to side.
+    Partners hold each other, step on every beat and turn slowly. Their bending knees make the hips swing from side to
+    side.
   beside: [Bachata, Salsa, Cha-Cha-Cha]
   videos:
     modern:
@@ -876,9 +875,7 @@
 
 - dance: Zouk
   intro: >-
-    A partner dance from Brazil that grew out of the lambada in the early 1990s, when its dancers changed to zouk
-    records from the French Caribbean. Waves run through the body, and the follower's upper body and head can move in
-    wide circles.
+    A partner dance with waves that run through the body. The follower's upper body and head can move in wide circles.
   beside: [Kizomba, Bachata, West Coast Swing]
   videos:
     modern:
