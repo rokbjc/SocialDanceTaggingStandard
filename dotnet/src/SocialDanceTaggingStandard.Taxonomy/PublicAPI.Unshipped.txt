@@ -1,1 +1,3 @@
 #nullable enable
+SocialDanceTaggingStandard.Taxonomy.Dance.TempoWide.get -> SocialDanceTaggingStandard.Taxonomy.BpmRange?
+SocialDanceTaggingStandard.Taxonomy.Dance.TempoWide.init -> void

@@ -1393,6 +1393,7 @@ ATTR_SCHEMA = {
     "dances": [("tradition", "Tradition", "enum:DanceTradition"), ("family", "Family", "str"),
                ("parent", "Parent", "str"),
                (("tempo_min", "tempo_max"), "Tempo", "tempo"),  # one tempo band, like genre/feel BpmRange
+               (("tempo_wide_min", "tempo_wide_max"), "TempoWide", "tempo"),
                ("typical_genres", "TypicalGenres", "list"), ("meter", "Meter", "str"),
                ("disambiguation", "Disambiguation", "str"), ("tempo_note", "TempoNote", "str"),
                ("replaced_by", "ReplacedBy", "str")],

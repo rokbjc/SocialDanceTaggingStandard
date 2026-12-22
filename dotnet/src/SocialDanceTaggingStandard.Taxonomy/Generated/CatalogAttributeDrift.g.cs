@@ -201,11 +201,13 @@ public static class CatalogAttributeDrift
         foreach (var m in Scalar(t, "parent", c.Parent)) yield return m;
         foreach (var m in Scalar(t, "tempo_min", c.Tempo?.Min.ToString())) yield return m;
         foreach (var m in Scalar(t, "tempo_max", c.Tempo?.Max.ToString())) yield return m;
+        foreach (var m in Scalar(t, "tempo_wide_min", c.TempoWide?.Min.ToString())) yield return m;
+        foreach (var m in Scalar(t, "tempo_wide_max", c.TempoWide?.Max.ToString())) yield return m;
         foreach (var m in List(t, "typical_genres", c.TypicalGenres)) yield return m;
         foreach (var m in Scalar(t, "meter", c.Meter)) yield return m;
         foreach (var m in Scalar(t, "disambiguation", c.Disambiguation)) yield return m;
         foreach (var m in Scalar(t, "tempo_note", c.TempoNote)) yield return m;
         foreach (var m in Scalar(t, "replaced_by", c.ReplacedBy)) yield return m;
-        foreach (var m in Unexpected(t, new HashSet<string> { "tradition", "family", "parent", "tempo_min", "tempo_max", "typical_genres", "meter", "disambiguation", "tempo_note", "replaced_by", "description" })) yield return m;
+        foreach (var m in Unexpected(t, new HashSet<string> { "tradition", "family", "parent", "tempo_min", "tempo_max", "tempo_wide_min", "tempo_wide_max", "typical_genres", "meter", "disambiguation", "tempo_note", "replaced_by", "description" })) yield return m;
     }
 }

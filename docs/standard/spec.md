@@ -276,8 +276,14 @@ meaningful axis for it).
   dance (the ballroom pack: WDSF/WDC), the band is that competition tempo, recorded in the dance's
   `tempo_note`, and is narrower than social practice (a social Quickstep at 196 BPM is outside the
   200–208 band and still a Quickstep). A dance band serves to rank or to warn (the rule is
-  in [Conformance](#conformance)). A second, social band is not defined; adding
-  a field later is non-breaking.
+  in [Conformance](#conformance)), or to group search results by a
+  [selection rule](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/vocabulary/selection_rules.yaml);
+  it never changes the `dance` field. A second, social band for such a dance is not defined; adding a field later is
+  non-breaking.
+- **The wide band.** A dance may also carry `tempo_wide_min`/`tempo_wide_max` (Balboa: 150–240): the tempos at which it
+  can still be danced, though not in comfort for everyone. It holds the comfort band, and here a range that a source
+  gives for beginners or for its top level does count. The `tempo_note` names the source; a dance without a source has
+  no wide band. The warning in [Conformance](#conformance) reads the comfort band only.
 - The bands are guidance owned by the SDTS baseline vocabulary; a deployment that wants a tighter or looser band
   applies a [vocabulary customization](../model/vocabulary/README.md), not a spec change. The only hard
   tempo bound is the global `bpm` envelope (`min`/`max`) in `validation/fields.json`.

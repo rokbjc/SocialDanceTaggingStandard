@@ -31,7 +31,7 @@ contain breaking changes (SemVer §4), pin an exact version if you need stabilit
 
 | Bump | Change |
 |------|--------|
-| minor (additive) | add a term or an alias |
+| minor (additive) | add a term, an alias, an optional attribute of a term or a selection rule |
 | major (breaking) | remove/rename a canonical term, or change what an existing term means |
 
 ## Deprecation: mark, don't delete

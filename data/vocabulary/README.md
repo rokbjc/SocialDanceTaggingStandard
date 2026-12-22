@@ -83,6 +83,11 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
   belongs to each choreography has no band: `Line Dance`, where the `routine` names the sequence. The
   ballroom pack records the WDSF/WDC competition tempo, which is narrower than social practice; its
   `tempo_note` says so.
+- **`tempo_wide_min`/`tempo_wide_max` is optional**: the tempos at which the dance can still be danced, wider than the
+  comfortable band. A dance gets it only with a source in `tempo_note`.
+- **`selection_rules.yaml` says which tags show that a song suits a dance**, and how much each one counts. It names
+  fields and never repeats a value of the dance. A dance without a rule has no entry; the header of the file explains
+  the keys.
 - **`tier` on a rhythmic feel ranks it inside its cluster** (1 = the general feel). The 13 feels without
   one have no general parent in their cluster (the Latin, Brazilian, tango, march and waltz feels), so
   `feel_scenes.yaml` ranks them per dance scene; the validator requires every feel to have a tier or a

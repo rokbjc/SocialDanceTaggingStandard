@@ -1,0 +1,17 @@
+# HAND-MAINTAINED: which tags say that a song suits a dance. Keys: rules: {<dance id>: {decides, helps}}.
+# Checked against schemas/selection-rules.schema.json. Consumed by scripts/gen_dance_pages.py.
+#
+# A rule names fields, never values. Each field answers yes, no or unknown; a missing tag is unknown.
+# - `bpm`: yes inside tempo_min/tempo_max or tempo_wide_min/tempo_wide_max of the dance; a song that only the wide band
+#   holds ranks lower. Unknown when only half or double the BPM lies in tempo_min/tempo_max and no person has confirmed the
+#   BPM. Otherwise no.
+# - `rhythmic_feel`: yes for a feel whose `anchors` in feel_scenes.yaml name the dance, otherwise no.
+# - `genre`: yes for one of the typical_genres of the dance, unknown for one with the same top ancestor, otherwise no.
+#
+# `decides`: a no from any entry means that the song does not fit. `first_of` takes the answer of the first field that says
+# yes or no. `helps` only ranks: a yes puts the song higher, and a no there changes nothing. A field may stand in both.
+# Tempo alone never makes a song fit: the rhythm or the genre must also say yes. A rule never writes or removes a dance.
+rules:
+  balboa:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]

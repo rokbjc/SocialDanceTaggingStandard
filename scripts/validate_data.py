@@ -7,8 +7,10 @@ typical_song_forms, and typical_rhythmic_feels entry must name a canonical of th
 (see typical_reference_errors), and every review flag must be one the docs can render (see
 validation_marker_errors), and every parent must name a term of its dimension (see parent_errors), and
 every dance colour must be its own and readable on the dark theme (see dance_colour_errors), and every
-rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors). data/origins.yaml must also name
-current dances and genres and a source for every text (see _origins.origin_errors).
+rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors), and every wide tempo band must hold
+the comfortable one (see wide_tempo_errors), and every selection rule must read data that its dance has
+(see selection_rule_errors).
+data/origins.yaml must also name current dances and genres and a source for every text (see _origins.origin_errors).
 
 Runs locally and in CI. Usage: python scripts/validate_data.py
 Requires: pyyaml, jsonschema  (pip install pyyaml jsonschema)
@@ -297,6 +299,44 @@ def feel_rank_errors(terms: list[tuple[str, str, dict]], feel_scenes: dict) -> l
     return errors
 
 
+def wide_tempo_errors(terms: list[tuple[str, str, dict]]) -> list[str]:
+    """Report every wide tempo band that is incomplete or does not reach beyond the comfortable band it surrounds."""
+    errors = []
+    for source, dimension, term in terms:
+        wide = (term.get("tempo_wide_min"), term.get("tempo_wide_max"))
+        if dimension != "dances" or wide == (None, None):
+            continue
+        comfortable = (term.get("tempo_min"), term.get("tempo_max"))
+        where = f"{source}: dance '{term.get('id')}'"
+        if not all(isinstance(bpm, int) for bpm in (*wide, *comfortable)):
+            errors.append(f"{where} needs tempo_min, tempo_max, tempo_wide_min and tempo_wide_max as whole numbers")
+        elif not (wide[0] <= comfortable[0] and comfortable[1] <= wide[1] and wide != comfortable):
+            errors.append(f"{where} wide tempo {wide} must hold the comfortable tempo {comfortable} and reach beyond it")
+    return errors
+
+
+def selection_rule_errors(terms: list[tuple[str, str, dict]], rules: dict, feel_scenes: dict) -> list[str]:
+    """Report every selection rule whose dance does not exist, is a group or retired, or lacks what the rule reads."""
+    dances = {term.get("id"): term for _, dimension, term in terms if dimension == "dances"}
+    anchored = {dance for feel in feel_scenes.values() for dance in feel.get("anchors") or []}
+    errors = []
+    for dance_id, rule in rules.items():
+        where = f"selection_rules.yaml: '{dance_id}'"
+        dance = dances.get(dance_id)
+        if dance is None or "family" not in dance or dance.get("deprecated"):
+            errors.append(f"{where} is not a current dance with steps of its own")
+            continue
+        read = set(rule.get("helps", []))
+        for step in rule["decides"]:
+            read |= set(step["first_of"]) if isinstance(step, dict) else {step}
+        sources = {"bpm": ("tempo_min", "tempo_min" in dance),
+                   "genre": ("typical_genres", bool(dance.get("typical_genres"))),
+                   "rhythmic_feel": ("anchor in feel_scenes.yaml", dance_id in anchored)}
+        errors += [f"{where} reads {field}, but the dance has no {source}"
+                   for field, (source, present) in sources.items() if field in read and not present]
+    return errors
+
+
 def _grouping_declaration_errors(source: str, attribute: str, keys: list, labels: dict, terms: list[dict],
                                  exempt: set[str]) -> list[str]:
     """Report a grouping whose keys, labels and term filings disagree.
@@ -440,18 +480,21 @@ def main():
     errors += parent_errors(vocabulary_terms)
     errors += dance_colour_errors(vocabulary_terms)
     errors += grouping_errors(load_yaml(VOCAB / "manifest.yaml"))
-    errors += feel_rank_errors(vocabulary_terms, load_yaml(VOCAB / "feel_scenes.yaml").get("feels") or {})
+    feel_scenes = load_yaml(VOCAB / "feel_scenes.yaml").get("feels") or {}
+    errors += feel_rank_errors(vocabulary_terms, feel_scenes)
+    errors += wide_tempo_errors(vocabulary_terms)
 
     fields_doc = load_yaml(ROOT / "data" / "fields.yaml")
     invalid_doc = load_yaml(ROOT / "data" / "field-invalid-examples.yaml") or {}
     constraints_doc = load_yaml(ROOT / "data" / "field-constraints.yaml") or {}
-
+    selection_doc = load_yaml(VOCAB / "selection_rules.yaml") or {}
     origins_doc = load_yaml(ROOT / "data" / "origins.yaml") or []
 
     targets = [
         (fields_doc, "fields.schema.json"),
         (invalid_doc, "field-invalid-examples.schema.json"),
         (constraints_doc, "field-constraints.schema.json"),
+        (selection_doc, "selection-rules.schema.json"),
         (origins_doc, "origins.schema.json"),
     ]
     for data, schema_name in targets:
@@ -460,6 +503,8 @@ def main():
         for err in sorted(validator.iter_errors(data), key=str):
             loc = "/".join(str(p) for p in err.absolute_path) or "(root)"
             errors.append(f"{schema_name} @ {loc}: {err.message}")
+    if Draft202012Validator(load_json(ROOT / "schemas" / "selection-rules.schema.json")).is_valid(selection_doc):
+        errors += selection_rule_errors(vocabulary_terms, selection_doc["rules"], feel_scenes)
 
     if not any(error.startswith("origins.schema.json") for error in errors):
         errors += origin_errors(origins_doc, vocabulary_terms, load_yaml(ROOT / "data" / "dance-pages.yaml"))
