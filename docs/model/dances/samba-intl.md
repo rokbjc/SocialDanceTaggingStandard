@@ -1,6 +1,6 @@
 # Samba (Intl)
 
-The ballroom form of a Brazilian dance. Couples travel around the floor, and a soft bend and stretch of the knees gives the dance its bounce. Wikipedia: [Samba (ballroom dance)](https://en.wikipedia.org/wiki/Samba_%28ballroom_dance%29).
+Couples travel around the floor, and a soft bend and stretch of the knees gives the dance its bounce. Wikipedia: [Samba (ballroom dance)](https://en.wikipedia.org/wiki/Samba_%28ballroom_dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -37,6 +37,26 @@ The ballroom form of a Brazilian dance. Couples travel around the floor, and a s
     Each drum plays its own pattern, and the layers keep the music moving. Couples move on around the room, counter-clockwise.
 
 </div>
+
+## How it came about
+
+Paris and England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Maxixe</span> <span class="sdts-recipe__when">before 1914</span><br>A Brazilian couple dance that is popular in Europe before the First World War. Many movements of the ballroom samba are thought to come from it.</span>
+- **Add** <span><span class="sdts-recipe__outside">Brazilian samba</span> <span class="sdts-recipe__when">1922</span><br>The dancer Duque brings the newer samba from Brazil to Paris. A Paris dance magazine prints lessons, and says that it recalls the maxixe but has new steps.</span>
+- **Add** <span><span class="sdts-recipe__outside">English dance teachers</span> <span class="sdts-recipe__when">1940s</span><br>American teachers show a samba to teachers in London about the end of the Second World War. In 1947 it goes into the first English list of Latin dances.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1960s</span><br>The champion Walter Laird and his partner Lorraine develop the competition dance.</span>
+- **Result** <span><span class="sdts-recipe__result">Samba (Intl)</span><br>A ballroom dance that travels around the floor, with a bounce from bending and straightening the knees.</span>
+
+</div>
+
+**Did you know?** The British Princess Margaret loved to dance the samba. Soon it was very popular in London and other cities.
+
+**Not settled:** Who made samba a ballroom dance, and when it came to England. One account credits Duque and his partner Gaby in Paris, another credits British teachers. Some say it reached England in the 1930s, others about 1945.
+
+<small>Sources: [Frances Rust, sociologist, thesis of 1968](https://repository.royalholloway.ac.uk/file/2187f0ed-7fb5-499a-b448-54c0bff01523/1/10098156.pdf) · [Library of Dance](https://www.libraryofdance.org/dances/samba/) · [Dansons, Paris dance magazine, August 1922](https://www.libraryofdance.org/manuals/1922-Peters-Dansons-12_%28CND%29.pdf) · [Imperial Society of Teachers of Dancing](https://www.istd.org/dance/dance-genres/latin-american/) · [Rachelle Stretch, Dance Today](https://archives.dance/2013/01/perfect-10-the-samba-by-rachelle-stretch/) · [John Sweeney, jive teacher](https://modernjive.com/history/history3.html) · [Wikipedia on ballroom samba](https://en.wikipedia.org/wiki/Samba_%28ballroom%29) · [Paul F. Clifford, notes on samba](https://www.oocities.org/sd_au/samba/sambanotes1.html) · [SalsaVida, dance site](https://www.salsavida.com/dancepedia/ballroom-samba/) · [Early Dance Circle](https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/)</small>
 
 ## How fast
 

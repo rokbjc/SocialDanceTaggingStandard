@@ -1,6 +1,6 @@
 # Rumba (Intl)
 
-A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in one place, and the hips move as the weight settles after each step. Wikipedia: [Ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba).
+A slow and romantic dance. Partners stay almost in one place, and the hips move as the weight settles after each step. Wikipedia: [Ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -41,6 +41,25 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
     The voice or melody often takes long lines over the rhythm. Arms and body can stretch with it while the feet keep to the beat.
 
 </div>
+
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">American square rumba</span> <span class="sdts-recipe__when">by 1934</span><br>A rumba from the United States, stepped in a box shape. London teachers take it up, among them Pierre.</span>
+- **Add** <span><span class="sdts-recipe__outside">Cuban bolero-son</span> <span class="sdts-recipe__when">1947 and 1948</span><br>Pierre visits Cuba and learns that Cubans start on another beat. Back in London he and his partner Doris Lavelle teach the Cuban way.</span>
+- **Mix** <span><span class="sdts-recipe__when">1955</span><br>English teachers at last agree on their official steps, with the rumba danced the Cuban way.</span>
+- **Result** <span><span class="sdts-recipe__result">Rumba (Intl)</span><br>A slow competition dance. With each step the hips settle over the foot that carries the weight.</span>
+
+</div>
+
+**Did you know?** In places like Germany the box rumba held on much longer. The fight between teachers got a name, the Rumba War.
+
+**Not settled:** Where the box rumba came from. Most accounts call it American. A dance magazine says that Pierre made it himself, after he saw Cubans and other immigrants dance in Paris in the 1920s.
+
+<small>Sources: [Wikipedia on Pierre](https://en.wikipedia.org/wiki/Monsieur_Pierre) · [Richard Powers, dance historian](https://www.richardpowers.com/english-ballroom-style) · [Alison Gallagher-Hughes, Dance Today](https://archives.dance/2012/12/perfect-10-the-rumba-by-alison-gallagher-hughes/) · [Wikipedia on ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba) · [Sandi and Dan Finch, round dance teachers](https://rounddancing.net/dance/articles/guest/finch/historylatinrhythms.html) · [Wikipedia on Dimitri Petrides](https://en.wikipedia.org/wiki/Dimitri_Petrides) · [Frances Rust, sociologist, thesis of 1968](https://repository.royalholloway.ac.uk/file/2187f0ed-7fb5-499a-b448-54c0bff01523/1/10098156.pdf)</small>
 
 ## How fast
 

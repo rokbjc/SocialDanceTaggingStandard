@@ -1,6 +1,6 @@
 # Cha-Cha (Intl)
 
-The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip movement and three quick steps at the end of each bar. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
+A lively competition dance, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip movement and three quick steps at the end of each bar. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -41,6 +41,24 @@ The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings
     Competition music stays between 120 and 128 beats a minute. Couples can use the steps they practised without a change of speed.
 
 </div>
+
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-recipe__when">early 1950s</span><br>A new dance in Cuba, with three quick steps. The London teacher Pierre and his partner Doris Lavelle see it there.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1952</span><br>They bring the rhythm and several new figures back to London and teach it as a new dance.</span>
+- **Mix** <span><span class="sdts-recipe__when">by 1955</span><br>A London teachers' society adds it to the four Latin dances that it already teaches.</span>
+- **Add** <span><span class="sdts-recipe__outside">Competition dancers</span> <span class="sdts-recipe__when">1960s</span><br>Walter Laird and other leading dancers develop it further. His book of the steps is still in use.</span>
+- **Result** <span><span class="sdts-recipe__result">Cha-Cha (Intl)</span><br>The competition cha-cha, with sharper movements and showier arms than the dance it came from.</span>
+
+</div>
+
+**Not settled:** The year of the trip to Cuba. Two accounts say 1952. Wikipedia lists trips in 1951 and 1953, and warns that the dates in Doris Lavelle's own book are not right.
+
+<small>Sources: [Marianka Swain, Dance Today](https://archives.dance/2013/02/perfect-10-the-cha-cha-cha-by-marianka-swain/) · [Wikipedia on Pierre](https://en.wikipedia.org/wiki/Monsieur_Pierre) · [Wikipedia on the cha-cha-cha](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29) · [Round Dancing, a dance teachers' article](https://rounddancing.net/dance/articles/guest/finch/guapacha.html) · [John Sweeney, jive teacher](https://modernjive.com/history/history3.html) · [Wikipedia on ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba)</small>
 
 ## How fast
 

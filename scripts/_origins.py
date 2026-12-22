@@ -20,7 +20,7 @@ KIND_WORDS = {"dance": "dance", "genre": "music"}
 DIMENSIONS = {"dance": "dances", "genre": "genre"}
 # Vocabulary files whose values may still lack an entry; a complete file leaves the set.
 UNFINISHED = {*(f"packs/{pack}/dances.yaml" for pack in (
-    "ballroom", "country")),
+    "country",)),
     "core/genre.yaml"}
 HISTORY = re.compile(r"\b(?:1[5-9]|20)\d\d|\bcentur(?:y|ies)\b", re.IGNORECASE)
 

@@ -41,6 +41,26 @@ A dance to Spanish march music that plays with the theatre of the bullfight. The
 
 </div>
 
+## How it came about
+
+France
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Paso Doble (music)](../../model/vocabulary/genre.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).")<br>Spanish march music, later also played at bullfights.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1920s</span><br>French dance books describe a simple walking dance to it, with short steps, one to every beat.</span>
+- **Add** <span><span class="sdts-recipe__outside">Bullfight shows</span> <span class="sdts-recipe__when">by the 1930s</span><br>French teachers and dancers turn it into a drama. The leader is the bullfighter, the follower his cape.</span>
+- **Add** <span><span class="sdts-recipe__outside">English dance teachers</span> <span class="sdts-recipe__when">1947</span><br>Pierre brings it from Paris to Britain. He and colleagues put it on the first English list of Latin dances.</span>
+- **Result** <span><span class="sdts-recipe__result">Paso Doble</span><br>A proud, dramatic competition dance that acts out a bullfight.</span>
+
+</div>
+
+**Did you know?** One tune, "España cañí", is the usual music. It has breaks where the dancers strike a pose and hold it.
+
+**Not settled:** Whether the dance began in France or in Spain. Some French scholars say France, but Spain had this march music long before. A London dance book of 1926 says that the dance was popular in Spain long before the First World War.
+
+<small>Sources: [Wikipedia](https://en.wikipedia.org/wiki/Paso_doble) · [Library of Dance](https://www.libraryofdance.org/dances/paso-doble/) · [Marianka Swain, Dance Today](https://archives.dance/2012/10/the-paso-doble-by-marianka-swain/) · [George Pytlik, dance teacher](https://delta.dance/2015/01/paso-doble-spanish-dance-france/) · [Imperial Society of Teachers of Dancing](https://www.istd.org/dance/dance-genres/latin-american/)</small>
+
 ## How fast
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it.

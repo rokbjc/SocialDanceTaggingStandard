@@ -2931,3 +2931,362 @@
       title: Revista FT, article defending lambada
       url: https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/
       read: '2026-12-22'
+
+- dance: Tango (Intl)
+  place: England
+  start:
+    what:
+      - dance: Tango (Argentino)
+    when: from about 1912
+    text: The dance from Argentina reaches London by way of Paris, in a tamer form.
+    source: [early, p10tango]
+  then:
+    - when: 1920 to 1922
+      text: Teachers in England meet and agree on the basic steps of the tango, then on its tunes and its speed.
+      source: [p10tango, bdc]
+    - add:
+        outside: German competition dancers
+        kind: other
+      when: mid-1930s
+      text: They dance it in a sharper, snappier way, like a march. English dancers take this up.
+      source: [p10tango, wellington, rust]
+  result:
+    text: A sharp ballroom tango without any rising and sinking, danced in competitions all over the world.
+    source: [p10tango, wtango]
+  fact:
+    text: >-
+      The quick turn of the head pleased the crowd more than the judges, a judge of that time wrote. Dancers kept
+      doing it, and it became part of the style.
+    source: [powers, p10tango]
+  unsettled:
+    text: >-
+      Who made it so sharp. A teacher of today says that Germans did it. Philip Richardson, who was there, said
+      that Argentines brought the crisp leg movement about 1933, and that Germany then exaggerated it.
+    source: [p10tango]
+  sources:
+    early:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+    p10tango:
+      title: Nicola Rayner, Dance Today
+      url: https://archives.dance/2012/11/perfect-10-the-tango/
+      read: '2026-12-22'
+    bdc:
+      title: British Dance Council
+      url: https://www.britishdancecouncil.com/history-of-the-bdc-and-wdc/
+      read: '2026-12-22'
+    wellington:
+      title: Wellington School of Dance
+      url: https://www.wellingtonschoolofdance.co.uk/a-history-of-the-development-of-ballroom-dancing-in-the-uk-1918-1939
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    wtango:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Ballroom_tango
+      read: '2026-12-22'
+    rust: &b2_rust
+      title: Frances Rust, sociologist, thesis of 1968
+      url: https://repository.royalholloway.ac.uk/file/2187f0ed-7fb5-499a-b448-54c0bff01523/1/10098156.pdf
+      read: '2026-12-22'
+
+- dance: Cha-Cha (Intl)
+  place: England
+  start:
+    what:
+      - dance: Cha-Cha-Cha
+    when: early 1950s
+    text: >-
+      A new dance in Cuba, with three quick steps. The London teacher Pierre and his partner Doris Lavelle see it there.
+    source: [p10cha, wpierre]
+  then:
+    - when: about 1952
+      text: They bring the rhythm and several new figures back to London and teach it as a new dance.
+      source: [p10cha]
+    - when: by 1955
+      text: A London teachers' society adds it to the four Latin dances that it already teaches.
+      source: [wpierre, guapacha]
+    - add:
+        outside: Competition dancers
+        kind: other
+      when: 1960s
+      text: Walter Laird and other leading dancers develop it further. His book of the steps is still in use.
+      source: [wcha, sweeney]
+  result:
+    text: The competition cha-cha, with sharper movements and showier arms than the dance it came from.
+    source: [p10cha]
+  unsettled:
+    text: >-
+      The year of the trip to Cuba. Two accounts say 1952. Wikipedia lists trips in 1951 and 1953, and warns that
+      the dates in Doris Lavelle's own book are not right.
+    source: [p10cha, guapacha, wrumba]
+  sources:
+    p10cha:
+      title: Marianka Swain, Dance Today
+      url: https://archives.dance/2013/02/perfect-10-the-cha-cha-cha-by-marianka-swain/
+      read: '2026-12-22'
+    wpierre: &b2_wpierre
+      title: Wikipedia on Pierre
+      url: https://en.wikipedia.org/wiki/Monsieur_Pierre
+      read: '2026-12-22'
+    wcha:
+      title: Wikipedia on the cha-cha-cha
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    guapacha:
+      title: Round Dancing, a dance teachers' article
+      url: https://rounddancing.net/dance/articles/guest/finch/guapacha.html
+      read: '2026-12-22'
+    sweeney: &b2_sweeney
+      title: John Sweeney, jive teacher
+      url: https://modernjive.com/history/history3.html
+      read: '2026-12-22'
+    wrumba: &b2_wrumba
+      title: Wikipedia on ballroom rumba
+      url: https://en.wikipedia.org/wiki/Ballroom_rumba
+      read: '2026-12-22'
+
+- dance: Samba (Intl)
+  place: Paris and England
+  start:
+    what:
+      - outside: Maxixe
+        kind: dance
+    when: before 1914
+    text: >-
+      A Brazilian couple dance that is popular in Europe before the First World War. Many movements of the ballroom
+      samba are thought to come from it.
+    source: [rust, lodsamba]
+  then:
+    - add:
+        outside: Brazilian samba
+        kind: dance
+      when: '1922'
+      text: >-
+        The dancer Duque brings the newer samba from Brazil to Paris. A Paris dance magazine prints lessons, and says
+        that it recalls the maxixe but has new steps.
+      source: [dansons]
+    - add:
+        outside: English dance teachers
+        kind: other
+      when: 1940s
+      text: >-
+        American teachers show a samba to teachers in London about the end of the Second World War. In 1947 it goes
+        into the first English list of Latin dances.
+      source: [rust, istdlat]
+    - when: early 1960s
+      text: The champion Walter Laird and his partner Lorraine develop the competition dance.
+      source: [p10samba, sweeney]
+  result:
+    text: A ballroom dance that travels around the floor, with a bounce from bending and straightening the knees.
+    source: [p10samba, wsamba]
+  fact:
+    text: The British Princess Margaret loved to dance the samba. Soon it was very popular in London and other cities.
+    source: [rust]
+  unsettled:
+    text: >-
+      Who made samba a ballroom dance, and when it came to England. One account credits Duque and his partner Gaby in
+      Paris, another credits British teachers. Some say it reached England in the 1930s, others about 1945.
+    source: [clifford, salsasamba, early, rust]
+  sources:
+    rust: *b2_rust
+    lodsamba:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/samba/
+      read: '2026-12-22'
+    dansons:
+      title: Dansons, Paris dance magazine, August 1922
+      url: https://www.libraryofdance.org/manuals/1922-Peters-Dansons-12_%28CND%29.pdf
+      read: '2026-12-22'
+    istdlat: &b2_istdlat
+      title: Imperial Society of Teachers of Dancing
+      url: https://www.istd.org/dance/dance-genres/latin-american/
+      read: '2026-12-22'
+    p10samba:
+      title: Rachelle Stretch, Dance Today
+      url: https://archives.dance/2013/01/perfect-10-the-samba-by-rachelle-stretch/
+      read: '2026-12-22'
+    sweeney: *b2_sweeney
+    wsamba:
+      title: Wikipedia on ballroom samba
+      url: https://en.wikipedia.org/wiki/Samba_%28ballroom%29
+      read: '2026-12-22'
+    clifford:
+      title: Paul F. Clifford, notes on samba
+      url: https://www.oocities.org/sd_au/samba/sambanotes1.html
+      read: '2026-12-22'
+    salsasamba:
+      title: SalsaVida, dance site
+      url: https://www.salsavida.com/dancepedia/ballroom-samba/
+      read: '2026-12-22'
+    early:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+
+- dance: Rumba (Intl)
+  place: England
+  start:
+    what:
+      - outside: American square rumba
+        kind: dance
+    when: by 1934
+    text: A rumba from the United States, stepped in a box shape. London teachers take it up, among them Pierre.
+    source: [wpierre, powers, rust]
+  then:
+    - add:
+        outside: Cuban bolero-son
+        kind: dance
+      when: 1947 and 1948
+      text: >-
+        Pierre visits Cuba and learns that Cubans start on another beat. Back in London he and his partner Doris
+        Lavelle teach the Cuban way.
+      source: [p10rumba, wpierre, wrumba]
+    - when: '1955'
+      text: English teachers at last agree on their official steps, with the rumba danced the Cuban way.
+      source: [wpierre, finch]
+  result:
+    text: A slow competition dance. With each step the hips settle over the foot that carries the weight.
+    source: [wrumba, wpierre]
+  fact:
+    text: >-
+      In places like Germany the box rumba held on much longer. The fight between teachers got a name, the Rumba War.
+    source: [p10rumba, wpetrides]
+  unsettled:
+    text: >-
+      Where the box rumba came from. Most accounts call it American. A dance magazine says that Pierre made it himself,
+      after he saw Cubans and other immigrants dance in Paris in the 1920s.
+    source: [wpierre, rust, p10rumba]
+  sources:
+    wpierre: *b2_wpierre
+    powers:
+      title: Richard Powers, dance historian
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    p10rumba:
+      title: Alison Gallagher-Hughes, Dance Today
+      url: https://archives.dance/2012/12/perfect-10-the-rumba-by-alison-gallagher-hughes/
+      read: '2026-12-22'
+    wrumba: *b2_wrumba
+    finch:
+      title: Sandi and Dan Finch, round dance teachers
+      url: https://rounddancing.net/dance/articles/guest/finch/historylatinrhythms.html
+      read: '2026-12-22'
+    wpetrides:
+      title: Wikipedia on Dimitri Petrides
+      url: https://en.wikipedia.org/wiki/Dimitri_Petrides
+      read: '2026-12-22'
+    rust: *b2_rust
+
+- dance: Paso Doble
+  place: France
+  start:
+    what:
+      - genre: Paso Doble
+    text: Spanish march music, later also played at bullfights.
+    source: [wpaso]
+  then:
+    - when: early 1920s
+      text: French dance books describe a simple walking dance to it, with short steps, one to every beat.
+      source: [lodpaso]
+    - add:
+        outside: Bullfight shows
+        kind: other
+      when: by the 1930s
+      text: French teachers and dancers turn it into a drama. The leader is the bullfighter, the follower his cape.
+      source: [p10paso, delta]
+    - add:
+        outside: English dance teachers
+        kind: other
+      when: '1947'
+      text: Pierre brings it from Paris to Britain. He and colleagues put it on the first English list of Latin dances.
+      source: [istdlat, p10paso]
+  result:
+    text: A proud, dramatic competition dance that acts out a bullfight.
+    source: [p10paso, wpaso]
+  fact:
+    text: One tune, "España cañí", is the usual music. It has breaks where the dancers strike a pose and hold it.
+    source: [delta, wpaso]
+  unsettled:
+    text: >-
+      Whether the dance began in France or in Spain. Some French scholars say France, but Spain had this march music
+      long before. A London dance book of 1926 says that the dance was popular in Spain long before the First World War.
+    source: [wpaso, lodpaso]
+  sources:
+    wpaso:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Paso_doble
+      read: '2026-12-22'
+    lodpaso:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/paso-doble/
+      read: '2026-12-22'
+    p10paso:
+      title: Marianka Swain, Dance Today
+      url: https://archives.dance/2012/10/the-paso-doble-by-marianka-swain/
+      read: '2026-12-22'
+    delta:
+      title: George Pytlik, dance teacher
+      url: https://delta.dance/2015/01/paso-doble-spanish-dance-france/
+      read: '2026-12-22'
+    istdlat: *b2_istdlat
+
+- dance: Jive (Intl)
+  place: Britain
+  start:
+    what:
+      - dance: Lindy Hop
+      - outside: Jitterbug
+        kind: dance
+    when: late 1930s and 1940s
+    text: >-
+      Young people in Britain try these American swing dances. From 1942 American soldiers bring them over and make
+      them much more popular.
+    source: [rust, syncopated]
+  then:
+    - add:
+        outside: British dance teachers
+        kind: other
+      when: 1940s
+      text: They tame the wild jitterbug into a calmer ballroom dance, and people call it jive.
+      source: [jazzarchive, syncopated, rust]
+    - when: '1947'
+      text: A London teachers' society puts it on its first list of Latin dances, as American Swing (Jive).
+      source: [istdlat]
+    - when: 1960s
+      text: It joins the Latin dances in international competitions, though it comes from the United States.
+      source: [sweeney, finch2]
+  result:
+    text: A very fast competition dance with quick triple steps, kicks and turns.
+    source: [salsavida, sweeney]
+  fact:
+    text: Many dance halls did not want it. Even in the 1950s, there were still signs that said "No Jive".
+    source: [rust]
+  unsettled:
+    text: >-
+      When it became a competition dance. A jive teacher says that four Latin dances and the jive were put together in
+      1960. An article by two dance teachers says that the jive came in as the fifth dance in 1968.
+    source: [sweeney, finch2]
+  sources:
+    rust: *b2_rust
+    syncopated:
+      title: Dave Doyle, The Syncopated Times
+      url: https://syncopatedtimes.com/the-complex-history-of-british-swing-dancing/
+      read: '2026-12-22'
+    jazzarchive:
+      title: National Jazz Archive, by a dance teacher
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+      read: '2026-12-22'
+    istdlat: *b2_istdlat
+    sweeney: *b2_sweeney
+    finch2:
+      title: Sandi and Dan Finch, round dance teachers
+      url: http://www.rounddancing.net/dance/articles/guest/finch/allamerican.html
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance site
+      url: https://www.salsavida.com/dancepedia/jive/
+      read: '2026-12-22'
