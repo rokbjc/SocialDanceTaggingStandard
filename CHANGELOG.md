@@ -14,6 +14,8 @@ All notable changes are documented here. Format follows
   first rule is for Balboa.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
+- The pages of Balboa and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
+  years and sources (`data/origins.yaml`).
 
 ### Changed
 - **Breaking:** the five International dances with a relative of the same name have shorter names, which fit a player:
@@ -26,7 +28,8 @@ All notable changes are documented here. Format follows
 - An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.
   The stored numbers do not change.
 - The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short
-  list of facts, the start page lists the dances by family, and tables and rhythm grids fit a phone.
+  list of facts, the start page lists the dances by family, and tables and rhythm grids fit a phone. The old addresses
+  of the five renamed dance pages lead to the new pages.
 
 ## [0.5.0-beta.1] - 2026-12-19
 

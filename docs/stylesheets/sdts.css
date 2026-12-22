@@ -237,6 +237,55 @@
   grid-column: 1 / -1;
 }
 
+/* How a dance or a genre came about: the instruction, then the ingredient and what it gave. */
+[dir] .md-typeset .sdts-recipe ul {
+  margin: 0;
+}
+
+[dir] .md-typeset .sdts-recipe li {
+  display: grid;
+  grid-template-columns: 4.6rem 1fr;
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.md-typeset .sdts-recipe li > strong {
+  padding-top: 0.1rem;
+  text-align: right;
+}
+
+.md-typeset .sdts-recipe li > span {
+  padding: 0 0 0.9rem 0.9rem;
+  border-left: 0.1rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .sdts-recipe li:last-child > span {
+  border-color: #b55a0c;
+}
+
+.md-typeset .sdts-recipe a,
+.sdts-recipe__outside,
+.sdts-recipe__result {
+  display: inline-block;
+  margin-bottom: 0.2rem;
+  padding: 0 0.5rem;
+  border: 0.05rem solid currentcolor;
+  border-radius: 0.2rem;
+}
+
+.sdts-recipe__outside {
+  border-style: dashed;
+}
+
+.sdts-recipe__result {
+  border: 0.1rem solid #b55a0c;
+  font-weight: 700;
+}
+
+.sdts-recipe__when {
+  color: var(--md-default-fg-color--light);
+}
+
 /* Facts in lines: the name of a fact, then the fact. */
 [dir] .md-typeset .sdts-facts ul {
   margin: 0;

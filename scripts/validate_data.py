@@ -10,6 +10,7 @@ every dance colour must be its own and readable on the dark theme (see dance_col
 rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors), and every wide tempo band must hold
 the comfortable one (see wide_tempo_errors), and every selection rule must read data that its dance has
 (see selection_rule_errors).
+data/origins.yaml must also name current dances and genres and a source for every text (see _origins.origin_errors).
 
 Runs locally and in CI. Usage: python scripts/validate_data.py
 Requires: pyyaml, jsonschema  (pip install pyyaml jsonschema)
@@ -22,6 +23,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 import yaml
+from _origins import origin_errors
 from _scale_picture import DRAWINGS, FACES, pictogram_fits
 from jsonschema import Draft202012Validator
 
@@ -486,12 +488,14 @@ def main():
     invalid_doc = load_yaml(ROOT / "data" / "field-invalid-examples.yaml") or {}
     constraints_doc = load_yaml(ROOT / "data" / "field-constraints.yaml") or {}
     selection_doc = load_yaml(VOCAB / "selection_rules.yaml") or {}
+    origins_doc = load_yaml(ROOT / "data" / "origins.yaml") or []
 
     targets = [
         (fields_doc, "fields.schema.json"),
         (invalid_doc, "field-invalid-examples.schema.json"),
         (constraints_doc, "field-constraints.schema.json"),
         (selection_doc, "selection-rules.schema.json"),
+        (origins_doc, "origins.schema.json"),
     ]
     for data, schema_name in targets:
         schema = load_json(ROOT / "schemas" / schema_name)
@@ -502,13 +506,17 @@ def main():
     if Draft202012Validator(load_json(ROOT / "schemas" / "selection-rules.schema.json")).is_valid(selection_doc):
         errors += selection_rule_errors(vocabulary_terms, selection_doc["rules"], feel_scenes)
 
+    if not any(error.startswith("origins.schema.json") for error in errors):
+        errors += origin_errors(origins_doc, vocabulary_terms, load_yaml(ROOT / "data" / "dance-pages.yaml"))
+
     # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema: the shipped example and the
     # legacy-code fragment are what a DJ copies, so a broken one ships the mistake. Also assert the
     # yaml-language-server modeline on line 1 actually names the schema's $id (the reachability check
     # persisted-file-formats.md asks for: modeline -> shipped schema -> version).
     overlay_schema = load_json(ROOT / "schemas" / "sdvo.schema.json")
     overlay_validator = Draft202012Validator(overlay_schema)
-    overlays = sorted(ROOT.glob("**/*.sdvo.yaml"))
+    # A folder whose name starts with a dot is not shipped; .claude/worktrees/ holds other checkouts of this repository.
+    overlays = sorted(ROOT.glob("[!.]*/**/*.sdvo.yaml"))
     if not overlays:
         errors.append("no *.sdvo.yaml instances found, the shipped example should be one")
     for path in overlays:

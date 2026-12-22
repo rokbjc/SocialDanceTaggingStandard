@@ -1,0 +1,164 @@
+# How a dance or a music genre came about: a short recipe on its page. Informative, no rule of the standard uses it.
+# Shape: schemas/origins.schema.json. The other rules are in scripts/_origins.py; scripts/validate_data.py checks both.
+#
+# `start` is what was there first; `maybe: true` when the sources do not agree on it. A row of `then` with `add` brings a
+# new ingredient, a row without it tells what happened. `result` is the dance or the genre itself.
+# An ingredient is a `dance` or a `genre` of the standard (its canonical name), or `outside` for anything else.
+# `source` names keys of `sources`. A source counts only when somebody opened it and read the passage (`read`).
+# Texts are short, plain and homely. No tempo, meter or listening advice; those have their own place on the page.
+
+- dance: Balboa
+  place: Newport Beach, California
+  start:
+    maybe: true
+    what:
+      - dance: Fox Trot
+      - dance: Charleston
+      - dance: Collegiate Shag
+      - outside: Rhumba
+        kind: dance
+    text: Nobody knows for certain which older dance it grew from. Dancers and historians name these.
+    source: [circle]
+  then:
+    - add:
+        outside: Crowded dance floors
+        kind: other
+      when: 1920s
+      text: There is little room, so the steps become small.
+      source: [sherman, library, circle]
+    - add:
+        outside: Dance hall rules
+        kind: other
+      text: Some halls do not let partners break away from each other, so the hold stays closed.
+      source: [library, circle]
+  result:
+    text: A close dance with small steps, named after the Balboa Peninsula.
+    source: [library, circle]
+  fact:
+    text: The Rendezvous Ballroom on the peninsula had room for 1,500 dancing couples.
+    source: [sherman, circle]
+  unsettled:
+    text: When it began. Most of these sources say the 1920s, Wikipedia says the early 1930s.
+    source: [sherman, library, circle, wikipedia]
+  sources:
+    sherman:
+      title: Sherman Library
+      url: https://thesherman.org/?p=35232
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/balboa
+      read: '2026-12-22'
+    circle:
+      title: The Lindy Circle
+      url: https://www.lindycircle.com/history/balboa/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Balboa_%28dance%29
+      read: '2026-12-22'
+
+- dance: Kizomba
+  place: Angola
+  start:
+    what:
+      - outside: Semba
+        kind: dance
+    when: from the 1950s
+    text: An older Angolan partner dance. It gives the steps.
+    source: [ndongala]
+  then:
+    - add:
+        genre: Kizomba
+      when: 1980s
+      text: New music from Luanda. It is slower than the music for semba.
+      source: [ndongala, noticias, euronews]
+    - when: 1990s
+      text: The new music becomes popular. Dancers fit their semba steps to its slower beat.
+      source: [ndongala]
+    - text: Teachers in Lisbon set the steps, so that other people can learn them too.
+      source: [noticias]
+  result:
+    text: Semba steps on a slower beat, with some movements of its own.
+    source: [ndongala]
+  fact:
+    text: The word kizomba means "party" in Kimbundu, one of the languages of Angola.
+    source: [ndongala, noticias, euronews]
+  unsettled:
+    text: Whether it is a dance of its own. Many Angolans see it as semba danced to slower music.
+    source: [ndongala]
+  sources:
+    ndongala: &ndongala
+      title: José N'dongala, Kizomba teachers course
+      url: http://kizombalove.com/wp-content/uploads/2016/02/Kizombalove-Syllabus.pdf
+      read: '2026-12-22'
+    noticias: &noticias
+      title: Diário de Notícias
+      url: https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html
+      read: '2026-12-22'
+    euronews: &euronews
+      title: Euronews
+      url: https://www.euronews.com/2019/05/29/explore-angola-kizomba-music-helps-renew-angola-s-cultural-identity
+      read: '2026-12-22'
+
+- genre: Kizomba
+  place: Angola
+  start:
+    what:
+      - outside: Semba
+        kind: genre
+    text: The traditional dance music of Angola.
+    source: [ndongala]
+  then:
+    - add:
+        outside: French Caribbean zouk
+        kind: genre
+      when: 1980s
+      text: The band Kassav' from Guadeloupe plays in Angola, and its music leaves a mark on the local one.
+      source: [ndongala]
+    - when: early 1980s
+      text: Musicians at parties mix the styles on the new synthesizers and slow semba down.
+      source: [noticias, euronews]
+  result:
+    text: Slower than semba, and usually very romantic.
+    source: [ndongala]
+  sources:
+    ndongala: *ndongala
+    noticias: *noticias
+    euronews: *euronews
+
+- genre: Swing
+  place: United States
+  start:
+    what:
+      - genre: Jazz
+    text: Players improvise solos.
+    source: [georgia, carnegie]
+  then:
+    - add:
+        outside: Big bands in New York
+        kind: other
+      when: 1920s
+      text: Each group of instruments gets its own written part, and the solos fit in between.
+      source: [carnegie, georgia]
+    - add:
+        outside: Bands in Kansas City
+        kind: other
+      when: 1930s
+      text: Brass and woodwinds answer each other with short phrases that repeat.
+      source: [carnegie]
+  result:
+    text: Music of large bands that fills the dance floors from the 1930s to the mid-1940s.
+    source: [carnegie]
+  fact:
+    text: In 1931 Duke Ellington wrote a song called "It Don't Mean a Thing (If It Ain't Got That Swing)".
+    source: [carnegie]
+  sources:
+    carnegie:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/swing-bands
+      read: '2026-12-22'
+    georgia:
+      title: New Georgia Encyclopedia
+      url: https://www.georgiaencyclopedia.org/articles/arts-culture/fletcher-henderson-1897-1952/
+      read: '2026-12-22'
