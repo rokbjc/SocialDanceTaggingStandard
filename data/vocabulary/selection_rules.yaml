@@ -1,7 +1,7 @@
-# HAND-MAINTAINED: which tags say that a song suits a dance. Keys: rules: {<dance id>: {decides, helps}}.
+# HAND-MAINTAINED: which tags say that a song suits a dance. Keys: rules: {<dance id>: {decides, helps, rules_out}}.
 # Checked against schemas/selection-rules.schema.json. Consumed by scripts/gen_dance_pages.py.
 #
-# A rule names fields, never values. Each field answers yes, no or unknown; a missing tag is unknown.
+# A rule names fields; only `rules_out` names values. Each field answers yes, no or unknown; a missing tag is unknown.
 # - `bpm`: yes inside tempo_min/tempo_max or tempo_wide_min/tempo_wide_max of the dance; a song that only the wide band
 #   holds ranks lower. Unknown when only half or double the BPM lies in tempo_min/tempo_max and no person has confirmed the
 #   BPM. Otherwise no.
@@ -10,8 +10,34 @@
 #
 # `decides`: a no from any entry means that the song does not fit. `first_of` takes the answer of the first field that says
 # yes or no. `helps` only ranks: a yes puts the song higher, and a no there changes nothing. A field may stand in both.
-# Tempo alone never makes a song fit: the rhythm or the genre must also say yes. A rule never writes or removes a dance.
+# `rules_out`: a song with one of these values does not fit. A source for the values stands beside them.
+# Tempo alone never makes a song fit: the rhythm or the genre must also say yes, even where it stands only in `helps`.
+# A rule never writes or removes a dance.
 rules:
   balboa:
     decides: [bpm, first_of: [rhythmic_feel, genre]]
     helps: [genre]
+  milonga:
+    decides: [first_of: [genre, rhythmic_feel]]
+    helps: [bpm]
+  vals:
+    decides: [first_of: [genre, rhythmic_feel]]
+    helps: [bpm]
+  west-coast-swing:
+    decides: [bpm]
+    helps: [genre]
+    rules_out:
+      rhythmic_feel:
+      # Three beats in a bar, the music must be in 4/4:
+      # https://www.danssport.se/media/b0qeyffj/handledning-musikansvarig-wcs-20220307.pdf
+      - Waltz
+      - Viennese Waltz
+      - Tango Vals
+      # Skippy Blair, for competitions:
+      # https://www.worldsdc.com/wp-content/uploads/2022/03/Competition-Music.pdf
+      - Cha-Cha-Chá
+  slow-drag:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  funky-butt:
+    decides: [genre]
