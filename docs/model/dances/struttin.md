@@ -56,7 +56,7 @@ Memphis, Tennessee
 ## How to choose a song
 
 - **Tempo is open.** This standard has no tempo for this dance yet.
-- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
 - **Genre decides.** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.").
 
 Recordings that show what dancers look for:

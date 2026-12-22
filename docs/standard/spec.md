@@ -282,8 +282,7 @@ meaningful axis for it).
   200–208 band and still a Quickstep). A dance band serves to rank or to warn (the rule is
   in [Conformance](#conformance)), or to group search results by a
   [selection rule](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/vocabulary/selection_rules.yaml);
-  it never changes the `dance` field. A second, social band for such a dance is not defined; adding a field later is
-  non-breaking.
+  it never changes the `dance` field. The wide band of such a dance holds the social tempos that a source gives for it.
 - **The wide band.** A dance may also carry `tempo_wide_min`/`tempo_wide_max` (Balboa: 150–240): the tempos at which it
   can still be danced, though not in comfort for everyone. It holds the comfort band, and here a range that a source
   gives for beginners or for its top level does count. The `tempo_note` names the source; a dance without a source has

@@ -112,7 +112,7 @@ A track stores them in the field [Genre](../../standard/fields/id3/genre.md).
 |---|---|---|---|---|---|
 | [Bachata](#bachata) | `BAC` | 1960– | <span class="sdts-range" style="--from:24%;--to:40%">108–152</span> | latin | high |
 | [Bolero](#bolero) | `BOL` | 1885– | <span class="sdts-range" style="--from:14%;--to:32%">80–130</span> | latin | high |
-| [Brazilian Zouk](#brazilian-zouk) | `ZOU` | 1980– | <span class="sdts-range" style="--from:21%;--to:32%">100–130</span> | world | high |
+| [Brazilian Zouk](#brazilian-zouk) | `ZOU` | 1980– | <span class="sdts-range" style="--from:14%;--to:21%">80–100</span> | world | high |
 | [Cha-Cha-Chá](#cha-cha-cha) | `CHA` | 1953– | <span class="sdts-range" style="--from:21%;--to:34%">100–135</span> | latin | high |
 | [Kizomba](#kizomba) | `KIZ` | 1984– | <span class="sdts-range" style="--from:14%;--to:25%">80–110</span> | world | high |
 | [Mambo](#mambo) | `MAM` | 1940– | <span class="sdts-range" style="--from:43%;--to:57%">160–200</span> | latin | high |
@@ -522,7 +522,7 @@ A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, An
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="brazilian-zouk">💞 Brazilian Zouk</h3></summary>
 
-family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance-high) · bpm: 100–130
+family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance-high) · bpm: 80–100
 
 The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav', with the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 

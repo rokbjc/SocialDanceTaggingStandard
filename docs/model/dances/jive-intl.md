@@ -61,7 +61,7 @@ Britain
 
 ## How to choose a song
 
-- **Tempo decides.** 168 to 184 beats a minute.
+- **Tempo decides.** 168 to 184 beats a minute in competitions. The dance also works from 152 to 184.
 - **Rhythm must fit too.** [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.") or [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).").
 - **Genre is open.** This standard names no genre for this dance yet.
 

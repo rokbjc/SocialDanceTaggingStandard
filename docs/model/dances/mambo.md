@@ -66,7 +66,7 @@ New York
 
 - **Tempo decides.** About 160 to 210 beats a minute. This is an estimate.
 - **Rhythm must fit too.** [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
+- **Genre helps.** [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 

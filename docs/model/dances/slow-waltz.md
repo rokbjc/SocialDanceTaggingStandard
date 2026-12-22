@@ -62,7 +62,7 @@ England
 
 ## How to choose a song
 
-- **Tempo decides.** 84 to 90 beats a minute.
+- **Tempo decides.** 84 to 90 beats a minute in competitions. The dance also works from 84 to 93.
 - **Rhythm must fit too.** [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

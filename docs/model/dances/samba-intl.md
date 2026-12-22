@@ -58,7 +58,7 @@ Paris and England
 
 ## How to choose a song
 
-- **Tempo decides.** 96 to 104 beats a minute.
+- **Tempo decides.** 96 to 104 beats a minute in competitions.
 - **Rhythm must fit too.** [Samba (Batucada)](../../model/feels/samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats, the engine of street and ballroom samba.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

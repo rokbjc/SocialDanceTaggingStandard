@@ -61,7 +61,7 @@ England
 
 ## How to choose a song
 
-- **Tempo decides.** 120 to 132 beats a minute.
+- **Tempo decides.** 120 to 132 beats a minute in competitions.
 - **Rhythm must fit too.** [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

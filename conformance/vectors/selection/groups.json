@@ -252,7 +252,7 @@
     {
       "name": "a field that the rule does not name is ignored",
       "dance": "funky-butt",
-      "tags": {"bpm":300,"rhythmic_feel":"Waltz","genre":["Funk"]},
+      "tags": {"bpm":300,"rhythmic_feel":"Backbeat","genre":["Funk"]},
       "expect": {"group":"fits","tempo":null,"helps":[]}
     },
     {
@@ -444,6 +444,48 @@
     {
       "name": "a rag at the tempo of the dance",
       "dance": "one-step",
+      "tags": {"bpm":120,"genre":["Ragtime"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a blues waltz",
+      "dance": "funky-butt",
+      "tags": {"genre":["Funk"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "a social tempo below the competition band",
+      "dance": "quickstep",
+      "tags": {"bpm":196,"rhythmic_feel":"Jazz Swing 8ths"},
+      "expect": {"group":"fits","tempo":"wide","helps":[]}
+    },
+    {
+      "name": "the parent genre alone",
+      "dance": "bachata",
+      "tags": {"bpm":125,"genre":["Latin"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the parent genre beside the genre of another dance",
+      "dance": "bachata",
+      "tags": {"bpm":125,"genre":["Latin","Cha-Cha-Chá"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the parent genre with the rhythm of the dance",
+      "dance": "bachata",
+      "tags": {"bpm":125,"genre":["Latin"],"rhythmic_feel":"Bachata (Derecho)"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre of the dance beside its parent",
+      "dance": "cha-cha",
+      "tags": {"bpm":120,"genre":["Latin","Cha-Cha-Chá"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a rag at a social tempo",
+      "dance": "tap-dance",
       "tags": {"bpm":120,"genre":["Ragtime"]},
       "expect": {"group":"fits","tempo":"comfort","helps":[]}
     }

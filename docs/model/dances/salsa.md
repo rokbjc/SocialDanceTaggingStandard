@@ -64,7 +64,7 @@ New York and Cuba
 
 - **Tempo decides.** 160 to 220 beats a minute.
 - **Rhythm must fit too.** [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
+- **Genre helps.** [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 

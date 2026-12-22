@@ -60,7 +60,7 @@ England
 
 ## How to choose a song
 
-- **Tempo decides.** 120 to 128 beats a minute.
+- **Tempo decides.** 120 to 128 beats a minute in competitions. The dance also works from 112 to 128.
 - **Rhythm must fit too.** [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

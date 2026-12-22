@@ -61,7 +61,7 @@ England
 
 ## How to choose a song
 
-- **Tempo decides.** 100 to 108 beats a minute.
+- **Tempo decides.** 100 to 108 beats a minute in competitions. The dance also works from 96 to 112.
 - **Rhythm must fit too.** [Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

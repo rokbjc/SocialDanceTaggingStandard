@@ -62,7 +62,7 @@ Dominican Republic
 
 - **Tempo decides.** 110 to 160 beats a minute.
 - **Rhythm must fit too.** [Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called &quot;música de amargue&quot;, before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
+- **Genre helps.** [Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called &quot;música de amargue&quot;, before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 

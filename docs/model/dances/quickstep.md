@@ -63,7 +63,7 @@ England
 
 ## How to choose a song
 
-- **Tempo decides.** 200 to 208 beats a minute.
+- **Tempo decides.** 200 to 208 beats a minute in competitions. The dance also works from 180 to 220.
 - **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") or [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

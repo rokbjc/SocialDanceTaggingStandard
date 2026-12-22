@@ -62,7 +62,7 @@ Havana
 
 - **Tempo decides.** 110 to 130 beats a minute.
 - **Rhythm must fit too.** [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
+- **Genre helps.** [Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha (Intl), the numbers are those in ballroom competitions.
 

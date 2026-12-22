@@ -63,7 +63,7 @@ Dominican Republic
 
 - **Tempo decides.** 120 to 160 beats a minute.
 - **Rhythm must fit too.** [Merengue](../../model/feels/merengue.md "A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even, driving two-step with a drum roll into the next bar."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Merengue](../../model/vocabulary/genre.md#merengue "The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue.") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
+- **Genre helps.** [Merengue](../../model/vocabulary/genre.md#merengue "The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 

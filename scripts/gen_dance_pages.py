@@ -249,9 +249,12 @@ def tempo_in_words(dance: dict) -> str:
     band = f"{dance['tempo_min']} to {dance['tempo_max']} beats a minute"
     if dance["tempo_note"].startswith("Estimate"):
         return f"About {band}. This is an estimate."
-    if "tempo_wide_min" not in dance:
+    wide = f" The dance also works from {dance['tempo_wide_min']} to {dance['tempo_wide_max']}." if "tempo_wide_min" in dance else ""
+    if is_ballroom(dance):
+        return f"{band} in competitions.{wide}"
+    if not wide:
         return f"{band}."
-    text = f"{band} is comfortable. The dance also works from {dance['tempo_wide_min']} to {dance['tempo_wide_max']}."
+    text = f"{band} is comfortable.{wide}"
     fast = " The fastest songs are for experienced dancers." if dance["tempo_wide_max"] > dance["tempo_max"] else ""
     return text + fast
 

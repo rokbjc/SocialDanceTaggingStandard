@@ -60,7 +60,7 @@ Harlem, New York
 ## How to choose a song
 
 - **Tempo is open.** This standard has no tempo for this dance yet.
-- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
 - **Genre decides.** [Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel."), [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") or [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels, a precursor to boogie woogie.").
 
 A recording that shows what dancers look for:

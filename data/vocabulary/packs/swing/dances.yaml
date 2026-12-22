@@ -266,6 +266,8 @@ values:
   tempo_note: 'Estimate: no source gives a tempo for this dance itself. Jive to 1950s music is given as 144-192 BPM
     (Ballatino studios, 36-48 bars) and 140-184 (Wikipedia, Single-time swing, 35-46 bars); social jive in general as
     128-165 (dancewithmeusa.com). Band 140-185.'
+  # For jive to rock and roll: https://dancewithmeusa.com/how-to-dance-jive/
+  meter: 4/4
   typical_genres:
   - Rockabilly
   - Early Rock 'n' Roll
@@ -364,6 +366,8 @@ values:
   tempo_note: 'Estimate: no source gives a social tempo for the dance, only for the music. Electro swing typically runs
     at 110-128 BPM (melodigging.com) or 120-130 (acestudio.ai, thecatrave.com). Band 110-140 follows the tempo range
     of the genre in this standard.'
+  # https://www.masterclass.com/articles/what-is-electro-swing
+  meter: 4/4
   typical_genres:
   - Electro Swing
   description: An uncodified freestyle dance done to electro swing music, mixing Charleston, Lindy Hop,

@@ -60,7 +60,7 @@ England
 
 ## How to choose a song
 
-- **Tempo decides.** 112 to 120 beats a minute.
+- **Tempo decides.** 112 to 120 beats a minute in competitions.
 - **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") or [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

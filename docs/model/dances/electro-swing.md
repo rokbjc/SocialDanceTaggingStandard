@@ -57,7 +57,7 @@ Europe
 ## How to choose a song
 
 - **Tempo decides.** About 110 to 140 beats a minute. This is an estimate.
-- **Rhythm helps.** [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.").
+- **Rhythm helps.** [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music."). Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
 - **Genre must fit too.** [Electro Swing](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.

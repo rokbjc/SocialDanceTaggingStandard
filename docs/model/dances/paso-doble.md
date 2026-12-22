@@ -61,7 +61,7 @@ France
 
 ## How to choose a song
 
-- **Tempo decides.** 120 to 124 beats a minute.
+- **Tempo decides.** 120 to 124 beats a minute in competitions. The dance also works from 112 to 124.
 - **Rhythm must fit too.** [Paso Doble March](../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

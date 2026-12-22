@@ -49,6 +49,9 @@ rules:
       rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   rockabilly-jive:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   solo-jazz:
     decides: [bpm, first_of: [rhythmic_feel, genre]]
     helps: [genre]
@@ -62,6 +65,9 @@ rules:
   electro-swing-dance:
     decides: [bpm, genre]
     helps: [rhythmic_feel]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   # blues
   blues-dancing:
     decides: [bpm, first_of: [rhythmic_feel, genre]]
@@ -71,17 +77,32 @@ rules:
     helps: [genre]
   struttin:
     decides: [genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   savoy-walk:
     decides: [genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   texas-shuffle:
     decides: [genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   chicago-triple:
     decides: [first_of: [rhythmic_feel, genre]]
     helps: [genre]
   piedmont-triple:
     decides: [genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   funky-butt:
     decides: [genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   # tango
   tango-argentino:
     decides: [first_of: [genre, rhythmic_feel]]
@@ -180,6 +201,9 @@ rules:
   # early
   one-step:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   polka:
     decides: [bpm, rhythmic_feel, genre]
   fox-trot:

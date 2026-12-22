@@ -61,6 +61,8 @@ values:
   tradition: blues-vernacular
   family: blues-idiom
   parent: blues-dancing
+  # The typical twelve-bar blues: https://en.wikipedia.org/wiki/Blues
+  meter: 4/4
   typical_genres:
   - Delta Blues
   - Country Blues
@@ -80,6 +82,8 @@ values:
   tradition: blues-vernacular
   family: blues-idiom
   parent: blues-dancing
+  # The typical twelve-bar blues: https://en.wikipedia.org/wiki/Blues
+  meter: 4/4
   typical_genres:
   - Jazz Blues
   - Classic Vaudeville Blues
@@ -100,6 +104,8 @@ values:
   tradition: blues-vernacular
   family: blues-idiom
   parent: blues-dancing
+  # The typical twelve-bar blues: https://en.wikipedia.org/wiki/Blues
+  meter: 4/4
   typical_genres:
   - West Coast Blues
   description: 'A jookin'' blues dance (the style of small, crowded bars) to West Coast blues, the music
@@ -136,6 +142,8 @@ values:
   tradition: blues-vernacular
   family: blues-idiom
   parent: blues-dancing
+  # The typical twelve-bar blues: https://en.wikipedia.org/wiki/Blues
+  meter: 4/4
   typical_genres:
   - Piedmont Blues
   description: 'A relaxed jookin'' blues dance (the style of small, crowded bars), danced on the spot and built on a near-constant shuffling triple, three foot
@@ -154,6 +162,8 @@ values:
   tradition: blues-vernacular
   family: blues-idiom
   parent: blues-dancing
+  # The typical twelve-bar blues: https://en.wikipedia.org/wiki/Blues
+  meter: 4/4
   typical_genres:
   - Chicago Blues
   - West Coast Blues

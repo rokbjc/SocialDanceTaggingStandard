@@ -19,6 +19,9 @@ values:
   tempo_note: 'Beats per minute, one step on each beat. Sources: Stanford DJ tips by Richard Powers (best 118, range
     108-132), Kickery historical dance blog (one-step tunes 120-136), Garron social dance tempos (115-130, partly based
     on Powers). The low end is less certain.'
+  # https://rem.routledge.com/articles/foxtrot (2/4)
+  # https://www.libraryofdance.org/manuals/1914-Walker-The_Modern_Dances_3rd_(Arc).txt (2-4 or 4-4)
+  meter: 2/4
   typical_genres:
   - Ragtime
   - Dixieland

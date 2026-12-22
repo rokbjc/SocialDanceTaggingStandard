@@ -58,7 +58,7 @@ Austria
 
 ## How to choose a song
 
-- **Tempo decides.** 174 to 180 beats a minute.
+- **Tempo decides.** 174 to 180 beats a minute in competitions. The dance also works from 150 to 190.
 - **Rhythm must fit too.** [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.").
 - **Genre is open.** This standard names no genre for this dance yet.
 

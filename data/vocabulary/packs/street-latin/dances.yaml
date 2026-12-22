@@ -38,7 +38,6 @@ values:
   meter: 4/4
   typical_genres:
   - Salsa
-  - Latin
   description: 'The global social partner dance to salsa music, grown from mambo in 1970s New York and,
     as casino, mostly from son in 1950s Havana: three weight changes in every four beats, with turn
     patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a
@@ -67,7 +66,6 @@ values:
   meter: 4/4
   typical_genres:
   - Bachata
-  - Latin
   description: 'A partner dance from the Dominican Republic danced to bachata music, built on a
     side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from
     the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style. Distinguishing
@@ -92,7 +90,6 @@ values:
   meter: 2/4
   typical_genres:
   - Merengue
-  - Latin
   description: 'The national dance of the Dominican Republic: a simple partner dance in 2/4 with a
     marching step on every beat, hip motion from alternating knee bends and slowly turning figures,
     usually in closed hold. Distinguishing trait: a steady step on every beat with no pause or tap (vs.
@@ -168,7 +165,6 @@ values:
   meter: 4/4
   typical_genres:
   - Son Cubano
-  - Latin
   description: 'The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of
     salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong
     beat) and subtle hip and shoulder movement. Distinguishing trait: syncopated contratiempo stepping
@@ -197,7 +193,6 @@ values:
   meter: 4/4
   typical_genres:
   - Mambo
-  - Latin
   description: 'The dance to Palladium-era big-band mambo in 1940s-50s New York: a sharp, energetic
     partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven
     arrangements of Pérez Prado, Machito and Tito Puente. Distinguishing trait: flashy On2 footwork and
@@ -228,7 +223,6 @@ values:
   meter: 4/4
   typical_genres:
   - Cha-Cha-Chá
-  - Latin
   description: 'The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New
     York''s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four
     beats, with turns known from salsa and solo steps. Distinguishing trait: five steps in every four beats, with a
