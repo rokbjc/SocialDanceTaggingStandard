@@ -26,7 +26,7 @@ satisfies all of the following:
 
 - **Conformance vectors.** A conforming reader/writer MUST reproduce every applicable case in
   [`conformance/vectors/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/conformance): `hash.json`
-  (StableHash), `reader/unknown-fields.json` (content a reader does not recognise), `sync/reconcile.json` (the 3-way reconcile matrix), and `validation/fields.json` (per-field
+  (StableHash), `reader/unknown-fields.json` (content a reader does not recognise), `selection/groups.json` ([selection rules](#selection-rules), only for an application that supports them), `sync/reconcile.json` (the 3-way reconcile matrix), and `validation/fields.json` (per-field
   value validation). These vectors are the cross-language contract; an implementation that diverges from them
   is non-conforming.
 - **Binding triangle.** A portable field MUST use the same name across containers (the
@@ -120,6 +120,10 @@ satisfies all of the following:
 - **Tempo bands.** A validator SHOULD report a track whose `bpm` is outside the
   [bands](#tempo-bands-genre-dance) of all its dances and genres as a warning, and MUST NOT reject the track for it. A
   consumer MUST NOT use a band to remove a dance from a track.
+- **Selection rules.** Support for the [selection rules](#selection-rules) is optional. An application that supports
+  them MUST put a song in the first group of the table there that applies. Inside a group, songs in the comfort band
+  SHOULD come first, then songs in the wide band, then the rest; among equals, the song with more yes answers in
+  `helps` SHOULD come first. The application SHOULD show how many songs it hides because they do not fit.
 - **Ratings in Vorbis comments and MP4.** A `RATING` field without an owner holds the rating of the POPM owner
   `no@email` (`popm_owner` in `data/fields.yaml`) as an integer from 0 to 100. A `RATING` from 1 to 5 comes from a
   tool that counts whole stars; a reader SHOULD read it as that many stars. A `RATING` that contains a `.` is a
@@ -287,6 +291,24 @@ meaningful axis for it).
 - The bands are guidance owned by the SDTS baseline vocabulary; a deployment that wants a tighter or looser band
   applies a [vocabulary customization](../model/vocabulary/README.md), not a spec change. The only hard
   tempo bound is the global `bpm` envelope (`min`/`max`) in `validation/fields.json`.
+
+## Selection rules
+
+A selection rule tells an application which songs to offer for a dance. The rules and the answers of each field (yes,
+no, unknown) are in
+[`selection_rules.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/vocabulary/selection_rules.yaml).
+The first group of this table that applies is the group of the song (the rule is in [Conformance](#conformance)):
+
+| Group | When |
+|---|---|
+| `tagged` | The field `dance` of the song already names the dance. |
+| `does_not_fit` | An entry of `decides` says no, or the song has a value from `rules_out`. |
+| `fits` | Every entry of `decides` says yes, and the rhythm or the genre says yes. |
+| `check` | The rhythm or the genre says yes, or the genre is related. A person has to look at the song. |
+| `too_few_tags` | Every other song. |
+
+Only the fields that `decides` and `helps` name count for `fits` and `check`. A genre is related when it has the same top
+ancestor (`parent`) as a typical genre of the dance: Jazz is related to Big Band.
 
 ## Scales
 

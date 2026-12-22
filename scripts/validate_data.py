@@ -570,7 +570,7 @@ def main():
     # suite_version MUST equal it (single source of truth, see docs/standard/versioning.md).
     spec_version = fields_doc.get("version")
     for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json",
-                "vectors/reader/unknown-fields.json"):
+                "vectors/reader/unknown-fields.json", "vectors/selection/groups.json"):
         vpath = ROOT / "conformance" / rel
         if vpath.exists():
             sv = load_json(vpath).get("suite_version")
