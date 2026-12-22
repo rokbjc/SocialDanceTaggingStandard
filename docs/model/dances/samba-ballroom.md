@@ -4,6 +4,17 @@ The ballroom form of a Brazilian dance. Couples travel around the floor, and a s
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**96–104** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Samba (Batucada)](../../model/feels/samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats, the engine of street and ballroom samba.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Samba (Ballroom)`</span>
+
+</div>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -37,6 +48,8 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
 - [Paso Doble](../../model/dances/paso-doble.md "A dramatic International Latin dance modelled on the Spanish bullfight, in which the leader portrays the matador and the follower his cape, danced to march-like paso doble music with a proud upright posture, heel-led progressive steps and stamping (appel) actions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:1.4%"></span></span> <span>120–124</span>
 - [Merengue](../../model/dances/merengue.md "The national dance of the Dominican Republic: a simple partner dance in 2/4 with a marching step on every beat, hip motion from alternating knee bends and slowly turning figures, usually in closed hold.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:14.3%"></span></span> <span>120–160</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

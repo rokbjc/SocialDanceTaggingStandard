@@ -249,7 +249,7 @@ nav:
       - Field rationale: standard/field-rationale.md
       - Author a profile with an LLM: standard/authoring-profile-llm.md
   - Spec:
-      - Overview: standard/spec.md
+      - Specification: standard/spec.md
       - Vocabulary alignment: standard/spec-alignment.md
       - Frame appendices: standard/spec-frames.md
       - Private frames: standard/fields/private-frames.md

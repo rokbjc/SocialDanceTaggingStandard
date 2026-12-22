@@ -2,7 +2,14 @@
 
 A blues dance from the small bars of Beale Street in Memphis, danced there from the 1930s to the 1950s. Partners lean towards each other in a close hold, step on every beat, and each plays with their own footwork. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues.md)</span>
+- <span>In the tag</span> <span markdown="span">`Struttin'`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/3ot1cDJCNfY?start=0" title="Olga and Denis, Blues Dance Minsk (2020)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Olga and Denis, Blues Dance Minsk (2020)</strong><br>The upper bodies lean together and stay calm. Below, each partner plays their own rhythm with the feet.</figcaption>

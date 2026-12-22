@@ -2,7 +2,16 @@
 
 The dance craze of the 1920s, named after the city in South Carolina. Feet twist in and out and legs kick forward and back. People dance it alone, with a partner, or as part of Lindy Hop. Wikipedia: [Charleston (dance)](https://en.wikipedia.org/wiki/Charleston_%28dance%29).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**140–220** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")</span>
+- <span>Rhythm</span> <span markdown="span">[Stride](../../model/feels/stride.md "A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 (&#x27;oom-pah-oom-pah&#x27;), rooted in the Harlem stride tradition.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
+- <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing.md)</span>
+- <span>In the tag</span> <span markdown="span">`Charleston`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/kENiykVd718?start=0" title="Two dancers improvise a solo Charleston (2014)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Two dancers improvise a solo Charleston (2014)</strong><br>The solo form, without a partner. Watch the twisting feet and the kicks to the front and to the back.</figcaption>
@@ -42,6 +51,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

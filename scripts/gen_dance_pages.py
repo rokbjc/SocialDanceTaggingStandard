@@ -23,6 +23,7 @@ DANCE_PAGES = ROOT / "data" / "dance-pages.yaml"
 DOCS_ROOT = "../../"
 VIDEO_KINDS = {"authentic": "Then", "modern": "Now"}
 TEMPO_SCALE = (40, 320)
+TEMPO_MARK = 50
 PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
 VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
 YOUTUBE_LINK = re.compile(r"https://www\.youtube\.com/watch\?v=([\w-]{11})")
@@ -63,7 +64,34 @@ def tempo_chart(dance: dict, compared: list[dict]) -> list[str]:
         rows.append(f'- {value_link("dance", v["canonical"], DOCS_ROOT)} <span class="sdts-tempo__track">'
                     f'<span class="sdts-tempo__band{this}" style="left:{left:.1f}%;width:{width:.1f}%"></span></span> '
                     f'<span>{v["tempo_min"]}–{v["tempo_max"]}</span>')
-    return [*rows, "", "</div>"]
+    marks = "".join(f'<span style="left:{100 * (bpm - low) / (high - low):.1f}%">{bpm}</span>'
+                    for bpm in range(TEMPO_MARK, high, TEMPO_MARK))
+    axis = f'<div class="sdts-tempo__axis" aria-hidden="true"><div>{marks}</div></div>'
+    return [*rows, "", axis, "", "</div>"]
+
+
+def core_feels(dance: dict) -> list[str]:
+    """The rhythmic feels that the vocabulary names as the core of this dance."""
+    anchored = load("feel_scenes.yaml")["feels"]
+    return [feel["canonical"] for feel in load("core/rhythmic_feel.yaml")["values"]
+            if dance["id"] in (anchored.get(feel["id"], {}).get("anchors") or [])]
+
+
+def facts(dance: dict, pack: str) -> list[str]:
+    """What a DJ needs first, one line each; a fact that the data does not state is left out."""
+    shown = page_pack(pack)
+    rows = []
+    if "tempo_min" in dance:
+        rows.append(("Tempo", f"**{dance['tempo_min']}–{dance['tempo_max']}** beats per minute"))
+    if genres := dance.get("typical_genres"):
+        rows.append(("Music", " · ".join(value_link("genre", genre, DOCS_ROOT) for genre in genres)))
+    if feels := core_feels(dance):
+        rows.append(("Rhythm", " · ".join(value_link("rhythmic_feel", feel, DOCS_ROOT) for feel in feels)))
+    family = load(f"packs/{shown}/pack.yaml")["display_name"]
+    rows += [("Family", f"[{family}]({DOCS_ROOT}model/vocabulary/dances/{shown}.md)"),
+             ("In the tag", f"`{dance['canonical']}`")]
+    return ['<div class="sdts-facts" markdown="1">', "",
+            *(f"- <span>{name}</span> <span markdown=\"span\">{value}</span>" for name, value in rows), "", "</div>"]
 
 
 def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
@@ -74,12 +102,12 @@ def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
     return out
 
 
-def videos_and_listening(entry: dict) -> list[str]:
+def overview_and_listening(entry: dict, overview: list[str]) -> list[str]:
     videos = entry["videos"]
     if unknown := videos.keys() - VIDEO_KINDS.keys():
         sys.exit(f"{DANCE_PAGES.name}: {entry['dance']} has unknown videos: {', '.join(sorted(unknown))}")
     frames = [line for kind in VIDEO_KINDS if kind in videos for line in video_frame(videos[kind], kind)]
-    out = ['<div class="sdts-videos">', *frames, "</div>", ""] if frames else []
+    out = ['<div class="sdts-videos" markdown="1">', *overview, *frames, "</div>", ""]
     out += ["## What to listen for", "", '<div class="grid cards" markdown="1">', ""]
     for point in entry["listen"]:
         require(point, {"hear", "dance"}, f"a listening point of {entry['dance']}")
@@ -151,7 +179,7 @@ def dance_page(dance: dict, pack: str, entry: dict, example: dict | None, dances
     return "\n".join([
         f"# {dance['canonical']}", "",
         *introduction(dance, entry, pack),
-        *videos_and_listening(entry),
+        *overview_and_listening(entry, facts(dance, pack)),
         *tempo(dance, neighbours(dance, entry, dances)),
         *music(dance, example),
         *in_the_tag(dance, pack),

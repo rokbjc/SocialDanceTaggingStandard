@@ -4,7 +4,15 @@ A partner dance from California with roots in Lindy Hop. The follower moves back
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/swing.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**80–130** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Hip Hop](../../model/vocabulary/genre.md#hip-hop "Urban genre built on sampled or programmed beats, breakbeats and rapped vocals, born in 1970s New York.")</span>
+- <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing.md)</span>
+- <span>In the tag</span> <span markdown="span">`West Coast Swing`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/-jeJbGbhgmE?start=0" title="A social dance at Paris Swing Classic (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A social dance at Paris Swing Classic (2023)</strong><br>The follower travels back and forth along a line. Watch the arms stretch like elastic before each change of direction.</figcaption>
@@ -44,6 +52,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
 - [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

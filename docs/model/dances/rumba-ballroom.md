@@ -4,7 +4,15 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**100–108** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Rumba (Ballroom)`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/SFTOQg0u7Ec?start=0" title="A ballroom social evening (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A ballroom social evening (2019)</strong><br>The couple stays almost on the spot. The hip moves after each slow step, when the knee straightens.</figcaption>
@@ -44,6 +52,8 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
 - [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:17.9%"></span></span> <span>110–160</span>
 - [Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:25.0%"></span></span> <span>140–210</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

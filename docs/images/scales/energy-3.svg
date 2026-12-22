@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 26" width="146" height="26" role="img" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<title>1.5 of 5</title>
+<g transform="translate(1 1)">
+<g fill="#c76a14" stroke="#c76a14"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-12h-6z"/></g>
+</g>
+<g transform="translate(31 1)">
+<g fill="none" stroke="#8b93a5"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-12h-6z"/></g>
+<clipPath id="half"><rect x="-1" y="-1" width="13" height="26"/></clipPath>
+<g fill="#c76a14" stroke="#c76a14" clip-path="url(#half)"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-12h-6z"/></g>
+</g>
+<g transform="translate(61 1)">
+<g fill="none" stroke="#8b93a5"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-12h-6z"/></g>
+</g>
+<g transform="translate(91 1)">
+<g fill="none" stroke="#8b93a5"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-12h-6z"/></g>
+</g>
+<g transform="translate(121 1)">
+<g fill="none" stroke="#8b93a5"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-12h-6z"/></g>
+</g>
+</svg>

@@ -4,6 +4,17 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country.md#expert-review-pending)
 
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**160–190** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [String Band](../../model/vocabulary/genre.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.")</span>
+- <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country.md)</span>
+- <span>In the tag</span> <span markdown="span">`Country Two-Step`</span>
+
+</div>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -37,6 +48,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Country Swing](../../model/dances/country-swing.md "The swing of the country dance hall: East Coast Swing technique (rock step and triple steps) danced on the spot to country songs, with many turns, wraps, dips and tricks.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:26.8%;width:12.5%"></span></span> <span>115–150</span>
 - [Polka](../../model/dances/polka.md "A lively couple dance in 2/4 that spread from Bohemia across Europe and the Americas in the nineteenth century, built on a hop-step-close pattern turned around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:23.2%;width:7.1%"></span></span> <span>105–125</span>
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

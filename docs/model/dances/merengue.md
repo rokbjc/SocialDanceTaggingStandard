@@ -4,7 +4,16 @@ The national dance of the Dominican Republic. Partners hold each other, step on 
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**120–160** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Merengue](../../model/vocabulary/genre.md#merengue "The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded into horn-driven orquesta and big-band merengue.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")</span>
+- <span>Rhythm</span> <span markdown="span">[Merengue](../../model/feels/merengue.md "A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even, driving two-step with a drum roll into the next bar.")</span>
+- <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin.md)</span>
+- <span>In the tag</span> <span markdown="span">`Merengue`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/bGlNJmswxd0?start=0" title="Merengue típico at an evening party (about 2022)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Merengue típico at an evening party (about 2022)</strong><br>One step on every beat, like a march with soft knees. The hips move with the knees, and the couple turns slowly.</figcaption>
@@ -43,6 +52,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:17.9%"></span></span> <span>110–160</span>
 - [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

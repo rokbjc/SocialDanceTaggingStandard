@@ -4,7 +4,16 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**110–140** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")</span>
+- <span>Rhythm</span> <span markdown="span">[Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.") · [Tango Síncopa](../../model/feels/tango-sincopa.md "The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D&#x27;Arienzo, Biagi).")</span>
+- <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango.md)</span>
+- <span>In the tag</span> <span markdown="span">`Tango (Argentino)`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/x7cpQUdYtWM?start=0" title="Naoko Hirai and Carlos Neuman, milonguero style (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Naoko Hirai and Carlos Neuman, milonguero style (2024)</strong><br>The partners walk chest to chest, and the upper body leads. Watch the pauses: they belong to the dance as much as the steps.</figcaption>
@@ -44,6 +53,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:12.5%;width:16.1%"></span></span> <span>75–120</span>
 - [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
 - [Tango (International)](../../model/dances/tango-international.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

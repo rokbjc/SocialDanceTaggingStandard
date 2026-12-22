@@ -4,7 +4,16 @@ The quick and playful dance of the tango family, also the name of a tango dance 
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**75–120** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).")</span>
+- <span>Rhythm</span> <span markdown="span">[Habanera](../../model/feels/habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango.") · [Milonga con Traspié](../../model/feels/milonga-con-traspie.md "The playful milonga whose dancers add traspié (contratiempo double-steps) over the habanera frame.")</span>
+- <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango.md)</span>
+- <span>In the tag</span> <span markdown="span">`Milonga`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/gwI_Vt47oFs?start=8" title="A couple in a dance hall (2011)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A couple in a dance hall (2011)</strong><br>Watch the small steps that hardly ever stop. Some of them are doubled to follow the rhythm.</figcaption>
@@ -43,6 +52,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:10.7%"></span></span> <span>110–140</span>
 - [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:21.4%"></span></span> <span>180–240</span>
 - [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

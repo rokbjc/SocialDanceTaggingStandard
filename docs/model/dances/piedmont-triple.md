@@ -2,7 +2,14 @@
 
 A relaxed blues dance from the hills of the American Southeast, danced to acoustic guitar. The couple stays on one spot while the feet keep up a small, shuffling triple step. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues.md)</span>
+- <span>In the tag</span> <span markdown="span">`Piedmont Triple`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/rAtnDhQwRJo?start=2" title="Ruth and Mike at home (2017)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Ruth and Mike at home (2017)</strong><br>The feet keep a small, steady triple step under the hips. The couple stays on the spot, and the upper bodies move toward each other and away.</figcaption>

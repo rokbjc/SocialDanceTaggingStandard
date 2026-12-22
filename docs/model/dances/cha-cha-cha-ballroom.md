@@ -4,7 +4,15 @@ The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**120–128** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Cha-Cha-Cha (Ballroom)`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/ys0dUXfTR5I?start=0" title="A ballroom social evening (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A ballroom social evening (2019)</strong><br>Watch the three quick steps at the end of each bar, and the hips that move as the knees straighten.</figcaption>
@@ -44,6 +52,8 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
 - [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
 - [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

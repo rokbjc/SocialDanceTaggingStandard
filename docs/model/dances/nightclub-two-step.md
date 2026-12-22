@@ -4,6 +4,17 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country.md#expert-review-pending)
 
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**75–90** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Soft Rock](../../model/vocabulary/genre.md#soft-rock "Mellow, melodic rock with smooth production, gentle vocals and subdued instrumentation.")</span>
+- <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country.md)</span>
+- <span>In the tag</span> <span markdown="span">`Nightclub Two-Step`</span>
+
+</div>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -33,6 +44,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Kizomba](../../model/dances/kizomba.md "A close-embrace partner dance from Angola, developed in the 1980s-90s to kizomba music (a slow, zouk-influenced evolution of semba), built on smooth, grounded walking and weight transfers with subtle hip movement, led through the chest and upper-body connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:7.1%"></span></span> <span>80–100</span>
 - [Country Cha-Cha](../../model/dances/country-cha-cha.md "The cha-cha of the country dance hall, danced freestyle by couples to mid-tempo country songs, with a triple step (cha-cha-cha) in every bar and turns.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:5.4%"></span></span> <span>100–115</span>
 - [Laminu](../../model/dances/laminu.md "A close-hold swing partner dance for slow music from Long Beach, California.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:10.7%;width:8.9%"></span></span> <span>70–95</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

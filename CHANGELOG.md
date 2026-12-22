@@ -6,6 +6,17 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- Every scale has pictograms (`pictogram` in `data/fields.yaml`, spec: Pictograms): a lightning bolt for `energy`, a
+  pair of footprints for `danceability`, a moon and a sun around a neutral dot for `valence`. The drawings of all values are in
+  `docs/images/scales/`.
+
+### Changed
+- An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.
+  The stored numbers do not change.
+- The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short
+  list of facts, the start page lists the dances by family, and tables and rhythm grids fit a phone.
+
 ## [0.5.0-beta.1] - 2026-12-19
 
 ### Changed

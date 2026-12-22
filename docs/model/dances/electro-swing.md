@@ -2,7 +2,16 @@
 
 A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle and hip hop moves. There is no fixed basic step, and much of it spread through online videos. Wikipedia: [Electro swing](https://en.wikipedia.org/wiki/Electro_swing).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**110–140** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Electro Swing](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).")</span>
+- <span>Rhythm</span> <span markdown="span">[Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</span>
+- <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing.md)</span>
+- <span>In the tag</span> <span markdown="span">`Electro Swing`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/gPxjgSK08lc?start=0" title="Freestyle in a dance studio (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Freestyle in a dance studio (2019)</strong><br>There is no fixed basic step. The dancer mixes swing kicks and slides with steps from club dances.</figcaption>
@@ -41,6 +50,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
 - [Solo Jazz](../../model/dances/solo-jazz.md "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

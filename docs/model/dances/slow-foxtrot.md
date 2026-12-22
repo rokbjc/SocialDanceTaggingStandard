@@ -4,7 +4,15 @@ The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**112–120** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") · [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Slow Foxtrot`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/6aIo7GR0EUo?start=14" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Long steps run into each other without a stop. Watch how the couples glide, with one slow step and two quick ones.</figcaption>
@@ -43,6 +51,8 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
 - [Slow Waltz](../../model/dances/slow-waltz.md "The slowest International Standard dance: a smooth, progressive 3/4 ballroom waltz with continuous rise and fall, body sway and closed-hold turning figures travelling around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:15.7%;width:2.1%"></span></span> <span>84–90</span>
 - [Tango (International)](../../model/dances/tango-international.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

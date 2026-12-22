@@ -4,7 +4,16 @@ A quick couple dance that came from Bohemia in the nineteenth century and spread
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**105–125** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Folk](../../model/vocabulary/genre.md#folk "Acoustic, vocal, narrative-driven music rooted in each nation&#x27;s traditional music, plus the 1950s-60s revival (Dylan, Baez, Seeger).") · [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.")</span>
+- <span>Rhythm</span> <span markdown="span">[Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
+- <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early.md)</span>
+- <span>In the tag</span> <span markdown="span">`Polka`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/NK8chvcykP4?start=5" title="Aurora Cavazzin and Koen Dhondt (2021)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Aurora Cavazzin and Koen Dhondt (2021)</strong><br>Watch the small hop before the three quick steps, and the turns that carry the couple around.</figcaption>

@@ -4,7 +4,15 @@ The ballroom tango, based on the dance from Argentina and given fixed rules in E
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**120–132** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Tango (International)`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/TuLqJDFEHoA?start=14" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>The steps are sharp and the body stays level, without the rise and fall of the waltz. Quick stops follow the long walks.</figcaption>
@@ -44,6 +52,8 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
 - [Paso Doble](../../model/dances/paso-doble.md "A dramatic International Latin dance modelled on the Spanish bullfight, in which the leader portrays the matador and the follower his cape, danced to march-like paso doble music with a proud upright posture, heel-led progressive steps and stamping (appel) actions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:1.4%"></span></span> <span>120–124</span>
 - [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

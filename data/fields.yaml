@@ -438,9 +438,10 @@ fields:
     status: "active"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range (1-10, shown as half stars); human-set, optionally seeded from audio energy estimate"
-    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): stars = value / 2, so 2 = 1 star, 10 = 5 stars and 1 = half a star. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte. There is no 0: an absent tag means unknown."
+    value_source: "numeric range (1-10, shown as half steps); human-set, optionally seeded from audio energy estimate"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): steps = value / 2, so 2 = 1 step, 10 = 5 steps and 1 = half a step. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte. There is no 0: an absent tag means unknown."
     scale_kind: "unipolar"
+    pictogram: ["⚡"]
     scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Listen for how much of the track is played hard and where the rests fall. Judge the playing, not the loudness of the transfer, above all on old recordings. Where normal playing becomes hard playing stays a judgement."
     scale:
       - value: 2
@@ -478,6 +479,7 @@ fields:
     value_source: "numeric range (1-9, centred on 5); human-set, optionally seeded from the track's moods or an audio valence estimate"
     allowed_values: "discrete integer 1-9 on a bipolar five-step scale (spec: Scales): 1 = darkest, 5 = neutral, 9 = brightest, shown as -2 to +2 in half steps (position = (value - 5) / 2). The anchors are 1, 3, 5, 7 and 9; an even value lies between its two neighbours. The same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte. There is no 0: an absent tag means unknown. A file tagged before spec 0.3.0 may hold 10, which means 9."
     scale_kind: "bipolar"
+    pictogram: ["🌙", "☀️"]
     scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count, so a quiet song can be as dark or as bright as a loud one. A low value means a dark record, not a bad one. Where one colour stops prevailing stays a judgement."
     scale:
       - value: 1
@@ -752,9 +754,10 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range 1-10, shown as half stars; human-set, optionally seeded from beat clarity in FS_BEATS analysis then human-confirmed"
-    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): stars = value / 2, so 2 = 1 star (listening music), 8 = 4 stars (a beginner is never caught out), 10 = 5 stars (a class can drill a figure) and 1 = half a star. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Plain integer in TXXX:SDTS_DANCEABILITY. There is no 0: an absent tag means unknown."
+    value_source: "numeric range 1-10, shown as half steps; human-set, optionally seeded from beat clarity in FS_BEATS analysis then human-confirmed"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): steps = value / 2, so 2 = 1 step (listening music), 8 = 4 steps (a beginner is never caught out), 10 = 5 steps (a class can drill a figure) and 1 = half a step. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Plain integer in TXXX:SDTS_DANCEABILITY. There is no 0: an absent tag means unknown."
     scale_kind: "unipolar"
+    pictogram: ["👣"]
     scale_note: "Rate how clearly and predictably the music shows a dancer the beat and the phrase over most of the track; a short intro or ending does not count. Count along or step to the track. Do not rate how strongly the track pulls people onto the floor. What counts as a break the band sets up stays a judgement."
     scale:
       - value: 2

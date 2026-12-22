@@ -124,7 +124,15 @@
         "allowed_values": { "type": "string" },
         "scale_kind": {
           "enum": ["unipolar", "bipolar"],
-          "description": "The field is a five-step scale (spec: Scales). unipolar: stored 1-10, shown as half stars (value / 2). bipolar: stored 1-9 around a neutral 5, shown as -2 to +2 ((value - 5) / 2)."
+          "description": "The field is a five-step scale (spec: Scales). unipolar: stored 1-10, shown as five pictograms filled in half steps (value / 2). bipolar: stored 1-9 around a neutral 5, shown as -2 to +2 ((value - 5) / 2)."
+        },
+        "pictogram": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "The emoji of a scale field: one for a unipolar scale, the low and the high pole for a bipolar one. scripts/_scale_picture.py holds the drawing of each."
         },
         "scale_note": { "type": "string", "minLength": 1, "description": "What to rate on the scale, and where the choice stays a judgement." },
         "scale": {
@@ -173,7 +181,7 @@
           "items": { "type": ["string", "number"] }
         }
       },
-      "dependentRequired": { "scale": ["scale_note", "scale_kind"], "scale_note": ["scale"] }
+      "dependentRequired": { "scale": ["scale_note", "scale_kind", "pictogram"], "scale_note": ["scale"] }
     },
     "private_frame": {
       "type": "object",

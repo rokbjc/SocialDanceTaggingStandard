@@ -1,13 +1,6 @@
-# Genre &nbsp;·&nbsp; `genre`
+# Genre
 
-> Reason about a track's era/character, seed dance + mood expectations, and build style-coherent or deliberately-contrasting blocks.
-
-| | |
-|---|---|
-| **Type** | `enum[]` · multi · delimiter `;` |
-| **Values** | SDTS baseline vocabulary -> Music Genres (canonical names + aliases; per-value family/parent hierarchy + dance_relevance grade) |
-| **Tag** | `TCON` (ID3 standard frame, canonical home) |
-| **Status** | active · Sound & ensemble · ID3 standard |
+**What it is for:** Reason about a track's era/character, seed dance + mood expectations, and build style-coherent or deliberately-contrasting blocks.
 
 The musicological style(s) of the recording, the coarse musical bucket a DJ reasons about before tempo and feel. It captures what the music IS, not whether it is danceable: the same Swing record may suit Lindy, Balboa, or neither depending on the tempo and feel fields, so genre seeds dance and era expectations but never decides them alone.
 
@@ -38,16 +31,35 @@ The musicological style(s) of the recording, the coarse musical bucket a DJ reas
 - **Funk & groove:** [Funk](../../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).") · [Retro Soul](../../../model/vocabulary/genre.md#retro-soul "Modern soul that revives the warm, analog vintage soul sound, plus the neo-soul lineage (Amy Winehouse, Sharon Jones).") · [Northern Soul](../../../model/vocabulary/genre.md#northern-soul "Up-tempo, obscure 1960s American soul records prized by Northern England dance clubs.")
 - **Urban:** [Rap](../../../model/vocabulary/genre.md#rap "Rhythmic spoken/chanted vocal delivery over a beat, the vocal element of hip-hop culture.") · [Hip Hop](../../../model/vocabulary/genre.md#hip-hop "Urban genre built on sampled or programmed beats, breakbeats and rapped vocals, born in 1970s New York.")
 
-**Rules.** Closed enum, multi-value ('; '-separated), stored as plain canonical text (never ID3v1 numeric codes). Non-canonical synonyms resolve to the canonical vocabulary name via the aliases frontmatter; do not stack a parent and its child in one field (hierarchy dedup -> keep the more specific). Each value carries vocabulary metadata (family/parent, era, dance_relevance grade, bpm_range) used to demote non-floor jazz.
+## In the tag
 
-**Examples.** ✓ `Swing; Big Band` · `Chicago Blues` · `Gypsy Jazz` · `Jump Blues; Boogie Woogie` · `Vocal Jazz`
+<div class="sdts-facts" markdown="1">
 
-**Avoid.**
+- <span>For example</span> <span markdown="span">`Swing; Big Band` · `Chicago Blues` · `Gypsy Jazz` · `Jump Blues; Boogie Woogie` · `Vocal Jazz`</span>
+- <span>How many</span> <span markdown="span">one or more values, separated by `; `</span>
+- <span>Stored in</span> <span markdown="span">`TCON` (ID3 standard frame, canonical home)</span>
+
+</div>
+
+**Avoid**
+
 - `Swing/Big Band`: use `; ` not `/` → `Swing; Big Band`
 - `Swing; Hot Jazz; NOLA Jazz`: don't stack a parent and its child; keep the most specific
 - `13`, never ID3v1 numeric genre codes; store canonical text
 
-**Related.** [Mood](mood.md) · [Rhythmic Feel](../sdts/rhythmic_feel.md)
+<details class="sdts-term" markdown="1">
+<summary>Exact rules, for programmers</summary>
+
+- **Field id:** `genre`
+- **Type:** `enum[]`
+- **Values:** SDTS baseline vocabulary -> Music Genres (canonical names + aliases; per-value family/parent hierarchy + dance_relevance grade)
+- **Status:** active · Sound & ensemble · ID3 standard
+
+Closed enum, multi-value ('; '-separated), stored as plain canonical text (never ID3v1 numeric codes). Non-canonical synonyms resolve to the canonical vocabulary name via the aliases frontmatter; do not stack a parent and its child in one field (hierarchy dedup -> keep the more specific). Each value carries vocabulary metadata (family/parent, era, dance_relevance grade, bpm_range) used to demote non-floor jazz.
+
+</details>
+
+**Related:** [Mood](mood.md) · [Rhythmic Feel](../sdts/rhythmic_feel.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

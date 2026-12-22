@@ -4,7 +4,16 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**115–130** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")</span>
+- <span>Rhythm</span> <span markdown="span">[Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
+- <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early.md)</span>
+- <span>In the tag</span> <span markdown="span">`One-Step`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/PRnD4W7chlg?start=1" title="The One-Step and the Castle Walk, a Norwegian film (1920)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Then: The One-Step and the Castle Walk, a Norwegian film (1920)</strong><br>One plain step on every beat: forward, back and in turns. The Castle Walk is the same walk on the balls of the feet.</figcaption>
