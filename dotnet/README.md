@@ -35,6 +35,22 @@ var lindy  = dances.Resolve("#LH");                 // resolve an alias to its c
 Console.WriteLine(lindy?.Canonical);                // → "Lindy Hop"
 ```
 
+`SongSelector` tells which dances a song suits, by the
+[selection rules](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/docs/standard/spec.md#selection-rules) of the standard:
+
+```csharp
+using SocialDanceTaggingStandard.Taxonomy;
+using SocialDanceTaggingStandard.Taxonomy.Selection;
+
+var selector = new SongSelector(SocialDanceVocabulary.LoadDefault());
+var song = new SongTags { Genres = ["Big Band"], RhythmicFeel = "Jazz Swing 8ths", Bpm = 200 };
+
+foreach (var dance in selector.Dances)
+{
+    if (selector.Evaluate(dance, song)?.Group == SelectionGroup.Fits) Console.WriteLine(dance);
+}
+```
+
 One gateway reads and writes every supported file; the program does not need to know its format:
 
 ```csharp

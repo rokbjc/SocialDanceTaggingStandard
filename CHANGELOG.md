@@ -13,6 +13,7 @@ All notable changes are documented here. Format follows
 - `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. Every
   dance has a rule except Line Dance, whose songs follow the choreography. The spec
   defines the groups that follow from a rule (spec: Selection rules); `conformance/vectors/selection/groups.json` pins them.
+- `SongSelector` in `SocialDanceTaggingStandard.Taxonomy.Selection` computes these groups in .NET.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM. Seven ballroom dances have one for
   social tempos.

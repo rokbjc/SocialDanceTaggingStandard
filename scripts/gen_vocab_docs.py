@@ -1314,6 +1314,36 @@ def emit_baseline_vocabulary(manifest: dict) -> int:
     return n_terms
 
 
+def emit_selection_rules() -> int:
+    """Emit Generated/BaselineSelectionRules.g.cs: selection_rules.yaml, with the core rhythmic feels of each dance."""
+    rules = load("selection_rules.yaml")["rules"]
+    feel_ids = {v["canonical"]: v["id"] for v in load("core/rhythmic_feel.yaml")["values"]}
+    core_feels = {dance: [feel for feel, scene in feel_scenes().items() if dance in (scene.get("anchors") or [])]
+                  for dance in rules}
+
+    def fields(names: list) -> str:
+        return "[" + ", ".join(f"FieldIds.{pascal_case(n)}" for n in names) + "]"
+
+    def strings(values: list) -> str:
+        return "[" + ", ".join(cs_string(v) for v in values) + "]"
+
+    body = [header("gen_vocab_docs.py", "data/vocabulary/"),
+            "using System.Collections.Frozen;\nusing System.Collections.Generic;\n\n",
+            "namespace SocialDanceTaggingStandard.Taxonomy.Selection;\n\n",
+            "/// <summary>The selection rules of the baseline (data/vocabulary/selection_rules.yaml), by dance id.</summary>\n",
+            "internal static class BaselineSelectionRules\n{\n",
+            "    public static readonly FrozenDictionary<string, SelectionRule> ByDance = new Dictionary<string, SelectionRule>\n",
+            "    {\n"]
+    for dance, rule in rules.items():
+        decides = ", ".join(fields([entry] if isinstance(entry, str) else entry["first_of"]) for entry in rule["decides"])
+        ruled_out = [feel_ids[name] for name in (rule.get("rules_out") or {}).get("rhythmic_feel", [])]
+        body.append(f"        [{cs_string(dance)}] = new([{decides}], {fields(rule.get('helps') or [])}, "
+                    f"{strings(core_feels[dance])}, {strings(ruled_out)}),\n")
+    body.append("    }.ToFrozenDictionary(System.StringComparer.Ordinal);\n}\n")
+    write_cs(SRC / "SocialDanceTaggingStandard.Taxonomy" / "Generated" / "BaselineSelectionRules.g.cs", "".join(body))
+    return len(rules)
+
+
 # ── Typed per-term attributes (Phase D) ──────────────────────────────────────────────────────────
 # Each dimension's attributes become typed members on its catalog record, generated from the SAME YAML
 # as the runtime bag and drift-gated against it (CatalogAttributeDrift). WHICH key maps to which
@@ -1654,6 +1684,7 @@ def main() -> None:
     print(f"Wrote typed vocab ids: DimensionIds ({nd}), PackIds ({npk}), term catalogs ({nc} terms)")
     nb = emit_baseline_vocabulary(manifest)
     print(f"Wrote compiled baseline vocabulary: BaselineVocabulary.g.cs ({nb} terms)")
+    print(f"Wrote compiled selection rules: BaselineSelectionRules.g.cs ({emit_selection_rules()} dances)")
     print(f"Wrote vocabulary browser to {OUT.relative_to(ROOT)} "
           f"({len(manifest.get('packs', []))} packs, "
           f"{len(manifest.get('core', {}).get('dimensions', []))} dimensions)")

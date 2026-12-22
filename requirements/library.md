@@ -57,6 +57,7 @@ The primary consumer is **the reference-implementation DJ app**; "fit for the co
 | LIB-F-33 | MUST | `ISdtsContainer.RawEntries` lists every ID3v2 frame (MP3, WAV, AIFF, and the ID3 chunk of FLAC), every MP4 `ilst` atom and every Vorbis comment field in file order, duplicates and empty values kept, with the key as the file spells it, the text values, the payload of a binary entry and the region a caller writes it through; a consumer finds a `PRIV` frame with `RawTagEntry.IsPrivate`. | `Id3ContainerMembersTests`, `Mp4ContainerContractTests`, `VorbisContainerTests`; `ContainerOnlyTests` (`RawViewAndSaveTests` against an independent parser of each format). |
 | LIB-F-34 | MUST | Saving a change of one field keeps every other frame, atom or comment field and the audio: an MP3 whose tag is stored as ID3v2.4 keeps the bytes of every unchanged frame, an MP4 file the bytes of every unchanged atom, a Vorbis comment the spelling of its names and its empty fields; the audio digest stays the same. Ogg keeps the comment packet, not the page bytes. | `Id3ContainerMembersTests`, `Mp4ContainerContractTests`, `VorbisContainerTests`; `ContainerOnlyTests` (`RawViewAndSaveTests`). |
 | LIB-F-35 | MUST | A container refuses a key or value that its format cannot hold with `SdtsFieldNotSupportedException` (`Format`, `Field`, `FieldId`, `Reason`) when it is set, before anything changes; a read-only format (WAV, AIFF) refuses at `Save` with `RefusalReason.ReadOnlyFormat`. `ISdtsContainer.Capabilities` tells in advance whether the container saves, keeps comment descriptions and keeps ratings of other owners. | `Id3ContainerMembersTests`, `Mp4ContainerContractTests`, `VorbisContainerTests`, `MediaMonkeyColumnsTests`; `ContainerOnlyTests` (`ContainerFieldTests`). |
+| LIB-F-36 | MUST | `SongSelector` puts a song in the group that the selection rules of the standard give it for a dance (`Evaluate`), over the baseline or a customized vocabulary, lists the dances that have a rule (`Dances`), and returns no result for a dance without one. | `SelectionRuleConformanceTests`, `SongSelectorTests`. |
 
 ## 3. Non-functional requirements (ISO/IEC 25010)
 
@@ -113,6 +114,7 @@ The release gate is the conjunction of these (all MUST hold; each is one of the 
 | LIB-F-19 | `dotnet/tests/SocialDanceTaggingStandard.Files.Tests` (`SdtsAudioDigestTests`), `.Id3.Tests` (`SdtsAudioRangeTests`) |
 | LIB-F-20..26 | `dotnet/tests/SocialDanceTaggingStandard.Id3.Tests`, `.Files.Tests`, `.Mp4.Tests`, `.Vorbis.Tests`, `.MediaMonkey.Tests`, `.ConsumerTests` (no TagLibSharp reference) |
 | LIB-F-27..35 | `dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests` (no binding type), `.Id3.Tests`, `.Mp4.Tests`, `.Vorbis.Tests`, `.MediaMonkey.Tests` |
+| LIB-F-36 | `dotnet/tests/SocialDanceTaggingStandard.Taxonomy.Tests` |
 | LIB-F-03/08/10, LIB-N-06 | CI dotnet + data jobs; `git grep` / code-review gate |
 | LIB-N-02/07/10 | `*.csproj` (TFMs, deps, package metadata); CI matrix (Linux+Windows) |
 | LIB-N-08, LIB-N-09 | `NOTICE.md`; public-API review at release |

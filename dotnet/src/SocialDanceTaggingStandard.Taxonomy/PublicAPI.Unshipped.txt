@@ -1,3 +1,32 @@
 #nullable enable
 SocialDanceTaggingStandard.Taxonomy.Dance.TempoWide.get -> SocialDanceTaggingStandard.Taxonomy.BpmRange?
 SocialDanceTaggingStandard.Taxonomy.Dance.TempoWide.init -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup.Check = 2 -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup.DoesNotFit = 4 -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup.Fits = 1 -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup.Tagged = 0 -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup.TooFewTags = 3 -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionResult
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionResult.Group.get -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionGroup
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionResult.Helps.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.FieldId>!
+SocialDanceTaggingStandard.Taxonomy.Selection.SelectionResult.Tempo.get -> SocialDanceTaggingStandard.Taxonomy.Selection.TempoBand?
+SocialDanceTaggingStandard.Taxonomy.Selection.SongSelector
+SocialDanceTaggingStandard.Taxonomy.Selection.SongSelector.Dances.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Taxonomy.VocabularyTerm!>!
+SocialDanceTaggingStandard.Taxonomy.Selection.SongSelector.Evaluate(SocialDanceTaggingStandard.Taxonomy.VocabularyTerm! dance, SocialDanceTaggingStandard.Taxonomy.Selection.SongTags! song) -> SocialDanceTaggingStandard.Taxonomy.Selection.SelectionResult?
+SocialDanceTaggingStandard.Taxonomy.Selection.SongSelector.SongSelector(SocialDanceTaggingStandard.Taxonomy.SocialDanceVocabulary! vocabulary) -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.Bpm.get -> int?
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.Bpm.init -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.BpmConfirmed.get -> bool
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.BpmConfirmed.init -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.Dances.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.Dances.init -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.Genres.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.Genres.init -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.RhythmicFeel.get -> string?
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.RhythmicFeel.init -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.SongTags.SongTags() -> void
+SocialDanceTaggingStandard.Taxonomy.Selection.TempoBand
+SocialDanceTaggingStandard.Taxonomy.Selection.TempoBand.Comfort = 0 -> SocialDanceTaggingStandard.Taxonomy.Selection.TempoBand
+SocialDanceTaggingStandard.Taxonomy.Selection.TempoBand.Wide = 1 -> SocialDanceTaggingStandard.Taxonomy.Selection.TempoBand

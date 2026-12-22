@@ -141,6 +141,22 @@ int bpm = file.Bpm ?? 0;   // bpm is the standard TBPM frame: the gateway surfac
 if (blues && /* vocality is instrumental && feel is slow-drag && */ bpm is >= 60 and <= 100) { /* class pool */ }
 ```
 
+**Songs without a dance tag.** `SongSelector` (namespace `SocialDanceTaggingStandard.Taxonomy.Selection`) offers songs that nobody has tagged with the dance yet, by the
+[selection rules](spec.md#selection-rules):
+
+```csharp
+var selector = new SongSelector(vocab);
+var result = selector.Evaluate(danceDim.Resolve("Slow Drag")!, new SongTags
+{
+    Dances = file.Dances,
+    Genres = file.Genre,
+    RhythmicFeel = file.RhythmicFeel,
+    Bpm = file.Bpm,
+    BpmConfirmed = file.Gates.IsConfirmed(FieldIds.Bpm),
+});
+// result.Group: Tagged, Fits, Check, TooFewTags or DoesNotFit
+```
+
 **Why this is SDTS-specific.** `dance` answers *which* social dances a track serves (genre cannot);
 `rhythmic_feel` separates two 120-BPM records into different dances; the per-dance tempo bands are real
 term attributes (`Blues` 50–120, `Slow Drag` 40–70). The opener→peak→cooldown arc is what the

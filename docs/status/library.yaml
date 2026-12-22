@@ -380,6 +380,15 @@
     LIB-F-29.
   source: requirements/library.md
 
+- id: LIB-F-36
+  kind: requirement
+  title: SongSelector puts a song in the group that the selection rules of the standard give it for a dance
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Taxonomy/Selection/SongSelector.cs; SelectionRuleConformanceTests and
+    SongSelectorTests in dotnet/tests/SocialDanceTaggingStandard.Taxonomy.Tests passed on 2026-12-22.
+  source: requirements/library.md
+
 - id: LIB-N-01
   kind: requirement
   title: The generated compile-time catalogs agree with the runtime-loaded vocabulary value for value

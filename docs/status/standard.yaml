@@ -206,8 +206,7 @@
   status: proven
   evidence: >-
     docs/standard/spec.md §Conformance "Selection rules"; SelectionRuleConformanceTests.Group_MatchesVectors reproduced
-    conformance/vectors/selection/groups.json on 2026-12-22. The evaluator lives in the test project; the
-    packages have no API for it yet.
+    conformance/vectors/selection/groups.json with SongSelector on 2026-12-22.
   source: requirements/standard.md
 
 - id: STD-N-01
