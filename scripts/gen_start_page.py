@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Generate the marked parts of the start page (docs/README.md), its pictures (docs/images/) and the page
-of typical tracks (docs/model/typical-tracks.md).
+"""Generate the marked parts of the start page (docs/README.md), the pictures of the featured track (docs/images/,
+banner.svg for the root README) and the page of typical tracks (docs/model/typical-tracks.md).
 
 Sources: data/example-tracks.yaml, data/fields.yaml and data/vocabulary/. The text of the start page outside
 the marker comments is written by hand.
@@ -15,8 +15,8 @@ from urllib.parse import urlsplit
 
 import yaml
 from _field_dimensions import backing_dimension
-from _track_picture import record_picture, track_picture
-from _vocabulary import is_current_dance, link, load, pack_file, value_page
+from _track_picture import banner_picture, record_picture, track_picture
+from _vocabulary import is_current_dance, link, load, pack_file, value_groups, value_page
 from _vocabulary import slug as term_slug
 from gen_field_docs import FIELDS_YAML, QGROUP_OF, QUESTION_GROUPS, ROOT, first_sentence, folder_for, scale_image
 from gen_field_docs import slug as group_slug
@@ -38,6 +38,9 @@ FIELD_QUESTIONS = {
     "lead_vocal": "Who sings?",
     "song_form": "How is it built?",
 }
+
+BANNER_LABELS = {"dance": "Dance", "rhythmic_feel": "Rhythmic feel", "bpm": "Tempo", "genre": "Genre", "mood": "Mood",
+                 "energy": "Energy"}
 
 # Most useful to a dance DJ first: the order is an editorial choice, and a group stands where its first field stands.
 OVERVIEW_ORDER = (
@@ -225,6 +228,16 @@ def tag_sheet(track: dict) -> str:
     return "\n".join([*out, "</div>"])
 
 
+def banner(track: dict) -> str:
+    """The banner of the root README: the featured track and how much the standard covers."""
+    values = track["tags"] | track["more_tags"]
+    shown = values | {"bpm": f"{values['bpm']} BPM", "energy": f"{values['energy']} of 10"}
+    cards = [(label, str(shown[field_id])) for field_id, label in BANNER_LABELS.items()]
+    dances, feels = (sum(len(group) for _, group in value_groups(d)) for d in ("dances", "rhythmic_feel"))
+    footer = f"{dances} dances  ·  {feels} rhythmic feels  ·  free for every app and every DJ"
+    return banner_picture(track, cards, footer)
+
+
 def replace_part(text: str, name: str, content: str) -> str:
     pattern = re.compile(rf"(<!-- {name}:begin[^>]*-->\n).*?(<!-- {name}:end -->)", re.S)
     replaced, count = pattern.subn(lambda m: f"{m[1]}\n{content}\n\n{m[2]}", text)
@@ -247,7 +260,8 @@ def main() -> None:
     featured = examples["featured"]
     PICTURES.mkdir(exist_ok=True)
     for name, picture in (("record.svg", record_picture(featured["artist"], featured["title"], featured["year"])),
-                          ("track.svg", track_picture(featured["sections"]))):
+                          ("track.svg", track_picture(featured["sections"])),
+                          ("banner.svg", banner(featured))):
         (PICTURES / name).write_text(picture, encoding="utf-8", newline="\n")
     print(f"Wrote the start page ({len(examples['typical'])} dances with typical tracks) and its pictures")
 

@@ -75,6 +75,24 @@ python scripts/gen_field_docs.py && git diff --exit-code docs/standard/fields da
 cd dotnet && dotnet build SocialDanceTaggingStandard.slnx && dotnet test
 ```
 
+## Preview the docs locally
+
+The documentation site (MkDocs Material) is built from `docs/` and published from `main`. To browse it on
+your machine, with live reload on every edit (Python 3.12+):
+
+```bash
+python -m pip install -r requirements-docs.txt
+python -m mkdocs serve
+```
+
+Then open <http://127.0.0.1:8000>. The same build runs in CI as `python -m mkdocs build --strict`, which fails
+on broken links and orphaned pages: run it before opening a pull request.
+
+The field reference and the vocabulary pages are generated: edit `data/fields.yaml` or `data/vocabulary/`,
+then run `python scripts/gen_field_docs.py`, `python scripts/gen_vocab_docs.py`, `python scripts/gen_start_page.py`,
+`python scripts/gen_dance_pages.py` and `python scripts/gen_feel_pages.py` instead of editing the generated Markdown.
+The pages of the rhythmic feels play their pattern only on the built site; GitHub shows a picture of it.
+
 ## Branches and pull requests
 
 - **`dev`** is the default branch and the integration branch: open pull requests against it.

@@ -1,5 +1,6 @@
 using SocialDanceTaggingStandard.Taxonomy;
 using SocialDanceTaggingStandard.Taxonomy.Selection;
+using SocialDanceTaggingStandard.TestKit;
 using Xunit;
 
 namespace SocialDanceTaggingStandard.Tests;
@@ -8,6 +9,20 @@ namespace SocialDanceTaggingStandard.Tests;
 public sealed class SongSelectorTests
 {
     private static readonly SocialDanceVocabulary Baseline = SocialDanceVocabulary.LoadDefault();
+
+    [Theory]
+    [InlineData(SelectionGroup.Fits, "| ✅ **Fits** |")]
+    [InlineData(SelectionGroup.Check, "| 🤔 **Listen first** |")]
+    public void ExampleInTheReadme_IsWhatTheSelectorSays(SelectionGroup group, string rowStart)
+    {
+        var selector = new SongSelector(Baseline);
+        var song = new SongTags { Genres = ["Big Band"], RhythmicFeel = "Jazz Swing 8ths", Bpm = 169 };
+        var dances = selector.Dances.Where(dance => selector.Evaluate(dance, song)?.Group == group).Select(dance => dance.Canonical);
+
+        var row = File.ReadLines(ConformancePaths.Resolve("README.md")).Single(line => line.StartsWith(rowStart, StringComparison.Ordinal));
+
+        Assert.Equal($"{rowStart} {string.Join(", ", dances)} |", row);
+    }
 
     [Fact]
     public void DanceWithoutARule_HasNoResult()

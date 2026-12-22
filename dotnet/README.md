@@ -88,6 +88,38 @@ For tag read/write and sync against real files, see the
 [usage scenarios](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/docs/standard/usage-scenarios.md)
 and the runnable `dotnet/samples/SocialDanceTaggingStandard.Samples` project.
 
+## Extending with private tags (downstream)
+
+A downstream library (the reference implementation does this) can build on these packages and add its
+**own private tags** while reusing every SDTS standard and the sync engine:
+
+- **Private values in any frame**: read/write your own `TXXX` / `COMM` keys directly through
+  `Id3UserTextSource` / `Id3CommentSource`. The standard owns the `SDTS_*` namespace and the mapped
+  `Songs-DB_*` frames; keep private tags under your own prefix (the reference implementation uses `FS_*`).
+  The engine only ever touches fields you map: unknown frames are never disturbed.
+- **Private mirrored fields**: extend the MediaMonkey bridge with extra `FieldMirror` entries:
+
+  ```csharp
+  var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
+  using var mm = MediaMonkeyMirror.Open(path, additionalFields: extra);
+  mm.Sync();   // the private field reconciles alongside the standard SDTS fields
+  ```
+
+  `MirrorMap.Compose` merges your fields with the standard map and rejects any colliding id / key.
+- **Own formats and own record type**: `AudioFileFormats.Default.With([".wav"], …)` adds a container of yours, and
+  `Open<TRecord>` / `Edit<TRecord>` open a file as your own class.
+- **Custom value mapping**: supply an `IValueTranslator` for per-field translation (the seam where a
+  taxonomy-backed translator plugs in).
+
+## Mirroring
+
+A field may mirror to **more than one** frame (`FieldMirror.MirrorKeys`): the first key is authoritative
+for reads / change-detection, all keys receive writes on export, and secondaries are realigned on import
+(e.g. `dances` → `Songs-DB_Occasion` + the legacy `MusicMatch_Situation`). A consumer can read canonical
+values by field id (`ITagMirror.GetCanonical`), run idempotent, value-validating frame renames on load
+(`MigrationRunner` / `FrameMigration`), and drive the Id3 sources over an **already-open** `TagLib.Id3v2.Tag`
+(not just an `Id3File`) so its own save/locking machinery stays in control.
+
 ## License
 
 Dual-licensed: library code is [**Apache-2.0**](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/LICENSE);

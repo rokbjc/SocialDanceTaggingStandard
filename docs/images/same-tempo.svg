@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title>120 beats per minute, three dances: Hustle, Lindy Hop, Cha-Cha-Cha</title>
+<style>.now{animation:play 2s linear infinite}@keyframes play{to{transform:translateX(836px)}}@media (prefers-reduced-motion:reduce){.now{display:none}}</style>
+<rect width="1200" height="360" rx="24" fill="#1a1f3d"/>
+<text x="32" y="62" font-size="21" font-weight="700" fill="#fff">120 beats per minute, 4/4</text>
+<text x="334" y="62" font-size="18" fill="#b9c2ee">1</text>
+<text x="543" y="62" font-size="18" fill="#b9c2ee">2</text>
+<text x="752" y="62" font-size="18" fill="#b9c2ee">3</text>
+<text x="961" y="62" font-size="18" fill="#b9c2ee">4</text>
+<text x="32" y="115" font-size="24" font-weight="700" fill="#ffb066">Hustle</text>
+<text x="32" y="139" font-size="16" fill="#b9c2ee">Straight 4 · Bass drum</text>
+<rect x="330" y="84" width="836" height="70" rx="10" fill="#2f3a78"/>
+<rect x="330.0" y="84.0" width="100.5" height="70.0" rx="8" fill="#ffb066"/>
+<text x="380.2" y="125.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">boom</text>
+<rect x="539.0" y="84.0" width="100.5" height="70.0" rx="8" fill="#ffb066"/>
+<text x="589.2" y="125.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">boom</text>
+<rect x="748.0" y="84.0" width="100.5" height="70.0" rx="8" fill="#ffb066"/>
+<text x="798.2" y="125.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">boom</text>
+<rect x="957.0" y="84.0" width="100.5" height="70.0" rx="8" fill="#ffb066"/>
+<text x="1007.2" y="125.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">boom</text>
+<text x="32" y="203" font-size="24" font-weight="700" fill="#ffb066">Lindy Hop</text>
+<text x="32" y="227" font-size="16" fill="#b9c2ee">Jazz Swing 8ths · Ride cymbal</text>
+<rect x="330" y="172" width="836" height="70" rx="10" fill="#2f3a78"/>
+<rect x="330.0" y="172.0" width="205.0" height="70.0" rx="8" fill="#ffb066"/>
+<text x="432.5" y="213.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">ding</text>
+<rect x="539.0" y="172.0" width="135.3" height="70.0" rx="8" fill="#ffb066"/>
+<text x="606.7" y="213.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">ding</text>
+<rect x="678.3" y="210.5" width="65.7" height="31.5" rx="8" fill="#ffb066"/>
+<text x="711.2" y="232.2" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">a</text>
+<rect x="748.0" y="172.0" width="205.0" height="70.0" rx="8" fill="#ffb066"/>
+<text x="850.5" y="213.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">ding</text>
+<rect x="957.0" y="172.0" width="135.3" height="70.0" rx="8" fill="#ffb066"/>
+<text x="1024.7" y="213.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">ding</text>
+<rect x="1096.3" y="210.5" width="65.7" height="31.5" rx="8" fill="#ffb066"/>
+<text x="1129.2" y="232.2" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">a</text>
+<text x="32" y="291" font-size="24" font-weight="700" fill="#ffb066">Cha-Cha-Cha</text>
+<text x="32" y="315" font-size="16" fill="#b9c2ee">Cha-Cha-Chá · Güiro (scraper)</text>
+<rect x="330" y="260" width="836" height="70" rx="10" fill="#2f3a78"/>
+<rect x="330.0" y="260.0" width="205.0" height="70.0" rx="8" fill="#ffb066"/>
+<text x="432.5" y="301.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">long</text>
+<rect x="539.0" y="298.5" width="100.5" height="31.5" rx="8" fill="#ffb066"/>
+<text x="589.2" y="320.2" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">short</text>
+<rect x="643.5" y="298.5" width="100.5" height="31.5" rx="8" fill="#ffb066"/>
+<text x="693.8" y="320.2" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">short</text>
+<rect x="748.0" y="260.0" width="205.0" height="70.0" rx="8" fill="#ffb066"/>
+<text x="850.5" y="301.0" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">long</text>
+<rect x="957.0" y="298.5" width="100.5" height="31.5" rx="8" fill="#ffb066"/>
+<text x="1007.2" y="320.2" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">short</text>
+<rect x="1061.5" y="298.5" width="100.5" height="31.5" rx="8" fill="#ffb066"/>
+<text x="1111.8" y="320.2" font-size="17" font-weight="600" fill="#1a1f3d" text-anchor="middle">short</text>
+<path class="now" d="M330 76V334" stroke="#fff" stroke-width="4"/>
+</svg>

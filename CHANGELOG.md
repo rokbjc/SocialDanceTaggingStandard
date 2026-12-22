@@ -7,6 +7,9 @@ All notable changes are documented here. Format follows
 ## [Unreleased]
 
 ### Added
+- The README of the repository opens with a picture of one record and its tags (`docs/images/banner.svg`, generated),
+  compares three dances at one tempo (`docs/images/same-tempo.svg`, generated) and shows which dances the
+  selection rules find for the record. The details of the packages moved to `dotnet/README.md`.
 - Every scale has pictograms (`pictogram` in `data/fields.yaml`, spec: Pictograms): a lightning bolt for `energy`, a
   pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
   `docs/images/scales/`.
