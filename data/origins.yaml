@@ -411,3 +411,171 @@
       title: Slowfeet Studio
       url: https://slowfeetstudio.nl/about-slow-bal-2/
       read: '2026-12-22'
+
+- dance: Boogie Woogie
+  place: Europe
+  start:
+    what:
+      - dance: Lindy Hop
+      - outside: Jitterbug
+        kind: dance
+    text: Swing dances from the United States.
+    source: [dutch, summer]
+  then:
+    - add:
+        outside: American soldiers
+        kind: other
+      when: 1940s
+      text: >-
+        They bring the dances to Europe. In Germany, the soldiers' clubs slowly open to local people, who dance there
+        too.
+      source: [lurk, dutch, taz]
+    - add:
+        genre: Early Rock 'n' Roll
+      when: 1950s
+      text: The dance fits the new music well, and more and more people dance it.
+      source: [dutch, summer]
+  result:
+    text: A European partner dance of its own, danced at parties and in contests.
+    source: [summer, dutch]
+  fact:
+    text: >-
+      A woman moved from East to West Berlin in 1949, and dancing was one of her reasons. She was already crossing over
+      to dance at the Americans.
+    source: [taz]
+  unsettled:
+    text: >-
+      When it got its name. A Berlin club says that Boogie Woogie came to Germany as a new dance right after the war. A
+      Dutch association says that most countries called it rock'n'roll until contests changed the name in the early
+      1990s.
+    source: [berlin, dutch]
+  sources:
+    dutch:
+      title: Dutch Boogie Association
+      url: https://dutchboogieassociation.nl/en/about-boogie-woogie/
+      read: '2026-12-22'
+    summer:
+      title: Summer Jamboree festival
+      url: https://www.summerjamboree.com/en/1940s/boogie-woogie/
+      read: '2026-12-22'
+    lurk:
+      title: Lurklurk, a dancer's history page
+      url: https://www.lurklurk.org/lindyhop/history.html
+      read: '2026-12-22'
+    taz:
+      title: taz on Lena Rudeck's book
+      url: https://taz.de/Buch-ueber-westalliierte-Soldatenclubs/!5947669
+      read: '2026-12-22'
+    berlin:
+      title: Boogie Club Berlin
+      url: http://web.archive.org/web/20130120063016/http://www.boogie-club-berlin.de:80/alles.htm
+      read: '2026-12-22'
+
+- dance: Rockabilly Jive
+  place: United States and Britain
+  start:
+    what:
+      - outside: Jitterbug
+        kind: dance
+    when: from 1942
+    text: American soldiers make it popular in British dance halls. Some halls ban it.
+    source: [wdyt, coop]
+  then:
+    - add:
+        genre: Early Rock 'n' Roll
+      when: 1950s
+      text: People jive to the new music. In Britain the dance becomes simpler, and most people teach themselves.
+      source: [wdyt, sweeney]
+    - add:
+        genre: Rockabilly
+      when: late 1970s
+      text: Rockabilly fans in Europe bring the dance back.
+      source: [comets]
+  result:
+    text: The partner dance of the rockabilly scene.
+    source: [comets]
+  fact:
+    text: In 1956 a London cinema showed the film Blackboard Jungle, and the Teddy boys jived in the aisles.
+    source: [elephant]
+  unsettled:
+    text: >-
+      How the old jive became the dance of today. The jive of the 1940s and 1950s is well described, but we found no
+      dated source for the name Rockabilly Jive. One club says the dance began in the United States in the mid-1950s.
+    source: [comets, wdyt]
+  sources:
+    wdyt:
+      title: Who Do You Think You Are? magazine
+      url: https://www.whodoyouthinkyouaremagazine.com/feature/dance-halls
+      read: '2026-12-22'
+    coop:
+      title: Co-op Jive
+      url: https://coopjive.co.uk/history/
+      read: '2026-12-22'
+    sweeney:
+      title: John Sweeney, jive teacher
+      url: https://modernjive.com/history/history2.html
+      read: '2026-12-22'
+    comets:
+      title: Comets
+      url: https://comets.fi/en/rockabilly-dance/
+      read: '2026-12-22'
+    elephant:
+      title: Elephant and Castle, local history
+      url: https://elephantandcastle.org.uk/a-brief-history/teddy-boys/
+      read: '2026-12-22'
+
+- dance: Electro Swing
+  place: Europe
+  start:
+    what:
+      - dance: Charleston
+      - dance: Lindy Hop
+    text: Dances of the old swing and jazz years. Electro swing moves remind people of them.
+    source: [diel, column]
+  then:
+    - add:
+        genre: Electro Swing
+      when: 2000s
+      text: New music that mixes old swing with electronic beats. London gets a club night for it in 2009.
+      source: [column, hollywood]
+    - add:
+        outside: Melbourne Shuffle
+        kind: dance
+      when: 2010s
+      text: The German dancer Sven Otten mixes it with the Charleston, and millions watch his videos.
+      source: [marta, wikipedia]
+  result:
+    text: A dance without fixed rules or a partner. Dancers share their videos online.
+    source: [smilin, diel]
+  fact:
+    text: Otten learned to dance from online videos and filmed himself in his room.
+    source: [est]
+  sources:
+    diel:
+      title: Tanzschule Diel
+      url: https://tanzschule-diel.de/tanz-abc/
+      read: '2026-12-22'
+    column:
+      title: Monumental Movement
+      url: https://monumental-movement.jp/en/column-electro-swing/
+      read: '2026-12-22'
+    hollywood:
+      title: Interview with Nick Hollywood, club founder
+      url: https://electroswingthing.com/10-questions-to-nick-hollywood/
+      read: '2026-12-22'
+    smilin:
+      title: Interview with the dancer Smilin
+      url: https://electroswingthing.com/10-questions-to-smilin/
+      read: '2026-12-22'
+    marta:
+      title: Agency page of Sven Otten
+      url: https://www.martapr.com/svenotten
+      read: '2026-12-22'
+    est:
+      title: Electro Swing Thing on Otten
+      url: https://electroswingthing.com/sven-otten/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Sven_Otten
+      read: '2026-12-22'
