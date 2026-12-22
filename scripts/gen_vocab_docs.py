@@ -34,6 +34,8 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
+from _origins import TITLE as ORIGIN_TITLE
+from _origins import origin_section
 from _vocabulary import VOCAB, guest_packs, is_current_dance, load, page_pack, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
@@ -314,6 +316,9 @@ def entry_body(v: dict, dim: str) -> list[str]:
                 out += [""]
             else:
                 out += [f"**Distinguishing trait:** {trait.strip()}", ""]
+
+    if dim == "genre" and (origin := origin_section(dim, v["canonical"])):
+        out += [f"**{ORIGIN_TITLE}:** {origin[0]}", *origin[1:]]
 
     # Typical rhythmic feels / song forms (genres only), each deep-linked to its entry on the feel / form
     # page (canonical name → the slug anchor value_entry emits above).

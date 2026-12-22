@@ -1173,13 +1173,26 @@ A regional 1930s jazz style from Kansas City's 24-hour jam-session culture, more
 
 family: [world](#fam-world) · era: 1984– · dance: [high](#ax-dance_relevance-high) · bpm: 80–110
 
-An Angolan popular genre that emerged in the early 1980s, blending the local semba tradition with the smooth electronic production and rhythm of French-Caribbean zouk, sung mostly in Portuguese. It rides a slow, grounded 4/4 around 80-110 BPM with a soft, romantic groove built for the close-embrace partner dance of the same name. Its steady, unhurried pulse and warm synth-and-bass texture make it a central pillar of the street-latin social floor.
+An Angolan popular genre with smooth electronic production, sung mostly in Portuguese. It rides a slow, grounded 4/4 around 80-110 BPM with a soft, romantic groove built for the close-embrace partner dance of the same name. Its steady, unhurried pulse and warm synth-and-bass texture make it a central pillar of the street-latin social floor.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
 | **Zouk** | it keeps a slower, more grounded steady African pulse rooted in semba, where Brazilian zouk runs faster with a syncopated lambada-derived sway. |
+
+**How it came about:** Angola
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Semba</span><br>The traditional dance music of Angola.</span>
+- **Add** <span><span class="sdts-recipe__outside">French Caribbean zouk</span> <span class="sdts-recipe__when">1980s</span><br>The band Kassav' from Guadeloupe plays in Angola, and its music leaves a mark on the local one.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1980s</span><br>Musicians at parties mix the styles on the new synthesizers and slow semba down.</span>
+- **Result** <span><span class="sdts-recipe__result">Kizomba</span><br>Slower than semba, and usually very romantic.</span>
+
+</div>
+
+<small>Sources: [José N'dongala, Kizomba teachers course](http://kizombalove.com/wp-content/uploads/2016/02/Kizombalove-Syllabus.pdf) · [Diário de Notícias](https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html) · [Euronews](https://www.euronews.com/2019/05/29/explore-angola-kizomba-music-helps-renew-angola-s-cultural-identity)</small>
 
 </details>
 
@@ -1913,6 +1926,21 @@ family: [swing](#fam-swing) · era: 1930–1945 · dance: [high](#ax-dance_relev
 The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its 'lilting' long-short eighth notes.
 
 **Distinguishing trait:** arrangement-driven big-band structure over a walking bass, building through call-and-response between sections to a shout chorus and ride-out climax.
+
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Players improvise solos.</span>
+- **Add** <span><span class="sdts-recipe__outside">Big bands in New York</span> <span class="sdts-recipe__when">1920s</span><br>Each group of instruments gets its own written part, and the solos fit in between.</span>
+- **Add** <span><span class="sdts-recipe__outside">Bands in Kansas City</span> <span class="sdts-recipe__when">1930s</span><br>Brass and woodwinds answer each other with short phrases that repeat.</span>
+- **Result** <span><span class="sdts-recipe__result">Swing</span><br>Music of large bands that fills the dance floors from the 1930s to the mid-1940s.</span>
+
+</div>
+
+**Did you know?** In 1931 Duke Ellington wrote a song called "It Don't Mean a Thing (If It Ain't Got That Swing)".
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/swing-bands) · [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/arts-culture/fletcher-henderson-1897-1952/)</small>
 
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
 
