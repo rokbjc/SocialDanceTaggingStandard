@@ -337,7 +337,7 @@ enough that two taggings of one track land on the same value, and the half step 
 - **Kinds.** A unipolar scale says how much of something a track has, so its drawings fill up from
   the left. A bipolar scale has no
   better end: a low `valence` is a dark record, not a bad one, which is why it has a true neutral middle and it is
-  shown as one face with a number and not as an amount.
+  shown as a place among five faces and not as an amount.
 - **A new scale field** gives `scale_kind`, `pictogram`, the range of its kind in `data/field-constraints.yaml` and five
   anchors; `scripts/validate_data.py` checks all of them.
 - **Applies only to numeric judgements.** Categorical ordinals stay enums (e.g. `tempo_stability`, and the inline
@@ -346,16 +346,20 @@ enough that two taggings of one track land on the same value, and the half step 
 ### Pictograms
 
 Each scale has its own drawing, so a reader sees at once which field a number belongs to. In plain text the emoji
-stands for the drawing. A value between two steps fills half a drawing, or bends the mouth halfway.
+stands for the drawing. A value between two steps fills half a drawing, or colours the
+touching halves of the two neighbouring faces.
 
 | Field | Drawing | Emoji | Example |
 |---|---|---|---|
 | `energy` | five lightning bolts | ⚡ | ![4 of 5](../images/scales/energy-8.svg) `8` |
 | `danceability` | five pairs of footprints | 👣 | ![3 of 5](../images/scales/danceability-6.svg) `6` |
-| `valence` | one face, from sad to glad, with its position | 🙁 🙂 | ![](../images/scales/valence-7.svg) +1 `7` |
+| `valence` | five faces, from sad to glad; the one at the value is coloured | 🙁 🙂 | ![+1 on a scale from -2 to +2](../images/scales/valence-7.svg) `7` |
 | `rating` | five stars | ★ | ★★★★☆ |
 
-The face shows the mood of the music, not its quality: a sad face is a dark record, not a bad one.
+A value in between: `energy` 7 is ![3.5 of 5](../images/scales/energy-7.svg), `valence` 8 is
+![+1.5 on a scale from -2 to +2](../images/scales/valence-8.svg).
+
+The coloured face shows the mood of the music, not its quality: a sad face is a dark record, not a bad one.
 
 ### Scale fields
 

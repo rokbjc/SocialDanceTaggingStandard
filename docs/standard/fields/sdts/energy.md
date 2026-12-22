@@ -8,7 +8,7 @@ A standalone five-step rating of how hard the record is played, independent of b
 
 Rate how hard the record is played over most of its length; a short intro or ending does not count. Listen for how much of the track is played hard and where the rests fall. Judge the playing, not the loudness of the transfer, above all on old recordings. Where normal playing becomes hard playing stays a judgement.
 
-<div class="sdts-scale sdts-scale--unipolar" markdown="1">
+<div class="sdts-scale" markdown="1">
 
 - <span markdown="span">![1 of 5](../../../images/scales/energy-2.svg)</span> <span>Soft from start to end, nothing rises; dancers move small, with almost no push.</span> <span>write `2`</span>
 - <span markdown="span">![2 of 5](../../../images/scales/energy-4.svg)</span> <span>Mostly held back with a few gentle accents; dancers mark them but stay small.</span> <span>write `4`</span>

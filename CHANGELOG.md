@@ -6,6 +6,10 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Changed
+- The pictograms of `valence` are five faces from sad to glad with the one at the value coloured, in place of one face
+  and a number, so the place on the scale shows. A value between two faces colours half of each.
+
 ## [0.5.0-beta.2] - 2026-12-22
 
 ### Added
