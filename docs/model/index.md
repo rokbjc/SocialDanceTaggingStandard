@@ -24,7 +24,7 @@ overwritten by automation.
 - **Dance ≠ genre.** *Genre* is what the music **is** (Swing, Chicago Blues); *dance* is what it's **for**
   on the floor. The same Swing record may be Lindy-only or also Balboa depending on tempo and feel, so
   danceability is its own axis.
-- **Shorthand resolves to one canonical name.** A DJ may type `#LH`, `LH`, or `Lindy`; all resolve to
+- **Shorthand resolves to one canonical name.** A DJ may type `LH` or `Lindy`; both resolve to
   **Lindy Hop**. The [vocabulary](vocabulary/README.md) lists every canonical value and its aliases.
 
 ## How the layers fit

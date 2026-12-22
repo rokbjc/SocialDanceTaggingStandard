@@ -31,11 +31,11 @@ Which social dances a track serves on the floor, the danceability axis, distinct
 
 **Avoid**
 
-- `#LH` as the STORED value: the canonical form is the name `Lindy Hop`; `#LH` is an alias (genre model)
+- `#LH` as the STORED value: the canonical form is the name `Lindy Hop`; `#LH` is one DJ's shorthand and resolves only where a personal vocabulary adds it
 - `Lindy Hop, Balboa`: wrong delimiter; multi-value uses `; ` → `Lindy Hop; Balboa`
 - a name that is neither a catalog Dance Style canonical name nor an alias of one
 - `Blues:traditional`, the purity grade is `core`/`edge`/`fusion`, not free-text
-- migrating a `#`-code by just dropping the `#`: the two namespaces are NOT parallel: `#SLS` is an alias of **Salsa**, while bare `SLS` is the display code of **St. Louis Shag**. Resolve through the vocabulary; never rewrite the token by hand
+- migrating a `#`-code by just dropping the `#`: the two namespaces are NOT parallel: in the old personal codes `#SLS` was **Salsa**, while bare `SLS` is the display code of **St. Louis Shag**. Resolve through the vocabulary; never rewrite the token by hand
 - purity stored in a separate field: it rides INLINE on the dance name (`Blues:fusion`), because purity is per-(track×dance)
 
 <details class="sdts-term" markdown="1">

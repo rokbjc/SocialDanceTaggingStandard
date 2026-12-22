@@ -89,8 +89,8 @@ dotnet add reference SocialDanceTaggingStandard/dotnet/src/SocialDanceTaggingSta
 using SocialDanceTaggingStandard.Taxonomy;
 
 var vocab  = SocialDanceVocabulary.LoadDefault();   // compiled-in baseline vocabulary: no file I/O or network needed
-var dances = vocab.Dances("swing");                  // the swing pack's dance dimension
-var lindy  = dances.Resolve("#LH");                  // resolve an alias to its canonical term
+var dances = vocab.Dances(PackIds.Swing);            // the swing pack's dance dimension
+var lindy  = dances.Resolve("LH");                   // resolve a code or alias to its canonical term
 Console.WriteLine(lindy?.Canonical);                 // → "Lindy Hop"
 ```
 
@@ -184,7 +184,7 @@ that MediaMonkey uses are read and synced, not renamed. The per-field mapping is
 - **Baseline vocabulary + loader** (`…Taxonomy`): the value sets are compiled into C# (`BaselineVocabulary.g.cs`);
   `SocialDanceVocabulary.LoadDefault()` builds them with alias/value resolution, validation, and per-term display metadata.
 - **Value translation**: `TaxonomyValueTranslator` (an `IValueTranslator`) maps mirror ⇄ canonical
-  (e.g. `#LH` ⇄ `Lindy Hop`), backed by that vocabulary. (`IdentityValueTranslator` remains the no-op default
+  (e.g. `LH` ⇄ `Lindy Hop`), backed by that vocabulary. (`IdentityValueTranslator` remains the no-op default
   for consumers that want raw strings.)
 - **Sync core** (`SocialDanceTaggingStandard`, namespace `…Sync`): a *value-agnostic* 3-way reconcile engine
   (`MirrorSyncEngine` / `TagMirror`) with per-field baseline change-detection, conflict resolution

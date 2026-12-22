@@ -21,7 +21,12 @@ All notable changes are documented here. Format follows
   (`data/origins.yaml`).
 - The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 
+### Security
+- `SocialDanceTaggingStandard.Taxonomy` uses YamlDotNet 18.1.2: in 18.1.0 a crafted YAML file could end the program
+  (GHSA-r5w3-c3gf-w53h).
+
 ### Fixed
+- The samples and the documentation no longer use codes with `#` (`#LH`) as if the baseline knew them.
 - The dance Son Cubano lists the genre Son Cubano among its typical genres.
 - Charleston, Boogie Woogie, Rockabilly Jive, Electro Swing, Triple Two-Step, One-Step and five blues dances have their
   `meter`.

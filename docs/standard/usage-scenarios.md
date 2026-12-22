@@ -17,7 +17,7 @@ runnable counterpart in
     `SocialDanceTaggingStandard.Files`), the low-level **ID3 sources**
     (`Id3UserTextSource` over `TXXX`, `Id3CommentSource` over `COMM`), the **MediaMonkey bridge**
     (`MediaMonkeyMirror`), **value-level translation**
-    (`TaxonomyValueTranslator` resolves `#LH` ⇄ `Lindy Hop` inside sync, opt-in; the default is the
+    (`TaxonomyValueTranslator` resolves `LH` ⇄ `Lindy Hop` inside sync, opt-in; the default is the
     no-op `IdentityValueTranslator`), the **taxonomy** (`SocialDanceVocabulary`, alias→canonical
     resolution, validation, normalization), the per-value **`FieldValidator`**, and the normative
     **`StableHash`**.
@@ -72,9 +72,9 @@ SyncReport report = mirror.Sync();                  // reconciles the 7 mapped f
 if (report.HasUnresolvedConflicts) { /* park in a human queue */ }
 
 // The sync seam is value-agnostic. Either canonicalize the imported dances yourself (here) or pass
-// TaxonomyValueTranslator to resolve '#LH' <-> 'Lindy Hop' inside sync (scenario 10):
+// TaxonomyValueTranslator to resolve 'LH' <-> 'Lindy Hop' inside sync (scenario 10):
 var dances = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
-// "#LH; Bal"  ->  "Lindy Hop; Balboa"
+// "LH; Bal"  ->  "Lindy Hop; Balboa"
 mirror.Flush();   // persists the TXXX:SDTS_MM5_SYNC baseline + saves the file
 ```
 
@@ -135,7 +135,7 @@ var slowDrag = feelDim.Resolve("Slow Drag");
 using var file = SdtsFile.OpenId3(path);
 
 var dances = danceDim.Normalize(file.Dances);
-bool blues = dances.Any(d => d.Id is "blues-dancing" or "slow-drag");        // "#BLS; #SD" resolves here
+bool blues = dances.Any(d => d.Id is "blues-dancing" or "slow-drag");        // "BLS; SD" resolves here
 
 int bpm = file.Bpm ?? 0;   // bpm is the standard TBPM frame: the gateway surfaces it as file.Bpm
 if (blues && /* vocality is instrumental && feel is slow-drag && */ bpm is >= 60 and <= 100) { /* class pool */ }
@@ -196,7 +196,7 @@ sync until a human decides; the one-sided edit still imports in the same run. `P
 DJ's call. After `Flush()`, MediaMonkey and foobar read identical dances.
 
 **Gaps.** `mood`/`genre`/`rating` aren't in the map (out of this mirror's scope). Identity translation only:
-a `#LH`-coded mirror value would compare byte-for-byte as different from `Lindy Hop` and surface a
+a `LH`-coded mirror value would compare byte-for-byte as different from `Lindy Hop` and surface a
 spurious conflict. There is no separate read-only conflict-inspection API: the report comes from a real
 `Sync()` (which also performs the one-sided imports/exports).
 
@@ -264,13 +264,13 @@ FieldValidator.Validate("Lindy Hop; Blues:traditional", dances); // -> bad_grade
 
 // Pass 2: vocabulary/alias (FieldValidator does NOT check membership for open enums)
 var dim = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
-dim.Resolve("#LH")?.Canonical;       // "Lindy Hop"  (alias -> canonical)
+dim.Resolve("LH")?.Canonical;        // "Lindy Hop"  (code or alias -> canonical)
 dim.Resolve("Lindyhop");             // null         (no fuzzy match -> needs_manual_fix)
 ```
 
 **Why two passes.** `FieldValidator` is per-value **shape** only; it intentionally skips membership
-for open enum fields, so canonicalizing DJ shorthand (`#LH` → `Lindy Hop`, `Bal` → `Balboa`,
-`#BLS` → `Blues`) requires the separate taxonomy package and its alias-aware `Dimension.Resolve`.
+for open enum fields, so canonicalizing DJ shorthand (`LH` → `Lindy Hop`, `Bal` → `Balboa`,
+`BLS` → `Blues`) requires the separate taxonomy package and its alias-aware `Dimension.Resolve`.
 
 **Gaps.** No `FieldConstraints` loader/registry: you hand-build constraints (or deserialize the conformance
 vectors). No whole-record validator. `FieldConstraints.Delimiter` is dead config (`"; "` is hardcoded).
@@ -387,7 +387,7 @@ pipeline. Scenarios 1–9 are tasks; this is the composition view.
 **The three seams the consumer fills.**
 
 - **A taxonomy-backed `IValueTranslator`.** The library now ships `TaxonomyValueTranslator` (backed by
-  `SocialDanceVocabulary`); wire it into a binding's `translator` and `#LH` ⇄ `Lindy Hop` is resolved
+  `SocialDanceVocabulary`); wire it into a binding's `translator` and `LH` ⇄ `Lindy Hop` is resolved
   *inside* sync: closing the manual canonicalize step from scenario 1. (`IdentityValueTranslator` stays
   the pass-through default.)
 - **Private `FS_*` caches on the same file** (the beat grid, and any JSON blob: e.g. a consumer's
@@ -404,11 +404,11 @@ var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENE
 using var mm = MediaMonkeyMirror.Open(path, MirrorSyncOptions.Default,
     translator: new TaxonomyValueTranslator(vocab, "; ", "swing", "blues"),
     additionalFields: extra);
-mm.Sync();    // now '#LH; Bal' in the MM Occasion column imports as 'Lindy Hop; Balboa'
+mm.Sync();    // now 'LH; Bal' in the MM Occasion column imports as 'Lindy Hop; Balboa'
 mm.Flush();
 ```
 
-**Outcome.** One engine, now value-aware: the legacy `#LH; Bal` imports as `Lindy Hop; Balboa` automatically;
+**Outcome.** One engine, now value-aware: the legacy `LH; Bal` imports as `Lindy Hop; Balboa` automatically;
 the private `fs_energy` reconciles and `FS_BEATS` sits untouched, exactly as mapped; gated fields are
 protected by the consumer's policy. SDTS supplies the mechanism (and now the translator); the consumer wires
 it and adds its own private storage (`FS_*`), extra mappings (`additionalFields`), and gate policy.
@@ -431,7 +431,6 @@ dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 # data/vocabulary/packs/swing/dances.yaml: add an entry under `values:`
 - id: collegiate-shag
   canonical: Collegiate Shag
-  aliases: ['#CSH']
   tradition: swing-vernacular
   family: swing-partner
   tempo_min: 180
@@ -443,7 +442,7 @@ dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 python scripts/gen_vocab_docs.py    # compile the C# baseline + regenerate docs/model/vocabulary/ (browser lists it)
 python scripts/validate_data.py     # data validity + cross-checks: CI gate
 cd dotnet && dotnet test            # the drift gate confirms the compiled baseline matches the YAML
-# LoadDefault().Dances("swing","blues").Resolve("Collegiate Shag") now resolves (canonical + #CSH)
+# LoadDefault().Dances("swing","blues").Resolve("Collegiate Shag") now resolves
 ```
 
 **What validates / generates.** `gen_vocab_docs.py` compiles the term into `BaselineVocabulary.g.cs` + the
@@ -462,10 +461,10 @@ aliases/terms of existing dimensions; new dances are added here, or a whole new 
 
 ## 12. Customize the vocabulary for your deployment
 
-**Who / trigger.** A studio deploys SDTS but its DJs never use the legacy `#LH` codes and want a house alias for a
+**Who / trigger.** A studio deploys SDTS, but its DJs tag with their own `#LH` codes and want a house alias for a
 genre, without forking the baseline data.
 
-**Two layers, routed deliberately.** *Value* customization (aliases, terms, the `#`-code opt-out) is an
+**Two layers, routed deliberately.** *Value* customization (aliases, terms, personal `#` codes) is an
 **immutable baseline + overlay** in the Taxonomy package; *field→frame mapping* customization (private fields,
 which frame a field uses) stays in the Sync layer (`additionalFields` / `MirrorMap.Compose`, scenario 10). The
 overlay never mutates the baseline: `With()` returns a NEW vocabulary; a `"dances"` key fans out to every pack.
@@ -474,7 +473,7 @@ overlay never mutates the baseline: `With()` returns a NEW vocabulary; a `"dance
 // Fluent builder (runtime):
 var vocab = SocialDanceVocabulary.LoadDefault()
     .Customize()
-        .RemoveAlias("dances", "#LH")            // opt out of the legacy '#' convention (codes ship bare: LH)
+        .AddAlias("dances", "Lindy Hop", "#LH")  // a personal code; the baseline has only the bare LH
         .AddAlias("genre", "Swing", "My Swing")  // house shorthand
         .AddTerm("genre", new VocabularyTerm("balkan-brass", "Balkan Brass",
                  new[] { "Brass BG" }, false, new Dictionary<string, object?>()))
@@ -495,8 +494,7 @@ implement `IValueTranslator`. Display (code/icon/color) → edit the term's `dis
 
 **Distinctiveness.** Value/vocabulary edits are an immutable-baseline overlay (builder OR YAML, both → `With` → a
 new vocabulary, never a fork), while field→frame mapping is `additionalFields`/`MirrorMap.Compose`. The headline
-move (opting out of the `#`-codes per-deployment) needs no data fork because codes ship bare and `#LH` is only
-an alias.
+move (adding personal `#` codes per deployment) needs no data fork, because such a code is only an alias.
 
 **Gaps.** `AddTerm` is **core-dimensions only**: a new *dance* is a data activity (scenario 11 / authored pack),
 not a runtime term. Display customization is generate-time only (no runtime override). There is no

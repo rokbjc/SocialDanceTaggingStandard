@@ -6,10 +6,10 @@ namespace SocialDanceTaggingStandard.Taxonomy;
 /// The taxonomy-backed <see cref="IValueTranslator"/>: the seam where value-level migration plugs
 /// into the <c>Sync</c> engine. Resolves each (multi-)value through the vocabulary:
 /// <list type="bullet">
-///   <item><description><see cref="MirrorToCanonical"/>: aliases / legacy <c>#</c>-codes → canonical
-///   (e.g. dances <c>"#LH"</c> → <c>"Lindy Hop"</c>, genre <c>"Swing Era"</c> → <c>"Swing"</c>).</description></item>
+///   <item><description><see cref="MirrorToCanonical"/>: aliases and display codes → canonical
+///   (e.g. dances <c>"LH"</c> → <c>"Lindy Hop"</c>, genre <c>"Swing Era"</c> → <c>"Swing"</c>).</description></item>
 ///   <item><description><see cref="CanonicalToMirror"/>: canonical → mirror form. For <c>dances</c> the
-///   mirror is the <c>#</c>-code (MediaMonkey Occasion); other fields mirror the canonical name.</description></item>
+///   mirror is the display code (MediaMonkey Occasion); other fields mirror the canonical name.</description></item>
 /// </list>
 /// Unresolvable tokens pass through verbatim (never lose data); unknown fields pass through whole.
 /// Pass it to a binding's <c>translator</c> parameter (e.g. <c>MediaMonkeyMirror.Open(file, translator: t)</c>).

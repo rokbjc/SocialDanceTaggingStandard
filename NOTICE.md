@@ -22,7 +22,7 @@ The material below is the work of others, reused under the stated licenses.
 | Package | Version | License | Upstream |
 |---------|---------|---------|----------|
 | TagLibSharp | 2.3.0 | LGPL-2.1-or-later | https://github.com/mono/taglib-sharp |
-| YamlDotNet | 18.0.0 | MIT | https://github.com/aaubry/YamlDotNet |
+| YamlDotNet | 18.1.2 | MIT | https://github.com/aaubry/YamlDotNet |
 
 TagLibSharp is referenced as a dynamically-linked NuGet `PackageReference` by `SocialDanceTaggingStandard.Id3`,
 `SocialDanceTaggingStandard.Mp4` and `SocialDanceTaggingStandard.Vorbis`; its LGPL-2.1 terms are satisfied by that dynamic linkage. YamlDotNet (MIT) is used by

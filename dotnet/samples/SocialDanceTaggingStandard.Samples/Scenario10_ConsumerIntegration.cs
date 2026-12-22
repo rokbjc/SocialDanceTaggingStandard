@@ -9,7 +9,7 @@ namespace SocialDanceTaggingStandard.Samples;
 
 /// <summary>
 /// Scenario 10: how a consumer app consumes SDTS. The library ships dependency-light; the
-/// consumer composes it: wire the shipped <see cref="TaxonomyValueTranslator"/> (so #LH ⇄ Lindy Hop is
+/// consumer composes it: wire the shipped <see cref="TaxonomyValueTranslator"/> (so LH ⇄ Lindy Hop is
 /// resolved inside sync), keep its own private FS_* caches on the same file (which the engine never touches
 /// because they are not mapped), and add extra private mirrored fields via additionalFields.
 /// Confirmation-gate enforcement is the consumer's policy.
@@ -26,7 +26,7 @@ internal static class ConsumerIntegration
         var canonical = new InMemoryTagSource();
         var mirror = new InMemoryTagSource(new Dictionary<string, string?>
         {
-            ["Songs-DB_Occasion"] = "#LH; Bal",   // legacy MM shorthand
+            ["Songs-DB_Occasion"] = "LH; Bal",   // legacy MM shorthand
             ["Songs-DB_Custom4"] = "Shuffle",     // rhythmic_feel
         });
         canonical.Set(new TagKey("FS_BEATS"), "[120,540,960]");   // private analysis cache, NOT an SDTS field

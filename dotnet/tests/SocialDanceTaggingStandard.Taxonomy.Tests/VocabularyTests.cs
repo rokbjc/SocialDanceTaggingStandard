@@ -115,8 +115,8 @@ public sealed class VocabularyTests
     public void Dances_Normalize_StripsGradeMarkersAndDedups()
     {
         var dances = Vocab.Dances(PackIds.Swing, PackIds.Blues);
-        var result = dances.Normalize(["Lindy Hop:edge?", "#LH", "Balboa"]);
-        // "Lindy Hop:edge?" and the "#LH" alias both resolve to Lindy Hop → deduped.
+        var result = dances.Normalize(["Lindy Hop:edge?", "LH", "Balboa"]);
+        // "Lindy Hop:edge?" and the code "LH" both resolve to Lindy Hop → deduped.
         Assert.Equal(["Lindy Hop", "Balboa"], result.Select(t => t.Canonical));
         Assert.True(dances.Contains("Slow Drag")); // blues pack folded in
     }

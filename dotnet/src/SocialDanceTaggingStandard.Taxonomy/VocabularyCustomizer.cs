@@ -8,7 +8,8 @@ namespace SocialDanceTaggingStandard.Taxonomy;
 /// var vocab = SocialDanceVocabulary.LoadDefault()
 ///     .Customize()
 ///         .AddAlias(DimensionIds.Genre, "Swing", "My Swing")
-///         .RemoveAlias(SocialDanceVocabulary.DancesDimension, "#LH")   // opt out of the legacy '#' convention
+///         .AddAlias(SocialDanceVocabulary.DancesDimension, "Lindy Hop", "#LH")   // a personal code
+///         .RemoveAlias(SocialDanceVocabulary.DancesDimension, "Lindy")
 ///         .AddTerm(DimensionIds.Genre, new VocabularyTerm("balkan-brass", "Balkan Brass", new[]{"Brass BG"}, false, new Dictionary&lt;string,object?&gt;()))
 ///     .Build();
 /// </code>

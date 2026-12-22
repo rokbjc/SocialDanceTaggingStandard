@@ -30,8 +30,8 @@ dotnet add package SocialDanceTaggingStandard.Taxonomy
 using SocialDanceTaggingStandard.Taxonomy;
 
 var vocab  = SocialDanceVocabulary.LoadDefault();   // compiled-in baseline vocabulary: no catalog or network
-var dances = vocab.Dances("swing");                 // the swing pack's dance dimension
-var lindy  = dances.Resolve("#LH");                 // resolve an alias to its canonical term
+var dances = vocab.Dances(PackIds.Swing);           // the swing pack's dance dimension
+var lindy  = dances.Resolve("LH");                  // resolve a code or alias to its canonical term
 Console.WriteLine(lindy?.Canonical);                // → "Lindy Hop"
 ```
 

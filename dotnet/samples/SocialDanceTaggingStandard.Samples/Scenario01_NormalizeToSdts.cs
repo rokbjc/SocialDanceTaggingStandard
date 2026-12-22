@@ -19,7 +19,7 @@ internal static class NormalizeToSdts
         var canonical = new InMemoryTagSource();
         var mirror = new InMemoryTagSource(new Dictionary<string, string?>
         {
-            ["Songs-DB_Occasion"] = "#LH; Bal",        // dances, in MediaMonkey shorthand
+            ["Songs-DB_Occasion"] = "LH; Bal",        // dances, in MediaMonkey shorthand
             ["Songs-DB_Custom4"] = "Jazz Swing 8ths",  // rhythmic_feel
             ["Songs-DB_Custom5"] = "Big Band",         // instrumentation
             ["Songs-DB_Custom6"] = "AABA",             // song_form
@@ -45,10 +45,10 @@ internal static class NormalizeToSdts
             Console.WriteLine($"    {f.Field,-16} {f.Outcome}  canonical='{f.CanonicalValue}'");
         }
 
-        // Canonicalize the imported dances ourselves (#LH -> Lindy Hop): the sync seam is value-agnostic.
+        // Canonicalize the imported dances ourselves (LH -> Lindy Hop): the sync seam is value-agnostic.
         var vocab = SocialDanceVocabulary.LoadDefault();
         Dimension dances = vocab.Dances(PackIds.Swing, PackIds.Blues);
-        string? raw = canonical.Get(new TagKey("SDTS_DANCES"));                       // "#LH; Bal" (verbatim import)
+        string? raw = canonical.Get(new TagKey("SDTS_DANCES"));                       // "LH; Bal" (verbatim import)
         if (raw is not null)
         {
             var normalized = dances.Normalize(raw.Split(["; "], StringSplitOptions.None));

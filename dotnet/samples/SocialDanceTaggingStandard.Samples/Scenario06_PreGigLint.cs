@@ -35,7 +35,7 @@ internal static class PreGigLint
         var track = new Dictionary<string, string?>
         {
             ["bpm"] = "400",                              // out_of_range
-            ["dance"] = "#LH; Blues:traditional",        // alias to canonicalize + bad_grade
+            ["dance"] = "LH; Blues:traditional",         // code to canonicalize + bad_grade
             ["confirmation_gates"] = "bpm; genre:1",      // "bpm" alone -> no_match
         };
 

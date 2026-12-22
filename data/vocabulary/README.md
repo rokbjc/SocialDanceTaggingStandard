@@ -141,7 +141,7 @@ model-tuned decision rules) stays on the consumer side; SDTS stays vendor-neutra
 ## Customizing it (per-developer)
 
 The baseline is immutable; a deployment can layer its own edits on top (add/override aliases, add or
-remove terms, opt out of the legacy `#` codes) without forking the data. Two equivalent ways:
+remove terms, bring back personal `#` codes) without forking the data. Two equivalent ways:
 
 **Data overlay** (`<name>.sdvo.yaml`, language-neutral: see `vocabulary.local.example.sdvo.yaml`, and
 `examples/legacy-hash-codes.sdvo.yaml` for the relocated personal `#` codes):

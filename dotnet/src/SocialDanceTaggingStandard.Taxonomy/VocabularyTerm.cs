@@ -29,7 +29,7 @@ public sealed class VocabularyTerm
     /// <summary>Canonical value as stored on a track, e.g. <c>"Lindy Hop"</c>.</summary>
     public string Canonical { get; }
 
-    /// <summary>Alternate forms that resolve to <see cref="Canonical"/>, e.g. <c>"#LH"</c>, <c>"Lindy"</c>
+    /// <summary>Alternate forms that resolve to <see cref="Canonical"/>, e.g. <c>"Lindy"</c>
     /// (the bare code <c>"LH"</c> resolves via <see cref="TermDisplay.Code"/>, not as an alias).</summary>
     public IReadOnlyList<string> Aliases { get; }
 

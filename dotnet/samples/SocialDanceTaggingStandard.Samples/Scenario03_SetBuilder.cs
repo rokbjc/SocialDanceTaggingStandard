@@ -25,7 +25,7 @@ internal static class SetBuilder
 
         var library = new[]
         {
-            new Track("a.mp3", "#BLS; #SD", "Slow Drag", "Instrumental", "Bluesy", 72, null),
+            new Track("a.mp3", "BLS; SD", "Slow Drag", "Instrumental", "Bluesy", 72, null),
             new Track("b.mp3", "Blues", "Shuffle", "Vocal", "Hot", 96, "7"),
             new Track("c.mp3", "Lindy Hop; Balboa", "Jazz Swing 8ths", "Vocal", "Joyful", 184, "8"),
             new Track("d.mp3", "Slow Drag", "Slow Drag", "Feature", "Melancholic", 64, "3"),
