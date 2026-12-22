@@ -1,1 +1,3 @@
 mkdocs-material>=9.8.0
+# 1.2.3 and later also install ProperDocs, a fork of MkDocs, which this site does not use.
+mkdocs-redirects==1.2.2

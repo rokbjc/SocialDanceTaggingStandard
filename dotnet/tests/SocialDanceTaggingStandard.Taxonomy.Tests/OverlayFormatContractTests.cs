@@ -96,7 +96,13 @@ public sealed class OverlayFormatContractTests
         // modeline in one of them ships the mistake. (Instance validation against the schema itself runs
         // in scripts/validate_data.py, where the JSON-Schema validator lives.)
         var repo = new DirectoryInfo(ConformancePaths.Root);
-        var overlays = repo.GetFiles($"*{SdvoFormat.Extension}", SearchOption.AllDirectories);
+        // A folder whose name starts with a dot is not shipped; .claude/worktrees/ holds other checkouts of this repository.
+        FileInfo[] overlays =
+        [
+            .. repo.EnumerateDirectories()
+                .Where(folder => !folder.Name.StartsWith('.'))
+                .SelectMany(folder => folder.EnumerateFiles($"*{SdvoFormat.Extension}", SearchOption.AllDirectories)),
+        ];
 
         Assert.NotEmpty(overlays);
         foreach (var file in overlays)
