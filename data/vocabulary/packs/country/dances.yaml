@@ -227,13 +227,15 @@ values:
   - Country
   - Pop
   - Dance Pop
-  description: 'A group dance in rows without partners. Everybody dances the same set sequence of steps, usually 16 to 64
-    counts long, and repeats it for the whole song, often turning a quarter to face a new wall. It grew in the country-western
-    dance halls, and the country hits of the early 1990s made it a craze. Today it is danced to country and just as often
-    to pop, disco and Latin music. Each choreography is made for one song and one rhythm (two-step, cha-cha, waltz, polka,
-    night club, street). Distinguishing trait: a fixed sequence shared by the whole floor, with no partner (vs. the country
-    partner dances such as the Two-Step, where a couple leads and follows, vs. the Hustle, a partner dance to the same disco
-    music, and vs. Solo Jazz, where dancers improvise and only a routine such as the Shim Sham is fixed).'
+  description: 'A group dance in rows without partners. Everybody dances the same set sequence of steps,
+    usually 16 to 64 counts long, and repeats it for the whole song, often turning a quarter to face a
+    new wall. Where it began is not clear. It was popular on disco floors and in country-western dance
+    halls, and the country hits of the early 1990s made it a craze. Today it is danced to country and
+    just as often to pop, disco and Latin music. Each choreography is made for one song and one rhythm
+    (two-step, cha-cha, waltz, polka, night club, street). Distinguishing trait: a fixed sequence shared
+    by the whole floor, with no partner (vs. the country partner dances such as the Two-Step, where a
+    couple leads and follows, vs. the Hustle, a partner dance to the same disco music, and vs. Solo
+    Jazz, where dancers improvise and only a routine such as the Shim Sham is fixed).'
   display:
     code: LD
     emoji: 👢

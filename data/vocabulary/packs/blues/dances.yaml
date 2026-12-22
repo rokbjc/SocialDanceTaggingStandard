@@ -24,10 +24,10 @@ values:
   - Soul Blues
   - Delta Blues
   - Vocal Jazz
-  description: A partner dance to blues music in close embrace built on improvisation and emotional expression,
-    revived from the 2000s within the swing community out of African-American juke-joint traditions. Distinguished
-    from Lindy Hop by being more intimate, slower and 'grounded' (bent knees, low center, body-to-body),
-    with no fixed basic figure.
+  description: A partner dance to blues music in close embrace built on improvisation and emotional
+    expression, revived at the end of the 20th century within the swing community out of
+    African-American juke-joint traditions. Distinguished from Lindy Hop by being more intimate, slower
+    and 'grounded' (bent knees, low center, body-to-body), with no fixed basic figure.
   display:
     code: BLS
     emoji: 🎸
@@ -45,10 +45,10 @@ values:
   typical_genres:
   - Delta Blues
   - Soul Blues
-  description: 'The oldest documented African-American blues partner dance: a very slow, intimate close
-    embrace where partners ''drag'' across the floor with minimal travel. Distinguished as the extreme-slow
-    idiom (40-70 BPM) emphasizing body contact, shared breathing and micro-movements (vs general Blues
-    Dancing, of which it is the slowest, most minimal form).'
+  description: 'One of the earliest known African-American blues partner dances: a very slow, intimate
+    close embrace where partners ''drag'' their feet over the floor, mostly with little travel.
+    Distinguished as the extreme-slow idiom (40-70 BPM) emphasizing body contact, shared breathing and
+    micro-movements (vs general Blues Dancing, of which it is the slowest, most minimal form).'
   display:
     code: SD
     emoji: 🫂
@@ -64,10 +64,11 @@ values:
   typical_genres:
   - Delta Blues
   - Country Blues
-  description: 'A jookin'' blues dance (the style of small, crowded bars) from Beale Street in Memphis (1930s-50s): partners in
-    an inward-leaning close embrace step on every beat by default, each with independent, syncopated
-    footwork. Distinguishing trait: compact, independent syncopated footwork in close embrace (vs. the
-    travelling, rolling-torso Strut of New Orleans jazz-blues, which is a different dance).'
+  description: 'A jookin'' blues dance (the style of small, crowded bars) from Beale Street in Memphis
+    (from the 1930s or 1940s to the 1950s): partners in an inward-leaning close embrace step on every
+    beat by default, each with independent, syncopated footwork. Distinguishing trait: compact,
+    independent syncopated footwork in close embrace (vs. the travelling, rolling-torso Strut of New
+    Orleans jazz-blues, which is a different dance).'
   display:
     code: STT
     emoji: 🎩
@@ -101,11 +102,11 @@ values:
   parent: blues-dancing
   typical_genres:
   - West Coast Blues
-  description: 'A jookin'' blues dance (the style of small, crowded bars) to West Coast blues, the music Texas musicians made in
-    California, where the dance itself originated despite its name: sliding, shuffling footwork over a
-    subtle triple pulse, with stretch and compression and passes and turns along a slotted track.
-    Distinguishing trait: a slotted track with stretch-and-pull passes (vs. Struttin'', which stays in
-    close embrace in place, and the explicit triple-step basic of Chicago Triple).'
+  description: 'A jookin'' blues dance (the style of small, crowded bars) to West Coast blues, the music
+    Texas musicians made in California: sliding, shuffling footwork over a subtle triple pulse, with
+    stretch and compression and passes and turns along a slotted track. Distinguishing trait: a slotted
+    track with stretch-and-pull passes (vs. Struttin'', which stays in close embrace in place, and the
+    explicit triple-step basic of Chicago Triple).'
   display:
     code: TXS
     emoji: 🤠

@@ -14,7 +14,7 @@ All notable changes are documented here. Format follows
   first rules are for Balboa, Milonga, Vals, West Coast Swing, Slow Drag and Funky Butt.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
-- Every dance page and the 28 genres people dance to most tell how they came about: a short recipe with years and sources
+- Every dance page and the 29 genres people dance to most tell how they came about: a short recipe with years and sources
   (`data/origins.yaml`).
 - The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 

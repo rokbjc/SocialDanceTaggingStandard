@@ -4261,3 +4261,57 @@
       title: Wikipedia
       url: https://en.wikipedia.org/wiki/Dance-pop
       read: '2026-12-22'
+
+- genre: Son Cubano
+  place: Eastern Cuba, then Havana
+  start:
+    what:
+      - outside: Spanish country song and guitar
+        kind: genre
+      - outside: African call-and-answer singing and percussion
+        kind: genre
+    when: late 1800s
+    text: In the hills of eastern Cuba the two traditions grow into a simple country music.
+    source: [fiu, usc, wikipedia, unesco]
+  then:
+    - when: '1909'
+      text: A new army sends soldiers far from home. It seems that men from the east bring son to Havana this way.
+      source: [fiu, usc]
+    - add:
+        genre: Rumba (Cuban)
+      when: around 1910
+      text: In Havana son meets the rumba and likely takes over its clave, a repeating beat tapped on two sticks.
+      source: [wikipedia, usc]
+    - when: 1920s
+      text: Bands of six players become the usual son band, and radio helps the music grow.
+      source: [wikipedia, usc]
+  result:
+    text: A lead singer and a choir answer each other, over guitar, percussion and the tres, a Cuban kind of guitar.
+    source: [fiu, usc]
+  fact:
+    text: >-
+      People long believed that son was born in the 1500s. In 1971 the researcher Alberto Muguercia showed that this
+      was wrong.
+    source: [fiu]
+  unsettled:
+    text: >-
+      Where it took shape. Many name the eastern hills, while some researchers say that kinds of son were all over the
+      island. Peter Manuel suggests that much of its shape comes from the contradanza, a dance music in Havana.
+    source: [wikipedia]
+  sources:
+    fiu:
+      title: Cristóbal Díaz Ayala's record history, Florida International University
+      url: https://latinpop.fiu.edu/VIII%20El%20son.pdf
+      read: '2026-12-22'
+    usc:
+      title: Music in Global America, online course book
+      url: https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Son_cubano
+      read: '2026-12-22'
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299
+      read: '2026-12-22'

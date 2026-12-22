@@ -39,11 +39,11 @@ values:
   typical_genres:
   - Salsa
   - Latin
-  description: 'The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban
-    son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced
-    in regional styles (LA On1, New York On2, Cuban casino in a circular pattern). Distinguishing trait:
-    the three-steps-in-four-beats basic with dense turn combinations (vs. the side-to-side, tap-on-4
-    Bachata).'
+  description: 'The global social partner dance to salsa music, grown from mambo in 1970s New York and,
+    as casino, mostly from son in 1950s Havana: three weight changes in every four beats, with turn
+    patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a
+    circular pattern). Distinguishing trait: the three-steps-in-four-beats basic with dense turn
+    combinations (vs. the side-to-side, tap-on-4 Bachata).'
   disambiguation: 'Social/street salsa (LA/Cuban/NY styles). NOT a ballroom competition dance. Salsa takes
     the #SLS code here; it formerly denoted St. Louis Shag (now swing/st-louis-shag, bare code SLS).'
   display:

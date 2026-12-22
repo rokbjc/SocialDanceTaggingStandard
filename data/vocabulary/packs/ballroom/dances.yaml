@@ -68,10 +68,10 @@ values:
   tempo_max: 132
   meter: 4/4
   description: 'The International Standard ballroom tango: a codified, progressive closed-hold dance
-    with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s
-    from the Argentine tango that reached Paris and London before the First World War. Distinguishing
-    trait: staccato, march-like action with no rise and fall (vs. the improvised close-embrace Argentine
-    tango).'
+    with sharp staccato head and foot actions and no rise and fall, standardised in England from the
+    1920s on; the staccato came in the 1930s. It comes from the Argentine tango that reached Paris and
+    London before the First World War. Distinguishing trait: staccato, march-like action with no rise
+    and fall (vs. the improvised close-embrace Argentine tango).'
   disambiguation: International Standard ballroom tango, staccato, codified. NOT Argentine social tango
     (tango/tango-argentino).
   display:
@@ -250,10 +250,10 @@ values:
   tempo_min: 168
   tempo_max: 184
   meter: 4/4
-  description: 'The International Latin competition jive, codified in 1950s Britain from American
-    jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks
-    and flicks under a strict competition technique. Distinguishing trait: sharp kicks and flicks under
-    codified competition technique (vs. the social, improvised Rockabilly Jive).'
+  description: 'The International Latin competition jive, codified in Britain in the 1940s and 1950s
+    from American jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step
+    chassés, kicks and flicks under a strict competition technique. Distinguishing trait: sharp kicks
+    and flicks under codified competition technique (vs. the social, improvised Rockabilly Jive).'
   disambiguation: International Latin jive, the codified competition cousin of swing-era East Coast Swing
     (swing/east-coast-swing) and Rockabilly Jive (swing/rockabilly-jive).
   display:
