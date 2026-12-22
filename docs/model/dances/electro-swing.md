@@ -5,6 +5,7 @@ A free solo dance to electronic music with swing samples. Dancers mix Charleston
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Classes](https://www.google.com/search?q=electro+swing+dance+class "Search the web: electro swing dance class")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Electro Swing`</span>
 

@@ -7,6 +7,7 @@ A walking dance for couples. There is one step for every beat, and no fixed orde
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Ragtime and vintage tea dances](https://www.google.com/search?q=ragtime+tea+dance "Search the web: ragtime tea dance") (United States)</span>
 - <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`One-Step`</span>
 

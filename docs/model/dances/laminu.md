@@ -5,6 +5,7 @@ A slow partner dance in a close hold. Partners take large steps and travel and t
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Balboa weekends](https://www.google.com/search?q=balboa+laminu+weekend "Search the web: balboa laminu weekend") (Europe) · [Swing workshops](https://www.google.com/search?q=laminu+slow+swing+dance+workshop "Search the web: laminu slow swing dance workshop")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Laminu`</span>
 

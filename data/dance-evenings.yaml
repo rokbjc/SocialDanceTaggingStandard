@@ -1,51 +1,1824 @@
 # At which kinds of event people dance a dance: the line "Danced at" on its page. Informative, no rule of the standard
-# uses it. scripts/gen_dance_pages.py checks the names.
+# uses it. scripts/gen_dance_pages.py checks the names and the sources.
 #
-# `source` is one real event or a text about such events that names the dances; it shows that this happens, not that it
-# is so everywhere. List only dances that the source names. A source counts only when somebody opened it and read it.
-# A dance may stand at several events; a dance without a source stands at none.
+# dances: the kinds of event of each dance, the most usual first. The order is a judgement: no source gives numbers.
+#   at: the kind of event. where: the region, when the sources show it only there.
+#   search: the words of the web search behind the link on the page. sources: the pages that show it.
+# Every kind of event has two sources that name the dance there, or one that describes the whole scene. A source counts
+# only when somebody opened it and read it. A dance without such a source stands here with no event.
 
-- event: Swing weekends
-  dances: [Lindy Hop, Balboa, Collegiate Shag, Charleston, Boogie Woogie, Blues, West Coast Swing]
-  source: {title: "Jump Jive & Boogie Weekend, England", url: "https://www.areyoudancing.com/dance-event/680680", read: 2026-12-22}
+dances:
+  "Lindy Hop":
+    - at: "Swing socials"
+      search: "lindy hop weekly social dance"
+      sources:
+        - https://dancersgroup.org/2019/07/swing-dance-lives-on-in-the-bay-area/
+        - https://viennawurstelstand.com/article/where-to-get-your-electro-swing-and-lindy-hopold-school-swing-fix-in-vienna/
+        - https://edinbop.co.uk/
+    - at: "Swing festivals and camps"
+      search: "lindy hop festival"
+      sources:
+        - https://en.wikipedia.org/wiki/Lindy_Hop
+        - https://www.thenewfederalist.eu/united-in-swing-a-growing-european-passion
+        - https://www.herrang.com/
+    - at: "Lindy exchanges"
+      search: "lindy exchange"
+      sources:
+        - https://en.wikipedia.org/wiki/Lindy_Hop
+        - https://www.thenewfederalist.eu/united-in-swing-a-growing-european-passion
+        - https://danceus.org/events/swing/swing-dance-festivals-worldwide
+    - at: "Swing competitions"
+      search: "lindy hop competition"
+      sources:
+        - https://ilhc.com/competitions/
+        - https://europe.ilhc.com/?p=70
+    - at: "Outdoor swing dances"
+      search: "lindy hop in the park"
+      sources:
+        - https://dancersgroup.org/2019/07/swing-dance-lives-on-in-the-bay-area/
+        - https://www.visitberlin.de/en/blog/11-places-dance-outdoors-berlin
+    - at: "Clubs and bars with a live band"
+      search: "swing dance live band"
+      sources:
+        - https://www.danspapers.com/2025/01/swing-46-still-hops-nyc
+        - https://www.timeout.com/san-francisco/things-to-do/live-swing-music-lindy-hop
+  "Balboa":
+    - at: "Balboa weekends"
+      search: "balboa dance weekend"
+      sources:
+        - https://sites.google.com/vanswingsociety.ca/vanswingsociety/vancouver-balboa-mini-fest
+        - https://danceus.org/events/swing/swing-dance-festivals-worldwide
+    - at: "Swing socials"
+      search: "swing dance social balboa"
+      sources:
+        - https://edinbop.co.uk/
+        - https://viennawurstelstand.com/article/where-to-get-your-electro-swing-and-lindy-hopold-school-swing-fix-in-vienna/
+    - at: "Balboa nights"
+      search: "balboa social dance night"
+      sources:
+        - https://glenechopark.org/node/7714
+        - https://playsport.com/thelindycircle_ag_a0ded134
+    - at: "Swing festivals and camps"
+      search: "swing dance festival balboa"
+      sources:
+        - https://www.danceus.org/event/177994754930216/rock-that-swing-festival-munich-germany/
+        - https://lindyfocus.squarespace.com/competitions
+        - https://www.herrang.com/
+    - at: "Swing competitions"
+      search: "balboa dance competition"
+      sources:
+        - https://calbalclassic.com/?p=244258
+        - https://en.wikipedia.org/wiki/Balboa_(dance)
+  "Slow Balboa":
+    - at: "Slow Balboa weekends"
+      where: "Europe"
+      search: "slow balboa weekend"
+      sources:
+        - https://www.swingyoulater.com/festivals/slow-balboa-weekend-munich-7th-edition
+        - https://swedishswing.se/1392-2/
+        - https://danceus.org/events/swing/swing-dance-festivals-worldwide
+    - at: "Balboa weekends"
+      search: "balboa weekend slow bal"
+      sources:
+        - https://sites.google.com/vanswingsociety.ca/vanswingsociety/vancouver-balboa-mini-fest
+        - https://swingyoulater.com/festivals/vienna-balboa-laminu-experience8
+        - https://danceus.org/events/swing/swing-dance-festivals-worldwide
+  "Collegiate Shag":
+    - at: "Shag weekends"
+      search: "collegiate shag festival"
+      sources:
+        - https://bcn.shag.cat/
+        - https://happeningnext.com/event/the-shag-thing-2025-eid3a0cjeki3f
+        - https://atomicballroom.com/shagsummercamp/
+    - at: "Swing socials"
+      search: "swing dance social collegiate shag"
+      sources:
+        - https://edinbop.co.uk/
+        - https://www.boogie-baeren.de/eventleser/swing-boogie-uebungsabend-juli-2026
+    - at: "Swing competitions"
+      search: "collegiate shag competition"
+      sources:
+        - https://bcn.shag.cat/
+        - https://bcn.shag.cat/booklet_bsf26/
+        - https://swingyoulater.com/festivals/shag-summer-camp2
+    - at: "Swing festivals and camps"
+      search: "swing dance festival shag"
+      sources:
+        - http://www.swingplanit.com/index.php/event/bb-dancecamp6
+        - https://syncopatedtimes.com/more-swing-please-were-british/
+        - https://www.danceus.org/event/177994754930216/rock-that-swing-festival-munich-germany/
+  "St. Louis Shag":
+    - at: "Swing workshops"
+      search: "st louis shag swing dance workshop"
+      sources:
+        - https://happeningnext.com/event/st-louis-shag-special-eid3a0bxjasci
+        - https://gottaswing.com/?p=4470
+  "Charleston":
+    - at: "Swing socials"
+      search: "swing dance social charleston"
+      sources:
+        - https://en.wikipedia.org/wiki/Charleston_(dance)
+        - https://viennawurstelstand.com/article/where-to-get-your-electro-swing-and-lindy-hopold-school-swing-fix-in-vienna/
+    - at: "Swing festivals and camps"
+      search: "swing dance festival charleston workshop"
+      sources:
+        - https://www.danceus.org/event/177994754930216/rock-that-swing-festival-munich-germany/
+        - https://syncopatedtimes.com/river-city-mess-around-celebrates-st-louis-jazz-and-dance-styles/
+    - at: "Swing competitions"
+      search: "solo charleston competition"
+      sources:
+        - https://en.wikipedia.org/wiki/Charleston_(dance)
+        - https://ilhc.com/competitions/
+    - at: "1920s parties"
+      where: "United States"
+      search: "1920s party Charleston lesson live jazz band"
+      sources:
+        - https://585mag.com/?p=12652
+        - https://lepetitjournal.com/san-francisco/communaute/nuit-musee-alliance-francaise-san-francisco-heure-annees-folles-454918
+    - at: "Outdoor swing dances"
+      where: "Germany and France"
+      search: "open air swing dancing Charleston Lindy Hop"
+      sources:
+        - https://www.macommune.info/a-besancon-des-soirees-rock-swing-tout-lete/
+        - https://www.visitberlin.de/de/blog/11-mal-tanzen-unter-freiem-himmel-berlin
+        - https://www.paris.fr/evenements/shake-that-swing-initiez-vous-aux-danses-des-annees-20-58463
+  "Solo Jazz":
+    - at: "Swing socials"
+      search: "swing dance social solo jazz"
+      sources:
+        - https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+        - https://en.wikipedia.org/wiki/Shim_Sham
+    - at: "Swing festivals and camps"
+      search: "solo jazz dance festival lindy hop"
+      sources:
+        - https://www.danceus.org/event/17799473124578/savoy-jazz-jam-watford-united-kingdom/
+        - https://www.herrang.com/
+        - https://www.danceus.org/event/177994754930216/rock-that-swing-festival-munich-germany/
+    - at: "Swing competitions"
+      search: "solo jazz dance competition lindy hop"
+      sources:
+        - https://ilhc.com/competitions/
+        - https://europe.ilhc.com/?p=70
+    - at: "Stage shows"
+      where: "United States"
+      search: "solo jazz vernacular jazz dance stage show"
+      sources:
+        - https://www.northrop.umn.edu/node/20665
+        - https://en.wikipedia.org/wiki/LaTasha_Barnes
+        - https://www.dance-enthusiast.com/features/impressions-reviews/view/Jazz-Continuum-Black-Created-Dance-Music-Black-Created-Dance-Music-The-Joyce-La-Tasha-Barnes-
+  "Tap Dance":
+    - at: "Stage shows"
+      search: "tap dance show"
+      sources:
+        - https://en.wikipedia.org/wiki/Tap_dance
+        - https://www.time.com/4389084/rebirth-of-tap/
+    - at: "Tap festivals"
+      search: "tap dance festival"
+      sources:
+        - https://nowtoronto.com/event/toronto-international-tap-dance-festival/
+        - https://www.bostonglobe.com/2026/07/30/arts/boston-tap-party-feet-keep-beat-somerville/
+    - at: "Tap jams"
+      search: "tap dance jam"
+      sources:
+        - https://dancespirit.com/tap-jam-how-to/
+        - https://tap-jam.squarespace.com/about-us
+        - https://nowtoronto.com/event/toronto-international-tap-dance-festival/
+    - at: "Tap competitions"
+      search: "tap dance competition"
+      sources:
+        - https://www.ido-dance.com/news/news-details/world-tap-dance-championship-2023-celebrating-a-legacy-in-riesa-germany/
+        - https://form.jotform.com/253256713203147
+    - at: "Swing festivals and camps"
+      where: "Europe"
+      search: "swing dance camp with tap classes"
+      sources:
+        - https://www.herrang.com/2025/courses
+        - https://www.summerjamboree.com/en/dance-camp-senigallia/
+  "Laminu":
+    - at: "Balboa weekends"
+      where: "Europe"
+      search: "balboa laminu weekend"
+      sources:
+        - https://swingyoulater.com/festivals/vienna-balboa-laminu-experience8
+        - http://www.lindycircle.com/history/laminu/
+    - at: "Swing workshops"
+      search: "laminu slow swing dance workshop"
+      sources:
+        - https://edinbop.co.uk/
+        - https://www.meetup.com/de-DE/GetHepSwing/events/229404789
+  "Boogie Woogie":
+    - at: "Dance nights"
+      where: "Europe"
+      search: "boogie woogie dance night"
+      sources:
+        - https://boogietanzen.de/events/category/boogie
+        - https://dancingevents.de/meineevents.php?cid=151&link=
+        - https://en.wikipedia.org/wiki/Boogie-woogie_(dance)
+    - at: "Practice sessions"
+      search: "boogie woogie dance club practice night"
+      sources:
+        - https://www.boogie-baeren.de/eventleser/swing-boogie-uebungsabend-juli-2026
+        - https://www.paris.fr/activites/danse-boogie-woogie-jussieu-117586
+    - at: "Festivals and workshop weekends"
+      where: "Europe"
+      search: "boogie woogie dance festival workshops"
+      sources:
+        - https://www.jukeboxstompers.de/index.php/veranstaltungen/veranstaltungskalender
+        - http://www.swingplanit.com/index.php/event/bb-dancecamp6
+        - https://www.danceus.org/event/177994677578116/swiss-boogie-weekend-zrich-switzerland/
+    - at: "Competitions"
+      search: "boogie woogie dance competition"
+      sources:
+        - https://wrrc.dance/rules/boogie-woogie-rules/
+        - https://via.tt.se/pressmeddelande/3722542/svenska-dansare-vinner-varldscupen-i-boogie-woogie?publisherId=3236284
+        - https://en.wikipedia.org/wiki/Boogie-woogie_(dance)
+  "Rockabilly Jive":
+    - at: "Rock'n'roll nights and record hops"
+      search: "rockabilly jive record hop"
+      sources:
+        - https://dancingevents.de/meineevents.php?cid=151&link=
+        - https://want2jive.co.uk/index.php/classes-courses-hops
+    - at: "Rockabilly weekends"
+      search: "rockabilly weekender jive dancing"
+      sources:
+        - https://www.vintageinn.ca/2015/03/the-dancing-side-of-the-viva-las-vegas-rockabilly-weekend/
+        - https://www.nbcnews.com/news/photo/rock-n-roll-alive-kicking-hemsby-england-flna1C9897783
+        - https://www.rhbweekend.ca/what-happens-rockabilly-weekend/
+    - at: "Workshops with a live band"
+      search: "rockabilly jive workshop live band"
+      sources:
+        - https://www.newswinggeneration.de/rock-that-joint-rockabilly-jive-workshop-mit-1950s-dance-nite-sa-5-april/
+        - https://www.theredwoodtheatre.com/event-details/do-something-rockabilly
+    - at: "Swing festivals and camps"
+      where: "Germany"
+      search: "swing dance festival rockabilly jive workshops"
+      sources:
+        - https://www.danceus.org/event/177994754930216/rock-that-swing-festival-munich-germany/
+        - https://www.jukeboxstompers.de/index.php/veranstaltungen/veranstaltungskalender
+  "Electro Swing":
+    - at: "Classes"
+      search: "electro swing dance class"
+      sources:
+        - https://electroswingthing.com/shuffledancepl/
+        - https://visitpittsboro.com/event/8-week-electro-swing-series/2026-03-26/
+  "Carolina Shag":
+    - at: "Shag club nights"
+      where: "Southeastern United States"
+      search: "carolina shag club dance night"
+      sources:
+        - https://www.carolinashagclub.org/about-2
+        - https://encshagclub.com/what-to-wear-and-what-to-expect-at-your-first-shag-dance-night/
+        - https://roughdraftatlanta.com/2018/03/30/dancing-the-shag/
+        - https://facingsouth.org/2001/01/shag-dancing
+    - at: "Beach clubs and bars"
+      where: "South Carolina"
+      search: "shag dancing beach club"
+      sources:
+        - https://discoversouthcarolina.com/articles/love-to-dance-the-shag-heres-where-to-go
+        - https://gardenandgun.com/step-into-the-world-of-the-carolina-shag
+    - at: "Festivals and workshop weekends"
+      where: "Southeastern United States"
+      search: "carolina shag festival SOS Society of Stranders"
+      sources:
+        - https://gardenandgun.com/step-into-the-world-of-the-carolina-shag
+        - https://discoversouthcarolina.com/articles/love-to-dance-the-shag-heres-where-to-go
+    - at: "Competitions"
+      where: "Southeastern United States"
+      search: "carolina shag dance contest"
+      sources:
+        - https://competitiveshaggers.org
+        - https://gardenandgun.com/step-into-the-world-of-the-carolina-shag
+  "West Coast Swing":
+    - at: "Dance nights"
+      search: "west coast swing social dance"
+      sources:
+        - https://www.westcoastswingonline.com/west-coast-swing-orlando/
+        - https://ouvibrer.fr/soirees/west-coast-swing
+        - https://events.humanitix.com/wcs-mix-melbourne-modern-swing-social
+    - at: "Conventions and workshop weekends"
+      search: "west coast swing convention"
+      sources:
+        - https://www.altaonline.com/dispatches/a63012241/switching-it-up-with-west-coast-swing/
+        - https://www.westcoastswingonline.com/?p=11857
+    - at: "Competitions"
+      search: "west coast swing competition jack and jill"
+      sources:
+        - https://www.altaonline.com/dispatches/a63012241/switching-it-up-with-west-coast-swing/
+        - https://www.westcoastswingonline.com/?p=11857
+    - at: "Mixed socials"
+      search: "west coast swing salsa bachata social dance night"
+      sources:
+        - https://www.myswitzerland.com/ar/experiences/events/social-dance-night/
+        - https://www.joyofdance.ca/news/september-swustle-west-coast-swing-and-hustle-social-copy/
+        - https://www.dancingevents.de/
+    - at: "Practice sessions"
+      search: "west coast swing practice session"
+      sources:
+        - https://www.thebostoncalendar.com/events/west-coast-swing-beginner-series
+        - https://www.dancingevents.de/
+    - at: "Open-air dancing"
+      search: "West Coast Swing outdoor dancing summer"
+      sources:
+        - https://parkways.seattle.gov/2025/05/20/dancing-til-dusk-2025-schedule/
+        - https://www.planomato.com/en/halifax/p/west-coast-swing-dancing-halifax-waterfront-710
+        - https://www.schwaebische.de/regional/ostalb/aalen/tanz-im-park-so-schoen-wie-in-muenchen-2804072
+        - https://www.macommune.info/a-besancon-des-soirees-rock-swing-tout-lete/
+  "Hustle":
+    - at: "Dance nights"
+      search: "hustle dance social"
+      sources:
+        - https://www.njhustlecongress.com/about
+        - https://www.meetup.com/palm-harbor-swing-hustle-dance-learn-laugh-let-loose
+        - https://www.joyofdance.ca/news/september-swustle-west-coast-swing-and-hustle-social-copy/
+    - at: "Festivals and congresses"
+      search: "hustle dance congress"
+      sources:
+        - https://www.njhustlecongress.com/about
+        - https://www.tickettailor.com/events/tothemusic/2129537
+        - https://www.salsavida.com/?p=92455
+    - at: "Clubs and bars"
+      search: "hustle dance night club"
+      sources:
+        - https://bigappleballroom.com/guides/social-dancing/do-the-hustle
+        - https://www.ballroompages.com/dance-styles/hustle/
+    - at: "Competitions"
+      search: "hustle dance competition"
+      sources:
+        - https://www.njhustlecongress.com/about
+        - https://www.ballroompages.com/dance-styles/hustle/
+        - https://www.exploredance.com/article.htm?id=2774
+    - at: "Open-air dancing"
+      where: "North America"
+      search: "outdoor hustle dance party"
+      sources:
+        - https://artsci.washington.edu/news/2023-06/love-hustle
+        - https://www.centralpark.com/events/dance-is-life-season-finale/
+        - https://vanmag.com/?p=50362
+  "Discofox":
+    - at: "Dance halls and discos"
+      where: "Germany"
+      search: "Discofox Party"
+      sources:
+        - https://www.dancingevents.de/
+        - https://udansa.com/de/tanz-ratgeber/discofox/discofox-musik-praxis/discofox-party-finden-events-locations
+        - https://www.fox-hohensyburg.de/das-fox
+    - at: "Dance school parties"
+      where: "Germany"
+      search: "Discofox Tanzabend Tanzschule"
+      sources:
+        - https://udansa.com/de/tanz-ratgeber/discofox/discofox-musik-praxis/discofox-party-finden-events-locations
+        - https://www.dancingevents.de/
+    - at: "Weddings and balls"
+      where: "Germany"
+      search: "Discofox Hochzeit tanzen"
+      sources:
+        - https://www.schwaebische.de/panorama/der-walzer-lebt-weiter-2535308
+        - https://www.superprof.de/blog/hochzeit-tanzen/
+    - at: "Mixed socials"
+      search: "Discofox Salsa Bachata West Coast Swing Tanzabend"
+      sources:
+        - https://www.myswitzerland.com/ar/experiences/events/social-dance-night/
+        - https://www.boogie-baeren.de/eventleser/discofox-boogie-uebungsabend-dezember-2026
+        - https://boogietanzen.de/events/category/boogie
+    - at: "Competitions"
+      search: "Discofox Turnier"
+      sources:
+        - https://de.wikipedia.org/wiki/Discofox
+        - https://www.schwaebische.de/regional/bodensee/friedrichshafen/haefler-discofox-paar-tanzt-ins-wm-finale-636907
+    - at: "Open-air dancing"
+      where: "Germany"
+      search: "Discofox Open Air tanzen"
+      sources:
+        - https://www.visitberlin.de/de/blog/11-mal-tanzen-unter-freiem-himmel-berlin
+        - https://www.schwarzwald-tourismus.info/veranstaltungen/9da0ae55-ed16-4519-b8ef-e0ddbcf57688
+  "Blues":
+    - at: "Blues dance nights"
+      search: "weekly blues dance night with lesson"
+      sources:
+        - https://pdxblues.com/tuesday-blues
+        - https://thebluesjoint.dance/calendar/
+        - https://dublininquirer.com/how-to-dance-the-blues-on-thomas-street
+        - https://www.bluesdancenewyork.com/events
+        - https://capitalblues.org/
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://bluescal.com/
+        - https://history.socialswing.blog/en/dances/blues
+        - https://events.humanitix.com/2025-blues-dance-festival-auckland
+    - at: "Blues competitions"
+      search: "blues dance competition mix and match strictly"
+      sources:
+        - https://www.bluesfever.eu/competitions/
+        - https://capitalblues.org/
+    - at: "House parties"
+      search: "blues dance house party"
+      sources:
+        - https://www.makingascene.org/?p=6705
+        - https://www.movinginmeasure.com/dancing-their-blues-away-in-sweet-home-chicago/
+    - at: "Bars with live blues"
+      search: "live blues bar with dance floor"
+      sources:
+        - https://syncopatedtimes.com/blues-dancing-a-mississippi-misappropriation/
+        - https://www.makingascene.org/?p=6705
+    - at: "Late nights at swing festivals and exchanges"
+      search: "lindy exchange late night blues dance"
+      sources:
+        - https://swingyoulater.com/festivals/flower-city-swing-blues-exchange
+        - https://glenechopark.org/node/8992
+        - https://swingyoulater.com/festivals/cambridge-lindy-exchange9
+        - https://makingascene.org/?p=6705
+  "Chicago Triple":
+    - at: "Blues dance nights"
+      search: "blues dance night with lesson"
+      sources:
+        - https://www.gmblues.org/the-blues-house-party-sept-deep-dish-dive/
+        - https://www.terminusbluesdance.com/lesson-series
+        - https://www.salisburycentre.org/event/thistle-blues-dancing-2/2024-09-24/
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://www.lot.wien/event-details/blues-fever-festival-chicago-triple
+        - https://burningriverblues.wixsite.com/dance/leb
+        - https://steelcityblues.com/wp-content/uploads/2020/03/Printable-SCB2020-Class-Schedule.pdf
+    - at: "Blues classes and workshops"
+      search: "Chicago Triple blues dance class"
+      sources:
+        - https://swingpatrol.com/sydney/?p=3188
+        - https://www.swingzing.com/events
+  "Funky Butt":
+    - at: "Blues dance nights"
+      search: "blues dance night with lesson"
+      sources:
+        - https://bluesunionboston.com/2018/12/thursday-january-3-2019/
+        - https://www.terminusbluesdance.com/lesson-series
+        - https://danceseekers.com/dance/funky-butt
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://aarhuslindyhoppers.nemtilmeld.dk/163
+        - https://burningriverblues.wixsite.com/dance/leb
+    - at: "Blues classes and workshops"
+      search: "jukin blues dance class"
+      sources:
+        - https://www.bayshoreblues.com/event-details-registration/juke-joint-blues-dance-foundations-6-week-progressive-series-oakland
+        - https://dancetheblues.com.au/about.php
+  "Piedmont Triple":
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://steelcityblues.com/wp-content/uploads/2020/03/Printable-SCB2020-Class-Schedule.pdf
+        - https://burningriverblues.wixsite.com/dance/leb
+    - at: "Blues classes and workshops"
+      search: "Piedmont blues dance workshop"
+      sources:
+        - https://www.bluescentral.org/class-partnerships/
+        - https://dancetheblues.com.au/about.php
+  "Savoy Walk":
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://www.socialswing.blog/spooky-southern-blues-2026/
+        - https://burningriverblues.wixsite.com/dance/leb
+    - at: "Blues classes and workshops"
+      search: "Savoy Walk blues dance class"
+      sources:
+        - https://nwdance.net/events/classes-workshops-413-243/
+        - https://dancetheblues.com.au/about.php
+  "Slow Drag":
+    - at: "Blues dance nights"
+      search: "blues dance night with lesson"
+      sources:
+        - https://bluesunionboston.com/2018/12/thursday-january-3-2019/
+        - https://www.salisburycentre.org/event/thistle-blues-dancing-2/2024-09-24/
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://steelcityblues.com/wp-content/uploads/2020/03/Printable-SCB2020-Class-Schedule.pdf
+        - https://burningriverblues.wixsite.com/dance/leb
+    - at: "Blues classes and workshops"
+      search: "slow drag blues dance class"
+      sources:
+        - https://happeningnext.com/event/deep-in-the-blues-w-damon-andamp-kelsy-stone-aug-15-16-eid1ef0l316hs6a
+        - https://www.bayshoreblues.com/event-details-registration/juke-joint-blues-dance-foundations-6-week-progressive-series-oakland
+  "Struttin'":
+    - at: "Blues festivals and weekends"
+      search: "blues dance festival"
+      sources:
+        - https://en.lot.wien/event-details/blues-fever-festival-struttin
+        - https://www.bagelandblues.com/classes
+        - https://burningriverblues.wixsite.com/dance/leb
+    - at: "Blues dance nights"
+      search: "blues dance night with lesson"
+      sources:
+        - https://chicago75.se/evenemang/blues-workshop-the-blue-room---blues-nite
+        - https://danseparaplyen.azurewebsites.net/events/blues-taster-class-and-social-dance/
+    - at: "Blues classes and workshops"
+      search: "struttin blues dance class"
+      sources:
+        - https://www.airswing.se/workshop-solo-blues-struttin-29-30-3/
+        - https://www.bayshoreblues.com/event-details-registration/juke-joint-blues-dance-foundations-6-week-progressive-series-oakland
+  "Texas Shuffle":
+    - at: "Blues dance nights"
+      search: "blues dance night with lesson"
+      sources:
+        - https://capitalblues.org/category/workshops/
+        - https://www.salisburycentre.org/event/thistle-blues-dancing-2/2024-09-24/
+    - at: "Blues classes and workshops"
+      search: "Texas Shuffle blues dance class"
+      sources:
+        - https://swingpatrol.com/sydney/?p=3188
+        - https://happeningnext.com/event/deep-in-the-blues-w-damon-andamp-kelsy-stone-aug-15-16-eid1ef0l316hs6a
+        - https://bluenotesd.com/events/blues-workshop-weekend-with-kenneth-shipp/
+  "Tango (Argentino)":
+    - at: "Milongas (tango evenings)"
+      search: "argentine tango milonga"
+      sources:
+        - https://en.wikipedia.org/wiki/Milonga_(dance_event)
+        - https://www.routard.com/zoom/cid132734-ou-danser-le-tango-a-buenos-aires.html
+        - https://www.philadelphiatangoschool.com/milongas-practicas
+    - at: "Prácticas (tango practice)"
+      search: "argentine tango practica"
+      sources:
+        - https://en.wikipedia.org/wiki/Practica_(event)
+        - https://www.philadelphiatangoschool.com/milongas-practicas
+        - https://tangoboise.squarespace.com/beginners-faq
+    - at: "Tango festivals"
+      search: "argentine tango festival workshops milongas"
+      sources:
+        - https://tangofestivals.pages.dev/blog/festival-or-marathon
+        - https://en.wikipedia.org/wiki/Argentine_tango
+        - https://www.tangopolix.com/tango-festivals/workshops-world-of-tango-festival-2017-2017
+    - at: "Tango marathons and encuentros"
+      search: "tango marathon encuentro milonguero"
+      sources:
+        - https://www.tangomarathons.com/terminology/
+        - https://tangofestivals.pages.dev/blog/festival-or-marathon
+    - at: "Tango competitions"
+      search: "argentine tango championship tango de pista"
+      sources:
+        - https://en.wikipedia.org/wiki/World_tango_dance_tournament
+        - https://tangousachampionship.com/group/rules
+        - https://tangoba.org/wp-content/uploads/2026/04/Regulations-BUENOS-AIRES-CITY-DANCE-CHAMPIONSHIP-2026.docx-1.pdf
+    - at: "Open-air milongas"
+      search: "open-air milonga tango"
+      sources:
+        - https://www.visitberlin.de/en/blog/11-places-dance-outdoors-berlin
+        - https://www.westsiderag.com/2016/06/22/locals-embrace-tango-and-each-other-at-summertime-milongas
+  "Canyengue":
+    - at: "Tango festivals"
+      search: "tango canyengue festival workshop"
+      sources:
+        - https://groups.google.com/g/mocca/c/kr-GGc5du40
+        - https://www.tangopolix.com/tango-festivals/festivalito-canyengue-2018
+        - https://www.tangopolix.com/it/past-tango-festivals/tango-canyengue-week-feb-2016
+    - at: "Tango workshops"
+      search: "tango canyengue workshop"
+      sources:
+        - https://tango-portal.pages.dev/events/stage-de-tango-canyengue-et-de-milonga-2026-2/
+        - https://mailman.mit.edu/pipermail/tango-l/2008-November/009337.html
+  "Milonga":
+    - at: "Milongas (tango evenings)"
+      search: "argentine tango milonga"
+      sources:
+        - https://en.wikipedia.org/wiki/Tanda_(milonga)
+        - https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html
+        - http://www.tejastango.com/faq_tango.html
+    - at: "Tango festivals"
+      search: "tango festival milonga traspié workshop"
+      sources:
+        - https://www.tangopolix.com/tango-festivals/workshops-world-of-tango-festival-2017-2017
+        - https://groups.google.com/g/mocca/c/kr-GGc5du40
+    - at: "Tango competitions"
+      search: "tango championship milonga category"
+      sources:
+        - https://tangoba.org/wp-content/uploads/2026/04/Regulations-BUENOS-AIRES-CITY-DANCE-CHAMPIONSHIP-2026.docx-1.pdf
+        - https://tangousachampionship.com/group/rules
+  "Vals":
+    - at: "Milongas (tango evenings)"
+      search: "argentine tango milonga"
+      sources:
+        - https://en.wikipedia.org/wiki/Tanda_(milonga)
+        - https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html
+        - https://www.salsavida.com/de/dancepedia/argentine-tango/
+    - at: "Tango festivals"
+      search: "tango festival vals workshop"
+      sources:
+        - https://www.tangopolix.com/tango-festivals/workshops-world-of-tango-festival-2017-2017
+        - https://tangoverkstan.se/static/qtf2011/en/workshops.html
+    - at: "Tango competitions"
+      search: "tango championship vals category"
+      sources:
+        - https://tangoba.org/wp-content/uploads/2026/04/Regulations-BUENOS-AIRES-CITY-DANCE-CHAMPIONSHIP-2026.docx-1.pdf
+        - https://tangousachampionship.com/group/rules
+  "Fox Trot":
+    - at: "Tea dances"
+      where: "United Kingdom"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/london-w
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.areyoudancing.com/dance-events/ballroom/nottinghamshire
+        - https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_152782.html
+    - at: "Ballroom socials"
+      search: "ballroom social dance night"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/nottinghamshire
+        - https://en.wikipedia.org/wiki/Foxtrot
+        - https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20
+    - at: "Dance school parties"
+      search: "ballroom dance studio practice party"
+      sources:
+        - https://dancewithmeusa.com/types-of-dances/foxtrot/
+        - https://www.in-muenchen.de/?p=708056
+    - at: "Weddings and family parties"
+      where: "United States"
+      search: "foxtrot wedding dance lessons"
+      sources:
+        - https://dancewithmeusa.com/types-of-dances/foxtrot/
+        - https://patch.com/california/mountainview/bp--foxtrot-dancing-to-the-great-american-songbook
+        - https://duetdancestudio.squarespace.com/blog-dance-lessons-chicago/popular-dances-at-weddings
+    - at: "Ballroom competitions"
+      search: "ballroom dance competition foxtrot"
+      sources:
+        - https://en.wikipedia.org/wiki/Foxtrot
+        - https://en.wikipedia.org/wiki/List_of_DanceSport_dances
+        - https://dancewithmeusa.com/types-of-dances/foxtrot/
+    - at: "Balls"
+      where: "Austria"
+      search: "Viennese ball"
+      sources:
+        - https://vienneseball.org/Attending.htm
+        - https://elmayer.at/en/dance-lessons/ball-express-courses
+  "Polka":
+    - at: "Polka festivals"
+      where: "United States"
+      search: "polka festival dancing"
+      sources:
+        - https://www.milwaukeemag.com/meet-the-people-keeping-polka-alive-in-wisconsin/
+        - https://en.wikipedia.org/wiki/National_Polka_Festival
+        - https://roadstraveled.com/polka-festivals-a-sure-sign-of-spring/
+        - https://bluebonnet.coop/everybodys-happy-welcome-another-polka-weekend
+    - at: "Dance halls and beer halls"
+      where: "United States"
+      search: "polka dance hall live polka band"
+      sources:
+        - https://bluebonnet.coop/everybodys-happy-welcome-another-polka-weekend
+        - https://roadstraveled.com/polka-festivals-a-sure-sign-of-spring/
+        - https://www.visitmilwaukee.org/about-milwaukee/polka/
+        - https://curbarchive.sjmc.wisc.edu/2017/accordion-to-history
+    - at: "Balfolk evenings"
+      where: "Europe"
+      search: "balfolk bal folk dance evening"
+      sources:
+        - https://en.wikipedia.org/wiki/Balfolk
+        - https://www.kudyznudy.cz/ceska-nej/kulturni/polka-nejoblibenejsi-cesky-tanec
+    - at: "Weddings and family parties"
+      where: "United States"
+      search: "polka band wedding dance"
+      sources:
+        - https://www.milwaukeemag.com/meet-the-people-keeping-polka-alive-in-wisconsin/
+        - https://curbarchive.sjmc.wisc.edu/2017/accordion-to-history
+        - https://bluebonnet.coop/everybodys-happy-welcome-another-polka-weekend
+    - at: "Formal and historical balls"
+      search: "ball with polka and waltz live orchestra"
+      sources:
+        - https://www.kpbs.org/events/2026/02/07/viennese-nights-a-grand-victorian-ball
+        - https://dancebreak.stanford.edu/info/local
+        - https://en.wikipedia.org/wiki/Polka
+    - at: "Church picnics and parish festivals"
+      where: "Texas"
+      search: "church picnic polka dance Texas"
+      sources:
+        - https://www.thetraveler.org/texas-tiny-praha-readies-for-its-august-czech-homecoming/
+        - https://edibleaustin.com/?p=4086
+    - at: "Country dance competitions"
+      search: "UCWDC country western dance competition polka"
+      sources:
+        - https://ucwdc.org/competitors/partner-competition/styles-divisions/
+        - https://en.wikipedia.org/wiki/United_Country_Western_Dance_Council
+  "Slow Waltz":
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20
+    - at: "Tea dances"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+    - at: "Dancesport competitions"
+      search: "dancesport competition standard"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://en.wikipedia.org/wiki/List_of_DanceSport_dances
+    - at: "Weddings"
+      search: "wedding first dance waltz"
+      sources:
+        - https://www.superprof.de/blog/hochzeit-tanzen/
+        - https://duetdancestudio.squarespace.com/blog-dance-lessons-chicago/popular-dances-at-weddings
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Balls"
+      where: "Germany and Austria"
+      search: "Ball Tanzorchester Standard Latein Karten"
+      sources:
+        - https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/winterball-tanzvergnuegen-mitternacht-id157108.html
+        - https://udansa.com/en/dance-guide/ball-season-your-guide-to-glamorous-nights/learn-ballroom-dancing-and-master-floor-etiquette/classic-ballroom-dances
+        - https://a-live.at/musik/standardtaenze.html
+        - https://www.openpr.de/news/943240/Eine-Ballveranstaltung-die-sich-abhebt-Die-richtige-Musik-machts.html
+  "Viennese Waltz":
+    - at: "Balls"
+      search: "Viennese ball waltz"
+      sources:
+        - https://www.wien.info/de/musik-buehne/tanz/wiener-walzer
+        - https://vienneseball.org/Waltzing.htm
+        - https://www.vienna.at/die-beliebtesten-taenze-und-die-ballhighlight-2012/3134075
+        - https://www.salsavida.com/dancepedia/viennese-waltz/
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+        - https://sites.google.com/site/chdanceclub/home/our-dance-parties
+    - at: "Tea dances"
+      where: "United Kingdom"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+    - at: "Dancesport competitions"
+      search: "dancesport competition standard"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://en.wikipedia.org/wiki/Viennese_waltz
+    - at: "Weddings"
+      where: "Austria and Germany"
+      search: "wedding first dance Viennese waltz"
+      sources:
+        - https://www.salsavida.com/dancepedia/viennese-waltz/
+        - https://www.superprof.de/blog/hochzeit-tanzen/
+        - https://www.schwaebische.de/panorama/der-walzer-lebt-weiter-2535308
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/736787
+        - https://www.areyoudancing.com/dance-event/804643/
+  "Tango (Intl)":
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20
+    - at: "Dancesport competitions"
+      search: "dancesport competition standard"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://en.wikipedia.org/wiki/List_of_DanceSport_dances
+    - at: "Tea dances"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.berlin.de/en/tickets/miscellaneous/tanzveranstaltungen-im-theater-hellersdorf/2026-12-10-tanzveranstaltungen-im-theater-hellersdorf-tanztee-mit-kaffee-und-kuchen-e27e6c5a-d79a-4550-86c0-207a0a9b0ed1/
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/804643/
+        - https://www.areyoudancing.com/dance-event/736787
+    - at: "Balls"
+      where: "Germany and Austria"
+      search: "Ball Tanzorchester Standard Latein Karten"
+      sources:
+        - https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/ob-samba-tango-beim-winterball-bleibt-keiner-sitzen-id138493.html
+        - https://a-live.at/musik/standardtaenze.html
+        - https://udansa.com/en/dance-guide/ball-season-your-guide-to-glamorous-nights/learn-ballroom-dancing-and-master-floor-etiquette/classic-ballroom-dances
+        - https://www.openpr.de/news/943240/Eine-Ballveranstaltung-die-sich-abhebt-Die-richtige-Musik-machts.html
+  "Slow Foxtrot":
+    - at: "Dancesport competitions"
+      search: "dancesport competition standard"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+    - at: "Practice evenings"
+      where: "Germany"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://tanzclub-konstanz.de/walzer-workshop-und-uebungsabend-14-02-2026
+    - at: "Balls"
+      where: "Germany and Austria"
+      search: "Ball Tanzorchester Slowfox Standard Latein"
+      sources:
+        - https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/ob-samba-tango-beim-winterball-bleibt-keiner-sitzen-id138493.html
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/winterball-tanzvergnuegen-mitternacht-id157108.html
+        - https://a-live.at/musik/standardtaenze.html
+    - at: "Ballroom socials"
+      where: "Germany and Austria"
+      search: "Tanzabend Tanzparty Standard Latein Slowfox"
+      sources:
+        - https://www.tanzstudio-krassnitzer.at/produkt/tanzparty/
+        - https://www.in-tanz.de/gratis/tanz-musik-kapellen.html
+    - at: "Tea dances"
+      where: "Germany"
+      search: "Tanztee Standard Latein Slowfox Livemusik"
+      sources:
+        - https://www.rheinmainverlag.de/2025/02/14/tanztee-der-stadtkappelle-heusenstamm-erfreut-sich-grosser-beliebtheit/
+        - https://entertainer-marco.de/musik-zum-tanzcafe-hamm/
+        - https://www.in-tanz.de/gratis/tanz-musik-kapellen.html
+  "Quickstep":
+    - at: "Ballroom socials"
+      where: "mainly United Kingdom"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://en.wikipedia.org/wiki/Quickstep
+    - at: "Tea dances"
+      where: "United Kingdom"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+    - at: "Dancesport competitions"
+      search: "dancesport competition standard"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/736787
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Balls"
+      where: "Germany and Austria"
+      search: "Ball Tanzorchester Standard Latein Karten"
+      sources:
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/ob-samba-tango-beim-winterball-bleibt-keiner-sitzen-id138493.html
+        - https://udansa.com/en/dance-guide/ball-season-your-guide-to-glamorous-nights/learn-ballroom-dancing-and-master-floor-etiquette/classic-ballroom-dances
+        - https://de.wikibooks.org/wiki/Umgangsformen:_Ball:_Tanzen
+        - https://hochschulsport.rwth-aachen.de/cms/hsz/events/galaball/~kfmu/vorbereitungstanzkurse/?lidx=1
+        - https://a-live.at/musik/standardtaenze.html
+  "Rumba (Intl)":
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20
+    - at: "Tea dances"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_152782.html
+        - https://www.berlin.de/en/tickets/miscellaneous/tanzveranstaltungen-im-theater-hellersdorf/2026-12-10-tanzveranstaltungen-im-theater-hellersdorf-tanztee-mit-kaffee-und-kuchen-e27e6c5a-d79a-4550-86c0-207a0a9b0ed1/
+    - at: "Dancesport competitions"
+      search: "dancesport competition latin"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+    - at: "Weddings"
+      search: "wedding first dance rumba"
+      sources:
+        - https://duetdancestudio.squarespace.com/blog-dance-lessons-chicago/popular-dances-at-weddings
+        - https://www.schwaebische.de/panorama/der-walzer-lebt-weiter-2535308
+        - https://www.superprof.de/blog/hochzeit-tanzen/
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/736787
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Balls"
+      where: "Germany and Austria"
+      search: "Ball Tanzorchester Standard Latein Karten"
+      sources:
+        - https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/ob-samba-tango-beim-winterball-bleibt-keiner-sitzen-id138493.html
+        - https://www.openpr.de/news/943240/Eine-Ballveranstaltung-die-sich-abhebt-Die-richtige-Musik-machts.html
+        - https://hochschulsport.rwth-aachen.de/cms/hsz/events/galaball/~kfmu/vorbereitungstanzkurse/?lidx=1
+  "Cha-Cha (Intl)":
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+    - at: "Tea dances"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_152782.html
+    - at: "Dancesport competitions"
+      search: "dancesport competition latin"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://en.wikipedia.org/wiki/List_of_DanceSport_dances
+    - at: "Balls"
+      search: "Viennese ball ballroom dancing"
+      sources:
+        - https://www.vienna.at/die-beliebtesten-taenze-und-die-ballhighlight-2012/3134075
+        - https://elmayer.at/en/balls/elmayer-kraenzchen
+        - https://dancebreak.stanford.edu/info/local
+        - https://www.denik.cz/cesko/tanecplessezona/
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/736787
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Weddings"
+      where: "Germany"
+      search: "Hochzeit Tanzkurs für Gäste Cha-Cha-Cha Discofox"
+      sources:
+        - https://www.osthessen-zeitung.de/einzelansicht/news/2024/februar/tsc-fulda-bietet-erneut-einen-hochzeits-tanzkurs-an
+        - https://tanzzentrum-dresden.de/tanzkurse/gesellschaftstanz/
+  "Samba (Intl)":
+    - at: "Dancesport competitions"
+      search: "dancesport competition latin"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://en.wikipedia.org/wiki/Samba_(ballroom_dance)
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20
+        - https://sites.google.com/site/chdanceclub/home/our-dance-parties
+    - at: "Tea dances"
+      where: "United Kingdom"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/736787
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Balls"
+      where: "Germany"
+      search: "Ball Tanzorchester Standard Latein Karten"
+      sources:
+        - https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/ob-samba-tango-beim-winterball-bleibt-keiner-sitzen-id138493.html
+        - http://galaband-stuttgart.de/
+  "Jive (Intl)":
+    - at: "Ballroom socials"
+      where: "mainly United Kingdom"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+    - at: "Dancesport competitions"
+      search: "dancesport competition latin"
+      sources:
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://socialdance.stanford.edu/syllabi/ballroom.html
+    - at: "Tea dances"
+      search: "ballroom tea dance"
+      sources:
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+        - https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_152782.html
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/736787
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Balls"
+      where: "Germany"
+      search: "Ball Tanzorchester Standard Latein Karten"
+      sources:
+        - https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788
+        - https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/winterball-tanzvergnuegen-mitternacht-id157108.html
+        - https://hochschulsport.rwth-aachen.de/cms/hsz/events/galaball/~kfmu/vorbereitungstanzkurse/?lidx=1
+        - https://de.wikibooks.org/wiki/Umgangsformen:_Ball:_Tanzen
+  "Paso Doble":
+    - at: "Dancesport competitions"
+      search: "dancesport competition latin"
+      sources:
+        - https://www.schwaebische.de/panorama/der-walzer-lebt-weiter-2535308
+        - https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines
+        - https://atomicballroom.com/lessons/dance-styles/paso-doble
+    - at: "Village festivals"
+      where: "Spain"
+      search: "verbena orquesta pasodoble"
+      sources:
+        - https://elsaltodiario.com/musica/la-misma-cancion-de-todos-los-veranos
+        - https://en.wikipedia.org/wiki/Pasodoble
+    - at: "Tea dances"
+      where: "France and United Kingdom"
+      search: "thé dansant bal musette paso doble"
+      sources:
+        - https://www.paris.fr/activites/cours-de-danses-de-bal-musette-43723
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+        - https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/
+    - at: "Ballroom socials"
+      search: "ballroom and latin social dance evening"
+      sources:
+        - https://delta.dance/2015/01/paso-doble-spanish-dance-france/
+        - https://www.areyoudancing.com/dance-events/ballroom/blackpool
+    - at: "Practice evenings"
+      search: "ballroom dance practice evening"
+      sources:
+        - https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/
+        - https://swc-esslingen.de/events/breitensport-freies-tanzen/
+        - https://www.areyoudancing.com/dance-event/804643/
+    - at: "Weddings and family parties"
+      where: "Spain and Venezuela"
+      search: "pasodobles para bodas"
+      sources:
+        - https://en.wikipedia.org/wiki/Pasodoble
+        - https://baloosband.com/blog/pasodobles-famosos-historia
+        - https://mynaturalwedding.com/es/tradiciones-bodas-espanolas/
+  "Salsa":
+    - at: "Dance socials"
+      search: "salsa social dance night"
+      sources:
+        - https://www.salsavida.com/salsa-dance-terms/social-dancing/
+        - https://www.portugal.com/activities-experiences/a-dancers-guide-to-lisbon-portugal-kizomba-bachata-salsa-swing-dance-and-more/
+    - at: "Latin clubs and bars"
+      search: "salsa club night"
+      sources:
+        - https://en.wikipedia.org/wiki/Salsa_(dance)
+        - https://colombia.travel/en/cali/salsa-in-cali
+        - https://www.visitberlin.de/en/salsa-berlin
+    - at: "Festivals and congresses"
+      search: "salsa congress festival"
+      sources:
+        - https://en.wikipedia.org/wiki/Salsa_congress
+        - https://www.salsavida.com/articles/latin-dances/
+    - at: "Open-air dancing"
+      search: "outdoor salsa dancing"
+      sources:
+        - https://www.salsavida.com/salsa-dance-terms/social-dancing/
+        - https://www.visitberlin.de/en/salsa-berlin
+        - https://sortiraparis.com/en/bar-nightlife/articles/296010-where-can-you-dance-for-free-outdoors-this-summer-in-paris
+    - at: "Competitions"
+      search: "salsa dance competition"
+      sources:
+        - https://www.worlddancesport.org/Caribbean
+        - https://colombia.travel/en/cali/salsa-in-cali
+  "Bachata":
+    - at: "Dance socials"
+      search: "bachata social dance night"
+      sources:
+        - https://www.salsavida.com/bachata-dance/
+        - https://global-dance-finder-astro.pages.dev/guides/best-cities-for-bachata-in-latin-america/
+    - at: "Latin clubs and bars"
+      search: "bachata club night"
+      sources:
+        - https://www.salsavida.com/articles/latin-dances/
+        - https://www.portugal.com/activities-experiences/a-dancers-guide-to-lisbon-portugal-kizomba-bachata-salsa-swing-dance-and-more/
+    - at: "Festivals and congresses"
+      search: "bachata festival"
+      sources:
+        - https://www.salsavida.com/bachata-dance/
+        - https://en.wikipedia.org/wiki/Salsa_congress
+        - https://www.salsavida.com/guides/festivals/
+    - at: "Family and community parties"
+      where: "Dominican Republic"
+      search: "Dominican party bachata music dancing"
+      sources:
+        - https://ich.unesco.org/en/RL/dominican-bachata-01514
+        - https://en.wikipedia.org/wiki/Bachata_(dance)
+    - at: "Competitions"
+      search: "bachata dance competition"
+      sources:
+        - https://www.worlddancesport.org/Caribbean
+    - at: "Open-air dancing"
+      search: "outdoor bachata social dancing"
+      sources:
+        - https://sortiraparis.com/en/bar-nightlife/articles/296010-where-can-you-dance-for-free-outdoors-this-summer-in-paris
+        - https://www.salsavida.com/es/event/argentina/buenos-aires/friday-outdoor-salsa-and-bachata-social-at-parque-patricios/
+        - https://www.tickettailor.com/events/parkchata
+        - https://www.salsavida.com/event/massachusetts/cambridge/bachata-by-the-river-w-salsa-corner
+  "Kizomba":
+    - at: "Dance socials"
+      search: "kizomba social dance night"
+      sources:
+        - https://www.salsavida.com/dancepedia/kizomba-dance/
+        - https://www.portugal.com/activities-experiences/a-dancers-guide-to-lisbon-portugal-kizomba-bachata-salsa-swing-dance-and-more/
+    - at: "Latin clubs and bars"
+      search: "kizomba club night"
+      sources:
+        - https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html
+        - https://journals.openedition.org/remi/13584?lang=en
+        - https://global-dance-finder-astro.pages.dev/guides/kizomba-dancing-in-paris/
+    - at: "Festivals and congresses"
+      search: "kizomba festival"
+      sources:
+        - https://journals.openedition.org/remi/13584?lang=en
+        - https://www.salsavida.com/dancepedia/kizomba-dance/
+    - at: "Family and community parties"
+      where: "Angola and Angolan communities"
+      search: "Angolan party kizomba semba"
+      sources:
+        - https://en.wikipedia.org/wiki/Kizomba
+        - https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html
+        - https://www.salsavida.com/dancepedia/kizomba-dance/
+    - at: "Open-air dancing"
+      search: "kizomba open air dancing"
+      sources:
+        - https://en.wikipedia.org/wiki/Kizomba
+        - https://www.visitberlin.de/en/salsa-berlin
+        - https://sortiraparis.com/en/bar-nightlife/articles/296010-where-can-you-dance-for-free-outdoors-this-summer-in-paris
+    - at: "Competitions"
+      search: "kizomba dance competition"
+      sources:
+        - https://www.salsavida.com/news/euroson-latino-2026-results/
+        - https://www.salsavida.com/it/news/world-latin-dance-cup-2015-results/
+        - https://www.goandance.com/en/artist/651/nuno-nagyla
+        - https://www.goandance.com/en/artist/68/javi-y-belen
+  "Zouk":
+    - at: "Dance socials"
+      search: "brazilian zouk social dance"
+      sources:
+        - https://www.salsavida.com/?p=96413
+        - https://thebrazilianways.com/best-zouk-parties-sao-paulo/
+        - https://global-dance-finder-astro.pages.dev/guides/what-is-zouk-dancing/
+    - at: "Festivals and congresses"
+      search: "brazilian zouk congress festival marathon"
+      sources:
+        - https://events.zoukology.com/
+        - https://en.wikipedia.org/wiki/Brazilian_Zouk
+        - https://www.salsavida.com/?p=96413
+    - at: "Competitions"
+      search: "brazilian zouk jack and jill competition"
+      sources:
+        - https://www.brazilianzoukcouncil.com/rules/competitor-guide
+        - https://en.wikipedia.org/wiki/Brazilian_Zouk
+    - at: "Practice sessions"
+      where: "United States"
+      search: "Brazilian zouk practica"
+      sources:
+        - https://www.tickettailor.com/events/nellycaldeira/2526110
+        - https://www.eventbrite.com/e/omnizouk-oaklands-weekly-social-practica-for-brazilian-zouk-tickets-1621300817389
+        - https://www.meetup.com/duval-zouk-brazilian-zouk-dance-socials-in-jacksonville
+  "Mambo":
+    - at: "Dance socials"
+      search: "mambo salsa on2 social"
+      sources:
+        - https://global-dance-finder-astro.pages.dev/guides/salsa-dancing-in-new-york/
+        - https://www.salsavida.com/event/los-angeles/unified-on2-social/
+        - https://www.eventbrite.com/cc/funky-mambo-salsa-events-112929
+    - at: "Festivals and congresses"
+      search: "mambo salsa on2 festival congress"
+      sources:
+        - https://www.salsavida.com/event/italy/florence/firenze-mambo-congress/
+        - https://www.salsavida.com/guides/festivals/
+    - at: "Dance halls"
+      where: "Mexico City"
+      search: "salón de baile mambo danzón chachachá"
+      sources:
+        - https://www.nationalgeographic.com/travel/article/step-inside-one-of-the-last-of-mexico-citys-iconic-dance-halls
+        - https://www.mexicodesconocido.com.mx/california-dancing-club-ciudad-de-mexico.html
+    - at: "Competitions"
+      search: "american rhythm mambo ballroom competition"
+      sources:
+        - https://www.salsavida.com/dancepedia/mambo/
+        - https://en.wikipedia.org/wiki/List_of_DanceSport_dances
+    - at: "Ballroom socials"
+      where: "United States"
+      search: "ballroom social dance mambo cha-cha rumba"
+      sources:
+        - https://glenechopark.org/node/8949
+        - https://meetup.com/walnut-creek-ballroom-social-night/events/307189898
+  "Merengue":
+    - at: "Family and community parties"
+      search: "Dominican party merengue music dancing"
+      sources:
+        - https://www.salsavida.com/?p=77875
+        - https://dancewithmeusa.com/types-of-dances/merengue/
+        - https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162
+    - at: "Latin clubs and bars"
+      search: "latin night club merengue bachata salsa"
+      sources:
+        - https://www.salsavida.com/?p=77875
+        - https://www.ballroompages.com/dance-styles/merengue/
+        - https://www.salsavida.com/articles/latin-dances/
+    - at: "Music festivals and street parties"
+      where: "Dominican Republic"
+      search: "festival del merengue"
+      sources:
+        - https://visitdominicanrepublic.com/?p=4640
+        - https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162
+    - at: "Dance socials"
+      search: "latin dance social salsa bachata merengue"
+      sources:
+        - https://www.ballroompages.com/dance-styles/merengue/
+        - https://www.salsavida.com/?p=77875
+    - at: "Competitions"
+      search: "merengue dance competition"
+      sources:
+        - https://www.primerahora.com/entretenimiento/ph-mas-coge-calle/notas/anuncian-competencia-de-baile-en-el-carnaval-mabo/
+        - https://www.salsavida.com/salsa-news/world-latin-dance-cup-2014-results/
+        - https://www.salsavida.com/?p=50017
+  "Cha-Cha-Cha":
+    - at: "Dance socials"
+      search: "salsa on2 social cha cha"
+      sources:
+        - https://www.salsavida.com/salsa-dance-terms/cha-cha-cha/
+        - https://www.timeout.com/philadelphia/things-to-do/art-in-motion-march-salsa-social
+        - https://patch.com/pennsylvania/salisbury/ev--salsa-social-5
+    - at: "Dance halls"
+      where: "Mexico City"
+      search: "salón de baile chachachá danzón mambo"
+      sources:
+        - https://www.nationalgeographic.com/travel/article/step-inside-one-of-the-last-of-mexico-citys-iconic-dance-halls
+        - https://www.mexicodesconocido.com.mx/california-dancing-club-ciudad-de-mexico.html
+    - at: "Latin clubs and bars"
+      search: "salsa club night cha cha cha mambo"
+      sources:
+        - https://arthurmurraylive.com/salsa-club-101-the-basic-survival-stuff/
+        - https://stagebuddy.com/?p=85458
+        - https://business.google.com/v/torch-san-diego/016914998892867046109/64b4/_/lp/2370559468152267845/
+  "Son Cubano":
+    - at: "Live music houses"
+      where: "Cuba"
+      search: "casa de la trova son cubano live music dancing"
+      sources:
+        - https://www.salsavida.com/event/cuba/trinidad-cuba/casa-de-la-trova-live-cuban-music-dancing/
+        - https://www.salsavida.com/event/cuba/santiago-de-cuba/casa-de-la-trova-pepe-sanchez-live-cuban-music-dancing/
+    - at: "Festivals and congresses"
+      where: "Europe"
+      search: "son cubano dance festival"
+      sources:
+        - https://www.goandance.com/en/event/7522/son-na-ma-festival-4th-edition-october-2025
+        - https://www.salsavida.com/event/germany/frankfurt/cuba-te-llama-festival/
+        - https://www.salsavida.com/guides/festivals/
+    - at: "Latin clubs and bars"
+      where: "Dominican Republic"
+      search: "bailar son bares soneros"
+      sources:
+        - https://eldia.com.do/bailar-son-y-visitar-lugares-soneros-turismo-diferente-de-amantes-del-ritmo/
+        - https://elnuevodiario.com.do/el-son-no-se-va-morir/
+    - at: "Open-air dancing"
+      where: "Dominican Republic"
+      search: "bailar son al aire libre Bonyé Ruinas de San Francisco"
+      sources:
+        - https://eldinero.com.do/?p=86461
+        - https://acento.com.do/cultura/el-son-de-keka-rinconcito-de-nostalgia-y-cultura-9264119.html
+        - https://eldia.com.do/celebran-el-son-por-todo-lo-alto-en-santiago/
+  "Country Two-Step":
+    - at: "Country bars and honky-tonks"
+      search: "country two step dancing bar"
+      sources:
+        - https://www.ballroompages.com/dance-styles/country-two-step/
+        - https://gardenandgun.com/articles/boots-on-the-ground-a-two-steppers-guide-to-austin
+        - https://www.fredastaire.com/warren-nj/?p=7304
+    - at: "Country dance halls"
+      search: "two step dance hall live country music"
+      sources:
+        - https://www.yahoo.com/lifestyle/best-dance-halls-texas-where-204030171.html
+        - https://www.ballroompages.com/dance-styles/country-two-step/
+        - https://www.traveltexas.com/articles/post/dance-halls/
+    - at: "Country dance socials"
+      where: "United States"
+      search: "country western dance social two step lesson"
+      sources:
+        - https://www.meetup.com/eastvalleykickers/events/315769290/
+        - https://www.meetup.com/eastvalleykickers/
+        - https://www.ballroompages.com/dance-styles/country-two-step/
+        - https://www.meetup.com/stomptown/
+    - at: "Country dance festivals and competitions"
+      search: "country dance festival two step workshops competition"
+      sources:
+        - https://ucwdc.org/events/world-championships/event-info/
+        - https://calgarydancestampede.com/results/
+        - https://stompede.com/2007/StompedeProgram2007draft-web.pdf
+    - at: "Weddings"
+      search: "country two step wedding dance"
+      sources:
+        - https://www.ballroompages.com/dance-styles/country-two-step/
+    - at: "Country music festivals"
+      where: "United States"
+      search: "country music festival two-step dance floor"
+      sources:
+        - https://www.ticketfairy.com/blog/two-step-plazas-and-line-dance-floors-creating-dance-friendly-spaces-at-country-music-festivals
+        - https://countrydancingtonight.com/stagecoach-festival-the-honky-tonk-dancehall
+        - https://savingcountrymusic.com/honky-tonk-fest-embraces-austins-resurgent-two-step-culture/
+  "Triple Two-Step":
+    - at: "Country dance festivals and competitions"
+      search: "country dance festival triple two competition"
+      sources:
+        - https://ucwdc.org/competitors/partner-competition/styles-divisions/
+        - https://en.wikipedia.org/wiki/United_Country_Western_Dance_Council
+    - at: "Country dance socials"
+      where: "United States"
+      search: "country dance social triple two step"
+      sources:
+        - https://www.meetup.com/eastvalleykickers/
+        - https://www.fredastaire.com/warren-nj/?p=7304
+  "Country Waltz":
+    - at: "Country bars and honky-tonks"
+      search: "country waltz two step dancing bar"
+      sources:
+        - https://dancewithmeusa.com/differences-waltz-styles/
+        - https://countrydancingtonight.com/12-best-country-bars-and-venues-for-dancing-in-the-dallas-fort-worth-area
+        - https://www.timeout.com/austin/things-to-do/country-outing-tonight
+    - at: "Country dance halls"
+      where: "Texas"
+      search: "country waltz dance hall live country music"
+      sources:
+        - http://www.libraryofdance.org/dances/country/
+        - https://countrydancingtonight.com/12-best-country-bars-and-venues-for-dancing-in-the-dallas-fort-worth-area
+    - at: "Country dance socials"
+      where: "United States"
+      search: "country western dance social waltz two step lesson"
+      sources:
+        - https://www.meetup.com/eastvalleykickers/
+        - https://www.meetup.com/stomptown/
+        - https://www.fredastaire.com/warren-nj/?p=7304
+    - at: "Country dance festivals and competitions"
+      search: "country dance festival waltz workshops competition"
+      sources:
+        - https://ucwdc.org/competitors/partner-competition/styles-divisions/
+        - https://stompede.com/2007/StompedeProgram2007draft-web.pdf
+  "Country Cha-Cha":
+    - at: "Country bars and honky-tonks"
+      search: "cowboy cha cha country bar dancing lessons"
+      sources:
+        - https://countrydancingtonight.com/what-are-the-country-cha-cha-dances-how-are-they-different
+        - https://jubitz.com/ponderosa-lounge-country-bar/dance-lessons/
+    - at: "Country dance festivals and competitions"
+      search: "country dance festival cha cha workshops competition"
+      sources:
+        - https://ucwdc.org/competitors/partner-competition/styles-divisions/
+        - https://en.wikipedia.org/wiki/United_Country_Western_Dance_Council
+        - https://stompede.com/2007/StompedeProgram2007draft-web.pdf
+    - at: "Country dance socials"
+      where: "United States"
+      search: "country western social dance two-step cha cha"
+      sources:
+        - https://www.meetup.com/let-s-dance-treasure-valley/events/307271862
+        - https://www.meetup.com/EastValleyKickers/
+  "Country Swing":
+    - at: "Country bars and honky-tonks"
+      where: "United States"
+      search: "country swing dancing bar"
+      sources:
+        - https://collegian.com/?p=332330
+    - at: "Country dance halls"
+      where: "United States"
+      search: "country swing dance hall lessons open dancing"
+      sources:
+        - https://collegian.com/?p=332330
+        - https://www.meetup.com/scootin-boots-country-dancing-meetup/events/313904208
+    - at: "College country dance clubs"
+      where: "Western United States"
+      search: "college country swing dance club"
+      sources:
+        - https://news.gcu.edu/gcu-news/american-kids-wanna-dance-with-somebody/
+        - https://usustatesman.com/?p=22137853
+        - https://dailyutahchronicle.com/tag/swing-dancing/
+        - https://collegian.com/?p=332330
+    - at: "Country dance festivals and competitions"
+      search: "country swing dance competition"
+      sources:
+        - https://calgarydancestampede.com/results/
+        - https://ucwdc.org/events/world-championships/event-info/
+        - https://sclcenter.byu.edu/byusa-clubs/country-swing-dance-country-swing-dance-competition-2025-02-22
+  "Nightclub Two-Step":
+    - at: "Ballroom and studio dance parties"
+      where: "United States"
+      search: "ballroom social dance party nightclub two step"
+      sources:
+        - https://sites.google.com/site/chdanceclub/home/our-dance-parties
+        - https://sites.google.com/site/orlandoballroomdance/resources/music-videos/nightclub-two-step-what-is-it
+    - at: "Country dance socials"
+      where: "United States"
+      search: "country western dance social nightclub two step"
+      sources:
+        - https://www.meetup.com/eastvalleykickers/
+        - https://stompede.com/dancinginsf.html
+    - at: "Country dance festivals and competitions"
+      search: "country dance festival nightclub two step competition"
+      sources:
+        - https://ucwdc.org/competitors/partner-competition/styles-divisions/
+        - https://en.wikipedia.org/wiki/United_Country_Western_Dance_Council
+        - https://stompede.com/2007/StompedeProgram2007draft-web.pdf
+    - at: "Weddings"
+      search: "nightclub two step wedding first dance"
+      sources:
+        - https://www.bellaballroom.com/dance-lessons/social-dance/nightclub-two-step/
+        - https://godsballroom.com/learningcenter_nightclubtwostep.html
+  "Line Dance":
+    - at: "Country bars and honky-tonks"
+      search: "line dancing night country bar"
+      sources:
+        - https://en.wikipedia.org/wiki/Line_dance
+        - https://clevelandmagazine.com/articles/thirsty-cowboys-brings-cleveland-s-line-dancing-community-to-life
+        - https://www.timeout.com/los-angeles/things-to-do/where-to-go-line-dancing-around-la
+    - at: "Line dance clubs and classes"
+      search: "line dance club weekly class"
+      sources:
+        - https://en.wikipedia.org/wiki/Line_dance
+        - https://startsat60.com/media/from-country-halls-to-tiktok-why-line-dancing-is-having-its-moment-again
+    - at: "Line dance socials and club nights"
+      search: "line dance social night"
+      sources:
+        - https://huckmag.com/article/london-line-dance-queer-lgbtq-cxntry
+        - https://www.timeout.com/uk/nightlife/death-of-the-two-step-how-old-school-dancing-became-gen-zs-favourite-night-out
+        - https://www.nbcnews.com/news/nbcblk/tamia-line-dance-cultural-tradition-rcna189357
+    - at: "Line dance weekends and competitions"
+      search: "line dance weekend workshops social competition"
+      sources:
+        - https://www.tickettailor.com/events/mldcltd/2457465
+        - https://ucwdc.org/events/european-championships/event-info/
+        - https://ucwdc.org/competitors/start-dancing-with-ucwdc/
+    - at: "Weddings and family parties"
+      where: "United States"
+      search: "line dances for weddings and family reunions"
+      sources:
+        - https://www.nbcnews.com/news/nbcblk/tamia-line-dance-cultural-tradition-rcna189357
+        - https://www.bellaballroom.com/wedding-line-dances/
+        - https://www.lovetoknow.com/celebrations/weddings/wedding-line-dances
+    - at: "Country music festivals"
+      search: "country music festival line dancing"
+      sources:
+        - https://www.ticketfairy.com/blog/two-step-plazas-and-line-dance-floors-creating-dance-friendly-spaces-at-country-music-festivals
+        - https://countrydancingtonight.com/stagecoach-festival-the-honky-tonk-dancehall
+        - https://www.skiddle.com/news/all/The-Best-Country-Music-Festivals/57668/amp.html
+  "One-Step":
+    - at: "Ragtime and vintage tea dances"
+      where: "United States"
+      search: "ragtime tea dance"
+      sources:
+        - https://www.bouldercountyarts.org/node/14903
+        - https://findingconnecticut.com/?p=47910
 
-# The source says that Lindy Hop is a small part of the dancing there, so it is not listed.
-- event: Rockabilly weekends
-  dances: [Rockabilly Jive, Boogie Woogie]
-  source: {title: "Viva Las Vegas, told by a dancer", url: "https://www.vintageinn.ca/?p=5716", read: 2026-12-22}
-
-- event: Late nights after a swing dance
-  dances: [Slow Balboa]
-  source: {title: "Late Night Slow Bal Dance, Glen Echo Park", url: "https://glenechopark.org/node/4926", read: 2026-12-22}
-
-- event: Milongas (tango evenings)
-  dances: [Tango (Argentino), Vals, Milonga]
-  source: {title: "Playing Music for Milongas", url: "https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html", read: 2026-12-22}
-
-- event: Latin parties
-  dances: [Salsa, Bachata, Kizomba]
-  source: {title: "Latino Party, Dakar Latino Club", url: "https://www.salsavida.com/?p=40004", read: 2026-12-22}
-
-- event: Zouk nights
-  dances: [Zouk, Bachata, Kizomba]
-  source: {title: "Adam Zouk Night, Amsterdam, a room for each dance", url: "https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62", read: 2026-12-22}
-
-# "Foxtrot" at a social is the social Fox Trot. The East Coast Swing of the source is a deprecated value.
-- event: Ballroom socials
-  dances: [Slow Waltz, Viennese Waltz, Tango (Intl), Fox Trot, Quickstep, Rumba (Intl), Cha-Cha (Intl), Samba (Intl),
-           Mambo, Merengue, Bachata, Hustle, West Coast Swing]
-  source: {title: "Social dance, Glen Echo Park", url: "https://glenechopark.org/node/9322", read: 2026-12-22}
-
-- event: Mixed socials
-  dances: [Hustle, Salsa, West Coast Swing, Tango (Argentino)]
-  source: {title: "Friday Night Fever, New York", url: "https://www.steppingoutstudios.com/social-events1", read: 2026-12-22}
-
-# The source also names standard and Latin dances, but not which ones.
-- event: Discofox evenings
-  dances: [Discofox, West Coast Swing]
-  source: {title: "Open Dance, university of Kaiserslautern", url: "https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen", read: 2026-12-22}
-
-# Country Swing is the East Coast Swing of country halls.
-- event: Country dance nights
-  dances: [Country Two-Step, Nightclub Two-Step, Country Waltz, Country Swing, West Coast Swing, Line Dance]
-  source: {title: "Country Dancing Thursdays, Colvin Run", url: "https://www.ffxnow.com/?p=367280", read: 2026-12-22}
+sources:
+  http://galaband-stuttgart.de/: {title: "Galaband Delight, Stuttgart", read: 2026-12-23}
+  http://www.libraryofdance.org/dances/country/: {title: "Library of Dance: country dances", read: 2026-12-23}
+  http://www.lindycircle.com/history/laminu/: {title: "Laminu history (The Lindy Circle)", read: 2026-12-23}
+  http://www.swingplanit.com/index.php/event/bb-dancecamp6: {title: "BB-DanceCamp, SwingPlanit", read: 2026-12-23}
+  http://www.tejastango.com/faq_tango.html: {title: "Tango FAQ, Tejas Tango", read: 2026-12-23}
+  https://585mag.com/?p=12652: {title: "The Gatsby Gala, 585 magazine", read: 2026-12-23}
+  https://a-live.at/musik/standardtaenze.html: {title: "a-live.at, Standardtänze", read: 2026-12-23}
+  https://aarhuslindyhoppers.nemtilmeld.dk/163: {title: "Blues weekend, Aarhus Lindy Hoppers", read: 2026-12-23}
+  https://acento.com.do/cultura/el-son-de-keka-rinconcito-de-nostalgia-y-cultura-9264119.html: {title: "Acento: El Son de Keka", read: 2026-12-23}
+  https://arthurmurraylive.com/salsa-club-101-the-basic-survival-stuff/: {title: "Arthur Murray Live: Salsa Club 101", read: 2026-12-23}
+  https://artsci.washington.edu/news/2023-06/love-hustle: {title: "Love of Hustle, University of Washington College of Arts & Sciences", read: 2026-12-23}
+  https://atomicballroom.com/lessons/dance-styles/paso-doble: {title: "Atomic Ballroom: Paso Doble", read: 2026-12-23}
+  https://atomicballroom.com/shagsummercamp/: {title: "Shag Summer Camp (Atomic Ballroom)", read: 2026-12-23}
+  https://baloosband.com/blog/pasodobles-famosos-historia: {title: "Baloo's Band, Pasodobles famosos", read: 2026-12-23}
+  https://bcn.shag.cat/: {title: "Barcelona Shag Festival", read: 2026-12-23}
+  https://bcn.shag.cat/booklet_bsf26/: {title: "Festival booklet (Barcelona Shag Festival)", read: 2026-12-23}
+  https://bigappleballroom.com/guides/social-dancing/do-the-hustle: {title: "Do the Hustle, Big Apple Ballroom", read: 2026-12-23}
+  https://bluebonnet.coop/everybodys-happy-welcome-another-polka-weekend: {title: "Another polka weekend, Bluebonnet Electric Cooperative", read: 2026-12-23}
+  https://bluenotesd.com/events/blues-workshop-weekend-with-kenneth-shipp/: {title: "Blues Workshop Weekend with Kenneth Shipp, Blue Note San Diego", read: 2026-12-23}
+  https://bluescal.com/: {title: "BluesCal, blues exchange calendar", read: 2026-12-23}
+  https://bluesunionboston.com/2018/12/thursday-january-3-2019/: {title: "Thursday, January 3, 2019, Blues Union Boston", read: 2026-12-23}
+  https://boogietanzen.de/events/category/boogie: {title: "Boogietanzen, calendar of boogie events", read: 2026-12-23}
+  https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html: {title: "Playing Music for Milongas, Tejas Tango DJ book", read: 2026-12-23}
+  https://burningriverblues.wixsite.com/dance/leb: {title: "Lake Effect Blues Weekend", read: 2026-12-23}
+  https://business.google.com/v/torch-san-diego/016914998892867046109/64b4/_/lp/2370559468152267845/: {title: "Torch San Diego: Golden Salsa Bachata Fridays", read: 2026-12-23}
+  https://calbalclassic.com/?p=244258: {title: "2026 Competitions (California Balboa Classic)", read: 2026-12-23}
+  https://calgarydancestampede.com/results/: {title: "Calgary Dance Stampede: results", read: 2026-12-23}
+  https://capitalblues.org/: {title: "Capital Blues, Washington DC", read: 2026-12-23}
+  https://capitalblues.org/category/workshops/: {title: "Workshops, Capital Blues", read: 2026-12-23}
+  https://chicago75.se/evenemang/blues-workshop-the-blue-room---blues-nite: {title: "Blues Workshop & The Blue Room - Blues Nite, Chicago Stockholm", read: 2026-12-23}
+  https://clevelandmagazine.com/articles/thirsty-cowboys-brings-cleveland-s-line-dancing-community-to-life: {title: "Cleveland Magazine: Thirsty Cowboys", read: 2026-12-23}
+  https://collegian.com/?p=332330: {title: "The Rocky Mountain Collegian: country swing", read: 2026-12-23}
+  https://colombia.travel/en/cali/salsa-in-cali: {title: "Salsa in Cali (Colombia Travel)", read: 2026-12-23}
+  https://competitiveshaggers.org: {title: "Competitive Shaggers Association", read: 2026-12-23}
+  https://countrydancingtonight.com/12-best-country-bars-and-venues-for-dancing-in-the-dallas-fort-worth-area: {title: "12 best country bars and venues for dancing in the Dallas/Fort Worth area, Country Dancing Tonight", read: 2026-12-23}
+  https://countrydancingtonight.com/stagecoach-festival-the-honky-tonk-dancehall: {title: "Country Dancing Tonight: the Honkytonk Dancehall at Stagecoach", read: 2026-12-23}
+  https://countrydancingtonight.com/what-are-the-country-cha-cha-dances-how-are-they-different: {title: "Country Dancing Tonight: the country cha cha dances", read: 2026-12-23}
+  https://curbarchive.sjmc.wisc.edu/2017/accordion-to-history: {title: "Accordion to History, Curb magazine, University of Wisconsin", read: 2026-12-23}
+  https://dailyutahchronicle.com/tag/swing-dancing/: {title: "The Daily Utah Chronicle: swing dancing", read: 2026-12-23}
+  https://dancebreak.stanford.edu/info/local: {title: "Stanford Dancebreak: local dance events", read: 2026-12-23}
+  https://dancersgroup.org/2019/07/swing-dance-lives-on-in-the-bay-area/: {title: "Swing dance lives on in the Bay Area (Dancers' Group)", read: 2026-12-23}
+  https://danceseekers.com/dance/funky-butt: {title: "Funky Butt, Dance Seekers", read: 2026-12-23}
+  https://dancespirit.com/tap-jam-how-to/: {title: "Experts break down the tap jam (Dance Spirit)", read: 2026-12-23}
+  https://dancetheblues.com.au/about.php: {title: "About, Dance the Blues", read: 2026-12-23}
+  https://danceus.org/events/swing/swing-dance-festivals-worldwide: {title: "Swing dance festivals and exchanges worldwide (DanceUs)", read: 2026-12-23}
+  https://dancewithmeusa.com/differences-waltz-styles/: {title: "Dance With Me: differences between waltz styles", read: 2026-12-23}
+  https://dancewithmeusa.com/types-of-dances/foxtrot/: {title: "Foxtrot, Dance With Me", read: 2026-12-23}
+  https://dancewithmeusa.com/types-of-dances/merengue/: {title: "Merengue (Dance With Me)", read: 2026-12-23}
+  https://dancingevents.de/meineevents.php?cid=151&link=: {title: "Vintage Club, dancingevents.de", read: 2026-12-23}
+  https://danseparaplyen.azurewebsites.net/events/blues-taster-class-and-social-dance/: {title: "Blues taster class and social dance, DanseParaplyen Aarhus", read: 2026-12-23}
+  https://de.wikibooks.org/wiki/Umgangsformen:_Ball:_Tanzen: {title: "Wikibooks, Umgangsformen: Ball: Tanzen", read: 2026-12-23}
+  https://de.wikipedia.org/wiki/Discofox: {title: "Discofox, German Wikipedia", read: 2026-12-23}
+  https://delta.dance/2015/01/paso-doble-spanish-dance-france/: {title: "Delta.dance: Paso Doble", read: 2026-12-23}
+  https://discoversouthcarolina.com/articles/love-to-dance-the-shag-heres-where-to-go: {title: "Love to Dance the Shag? Here's Where to Go, Discover South Carolina", read: 2026-12-23}
+  https://dublininquirer.com/how-to-dance-the-blues-on-thomas-street: {title: "How to Dance the Blues on Thomas Street, Dublin Inquirer", read: 2026-12-23}
+  https://duetdancestudio.squarespace.com/blog-dance-lessons-chicago/popular-dances-at-weddings: {title: "Duet Dance Studio: popular dances at weddings", read: 2026-12-23}
+  https://edibleaustin.com/?p=4086: {title: "Edible Austin, on Texas Czech church picnics", read: 2026-12-23}
+  https://edinbop.co.uk/: {title: "Edinbop (Edinburgh Balboa group)", read: 2026-12-23}
+  https://eldia.com.do/bailar-son-y-visitar-lugares-soneros-turismo-diferente-de-amantes-del-ritmo/: {title: "Bailar son y visitar lugares soneros (El Dia)", read: 2026-12-23}
+  https://eldia.com.do/celebran-el-son-por-todo-lo-alto-en-santiago/: {title: "El Día: Celebran el son por todo lo alto en Santiago", read: 2026-12-23}
+  https://eldinero.com.do/?p=86461: {title: "elDinero: Bonyé at the Ruinas de San Francisco", read: 2026-12-23}
+  https://electroswingthing.com/shuffledancepl/: {title: "ShuffleDance.pl, Electro Swing Thing", read: 2026-12-23}
+  https://elmayer.at/en/balls/elmayer-kraenzchen: {title: "Elmayer Kränzchen", read: 2026-12-23}
+  https://elmayer.at/en/dance-lessons/ball-express-courses: {title: "Ball Express Courses, Elmayer dance school, Vienna", read: 2026-12-23}
+  https://elnuevodiario.com.do/el-son-no-se-va-morir/: {title: "El son no se va a morir (El Nuevo Diario)", read: 2026-12-23}
+  https://elsaltodiario.com/musica/la-misma-cancion-de-todos-los-veranos: {title: "El Salto: La misma canción de todos los veranos", read: 2026-12-23}
+  https://en.lot.wien/event-details/blues-fever-festival-struttin: {title: "Blues Fever Festival - Struttin', Das LOT", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Argentine_tango: {title: "Argentine tango, Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Bachata_(dance): {title: "Bachata (dance) (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Balboa_(dance): {title: "Balboa (dance) (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Balfolk: {title: "Balfolk, Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Boogie-woogie_(dance): {title: "Boogie-woogie (dance), Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Brazilian_Zouk: {title: "Brazilian Zouk (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Charleston_(dance): {title: "Charleston (dance) (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Foxtrot: {title: "Wikipedia: Foxtrot", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Kizomba: {title: "Kizomba (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/LaTasha_Barnes: {title: "LaTasha Barnes, Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Lindy_Hop: {title: "Lindy Hop (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Line_dance: {title: "Wikipedia: Line dance", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/List_of_DanceSport_dances: {title: "Wikipedia: List of DanceSport dances", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Milonga_(dance_event): {title: "Milonga (dance event), Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/National_Polka_Festival: {title: "National Polka Festival, Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Pasodoble: {title: "Wikipedia, Pasodoble", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Polka: {title: "Polka, Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Practica_(event): {title: "Practica (event), Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Quickstep: {title: "Wikipedia: Quickstep", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Salsa_(dance): {title: "Salsa (dance) (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Salsa_congress: {title: "Salsa congress (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Samba_(ballroom_dance): {title: "Wikipedia: Samba (ballroom dance)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Shim_Sham: {title: "Shim Sham (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Tanda_(milonga): {title: "Tanda (milonga), Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Tap_dance: {title: "Tap dance (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/United_Country_Western_Dance_Council: {title: "United Country Western Dance Council, Wikipedia", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/Viennese_waltz: {title: "Wikipedia: Viennese waltz", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/World_tango_dance_tournament: {title: "World tango dance tournament, Wikipedia", read: 2026-12-23}
+  https://encshagclub.com/what-to-wear-and-what-to-expect-at-your-first-shag-dance-night/: {title: "Your First Shag Dance Night, Eastern NC Shag Club", read: 2026-12-23}
+  https://entertainer-marco.de/musik-zum-tanzcafe-hamm/: {title: "Entertainer Marco, Tanzcafé Hamm", read: 2026-12-23}
+  https://europe.ilhc.com/?p=70: {title: "Competitions (ILHC Europe)", read: 2026-12-23}
+  https://events.humanitix.com/2025-blues-dance-festival-auckland: {title: "2025 Blues Dance Festival Auckland", read: 2026-12-23}
+  https://events.humanitix.com/wcs-mix-melbourne-modern-swing-social: {title: "WCS Mix Melbourne, Humanitix", read: 2026-12-23}
+  https://events.zoukology.com/: {title: "Global Event Calendar (Zoukology)", read: 2026-12-23}
+  https://facingsouth.org/2001/01/shag-dancing: {title: "Shag Dancing, Facing South", read: 2026-12-23}
+  https://findingconnecticut.com/?p=47910: {title: "Ragtime tea dance set for June 1 at Weston History & Culture Center, Finding Connecticut", read: 2026-12-23}
+  https://form.jotform.com/253256713203147: {title: "Tapology All Tap Competition 2026, entry form", read: 2026-12-23}
+  https://gardenandgun.com/articles/boots-on-the-ground-a-two-steppers-guide-to-austin: {title: "Garden & Gun: a two-stepper's guide to Austin", read: 2026-12-23}
+  https://gardenandgun.com/step-into-the-world-of-the-carolina-shag: {title: "Step Into the World of the Carolina Shag, Garden & Gun", read: 2026-12-23}
+  https://glenechopark.org/node/7714: {title: "Balboa dance at Glen Echo Park (Gottaswing)", read: 2026-12-23}
+  https://glenechopark.org/node/8949: {title: "Glen Echo Park (Maryland): ballroom social dance", read: 2026-12-23}
+  https://glenechopark.org/node/8992: {title: "DC Lindy Exchange 2026, late night dance, Glen Echo Park", read: 2026-12-23}
+  https://global-dance-finder-astro.pages.dev/guides/best-cities-for-bachata-in-latin-america/: {title: "Best Cities for Bachata in Latin America (Global Dance Finder)", read: 2026-12-23}
+  https://global-dance-finder-astro.pages.dev/guides/kizomba-dancing-in-paris/: {title: "Kizomba Dancing in Paris (Global Dance Finder)", read: 2026-12-23}
+  https://global-dance-finder-astro.pages.dev/guides/salsa-dancing-in-new-york/: {title: "Salsa Dancing in New York City (Global Dance Finder)", read: 2026-12-23}
+  https://global-dance-finder-astro.pages.dev/guides/what-is-zouk-dancing/: {title: "What Is Zouk? (Global Dance Finder)", read: 2026-12-23}
+  https://godsballroom.com/learningcenter_nightclubtwostep.html: {title: "God's Ballroom: The Nightclub Two Step", read: 2026-12-23}
+  https://gottaswing.com/?p=4470: {title: "St. Louis Shag workshop at Glen Echo Park (Gottaswing)", read: 2026-12-23}
+  https://groups.google.com/g/mocca/c/kr-GGc5du40: {title: "CaMiCandó 2009, MoCCA group", read: 2026-12-23}
+  https://happeningnext.com/event/deep-in-the-blues-w-damon-andamp-kelsy-stone-aug-15-16-eid1ef0l316hs6a: {title: "Deep in the Blues with Damon & Kelsy Stone", read: 2026-12-23}
+  https://happeningnext.com/event/st-louis-shag-special-eid3a0bxjasci: {title: "St Louis Shag Special, London (Happening Next)", read: 2026-12-23}
+  https://happeningnext.com/event/the-shag-thing-2025-eid3a0cjeki3f: {title: "The Shag Thing 2025, Oslo (Happening Next)", read: 2026-12-23}
+  https://history.socialswing.blog/en/dances/blues: {title: "Blues dance, Social Swing history", read: 2026-12-23}
+  https://hochschulsport.rwth-aachen.de/cms/hsz/events/galaball/~kfmu/vorbereitungstanzkurse/?lidx=1: {title: "RWTH Aachen, preparatory courses for the gala ball", read: 2026-12-23}
+  https://huckmag.com/article/london-line-dance-queer-lgbtq-cxntry: {title: "Huck: London's queer line dance", read: 2026-12-23}
+  https://ich.unesco.org/en/RL/dominican-bachata-01514: {title: "Dominican Bachata (UNESCO)", read: 2026-12-23}
+  https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162: {title: "Merengue in the Dominican Republic (UNESCO)", read: 2026-12-23}
+  https://ilhc.com/competitions/: {title: "Competitions (International Lindy Hop Championships)", read: 2026-12-23}
+  https://journals.openedition.org/remi/13584?lang=en: {title: "Article on kizomba, Revue europeenne des migrations internationales", read: 2026-12-23}
+  https://jubitz.com/ponderosa-lounge-country-bar/dance-lessons/: {title: "Ponderosa Lounge, Portland: dance lessons", read: 2026-12-23}
+  https://lepetitjournal.com/san-francisco/communaute/nuit-musee-alliance-francaise-san-francisco-heure-annees-folles-454918: {title: "La Nuit au Musée, Alliance Française de San Francisco, Le Petit Journal", read: 2026-12-23}
+  https://lindyfocus.squarespace.com/competitions: {title: "Competitions (Lindy Focus)", read: 2026-12-23}
+  https://mailman.mit.edu/pipermail/tango-l/2008-November/009337.html: {title: "The Canyengue style, Tango-L mailing list", read: 2026-12-23}
+  https://makingascene.org/?p=6705: {title: "Making a Scene, article on blues dancing", read: 2026-12-23}
+  https://meetup.com/walnut-creek-ballroom-social-night/events/307189898: {title: "Walnut Creek Ballroom Social Night (California)", read: 2026-12-23}
+  https://mynaturalwedding.com/es/tradiciones-bodas-espanolas/: {title: "My Natural Wedding, Tradiciones nupciales españolas", read: 2026-12-23}
+  https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2: {title: "The history of authentic jazz dance, part 2 (National Jazz Archive, UK)", read: 2026-12-23}
+  https://news.gcu.edu/gcu-news/american-kids-wanna-dance-with-somebody/: {title: "Grand Canyon University News: American Kids club", read: 2026-12-23}
+  https://nowtoronto.com/event/toronto-international-tap-dance-festival/: {title: "Toronto International Tap Dance Festival (NOW Toronto)", read: 2026-12-23}
+  https://nwdance.net/events/classes-workshops-413-243/: {title: "Ballroomin' Blues: The Savoy Walk, Northwest Dance", read: 2026-12-23}
+  https://ouvibrer.fr/soirees/west-coast-swing: {title: "Soirées West Coast Swing en France, Ouvibrer", read: 2026-12-23}
+  https://parkways.seattle.gov/2025/05/20/dancing-til-dusk-2025-schedule/: {title: "Dancing til Dusk 2025 schedule, Seattle Parks", read: 2026-12-23}
+  https://patch.com/california/mountainview/bp--foxtrot-dancing-to-the-great-american-songbook: {title: "Foxtrot: Dancing to the Great American Songbook, Patch", read: 2026-12-23}
+  https://patch.com/pennsylvania/salisbury/ev--salsa-social-5: {title: "Salsa Social (Patch, Pennsylvania)", read: 2026-12-23}
+  https://pdxblues.com/tuesday-blues: {title: "Tuesday Blues, Portland Blues & Jazz Dance Society", read: 2026-12-23}
+  https://playsport.com/thelindycircle_ag_a0ded134: {title: "The Lindy Circle, London (Playsport listing)", read: 2026-12-23}
+  https://roadstraveled.com/polka-festivals-a-sure-sign-of-spring/: {title: "Polka Festivals: a Sure Sign of Spring, Roads Traveled", read: 2026-12-23}
+  https://roughdraftatlanta.com/2018/03/30/dancing-the-shag/: {title: "Dancing the Shag, Rough Draft Atlanta", read: 2026-12-23}
+  https://savingcountrymusic.com/honky-tonk-fest-embraces-austins-resurgent-two-step-culture/: {title: "Saving Country Music: Honky Tonk Fest embraces Austin's two-step culture", read: 2026-12-23}
+  https://sclcenter.byu.edu/byusa-clubs/country-swing-dance-country-swing-dance-competition-2025-02-22: {title: "BYU: Country Swing Dance Competition", read: 2026-12-23}
+  https://sites.google.com/site/chdanceclub/home/our-dance-parties: {title: "Chautauqua Hall Dance Club: our dance parties", read: 2026-12-23}
+  https://sites.google.com/site/orlandoballroomdance/resources/music-videos/nightclub-two-step-what-is-it: {title: "Orlando Ballroom Dance: what is Nightclub Two-Step", read: 2026-12-23}
+  https://sites.google.com/vanswingsociety.ca/vanswingsociety/vancouver-balboa-mini-fest: {title: "Vancouver Balboa Mini Fest (Vancouver Swing Society)", read: 2026-12-23}
+  https://socialdance.stanford.edu/syllabi/ballroom.html: {title: "Stanford: ballroom dances", read: 2026-12-23}
+  https://sortiraparis.com/en/bar-nightlife/articles/296010-where-can-you-dance-for-free-outdoors-this-summer-in-paris: {title: "Sortiraparis: Where can you dance for free outdoors this summer in Paris?", read: 2026-12-23}
+  https://stagebuddy.com/?p=85458: {title: "StageBuddy: Club Cache (New York)", read: 2026-12-23}
+  https://startsat60.com/media/from-country-halls-to-tiktok-why-line-dancing-is-having-its-moment-again: {title: "Starts at 60: why line dancing is having its moment again", read: 2026-12-23}
+  https://steelcityblues.com/wp-content/uploads/2020/03/Printable-SCB2020-Class-Schedule.pdf: {title: "Steel City Blues 2020 class schedule", read: 2026-12-23}
+  https://stompede.com/2007/StompedeProgram2007draft-web.pdf: {title: "Sundance Stompede 2007 programme, San Francisco", read: 2026-12-23}
+  https://stompede.com/dancinginsf.html: {title: "Sundance Stompede: dancing in San Francisco", read: 2026-12-23}
+  https://swc-esslingen.de/events/breitensport-freies-tanzen/: {title: "Schwarz-Weiß-Club Esslingen, Breitensport Freies Tanzen", read: 2026-12-23}
+  https://swedishswing.se/1392-2/: {title: "Moonglow (Swedish Swing Society)", read: 2026-12-23}
+  https://swingpatrol.com/sydney/?p=3188: {title: "Swing Patrol Sydney workshop", read: 2026-12-23}
+  https://swingyoulater.com/festivals/cambridge-lindy-exchange9: {title: "Cambridge Lindy Exchange 2026, Swing You Later", read: 2026-12-23}
+  https://swingyoulater.com/festivals/flower-city-swing-blues-exchange: {title: "Flower City Swing & Blues Exchange, Swing You Later", read: 2026-12-23}
+  https://swingyoulater.com/festivals/shag-summer-camp2: {title: "Shag Summer Camp 2026 (Swing You Later)", read: 2026-12-23}
+  https://swingyoulater.com/festivals/vienna-balboa-laminu-experience8: {title: "Vienna Balboa & Laminu Experience (Swing You Later)", read: 2026-12-23}
+  https://syncopatedtimes.com/blues-dancing-a-mississippi-misappropriation/: {title: "Blues Dancing: A Mississippi Misappropriation, The Syncopated Times", read: 2026-12-23}
+  https://syncopatedtimes.com/more-swing-please-were-british/: {title: "More swing please, we're British (The Syncopated Times)", read: 2026-12-23}
+  https://syncopatedtimes.com/river-city-mess-around-celebrates-st-louis-jazz-and-dance-styles/: {title: "River City Mess Around celebrates St. Louis jazz and dance styles (The Syncopated Times)", read: 2026-12-23}
+  https://tango-portal.pages.dev/events/stage-de-tango-canyengue-et-de-milonga-2026-2/: {title: "Stage de Tango Canyengue et de Milonga, Tango Portal", read: 2026-12-23}
+  https://tangoba.org/wp-content/uploads/2026/04/Regulations-BUENOS-AIRES-CITY-DANCE-CHAMPIONSHIP-2026.docx-1.pdf: {title: "Regulations, Buenos Aires City Dance Championship 2026", read: 2026-12-23}
+  https://tangoboise.squarespace.com/beginners-faq: {title: "Beginner's FAQ, Tango Boise", read: 2026-12-23}
+  https://tangofestivals.pages.dev/blog/festival-or-marathon: {title: "Festival or marathon, Tango Festivals blog", read: 2026-12-23}
+  https://tangousachampionship.com/group/rules: {title: "Rules, Tango USA Championship", read: 2026-12-23}
+  https://tangoverkstan.se/static/qtf2011/en/workshops.html: {title: "Workshops, Stockholm International Queer Tango Festival 2011", read: 2026-12-23}
+  https://tanzclub-konstanz.de/walzer-workshop-und-uebungsabend-14-02-2026: {title: "Tanzclub Konstanz, Walzer-Workshop und Übungsabend", read: 2026-12-23}
+  https://tanzzentrum-dresden.de/tanzkurse/gesellschaftstanz/: {title: "Tanzzentrum Dresden, Gesellschaftstanz", read: 2026-12-23}
+  https://tap-jam.squarespace.com/about-us: {title: "About us (London Tap Jam)", read: 2026-12-23}
+  https://thebluesjoint.dance/calendar/: {title: "The Blues Joint, calendar", read: 2026-12-23}
+  https://thebrazilianways.com/best-zouk-parties-sao-paulo/: {title: "Where to Dance Brazilian Zouk in Sao Paulo (The Brazilian Ways)", read: 2026-12-23}
+  https://ucwdc.org/competitors/partner-competition/styles-divisions/: {title: "Styles & Divisions, United Country Western Dance Council", read: 2026-12-23}
+  https://ucwdc.org/competitors/start-dancing-with-ucwdc/: {title: "UCWDC: start dancing", read: 2026-12-23}
+  https://ucwdc.org/events/european-championships/event-info/: {title: "UCWDC European Championships: event info", read: 2026-12-23}
+  https://ucwdc.org/events/world-championships/event-info/: {title: "UCWDC World Championships: event info", read: 2026-12-23}
+  https://udansa.com/de/tanz-ratgeber/discofox/discofox-musik-praxis/discofox-party-finden-events-locations: {title: "Finding a Discofox party, Udansa", read: 2026-12-23}
+  https://udansa.com/en/dance-guide/ball-season-your-guide-to-glamorous-nights/learn-ballroom-dancing-and-master-floor-etiquette/classic-ballroom-dances: {title: "udansa, classic ballroom dances", read: 2026-12-23}
+  https://usustatesman.com/?p=22137853: {title: "The Utah Statesman: Country Swing Club", read: 2026-12-23}
+  https://vanmag.com/?p=50362: {title: "Dance with strangers at Robson Square, Vancouver Magazine", read: 2026-12-23}
+  https://via.tt.se/pressmeddelande/3722542/svenska-dansare-vinner-varldscupen-i-boogie-woogie?publisherId=3236284: {title: "Swedish dancers win the Boogie Woogie World Cup, Swedish federation press release", read: 2026-12-23}
+  https://viennawurstelstand.com/article/where-to-get-your-electro-swing-and-lindy-hopold-school-swing-fix-in-vienna/: {title: "Where to get your electro swing fix in Vienna, Vienna Würstelstand", read: 2026-12-23}
+  https://vienneseball.org/Attending.htm: {title: "Attending a Viennese ball, vienneseball.org", read: 2026-12-23}
+  https://vienneseball.org/Waltzing.htm: {title: "vienneseball.org: Waltzing", read: 2026-12-23}
+  https://visitdominicanrepublic.com/?p=4640: {title: "Festivals and Events (Dominican Republic tourism)", read: 2026-12-23}
+  https://visitpittsboro.com/event/8-week-electro-swing-series/2026-03-26/: {title: "8 Week Electro Swing Series, Visit Pittsboro", read: 2026-12-23}
+  https://wamc.org/community-calendar/event/ballroom-dancing-14-03-2025-10-05-20: {title: "WAMC community calendar: Ballroom Dancing, USA Dance", read: 2026-12-23}
+  https://want2jive.co.uk/index.php/classes-courses-hops: {title: "Want2jive, Classes Courses and Hops", read: 2026-12-23}
+  https://wrrc.dance/rules/boogie-woogie-rules/: {title: "Boogie Woogie Rules, WRRC", read: 2026-12-23}
+  https://www.airswing.se/workshop-solo-blues-struttin-29-30-3/: {title: "Workshop: Solo Blues + Struttin', Linköping Air Swing", read: 2026-12-23}
+  https://www.altaonline.com/dispatches/a63012241/switching-it-up-with-west-coast-swing/: {title: "Switching It Up with West Coast Swing, Alta", read: 2026-12-23}
+  https://www.areyoudancing.com/dance-event/736787: {title: "Leamington Dance Centre, Practice Night (UK)", read: 2026-12-23}
+  https://www.areyoudancing.com/dance-event/804643/: {title: "Roberts Dance School, Ballroom & Latin Open Practice (UK)", read: 2026-12-23}
+  https://www.areyoudancing.com/dance-events/ballroom/blackpool: {title: "AreYouDancing: ballroom events around Blackpool", read: 2026-12-23}
+  https://www.areyoudancing.com/dance-events/ballroom/london-w: {title: "Ballroom dance events London W, Are You Dancing", read: 2026-12-23}
+  https://www.areyoudancing.com/dance-events/ballroom/nottinghamshire: {title: "Ballroom dance events Nottinghamshire, Are You Dancing", read: 2026-12-23}
+  https://www.areyoudancing.com/dance-events/ballroom/tower-hamlets/: {title: "AreYouDancing: ballroom events in and around Tower Hamlets", read: 2026-12-23}
+  https://www.bagelandblues.com/classes: {title: "Classes, Bagel and Blues", read: 2026-12-23}
+  https://www.ballroompages.com/dance-styles/country-two-step/: {title: "Ballroom Pages: Country Two Step", read: 2026-12-23}
+  https://www.ballroompages.com/dance-styles/hustle/: {title: "Hustle Dance Guide, Ballroom Pages", read: 2026-12-23}
+  https://www.ballroompages.com/dance-styles/merengue/: {title: "Merengue (Ballroom Pages)", read: 2026-12-23}
+  https://www.bayshoreblues.com/event-details-registration/juke-joint-blues-dance-foundations-6-week-progressive-series-oakland: {title: "Juke Joint Blues Dance Foundations, Bayshore Blues", read: 2026-12-23}
+  https://www.bellaballroom.com/dance-lessons/social-dance/nightclub-two-step/: {title: "Bella Ballroom: Nightclub Two Step", read: 2026-12-23}
+  https://www.bellaballroom.com/wedding-line-dances/: {title: "Wedding Line Dances, Bella Ballroom", read: 2026-12-23}
+  https://www.berlin.de/en/tickets/miscellaneous/tanzveranstaltungen-im-theater-hellersdorf/2026-12-10-tanzveranstaltungen-im-theater-hellersdorf-tanztee-mit-kaffee-und-kuchen-e27e6c5a-d79a-4550-86c0-207a0a9b0ed1/: {title: "Berlin.de: dance events at Theater Hellersdorf", read: 2026-12-23}
+  https://www.bluescentral.org/class-partnerships/: {title: "Classes with Urbana Park District, bluesCENTRAL", read: 2026-12-23}
+  https://www.bluesdancenewyork.com/events: {title: "Events, Blues Dance New York", read: 2026-12-23}
+  https://www.bluesfever.eu/competitions/: {title: "Competitions, Blues Fever Festival", read: 2026-12-23}
+  https://www.boogie-baeren.de/eventleser/discofox-boogie-uebungsabend-dezember-2026: {title: "Boogie meets Discofox, Boogie-Bären München", read: 2026-12-23}
+  https://www.boogie-baeren.de/eventleser/swing-boogie-uebungsabend-juli-2026: {title: "Swing and Boogie practice evening, Boogie-Bären München", read: 2026-12-23}
+  https://www.bostonglobe.com/2026/07/30/arts/boston-tap-party-feet-keep-beat-somerville/: {title: "Boston Tap Party (The Boston Globe)", read: 2026-12-23}
+  https://www.bouldercountyarts.org/node/14903: {title: "Ballroom Dancing to Live Music, Boulder County Arts Alliance", read: 2026-12-23}
+  https://www.brazilianzoukcouncil.com/rules/competitor-guide: {title: "Competitor Guide (Brazilian Zouk Dance Council)", read: 2026-12-23}
+  https://www.carolinashagclub.org/about-2: {title: "Carolina Shag Club, Greenville", read: 2026-12-23}
+  https://www.centralpark.com/events/dance-is-life-season-finale/: {title: "Dance Is Life season finale, centralpark.com", read: 2026-12-23}
+  https://www.dance-enthusiast.com/features/impressions-reviews/view/Jazz-Continuum-Black-Created-Dance-Music-Black-Created-Dance-Music-The-Joyce-La-Tasha-Barnes-: {title: "LaTasha Barnes Presents The Jazz Continuum at The Joyce Theater, The Dance Enthusiast", read: 2026-12-23}
+  https://www.danceus.org/event/177994677578116/swiss-boogie-weekend-zrich-switzerland/: {title: "Swiss Boogie Weekend, danceus.org", read: 2026-12-23}
+  https://www.danceus.org/event/17799473124578/savoy-jazz-jam-watford-united-kingdom/: {title: "Savoy Jazz Jam, Watford (DanceUs)", read: 2026-12-23}
+  https://www.danceus.org/event/177994754930216/rock-that-swing-festival-munich-germany/: {title: "Rock That Swing Festival, danceus.org", read: 2026-12-23}
+  https://www.dancingevents.de/: {title: "Dancingevents, German dance calendar", read: 2026-12-23}
+  https://www.danspapers.com/2025/01/swing-46-still-hops-nyc: {title: "Swing 46 still hops in NYC, Dan's Papers", read: 2026-12-23}
+  https://www.denik.cz/cesko/tanecplessezona/: {title: "Plesová sezona začíná, Deník.cz", read: 2026-12-23}
+  https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html: {title: "Kizomba: das festas de quintal para as discotecas da moda (Diario de Noticias)", read: 2026-12-23}
+  https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_152782.html: {title: "City of Dortmund: Tanzcafé", read: 2026-12-23}
+  https://www.eventbrite.com/cc/funky-mambo-salsa-events-112929: {title: "Funky Mambo (Eventbrite)", read: 2026-12-23}
+  https://www.eventbrite.com/e/omnizouk-oaklands-weekly-social-practica-for-brazilian-zouk-tickets-1621300817389: {title: "OmniZouk: Oakland's Weekly Social & Practica for Brazilian Zouk", read: 2026-12-23}
+  https://www.exploredance.com/article.htm?id=2774: {title: "International Hustle and Salsa Festival 2009, ExploreDance", read: 2026-12-23}
+  https://www.fox-hohensyburg.de/das-fox: {title: "FOX Hohensyburg, Dortmund", read: 2026-12-23}
+  https://www.fredastaire.com/warren-nj/?p=7304: {title: "Fred Astaire Dance Studios: Country Western Two-Step", read: 2026-12-23}
+  https://www.gmblues.org/the-blues-house-party-sept-deep-dish-dive/: {title: "The Blues House Party, Green Mountain Blues", read: 2026-12-23}
+  https://www.goandance.com/en/artist/651/nuno-nagyla: {title: "goandance: Nuno & Nagyla", read: 2026-12-23}
+  https://www.goandance.com/en/artist/68/javi-y-belen: {title: "goandance: Javi y Belen", read: 2026-12-23}
+  https://www.goandance.com/en/event/7522/son-na-ma-festival-4th-edition-october-2025: {title: "Son Na'Ma Festival (go&dance)", read: 2026-12-23}
+  https://www.herrang.com/: {title: "Herräng Dance Camp", read: 2026-12-23}
+  https://www.herrang.com/2025/courses: {title: "Courses 2025, Herräng Dance Camp", read: 2026-12-23}
+  https://www.ido-dance.com/news/news-details/world-tap-dance-championship-2023-celebrating-a-legacy-in-riesa-germany/: {title: "World Tap Dance Championship 2023, International Dance Organization", read: 2026-12-23}
+  https://www.in-muenchen.de/?p=708056: {title: "Tanzschule Claudius, in München", read: 2026-12-23}
+  https://www.in-tanz.de/gratis/tanz-musik-kapellen.html: {title: "in-tanz.de, tips for dance bands", read: 2026-12-23}
+  https://www.joyofdance.ca/news/september-swustle-west-coast-swing-and-hustle-social-copy/: {title: "West Coast Swing and Hustle Social, Joy of Dance Toronto", read: 2026-12-23}
+  https://www.jukeboxstompers.de/index.php/veranstaltungen/veranstaltungskalender: {title: "Event calendar, Jukebox Stompers Leipzig", read: 2026-12-23}
+  https://www.kpbs.org/events/2026/02/07/viennese-nights-a-grand-victorian-ball: {title: "Viennese Nights: A Grand Victorian Ball, KPBS", read: 2026-12-23}
+  https://www.kudyznudy.cz/ceska-nej/kulturni/polka-nejoblibenejsi-cesky-tanec: {title: "Polka, nejoblíbenější český tanec, Kudy z nudy", read: 2026-12-23}
+  https://www.lot.wien/event-details/blues-fever-festival-chicago-triple: {title: "Blues Fever Festival - Chicago Triple, Das LOT", read: 2026-12-23}
+  https://www.lovetoknow.com/celebrations/weddings/wedding-line-dances: {title: "12 Best Line Dances to Energize Your Wedding Reception, LoveToKnow", read: 2026-12-23}
+  https://www.macommune.info/a-besancon-des-soirees-rock-swing-tout-lete/: {title: "À Besançon, des soirées Rock & Swing tout l'été, maCommune.info", read: 2026-12-23}
+  https://www.makingascene.org/?p=6705: {title: "The Blues Dancing Movement, Making A Scene", read: 2026-12-23}
+  https://www.meetup.com/EastValleyKickers/: {title: "East Valley Kickers (Phoenix area)", read: 2026-12-23}
+  https://www.meetup.com/de-DE/GetHepSwing/events/229404789: {title: "Slow Balboa and Laminu workshop, Cleveland (Meetup)", read: 2026-12-23}
+  https://www.meetup.com/duval-zouk-brazilian-zouk-dance-socials-in-jacksonville: {title: "Duval Zouk (Jacksonville, Florida)", read: 2026-12-23}
+  https://www.meetup.com/eastvalleykickers/: {title: "East Valley Kickers (Country Dancing), Arizona", read: 2026-12-23}
+  https://www.meetup.com/eastvalleykickers/events/315769290/: {title: "East Valley Kickers: social dance night", read: 2026-12-23}
+  https://www.meetup.com/let-s-dance-treasure-valley/events/307271862: {title: "Let's Dance Treasure Valley with the Idaho Country Western Dance Association (Boise)", read: 2026-12-23}
+  https://www.meetup.com/palm-harbor-swing-hustle-dance-learn-laugh-let-loose: {title: "Palm Harbor Swing and Hustle, Meetup", read: 2026-12-23}
+  https://www.meetup.com/scootin-boots-country-dancing-meetup/events/313904208: {title: "Country Dancing at Scootin' Boots, Mesa", read: 2026-12-23}
+  https://www.meetup.com/stomptown/: {title: "Stomptown, Portland", read: 2026-12-23}
+  https://www.mexicodesconocido.com.mx/california-dancing-club-ciudad-de-mexico.html: {title: "California Dancing Club (Mexico Desconocido)", read: 2026-12-23}
+  https://www.milwaukeemag.com/meet-the-people-keeping-polka-alive-in-wisconsin/: {title: "Meet the People Keeping Polka Alive in Wisconsin, Milwaukee Magazine", read: 2026-12-23}
+  https://www.movinginmeasure.com/dancing-their-blues-away-in-sweet-home-chicago/: {title: "Dancing Their Blues Away in Sweet Home Chicago, Moving in Measure", read: 2026-12-23}
+  https://www.myswitzerland.com/ar/experiences/events/social-dance-night/: {title: "Social Dance Night, MySwitzerland", read: 2026-12-23}
+  https://www.nationalgeographic.com/travel/article/step-inside-one-of-the-last-of-mexico-citys-iconic-dance-halls: {title: "One of the last of Mexico City's iconic dance halls (National Geographic)", read: 2026-12-23}
+  https://www.nbcnews.com/news/nbcblk/tamia-line-dance-cultural-tradition-rcna189357: {title: "NBC News: Black line dance tradition", read: 2026-12-23}
+  https://www.nbcnews.com/news/photo/rock-n-roll-alive-kicking-hemsby-england-flna1C9897783: {title: "Rock 'n' Roll alive and kicking in Hemsby, NBC News", read: 2026-12-23}
+  https://www.newswinggeneration.de/rock-that-joint-rockabilly-jive-workshop-mit-1950s-dance-nite-sa-5-april/: {title: "Rock That Joint!, New Swing Generation Hamburg", read: 2026-12-23}
+  https://www.njhustlecongress.com/about: {title: "New Jersey Hustle Congress, About", read: 2026-12-23}
+  https://www.northrop.umn.edu/node/20665: {title: "SW!NG OUT, Northrop (University of Minnesota)", read: 2026-12-23}
+  https://www.openpr.de/news/943240/Eine-Ballveranstaltung-die-sich-abhebt-Die-richtige-Musik-machts.html: {title: "openPR, music for a ball", read: 2026-12-23}
+  https://www.osthessen-zeitung.de/einzelansicht/news/2024/februar/tsc-fulda-bietet-erneut-einen-hochzeits-tanzkurs-an: {title: "Osthessen-Zeitung, TSC Fulda Hochzeits-Tanzkurs", read: 2026-12-23}
+  https://www.paris.fr/activites/cours-de-danses-de-bal-musette-43723: {title: "Paris.fr: bal musette dance course", read: 2026-12-23}
+  https://www.paris.fr/activites/danse-boogie-woogie-jussieu-117586: {title: "Danse Boogie Woogie, Rockin' Flip, City of Paris", read: 2026-12-23}
+  https://www.paris.fr/evenements/shake-that-swing-initiez-vous-aux-danses-des-annees-20-58463: {title: "Shake That Swing, Ville de Paris", read: 2026-12-23}
+  https://www.philadelphiatangoschool.com/milongas-practicas: {title: "Milongas and practicas, Philadelphia Tango School", read: 2026-12-23}
+  https://www.planomato.com/en/halifax/p/west-coast-swing-dancing-halifax-waterfront-710: {title: "West Coast Swing dancing on the Halifax waterfront", read: 2026-12-23}
+  https://www.portugal.com/activities-experiences/a-dancers-guide-to-lisbon-portugal-kizomba-bachata-salsa-swing-dance-and-more/: {title: "A dancer's guide to Lisbon (Portugal.com)", read: 2026-12-23}
+  https://www.primerahora.com/entretenimiento/ph-mas-coge-calle/notas/anuncian-competencia-de-baile-en-el-carnaval-mabo/: {title: "Primera Hora: Anuncian competencia de baile en el Carnaval Mabó", read: 2026-12-23}
+  https://www.rhbweekend.ca/what-happens-rockabilly-weekend/: {title: "What Happens at the Rockabilly Weekend", read: 2026-12-23}
+  https://www.rheinmainverlag.de/2025/02/14/tanztee-der-stadtkappelle-heusenstamm-erfreut-sich-grosser-beliebtheit/: {title: "Rhein Main Verlag, Tanztee der Stadtkapelle Heusenstamm", read: 2026-12-23}
+  https://www.routard.com/zoom/cid132734-ou-danser-le-tango-a-buenos-aires.html: {title: "Où danser le tango à Buenos Aires, Routard", read: 2026-12-23}
+  https://www.salisburycentre.org/event/thistle-blues-dancing-2/2024-09-24/: {title: "Thistle Blues Dancing, Salisbury Centre", read: 2026-12-23}
+  https://www.salsavida.com/?p=50017: {title: "Salsa Vida: Merengue Dance Off at IRYS (Port of Spain)", read: 2026-12-23}
+  https://www.salsavida.com/?p=77875: {title: "Merengue (Dance) (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/?p=92455: {title: "Detroit Salsa x Hustle Festival, Salsa Vida", read: 2026-12-23}
+  https://www.salsavida.com/?p=96413: {title: "Brazilian Zouk (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/articles/latin-dances/: {title: "Latin Dances (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/bachata-dance/: {title: "Bachata Dance (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/dancepedia/kizomba-dance/: {title: "Kizomba Dance (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/dancepedia/mambo/: {title: "Mambo (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/dancepedia/viennese-waltz/: {title: "SalsaVida: Viennese Waltz", read: 2026-12-23}
+  https://www.salsavida.com/de/dancepedia/argentine-tango/: {title: "Argentinischer Tango, Salsa Vida", read: 2026-12-23}
+  https://www.salsavida.com/es/event/argentina/buenos-aires/friday-outdoor-salsa-and-bachata-social-at-parque-patricios/: {title: "Salsa Vida: Friday outdoor salsa and bachata social at Parque Patricios (Buenos Aires)", read: 2026-12-23}
+  https://www.salsavida.com/event/cuba/santiago-de-cuba/casa-de-la-trova-pepe-sanchez-live-cuban-music-dancing/: {title: "Casa de la Trova Pepe Sanchez, Santiago de Cuba (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/event/cuba/trinidad-cuba/casa-de-la-trova-live-cuban-music-dancing/: {title: "Casa de la Trova, Trinidad (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/event/germany/frankfurt/cuba-te-llama-festival/: {title: "Cuba Te Llama Festival (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/event/italy/florence/firenze-mambo-congress/: {title: "Firenze Mambo Congress (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/event/los-angeles/unified-on2-social/: {title: "Unified On2 Social (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/event/massachusetts/cambridge/bachata-by-the-river-w-salsa-corner: {title: "Salsa Vida: Bachata by the River (Cambridge, Massachusetts)", read: 2026-12-23}
+  https://www.salsavida.com/guides/festivals/: {title: "Salsa festivals calendar (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/it/news/world-latin-dance-cup-2015-results/: {title: "Salsa Vida: World Latin Dance Cup 2015 results", read: 2026-12-23}
+  https://www.salsavida.com/news/euroson-latino-2026-results/: {title: "Salsa Vida: Euroson Latino 2026 results", read: 2026-12-23}
+  https://www.salsavida.com/salsa-dance-terms/cha-cha-cha/: {title: "Cha Cha Cha (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/salsa-dance-terms/social-dancing/: {title: "Social Dancing (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/salsa-news/world-latin-dance-cup-2014-results/: {title: "Salsa Vida: World Latin Dance Cup 2014 results", read: 2026-12-23}
+  https://www.savoy-muenchen.de/club/tanzpartnersuche/sie-sucht/: {title: "TSC Savoy München, Tanzsingle-Übungsabend", read: 2026-12-23}
+  https://www.schwaebische.de/panorama/der-walzer-lebt-weiter-2535308: {title: "Schwäbische: Der Walzer lebt weiter", read: 2026-12-23}
+  https://www.schwaebische.de/regional/allgaeu/wangen/235-tanzbegeisterte-schweben-ueber-das-parkett-959788: {title: "Schwäbische Zeitung, Wangener Winternachtsball", read: 2026-12-23}
+  https://www.schwaebische.de/regional/bodensee/friedrichshafen/haefler-discofox-paar-tanzt-ins-wm-finale-636907: {title: "Discofox couple in the World Championship final, Schwäbische Zeitung", read: 2026-12-23}
+  https://www.schwaebische.de/regional/ostalb/aalen/tanz-im-park-so-schoen-wie-in-muenchen-2804072: {title: "Tanz im Park, Schwäbische Zeitung", read: 2026-12-23}
+  https://www.schwarzwald-tourismus.info/veranstaltungen/9da0ae55-ed16-4519-b8ef-e0ddbcf57688: {title: "Tanzen im Sole-Aktiv-Park Bad Schönborn, Schwarzwald Tourismus", read: 2026-12-23}
+  https://www.skiddle.com/news/all/The-Best-Country-Music-Festivals/57668/amp.html: {title: "Skiddle: The best country music festivals", read: 2026-12-23}
+  https://www.socialswing.blog/spooky-southern-blues-2026/: {title: "Spooky Southern Blues 2026, Social Swing", read: 2026-12-23}
+  https://www.summerjamboree.com/en/dance-camp-senigallia/: {title: "Dance Camp Senigallia, Summer Jamboree", read: 2026-12-23}
+  https://www.superprof.de/blog/hochzeit-tanzen/: {title: "Superprof, Hochzeit tanzen", read: 2026-12-23}
+  https://www.swingyoulater.com/festivals/slow-balboa-weekend-munich-7th-edition: {title: "Slow Balboa Weekend Munich, 7th edition (Swing You Later)", read: 2026-12-23}
+  https://www.swingzing.com/events: {title: "Events, Swing Zing", read: 2026-12-23}
+  https://www.tangomarathons.com/terminology/: {title: "Terminology, Tango Marathon Directory", read: 2026-12-23}
+  https://www.tangopolix.com/it/past-tango-festivals/tango-canyengue-week-feb-2016: {title: "Tango Canyengue Week 2016, Tangopolix", read: 2026-12-23}
+  https://www.tangopolix.com/tango-festivals/festivalito-canyengue-2018: {title: "Festivalito Canyengue 2018, Tangopolix", read: 2026-12-23}
+  https://www.tangopolix.com/tango-festivals/workshops-world-of-tango-festival-2017-2017: {title: "World of Tango Festival workshops 2017, Tangopolix", read: 2026-12-23}
+  https://www.tanzstudio-krassnitzer.at/produkt/tanzparty/: {title: "Tanzstudio Krassnitzer, Tanzparty", read: 2026-12-23}
+  https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/ob-samba-tango-beim-winterball-bleibt-keiner-sitzen-id138493.html: {title: "Taunus-Nachrichten, Winterball Oberursel (Top Tones)", read: 2026-12-23}
+  https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/winterball-tanzvergnuegen-mitternacht-id157108.html: {title: "Taunus-Nachrichten, Winterball Oberursel (Celebration)", read: 2026-12-23}
+  https://www.terminusbluesdance.com/lesson-series: {title: "Lesson Series, Terminus Blues Dance", read: 2026-12-23}
+  https://www.thebostoncalendar.com/events/west-coast-swing-beginner-series: {title: "West Coast Swing Beginner Series, The Boston Calendar", read: 2026-12-23}
+  https://www.thenewfederalist.eu/united-in-swing-a-growing-european-passion: {title: "United in swing: a growing European passion (The New Federalist)", read: 2026-12-23}
+  https://www.theredwoodtheatre.com/event-details/do-something-rockabilly: {title: "Do Something Rockabilly, Redwood Theatre Toronto", read: 2026-12-23}
+  https://www.thetraveler.org/texas-tiny-praha-readies-for-its-august-czech-homecoming/: {title: "Texas' tiny Praha readies for its August Czech homecoming, The Traveler", read: 2026-12-23}
+  https://www.ticketfairy.com/blog/two-step-plazas-and-line-dance-floors-creating-dance-friendly-spaces-at-country-music-festivals: {title: "Ticket Fairy: Two-step plazas and line dance floors at country music festivals", read: 2026-12-23}
+  https://www.tickettailor.com/events/mldcltd/2457465: {title: "Maggie's Line Dance Weekend, Glasgow", read: 2026-12-23}
+  https://www.tickettailor.com/events/nellycaldeira/2526110: {title: "ZoukLab Wednesdays (San Francisco)", read: 2026-12-23}
+  https://www.tickettailor.com/events/parkchata: {title: "PARKCHATA (Seattle)", read: 2026-12-23}
+  https://www.tickettailor.com/events/tothemusic/2129537: {title: "To The Music, NewStyle Hustle festival", read: 2026-12-23}
+  https://www.time.com/4389084/rebirth-of-tap/: {title: "The rebirth of tap (Time)", read: 2026-12-23}
+  https://www.timeout.com/austin/things-to-do/country-outing-tonight: {title: "Time Out Austin: Country Outing", read: 2026-12-23}
+  https://www.timeout.com/los-angeles/things-to-do/where-to-go-line-dancing-around-la: {title: "Time Out Los Angeles: where to go line dancing", read: 2026-12-23}
+  https://www.timeout.com/philadelphia/things-to-do/art-in-motion-march-salsa-social: {title: "Art In Motion Salsa Social (Time Out Philadelphia)", read: 2026-12-23}
+  https://www.timeout.com/san-francisco/things-to-do/live-swing-music-lindy-hop: {title: "Live swing music and Lindy Hop, Time Out San Francisco", read: 2026-12-23}
+  https://www.timeout.com/uk/nightlife/death-of-the-two-step-how-old-school-dancing-became-gen-zs-favourite-night-out: {title: "Time Out UK: old-school dancing as a night out", read: 2026-12-23}
+  https://www.traveltexas.com/articles/post/dance-halls/: {title: "Travel Texas: dance halls", read: 2026-12-23}
+  https://www.vienna.at/die-beliebtesten-taenze-und-die-ballhighlight-2012/3134075: {title: "Vienna.at: most popular ball dances", read: 2026-12-23}
+  https://www.vintageinn.ca/2015/03/the-dancing-side-of-the-viva-las-vegas-rockabilly-weekend/: {title: "The Dances of Viva Las Vegas Rockabilly Weekend, The Vintage Inn", read: 2026-12-23}
+  https://www.visitberlin.de/de/blog/11-mal-tanzen-unter-freiem-himmel-berlin: {title: "11 mal Tanzen unter freiem Himmel in Berlin, visitBerlin", read: 2026-12-23}
+  https://www.visitberlin.de/en/blog/11-places-dance-outdoors-berlin: {title: "11 places to dance outdoors in Berlin, visitBerlin", read: 2026-12-23}
+  https://www.visitberlin.de/en/salsa-berlin: {title: "Salsa in Berlin (visitBerlin)", read: 2026-12-23}
+  https://www.visitmilwaukee.org/about-milwaukee/polka/: {title: "Polka, Visit Milwaukee", read: 2026-12-23}
+  https://www.westcoastswingonline.com/?p=11857: {title: "West Coast Swing weekend events, westcoastswingonline.com", read: 2026-12-23}
+  https://www.westcoastswingonline.com/west-coast-swing-orlando/: {title: "West Coast Swing Orlando, westcoastswingonline.com", read: 2026-12-23}
+  https://www.westsiderag.com/2016/06/22/locals-embrace-tango-and-each-other-at-summertime-milongas: {title: "Locals Embrace Tango, and Each Other, at Summertime Milongas, West Side Rag", read: 2026-12-23}
+  https://www.wien.info/de/musik-buehne/tanz/wiener-walzer: {title: "wien.info: Wiener Walzer", read: 2026-12-23}
+  https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines: {title: "WDSF: DanceSport Disciplines", read: 2026-12-23}
+  https://www.worlddancesport.org/Caribbean: {title: "Caribbean Dances (World DanceSport Federation)", read: 2026-12-23}
+  https://www.yahoo.com/lifestyle/best-dance-halls-texas-where-204030171.html: {title: "Yahoo: best dance halls in Texas for two-stepping", read: 2026-12-23}

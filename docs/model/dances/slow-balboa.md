@@ -5,7 +5,7 @@ A slow partner dance, chest to chest. Partners have time for extra small steps a
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Late nights after a swing dance](https://glenechopark.org/node/4926 "Source: Late Night Slow Bal Dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Slow Balboa weekends](https://www.google.com/search?q=slow+balboa+weekend "Search the web: slow balboa weekend") (Europe) · [Balboa weekends](https://www.google.com/search?q=balboa+weekend+slow+bal "Search the web: balboa weekend slow bal")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Slow Balboa`</span>
 

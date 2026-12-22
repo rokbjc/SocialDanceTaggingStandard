@@ -7,7 +7,7 @@ The waltz of the country dance hall. Couples glide around the floor in boots, on
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
+- <span>Danced at</span> <span markdown="span">[Country bars and honky-tonks](https://www.google.com/search?q=country+waltz+two+step+dancing+bar "Search the web: country waltz two step dancing bar") · [Country dance halls](https://www.google.com/search?q=country+waltz+dance+hall+live+country+music "Search the web: country waltz dance hall live country music") (Texas) · [Country dance socials](https://www.google.com/search?q=country+western+dance+social+waltz+two+step+lesson "Search the web: country western dance social waltz two step lesson") (United States) · [Country dance festivals and competitions](https://www.google.com/search?q=country+dance+festival+waltz+workshops+competition "Search the web: country dance festival waltz workshops competition")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Waltz`</span>
 

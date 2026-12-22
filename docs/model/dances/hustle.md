@@ -7,7 +7,7 @@ A partner dance to disco music. Partners keep changing places, fast and smooth, 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
+- <span>Danced at</span> <span markdown="span">[Dance nights](https://www.google.com/search?q=hustle+dance+social "Search the web: hustle dance social") · [Festivals and congresses](https://www.google.com/search?q=hustle+dance+congress "Search the web: hustle dance congress") · [Clubs and bars](https://www.google.com/search?q=hustle+dance+night+club "Search the web: hustle dance night club") · [Competitions](https://www.google.com/search?q=hustle+dance+competition "Search the web: hustle dance competition") · [Open-air dancing](https://www.google.com/search?q=outdoor+hustle+dance+party "Search the web: outdoor hustle dance party") (North America)</span>
 - <span>Family</span> <span markdown="span">[Disco](../../model/vocabulary/dances/disco/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Hustle`</span>
 

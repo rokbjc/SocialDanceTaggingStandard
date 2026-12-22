@@ -7,7 +7,7 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
+- <span>Danced at</span> <span markdown="span">[Country bars and honky-tonks](https://www.google.com/search?q=country+two+step+dancing+bar "Search the web: country two step dancing bar") · [Country dance halls](https://www.google.com/search?q=two+step+dance+hall+live+country+music "Search the web: two step dance hall live country music") · [Country dance socials](https://www.google.com/search?q=country+western+dance+social+two+step+lesson "Search the web: country western dance social two step lesson") (United States) · [Country dance festivals and competitions](https://www.google.com/search?q=country+dance+festival+two+step+workshops+competition "Search the web: country dance festival two step workshops competition") · [Weddings](https://www.google.com/search?q=country+two+step+wedding+dance "Search the web: country two step wedding dance") · [Country music festivals](https://www.google.com/search?q=country+music+festival+two-step+dance+floor "Search the web: country music festival two-step dance floor") (United States)</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Two-Step`</span>
 

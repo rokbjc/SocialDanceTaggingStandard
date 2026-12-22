@@ -5,6 +5,7 @@ A fast partner dance. Partners stay in one place and kick, stomp and step togeth
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Swing workshops](https://www.google.com/search?q=st+louis+shag+swing+dance+workshop "Search the web: st louis shag swing dance workshop")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`St. Louis Shag`</span>
 

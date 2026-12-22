@@ -7,6 +7,7 @@ A smooth partner dance done to beach music. Partners move forward and back along
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Shag club nights](https://www.google.com/search?q=carolina+shag+club+dance+night "Search the web: carolina shag club dance night") (Southeastern United States) · [Beach clubs and bars](https://www.google.com/search?q=shag+dancing+beach+club "Search the web: shag dancing beach club") (South Carolina) · [Festivals and workshop weekends](https://www.google.com/search?q=carolina+shag+festival+SOS+Society+of+Stranders "Search the web: carolina shag festival SOS Society of Stranders") (Southeastern United States) · [Competitions](https://www.google.com/search?q=carolina+shag+dance+contest "Search the web: carolina shag dance contest") (Southeastern United States)</span>
 - <span>Family</span> <span markdown="span">[Carolina Shag](../../model/vocabulary/dances/carolina-shag/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Carolina Shag`</span>
 

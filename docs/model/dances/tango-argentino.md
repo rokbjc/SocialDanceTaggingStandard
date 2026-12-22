@@ -7,7 +7,7 @@ Partners walk around the floor in a close embrace. They improvise every step. Wi
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
+- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://www.google.com/search?q=argentine+tango+milonga "Search the web: argentine tango milonga") · [Prácticas (tango practice)](https://www.google.com/search?q=argentine+tango+practica "Search the web: argentine tango practica") · [Tango festivals](https://www.google.com/search?q=argentine+tango+festival+workshops+milongas "Search the web: argentine tango festival workshops milongas") · [Tango marathons and encuentros](https://www.google.com/search?q=tango+marathon+encuentro+milonguero "Search the web: tango marathon encuentro milonguero") · [Tango competitions](https://www.google.com/search?q=argentine+tango+championship+tango+de+pista "Search the web: argentine tango championship tango de pista") · [Open-air milongas](https://www.google.com/search?q=open-air+milonga+tango "Search the web: open-air milonga tango")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Tango (Argentino)`</span>
 

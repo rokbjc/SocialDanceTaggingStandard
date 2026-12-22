@@ -7,7 +7,7 @@ The quick and playful dance of the tango family, also the name of a tango dance 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas")</span>
+- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://www.google.com/search?q=argentine+tango+milonga "Search the web: argentine tango milonga") · [Tango festivals](https://www.google.com/search?q=tango+festival+milonga+traspi%C3%A9+workshop "Search the web: tango festival milonga traspié workshop") · [Tango competitions](https://www.google.com/search?q=tango+championship+milonga+category "Search the web: tango championship milonga category")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Milonga`</span>
 

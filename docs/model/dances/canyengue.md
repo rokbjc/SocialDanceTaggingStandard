@@ -7,6 +7,7 @@ Partners hold each other cheek to cheek and bend their knees. They take short, r
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Tango festivals](https://www.google.com/search?q=tango+canyengue+festival+workshop "Search the web: tango canyengue festival workshop") · [Tango workshops](https://www.google.com/search?q=tango+canyengue+workshop "Search the web: tango canyengue workshop")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Canyengue`</span>
 

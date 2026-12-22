@@ -5,6 +5,7 @@ A relaxed blues dance, danced to acoustic guitar. The couple stays on one spot w
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Blues festivals and weekends](https://www.google.com/search?q=blues+dance+festival "Search the web: blues dance festival") · [Blues classes and workshops](https://www.google.com/search?q=Piedmont+blues+dance+workshop "Search the web: Piedmont blues dance workshop")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Piedmont Triple`</span>
 

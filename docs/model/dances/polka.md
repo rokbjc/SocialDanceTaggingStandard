@@ -7,6 +7,7 @@ A quick couple dance. The steps have a small hop in them, and couples turn as th
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Polka festivals](https://www.google.com/search?q=polka+festival+dancing "Search the web: polka festival dancing") (United States) · [Dance halls and beer halls](https://www.google.com/search?q=polka+dance+hall+live+polka+band "Search the web: polka dance hall live polka band") (United States) · [Balfolk evenings](https://www.google.com/search?q=balfolk+bal+folk+dance+evening "Search the web: balfolk bal folk dance evening") (Europe) · [Weddings and family parties](https://www.google.com/search?q=polka+band+wedding+dance "Search the web: polka band wedding dance") (United States) · [Formal and historical balls](https://www.google.com/search?q=ball+with+polka+and+waltz+live+orchestra "Search the web: ball with polka and waltz live orchestra") · [Church picnics and parish festivals](https://www.google.com/search?q=church+picnic+polka+dance+Texas "Search the web: church picnic polka dance Texas") (Texas) · [Country dance competitions](https://www.google.com/search?q=UCWDC+country+western+dance+competition+polka "Search the web: UCWDC country western dance competition polka")</span>
 - <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Polka`</span>
 

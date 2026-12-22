@@ -7,6 +7,7 @@ A calm partner dance to Cuban son. Partners dance close, turn little and step of
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Live music houses](https://www.google.com/search?q=casa+de+la+trova+son+cubano+live+music+dancing "Search the web: casa de la trova son cubano live music dancing") (Cuba) · [Festivals and congresses](https://www.google.com/search?q=son+cubano+dance+festival "Search the web: son cubano dance festival") (Europe) · [Latin clubs and bars](https://www.google.com/search?q=bailar+son+bares+soneros "Search the web: bailar son bares soneros") (Dominican Republic) · [Open-air dancing](https://www.google.com/search?q=bailar+son+al+aire+libre+Bony%C3%A9+Ruinas+de+San+Francisco "Search the web: bailar son al aire libre Bonyé Ruinas de San Francisco") (Dominican Republic)</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Son Cubano`</span>
 

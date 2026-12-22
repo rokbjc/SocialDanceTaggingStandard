@@ -7,7 +7,7 @@ Partners take three steps to one side, mark the fourth beat with a tap or a hip 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance") · [Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Dance socials](https://www.google.com/search?q=bachata+social+dance+night "Search the web: bachata social dance night") · [Latin clubs and bars](https://www.google.com/search?q=bachata+club+night "Search the web: bachata club night") · [Festivals and congresses](https://www.google.com/search?q=bachata+festival "Search the web: bachata festival") · [Family and community parties](https://www.google.com/search?q=Dominican+party+bachata+music+dancing "Search the web: Dominican party bachata music dancing") (Dominican Republic) · [Competitions](https://www.google.com/search?q=bachata+dance+competition "Search the web: bachata dance competition") · [Open-air dancing](https://www.google.com/search?q=outdoor+bachata+social+dancing "Search the web: outdoor bachata social dancing")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Bachata`</span>
 

@@ -7,7 +7,7 @@ A close partner dance to slow music. Partners walk in an embrace, and the lead c
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance")</span>
+- <span>Danced at</span> <span markdown="span">[Dance socials](https://www.google.com/search?q=kizomba+social+dance+night "Search the web: kizomba social dance night") · [Latin clubs and bars](https://www.google.com/search?q=kizomba+club+night "Search the web: kizomba club night") · [Festivals and congresses](https://www.google.com/search?q=kizomba+festival "Search the web: kizomba festival") · [Family and community parties](https://www.google.com/search?q=Angolan+party+kizomba+semba "Search the web: Angolan party kizomba semba") (Angola and Angolan communities) · [Open-air dancing](https://www.google.com/search?q=kizomba+open+air+dancing "Search the web: kizomba open air dancing") · [Competitions](https://www.google.com/search?q=kizomba+dance+competition "Search the web: kizomba dance competition")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Kizomba`</span>
 

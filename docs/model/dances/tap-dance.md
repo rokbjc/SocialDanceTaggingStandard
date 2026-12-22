@@ -5,6 +5,7 @@ The dancer makes music with metal plates under the shoes: the feet play like a d
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Stage shows](https://www.google.com/search?q=tap+dance+show "Search the web: tap dance show") · [Tap festivals](https://www.google.com/search?q=tap+dance+festival "Search the web: tap dance festival") · [Tap jams](https://www.google.com/search?q=tap+dance+jam "Search the web: tap dance jam") · [Tap competitions](https://www.google.com/search?q=tap+dance+competition "Search the web: tap dance competition") · [Swing festivals and camps](https://www.google.com/search?q=swing+dance+camp+with+tap+classes "Search the web: swing dance camp with tap classes") (Europe)</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Tap Dance`</span>
 

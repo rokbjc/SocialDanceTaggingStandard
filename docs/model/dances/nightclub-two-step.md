@@ -7,7 +7,7 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom and studio dance parties](https://www.google.com/search?q=ballroom+social+dance+party+nightclub+two+step "Search the web: ballroom social dance party nightclub two step") (United States) · [Country dance socials](https://www.google.com/search?q=country+western+dance+social+nightclub+two+step "Search the web: country western dance social nightclub two step") (United States) · [Country dance festivals and competitions](https://www.google.com/search?q=country+dance+festival+nightclub+two+step+competition "Search the web: country dance festival nightclub two step competition") · [Weddings](https://www.google.com/search?q=nightclub+two+step+wedding+first+dance "Search the web: nightclub two step wedding first dance")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Nightclub Two-Step`</span>
 

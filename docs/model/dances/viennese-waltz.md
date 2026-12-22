@@ -7,7 +7,7 @@ A fast waltz for couples. They turn almost without a break while they travel aro
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Balls](https://www.google.com/search?q=Viennese+ball+waltz "Search the web: Viennese ball waltz") · [Ballroom socials](https://www.google.com/search?q=ballroom+and+latin+social+dance+evening "Search the web: ballroom and latin social dance evening") · [Tea dances](https://www.google.com/search?q=ballroom+tea+dance "Search the web: ballroom tea dance") (United Kingdom) · [Dancesport competitions](https://www.google.com/search?q=dancesport+competition+standard "Search the web: dancesport competition standard") · [Weddings](https://www.google.com/search?q=wedding+first+dance+Viennese+waltz "Search the web: wedding first dance Viennese waltz") (Austria and Germany) · [Practice evenings](https://www.google.com/search?q=ballroom+dance+practice+evening "Search the web: ballroom dance practice evening")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Viennese Waltz`</span>
 
