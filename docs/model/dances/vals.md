@@ -7,9 +7,7 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**180–240** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")</span>
-- <span>Rhythm</span> <span markdown="span">[Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")</span>
+- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Vals`</span>
 
@@ -42,7 +40,11 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo helps.** 180 to 240 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre decides.** [Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Viennese Waltz and Slow Waltz, the numbers are those in ballroom competitions.
 
@@ -57,10 +59,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")
 
 A recording that shows what dancers look for:
 

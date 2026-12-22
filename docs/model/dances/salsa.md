@@ -10,6 +10,7 @@ A partner dance that grew up in the Latin clubs of New York in the 1960s and 197
 - <span>Tempo</span> <span markdown="span">**160–220** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")</span>
 - <span>Rhythm</span> <span markdown="span">[Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</span>
+- <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Salsa`</span>
 

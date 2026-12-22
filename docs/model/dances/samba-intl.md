@@ -9,6 +9,7 @@ The ballroom form of a Brazilian dance. Couples travel around the floor, and a s
 
 - <span>Tempo</span> <span markdown="span">**96–104** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Samba (Batucada)](../../model/feels/samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats, the engine of street and ballroom samba.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Samba (Intl)`, short for International</span>
 

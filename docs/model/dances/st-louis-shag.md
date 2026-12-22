@@ -1,6 +1,6 @@
 # St. Louis Shag
 
-A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in one place and kick, stomp and step together, often side by side. It is closely related to the Charleston. Wikipedia: [St. Louis shag](https://en.wikipedia.org/wiki/St._Louis_shag).
+A fast partner dance. Partners stay in one place and kick, stomp and step together, often side by side. Wikipedia: [St. Louis shag](https://en.wikipedia.org/wiki/St._Louis_shag).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -40,6 +40,26 @@ A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in 
 
 </div>
 
+## How it came about
+
+St. Louis, Missouri
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") **?**<br>Some accounts lead back to the Charleston.</span>
+- **Add** <span><span class="sdts-recipe__outside">Hop Toddle</span> <span class="sdts-recipe__when">1920s</span><br>It seems to be the city's own Charleston for couples, and dancers show it in contests.</span>
+- **Add** <span><span class="sdts-recipe__outside">Black dancers of St. Louis</span><br>Most of the early white dancers say that Black dancers danced it well before they did.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1935</span><br>It seems to take shape around this time. Dancers mix it with Lindy Hop.</span>
+- **Result** <span><span class="sdts-recipe__result">St. Louis Shag</span><br>A fast dance with stomps and kicks that starts side by side. In St. Louis it is simply the Shag.</span>
+
+</div>
+
+**Did you know?** In 1926 Los Angeles goes wild for a dance called the St. Louis Hop. A dance teacher from St. Louis goes to look, and finds the Flea Hop she knows from home.
+
+**Not settled:** Which dance it grew from. St. Louis Magazine names Lindy Hop and not the Charleston.
+
+<small>Sources: [Christian Frommelt, dance researcher](https://stlouisshag.com/history/) · [Frommelt on the Hop Toddle](https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/) · [Shag.lt](https://shag.lt/st-louis-shag/) · [St. Louis Magazine](https://www.stlmag.com/Swing-Out/)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -48,9 +68,9 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 - [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
 - [Collegiate Shag](../../model/dances/collegiate-shag.md "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
-- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
+- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

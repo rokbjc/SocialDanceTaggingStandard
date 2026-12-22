@@ -29,7 +29,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Usual tempo:** 140–280 beats per minute
 
-**Dances:** [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") · [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")
+**Dances:** [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") · [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")
 
 **Genres:** [Gypsy Jazz](../../model/vocabulary/genre.md#gypsy-jazz "A uniquely European acoustic style created by Django Reinhardt in 1930s France, fusing Roma (manouche) tradition with American jazz.")
 

@@ -1,6 +1,6 @@
 # Laminu
 
-A slow partner dance from Long Beach, California, in the 1940s and 1950s. Partners stay in a close hold, as in Balboa, but take larger steps and travel and turn around the floor to slow swing songs. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
+A slow partner dance in a close hold. Partners take large steps and travel and turn around the floor to slow swing songs. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -40,6 +40,24 @@ A slow partner dance from Long Beach, California, in the 1940s and 1950s. Partne
 
 </div>
 
+## How it came about
+
+Long Beach, California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")<br>Young people in Long Beach dance it too.</span>
+- **Add** <span><span class="sdts-recipe__outside">Slow songs</span> <span class="sdts-recipe__when">probably the 1940s</span><br>Some of them like slow music best, and their dancing changes to fit it.</span>
+- **Result** <span><span class="sdts-recipe__result">Laminu</span><br>A slow, close dance. It takes larger steps than Balboa and covers more of the floor.</span>
+
+</div>
+
+**Did you know?** One of the old dancers said the name comes from a college club called Lambda Nu, after two Greek letters. A teacher looked for the club and found no trace of it.
+
+**Not settled:** Whether it is a kind of Slow Balboa. Some people count it as one, others keep the two apart.
+
+<small>Sources: [The Lindy Circle](https://www.lindycircle.com/history/laminu/) · [Interview with Mickey Fortanasce, teacher](https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/dean-raftery)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -48,7 +66,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 - [Laminu](../../model/dances/laminu.md "A close-hold swing partner dance for slow music from Long Beach, California.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:10.7%;width:8.9%"></span></span> <span>70–95</span>
 - [Slow Balboa](../../model/dances/slow-balboa.md "A close-embrace swing dance for slow swing and ballads, mostly below about 110 BPM, shaped by the Southern California dancer Dean Raftery and taught as its own subject since the mid-2000s, with its own weekends and competitions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:10.7%;width:14.3%"></span></span> <span>70–110</span>
-- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
+- [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Slow Drag](../../model/dances/slow-drag.md "The oldest documented African-American blues partner dance: a very slow, intimate close embrace where partners &#x27;drag&#x27; across the floor with minimal travel.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:0.0%;width:10.7%"></span></span> <span>40–70</span>
 - [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
 

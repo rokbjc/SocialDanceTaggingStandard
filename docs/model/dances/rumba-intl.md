@@ -9,6 +9,7 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
 
 - <span>Tempo</span> <span markdown="span">**100–108** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Rumba (Intl)`, short for International</span>
 

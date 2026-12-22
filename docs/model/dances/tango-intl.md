@@ -9,6 +9,7 @@ The ballroom tango, based on the dance from Argentina and given fixed rules in E
 
 - <span>Tempo</span> <span markdown="span">**120–132** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Tango (Intl)`, short for International</span>
 

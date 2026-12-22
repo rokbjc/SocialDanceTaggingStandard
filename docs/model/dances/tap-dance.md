@@ -1,6 +1,6 @@
 # Tap Dance
 
-The dancer makes music with metal plates under the shoes. Tap grew from African American and Irish step dancing, and its improvised form is close to jazz: the feet play like a drum. Wikipedia: [Tap dance](https://en.wikipedia.org/wiki/Tap_dance).
+The dancer makes music with metal plates under the shoes: the feet play like a drum. Many dancers improvise, as jazz musicians do. Wikipedia: [Tap dance](https://en.wikipedia.org/wiki/Tap_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -40,6 +40,26 @@ The dancer makes music with metal plates under the shoes. Tap grew from African 
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">West African step dances</span> <span class="sdts-recipe__outside">Irish jig</span> <span class="sdts-recipe__when">1600s and 1700s</span><br>Enslaved West Africans, and people from Britain and Ireland, bring their step dances to America. There the dances slowly mix.</span>
+- **Add** <span><span class="sdts-recipe__outside">Clog dance</span> <span class="sdts-recipe__when">1840s</span><br>It comes from Lancashire in England, with wooden soles.</span>
+- **Add** <span>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") <span class="sdts-recipe__when">about 1900</span><br>Its off-beat rhythms reach the stage and change the dance a lot.</span>
+- **Add** <span><span class="sdts-recipe__outside">Metal plates</span> <span class="sdts-recipe__when">early 1900s</span><br>Dancers put them on their shoes, and the steps ring out.</span>
+- **Result** <span><span class="sdts-recipe__result">Tap Dance</span><br>A dance that you hear as well as see. It grows up side by side with jazz.</span>
+
+</div>
+
+**Did you know?** The clog dancer Jennie Worrell hid two bullets in each hollow heel. They made her sound faster than she was.
+
+**Not settled:** When the dances mixed. Hill says the 1600s and 1700s, Sadler's Wells says the early 1800s.
+
+<small>Sources: [Constance Valis Hill, dance historian](https://www.folkstreams.net/contexts/tap-dance-in-america-a-short-history-by-constance-valis-hill) · [Sadler's Wells](https://www.sadlerswells.com/discover-dance/more-about-dance/tap/)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -49,7 +69,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Tap Dance](../../model/dances/tap-dance.md "A rhythmic dance where metal plates on the toe and heel turn the foot into a percussion instrument, fusing African polyrhythm with Irish step-dance footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:14.3%;width:42.9%"></span></span> <span>80–200</span>
 - [Solo Jazz](../../model/dances/solo-jazz.md "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

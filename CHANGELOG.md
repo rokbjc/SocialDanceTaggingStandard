@@ -11,11 +11,12 @@ All notable changes are documented here. Format follows
   pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
   `docs/images/scales/`.
 - `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. The
-  first rule is for Balboa.
+  first rules are for Balboa, Milonga, Vals, West Coast Swing, Slow Drag and Funky Butt.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
-- The pages of Balboa and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
+- The pages of the swing dances and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
   years and sources (`data/origins.yaml`).
+- The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 
 ### Fixed
 - Laminu, Slow Balboa, Country Two-Step and Country Waltz have their core rhythmic feels. The list of feels no longer says
@@ -29,7 +30,8 @@ All notable changes are documented here. Format follows
   and the constants in `Dances` do not change.
 - **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
   application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
-- The page of Balboa has one section "How to choose a song" in place of "How fast" and "Which music".
+- The page of a dance with a selection rule has one section "How to choose a song" in place of "How fast" and "Which
+  music".
 - An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.
   The stored numbers do not change.
 - The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short

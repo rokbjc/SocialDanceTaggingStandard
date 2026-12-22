@@ -10,6 +10,7 @@ A partner dance that Puerto Rican teenagers started in the Bronx in the early 19
 - <span>Tempo</span> <span markdown="span">**100–130** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [House](../../model/vocabulary/genre.md#house "Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.")</span>
 - <span>Rhythm</span> <span markdown="span">[Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
 - <span>Family</span> <span markdown="span">[Disco](../../model/vocabulary/dances/disco/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Hustle`</span>
 

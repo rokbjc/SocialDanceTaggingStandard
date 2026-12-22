@@ -10,6 +10,7 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 - <span>Tempo</span> <span markdown="span">**110–140** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")</span>
 - <span>Rhythm</span> <span markdown="span">[Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.") · [Tango Síncopa](../../model/feels/tango-sincopa.md "The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D&#x27;Arienzo, Biagi).")</span>
+- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Tango (Argentino)`</span>
 

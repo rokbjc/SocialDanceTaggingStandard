@@ -1,6 +1,6 @@
 # Charleston
 
-The dance craze of the 1920s, named after the city in South Carolina. Feet twist in and out and legs kick forward and back. People dance it alone, with a partner, or as part of Lindy Hop. Wikipedia: [Charleston (dance)](https://en.wikipedia.org/wiki/Charleston_%28dance%29).
+Feet twist in and out, and legs kick forward and back. People dance it alone, with a partner, or as part of Lindy Hop. Wikipedia: [Charleston (dance)](https://en.wikipedia.org/wiki/Charleston_%28dance%29).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -8,6 +8,7 @@ The dance craze of the 1920s, named after the city in South Carolina. Feet twist
 - <span>Tempo</span> <span markdown="span">**140–220** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")</span>
 - <span>Rhythm</span> <span markdown="span">[Stride](../../model/feels/stride.md "A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 (&#x27;oom-pah-oom-pah&#x27;), rooted in the Harlem stride tradition.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
+- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Charleston`</span>
 
@@ -40,6 +41,25 @@ The dance craze of the 1920s, named after the city in South Carolina. Feet twist
 
 </div>
 
+## How it came about
+
+South Carolina and New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Ring shout</span> <span class="sdts-recipe__outside">Cotillion</span> **?**<br>Nobody can say who made it or where. Historians and a pianist who played for the dancers name these.</span>
+- **Add** <span><span class="sdts-recipe__outside">The move to New York</span> <span class="sdts-recipe__when">1910s</span><br>Black people from South Carolina move to New York and bring their steps. James P. Johnson plays the piano for them.</span>
+- **Add** <span><span class="sdts-recipe__outside">A Broadway show</span> <span class="sdts-recipe__when">1923</span><br>Runnin' Wild has a Charleston number with a song by Johnson. Soon people dance it far and wide.</span>
+- **Result** <span><span class="sdts-recipe__result">Charleston</span><br>The dance craze of the 1920s, danced alone or with a partner.</span>
+
+</div>
+
+**Did you know?** Johnson said that at first it was just an ordinary cotillion step, and it had no name.
+
+**Not settled:** Who or what it is named after. Many say the city. The pianist Willie Smith recalled that some people named it after Russell Brown, a dancer from that city whose nickname was Charleston.
+
+<small>Sources: [Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/tracing-roots-charleston-dance) · [Lincoln Center](https://lincolncenter.org/article/the-makings-of-a-broadway-hit-the-charleston-james-p-johnson-and-san-juan-hill) · [Sound American](https://soundamerican.org/issues/alien/james-p-johnson-carolina-shout-charleston) · [Stanford University, social dance](https://socialdance.stanford.edu/Syllabi/jazz_age.htm)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.
@@ -48,7 +68,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
 - [Solo Jazz](../../model/dances/solo-jazz.md "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
 

@@ -1,6 +1,6 @@
 # Solo Jazz
 
-Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise with steps from the swing era, alone, in a circle of friends, or together in a known routine such as the Shim Sham. Wikipedia: [Jazz dance](https://en.wikipedia.org/wiki/Jazz_dance).
+Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise alone or in a circle of friends, or dance a known routine together, such as the Shim Sham. Wikipedia: [Jazz dance](https://en.wikipedia.org/wiki/Jazz_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -40,6 +40,26 @@ Jazz dancing without a partner, also called vernacular or authentic jazz. Dancer
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">West African dance</span> <span class="sdts-recipe__outside">European dance</span><br>Enslaved Africans keep parts of their own dancing. On the plantations it mixes with European dance.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Black dancers answer the new music with footwork of their own, alone or with a partner.</span>
+- **Add** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-recipe__when">1920s</span><br>You can dance it without holding anyone. The jazz steps of the 1930s work the same way.</span>
+- **Mix** <span><span class="sdts-recipe__when">1980s</span><br>New dancers learn from the old Savoy dancers. Frankie Manning gives them the Shim Sham, an old tap routine, without the taps.</span>
+- **Result** <span><span class="sdts-recipe__result">Solo Jazz</span><br>Jazz dancing without a partner, improvised or in a known routine.</span>
+
+</div>
+
+**Did you know?** The Shim Sham was first called the Goofus, because people danced it in a goofy way.
+
+**Not settled:** Who first called the old jazz dances authentic. A teacher names the dancer Pepsi Bethel. The historian Harri Heinilä finds the word in 1959, with the writer Marshall Stearns, and with Bethel only in the 1970s.
+
+<small>Sources: [LibreTexts, dance textbook](https://human.libretexts.org/Bookshelves/Dance/Dance_Studies%3A_Choreographing_Dance_and_Life_%28Worth%29/05%3A_American_Jazz_Dance/5.02%3A_A_Brief_History_of_Jazz_Dance) · [National Jazz Archive, part 1](https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1) · [National Jazz Archive, part 2](https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2) · [Heinilä on the 1980s](https://authenticjazzdance.wordpress.com/wp-content/uploads/2024/05/who-started-the-revival-of-interest-in-the-lindy-hop-in-the-1980s.pdf) · [Cape Town Swing](https://capetownswing.co.za/2023/06/the-shim-sham-a-brief-history-of-a-swing-dance-institution/) · [Dance Spirit](https://dancespirit.com/the_shim_sham_a_tap_tradition/) · [Harri Heinilä, historian, doctoral thesis](https://helda.helsinki.fi/handle/10138/159332)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -48,7 +68,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 - [Solo Jazz](../../model/dances/solo-jazz.md "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Tap Dance](../../model/dances/tap-dance.md "A rhythmic dance where metal plates on the toe and heel turn the foot into a percussion instrument, fusing African polyrhythm with Irish step-dance footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:42.9%"></span></span> <span>80–200</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>

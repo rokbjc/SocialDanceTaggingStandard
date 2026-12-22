@@ -2,10 +2,11 @@
 """Generate one page per dance (docs/model/dances/).
 
 Sources: data/dance-pages.yaml (introduction, videos and what to listen for), data/example-tracks.yaml,
-data/dance-links.yaml, data/origins.yaml and data/vocabulary/.
+data/dance-links.yaml, data/dance-evenings.yaml, data/origins.yaml and data/vocabulary/.
 """
 from __future__ import annotations
 
+import functools
 import html
 import re
 import sys
@@ -22,6 +23,7 @@ from gen_vocab_docs import REVIEW_PENDING, wikipedia_link
 
 OUT = ROOT / "docs" / "model" / "dances"
 DANCE_PAGES = ROOT / "data" / "dance-pages.yaml"
+EVENINGS = ROOT / "data" / "dance-evenings.yaml"
 DOCS_ROOT = "../../"
 VIDEO_KINDS = {"authentic": "Then", "modern": "Now"}
 TEMPO_SCALE = (40, 320)
@@ -29,7 +31,11 @@ TEMPO_MARK = 50
 PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
 VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
 # (field, its role in the selection rule) -> how the line of the page starts.
-IMPORTANCE = {("bpm", "decides"): "Tempo decides.", ("rhythmic_feel", "first"): "Rhythm must fit too.",
+IMPORTANCE = {("bpm", "decides"): "Tempo decides.", ("bpm", "helps"): "Tempo helps.", ("bpm", "open"): "Tempo is open.",
+              ("rhythmic_feel", "first"): "Rhythm must fit too.",
+              ("rhythmic_feel", "next"): "Rhythm decides when the genre is not clear.",
+              ("rhythmic_feel", "free"): "Rhythm is mostly free.", ("rhythmic_feel", "open"): "Rhythm is open.",
+              ("genre", "decides"): "Genre decides.", ("genre", "first"): "Genre decides.",
               ("genre", "helps"): "Genre helps."}
 YOUTUBE_LINK = re.compile(r"https://www\.youtube\.com/watch\?v=([\w-]{11})")
 
@@ -82,6 +88,27 @@ def core_feels(dance: dict) -> list[str]:
             if dance["id"] in (anchored.get(feel["id"], {}).get("anchors") or [])]
 
 
+@functools.cache
+def evenings() -> list[dict]:
+    """The kinds of event with the dances that a source names for each."""
+    current = {v["canonical"] for pack in load("manifest.yaml")["packs"]
+               for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)}
+    entries = yaml.safe_load(EVENINGS.read_text(encoding="utf-8"))
+    for entry in entries:
+        name = entry.get("event", "an entry")
+        require(entry, {"event", "dances", "source"}, name, EVENINGS)
+        require(entry["source"], {"title", "url", "read"}, f"the source of {name}", EVENINGS)
+        if unknown := set(entry["dances"]) - current:
+            sys.exit(f"{EVENINGS.name}: {name} has unknown or deprecated dances: {', '.join(sorted(unknown))}")
+    return entries
+
+
+def danced_at(dance: dict) -> str:
+    """The events of the dance, each linked to its source."""
+    return " · ".join(f'[{e["event"]}]({e["source"]["url"]} "Source: {html.escape(e["source"]["title"])}")'
+                      for e in evenings() if dance["canonical"] in e["dances"])
+
+
 def facts(dance: dict, pack: str, with_music: bool) -> list[str]:
     """What a DJ needs first, one line each; a fact that the data does not state is left out.
 
@@ -94,6 +121,8 @@ def facts(dance: dict, pack: str, with_music: bool) -> list[str]:
         rows.append(("Music", " · ".join(value_link("genre", genre, DOCS_ROOT) for genre in genres)))
     if with_music and (feels := core_feels(dance)):
         rows.append(("Rhythm", " · ".join(value_link("rhythmic_feel", feel, DOCS_ROOT) for feel in feels)))
+    if events := danced_at(dance):
+        rows.append(("Danced at", events))
     family = load(f"packs/{pack}/pack.yaml")["display_name"]
     rows += [("Family", f"[{family}]({DOCS_ROOT}model/vocabulary/{pack_file(pack)})"),
              ("In the tag", f"`{dance['canonical']}`" + (", short for International" if dance["canonical"].endswith("(Intl)") else ""))]
@@ -186,34 +215,57 @@ def music(dance: dict, example: dict | None) -> list[str]:
     return ["## Which music", "", *out] if out else []
 
 
-def role(field: str, rule: dict) -> str | None:
-    """How much the field counts in the rule."""
+def role(field: str, rule: dict) -> str:
+    """How much the field counts in the rule; "free" if the rule only rules out some of its values."""
+    if field in rule["decides"]:
+        return "decides"
     if field in rule.get("helps", []):
         return "helps"
     for step in rule["decides"]:
-        if field == step:
-            return "decides"
         if isinstance(step, dict) and field in step["first_of"]:
             return "first" if field == step["first_of"][0] else "next"
-    return None
+    return "free" if field in rule.get("rules_out", {}) else "open"
 
 
-def one_of(field: str, values: list[str]) -> str:
+def listed(field: str, values: list[str], joint: str = "or") -> str:
     *others, last = [value_link(field, value, DOCS_ROOT) for value in values]
-    return f"{', '.join(others)} or {last}." if others else f"{last}."
+    return f"{', '.join(others)} {joint} {last}." if others else f"{last}."
+
+
+def tempo_in_words(dance: dict) -> str:
+    if "tempo_min" not in dance:
+        return "This standard has no tempo for this dance yet."
+    band = f"{dance['tempo_min']} to {dance['tempo_max']} beats a minute"
+    if dance["tempo_note"].startswith("Estimate"):
+        return f"About {band}. This is an estimate."
+    if "tempo_wide_min" not in dance:
+        return f"{band}."
+    text = f"{band} is comfortable. The dance also works from {dance['tempo_wide_min']} to {dance['tempo_wide_max']}."
+    fast = " The fastest songs are for experienced dancers." if dance["tempo_wide_max"] > dance["tempo_max"] else ""
+    return text + fast
+
+
+def rhythm_in_words(dance: dict, rule: dict) -> str:
+    match role("rhythmic_feel", rule):
+        case "free":
+            return f"Leave out {listed('rhythmic_feel', rule['rules_out']['rhythmic_feel'], 'and')}"
+        case "open":
+            return "This standard names no rhythm for this dance yet."
+        case "first":
+            return f"{listed('rhythmic_feel', core_feels(dance))} If the rhythm is not tagged, look at the genre."
+        case _:
+            return listed("rhythmic_feel", core_feels(dance))
 
 
 def how_to_choose(dance: dict, rule: dict, compared: list[dict], example: dict | None) -> list[str]:
     """The selection rule in words, then the tempo chart and the recordings."""
     if unworded := [f for f in ("bpm", "rhythmic_feel", "genre") if (f, role(f, rule)) not in IMPORTANCE]:
         sys.exit(f"selection_rules.yaml: {dance['canonical']} gives {', '.join(unworded)} a role that has no page text")
-    pace = f"{dance['tempo_min']} to {dance['tempo_max']} beats a minute is comfortable."
-    if "tempo_wide_min" in dance:
-        pace += f" The dance also works from {dance['tempo_wide_min']} to {dance['tempo_wide_max']}."
-        if dance["tempo_wide_max"] > dance["tempo_max"]:
-            pace += " The fastest songs are for experienced dancers."
-    rhythm = f"{one_of('rhythmic_feel', core_feels(dance))} If the rhythm is not tagged, look at the genre."
-    details = {"bpm": pace, "rhythmic_feel": rhythm, "genre": one_of("genre", dance["typical_genres"])}
+    known = {"bpm": "tempo_min" in dance, "rhythmic_feel": bool(core_feels(dance))}
+    if unused := [f for f, present in known.items() if present and role(f, rule) == "open"]:
+        sys.exit(f"selection_rules.yaml: {dance['canonical']} has data for {', '.join(unused)}, but its rule leaves it out")
+    details = {"bpm": tempo_in_words(dance), "rhythmic_feel": rhythm_in_words(dance, rule),
+               "genre": listed("genre", dance["typical_genres"])}
     lines = [f"- **{IMPORTANCE[field, role(field, rule)]}** {detail}" for field, detail in details.items()]
     return ["## How to choose a song", "", *lines, "",
             *(tempo_comparison(dance, compared) if compared else []), *recordings(example)]

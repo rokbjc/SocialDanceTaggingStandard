@@ -7,8 +7,8 @@
 
 - dance: Lindy Hop
   intro: >-
-    A partner dance from Harlem's Savoy Ballroom. Partners swing away from each other and back, and each of them
-    improvises to the band.
+    A lively partner dance to swing music. Partners swing away from each other and back, and each of them improvises to
+    the band.
   beside: [Balboa, Collegiate Shag, St. Louis Shag, Boogie Woogie]
   videos:
     authentic:
@@ -60,8 +60,8 @@
 
 - dance: Laminu
   intro: >-
-    A slow partner dance from Long Beach, California, in the 1940s and 1950s. Partners stay in a close hold, as in
-    Balboa, but take larger steps and travel and turn around the floor to slow swing songs.
+    A slow partner dance in a close hold. Partners take large steps and travel and turn around the floor to slow swing
+    songs.
   beside: [Slow Balboa, Balboa, Slow Drag, Blues]
   videos:
     authentic:
@@ -83,8 +83,8 @@
 
 - dance: Slow Balboa
   intro: >-
-    A slow form of Balboa. Partners stay chest to chest as in Balboa, but on slow music they have time for extra small
-    steps and long, smooth turns, so the couple seems to glide across the floor.
+    A slow partner dance, chest to chest. Partners have time for extra small steps and long, smooth turns, so the couple
+    seems to glide across the floor.
   beside: [Laminu, Balboa, Blues, Fox Trot]
   videos:
     modern:
@@ -106,8 +106,7 @@
 
 - dance: Collegiate Shag
   intro: >-
-    A lively partner dance of the 1930s, named after the college students who made it popular. Partners stay close,
-    hop from foot to foot and often hold their joined hands high.
+    A lively partner dance. Partners stay close, hop from foot to foot and often hold their joined hands high.
   beside: [Balboa, St. Louis Shag, Lindy Hop, Quickstep]
   videos:
     modern:
@@ -129,8 +128,7 @@
 
 - dance: St. Louis Shag
   intro: >-
-    A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in one place and kick, stomp and step
-    together, often side by side. It is closely related to the Charleston.
+    A fast partner dance. Partners stay in one place and kick, stomp and step together, often side by side.
   beside: [Collegiate Shag, Balboa, Charleston, Lindy Hop]
   videos:
     modern:
@@ -152,8 +150,8 @@
 
 - dance: Boogie Woogie
   intro: >-
-    A European partner dance from the swing family that developed in the 1940s. Partners face each other, mostly move
-    along a line, and improvise quick footwork to boogie woogie, rock'n'roll and rhythm and blues.
+    A lively partner dance. Partners face each other, mostly move along a line, and improvise quick footwork to boogie
+    woogie, rock'n'roll and rhythm and blues.
   beside: [Rockabilly Jive, Lindy Hop, Jive (Intl)]
   videos:
     modern:
@@ -206,8 +204,8 @@
 
 - dance: Solo Jazz
   intro: >-
-    Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise with steps from the
-    swing era, alone, in a circle of friends, or together in a known routine such as the Shim Sham.
+    Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise alone or in a circle of
+    friends, or dance a known routine together, such as the Shim Sham.
   beside: [Charleston, Lindy Hop, Tap Dance]
   videos:
     modern:
@@ -229,8 +227,8 @@
 
 - dance: Charleston
   intro: >-
-    The dance craze of the 1920s, named after the city in South Carolina. Feet twist in and out and legs kick forward
-    and back. People dance it alone, with a partner, or as part of Lindy Hop.
+    Feet twist in and out, and legs kick forward and back. People dance it alone, with a partner, or as part of Lindy
+    Hop.
   beside: [Solo Jazz, Lindy Hop, St. Louis Shag, Quickstep]
   videos:
     modern:
@@ -252,8 +250,8 @@
 
 - dance: Tap Dance
   intro: >-
-    The dancer makes music with metal plates under the shoes. Tap grew from African American and Irish step dancing,
-    and its improvised form is close to jazz: the feet play like a drum.
+    The dancer makes music with metal plates under the shoes: the feet play like a drum. Many dancers improvise, as jazz
+    musicians do.
   beside: [Solo Jazz, Charleston, Lindy Hop]
   videos:
     modern:
@@ -276,7 +274,7 @@
 - dance: Electro Swing
   intro: >-
     A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle
-    and hip hop moves. There is no fixed basic step, and much of it spread through online videos.
+    and hip hop moves. There is no fixed basic step.
   beside: [Charleston, Solo Jazz, Lindy Hop]
   videos:
     modern:
@@ -342,7 +340,7 @@
       caption: "The partners hold each other close and hardly travel. The feet drag over the floor, and the pauses are part of the dance."
   listen:
     - hear: Very long beats
-      dance: There is about one beat in a second, or fewer. The couple needs the whole beat to move its weight from one foot to the other.
+      dance: The couple needs the whole beat to move its weight from one foot to the other.
     - hear: Three small notes inside each beat
       dance: Piano, guitar or cymbal often divides the slow beat into three. Hips and upper body can move with these notes while the feet wait.
     - hear: Weight on two and four
