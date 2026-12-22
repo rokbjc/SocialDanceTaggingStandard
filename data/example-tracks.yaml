@@ -246,7 +246,7 @@ typical:
      genre: "Country", rhythmic_feel: "Waltz",
      why: "Count three even beats with a strong first one: the couple lowers into it, then rises through the bar. At about 87 beats a minute, each long step has time to close.",
      links: ["https://www.youtube.com/watch?v=IuWqEKrvqcs"]}
-- dance: "Tango (International)"
+- dance: "Tango (Intl)"
   tracks:
   - {artist: "Malando", title: "La cumparsita",
      genre: "Tango", rhythmic_feel: "Tango Marcato",
@@ -275,7 +275,7 @@ typical:
      genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
      why: "Fast, light swing keeps the couple bouncing through runs, hops and quick side steps at competition speed. Pauses in the music make it a better choice for experienced dancers than for a first quickstep.",
      links: ["https://www.youtube.com/watch?v=KsefOgWryjE"]}
-- dance: "Cha-Cha-Cha (Ballroom)"
+- dance: "Cha-Cha (Intl)"
   start_page: true
   shows: "One song, two genres"
   tracks:
@@ -287,13 +287,13 @@ typical:
      genre: "Rock", rhythmic_feel: "Cha-Cha-Chá",
      why: "Under the rock sound, the beat is still cha-cha-chá: even and square, with the three quick steps ending on beat one. The heavier drive suits stronger, sharper steps than Puente's version.",
      links: ["https://www.youtube.com/watch?v=U3XPzwjhSZw"]}
-- dance: "Samba (Ballroom)"
+- dance: "Samba (Intl)"
   tracks:
   - {artist: "Sérgio Mendes", title: "Mas Que Nada",
      genre: "Samba (Music)", rhythmic_feel: "Samba (Batucada)",
      why: "This is the 2006 version with The Black Eyed Peas. Its steady 100 beats a minute is the speed of competition samba, with time to finish each bounce and rolling step.",
      links: ["https://www.youtube.com/watch?v=ucD0gTr66ho"]}
-- dance: "Rumba (Ballroom)"
+- dance: "Rumba (Intl)"
   tracks:
   - {artist: "Doris Day", title: "Perhaps, Perhaps, Perhaps",
      genre: "Adult Standards", rhythmic_feel: "Bolero-Rumba",
@@ -305,7 +305,7 @@ typical:
      genre: "Paso Doble", rhythmic_feel: "Paso Doble March",
      why: "This two-beat march drives proud, straight walks, and its strong accents show when to stamp or hold a pose. Competition dancers usually fit their steps to the phrases and accents of this tune.",
      links: ["https://www.youtube.com/watch?v=XBkzLXlip6A"]}
-- dance: "Jive (Ballroom)"
+- dance: "Jive (Intl)"
   tracks:
   - {artist: "Elvis Presley", title: "Jailhouse Rock",
      genre: "Early Rock 'n' Roll", rhythmic_feel: "Backbeat",

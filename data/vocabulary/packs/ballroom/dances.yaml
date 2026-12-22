@@ -15,7 +15,7 @@ values:
   canonical: Ballroom Standard
   aliases: []
   tradition: ballroom-international-standard
-  description: 'The International Standard group of DanceSport: Slow Waltz, Tango (International), Viennese Waltz, Slow Foxtrot and Quickstep. A group value, not a dance with its own steps.'
+  description: 'The International Standard group of DanceSport: Slow Waltz, Tango (Intl), Viennese Waltz, Slow Foxtrot and Quickstep. A group value, not a dance with its own steps.'
   display:
     code: BST
     emoji: 🩰
@@ -56,8 +56,9 @@ values:
     color: '#FDBADF'
   tempo_note: WDSF/WDC Slow Waltz 28-30 mpm x 3 beats (3/4) = 84-90 bpm
 - id: tango-international
-  canonical: Tango (International)
+  canonical: Tango (Intl)
   aliases:
+  - Tango (International)
   - Ballroom Tango
   - International Tango
   tradition: ballroom-international-standard
@@ -144,8 +145,9 @@ values:
     color: '#E091FE'
   tempo_note: WDSF/WDC Quickstep 50-52 mpm x 4 beats (4/4) = 200-208 bpm
 - id: cha-cha-ballroom
-  canonical: Cha-Cha-Cha (Ballroom)
+  canonical: Cha-Cha (Intl)
   aliases:
+  - Cha-Cha-Cha (Ballroom)
   - International Cha-Cha-Cha
   - International Cha Cha
   - Ballroom Cha-Cha-Cha
@@ -169,8 +171,9 @@ values:
     color: '#F7AB8C'
   tempo_note: WDSF/WDC Cha-Cha-Cha 30-32 mpm x 4 beats (4/4) = 120-128 bpm
 - id: samba-ballroom
-  canonical: Samba (Ballroom)
+  canonical: Samba (Intl)
   aliases:
+  - Samba (Ballroom)
   - International Samba
   - Ballroom Samba
   tradition: ballroom-international-latin
@@ -192,8 +195,9 @@ values:
     color: '#C5786B'
   tempo_note: WDSF/WDC Samba 48-52 mpm x 2 beats (2/4) = 96-104 bpm
 - id: rumba-ballroom
-  canonical: Rumba (Ballroom)
+  canonical: Rumba (Intl)
   aliases:
+  - Rumba (Ballroom)
   - International Rumba
   - Ballroom Rumba
   tradition: ballroom-international-latin
@@ -236,8 +240,9 @@ values:
     color: '#D06600'
   tempo_note: WDSF/WDC Paso Doble 60-62 mpm x 2 beats (2/4) = 120-124 bpm
 - id: jive-ballroom
-  canonical: Jive (Ballroom)
+  canonical: Jive (Intl)
   aliases:
+  - Jive (Ballroom)
   - International Jive
   tradition: ballroom-international-latin
   family: ballroom-latin

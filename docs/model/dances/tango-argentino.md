@@ -44,7 +44,7 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 
 ## How fast
 
-Beats per minute on a social floor, beside dances that share music or dancers with it. For Tango (International), the numbers are those in ballroom competitions.
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Tango (Intl), the numbers are those in ballroom competitions.
 
 <div class="sdts-tempo" markdown="1">
 
@@ -52,7 +52,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:21.4%"></span></span> <span>180–240</span>
 - [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:12.5%;width:16.1%"></span></span> <span>75–120</span>
 - [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
-- [Tango (International)](../../model/dances/tango-international.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

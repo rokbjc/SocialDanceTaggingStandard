@@ -12,6 +12,10 @@ All notable changes are documented here. Format follows
   `docs/images/scales/`.
 
 ### Changed
+- **Breaking:** the five International dances with a relative of the same name have shorter names, which fit a player:
+  `Cha-Cha (Intl)`, `Samba (Intl)`, `Rumba (Intl)`, `Jive (Intl)` and `Tango (Intl)`. The old names
+  (`Cha-Cha-Cha (Ballroom)`, `Tango (International)` and so on) are aliases, so tagged files still resolve; the ids
+  and the constants in `Dances` do not change.
 - **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
   application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
 - An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.

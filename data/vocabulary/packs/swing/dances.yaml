@@ -213,7 +213,7 @@ values:
   replaced_by: rockabilly-jive
   description: 'The retired general name for the social European jive that grew out of the American jitterbug in the 1940s; its
     current name in the standard is Rockabilly Jive. Distinguishing trait: a social dance without a competition technique
-    (vs. Jive (Ballroom)).'
+    (vs. Jive (Intl)).'
   disambiguation: A retired general name; use Rockabilly Jive (swing/rockabilly-jive). NOT the International Latin
     competition dance (ballroom/jive-ballroom).
   display:
@@ -268,8 +268,8 @@ values:
   description: 'The social jive of the rockabilly and rock''n''roll scene, danced to medium and fast records of the 1950s
     and to the bands that revive them. The basic takes four beats, and the joined hands pump the beat and lead the turns.
     Distinguishing trait: the partners do not mirror each other; the leader steps from side to side while the follower
-    steps back and forward (vs. the mirrored, six-count Jive (Ballroom) and the six-count Boogie Woogie).'
-  disambiguation: NOT Jive (Ballroom) (ballroom/jive-ballroom) and NOT acrobatic Rock'n'Roll,
+    steps back and forward (vs. the mirrored, six-count Jive (Intl) and the six-count Boogie Woogie).'
+  disambiguation: NOT Jive (Intl) (ballroom/jive-ballroom) and NOT acrobatic Rock'n'Roll,
     a competition sport.
   display:
     code: RBJ

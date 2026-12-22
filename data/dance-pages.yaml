@@ -154,7 +154,7 @@
   intro: >-
     A European partner dance from the swing family that developed in the 1940s. Partners face each other, mostly move
     along a line, and improvise quick footwork to boogie woogie, rock'n'roll and rhythm and blues.
-  beside: [Rockabilly Jive, Lindy Hop, Jive (Ballroom)]
+  beside: [Rockabilly Jive, Lindy Hop, Jive (Intl)]
   videos:
     modern:
       id: xMDKVor4RAU
@@ -178,7 +178,7 @@
     The main partner dance of the rockabilly and rock'n'roll scene; many dancers there simply call it jive. The
     partners do not mirror each other: one steps from side to side, the other back and forward, and the joined hands
     pump the beat.
-  beside: [Boogie Woogie, Jive (Ballroom), Lindy Hop]
+  beside: [Boogie Woogie, Jive (Intl), Lindy Hop]
   videos:
     authentic:
       id: Xz3DWDMCB-E
@@ -492,7 +492,7 @@
   intro: >-
     A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise
     every step.
-  beside: [Vals, Milonga, Canyengue, Tango (International)]
+  beside: [Vals, Milonga, Canyengue, Tango (Intl)]
   videos:
     modern:
       id: x7cpQUdYtWM
@@ -603,7 +603,7 @@
     - hear: Extra notes between the beats
       dance: Some figures have four, five or six steps in a bar. Then the feet are quick while the music stays slow.
 
-- dance: Tango (International)
+- dance: Tango (Intl)
   intro: >-
     The ballroom tango, based on the dance from Argentina and given fixed rules in England in the 1920s. Couples move
     with sharp steps and sudden stops, and they do not rise and sink.
@@ -646,7 +646,7 @@
   intro: >-
     The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in long steps, and one movement runs
     into the next.
-  beside: [Quickstep, Slow Waltz, Tango (International)]
+  beside: [Quickstep, Slow Waltz, Tango (Intl)]
   videos:
     modern:
       id: 6aIo7GR0EUo
@@ -688,11 +688,11 @@
     - hear: A clear pulse under the tune
       dance: At this speed the couple needs a beat that is easy to find. It carries them in long runs across the floor.
 
-- dance: Cha-Cha-Cha (Ballroom)
+- dance: Cha-Cha (Intl)
   intro: >-
     The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings. Partners stay mostly on the spot,
     with sharp hip movement and three quick steps at the end of each bar.
-  beside: [Cha-Cha-Cha, Rumba (Ballroom), Samba (Ballroom), Hustle]
+  beside: [Cha-Cha-Cha, Rumba (Intl), Samba (Intl), Hustle]
   videos:
     modern:
       id: ys0dUXfTR5I
@@ -711,11 +711,11 @@
     - hear: The same speed in every song
       dance: Competition music stays between 120 and 128 beats a minute. Couples can use the steps they practised without a change of speed.
 
-- dance: Samba (Ballroom)
+- dance: Samba (Intl)
   intro: >-
     The ballroom form of a Brazilian dance. Couples travel around the floor, and a soft bend and stretch of the knees
     gives the dance its bounce.
-  beside: [Cha-Cha-Cha (Ballroom), Rumba (Ballroom), Paso Doble, Merengue]
+  beside: [Cha-Cha (Intl), Rumba (Intl), Paso Doble, Merengue]
   videos: {}
   listen:
     - hear: A deep drum on the second beat
@@ -727,11 +727,11 @@
     - hear: Many drums at the same time
       dance: Each drum plays its own pattern, and the layers keep the music moving. Couples move on around the room, counter-clockwise.
 
-- dance: Rumba (Ballroom)
+- dance: Rumba (Intl)
   intro: >-
     A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in one place, and the hips move as the
     weight settles after each step.
-  beside: [Cha-Cha-Cha (Ballroom), Samba (Ballroom), Bachata, Son Cubano]
+  beside: [Cha-Cha (Intl), Samba (Intl), Bachata, Son Cubano]
   videos:
     modern:
       id: SFTOQg0u7Ec
@@ -754,7 +754,7 @@
   intro: >-
     A dance to Spanish march music that plays with the theatre of the bullfight. The leader acts the bullfighter, the
     follower usually his cape, and both hold themselves tall and proud.
-  beside: [Samba (Ballroom), Cha-Cha-Cha (Ballroom), Tango (International)]
+  beside: [Samba (Intl), Cha-Cha (Intl), Tango (Intl)]
   videos:
     modern:
       id: cPdj0EWMTSg
@@ -773,7 +773,7 @@
     - hear: A strong last section
       dance: Many pasodobles end with a part called the trío, played strongly. Dancers can save their biggest shapes for it.
 
-- dance: Jive (Ballroom)
+- dance: Jive (Intl)
   intro: >-
     The fastest of the ballroom Latin dances. It came from the American jitterbug, which soldiers brought to Europe
     around 1940, and dancers stay on the spot with springy knees, kicks and flicks.
@@ -939,7 +939,7 @@
   intro: >-
     The social form of the Cuban cha-cha-chá, danced since the 1950s and often played at salsa parties today. Partners
     take two slower steps and three quick ones in every four beats, with turns and solo steps known from salsa.
-  beside: [Salsa, Mambo, Son Cubano, Cha-Cha-Cha (Ballroom)]
+  beside: [Salsa, Mambo, Son Cubano, Cha-Cha (Intl)]
   videos:
     modern:
       id: HIJ96SlRLGY

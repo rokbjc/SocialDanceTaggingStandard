@@ -1,4 +1,4 @@
-# Rumba (Ballroom)
+# Rumba (Intl)
 
 A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in one place, and the hips move as the weight settles after each step. Wikipedia: [Ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba).
 
@@ -10,7 +10,7 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
 - <span>Tempo</span> <span markdown="span">**100–108** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
-- <span>In the tag</span> <span markdown="span">`Rumba (Ballroom)`</span>
+- <span>In the tag</span> <span markdown="span">`Rumba (Intl)`, short for International</span>
 
 </div>
 <figure>
@@ -47,9 +47,9 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 
 <div class="sdts-tempo" markdown="1">
 
-- [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
-- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
-- [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
+- [Rumba (Intl)](../../model/dances/rumba-intl.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
+- [Cha-Cha (Intl)](../../model/dances/cha-cha-intl.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Samba (Intl)](../../model/dances/samba-intl.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
 - [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:17.9%"></span></span> <span>110–160</span>
 - [Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:25.0%"></span></span> <span>140–210</span>
 
@@ -70,6 +70,6 @@ A recording that shows what dancers look for:
 
 ## In the tag
 
-Write `Rumba (Ballroom)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `International Rumba` or `Ballroom Rumba`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-rumba-ballroom).
+Write `Rumba (Intl)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Rumba (Ballroom)` or `International Rumba` or `Ballroom Rumba`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-rumba-intl).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

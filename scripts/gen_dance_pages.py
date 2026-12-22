@@ -89,7 +89,7 @@ def facts(dance: dict, pack: str) -> list[str]:
         rows.append(("Rhythm", " · ".join(value_link("rhythmic_feel", feel, DOCS_ROOT) for feel in feels)))
     family = load(f"packs/{shown}/pack.yaml")["display_name"]
     rows += [("Family", f"[{family}]({DOCS_ROOT}model/vocabulary/dances/{shown}.md)"),
-             ("In the tag", f"`{dance['canonical']}`")]
+             ("In the tag", f"`{dance['canonical']}`" + (", short for International" if dance["canonical"].endswith("(Intl)") else ""))]
     return ['<div class="sdts-facts" markdown="1">', "",
             *(f"- <span>{name}</span> <span markdown=\"span\">{value}</span>" for name, value in rows), "", "</div>"]
 
