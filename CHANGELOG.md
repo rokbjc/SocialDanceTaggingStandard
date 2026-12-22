@@ -19,7 +19,7 @@ All notable changes are documented here. Format follows
 - The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 
 ### Fixed
-- Laminu, Slow Balboa, Country Two-Step and Country Waltz have their core rhythmic feels. The list of feels no longer says
+- Laminu, Slow Balboa, Country Two-Step, Country Waltz and Chicago Triple have their core rhythmic feels. The list of feels no longer says
   that no dance uses `Two-step` and `Western Swing Shuffle`.
 - The description of Country Cha-Cha no longer claims a straight backbeat, for which no source was found.
 
