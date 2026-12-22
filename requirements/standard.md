@@ -58,6 +58,7 @@ taggers); both are required: STD-N-02 covers the latter.
 | STD-F-17 | MUST | In ID3v2.4 `TPE1`, `TPE2`, `TCON`, `TMOO`, `TCOM`, `TEXT` and `TLAN` hold one value per text string, `TPUB` and `TXXX:SDTS_*` hold one `"; "`-delimited string, and a reader accepts both forms. | `spec.md` §Conformance "ID3v2.4 text frames"; `Id3ContainerFramesTests`. |
 | STD-F-18 | MUST | A musician credit and a production credit have one defined home and text form in each container, and a role without a name of its own keeps its name. | `spec.md` §Conformance "Credits"; `credit_tags` in `fields.yaml`; `Mp4FileTests`, `OggFileTests`. |
 | STD-F-19 | MUST | A writer writes field ids as confirmation-gate tokens; a reader also accepts the listed legacy tokens, prefers the field id, and keeps every other token. | `spec.md` §Conformance "Confirmation gates"; `legacy_tokens` in `fields.yaml`; `ConfirmationGatesTests`. |
+| STD-F-20 | MAY | An application that offers songs for a dance MAY use the selection rules; one that does MUST put each song in the group that the spec defines. | `spec.md` §Conformance "Selection rules"; `conformance/vectors/selection/groups.json`. *(conformance vector)* |
 
 ## 4. Non-functional requirements (ISO/IEC 25010)
 

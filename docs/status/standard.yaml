@@ -200,6 +200,16 @@
     ConfirmationGatesTests.Parse_PrefersTheCanonicalToken_InAnyOrder passed on 2026-12-13.
   source: requirements/standard.md
 
+- id: STD-F-20
+  kind: requirement
+  title: An application that uses the selection rules puts each song in the group that the spec defines
+  status: proven
+  evidence: >-
+    docs/standard/spec.md §Conformance "Selection rules"; SelectionRuleConformanceTests.Group_MatchesVectors reproduced
+    conformance/vectors/selection/groups.json on 2026-12-22. The evaluator lives in the test project; the
+    packages have no API for it yet.
+  source: requirements/standard.md
+
 - id: STD-N-01
   kind: requirement
   title: Spec, field registry and vocabulary are mutually consistent, with no drift

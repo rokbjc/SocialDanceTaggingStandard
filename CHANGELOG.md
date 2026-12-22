@@ -11,7 +11,8 @@ All notable changes are documented here. Format follows
   pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
   `docs/images/scales/`.
 - `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. The
-  first rules are for Balboa, Milonga, Vals, West Coast Swing, Slow Drag and Funky Butt.
+  first rules are for Balboa, Milonga, Vals, West Coast Swing, Slow Drag and Funky Butt. The spec
+  defines the groups that follow from a rule (spec: Selection rules); `conformance/vectors/selection/groups.json` pins them.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
 - The pages of the swing dances and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with

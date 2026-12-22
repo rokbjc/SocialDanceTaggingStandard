@@ -1,7 +1,9 @@
 # HAND-MAINTAINED: which tags say that a song suits a dance. Keys: rules: {<dance id>: {decides, helps, rules_out}}.
 # Checked against schemas/selection-rules.schema.json. Consumed by scripts/gen_dance_pages.py.
+# The groups that follow from the answers: docs/standard/spec.md, Selection rules.
 #
-# A rule names fields; only `rules_out` names values. Each field answers yes, no or unknown; a missing tag is unknown.
+# A rule names fields; only `rules_out` names values. Each field answers yes, no or unknown; a missing tag is unknown,
+# and a value outside the vocabulary counts as missing. With several genres, one yes is enough, then one unknown.
 # - `bpm`: yes inside tempo_min/tempo_max or tempo_wide_min/tempo_wide_max of the dance; a song that only the wide band
 #   holds ranks lower. Unknown when only half or double the BPM lies in tempo_min/tempo_max and no person has confirmed the
 #   BPM. Otherwise no.
