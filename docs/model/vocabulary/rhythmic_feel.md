@@ -846,9 +846,54 @@ A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar
 
 - **Habanera** `HAB`, also danced here; see [Tango (Argentine)](#feel-habanera).
 
+## Country
+
+<a id="feel-two-step"></a>
+
+<a id="two-step"></a>
+
+### 🤠 Two-step `2ST`
+
+pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accent: [on-beat](#ax-accent-on-beat)
+
+A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.
+
+**Distinguishing trait**, musically close to Two-Beat but set apart by its even 8ths and its country instrumentation (fiddle, steel guitar, country vocals)
+
+| vs | how it differs |
+|---|---|
+| **Western Swing Shuffle** | it does not swing. |
+
+🔊 [Hear and see Two-step](../feels/two-step.md)
+
+<sub>Aliases: Country Two-Step · Two Step</sub>
+
+- **Waltz** `WLZ`, also danced here; see [Ballroom (International)](#feel-waltz).
+
+<a id="feel-western-swing-shuffle"></a>
+
+<a id="western-swing-shuffle"></a>
+
+### 🐎 Western Swing Shuffle `WSW`
+
+pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent: [backbeat](#ax-accent-backbeat)
+
+An uptempo triplet shuffle with a backbeat from the western-swing tradition, swung jazz feel played on fiddle and steel guitar with a country accent (Bob Wills and the Texas Playboys).
+
+**Distinguishing trait**, 
+
+| vs | how it differs |
+|---|---|
+| **Jump Shuffle** | it carries country/western instrumentation rather than horns |
+| **Two-step** | it is a swung shuffle rather than straight 8ths. |
+
+🔊 [Hear and see Western Swing Shuffle](../feels/western-swing-shuffle.md)
+
+<sub>Aliases: Western Shuffle</sub>
+
 ## Cross-genre & listening (no anchoring dance)
 
-Feels with no social dance in the current packs, a flavour or listening groove, not a floor feel.
+No dance in the current packs has one of these feels as its core.
 
 <a id="feel-shuffle"></a>
 
@@ -885,47 +930,6 @@ The specific New Orleans brass-band parade/procession drum feel: kick on 1 and 3
 🔊 [Hear and see Second Line](../feels/second-line.md)
 
 <sub>Aliases: NOLA Second Line · Second-Line</sub>
-
-<a id="feel-two-step"></a>
-
-<a id="two-step"></a>
-
-### 🤠 Two-step `2ST`
-
-pulse: [4](#ax-pulse-4) · subdiv: [straight](#ax-subdivision-straight) · accent: [on-beat](#ax-accent-on-beat)
-
-A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.
-
-**Distinguishing trait**, musically close to Two-Beat but set apart by its even 8ths and its country instrumentation (fiddle, steel guitar, country vocals)
-
-| vs | how it differs |
-|---|---|
-| **Western Swing Shuffle** | it does not swing. |
-
-🔊 [Hear and see Two-step](../feels/two-step.md)
-
-<sub>Aliases: Country Two-Step · Two Step</sub>
-
-<a id="feel-western-swing-shuffle"></a>
-
-<a id="western-swing-shuffle"></a>
-
-### 🐎 Western Swing Shuffle `WSW`
-
-pulse: [4](#ax-pulse-4) · subdiv: [triplet](#ax-subdivision-triplet) · accent: [backbeat](#ax-accent-backbeat)
-
-An uptempo triplet shuffle with a backbeat from the western-swing tradition, swung jazz feel played on fiddle and steel guitar with a country accent (Bob Wills and the Texas Playboys).
-
-**Distinguishing trait**, 
-
-| vs | how it differs |
-|---|---|
-| **Jump Shuffle** | it carries country/western instrumentation rather than horns |
-| **Two-step** | it is a swung shuffle rather than straight 8ths. |
-
-🔊 [Hear and see Western Swing Shuffle](../feels/western-swing-shuffle.md)
-
-<sub>Aliases: Western Shuffle</sub>
 
 ## Axis reference
 

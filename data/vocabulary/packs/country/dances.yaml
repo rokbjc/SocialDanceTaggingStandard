@@ -136,7 +136,7 @@ values:
   - Country
   - Pop
   description: 'The cha-cha of the country dance hall, danced freestyle by couples to mid-tempo country songs, with a triple
-    step (cha-cha-cha) in every bar and turns. Distinguishing trait: country songs with a straight backbeat at about 100-115
+    step (cha-cha-cha) in every bar and turns. Distinguishing trait: country songs at about 100-115
     BPM (vs. the street-latin Cha-Cha-Cha danced to Cuban music with clave at 110-130).'
   disambiguation: The freestyle country partner dance. The fixed couple sequences Cowboy (Traveling), Denver, El Paso and
     California Cha Cha are routines (field routine), not this value. NOT Cha-Cha-Cha (street-latin) and NOT Cha-Cha

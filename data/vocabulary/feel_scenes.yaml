@@ -4,6 +4,14 @@
 # cross-genre/listening flavor with no social dance). `anchors` = the dances the feel is core to.
 # Consumed by scripts/gen_vocab_docs.py to group the rhythmic-feel page by scene. Keys: feels: {<id>: …}.
 #
+# A source stands beside an anchor added since 2026-12-22. A dance without an anchor shows no rhythm on its page. Checked
+# on 2026-12-22 and left without one:
+# - more than one rhythm is normal: west-coast-swing, line-dance (each choreography has its own)
+# - the sources name genre, tempo or steps, but no rhythm that most of the music has: carolina-shag, triple-two-step,
+#   country-cha-cha, country-swing, nightclub-two-step, struttin, savoy-walk, texas-shuffle, piedmont-triple, funky-butt
+# - chicago-triple: chicago-shuffle is likely, but the one page that says so could not be opened:
+#   https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+#
 feels:
   jazz-swing-8ths:
     scenes:
@@ -19,6 +27,10 @@ feels:
     - tap-dance
     - foxtrot-slow
     - quickstep
+    # Dan Guest: http://www.lindycircle.com/music/
+    - laminu
+    # Slow swing music: https://swedishswing.se/1392-2/ and https://www.dancecomplex.org/?p=10022307
+    - slow-balboa
   walking-4:
     scenes:
       swing: 1
@@ -146,14 +158,22 @@ feels:
     scenes:
       ballroom: 1
       tango: 2
+      country: 1
     anchors:
     - waltz-slow
+    # https://ucwdc.org/wp-content/uploads/2026/08/Standards-for-Partner-Dance.pdf and
+    # https://pas.org/pas-blog/country-music-grooves-variations-on-the-classics/
+    - country-waltz
   second-line:
     scenes: {}
     anchors: []
   two-step:
-    scenes: {}
-    anchors: []
+    scenes:
+      country: 1
+    anchors:
+    # Sherry Lynn's dance school: https://docs.google.com/document/d/1CR2-kyys_KtFSznKWVEno_jOFuD02iZs/ and
+    # Eric Starr: https://www.streetdirectory.com/etoday/print_article.php?articleId=ffpej
+    - country-two-step
   nola-shuffle:
     scenes:
       blues: 2
@@ -175,8 +195,12 @@ feels:
       blues: 3
     anchors: []
   western-swing-shuffle:
-    scenes: {}
-    anchors: []
+    scenes:
+      country: 2
+    anchors:
+    # Western swing as music for the two-step: https://plainshumanities.unl.edu/encyclopedia/doc/egp.mus.050.html and
+    # https://digitalcommons.unl.edu/greatplainsquarterly/2569
+    - country-two-step
   swamp-shuffle:
     scenes:
       blues: 3
