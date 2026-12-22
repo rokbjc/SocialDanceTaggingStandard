@@ -1,6 +1,6 @@
 # Slow Foxtrot
 
-The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in long steps, and one movement runs into the next. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
+A smooth, slow ballroom dance. Couples glide around the floor in long steps, and one movement runs into the next. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -40,6 +40,25 @@ The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in
     The feet mostly pass each other and do not close. So the couple seems to walk on without a stop.
 
 </div>
+
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.")<br>The American dance, which joins the waltz in London ballrooms in the 1910s.</span>
+- **Add** <span><span class="sdts-recipe__outside">Long gliding walks</span> <span class="sdts-recipe__when">about 1918</span><br>Dancers in London take gliding steps, slow, quick, quick. Josephine Bradley, one of them, saw the English style start there.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1920</span><br>Bands in London play the foxtrot more slowly, which invites longer steps.</span>
+- **Add** <span><span class="sdts-recipe__outside">Josephine Bradley and G. K. Anderson</span> <span class="sdts-recipe__when">early 1920s</span><br>This pair does well in contests and is admired for its foxtrot. Their dancing helps to settle the style.</span>
+- **Mix** <span><span class="sdts-recipe__when">1924</span><br>The Imperial Society of Teachers of Dancing starts a ballroom group. It sets down how to dance the foxtrot and three other dances.</span>
+- **Result** <span><span class="sdts-recipe__result">Slow Foxtrot</span><br>A slow foxtrot with long, gliding steps.</span>
+
+</div>
+
+**Did you know?** One of its steps, the feather, is said to come from an accident. A man's shiny leather shoes stuck together, so he had to step to the outside.
+
+<small>Sources: [Imperial Society of Teachers of Dancing](https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom) · [Theresa Buckland, dance historian](https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf) · [Dan and Sandi Finch, round dance teachers, on a book by Oliver Wessel-Therhorn](https://www.rounddancing.net/dance/articles/guest/finch/names.html)</small>
 
 ## How fast
 

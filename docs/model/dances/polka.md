@@ -1,6 +1,6 @@
 # Polka
 
-A quick couple dance that came from Bohemia in the nineteenth century and spread over Europe and America. The steps have a small hop in them, and couples turn as they travel around the floor. Wikipedia: [Polka](https://en.wikipedia.org/wiki/Polka).
+A quick couple dance. The steps have a small hop in them, and couples turn as they travel around the floor. Wikipedia: [Polka](https://en.wikipedia.org/wiki/Polka).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)
 
@@ -41,6 +41,26 @@ A quick couple dance that came from Bohemia in the nineteenth century and spread
     Many polkas have a section called the trio. When the new tune starts, couples can calm their turns or change direction.
 
 </div>
+
+## How it came about
+
+Bohemia, now part of the Czech Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Bohemian folk dances</span> <span class="sdts-recipe__outside">Turning waltz</span> **?**<br>Some call it a folk dance of Bohemia. One historian thinks it more likely grew out of the waltz.</span>
+- **Add** <span><span class="sdts-recipe__outside">Czech patriots</span> <span class="sdts-recipe__when">1830s</span><br>In Prague, people who want their own Czech culture take up the dance as a sign of it.</span>
+- **Mix** <span><span class="sdts-recipe__when">1839</span><br>A band from Prague plays it in Vienna with great success.</span>
+- **Mix** <span><span class="sdts-recipe__when">1840s</span><br>The Prague teacher Johann Raab dances it in Paris. Soon London and America are wild about it too.</span>
+- **Result** <span><span class="sdts-recipe__result">Polka</span><br>A quick dance in which couples hop and whirl in each other's arms.</span>
+
+</div>
+
+**Did you know?** It was such a craze that clothes, hats, streets and dishes were named after it, and polka dots too.
+
+**Not settled:** Who invented it. A popular story names a servant girl, Anna Sležák, in a small Bohemian town. The historian Rich March thinks such a story is most likely a later romantic tale.
+
+<small>Sources: [Victoria and Albert Museum](https://collections.vam.ac.uk/item/O106094/polka--from--le-print-brandard-john/) · [JSTOR Daily, on historian Rich March](https://daily.jstor.org/the-rebellious-scandalous-origins-of-polka) · [Daniela Stavělová, Encyclopedia of Romantic Nationalism](https://ernie.uva.nl/viewer.p/21/56/object/122-160726) · [Vienna Institute for Strauss Research](https://www.johann-strauss.at/en/forschung/forschungssplitter/johann-strauss-vater-bringt-die-polka-nach-wien/) · [Maja Trochimczyk, University of Southern California](https://polishmusic.usc.edu/?p=3933)</small>
 
 ## How fast
 

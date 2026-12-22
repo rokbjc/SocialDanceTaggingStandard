@@ -1,6 +1,6 @@
 # Electro Swing
 
-A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle and hip hop moves. There is no fixed basic step. Wikipedia: [Electro swing](https://en.wikipedia.org/wiki/Electro_swing).
+A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle and other street dance moves. There is no fixed basic step. Wikipedia: [Electro swing](https://en.wikipedia.org/wiki/Electro_swing).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -63,7 +63,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 <div class="sdts-tempo" markdown="1">
 
-- [Electro Swing](../../model/dances/electro-swing.md "An uncodified freestyle dance done to electro swing music, mixing Lindy Hop, solo jazz, hip-hop and shuffle dance, largely a YouTube and party-event phenomenon.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:10.7%"></span></span> <span>110–140</span>
+- [Electro Swing](../../model/dances/electro-swing.md "An uncodified freestyle dance done to electro swing music, mixing Charleston, Lindy Hop, solo jazz, shuffle and other street dances, largely a YouTube and party-event phenomenon.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:10.7%"></span></span> <span>110–140</span>
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
 - [Solo Jazz](../../model/dances/solo-jazz.md "Improvised solo jazz dance (also called authentic or vernacular jazz) with no partner, performed in jam circles, performances and group routines on swing/jazz music.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>

@@ -763,6 +763,22 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
 **Distinguishing trait:** an insistent four-on-the-floor pulse with off-beat hi-hats built for continuous dancing (vs. the backbeat-driven Soul and Funk it grew from).
 
+**How it came about:** New York and Philadelphia
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).") [Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).") <span class="sdts-recipe__outside">Latin American music</span> <span class="sdts-recipe__when">early 1970s</span><br>DJs play these records for dancers at house parties, loft parties and other underground places in New York.</span>
+- **Add** <span><span class="sdts-recipe__outside">Black, Latino and gay dancers</span> <span class="sdts-recipe__when">early 1970s</span><br>They are most of the crowd in this new club life, and the DJ becomes its star.</span>
+- **Add** <span><span class="sdts-recipe__outside">Studio musicians in Philadelphia</span><br>At the Philadelphia International label they make the steady disco beat.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1970s</span><br>The film Saturday Night Fever carries disco to a wide public.</span>
+- **Result** <span><span class="sdts-recipe__result">Disco</span><br>Dance music with a steady bass drum on every beat, often with rich strings.</span>
+
+</div>
+
+**Did you know?** In 1979 a radio DJ in Chicago blew up thousands of records, most of them disco, in a baseball park between two games.
+
+<small>Sources: [Carnegie Hall, by the music scholar Portia Maultsby](https://timeline.carnegiehall.org/genres/disco)</small>
+
 **Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4)
 
 </details>

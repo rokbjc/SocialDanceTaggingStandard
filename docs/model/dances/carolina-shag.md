@@ -1,6 +1,6 @@
 # Carolina Shag
 
-A smooth partner dance from the beaches of North and South Carolina in the 1940s. Partners move forward and back along a line, keep the upper body quiet and show their skill in the feet. Wikipedia: [Carolina shag](https://en.wikipedia.org/wiki/Carolina_shag).
+A smooth partner dance done to beach music. Partners move forward and back along a line, keep the upper body quiet and show their skill in the feet. Wikipedia: [Carolina shag](https://en.wikipedia.org/wiki/Carolina_shag).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/carolina-shag/index.md#expert-review-pending)
 
@@ -40,6 +40,25 @@ A smooth partner dance from the beaches of North and South Carolina in the 1940s
     A small answer often comes when the singer stops. Dancers can place a slide or a turn of the foot there.
 
 </div>
+
+## How it came about
+
+Beaches of North and South Carolina
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Jitterbug</span> <span class="sdts-recipe__outside">Big Apple</span> **?** <span class="sdts-recipe__when">1930s and 1940s</span><br>Few agree on where it comes from. A writer on the shag says it likely grows from the Jitterbug, a circle dance called the Big Apple and the dancing in Black dance halls.</span>
+- **Add** <span>[Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") <span class="sdts-recipe__when">1940s</span><br>White dancers on the coast discover this Black music. It makes their dancing slower and smoother.</span>
+- **Add** <span><span class="sdts-recipe__outside">Charlie's Place, a Black night club</span> <span class="sdts-recipe__when">late 1940s</span><br>In Myrtle Beach, Black and white people dance there together. The encyclopedia of South Carolina calls it a key place for the shag.</span>
+- **Result** <span><span class="sdts-recipe__result">Carolina Shag</span><br>A smooth, quick dance along a line, danced to beach music.</span>
+
+</div>
+
+**Did you know?** In 1950 the Ku Klux Klan attacked Charlie's Place and fired hundreds of shots into the club.
+
+**Not settled:** When it began and where its name comes from. The state tourism page says that Black dancers began it in the late 1930s, while old white dancers say that it took its modern form in the late 1940s. One of them first heard the name at Charlie's Place, but Wikipedia names a beach in each of the two states.
+
+<small>Sources: [Facing South, quoting the shag writer Bo Bryan](https://www.facingsouth.org/2001/01/shag-dancing) · [South Carolina Encyclopedia](https://www.scencyclopedia.org/sce/entries/shag/) · [South Carolina tourism office](https://discoversouthcarolina.com/articles/celebrating-the-shag-south-carolinas-state-dance) · [The Sun News, a Myrtle Beach newspaper](https://news.yahoo.com/night-kkk-attacked-charlie-place-153000680.html) · [Wikipedia](https://en.wikipedia.org/wiki/Carolina_shag)</small>
 
 ## How fast
 

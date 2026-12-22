@@ -1887,3 +1887,718 @@
       title: US Patent and Trademark Office
       url: https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa
       read: '2026-12-22'
+
+- dance: Viennese Waltz
+  place: Austria
+  start:
+    maybe: true
+    what:
+      - outside: Ländler
+        kind: dance
+      - outside: Older spinning folk dances
+        kind: dance
+    text: Country dances in which couples turn round and round.
+    source: [habsburg, philharmonic]
+  then:
+    - when: late 1700s
+      text: The waltz pushes the minuet, a formal older dance, off the dance floor.
+      source: [habsburg]
+    - when: 1814 and 1815
+      text: Europe's leaders meet in Vienna and many balls are held. From there the waltz wins over the world.
+      source: [philharmonic, habsburg]
+    - add:
+        outside: Joseph Lanner and Johann Strauss
+        kind: other
+      when: after 1815
+      text: These band leaders give the waltz a Viennese style. Dancers stop hopping and glide in circles.
+      source: [habsburg]
+  result:
+    text: A fast waltz in which the couple keeps turning, to the right or to the left.
+    source: [philharmonic]
+  fact:
+    text: >-
+      The ballroom teachers of the Imperial Society of Teachers of Dancing in England fully accepted it only in 2010.
+    source: [istd]
+  unsettled:
+    text: >-
+      Whether it grew out of the Ländler. Some say so, but newer research sees the two as siblings that grew side by
+      side. Some authors also point to the volta, a couple dance of the 1500s.
+    source: [habsburg, philharmonic, natgeo]
+  sources:
+    habsburg:
+      title: Habsburg history website
+      url: https://habsburger.net/en/chapter/viennese-waltz
+      read: '2026-12-22'
+    philharmonic:
+      title: Berliner Philharmoniker
+      url: https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz
+      read: '2026-12-22'
+    natgeo:
+      title: National Geographic
+      url: https://www.nationalgeographic.com/history/history-magazine/article/history-waltz-dance-vienna
+      read: '2026-12-22'
+    istd:
+      title: Imperial Society of Teachers of Dancing
+      url: https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom
+      read: '2026-12-22'
+
+- dance: Slow Waltz
+  place: England
+  start:
+    what:
+      - outside: Old turning waltz
+        kind: dance
+      - outside: Boston
+        kind: dance
+    text: The waltz of the 1800s, which turns and turns, and the Boston, a newer, smoother waltz.
+    source: [buckland, circle]
+  then:
+    - add:
+        outside: Gliding walks of newer dances
+        kind: other
+      when: about 1918
+      text: Dancers in London take long gliding steps, slow, quick, quick. They use them in the waltz too.
+      source: [buckland]
+    - when: '1919'
+      text: The waltz comes back, played more slowly than during the war.
+      source: [buckland]
+    - when: early 1920s
+      text: London teachers and leading dancers work out a new way to dance it, called the English waltz.
+      source: [buckland]
+  result:
+    text: A slow, smooth waltz, also called the English waltz.
+    source: [buckland, philharmonic]
+  fact:
+    text: >-
+      In 1934 couples still danced it upright. By 1936 the leading handbook asked them to sway gently from side to
+      side, which the historian Richard Powers traces to the rumba.
+    source: [powers]
+  unsettled:
+    text: >-
+      Where the Boston comes from. Some say it is a slow American form of the Viennese waltz, but one writer who looked
+      found no reliable explanation for its name or origin.
+    source: [images]
+  sources:
+    buckland:
+      title: Theresa Buckland, dance historian
+      url: https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf
+      read: '2026-12-22'
+    circle:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+    philharmonic:
+      title: Berliner Philharmoniker
+      url: https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    images:
+      title: Images Musicales, sheet music blog
+      url: https://blog.imagesmusicales.be/the-slow-slower-slowest-boston-waltz/
+      read: '2026-12-22'
+
+- dance: One-Step
+  place: United States
+  start:
+    maybe: true
+    what:
+      - outside: Turkey Trot
+        kind: dance
+      - outside: Grizzly Bear
+        kind: dance
+    text: Lively couple dances of the early 1900s, named after animals.
+    source: [library, circle]
+  then:
+    - add:
+        genre: Ragtime
+      when: early 1900s
+      text: New music with a skipping beat, which African Americans developed. People dance the new dances to it.
+      source: [ragtime]
+    - add:
+        outside: Vernon and Irene Castle
+        kind: other
+      when: '1912'
+      text: This married couple dances the new dances in a proper way, so that all sorts of people take them up.
+      source: [ragtime]
+    - when: 1910s
+      text: Polite dancers drop the wild moves of the animal dances and call the calmer dance One-Step.
+      source: [library]
+  result:
+    text: Plain walking, one step to each beat, with no set order of steps.
+    source: [ragtime, steps]
+  fact:
+    text: >-
+      By 1920 the name sounded old-fashioned. So many people went on dancing the One-Step and called it by the newer
+      name, Fox-Trot.
+    source: [jazzage]
+  unsettled:
+    text: >-
+      What it grew from. Some call it a tamed Turkey Trot or Grizzly Bear. Richard Powers lists it beside those dances
+      and says it was first called the Four-Step.
+    source: [library, ragtime]
+  sources:
+    ragtime:
+      title: Richard Powers, Stanford dance historian
+      url: https://socialdance.stanford.edu/syllabi/ragtime_dance.htm
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/castle-walk/
+      read: '2026-12-22'
+    steps:
+      title: Library of Dance, One-Step page
+      url: https://www.libraryofdance.org/dances/ragtime-one-step/
+      read: '2026-12-22'
+    jazzage:
+      title: Richard Powers, Stanford dance historian, on the 1920s
+      url: https://socialdance.stanford.edu/Syllabi/jazz_age.htm
+      read: '2026-12-22'
+    circle:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+
+- dance: Fox Trot
+  place: United States
+  start:
+    maybe: true
+    what:
+      - dance: One-Step
+      - outside: Ragtime two-step
+        kind: dance
+    text: Walking dances to ragtime. It most likely began as a change to the One-Step.
+    source: [routledge, ottawa]
+  then:
+    - add:
+        outside: African American dancers
+        kind: other
+      when: before 1914
+      text: >-
+        The dancer Vernon Castle sees it in a club for Black people, says a story written down in 1919. A headline of
+        1914 has the Castles call it a Black step.
+      source: [library, lincoln]
+    - add:
+        outside: The Memphis Blues
+        kind: other
+      text: >-
+        The Castles' band leader, James Reese Europe, plays this tune slowly. The Castles make up a dance to it, as its
+        composer W.C. Handy tells the story.
+      source: [olaf, lincoln]
+    - when: July 1914
+      text: A New York paper says that the stage dancers Billy Kent and Jeanette Warner have made up the Fox Trot.
+      source: [popik]
+    - when: '1914'
+      text: Vernon and Irene Castle make the dance popular. They show it on a tour of 30 cities.
+      source: [lincoln, ottawa]
+  result:
+    text: A social dance that mixes slow and quick walking steps.
+    source: [routledge, ottawa]
+  fact:
+    text: The Castles first called it the Bunny Hug, as W.C. Handy told it in the story of his life.
+    source: [olaf]
+  unsettled:
+    text: >-
+      Whether the stage comic Harry Fox invented it and gave it his name. Many say so, and a newspaper of 1923 did too.
+      But two writers who searched the papers of the 1910s found nothing there that links him to the dance.
+    source: [routledge, popik, library]
+  sources:
+    routledge:
+      title: Susan Cook, Routledge Encyclopedia of Modernism
+      url: https://rem.routledge.com/articles/foxtrot
+      read: '2026-12-22'
+    ottawa:
+      title: University of Ottawa, silent film music project
+      url: https://omeka.uottawa.ca/silentfilmmusiccanada/exhibits/show/unusual-foxtrots/foxtrot-history-style
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/fox-trot/
+      read: '2026-12-22'
+    popik:
+      title: Barry Popik, word researcher, with newspapers of 1914
+      url: https://barrypopik.com/blog/foxtrot_dance
+      read: '2026-12-22'
+    lincoln:
+      title: Lincoln Center
+      url: https://lincolncenter.org/article/james-reese-europes-musical-journey
+      read: '2026-12-22'
+    olaf:
+      title: St. Olaf College student project
+      url: https://pages.stolaf.edu/americanmusic/2015/03/03/the-foxtrot-w-c-handy-the-castles-and-an-animal-obsession/
+      read: '2026-12-22'
+
+- dance: Slow Foxtrot
+  place: England
+  start:
+    what:
+      - dance: Fox Trot
+    text: The American dance, which joins the waltz in London ballrooms in the 1910s.
+    source: [istd, buckland]
+  then:
+    - add:
+        outside: Long gliding walks
+        kind: other
+      when: about 1918
+      text: >-
+        Dancers in London take gliding steps, slow, quick, quick. Josephine Bradley, one of them, saw the English style
+        start there.
+      source: [buckland]
+    - when: about 1920
+      text: Bands in London play the foxtrot more slowly, which invites longer steps.
+      source: [buckland]
+    - add:
+        outside: Josephine Bradley and G. K. Anderson
+        kind: other
+      when: early 1920s
+      text: This pair does well in contests and is admired for its foxtrot. Their dancing helps to settle the style.
+      source: [buckland]
+    - when: '1924'
+      text: >-
+        The Imperial Society of Teachers of Dancing starts a ballroom group. It sets down how to dance the foxtrot and
+        three other dances.
+      source: [istd]
+  result:
+    text: A slow foxtrot with long, gliding steps.
+    source: [buckland]
+  fact:
+    text: >-
+      One of its steps, the feather, is said to come from an accident. A man's shiny leather shoes stuck together, so he
+      had to step to the outside.
+    source: [names]
+  sources:
+    istd:
+      title: Imperial Society of Teachers of Dancing
+      url: https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom
+      read: '2026-12-22'
+    buckland:
+      title: Theresa Buckland, dance historian
+      url: https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf
+      read: '2026-12-22'
+    names:
+      title: Dan and Sandi Finch, round dance teachers, on a book by Oliver Wessel-Therhorn
+      url: https://www.rounddancing.net/dance/articles/guest/finch/names.html
+      read: '2026-12-22'
+
+- dance: Quickstep
+  place: England
+  start:
+    what:
+      - dance: Fox Trot
+    text: The foxtrot, danced fast.
+    source: [tempo, dancepedia]
+  then:
+    - add:
+        outside: Faster dance bands
+        kind: other
+      when: 1920s
+      text: >-
+        Bands in Britain play foxtrots faster and faster. This helps to make the fast foxtrot a dance of its own.
+      source: [dancepedia]
+    - add:
+        dance: Charleston
+      when: about 1925
+      text: It reaches England and leaves a strong mark on the fast foxtrot.
+      source: [circle, buckland]
+    - when: '1927'
+      text: >-
+        A yearly contest, the Star championship, drops the One-Step. In its place comes the fast foxtrot mixed with the
+        Charleston.
+      source: [dancepedia]
+    - when: '1929'
+      text: A big meeting of English dance teachers fixes its speed, much faster than the slow foxtrot.
+      source: [tempo]
+  result:
+    text: A fast, light ballroom dance with runs, hops and steps where the feet close.
+    source: [finch, dancepedia]
+  fact:
+    text: >-
+      A leading judge wrote that it went through an odd phase, mostly because dancers in contests wanted to please the
+      crowd.
+    source: [powers]
+  unsettled:
+    text: >-
+      Who started it, and when. Some name Frank Ford and Molly Spain, and Ford is said to have won a contest with it in
+      1927. But by another account, teachers in London spoke of the fast and slow foxtrot as two dances in 1924.
+    source: [skate, finch, dancepedia]
+  sources:
+    tempo:
+      title: Richard Powers, dance historian, on tempos
+      url: https://www.richardpowers.com/tempo-schism
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian, on English style
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    buckland:
+      title: Theresa Buckland, dance historian
+      url: https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf
+      read: '2026-12-22'
+    dancepedia:
+      title: Salsa Vida dance guide, citing the historian Allison Abra
+      url: https://www.salsavida.com/dancepedia/quickstep/
+      read: '2026-12-22'
+    circle:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+    skate:
+      title: Skate Guard, figure skating history blog
+      url: https://www.skateguardblog.com/2018/05/a-quick-minute-for-quickstep.html
+      read: '2026-12-22'
+    finch:
+      title: Dan and Sandi Finch, round dance teachers
+      url: https://rounddancing.net/dance/articles/guest/finch/afewnotesquickstep.html
+      read: '2026-12-22'
+
+- dance: Polka
+  place: Bohemia, now part of the Czech Republic
+  start:
+    maybe: true
+    what:
+      - outside: Bohemian folk dances
+        kind: dance
+      - outside: Turning waltz
+        kind: dance
+    text: Some call it a folk dance of Bohemia. One historian thinks it more likely grew out of the waltz.
+    source: [museum, jstor]
+  then:
+    - add:
+        outside: Czech patriots
+        kind: other
+      when: 1830s
+      text: In Prague, people who want their own Czech culture take up the dance as a sign of it.
+      source: [ernie]
+    - when: '1839'
+      text: A band from Prague plays it in Vienna with great success.
+      source: [strauss]
+    - when: 1840s
+      text: The Prague teacher Johann Raab dances it in Paris. Soon London and America are wild about it too.
+      source: [ernie, museum, jstor]
+  result:
+    text: A quick dance in which couples hop and whirl in each other's arms.
+    source: [jstor]
+  fact:
+    text: It was such a craze that clothes, hats, streets and dishes were named after it, and polka dots too.
+    source: [usc]
+  unsettled:
+    text: >-
+      Who invented it. A popular story names a servant girl, Anna Sležák, in a small Bohemian town. The historian Rich
+      March thinks such a story is most likely a later romantic tale.
+    source: [strauss, jstor]
+  sources:
+    museum:
+      title: Victoria and Albert Museum
+      url: https://collections.vam.ac.uk/item/O106094/polka--from--le-print-brandard-john/
+      read: '2026-12-22'
+    jstor:
+      title: JSTOR Daily, on historian Rich March
+      url: https://daily.jstor.org/the-rebellious-scandalous-origins-of-polka
+      read: '2026-12-22'
+    ernie:
+      title: Daniela Stavělová, Encyclopedia of Romantic Nationalism
+      url: https://ernie.uva.nl/viewer.p/21/56/object/122-160726
+      read: '2026-12-22'
+    strauss:
+      title: Vienna Institute for Strauss Research
+      url: https://www.johann-strauss.at/en/forschung/forschungssplitter/johann-strauss-vater-bringt-die-polka-nach-wien/
+      read: '2026-12-22'
+    usc:
+      title: Maja Trochimczyk, University of Southern California
+      url: https://polishmusic.usc.edu/?p=3933
+      read: '2026-12-22'
+
+- dance: West Coast Swing
+  place: California
+  start:
+    what:
+      - dance: Lindy Hop
+    when: 1930s
+    text: The Lindy Hop, made by Black dancers in New York, is popular all over the country. This dance grows from it.
+    source: [museum, powers]
+  then:
+    - when: about 1937
+      text: Dean Collins, a Lindy Hop dancer, moves to Los Angeles. His smooth way of dancing shapes swing there.
+      source: [wikipedia, powers]
+    - add:
+        outside: Arthur Murray dance schools
+        kind: other
+      when: early 1950s
+      text: >-
+        The teacher Laure Haile writes down the swing that people in California dance along a line. The schools call it
+        Western Swing.
+      source: [blair, wikipedia]
+    - add:
+        dance: Hustle
+      when: 1970s and 1980s
+      text: >-
+        One dance historian says that dancers in Southern California borrow from the disco Hustle, above all its walking
+        look. He finds that the older style was not much like the dance of today.
+      source: [powers]
+  result:
+    text: A swing dance along a line, now called West Coast Swing.
+    source: [wikipedia, blair]
+  fact:
+    text: >-
+      The teacher Skippy Blair tells that an advert for "Western Swing" brought no new students. A newspaper editor
+      suggested saying West Coast, and that worked.
+    source: [blair]
+  unsettled:
+    text: >-
+      When it got its name. Skippy Blair dates the new name to 1960, but Wikipedia tells of lessons in "The New West
+      Coast Swing" in 1948. The state museum of California says that film makers wanted the dance along a line, while
+      Wikipedia counts such stories as urban myths.
+    source: [blair, wikipedia, museum]
+  sources:
+    museum:
+      title: California State Capitol Museum
+      url: https://capitolmuseum.ca.gov/state-symbols/dance/
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian at Stanford
+      url: https://socialdance.stanford.edu/Syllabi/westcoast.htm
+      read: '2026-12-22'
+    blair:
+      title: Skippy Blair, teacher who was there
+      url: https://www.worldsdc.com/wp-content/uploads/2022/03/Article-Evolution-of-WCS.pdf
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/West_Coast_Swing
+      read: '2026-12-22'
+
+- dance: Carolina Shag
+  place: Beaches of North and South Carolina
+  start:
+    maybe: true
+    what:
+      - outside: Jitterbug
+        kind: dance
+      - outside: Big Apple
+        kind: dance
+    when: 1930s and 1940s
+    text: >-
+      Few agree on where it comes from. A writer on the shag says it likely grows from the Jitterbug, a circle dance
+      called the Big Apple and the dancing in Black dance halls.
+    source: [facing, encyclopedia]
+  then:
+    - add:
+        genre: Rhythm & Blues
+      when: 1940s
+      text: White dancers on the coast discover this Black music. It makes their dancing slower and smoother.
+      source: [encyclopedia]
+    - add:
+        outside: Charlie's Place, a Black night club
+        kind: other
+      when: late 1940s
+      text: >-
+        In Myrtle Beach, Black and white people dance there together. The encyclopedia of South Carolina calls it a key
+        place for the shag.
+      source: [encyclopedia, sunnews]
+  result:
+    text: A smooth, quick dance along a line, danced to beach music.
+    source: [tourism]
+  fact:
+    text: In 1950 the Ku Klux Klan attacked Charlie's Place and fired hundreds of shots into the club.
+    source: [sunnews]
+  unsettled:
+    text: >-
+      When it began and where its name comes from. The state tourism page says that Black dancers began it in the late
+      1930s, while old white dancers say that it took its modern form in the late 1940s. One of them first heard the
+      name at Charlie's Place, but Wikipedia names a beach in each of the two states.
+    source: [tourism, encyclopedia, wikipedia]
+  sources:
+    facing:
+      title: Facing South, quoting the shag writer Bo Bryan
+      url: https://www.facingsouth.org/2001/01/shag-dancing
+      read: '2026-12-22'
+    encyclopedia:
+      title: South Carolina Encyclopedia
+      url: https://www.scencyclopedia.org/sce/entries/shag/
+      read: '2026-12-22'
+    tourism:
+      title: South Carolina tourism office
+      url: https://discoversouthcarolina.com/articles/celebrating-the-shag-south-carolinas-state-dance
+      read: '2026-12-22'
+    sunnews:
+      title: The Sun News, a Myrtle Beach newspaper
+      url: https://news.yahoo.com/night-kkk-attacked-charlie-place-153000680.html
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Carolina_shag
+      read: '2026-12-22'
+
+- dance: Hustle
+  place: The Bronx, New York
+  start:
+    maybe: true
+    what:
+      - dance: Mambo
+      - dance: Salsa
+      - outside: Jitterbug
+        kind: dance
+    when: early 1970s
+    text: >-
+      Puerto Rican teenagers make it. Some name mambo and salsa as its roots, others the swing dancing of the 1950s.
+    source: [historical, washington, powers]
+  then:
+    - when: about 1972
+      text: >-
+        At house parties, elders do not like a slow and very close dance called the 500. The teenagers make a politer
+        one, at first without turns.
+      source: [wikipedia, historical]
+    - add:
+        genre: Disco
+      when: 1970s
+      text: Disco brings partner dancing back to the clubs. The dancers add turns and fancier steps.
+      source: [powers, historical]
+    - when: 1975 to 1978
+      text: >-
+        Van McCoy's hit song "The Hustle" helps the dance along. The film Saturday Night Fever then fills the clubs, but
+        many of the new people dance alone.
+      source: [historical, powers]
+  result:
+    text: A fast partner dance with many turns.
+    source: [historical]
+  fact:
+    text: >-
+      From the summer of 1974 there were Hustle parties at a recreation center in the Bronx. Gang members left the signs
+      of their gang at the door, and for a time there was less gang violence.
+    source: [historical]
+  unsettled:
+    text: >-
+      What it grew from. The Bronx historical society says that it came straight from salsa, and a dancer who studies it
+      names mambo, salsa and swing. The dance historian Richard Powers says that its steps are those of the swing that
+      teenagers danced in the 1950s.
+    source: [washington, historical, powers]
+  sources:
+    historical:
+      title: The Bronx County Historical Society
+      url: https://bronxhistoricalsociety.org/dance/2
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian at Stanford
+      url: https://socialdance.stanford.edu/Syllabi/70s_dances.htm
+      read: '2026-12-22'
+    washington:
+      title: University of Washington, on a Hustle researcher
+      url: https://artsci.washington.edu/news/2023-06/love-hustle
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Hustle_%28dance%29
+      read: '2026-12-22'
+
+- dance: Discofox
+  place: Europe
+  start:
+    what:
+      - dance: Fox Trot
+    text: Couples change the foxtrot so that it fits disco music.
+    source: [wikide, levinetics]
+  then:
+    - add:
+        outside: Solo dancing in discos
+        kind: other
+      when: 1970s
+      text: People dance freely on their own. Then they take hold of a partner again.
+      source: [school, wikien]
+    - add:
+        genre: Disco
+      when: 1970s
+      text: In the discos the floors are small and full, so the couple dances almost on the spot.
+      source: [wikide, club]
+    - add:
+        outside: Swing, Latin and rock 'n' roll dances
+        kind: other
+      text: They give turns and figures where the arms wrap around each other.
+      source: [wikide, levinetics]
+    - when: 1970s
+      text: A dance school says that people first call it Beatfox.
+      source: [school]
+  result:
+    text: A simple couple dance that is very popular in Germany, Austria and Switzerland.
+    source: [wikide]
+  fact:
+    text: >-
+      Dance schools share a world list of dances to teach. In 1979 the Discofox took the place of a dance called the
+      Beat on it.
+    source: [programme, club]
+  unsettled:
+    text: >-
+      When it began, and its tie to the American Hustle. German Wikipedia points to about 1967, a dance school to 1973
+      or 1974. Most pages say that the Hustle came up at the same time, but one dance platform says that the Discofox
+      grew from it.
+    source: [wikide, school, wikien, levinetics, udansa]
+  sources:
+    wikide:
+      title: German Wikipedia
+      url: https://de.wikipedia.org/wiki/Discofox
+      read: '2026-12-22'
+    wikien:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Discofox
+      read: '2026-12-22'
+    udansa:
+      title: udansa, a dance platform
+      url: https://udansa.com/de/tanz-ratgeber/tanzmusik/geschichte-der-tanzmusik-genres/discofox-geschichte-vom-hustle-zum-partytanz-klassiker
+      read: '2026-12-22'
+    school:
+      title: Tanzschule Schmitt, a German dance school
+      url: https://www.tanzschule-schmitt-seehaus.de/taenze/discofox
+      read: '2026-12-22'
+    levinetics:
+      title: Levinetics, a dance school in Hamburg
+      url: https://levinetics.de/disco-fox/
+      read: '2026-12-22'
+    club:
+      title: VfL Tanzsport, a sports club page
+      url: https://vfl-tanzsport.de/discofox-der-vielseitige-allrounder-im-tanzsport/
+      read: '2026-12-22'
+    programme:
+      title: German Wikipedia on the World Dance Programme
+      url: https://de.wikipedia.org/wiki/Welttanzprogramm
+      read: '2026-12-22'
+
+- genre: Disco
+  place: New York and Philadelphia
+  start:
+    what:
+      - genre: Soul
+      - genre: Funk
+      - outside: Latin American music
+        kind: genre
+    when: early 1970s
+    text: DJs play these records for dancers at house parties, loft parties and other underground places in New York.
+    source: [carnegie]
+  then:
+    - add:
+        outside: Black, Latino and gay dancers
+        kind: other
+      when: early 1970s
+      text: They are most of the crowd in this new club life, and the DJ becomes its star.
+      source: [carnegie]
+    - add:
+        outside: Studio musicians in Philadelphia
+        kind: other
+      text: At the Philadelphia International label they make the steady disco beat.
+      source: [carnegie]
+    - when: late 1970s
+      text: The film Saturday Night Fever carries disco to a wide public.
+      source: [carnegie]
+  result:
+    text: Dance music with a steady bass drum on every beat, often with rich strings.
+    source: [carnegie]
+  fact:
+    text: >-
+      In 1979 a radio DJ in Chicago blew up thousands of records, most of them disco, in a baseball park between two
+      games.
+    source: [carnegie]
+  sources:
+    carnegie:
+      title: Carnegie Hall, by the music scholar Portia Maultsby
+      url: https://timeline.carnegiehall.org/genres/disco
+      read: '2026-12-22'

@@ -1,6 +1,6 @@
 # Discofox
 
-A partner dance from the discos of Europe in the 1970s, still danced at parties and weddings in Germany, Austria and Switzerland. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
+A partner dance for parties and weddings. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)
 
@@ -42,6 +42,27 @@ A partner dance from the discos of Europe in the 1970s, still danced at parties 
     The voice or the keyboards go on alone. The couple can slow down in close hold and start to turn again when the drum returns.
 
 </div>
+
+## How it came about
+
+Europe
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.")<br>Couples change the foxtrot so that it fits disco music.</span>
+- **Add** <span><span class="sdts-recipe__outside">Solo dancing in discos</span> <span class="sdts-recipe__when">1970s</span><br>People dance freely on their own. Then they take hold of a partner again.</span>
+- **Add** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") <span class="sdts-recipe__when">1970s</span><br>In the discos the floors are small and full, so the couple dances almost on the spot.</span>
+- **Add** <span><span class="sdts-recipe__outside">Swing, Latin and rock 'n' roll dances</span><br>They give turns and figures where the arms wrap around each other.</span>
+- **Mix** <span><span class="sdts-recipe__when">1970s</span><br>A dance school says that people first call it Beatfox.</span>
+- **Result** <span><span class="sdts-recipe__result">Discofox</span><br>A simple couple dance that is very popular in Germany, Austria and Switzerland.</span>
+
+</div>
+
+**Did you know?** Dance schools share a world list of dances to teach. In 1979 the Discofox took the place of a dance called the Beat on it.
+
+**Not settled:** When it began, and its tie to the American Hustle. German Wikipedia points to about 1967, a dance school to 1973 or 1974. Most pages say that the Hustle came up at the same time, but one dance platform says that the Discofox grew from it.
+
+<small>Sources: [German Wikipedia](https://de.wikipedia.org/wiki/Discofox) · [Wikipedia](https://en.wikipedia.org/wiki/Discofox) · [udansa, a dance platform](https://udansa.com/de/tanz-ratgeber/tanzmusik/geschichte-der-tanzmusik-genres/discofox-geschichte-vom-hustle-zum-partytanz-klassiker) · [Tanzschule Schmitt, a German dance school](https://www.tanzschule-schmitt-seehaus.de/taenze/discofox) · [Levinetics, a dance school in Hamburg](https://levinetics.de/disco-fox/) · [VfL Tanzsport, a sports club page](https://vfl-tanzsport.de/discofox-der-vielseitige-allrounder-im-tanzsport/) · [German Wikipedia on the World Dance Programme](https://de.wikipedia.org/wiki/Welttanzprogramm)</small>
 
 ## How fast
 

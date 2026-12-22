@@ -1,6 +1,6 @@
 # Quickstep
 
-A fast, light ballroom dance that grew out of the foxtrot and the Charleston in England in the 1920s. Couples run, hop and skip across the floor in ballroom hold. Wikipedia: [Quickstep](https://en.wikipedia.org/wiki/Quickstep).
+A fast, light ballroom dance. Couples run, hop and skip across the floor in ballroom hold. Wikipedia: [Quickstep](https://en.wikipedia.org/wiki/Quickstep).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -41,6 +41,27 @@ A fast, light ballroom dance that grew out of the foxtrot and the Charleston in 
     At this speed the couple needs a beat that is easy to find. It carries them in long runs across the floor.
 
 </div>
+
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.")<br>The foxtrot, danced fast.</span>
+- **Add** <span><span class="sdts-recipe__outside">Faster dance bands</span> <span class="sdts-recipe__when">1920s</span><br>Bands in Britain play foxtrots faster and faster. This helps to make the fast foxtrot a dance of its own.</span>
+- **Add** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-recipe__when">about 1925</span><br>It reaches England and leaves a strong mark on the fast foxtrot.</span>
+- **Mix** <span><span class="sdts-recipe__when">1927</span><br>A yearly contest, the Star championship, drops the One-Step. In its place comes the fast foxtrot mixed with the Charleston.</span>
+- **Mix** <span><span class="sdts-recipe__when">1929</span><br>A big meeting of English dance teachers fixes its speed, much faster than the slow foxtrot.</span>
+- **Result** <span><span class="sdts-recipe__result">Quickstep</span><br>A fast, light ballroom dance with runs, hops and steps where the feet close.</span>
+
+</div>
+
+**Did you know?** A leading judge wrote that it went through an odd phase, mostly because dancers in contests wanted to please the crowd.
+
+**Not settled:** Who started it, and when. Some name Frank Ford and Molly Spain, and Ford is said to have won a contest with it in 1927. But by another account, teachers in London spoke of the fast and slow foxtrot as two dances in 1924.
+
+<small>Sources: [Richard Powers, dance historian, on tempos](https://www.richardpowers.com/tempo-schism) · [Richard Powers, dance historian, on English style](https://www.richardpowers.com/english-ballroom-style) · [Theresa Buckland, dance historian](https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf) · [Salsa Vida dance guide, citing the historian Allison Abra](https://www.salsavida.com/dancepedia/quickstep/) · [Early Dance Circle](https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/) · [Skate Guard, figure skating history blog](https://www.skateguardblog.com/2018/05/a-quick-minute-for-quickstep.html) · [Dan and Sandi Finch, round dance teachers](https://rounddancing.net/dance/articles/guest/finch/afewnotesquickstep.html)</small>
 
 ## How fast
 

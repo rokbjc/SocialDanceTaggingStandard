@@ -1,6 +1,6 @@
 # Hustle
 
-A partner dance that Puerto Rican teenagers started in the Bronx in the early 1970s and the disco clubs of New York made famous. Partners keep changing places, fast and smooth, and the follower spins a lot. Wikipedia: [Hustle (dance)](https://en.wikipedia.org/wiki/Hustle_%28dance%29).
+A partner dance to disco music. Partners keep changing places, fast and smooth, and the follower spins a lot. Wikipedia: [Hustle (dance)](https://en.wikipedia.org/wiki/Hustle_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)
 
@@ -42,6 +42,26 @@ A partner dance that Puerto Rican teenagers started in the Bronx in the early 19
     The melody stops and the drums go on alone. Many dancers use it for a long spin or a stop.
 
 </div>
+
+## How it came about
+
+The Bronx, New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Mambo](../../model/dances/mambo.md "The dance to Palladium-era big-band mambo in 1940s-50s New York: a sharp, energetic partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven arrangements of Pérez Prado, Machito and Tito Puente.") [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-recipe__outside">Jitterbug</span> **?** <span class="sdts-recipe__when">early 1970s</span><br>Puerto Rican teenagers make it. Some name mambo and salsa as its roots, others the swing dancing of the 1950s.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1972</span><br>At house parties, elders do not like a slow and very close dance called the 500. The teenagers make a politer one, at first without turns.</span>
+- **Add** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") <span class="sdts-recipe__when">1970s</span><br>Disco brings partner dancing back to the clubs. The dancers add turns and fancier steps.</span>
+- **Mix** <span><span class="sdts-recipe__when">1975 to 1978</span><br>Van McCoy's hit song "The Hustle" helps the dance along. The film Saturday Night Fever then fills the clubs, but many of the new people dance alone.</span>
+- **Result** <span><span class="sdts-recipe__result">Hustle</span><br>A fast partner dance with many turns.</span>
+
+</div>
+
+**Did you know?** From the summer of 1974 there were Hustle parties at a recreation center in the Bronx. Gang members left the signs of their gang at the door, and for a time there was less gang violence.
+
+**Not settled:** What it grew from. The Bronx historical society says that it came straight from salsa, and a dancer who studies it names mambo, salsa and swing. The dance historian Richard Powers says that its steps are those of the swing that teenagers danced in the 1950s.
+
+<small>Sources: [The Bronx County Historical Society](https://bronxhistoricalsociety.org/dance/2) · [Richard Powers, dance historian at Stanford](https://socialdance.stanford.edu/Syllabi/70s_dances.htm) · [University of Washington, on a Hustle researcher](https://artsci.washington.edu/news/2023-06/love-hustle) · [Wikipedia](https://en.wikipedia.org/wiki/Hustle_%28dance%29)</small>
 
 ## How fast
 
