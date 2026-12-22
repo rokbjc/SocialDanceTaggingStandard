@@ -5,9 +5,6 @@ The oldest blues dance for couples that we know of, from the juke joints of the 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**40–70** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.")</span>
-- <span>Rhythm</span> <span markdown="span">[Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.") · [Compound Triplet](../../model/feels/compound-triplet.md "A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 8ths, giving a long, swaying, smooth character (slow blues ballads, doo-wop, gospel).") · [Delta Shuffle](../../model/feels/delta-shuffle.md "A triplet shuffle in the Mississippi Delta acoustic-blues tradition, raw and often loosely metered around a droning slide or fingerpicked guitar (Son House, Robert Johnson lineage).")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Slow Drag`</span>
 
@@ -24,7 +21,7 @@ The oldest blues dance for couples that we know of, from the juke joints of the 
 
 -   **Very long beats**
 
-    There is about one beat in a second, or fewer. The couple needs the whole beat to move its weight from one foot to the other.
+    The couple needs the whole beat to move its weight from one foot to the other.
 
 -   **Three small notes inside each beat**
 
@@ -40,7 +37,11 @@ The oldest blues dance for couples that we know of, from the juke joints of the 
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 40 to 70 beats a minute. This is an estimate.
+- **Rhythm must fit too.** [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials."), [Compound Triplet](../../model/feels/compound-triplet.md "A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 8ths, giving a long, swaying, smooth character (slow blues ballads, doo-wop, gospel).") or [Delta Shuffle](../../model/feels/delta-shuffle.md "A triplet shuffle in the Mississippi Delta acoustic-blues tradition, raw and often loosely metered around a droning slide or fingerpicked guitar (Son House, Robert Johnson lineage)."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -54,10 +55,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.")
 
 A recording that shows what dancers look for:
 

@@ -7,9 +7,6 @@ The quick and playful dance of the tango family, also the name of a tango dance 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**75–120** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).")</span>
-- <span>Rhythm</span> <span markdown="span">[Habanera](../../model/feels/habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango.") · [Milonga con Traspié](../../model/feels/milonga-con-traspie.md "The playful milonga whose dancers add traspié (contratiempo double-steps) over the habanera frame.")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Milonga`</span>
 
@@ -42,7 +39,11 @@ The quick and playful dance of the tango family, also the name of a tango dance 
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo helps.** 75 to 120 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Habanera](../../model/feels/habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango.") or [Milonga con Traspié](../../model/feels/milonga-con-traspie.md "The playful milonga whose dancers add traspié (contratiempo double-steps) over the habanera frame.").
+- **Genre decides.** [Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -56,10 +57,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).")
 
 Recordings that show what dancers look for:
 

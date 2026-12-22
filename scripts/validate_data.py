@@ -319,6 +319,7 @@ def selection_rule_errors(terms: list[tuple[str, str, dict]], rules: dict, feel_
     """Report every selection rule whose dance does not exist, is a group or retired, or lacks what the rule reads."""
     dances = {term.get("id"): term for _, dimension, term in terms if dimension == "dances"}
     anchored = {dance for feel in feel_scenes.values() for dance in feel.get("anchors") or []}
+    feels = {term.get("canonical"): term.get("id") for _, dimension, term in terms if dimension == "rhythmic_feel"}
     errors = []
     for dance_id, rule in rules.items():
         where = f"selection_rules.yaml: '{dance_id}'"
@@ -334,6 +335,13 @@ def selection_rule_errors(terms: list[tuple[str, str, dict]], rules: dict, feel_
                    "rhythmic_feel": ("anchor in feel_scenes.yaml", dance_id in anchored)}
         errors += [f"{where} reads {field}, but the dance has no {source}"
                    for field, (source, present) in sources.items() if field in read and not present]
+        for name in rule.get("rules_out", {}).get("rhythmic_feel", []):
+            if name not in feels:
+                errors.append(f"{where} rules out '{name}', which is not a rhythmic_feel canonical")
+            elif dance_id in (feel_scenes.get(feels[name], {}).get("anchors") or []):
+                errors.append(f"{where} rules out '{name}', a core rhythm of the dance in feel_scenes.yaml")
+        if "rules_out" in rule and "rhythmic_feel" in read:
+            errors.append(f"{where} has rhythmic_feel in rules_out and also in decides or helps")
     return errors
 
 

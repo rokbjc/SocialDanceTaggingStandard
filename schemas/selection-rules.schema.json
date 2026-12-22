@@ -66,6 +66,23 @@
         "helps": {
           "$ref": "#/$defs/fields",
           "minItems": 1
+        },
+        "rules_out": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rhythmic_feel"
+          ],
+          "properties": {
+            "rhythmic_feel": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          }
         }
       }
     }
