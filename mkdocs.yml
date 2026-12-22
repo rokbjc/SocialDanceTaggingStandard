@@ -22,6 +22,17 @@ theme:
     - scheme: slate
       toggle: { icon: material/weather-sunny, name: Light }
 
+# A page that was published and then renamed keeps its old address: old file -> new file.
+plugins:
+  - search
+  - redirects:
+      redirect_maps:
+        model/dances/cha-cha-cha-ballroom.md: model/dances/cha-cha-intl.md
+        model/dances/jive-ballroom.md: model/dances/jive-intl.md
+        model/dances/rumba-ballroom.md: model/dances/rumba-intl.md
+        model/dances/samba-ballroom.md: model/dances/samba-intl.md
+        model/dances/tango-international.md: model/dances/tango-intl.md
+
 # The bar at the top of every page links here; {page} becomes the title of the page.
 extra:
   comment_form: https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page={page}
