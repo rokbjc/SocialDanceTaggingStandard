@@ -4,7 +4,16 @@ A partner dance from the Dominican Republic, created in the 1960s to guitar musi
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**110–160** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")</span>
+- <span>Rhythm</span> <span markdown="span">[Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4.")</span>
+- <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin.md)</span>
+- <span>In the tag</span> <span markdown="span">`Bachata`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/_cFfvIHXgyM?start=0" title="A beach in the Dominican Republic (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A beach in the Dominican Republic (2019)</strong><br>Three steps to one side, then a tap or a small hip movement on the fourth beat. This is the relaxed style of the Dominican Republic.</figcaption>
@@ -43,6 +52,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Merengue](../../model/dances/merengue.md "The national dance of the Dominican Republic: a simple partner dance in 2/4 with a marching step on every beat, hip motion from alternating knee bends and slowly turning figures, usually in closed hold.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:14.3%"></span></span> <span>120–160</span>
 - [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Zouk](../../model/dances/zouk.md "Brazilian zouk: a partner dance that evolved in 1990s Brazil from the lambada, danced to zouk and remixed pop, with flowing body waves, follower head movements and circular upper-body rotations over a slow, spread-out basic.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:10.7%;width:10.7%"></span></span> <span>70–100</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

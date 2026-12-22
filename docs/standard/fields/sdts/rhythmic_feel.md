@@ -1,13 +1,6 @@
-# Rhythmic Feel &nbsp;·&nbsp; `rhythmic_feel`
+# Rhythmic Feel
 
-> Hold or deliberately switch the groove (shuffle vs straight vs slow-drag), the main blues flow lever beyond tempo.
-
-| | |
-|---|---|
-| **Type** | `enum` · single |
-| **Values** | SDTS baseline vocabulary -> Rhythmic Feels (canonical names + aliases) |
-| **Tag** | `TXXX:SDTS_RHYTHMIC_FEEL`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | active · Tempo & groove · SDTS-defined |
+**What it is for:** Hold or deliberately switch the groove (shuffle vs straight vs slow-drag), the main blues flow lever beyond tempo.
 
 The dominant rhythmic groove a dancer locks into, the pre-tempo axis (swung vs straight vs shuffle vs slow-drag) that separates two records at the same BPM and genre into different dances and floor energies. It is finer-grained than meter: meter only gates the beats-per-bar grouping, while feel captures the subdivision and accent character within that grouping.
 
@@ -26,18 +19,37 @@ The dominant rhythmic groove a dancer locks into, the pre-tempo axis (swung vs s
 - **March:** [Second Line](../../../model/feels/second-line.md "The specific New Orleans brass-band parade/procession drum feel: kick on 1 and 3 with a syncopated street-beat snare and dominant bass drum, played by a brass ensemble.") · [Paso Doble March](../../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.")
 - **Tango:** [Milonga con Traspié](../../../model/feels/milonga-con-traspie.md "The playful milonga whose dancers add traspié (contratiempo double-steps) over the habanera frame.") · [Tango Marcato](../../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.") · [Tango Síncopa](../../../model/feels/tango-sincopa.md "The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D&#x27;Arienzo, Biagi).") · [Tango Vals](../../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")
 
-**Rules.** Single value (cardinality single), one canonical Rhythmic Feel name (or alias resolving to one) from the controlled enum; resolve aliases to the canonical name before writing. Each value carries structured axes: pulse (2|3|4|mixed), subdivision (straight|triplet|bass-feel|mixed), accent (on-beat|off-beat|backbeat|clave|none). (`tier` ranks a feel inside its cluster, 1 = the general feel; it is absent for the 13 Latin, Brazilian, tango, march and waltz feels that have no general parent in their cluster, and those are ranked per dance scene through feel_scenes.yaml instead, so a single global rank never has to be swing-centric.) Beware name collisions: the 'Stride' feel vs the blues 'Stride' idiom, and the 'Slow Drag' feel vs the '#SD' Slow Drag occasion.
+## In the tag
 
-**Examples.** ✓ `Jazz Swing 8ths` · `Shuffle` · `Slow Drag` · `Stride` · `Manouche Swing`
+<div class="sdts-facts" markdown="1">
 
-**Avoid.**
+- <span>For example</span> <span markdown="span">`Jazz Swing 8ths` · `Shuffle` · `Slow Drag` · `Stride` · `Manouche Swing`</span>
+- <span>How many</span> <span markdown="span">one value</span>
+- <span>Stored in</span> <span markdown="span">`TXXX:SDTS_RHYTHMIC_FEEL`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4</span>
+
+</div>
+
+**Avoid**
+
 - `Swing`: too vague; use a catalog feel like `Jazz Swing 8ths`
 - `Jazz Swing 8ths; Shuffle`: single-valued; one primary feel
 - `Stride` meant as the blues idiom: beware the name collision; here it is the rhythmic feel
 
-**Notes.** Legacy on-disk mirror `COMM:Songs-DB_Custom4`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
+<details class="sdts-term" markdown="1">
+<summary>Exact rules, for programmers</summary>
 
-**Related.** [Genre](../id3/genre.md) · [Song Form](song_form.md) · [Tempo Stability](tempo_stability.md)
+- **Field id:** `rhythmic_feel`
+- **Type:** `enum`
+- **Values:** SDTS baseline vocabulary -> Rhythmic Feels (canonical names + aliases)
+- **Status:** active · Tempo & groove · SDTS-defined
+
+Single value (cardinality single), one canonical Rhythmic Feel name (or alias resolving to one) from the controlled enum; resolve aliases to the canonical name before writing. Each value carries structured axes: pulse (2|3|4|mixed), subdivision (straight|triplet|bass-feel|mixed), accent (on-beat|off-beat|backbeat|clave|none). (`tier` ranks a feel inside its cluster, 1 = the general feel; it is absent for the 13 Latin, Brazilian, tango, march and waltz feels that have no general parent in their cluster, and those are ranked per dance scene through feel_scenes.yaml instead, so a single global rank never has to be swing-centric.) Beware name collisions: the 'Stride' feel vs the blues 'Stride' idiom, and the 'Slow Drag' feel vs the '#SD' Slow Drag occasion.
+
+Legacy on-disk mirror `COMM:Songs-DB_Custom4`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
+
+</details>
+
+**Related:** [Genre](../id3/genre.md) · [Song Form](song_form.md) · [Tempo Stability](tempo_stability.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

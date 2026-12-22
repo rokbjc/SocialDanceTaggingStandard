@@ -4,7 +4,15 @@ The slow ballroom waltz, also called the English waltz. Couples travel around th
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**84–90** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Slow Waltz`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/x1a0OvfWsZc?start=14" title="A ballroom on a cruise ship (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A ballroom on a cruise ship (2025)</strong><br>Watch the couple rise and sink in every bar of three beats, while long turning steps carry them around the floor.</figcaption>
@@ -43,6 +51,8 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Viennese Waltz](../../model/dances/viennese-waltz.md "The original fast waltz of Vienna, danced as almost continuous natural and reverse turns that travel around the floor in closed hold, with far less rise and fall than the Slow Waltz.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:47.9%;width:2.1%"></span></span> <span>174–180</span>
 - [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
 - [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:21.4%"></span></span> <span>180–240</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

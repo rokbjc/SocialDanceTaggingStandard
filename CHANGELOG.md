@@ -6,16 +6,27 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
-### Changed
-- **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
-  application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
-- The page of Balboa has one section "How to choose a song" in place of "How fast" and "Which music".
-
 ### Added
+- Every scale has pictograms (`pictogram` in `data/fields.yaml`, spec: Pictograms): a lightning bolt for `energy`, a
+  pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
+  `docs/images/scales/`.
 - `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. The
   first rule is for Balboa.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
+
+### Changed
+- **Breaking:** the five International dances with a relative of the same name have shorter names, which fit a player:
+  `Cha-Cha (Intl)`, `Samba (Intl)`, `Rumba (Intl)`, `Jive (Intl)` and `Tango (Intl)`. The old names
+  (`Cha-Cha-Cha (Ballroom)`, `Tango (International)` and so on) are aliases, so tagged files still resolve; the ids
+  and the constants in `Dances` do not change.
+- **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
+  application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
+- The page of Balboa has one section "How to choose a song" in place of "How fast" and "Which music".
+- An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.
+  The stored numbers do not change.
+- The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short
+  list of facts, the start page lists the dances by family, and tables and rhythm grids fit a phone.
 
 ## [0.5.0-beta.1] - 2026-12-19
 

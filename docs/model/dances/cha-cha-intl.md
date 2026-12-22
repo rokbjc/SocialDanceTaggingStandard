@@ -1,10 +1,18 @@
-# Cha-Cha-Cha (Ballroom)
+# Cha-Cha (Intl)
 
 The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip movement and three quick steps at the end of each bar. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**120–128** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Cha-Cha (Intl)`, short for International</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/ys0dUXfTR5I?start=0" title="A ballroom social evening (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A ballroom social evening (2019)</strong><br>Watch the three quick steps at the end of each bar, and the hips that move as the knees straighten.</figcaption>
@@ -39,11 +47,13 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 
 <div class="sdts-tempo" markdown="1">
 
-- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Cha-Cha (Intl)](../../model/dances/cha-cha-intl.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
 - [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
-- [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
-- [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
+- [Rumba (Intl)](../../model/dances/rumba-intl.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
+- [Samba (Intl)](../../model/dances/samba-intl.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
 - [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 
@@ -64,6 +74,6 @@ Recordings that show what dancers look for:
 
 ## In the tag
 
-Write `Cha-Cha-Cha (Ballroom)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `International Cha-Cha-Cha` or `International Cha Cha` or `Ballroom Cha-Cha-Cha` or `Ballroom Cha Cha`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-cha-cha-cha-ballroom).
+Write `Cha-Cha (Intl)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Cha-Cha-Cha (Ballroom)` or `International Cha-Cha-Cha` or `International Cha Cha` or `Ballroom Cha-Cha-Cha` or `Ballroom Cha Cha`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-cha-cha-intl).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

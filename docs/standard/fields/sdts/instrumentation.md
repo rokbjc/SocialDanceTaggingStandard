@@ -1,13 +1,6 @@
-# Instrumentation (Ensemble) &nbsp;·&nbsp; `instrumentation`
+# Instrumentation (Ensemble)
 
-> Balance big-band 'meat' against small-combo texture and alternate ensemble size for variety.
-
-| | |
-|---|---|
-| **Type** | `enum` · single |
-| **Values** | SDTS baseline vocabulary -> Instrumentation/Ensemble (canonical ensemble forms; carries a 'size' axis per value) |
-| **Tag** | `TXXX:SDTS_INSTRUMENTATION`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | active · Sound & ensemble · SDTS-defined |
+**What it is for:** Balance big-band 'meat' against small-combo texture and alternate ensemble size for variety.
 
 The performing-ensemble format of the recording, its size tier (solo through large) and idiom. Distinct from instrument_led (which lead voice carries the track), vocality (how much is sung) and lead_vocal (who sings): instrumentation is about the shape and weight of the whole group, not who fronts it or whether anyone sings.
 
@@ -22,18 +15,37 @@ The performing-ensemble format of the recording, its size tier (solo through lar
 - **Medium group:** [New Orleans Brass Band](../../../model/vocabulary/instrumentation.md#new-orleans-brass-band "A street wind ensemble, the roots of jazz, where three front-line horns (cornet/trumpet, clarinet, trombone) collectively improvise over a portable rhythm section of tuba, banjo, and marching drums.") · [Dixieland](../../../model/vocabulary/instrumentation.md#dixieland "A traditional-jazz band built on collective front-line polyphony (cornet/trumpet, clarinet, trombone) over a banjo/piano/bass/drums rhythm section, playing the 1920s trad and revival repertoire.") · [Soul Blues Band](../../../model/vocabulary/instrumentation.md#soul-blues-band "Front-and-center vocal plus horn section plus rhythm section, a more produced sound than the Blues Band, pairing a gospel-trained voice with a polished rhythmic engine and &#x27;glamorous&#x27; horns (Memphis Stax/Hi style).") · [Western Swing Band](../../../model/vocabulary/instrumentation.md#western-swing-band "Country instruments (fiddle, steel guitar) playing swing jazz, a unique fusion found in no other genre, with the lineup expanding from 5 to 18+ players and jazz elements (sax, trumpet) added on top.")
 - **Large group:** [Big Band](../../../model/vocabulary/instrumentation.md#big-band "A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other, the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson&#x27;s arranging template.") · [Orchestra](../../../model/vocabulary/instrumentation.md#orchestra "A large ensemble built around a string section, often with woodwinds, brass, and a rhythm section behind a singer, the lush studio backing of vocal-jazz, easy-listening, and pop-standards sessions (Sinatra-with-strings, Nelson Riddle arrangements).")
 
-**Rules.** Single-value enum: exactly one canonical ensemble form per track (no list, so the field-level delimiter does not apply). Value must resolve to a canonical name from the controlled vocabulary; each value carries a vocabulary-defined 'size' axis (solo through large) so DJs can filter by ensemble size independently of genre. Distinct from instrument_led (lead voice) and vocality (vocal presence/gender).
+## In the tag
 
-**Examples.** ✓ `Big Band` · `Jazz Combo` · `Solo Piano` · `Vocal + Piano` · `Manouche`
+<div class="sdts-facts" markdown="1">
 
-**Avoid.**
+- <span>For example</span> <span markdown="span">`Big Band` · `Jazz Combo` · `Solo Piano` · `Vocal + Piano` · `Manouche`</span>
+- <span>How many</span> <span markdown="span">one value</span>
+- <span>Stored in</span> <span markdown="span">`TXXX:SDTS_INSTRUMENTATION`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4</span>
+
+</div>
+
+**Avoid**
+
 - `Saxophone`: that's a lead instrument (instrument_led), not an ensemble; use e.g. `Jazz Combo`
 - `Big Band; Orchestra`: single-valued; pick one
 - `Quartet`, not a catalog ensemble value
 
-**Notes.** Legacy on-disk mirror `COMM:Songs-DB_Custom5`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
+<details class="sdts-term" markdown="1">
+<summary>Exact rules, for programmers</summary>
 
-**Related.** [Instrument-Led](instrument_led.md) · [Vocality](vocality.md)
+- **Field id:** `instrumentation`
+- **Type:** `enum`
+- **Values:** SDTS baseline vocabulary -> Instrumentation/Ensemble (canonical ensemble forms; carries a 'size' axis per value)
+- **Status:** active · Sound & ensemble · SDTS-defined
+
+Single-value enum: exactly one canonical ensemble form per track (no list, so the field-level delimiter does not apply). Value must resolve to a canonical name from the controlled vocabulary; each value carries a vocabulary-defined 'size' axis (solo through large) so DJs can filter by ensemble size independently of genre. Distinct from instrument_led (lead voice) and vocality (vocal presence/gender).
+
+Legacy on-disk mirror `COMM:Songs-DB_Custom5`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
+
+</details>
+
+**Related:** [Instrument-Led](instrument_led.md) · [Vocality](vocality.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

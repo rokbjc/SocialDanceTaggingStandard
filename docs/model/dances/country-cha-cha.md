@@ -4,6 +4,17 @@ A slow, playful cha-cha danced to country songs. Couples take a small triple ste
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country.md#expert-review-pending)
 
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**100–115** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.")</span>
+- <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country.md)</span>
+- <span>In the tag</span> <span markdown="span">`Country Cha-Cha`</span>
+
+</div>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -33,6 +44,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Polka](../../model/dances/polka.md "A lively couple dance in 2/4 that spread from Bohemia across Europe and the Americas in the nineteenth century, built on a hop-step-close pattern turned around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:23.2%;width:7.1%"></span></span> <span>105–125</span>
 - [Country Swing](../../model/dances/country-swing.md "The swing of the country dance hall: East Coast Swing technique (rock step and triple steps) danced on the spot to country songs, with many turns, wraps, dips and tricks.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:26.8%;width:12.5%"></span></span> <span>115–150</span>
 - [Nightclub Two-Step](../../model/dances/nightclub-two-step.md "A smooth partner dance to slow and mid-tempo ballads, developed by Buddy Schwimmer in California in the mid-1960s and now one of the UCWDC couples dances: a side step and a rock step (quick-quick-slow, or slow-quick-quick) with flowing turns.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:12.5%;width:5.4%"></span></span> <span>75–90</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

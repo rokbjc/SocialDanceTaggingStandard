@@ -22,6 +22,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 import yaml
+from _scale_picture import DRAWINGS, FACES, pictogram_fits
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -416,6 +417,10 @@ def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
             continue
         top = SCALE_RANGES[kind][1]
         expected = list(range(top - 8, top + 1, 2))
+        pictogram = field.get("pictogram") or []
+        if not pictogram_fits(kind, pictogram):
+            allowed = " and ".join(FACES) if kind == "bipolar" else f"one of {', '.join(DRAWINGS)}"
+            errors.append(f"fields.yaml: '{field['id']}' is a {kind} scale, so pictogram must be {allowed}, not {pictogram}")
         described = [step.get("value") for step in field["scale"]]
         if described != expected:
             errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected the anchors {expected}")

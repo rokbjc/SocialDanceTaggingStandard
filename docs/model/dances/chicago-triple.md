@@ -2,7 +2,14 @@
 
 A lively blues dance made in Chicago for the electric bands of the city. Its base is a triple step, three steps in two beats, and dancers leave it and come back to it as the music asks. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues.md)</span>
+- <span>In the tag</span> <span markdown="span">`Chicago Triple`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/F6y0R1PNyj8?start=0" title="Ewan and Ash at home (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Ewan and Ash at home (2019)</strong><br>Listen for the shuffle and watch the three quick steps that go with it. The couple leaves this basic step and comes back to it.</figcaption>

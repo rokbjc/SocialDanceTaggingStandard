@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 146 26" width="146" height="26" role="img" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<title>2.5 of 5</title>
+<g transform="translate(0)">
+<g fill="#2f8f6b" stroke="#2f8f6b"><ellipse cx="6.5" cy="10.5" rx="3.6" ry="5.5"/><ellipse cx="6.5" cy="20" rx="2.6" ry="2.4"/><ellipse cx="17.5" cy="6.5" rx="3.6" ry="5.5"/><ellipse cx="17.5" cy="16" rx="2.6" ry="2.4"/></g>
+</g>
+<g transform="translate(30)">
+<g fill="#2f8f6b" stroke="#2f8f6b"><ellipse cx="6.5" cy="10.5" rx="3.6" ry="5.5"/><ellipse cx="6.5" cy="20" rx="2.6" ry="2.4"/><ellipse cx="17.5" cy="6.5" rx="3.6" ry="5.5"/><ellipse cx="17.5" cy="16" rx="2.6" ry="2.4"/></g>
+</g>
+<g transform="translate(60)">
+<g fill="none" stroke="#8b93a5"><ellipse cx="6.5" cy="10.5" rx="3.6" ry="5.5"/><ellipse cx="6.5" cy="20" rx="2.6" ry="2.4"/><ellipse cx="17.5" cy="6.5" rx="3.6" ry="5.5"/><ellipse cx="17.5" cy="16" rx="2.6" ry="2.4"/></g>
+<clipPath id="half"><rect x="-1" y="-1" width="13" height="26"/></clipPath>
+<g fill="#2f8f6b" stroke="#2f8f6b" clip-path="url(#half)"><ellipse cx="6.5" cy="10.5" rx="3.6" ry="5.5"/><ellipse cx="6.5" cy="20" rx="2.6" ry="2.4"/><ellipse cx="17.5" cy="6.5" rx="3.6" ry="5.5"/><ellipse cx="17.5" cy="16" rx="2.6" ry="2.4"/></g>
+</g>
+<g transform="translate(90)">
+<g fill="none" stroke="#8b93a5"><ellipse cx="6.5" cy="10.5" rx="3.6" ry="5.5"/><ellipse cx="6.5" cy="20" rx="2.6" ry="2.4"/><ellipse cx="17.5" cy="6.5" rx="3.6" ry="5.5"/><ellipse cx="17.5" cy="16" rx="2.6" ry="2.4"/></g>
+</g>
+<g transform="translate(120)">
+<g fill="none" stroke="#8b93a5"><ellipse cx="6.5" cy="10.5" rx="3.6" ry="5.5"/><ellipse cx="6.5" cy="20" rx="2.6" ry="2.4"/><ellipse cx="17.5" cy="6.5" rx="3.6" ry="5.5"/><ellipse cx="17.5" cy="16" rx="2.6" ry="2.4"/></g>
+</g>
+</svg>

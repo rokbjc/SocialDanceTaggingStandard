@@ -28,7 +28,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it once. Orange strokes
 
 ## Where you meet it
 
-**Dances:** [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.")
+**Dances:** [Rumba (Intl)](../../model/dances/rumba-intl.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.")
 
 ## In the tag
 

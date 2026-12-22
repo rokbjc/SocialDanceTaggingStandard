@@ -27,7 +27,7 @@ Two bars (4 beats) are drawn, because the pattern of the small drum takes two ba
 
 ## Where you meet it
 
-**Dances:** [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.")
+**Dances:** [Samba (Intl)](../../model/dances/samba-intl.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.")
 
 ## In the tag
 

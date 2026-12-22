@@ -4,7 +4,16 @@ The social form of the Cuban cha-cha-chá, danced since the 1950s and often play
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**110–130** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")</span>
+- <span>Rhythm</span> <span markdown="span">[Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</span>
+- <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin.md)</span>
+- <span>In the tag</span> <span markdown="span">`Cha-Cha-Cha`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/HIJ96SlRLGY?start=0" title="A social night at the World Stars Salsa Festival, Bulgaria (2025)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A social night at the World Stars Salsa Festival, Bulgaria (2025)</strong><br>Two slower steps, then three quick ones. The partners let go for solo steps and come back to a close hold.</figcaption>
@@ -35,7 +44,7 @@ The social form of the Cuban cha-cha-chá, danced since the 1950s and often play
 
 ## How fast
 
-Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha-Cha (Ballroom), the numbers are those in ballroom competitions.
+Beats per minute on a social floor, beside dances that share music or dancers with it. For Cha-Cha (Intl), the numbers are those in ballroom competitions.
 
 <div class="sdts-tempo" markdown="1">
 
@@ -43,7 +52,9 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Mambo](../../model/dances/mambo.md "The dance to Palladium-era big-band mambo in 1940s-50s New York: a sharp, energetic partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven arrangements of Pérez Prado, Machito and Tito Puente.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:17.9%"></span></span> <span>160–210</span>
 - [Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:25.0%"></span></span> <span>140–210</span>
-- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Cha-Cha (Intl)](../../model/dances/cha-cha-intl.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

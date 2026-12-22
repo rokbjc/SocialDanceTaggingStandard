@@ -27,13 +27,16 @@ try:
 except ImportError:
     sys.exit("PyYAML required: pip install pyyaml")
 
+from _binding_picture import binding_picture
 from _field_dimensions import backing_dimension
+from _scale_picture import scale_picture, scale_position, scale_values
 from _vocabulary import link, value_groups, value_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FIELDS_YAML = ROOT / "data" / "fields.yaml"
 INVALID_YAML = ROOT / "data" / "field-invalid-examples.yaml"
 OUT_DIR = ROOT / "docs" / "standard" / "fields"
+PICTURES = ROOT / "docs" / "images"
 
 # Derived fields the user marked "won't be saved": listed in the index, no detail doc.
 SKIP_DOCS = set()
@@ -106,6 +109,8 @@ RELATED = {
     "artist_country": ["recording_origin"],
 }
 
+HOW_MANY = {"single": "one value", "multi": "one or more values, separated by `; `"}
+
 # Relative path from a doc in docs/standard/fields/<folder>/ back to the repo.
 NAV = {
     "registry": "https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml",
@@ -176,20 +181,21 @@ def invalid_block(items: list) -> list:
     return ["", "**Invalid (don't do this).**"] + [f"- {it}" for it in items]
 
 
-def scale_table(f: dict) -> list[str]:
-    """The five anchors of a scale field with the position each is shown at, and the half-step rule (spec: Scales)."""
-    match f["scale_kind"]:
-        case "unipolar":
-            head, position = "Stars", lambda value: f"{value // 2}"
-            rule = "An odd value lies between its two neighbours; 1 is half a star, below the first anchor."
-        case "bipolar":
-            head, position = "Position", lambda value: f"{(value - 5) // 2:+d}" if value != 5 else "0"
-            rule = "An even value lies between its two neighbours."
-        case other:
-            raise ValueError(f"field '{f['id']}': unknown scale_kind {other!r}")
-    rows = [f"| {position(step['value'])} | {step['value']} | {cell(step['description'])} |" for step in f["scale"]]
-    return [f"| {head} | Value | Meaning |", "|---|---|---|", *rows, "",
-            f"{rule} [How scales work](../../spec.md#scales)."]
+def scale_image(f: dict, value: int, docs_root: str) -> str:
+    """The value of a scale field as its pictogram; one face needs its number beside it."""
+    kind = f["scale_kind"]
+    if value not in scale_values(kind):
+        raise ValueError(f"field '{f['id']}': {value} is not on the {kind} scale")
+    position, file = scale_position(kind, value), f"{docs_root}images/scales/{f['id']}-{value}.svg"
+    return f"![{position}]({file})" if kind == "unipolar" else f"![]({file}) {position}"
+
+
+def scale_steps(f: dict) -> list[str]:
+    """The five anchors of a scale field with their pictograms and meaning."""
+    rows = [f"- <span markdown=\"span\">{scale_image(f, step['value'], '../../../')}</span> "
+            f"<span>{step['description'].strip()}</span> <span>write `{step['value']}`</span>" for step in f["scale"]]
+    return [f'<div class="sdts-scale sdts-scale--{f["scale_kind"]}" markdown="1">', "", *rows, "", "</div>", "",
+            "<small>Values in between are allowed: [how scales work](../../spec.md#scales).</small>"]
 
 
 def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
@@ -221,41 +227,40 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         rel.append(f"[{by_id[r].get('display_name', r)}]({path})")
     rel_md = " · ".join(rel)
 
-    valid = " · ".join(f"`{e}`" for e in f.get("examples", []))
-    card = cell(f.get("cardinality", ""))
-    delim = cell(f.get("delimiter", ""))
-    type_cell = f"`{cell(f.get('type', f.get('data_type','')))}` · {card}"
-    if card == "multi" and delim and delim not in ("-",):
-        type_cell += f" · delimiter `{delim}`"
+    card = f["cardinality"]
+    if card not in HOW_MANY:
+        raise ValueError(f"field '{fid}': unknown cardinality {card!r}")
 
-    lines = [
-        f"# {name} &nbsp;·&nbsp; `{fid}`",
-        "",
-        f"> {f.get('dj_use','').strip()}",
-        "",
-        "| | |",
-        "|---|---|",
-        f"| **Type** | {type_cell} |",
-        f"| **Values** | {cell(f.get('value_source',''))} |",
-        f"| **Tag** | {tag} |",
-        f"| **Status** | {cell(f.get('status',''))} · {cat} · {origin} |",
-        "",
-        f"{f.get('description','').strip()}",
-        "",
-        *value_list(fid),
-        f"**Rules.** {f.get('allowed_values','').strip()}",
-        "",
-        ("**Examples.** ✓ " + valid) if valid else "**Examples.** none",
-    ]
+    lines = [f"# {name}", "", f"**What it is for:** {f['dj_use'].strip()}", ""]
+    if f["status"] == "proposed":
+        rule = ("a program may write it to its standard frame, but does not have to" if is_std
+                else "programs must not write its `SDTS_` tag yet")
+        lines += [f"⚠ This field is proposed, not final: {rule}.", ""]
+    lines += [f["description"].strip(), "", *value_list(fid)]
     if f.get("scale"):
-        lines += ["", f"**Scale.** {f['scale_note'].strip()}", "", *scale_table(f)]
-    invs = invalid.get(fid, [])
-    if invs:
-        lines += ["", "**Avoid.**"] + [f"- {it}" for it in invs]
-    if legacy_note:
-        lines += ["", f"**Notes.** {legacy_note}"]
+        lines += ["## How to rate it", "", f["scale_note"].strip(), "", *scale_steps(f), ""]
+    lines += [
+        "## In the tag", "",
+        '<div class="sdts-facts" markdown="1">', "",
+        f'- <span>For example</span> <span markdown="span">{" · ".join(f"`{e}`" for e in f["examples"])}</span>',
+        f'- <span>How many</span> <span markdown="span">{HOW_MANY[card]}</span>',
+        f'- <span>Stored in</span> <span markdown="span">{tag}</span>',
+        "", "</div>", "",
+    ]
+    if invs := invalid.get(fid, []):
+        lines += ["**Avoid**", "", *(f"- {it}" for it in invs), ""]
+    lines += [
+        '<details class="sdts-term" markdown="1">', "<summary>Exact rules, for programmers</summary>", "",
+        f"- **Field id:** `{fid}`",
+        f"- **Type:** `{f['type']}`",
+        f"- **Values:** {f['value_source'].strip()}",
+        f"- **Status:** {f['status']} · {cat} · {origin}",
+        "", f["allowed_values"].strip(), "",
+        *([legacy_note, ""] if legacy_note else []),
+        "</details>",
+    ]
     if rel_md:
-        lines += ["", f"**Related.** {rel_md}"]
+        lines += ["", f"**Related:** {rel_md}"]
     lines += [
         "",
         "---",
@@ -383,6 +388,24 @@ def index_doc(fields: list, std_frames: list, by_id: dict) -> str:
     return "\n".join(out)
 
 
+def write_pictures(by_id: dict[str, dict]) -> None:
+    """The pictograms of every scale value, and the picture at the top of the spec."""
+    scales = PICTURES / "scales"
+    if scales.exists():
+        shutil.rmtree(scales)
+    scales.mkdir(parents=True)
+    for f in by_id.values():
+        if "scale" in f:
+            for value in scale_values(f["scale_kind"]):
+                (scales / f"{f['id']}-{value}.svg").write_text(
+                    scale_picture(f["scale_kind"], f["pictogram"], value), encoding="utf-8", newline="\n")
+    shown = by_id["energy"]
+    names = [("MP3 (ID3 tag)", canonical_tag(shown)), ("FLAC, Ogg, Opus (Vorbis comment)", shown["vorbis"]),
+             ("MP4, M4A (atom)", shown["mp4"])]
+    (PICTURES / "one-field.svg").write_text(
+        binding_picture(shown["display_name"], "8", names), encoding="utf-8", newline="\n")
+
+
 def main() -> None:
     data = yaml.safe_load(FIELDS_YAML.read_text(encoding="utf-8"))
     fields = data["fields"]
@@ -407,6 +430,7 @@ def main() -> None:
     for sf in std_frames:
         (OUT_DIR / "id3" / f"{frame_slug(sf['frame'])}.md").write_text(frame_doc(sf, invalid), encoding="utf-8", newline="\n")
 
+    write_pictures(by_id)
     (OUT_DIR / "README.md").write_text(index_doc(fields, std_frames, by_id), encoding="utf-8", newline="\n")
     (OUT_DIR / "private-frames.md").write_text(
         private_frames_doc(data.get("reference_impl_private", [])), encoding="utf-8", newline="\n")

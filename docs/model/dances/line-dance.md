@@ -4,6 +4,16 @@ A dance in rows, without a partner. Everybody does the same short sequence of st
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country.md#expert-review-pending)
 
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.")</span>
+- <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country.md)</span>
+- <span>In the tag</span> <span markdown="span">`Line Dance`</span>
+
+</div>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">

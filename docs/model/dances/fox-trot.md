@@ -4,7 +4,16 @@ The American social dance of 1914 that mixes slow and quick walking steps, still
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**120–185** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.")</span>
+- <span>Rhythm</span> <span markdown="span">[Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
+- <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early.md)</span>
+- <span>In the tag</span> <span markdown="span">`Fox Trot`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/B7i9RpbWkQM?start=30" title="A couple in a British Pathé film (1924)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Then: A couple in a British Pathé film (1924)</strong><br>Long, slow steps mix with short, quick ones. The feet are easy to see, so you can count them with the music.</figcaption>

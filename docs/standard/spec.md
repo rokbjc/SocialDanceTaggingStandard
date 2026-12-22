@@ -1,6 +1,12 @@
-# Social-Dance Tagging Standard (SDTS): field catalog
+# Specification
 
-The concrete per-field definition of SDTS. Machine-readable companion: [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml).
+A field is one fact about a track, such as its energy. The standard says what the fact means, which values it can have
+and under which name each kind of file stores it:
+
+![One field, energy with the value 8, and its name in an MP3, a FLAC or Ogg, and an MP4 file](../images/one-field.svg)
+
+To read what a single field means, open the [field reference](fields/README.md). The rest of this page is for people who
+write software. Machine-readable companion: [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml).
 Tool interoperability (how these fields compare to other taggers): [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
 
 > **Notational conventions.** The key words **MUST**, **MUST NOT**, **REQUIRED**, **SHOULD**, **SHOULD NOT**,
@@ -142,10 +148,10 @@ satisfies all of the following:
 - **Vocality written before spec 0.3.0.** `vocality` once held who sings. A reader that finds `Male`, `Female`,
   `Duet` or `Group` in `vocality` SHOULD read it as `vocality` `Vocal` and that value of `lead_vocal`, unless the
   file has its own `lead_vocal`. A tool that rewrites the file SHOULD store both fields in the new form.
-- **Scales.** A writer MUST store a [scale](#scales) field in `TXXX:SDTS_*` as its plain integer, never as a star
-  count or a position. An application SHOULD show a unipolar scale as half stars (stars = value / 2) and a bipolar scale as
-  a position from -2 to +2 around a neutral middle (position = (value - 5) / 2), and SHOULD NOT show a bipolar
-  scale as stars. An application that cannot draw a half step MUST show the number with it. A writer MUST NOT
+- **Scales.** A writer MUST store a [scale](#scales) field in `TXXX:SDTS_*` as its plain integer, never as a
+  step count or a position. An application SHOULD show a unipolar scale as five steps filled in halves (steps = value / 2)
+  and a bipolar scale as a position from -2 to +2 around a neutral middle (position = (value - 5) / 2), both with the
+  [pictograms](#pictograms) of the field, and SHOULD NOT show them as stars, which belong to `rating`. An application that cannot draw a half step MUST show the number with it. A writer MUST NOT
   write `0` to a scale field: an absent tag means unknown.
 - **Valence written before spec 0.3.0.** A tool that finds `valence` `10` SHOULD replace it with `9`, which has the
   same meaning on the 1-9 scale; values 1 to 9 keep their number.
@@ -296,24 +302,39 @@ enough that two taggings of one track land on the same value, and the half step 
 | Fields | `energy`, `danceability` | `valence` |
 | Stored | integer 1 to 10 | integer 1 to 9 |
 | Anchors (defined steps) | 2, 4, 6, 8, 10 | 1, 3, 5, 7, 9 |
-| Shown as | stars = value / 2 (½★ to 5★) | position = (value - 5) / 2 (-2 to +2) |
+| Shown as | steps = value / 2 (up to 5) | position = (value - 5) / 2 (-2 to +2) |
 
 - **Anchors.** A field defines its five anchors (`scale`, shown on the field's page and in
   `FieldMetadata.Scale`). An anchor says what a dancer does or feels at that step and names something a DJ can
   check by listening; `scale_note` says what to rate and where the choice stays a judgement. No anchor refers to
   BPM or to another scale.
 - **Half steps.** A value between two anchors means "between the two". On a unipolar scale the value 1 is half a
-  star, below the first anchor.
+  step, below the first anchor.
 - **No zero.** A scale has no `0`. An absent tag means unknown, and a reader never invents a value for it.
-- **`rating`** follows the same five stars with half steps, but keeps the storage of its standard frames (below):
+- **`rating`** has the same five steps with half steps, shown as stars, but keeps the storage of its standard frames (below):
   its 0 means "unrated", which a reader treats as absent, and it has no `scale_kind`.
-- **Kinds.** A unipolar scale says how much of something a track has, so stars fit it. A bipolar scale has no
-  better end: a low `valence` is a dark record, not a bad one, which is why it has a true neutral middle and is
-  not shown as stars.
-- **A new scale field** gives `scale_kind`, the range of its kind in `data/field-constraints.yaml` and five
-  anchors; `scripts/validate_data.py` checks all three.
+- **Kinds.** A unipolar scale says how much of something a track has, so its drawings fill up from
+  the left. A bipolar scale has no
+  better end: a low `valence` is a dark record, not a bad one, which is why it has a true neutral middle and it is
+  shown as one face with a number and not as an amount.
+- **A new scale field** gives `scale_kind`, `pictogram`, the range of its kind in `data/field-constraints.yaml` and five
+  anchors; `scripts/validate_data.py` checks all of them.
 - **Applies only to numeric judgements.** Categorical ordinals stay enums (e.g. `tempo_stability`, and the inline
   `dances` purity / `routines` fitness grades).
+
+### Pictograms
+
+Each scale has its own drawing, so a reader sees at once which field a number belongs to. In plain text the emoji
+stands for the drawing. A value between two steps fills half a drawing, or bends the mouth halfway.
+
+| Field | Drawing | Emoji | Example |
+|---|---|---|---|
+| `energy` | five lightning bolts | ⚡ | ![4 of 5](../images/scales/energy-8.svg) `8` |
+| `danceability` | five pairs of footprints | 👣 | ![3 of 5](../images/scales/danceability-6.svg) `6` |
+| `valence` | one face, from sad to glad, with its position | 🙁 🙂 | ![](../images/scales/valence-7.svg) +1 `7` |
+| `rating` | five stars | ★ | ★★★★☆ |
+
+The face shows the mood of the music, not its quality: a sad face is a dark record, not a bad one.
 
 ### Scale fields
 
@@ -324,16 +345,16 @@ enough that two taggings of one track land on the same value, and the half step 
   count carried in `POPM` (not an SDTS field shape), `rating` is deliberately **not** in
   `data/field-constraints.yaml` or the validation vectors: the POPM-byte ↔ half-star mapping is its contract.
   In MP4 the same rating is the `rate` atom, and in Vorbis comments the `RATING` field: an integer 0-100 as text,
-  10 per half-star (3.5 stars = `70`); the ratings of other POPM owners follow the rule **Ratings in Vorbis comments
+  10 per half-star (4 stars = `80`); the ratings of other POPM owners follow the rule **Ratings in Vorbis comments
   and MP4** in [Conformance](#conformance). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
   64, 118, 128, 186, 192, 242, 255; a reader takes the nearest step. Its stars are the DJ's own judgement of
   whether a track is worth playing, including how strongly it pulls dancers onto the floor; the standard
   defines no anchors for them.
 - **`energy`, `valence` and `danceability`** are plain integers in `TXXX:SDTS_*`. Do **not** copy POPM's 0-255
   byte: that is a POPM serialization quirk (lossy, app-specific thresholds, over-granular). The free TXXX field
-  stores the plain number (e.g. `7`), and the conformance vectors validate it as an integer in range.
+  stores the plain number (e.g. `8`), and the conformance vectors validate it as an integer in range.
 - **`danceability`** rates only how clearly and predictably the music shows a dancer the beat and the phrase:
-  4 stars means a beginner is never caught out, 5 stars that a class can drill a figure. It does not rate floor
+  4 steps means a beginner is never caught out, 5 steps that a class can drill a figure. It does not rate floor
   pull: groove research finds the strongest urge to move at moderate syncopation, which makes a track less
   predictable, so the two cannot share one number. Floor pull belongs to `rating`.
 - **`energy` and `valence` are the two halves of one grid** and share the substrate of the mood vocabulary's

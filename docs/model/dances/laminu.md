@@ -2,7 +2,15 @@
 
 A slow partner dance from Long Beach, California, in the 1940s and 1950s. Partners stay in a close hold, as in Balboa, but take larger steps and travel and turn around the floor to slow swing songs. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**70–95** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")</span>
+- <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing.md)</span>
+- <span>In the tag</span> <span markdown="span">`Laminu`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/nYGqZW0DvAo?start=0" title="Ray Cunningham and Darleene Lind (2004)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Then: Ray Cunningham and Darleene Lind (2004)</strong><br>Ray Cunningham was one of the Long Beach dancers who danced Laminu in its own time. Watch the close hold and the larger steps that travel and turn around the floor.</figcaption>
@@ -42,6 +50,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Slow Drag](../../model/dances/slow-drag.md "The oldest documented African-American blues partner dance: a very slow, intimate close embrace where partners &#x27;drag&#x27; across the floor with minimal travel.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:0.0%;width:10.7%"></span></span> <span>40–70</span>
 - [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

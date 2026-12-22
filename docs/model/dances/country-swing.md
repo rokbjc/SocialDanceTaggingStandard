@@ -4,6 +4,17 @@ Swing danced to country songs. Instead of travelling around the room, the couple
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country.md#expert-review-pending)
 
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**115–150** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")</span>
+- <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country.md)</span>
+- <span>In the tag</span> <span markdown="span">`Country Swing`</span>
+
+</div>
+</div>
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
@@ -33,6 +44,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Rockabilly Jive](../../model/dances/rockabilly-jive.md "The social jive of the rockabilly and rock&#x27;n&#x27;roll scene, danced to medium and fast records of the 1950s and to the bands that revive them.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:16.1%"></span></span> <span>140–185</span>
 - [Triple Two-Step](../../model/dances/triple-two-step.md "The UCWDC two-step for slower country songs: the two slow walks of the two-step become triple steps (1 and 2, 3 and 4) and the quick steps become walks, as the couple weaves around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:39.3%;width:7.1%"></span></span> <span>150–170</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

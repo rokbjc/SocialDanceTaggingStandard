@@ -4,7 +4,16 @@ A partner dance from Brazil that grew out of the lambada in the early 1990s, whe
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**70–100** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")</span>
+- <span>Rhythm</span> <span markdown="span">[Zouk-Lambada](../../model/feels/zouk-lambada.md "A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement.")</span>
+- <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin.md)</span>
+- <span>In the tag</span> <span markdown="span">`Zouk`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/0kHQcC88qvY?start=0" title="Raú and Isa at the Rio Zouk Congress (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Raú and Isa at the Rio Zouk Congress (2024)</strong><br>The movement flows through the whole body. Watch the waves, the round turns of the upper body and the hair that follows.</figcaption>
@@ -43,6 +52,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Kizomba](../../model/dances/kizomba.md "A close-embrace partner dance from Angola, developed in the 1980s-90s to kizomba music (a slow, zouk-influenced evolution of semba), built on smooth, grounded walking and weight transfers with subtle hip movement, led through the chest and upper-body connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:7.1%"></span></span> <span>80–100</span>
 - [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:17.9%"></span></span> <span>110–160</span>
 - [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.9%"></span></span> <span>80–130</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

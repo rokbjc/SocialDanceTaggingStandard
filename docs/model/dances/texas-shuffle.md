@@ -2,7 +2,14 @@
 
 A blues dance that began in California, where musicians from Texas had moved in the 1940s. The couple moves back and forth along one line, with sliding feet, and partners stretch away from each other and come back. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B.")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues.md)</span>
+- <span>In the tag</span> <span markdown="span">`Texas Shuffle`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/6hgSSni2NDA?start=10" title="Blues After Hours, Athens (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Blues After Hours, Athens (2023)</strong><br>Watch the feet slide and shuffle. The partners stretch away from each other along a line and pass by.</figcaption>

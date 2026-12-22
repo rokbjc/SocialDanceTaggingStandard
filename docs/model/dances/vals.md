@@ -4,7 +4,16 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**180–240** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")</span>
+- <span>Rhythm</span> <span markdown="span">[Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")</span>
+- <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango.md)</span>
+- <span>In the tag</span> <span markdown="span">`Vals`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/_YF74-mZ10I?start=10" title="Paula Duarte and Michael Nadtochi in London (2018)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Paula Duarte and Michael Nadtochi in London (2018)</strong><br>The embrace is the same as in tango, but the steps flow on and turn with the three beats of the waltz. There are few pauses.</figcaption>
@@ -44,6 +53,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:12.5%;width:16.1%"></span></span> <span>75–120</span>
 - [Viennese Waltz](../../model/dances/viennese-waltz.md "The original fast waltz of Vienna, danced as almost continuous natural and reverse turns that travel around the floor in closed hold, with far less rise and fall than the Slow Waltz.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:47.9%;width:2.1%"></span></span> <span>174–180</span>
 - [Slow Waltz](../../model/dances/slow-waltz.md "The slowest International Standard dance: a smooth, progressive 3/4 ballroom waltz with continuous rise and fall, body sway and closed-hold turning figures travelling around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:15.7%;width:2.1%"></span></span> <span>84–90</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

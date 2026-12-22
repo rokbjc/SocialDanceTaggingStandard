@@ -438,9 +438,10 @@ fields:
     status: "active"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range (1-10, shown as half stars); human-set, optionally seeded from audio energy estimate"
-    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): stars = value / 2, so 2 = 1 star, 10 = 5 stars and 1 = half a star. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte. There is no 0: an absent tag means unknown."
+    value_source: "numeric range (1-10, shown as half steps); human-set, optionally seeded from audio energy estimate"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): steps = value / 2, so 2 = 1 step, 10 = 5 steps and 1 = half a step. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte. There is no 0: an absent tag means unknown."
     scale_kind: "unipolar"
+    pictogram: ["⚡"]
     scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Listen for how much of the track is played hard and where the rests fall. Judge the playing, not the loudness of the transfer, above all on old recordings. Where normal playing becomes hard playing stays a judgement."
     scale:
       - value: 2
@@ -459,14 +460,14 @@ fields:
     mp4: "----:com.apple.iTunes:SDTS_ENERGY"
     delimiter: "- (single value)"
     authority: "reference-impl"
-    description: "A standalone five-step rating (1 to 5 stars in half steps) of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness)."
+    description: "A standalone five-step rating of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 4. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness)."
     rationale: "Energy is THE set-pacing lever for building and releasing a night's arc, but the mood grid welds energy to valence (you cannot say 'high energy, dark') and offers only three steps. A standalone field lets the DJ sequence opener→builder→peak→cooldown by drive rather than by tempo or mood. Five defined steps are few enough that two taggings of one track agree; the half steps keep the set-pacing granularity of ten values, and the stored 1-10 aligns with Mixed In Key's ENERGYLEVEL 1-10 read-alias."
     type: "rating"
     dj_use: "Build the night's energy arc and contrast, pull an opener, a builder, a peak, a cool-down."
     other_tools: "No standardized energy frame. Mixed In Key writes energy as TXXX:EnergyLevel / ENERGYLEVEL (casing inconsistent across versions; some versions push 'Energy N' into the COMM comment), read by Serato/Traktor; beaTunes/Spotify expose computed values. SDTS uses a clean structured TXXX:SDTS_ENERGY (consider documenting ENERGYLEVEL as a read alias) rather than overloading COMM. The 1-10 is the human analogue of the Spotify/Echo Nest 'energy' (arousal/intensity) audio feature (0.0-1.0); Spotify deprecated that endpoint for new apps on 2024-11-27: a practical reason to store it as a first-class tag."
     examples:
-      - "3"
-      - "5"
+      - "4"
+      - "6"
       - "8"
   - id: "valence"
     display_name: "Valence"
@@ -478,6 +479,7 @@ fields:
     value_source: "numeric range (1-9, centred on 5); human-set, optionally seeded from the track's moods or an audio valence estimate"
     allowed_values: "discrete integer 1-9 on a bipolar five-step scale (spec: Scales): 1 = darkest, 5 = neutral, 9 = brightest, shown as -2 to +2 in half steps (position = (value - 5) / 2). The anchors are 1, 3, 5, 7 and 9; an even value lies between its two neighbours. The same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte. There is no 0: an absent tag means unknown. A file tagged before spec 0.3.0 may hold 10, which means 9."
     scale_kind: "bipolar"
+    pictogram: ["🙁", "🙂"]
     scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count, so a quiet song can be as dark or as bright as a loud one. A low value means a dark record, not a bad one. Where one colour stops prevailing stays a judgement."
     scale:
       - value: 1
@@ -496,14 +498,14 @@ fields:
     mp4: "----:com.apple.iTunes:SDTS_VALENCE"
     delimiter: "- (single value)"
     authority: "reference-impl"
-    description: "A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged."
+    description: "A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 4 / valence 7. Independent of BPM and of which moods are tagged."
     rationale: "Energy became a standalone field because the mood grid welds drive to brightness; the identical argument holds for the other axis, and leaving it out left the grid half-tagged. A track carries zero or more moods, so a consumer wanting one valence coordinate must fold a multi-value set through a rule the standard does not define, and gets nothing at all for an untagged track. A first-class field makes the coordinate a stated fact instead of a per-consumer inference. Stored as 1-9 because valence has two poles and needs a true neutral middle, which a scale with an even number of values lacks; the vocabulary's own valence axis uses the same 1-9, so track valence and mood valence compare without rescaling. Any 3x3 / 5x5 discretisation stays a consumer choice."
     type: "rating"
     dj_use: "Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records."
     other_tools: "No tagger has a valence frame: Mixed In Key writes energy only, beaTunes and MediaMonkey expose mood text. The 1-9 has the nine points of the Self-Assessment Manikin used in music-emotion research, and is the human analogue of the Spotify/Echo Nest 'valence' audio feature (0.0-1.0, deprecated for new apps 2024-11-27) and of Essentia's valence models: a practical reason to store it as a first-class tag rather than re-derive it. The axis itself is the valence dimension of Russell's circumplex model of affect (1980), the same plane the mood vocabulary is placed on."
     examples:
       - "3"
-      - "6"
+      - "5"
       - "9"
   - id: "tempo_stability"
     display_name: "Tempo Stability"
@@ -752,9 +754,10 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range 1-10, shown as half stars; human-set, optionally seeded from beat clarity in FS_BEATS analysis then human-confirmed"
-    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): stars = value / 2, so 2 = 1 star (listening music), 8 = 4 stars (a beginner is never caught out), 10 = 5 stars (a class can drill a figure) and 1 = half a star. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Plain integer in TXXX:SDTS_DANCEABILITY. There is no 0: an absent tag means unknown."
+    value_source: "numeric range 1-10, shown as half steps; human-set, optionally seeded from beat clarity in FS_BEATS analysis then human-confirmed"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): steps = value / 2, so 2 = 1 step (listening music), 8 = 4 steps (a beginner is never caught out), 10 = 5 steps (a class can drill a figure) and 1 = half a step. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Plain integer in TXXX:SDTS_DANCEABILITY. There is no 0: an absent tag means unknown."
     scale_kind: "unipolar"
+    pictogram: ["👣"]
     scale_note: "Rate how clearly and predictably the music shows a dancer the beat and the phrase over most of the track; a short intro or ending does not count. Count along or step to the track. Do not rate how strongly the track pulls people onto the floor. What counts as a break the band sets up stays a judgement."
     scale:
       - value: 2
@@ -773,14 +776,14 @@ fields:
     mp4: "----:com.apple.iTunes:SDTS_DANCEABILITY"
     delimiter: "-"
     authority: "reference-impl"
-    description: "A five-step score (1 to 5 stars in half steps) of how clearly and predictably the music shows a dancer the beat and the phrase, answering \"is this a listening track, and can a beginner or a class dance it without being caught out?\". It is not how strongly the track pulls people onto the floor: groove research finds the strongest pull at moderate syncopation, which makes a track less predictable, so one number cannot hold both. Floor pull belongs to the DJ's rating. A beloved floor-filler full of breaks can be 3 stars, an average steady tune 4. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
+    description: "A five-step score of how clearly and predictably the music shows a dancer the beat and the phrase, answering \"is this a listening track, and can a beginner or a class dance it without being caught out?\". It is not how strongly the track pulls people onto the floor: groove research finds the strongest pull at moderate syncopation, which makes a track less predictable, so one number cannot hold both. Floor pull belongs to the DJ's rating. A beloved floor-filler full of breaks can be 3 of 5, an average steady tune 4. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
     rationale: "DJ guides rank a clearly heard beat above genre and BPM, and a beginner set or a class needs tracks without surprises. Energy and BPM both miss it (high-energy listening pieces exist). Keeping floor pull out makes every step checkable by counting along, and \"4 stars and up\" becomes the beginner filter."
     type: "rating"
     dj_use: "Separate floor tracks from listening music, and find the tracks a beginner or a class can dance without being caught out."
     other_tools: "No native tag field in any tagger; exists only as a computed value (Echo Nest 0-1 / Essentia / Spotify Audio Features), stored ad-hoc in TXXX or a DB. Those scores also measure beat regularity rather than the urge to move, and BallroomDJ likewise keeps a song's dance Level apart from its Rating. SDTS defines TXXX:SDTS_DANCEABILITY as the human-confirmed analogue; Spotify deprecated its audio-features endpoint for new apps on 2024-11-27, so the open computed source is Essentia/AcousticBrainz."
     examples:
       - "10"
-      - "5"
+      - "6"
       - "2"
   - id: "lyric_language"
     display_name: "Lyric Language"

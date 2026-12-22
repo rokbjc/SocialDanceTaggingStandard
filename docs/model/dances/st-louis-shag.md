@@ -2,7 +2,16 @@
 
 A fast partner dance from St. Louis, Missouri, from the 1930s. Partners stay in one place and kick, stomp and step together, often side by side. It is closely related to the Charleston. Wikipedia: [St. Louis shag](https://en.wikipedia.org/wiki/St._Louis_shag).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**180–220** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.")</span>
+- <span>Rhythm</span> <span markdown="span">[Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") · [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.")</span>
+- <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing.md)</span>
+- <span>In the tag</span> <span markdown="span">`St. Louis Shag`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/H3yl1ZoJ_Q0?start=0" title="A social dance in Santiago, Chile (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A social dance in Santiago, Chile (2019)</strong><br>The partners stay side by side almost on one spot. Watch the kicks and the stamps that they do together.</figcaption>
@@ -42,6 +51,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:28.6%"></span></span> <span>140–220</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

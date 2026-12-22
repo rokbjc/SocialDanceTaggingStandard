@@ -2,7 +2,14 @@
 
 A blues dance with a name known since the late nineteenth century. The couple steps from side to side, two beats each way, and the hips swing back so that each partner balances the other. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues.md)</span>
+- <span>In the tag</span> <span markdown="span">`Funky Butt`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/mp92C1aDDfw?start=8" title="Jon and Yancy, Hong Kong (2019)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Jon and Yancy, Hong Kong (2019)</strong><br>Both sit back with bent knees and hold each other in balance. The hips lead each step to the side.</figcaption>

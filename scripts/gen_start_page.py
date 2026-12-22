@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import functools
 import html
-import itertools
 import re
 import sys
 from urllib.parse import urlsplit
@@ -19,7 +18,7 @@ from _field_dimensions import backing_dimension
 from _track_picture import record_picture, track_picture
 from _vocabulary import is_current_dance, link, load, page_pack, value_page
 from _vocabulary import slug as term_slug
-from gen_field_docs import FIELDS_YAML, QGROUP_OF, QUESTION_GROUPS, ROOT, first_sentence, folder_for
+from gen_field_docs import FIELDS_YAML, QGROUP_OF, QUESTION_GROUPS, ROOT, first_sentence, folder_for, scale_image
 from gen_field_docs import slug as group_slug
 
 START_PAGE = ROOT / "docs" / "README.md"
@@ -174,16 +173,13 @@ def dances_by_pack() -> dict[str, list[str]]:
     return groups
 
 
-def dance_cloud(large: set[str]) -> str:
-    """Every dance as a word: the colour is its pack, and the packs alternate so that the colours mix."""
-    words = []
-    for names in itertools.zip_longest(*dances_by_pack().values()):
-        for pack_index, name in enumerate(names):
-            if name is None:
-                continue
-            size = " sdts-cloud__large" if name in large else ""
-            words.append(f'<span class="sdts-cloud__{pack_index}{size}">{value_link("dance", name)}</span>')
-    return "\n".join(['<p class="sdts-cloud" markdown="1">', *words, "</p>"])
+def dance_families() -> str:
+    """Every dance under the name of its family."""
+    rows = [f"- [{load(f'packs/{pack}/pack.yaml')['display_name']}](model/vocabulary/dances/{pack}.md) "
+            f'<span markdown="span">{" · ".join(value_link("dance", name) for name in names)}</span>'
+            for pack, names in dances_by_pack().items()]
+    return "\n".join(["Select a dance to see it and hear its music.", "",
+                      '<div class="sdts-facts sdts-families" markdown="1">', "", *rows, "", "</div>"])
 
 
 def typical_tracks_page(examples: list[dict]) -> str:
@@ -221,6 +217,8 @@ def tag_sheet(track: dict) -> str:
             value = str(values[field_id])
             if backing_dimension(field_id):
                 shown = ", ".join(value_link(field_id, part) for part in value.split("; "))
+            elif "scale" in fields()[field_id]:
+                shown = scale_image(fields()[field_id], values[field_id], "")
             else:
                 shown = html.escape(value)
             name = field_link(field_id)
@@ -242,7 +240,7 @@ def main() -> None:
     examples = yaml.safe_load(EXAMPLES.read_text(encoding="utf-8"))
     text = START_PAGE.read_text(encoding="utf-8")
     start_page_examples = [e for e in examples["typical"] if e.get("start_page")]
-    for name, content in (("dance-cloud", dance_cloud({e["dance"] for e in start_page_examples})),
+    for name, content in (("dance-families", dance_families()),
                           ("tag-overview", tag_overview()),
                           ("featured-track", featured_track(examples["featured"])),
                           ("typical-tracks", dance_table(start_page_examples))):

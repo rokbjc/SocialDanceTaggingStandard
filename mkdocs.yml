@@ -129,15 +129,15 @@ nav:
           - Ballroom (International):
               - model/vocabulary/dances/ballroom.md
               - Slow Waltz: model/dances/slow-waltz.md
-              - Tango (International): model/dances/tango-international.md
+              - Tango (Intl): model/dances/tango-intl.md
               - Viennese Waltz: model/dances/viennese-waltz.md
               - Slow Foxtrot: model/dances/slow-foxtrot.md
               - Quickstep: model/dances/quickstep.md
-              - Cha-Cha-Cha (Ballroom): model/dances/cha-cha-cha-ballroom.md
-              - Samba (Ballroom): model/dances/samba-ballroom.md
-              - Rumba (Ballroom): model/dances/rumba-ballroom.md
+              - Cha-Cha (Intl): model/dances/cha-cha-intl.md
+              - Samba (Intl): model/dances/samba-intl.md
+              - Rumba (Intl): model/dances/rumba-intl.md
               - Paso Doble: model/dances/paso-doble.md
-              - Jive (Ballroom): model/dances/jive-ballroom.md
+              - Jive (Intl): model/dances/jive-intl.md
           - Street Latin:
               - model/vocabulary/dances/street-latin.md
               - Salsa: model/dances/salsa.md
@@ -249,7 +249,7 @@ nav:
       - Field rationale: standard/field-rationale.md
       - Author a profile with an LLM: standard/authoring-profile-llm.md
   - Spec:
-      - Overview: standard/spec.md
+      - Specification: standard/spec.md
       - Vocabulary alignment: standard/spec-alignment.md
       - Frame appendices: standard/spec-frames.md
       - Private frames: standard/fields/private-frames.md

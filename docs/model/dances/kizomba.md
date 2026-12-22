@@ -4,7 +4,16 @@ A close partner dance from Angola. It grew around 1980 out of the older dance se
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**80–100** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre that emerged in the early 1980s, blending the local semba tradition with the smooth electronic production and rhythm of French-Caribbean zouk, sung mostly in Portuguese.")</span>
+- <span>Rhythm</span> <span markdown="span">[Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</span>
+- <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin.md)</span>
+- <span>In the tag</span> <span markdown="span">`Kizomba`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/EvTS1PuZrSU?start=0" title="Simon and Viola at a party in London (2022)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Simon and Viola at a party in London (2022)</strong><br>The couple walks slowly in a close embrace. The weight stays low, and the upper body leads each step.</figcaption>
@@ -43,6 +52,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Zouk](../../model/dances/zouk.md "Brazilian zouk: a partner dance that evolved in 1990s Brazil from the lambada, danced to zouk and remixed pop, with flowing body waves, follower head movements and circular upper-body rotations over a slow, spread-out basic.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:10.7%;width:10.7%"></span></span> <span>70–100</span>
 - [Bachata](../../model/dances/bachata.md "A partner dance from the Dominican Republic danced to bachata music, built on a side-to-side or box basic of three steps and a tap or hip accent on the fourth beat, ranging from the rhythmic traditional Dominican style to the smooth, body-wave-rich sensual style.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:17.9%"></span></span> <span>110–160</span>
 - [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

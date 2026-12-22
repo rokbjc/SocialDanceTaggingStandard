@@ -4,7 +4,15 @@ A smooth partner dance from the beaches of North and South Carolina in the 1940s
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/swing.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**110–130** beats per minute</span>
+- <span>Music</span> <span markdown="span">[Beach Music](../../model/vocabulary/genre.md#beach-music "A regional genre from the Carolinas, a curated selection of danceable, feel-good R&amp;B, doo-wop and soul chosen for the Carolina Shag.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Doo-wop](../../model/vocabulary/genre.md#doo-wop "A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment and nonsense syllables (&#x27;doo-wop&#x27;, &#x27;sha-la-la&#x27;), born from street-corner singing.") · [Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).")</span>
+- <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing.md)</span>
+- <span>In the tag</span> <span markdown="span">`Carolina Shag`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/lPk4YENT3VM?start=0" title="Shag on Main Street, North Myrtle Beach (2024)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Shag on Main Street, North Myrtle Beach (2024)</strong><br>Watch the smooth, quick footwork under a calm upper body. The partners move back and forth along a line and hold one hand.</figcaption>
@@ -43,6 +51,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.9%"></span></span> <span>80–130</span>
 - [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 

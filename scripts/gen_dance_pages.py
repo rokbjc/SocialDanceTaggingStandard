@@ -23,6 +23,7 @@ DANCE_PAGES = ROOT / "data" / "dance-pages.yaml"
 DOCS_ROOT = "../../"
 VIDEO_KINDS = {"authentic": "Then", "modern": "Now"}
 TEMPO_SCALE = (40, 320)
+TEMPO_MARK = 50
 PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
 VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
 # (field, its role in the selection rule) -> how the line of the page starts.
@@ -66,7 +67,10 @@ def tempo_chart(dance: dict, compared: list[dict]) -> list[str]:
         rows.append(f'- {value_link("dance", v["canonical"], DOCS_ROOT)} <span class="sdts-tempo__track">'
                     f'<span class="sdts-tempo__band{this}" style="left:{left:.1f}%;width:{width:.1f}%"></span></span> '
                     f'<span>{v["tempo_min"]}–{v["tempo_max"]}</span>')
-    return [*rows, "", "</div>"]
+    marks = "".join(f'<span style="left:{100 * (bpm - low) / (high - low):.1f}%">{bpm}</span>'
+                    for bpm in range(TEMPO_MARK, high, TEMPO_MARK))
+    axis = f'<div class="sdts-tempo__axis" aria-hidden="true"><div>{marks}</div></div>'
+    return [*rows, "", axis, "", "</div>"]
 
 
 def core_feels(dance: dict) -> list[str]:
@@ -74,6 +78,26 @@ def core_feels(dance: dict) -> list[str]:
     anchored = load("feel_scenes.yaml")["feels"]
     return [feel["canonical"] for feel in load("core/rhythmic_feel.yaml")["values"]
             if dance["id"] in (anchored.get(feel["id"], {}).get("anchors") or [])]
+
+
+def facts(dance: dict, pack: str, with_music: bool) -> list[str]:
+    """What a DJ needs first, one line each; a fact that the data does not state is left out.
+
+    `with_music` is off for a dance whose tempo, genres and rhythm stand in its selection rule.
+    """
+    shown = page_pack(pack)
+    rows = []
+    if with_music and "tempo_min" in dance:
+        rows.append(("Tempo", f"**{dance['tempo_min']}–{dance['tempo_max']}** beats per minute"))
+    if with_music and (genres := dance.get("typical_genres")):
+        rows.append(("Music", " · ".join(value_link("genre", genre, DOCS_ROOT) for genre in genres)))
+    if with_music and (feels := core_feels(dance)):
+        rows.append(("Rhythm", " · ".join(value_link("rhythmic_feel", feel, DOCS_ROOT) for feel in feels)))
+    family = load(f"packs/{shown}/pack.yaml")["display_name"]
+    rows += [("Family", f"[{family}]({DOCS_ROOT}model/vocabulary/dances/{shown}.md)"),
+             ("In the tag", f"`{dance['canonical']}`" + (", short for International" if dance["canonical"].endswith("(Intl)") else ""))]
+    return ['<div class="sdts-facts" markdown="1">', "",
+            *(f"- <span>{name}</span> <span markdown=\"span\">{value}</span>" for name, value in rows), "", "</div>"]
 
 
 def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
@@ -84,12 +108,12 @@ def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
     return out
 
 
-def videos_and_listening(entry: dict) -> list[str]:
+def overview_and_listening(entry: dict, overview: list[str]) -> list[str]:
     videos = entry["videos"]
     if unknown := videos.keys() - VIDEO_KINDS.keys():
         sys.exit(f"{DANCE_PAGES.name}: {entry['dance']} has unknown videos: {', '.join(sorted(unknown))}")
     frames = [line for kind in VIDEO_KINDS if kind in videos for line in video_frame(videos[kind], kind)]
-    out = ['<div class="sdts-videos">', *frames, "</div>", ""] if frames else []
+    out = ['<div class="sdts-videos" markdown="1">', *overview, *frames, "</div>", ""]
     out += ["## What to listen for", "", '<div class="grid cards" markdown="1">', ""]
     for point in entry["listen"]:
         require(point, {"hear", "dance"}, f"a listening point of {entry['dance']}")
@@ -185,6 +209,8 @@ def how_to_choose(dance: dict, rule: dict, compared: list[dict], example: dict |
     pace = f"{dance['tempo_min']} to {dance['tempo_max']} beats a minute is comfortable."
     if "tempo_wide_min" in dance:
         pace += f" The dance also works from {dance['tempo_wide_min']} to {dance['tempo_wide_max']}."
+        if dance["tempo_wide_max"] > dance["tempo_max"]:
+            pace += " The fastest songs are for experienced dancers."
     rhythm = f"{one_of('rhythmic_feel', core_feels(dance))} If the rhythm is not tagged, look at the genre."
     details = {"bpm": pace, "rhythmic_feel": rhythm, "genre": one_of("genre", dance["typical_genres"])}
     lines = [f"- **{IMPORTANCE[field, role(field, rule)]}** {detail}" for field, detail in details.items()]
@@ -207,7 +233,7 @@ def dance_page(dance: dict, pack: str, entry: dict, example: dict | None, dances
     return "\n".join([
         f"# {dance['canonical']}", "",
         *introduction(dance, entry, pack),
-        *videos_and_listening(entry),
+        *overview_and_listening(entry, facts(dance, pack, with_music=rule is None)),
         *(how_to_choose(dance, rule, compared, example) if rule
           else [*tempo(dance, compared), *music(dance, example)]),
         *in_the_tag(dance, pack),

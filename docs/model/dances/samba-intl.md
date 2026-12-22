@@ -1,8 +1,19 @@
-# Samba (Ballroom)
+# Samba (Intl)
 
 The ballroom form of a Brazilian dance. Couples travel around the floor, and a soft bend and stretch of the knees gives the dance its bounce. Wikipedia: [Samba (ballroom dance)](https://en.wikipedia.org/wiki/Samba_%28ballroom_dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
+
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Tempo</span> <span markdown="span">**96–104** beats per minute</span>
+- <span>Rhythm</span> <span markdown="span">[Samba (Batucada)](../../model/feels/samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats, the engine of street and ballroom samba.")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom.md)</span>
+- <span>In the tag</span> <span markdown="span">`Samba (Intl)`, short for International</span>
+
+</div>
+</div>
 
 ## What to listen for
 
@@ -32,11 +43,13 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 
 <div class="sdts-tempo" markdown="1">
 
-- [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
-- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
-- [Rumba (Ballroom)](../../model/dances/rumba-ballroom.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
+- [Samba (Intl)](../../model/dances/samba-intl.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
+- [Cha-Cha (Intl)](../../model/dances/cha-cha-intl.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Rumba (Intl)](../../model/dances/rumba-intl.md "The International Latin rumba: a slow, sensual Latin competition dance, in 4/4 with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted 2-3-4-1), expressing a romantic interplay between the partners.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:2.9%"></span></span> <span>100–108</span>
 - [Paso Doble](../../model/dances/paso-doble.md "A dramatic International Latin dance modelled on the Spanish bullfight, in which the leader portrays the matador and the follower his cape, danced to march-like paso doble music with a proud upright posture, heel-led progressive steps and stamping (appel) actions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:1.4%"></span></span> <span>120–124</span>
 - [Merengue](../../model/dances/merengue.md "The national dance of the Dominican Republic: a simple partner dance in 2/4 with a marching step on every beat, hip motion from alternating knee bends and slowly turning figures, usually in closed hold.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:14.3%"></span></span> <span>120–160</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
 
@@ -53,6 +66,6 @@ A recording that shows what dancers look for:
 
 ## In the tag
 
-Write `Samba (Ballroom)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `International Samba` or `Ballroom Samba`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-samba-ballroom).
+Write `Samba (Intl)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Samba (Ballroom)` or `International Samba` or `Ballroom Samba`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-samba-intl).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

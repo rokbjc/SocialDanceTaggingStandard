@@ -2,7 +2,14 @@
 
 A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the room in a mix of slow and quick steps, then breaks the walk with turns and dips. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Music</span> <span markdown="span">[Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels, a precursor to boogie woogie.")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues.md)</span>
+- <span>In the tag</span> <span markdown="span">`Savoy Walk`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/lCVKGiFC4zQ?start=8" title="Miryam and Marc (2017)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Miryam and Marc (2017)</strong><br>The couple walks upright in a close hold, with slow and quick steps. Turns come in when the melody asks for them.</figcaption>
