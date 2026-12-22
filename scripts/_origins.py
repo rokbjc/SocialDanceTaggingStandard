@@ -18,8 +18,6 @@ TITLE = "How it came about"
 DOCS_ROOT = "../../"
 KIND_WORDS = {"dance": "dance", "genre": "music"}
 DIMENSIONS = {"dance": "dances", "genre": "genre"}
-# Vocabulary files whose values may still lack an entry; a complete file leaves the set.
-UNFINISHED = {"core/genre.yaml"}
 HISTORY = re.compile(r"\b(?:1[5-9]|20)\d\d|\bcentur(?:y|ies)\b", re.IGNORECASE)
 
 
@@ -89,19 +87,14 @@ def source_errors(where: str, entry: dict) -> list[str]:
 
 def coverage_errors(entries: list[dict], vocabulary_terms: list[tuple]) -> list[str]:
     """Every current dance needs an entry, and so does every genre that people often dance to and a dance names."""
-    dances = {term["canonical"]: (source, term) for source, dimension, term in vocabulary_terms
-              if dimension == "dances" and is_current_dance(term)}
-    danced = {genre for _, dance in dances.values() for genre in dance.get("typical_genres") or []}
-    needed = {("dance", name): source for name, (source, _) in dances.items()}
-    needed |= {("genre", term["canonical"]): source for source, dimension, term in vocabulary_terms
+    dances = [term for _, dimension, term in vocabulary_terms if dimension == "dances" and is_current_dance(term)]
+    danced = {genre for dance in dances for genre in dance.get("typical_genres") or []}
+    needed = [("dance", dance["canonical"]) for dance in dances]
+    needed += [("genre", term["canonical"]) for _, dimension, term in vocabulary_terms
                if dimension == "genre" and term["canonical"] in danced and term.get("dance_relevance") == "high"
-               and not term.get("deprecated")}
+               and not term.get("deprecated")]
     present = {(kind_of(e), e[kind_of(e)]) for e in entries}
-    missing = {key: source for key, source in needed.items() if key not in present}
-    return ([f"origins.yaml: {kind} '{name}' has no entry" for (kind, name), source in missing.items()
-             if source not in UNFINISHED]
-            + [f"_origins.py: {source} is complete, so it leaves UNFINISHED"
-               for source in sorted(UNFINISHED - set(missing.values()))])
+    return [f"origins.yaml: {kind} '{name}' has no entry" for kind, name in needed if (kind, name) not in present]
 
 
 def origin_errors(entries: list[dict], vocabulary_terms: list[tuple], dance_pages: list[dict]) -> list[str]:

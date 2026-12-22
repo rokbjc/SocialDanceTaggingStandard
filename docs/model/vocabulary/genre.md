@@ -372,6 +372,19 @@ The large ensemble format (12-25 players) organized into sax, trumpet, trombone 
 
 **Distinguishing trait:** a 'wall of sound' with sectional riffs where the shout chorus and ride-out are the most explicit and dynamically distinct of any swing genre; it's a format, not a genre.
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[New Orleans Jazz](../../model/vocabulary/genre.md#new-orleans-jazz "The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat &#x27;second line&#x27; feel.")<br>Small jazz bands of about seven players, who play many lines at once.</span>
+- **Add** <span><span class="sdts-recipe__outside">Larger bands</span> <span class="sdts-recipe__when">1920s</span><br>The bands grow to as many as 16 players.</span>
+- **Add** <span><span class="sdts-recipe__outside">Written arrangements</span><br>So many players cannot easily make it all up, so the music is more often written down.</span>
+- **Result** <span><span class="sdts-recipe__result">Big Band</span><br>A large band in sections that answer each other, with room for solos.</span>
+
+</div>
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/big-bands)</small>
+
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes)
@@ -403,6 +416,21 @@ family: [blues](#fam-blues) · era: 1900– · dance: [high](#ax-dance_relevance
 The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.
 
 **Distinguishing trait:** cyclic repetition of 12-bar choruses with AAB lyric phrasing and call-and-response between voice and instrument, rather than a dramatic arc.
+
+**How it came about:** Southern United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Work songs and field calls</span> [Spiritual](../../model/vocabulary/genre.md#spiritual "Older African-American religious folk songs that predate and feed into gospel, communal hymns from the slavery and post-emancipation eras.") <span class="sdts-recipe__outside">Folk ballads</span><br>Black Americans sing while they work, pray and tell stories. The blues grows out of these songs.</span>
+- **Result** <span><span class="sdts-recipe__result">Blues</span><br>In the 1890s it becomes a kind of music of its own. It often tells of hard times in life.</span>
+
+</div>
+
+**Did you know?** In the 1920s, record companies first recorded blues from the stage. The blues of the countryside came a few years later.
+
+**Not settled:** Where exactly it began. It is believed to come from the cotton farms, above all in the Mississippi Delta, but early blues was hardly written down.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/rural-folk-blues) · [JazzStandards.com](https://www.jazzstandards.com/theory/blues.htm)</small>
 
 **Typical feels:** [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
@@ -448,6 +476,23 @@ family: [blues](#fam-blues) · era: 1925– · dance: [high](#ax-dance_relevance
 A driving piano style with a repeating 'eight-to-the-bar' ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.
 
 **Distinguishing trait:** the left hand flows continuously like a motor (vs. stride's leaping bass-chord 'oom-pah'), creating a hypnotic, danceable groove.
+
+**How it came about:** Southern United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.")<br>The blues of the countryside, and ragtime.</span>
+- **Add** <span><span class="sdts-recipe__outside">Rough bars and work camps</span> <span class="sdts-recipe__when">late 1800s</span><br>Pianists play for dancing in rough bars and in the camps of loggers and railroad workers.</span>
+- **Add** <span><span class="sdts-recipe__outside">Steam trains</span><br>It is said that the clatter of the trains inspired the rhythm.</span>
+- **Result** <span><span class="sdts-recipe__result">Boogie Woogie</span><br>Piano blues in which the left hand keeps a rolling bass and the right hand plays freely.</span>
+
+</div>
+
+**Did you know?** In Texas this piano style was called "fast western".
+
+**Not settled:** Where it began. A Texas state marker says around the town of Marshall in the early 1870s. Carnegie Hall speaks of taverns and camps all over the South.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/boogie-woogie) · [Texas Historical Commission](https://atlas.thc.texas.gov/Details/5507017804)</small>
 
 **Typical feels:** [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
@@ -612,6 +657,19 @@ The electrified evolution of Delta Blues, brought north during the Great Migrati
 
 **Distinguishing trait:** a steady, danceable shuffle groove held by a full band with amplified harmonica and electric guitar (vs. the irregular solo Delta Blues).
 
+**How it came about:** Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.")<br>The blues of the Mississippi Delta, from the countryside.</span>
+- **Add** <span><span class="sdts-recipe__outside">The move north to the city</span> <span class="sdts-recipe__when">1920s to 1950s</span><br>Many Black people leave the Delta for northern cities. The musicians among them play in the clubs and streets of Chicago.</span>
+- **Add** <span><span class="sdts-recipe__outside">Electric instruments</span> <span class="sdts-recipe__when">late 1940s and 1950s</span><br>Muddy Waters and others play the old blues on electric guitar, with a band.</span>
+- **Result** <span><span class="sdts-recipe__result">Chicago Blues</span><br>An electric city blues for a small band, often with a harmonica played into a microphone.</span>
+
+</div>
+
+<small>Sources: [PBS, The Blues](https://www.pbs.org/theblues/roadtrip/chi-dethist.html) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/urban-blues)</small>
+
 **Typical feels:** [Chicago Shuffle](rhythmic_feel/index.md#chicago-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues)
@@ -652,6 +710,21 @@ family: [blues](#fam-blues) · era: 1920–1935 · dance: [high](#ax-dance_relev
 Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.
 
 **Distinguishing trait:** a theatrical 'shouting' vocal over a New Orleans-style band, the first commercially successful blues, opening with a Tin Pan Alley verse before the 12-bar choruses.
+
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>Women, many of whom learned to sing in church, take the blues on stage.</span>
+- **Add** <span><span class="sdts-recipe__outside">Traveling shows and vaudeville</span> <span class="sdts-recipe__when">from the 1890s</span><br>They sing in traveling shows and variety theaters. A jazz band or a pianist plays with them.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920</span><br>Mamie Smith records "Crazy Blues". It sells very well and opens a new market for records.</span>
+- **Result** <span><span class="sdts-recipe__result">Classic Vaudeville Blues</span><br>Blues for the stage, sung by star singers. Some almost shout, others sing lightly.</span>
+
+</div>
+
+**Did you know?** As early as 1903, Ma Rainey and her husband appeared as "Ma and Pa Rainey, Assassinators of the Blues".
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues)</small>
 
 **Typical feels:** [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
@@ -770,6 +843,19 @@ family: [pop](#fam-pop) · dance: [high](#ax-dance_relevance-high)
 Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.
 
 **Distinguishing trait:** the most dance-floor-oriented branch of Pop, prioritizing a driving beat over the gentler mainstream pop song.
+
+**How it came about:** United States and United Kingdom
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") <span class="sdts-recipe__when">around 1980</span><br>Disco goes out of fashion, but it lives on in other music. Its strong beat meets the catchy tunes of pop.</span>
+- **Add** <span><span class="sdts-recipe__outside">Drum machines and synthesizers</span> <span class="sdts-recipe__when">early 1980s</span><br>In New York, Madonna uses them to write songs like those in the clubs. The first album comes out in 1983.</span>
+- **Add** <span><span class="sdts-recipe__outside">British hit producers</span> <span class="sdts-recipe__when">1980s</span><br>Stock, Aitken and Waterman make the music first and then bring in one singer after another.</span>
+- **Result** <span><span class="sdts-recipe__result">Dance Pop</span><br>Catchy, simple pop songs with a strong beat for dancing.</span>
+
+</div>
+
+<small>Sources: [The Quietus, on Madonna's first album](https://thequietus.com/opinion-and-essays/anniversary/madonna-debut-album-review/) · [Richard Buskin, Sound on Sound](https://www.soundonsound.com/node/4908985) · [Wikipedia](https://en.wikipedia.org/wiki/Dance-pop)</small>
 
 </details>
 
@@ -968,6 +1054,19 @@ Rhythm-first dance music stripping soul down to a syncopated groove with a heavy
 
 **Distinguishing trait:** emphasis on the locked rhythmic groove over melody or vocal narrative (vs. its melodic, gospel-vocal parent Soul).
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).") [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.")<br>Funk grows out of these two.</span>
+- **Add** <span><span class="sdts-recipe__outside">James Brown</span> <span class="sdts-recipe__when">mid-1960s</span><br>The singer James Brown gives the music several rhythms at once.</span>
+- **Add** <span><span class="sdts-recipe__outside">Hard-hit bass and rock sounds</span> <span class="sdts-recipe__when">late 1960s</span><br>The band Sly and the Family Stone adds a hard-hit bass and sounds from rock.</span>
+- **Result** <span><span class="sdts-recipe__result">Funk</span><br>Dance music in which the rhythm matters more than the melody.</span>
+
+</div>
+
+<small>Sources: [EBSCO, on funk](https://www.ebsco.com/research-starters/music/funk-music-genre) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/funk)</small>
+
 <sub>Aliases: Funky</sub>
 
 </details>
@@ -1008,6 +1107,21 @@ family: [jazz](#fam-jazz) · era: 1934– · dance: [high](#ax-dance_relevance-h
 A uniquely European acoustic style created by Django Reinhardt in 1930s France, fusing Roma (manouche) tradition with American jazz.
 
 **Distinguishing trait:** the dry, percussive 'la pompe' rhythm guitar and a string-only lineup (no drums, no horns), with virtuosic lead guitar and violin.
+
+**How it came about:** France
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Music of French dance halls</span><br>Django Reinhardt, a young Roma musician, plays in the dance halls of Paris and with accordion players.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.") <span class="sdts-recipe__when">around 1930</span><br>Reinhardt gets to know the records of Louis Armstrong, Duke Ellington and other American jazz musicians.</span>
+- **Mix** <span><span class="sdts-recipe__when">1934</span><br>With the violinist Stéphane Grappelli, Reinhardt plays in the Quintet of the Hot Club of France.</span>
+- **Result** <span><span class="sdts-recipe__result">Gypsy Jazz</span><br>Jazz on strings, led by quick guitar and violin.</span>
+
+</div>
+
+**Did you know?** A fire badly burned Reinhardt's left hand. The guitarist learned to play fast runs with just two of its fingers.
+
+<small>Sources: [Encyclopedia.com, on Django Reinhardt](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django) · [NPR, on Django Reinhardt](https://www.npr.org/2010/01/22/122865782/django-reinhardt-100-years-of-hot-jazz)</small>
 
 **Typical feels:** [Manouche Swing](rhythmic_feel/index.md#manouche-swing) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
@@ -1078,6 +1192,18 @@ The 1920s evolution of New Orleans Jazz led by Louis Armstrong's Hot Five/Seven,
 
 **Distinguishing trait:** a featured soloist (Armstrong's trumpet) carries a whole chorus, with stop-time breaks and scat singing, before the collective ride-out.
 
+**How it came about:** Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[New Orleans Jazz](../../model/vocabulary/genre.md#new-orleans-jazz "The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat &#x27;second line&#x27; feel.")<br>In the jazz of New Orleans the band plays together, loosely.</span>
+- **Add** <span><span class="sdts-recipe__outside">Louis Armstrong</span> <span class="sdts-recipe__when">1920s</span><br>Armstrong moves from New Orleans to Chicago. With his Hot Five he records solos out front, while the others back him up.</span>
+- **Result** <span><span class="sdts-recipe__result">Hot Jazz</span><br>Jazz in which one soloist can shine and make up new melodies.</span>
+
+</div>
+
+<small>Sources: [EBSCO, on the Hot Five](https://www.ebsco.com/research-starters/music/armstrong-records-hot-five) · [National Park Service](https://www.nps.gov/jazz/learn/historyculture/people_armstrong.htm)</small>
+
 **Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Ragtime](song_form.md#ragtime)
@@ -1094,6 +1220,22 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.
 
 **Distinguishing trait:** a repetitive four-on-the-floor loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).
+
+**How it came about:** Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.")<br>Disco, played in New York clubs where many of the dancers are Black and gay.</span>
+- **Add** <span><span class="sdts-recipe__outside">New York club DJs</span> <span class="sdts-recipe__when">1977</span><br>The DJ Frankie Knuckles comes from New York to play at a Chicago club, the Warehouse.</span>
+- **Add** <span>[Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).")<br>Knuckles blends disco with funk and German electronic pop.</span>
+- **Add** <span><span class="sdts-recipe__outside">Drum machines</span> <span class="sdts-recipe__when">1980s</span><br>DJs and producers make their own tracks with drum machines and other electronic instruments.</span>
+- **Result** <span><span class="sdts-recipe__result">House</span><br>Electronic dance music with a steady beat, named after the Warehouse.</span>
+
+</div>
+
+**Did you know?** Knuckles first met the name on a bar sign that read "We play house music". A friend explained that it meant the music of his own club.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/house) · [NPR, people who were there](https://www.npr.org/2023/03/02/1160484070/chicago-birth-of-house-music)</small>
 
 **Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4)
 
@@ -1165,6 +1307,18 @@ A crossover classification for tunes that are simultaneously jazz and blues, the
 
 **Distinguishing trait:** it works on both the swing and blues dance floors, sitting in the space between pure jazz (too much blues form/feel) and pure blues (too much jazz harmony).
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>The blues and jazz take shape at about the same time, around 1900.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Jazz players take the usual pattern of a blues song and put in more chords as they play.</span>
+- **Result** <span><span class="sdts-recipe__result">Jazz Blues</span><br>Blues played the jazz way, by big bands and later by small modern groups.</span>
+
+</div>
+
+<small>Sources: [JazzStandards.com](https://www.jazzstandards.com/theory/blues.htm)</small>
+
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4) · [Bebop](rhythmic_feel/index.md#bebop)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes) · [AABA](song_form.md#aaba)
@@ -1212,6 +1366,21 @@ An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking
 
 **Distinguishing trait:** a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus as the climax over the 12-bar form.
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") [Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>Players from the big swing bands, and the blues.</span>
+- **Add** <span><span class="sdts-recipe__outside">Small bands</span> <span class="sdts-recipe__when">late 1930s and early 1940s</span><br>Louis Jordan leaves the big band sound and leads a small, tight group.</span>
+- **Add** <span>[Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.")<br>The small bands keep the rolling boogie woogie bass and the short repeated horn phrases.</span>
+- **Result** <span><span class="sdts-recipe__result">Jump Blues</span><br>Lively party music from a small band with saxophones. It leads on to rock and roll.</span>
+
+</div>
+
+**Did you know?** It is said that the music got its name because it made listeners jump to its beat.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/rhythm-blues) · [NPR, on Louis Jordan](https://www.npr.org/2008/03/04/87905064/louis-jordan-jukebox-king) · [Tom Moon, NPR](https://www.npr.org/sections/allsongs/2009/06/rock_roll_summer_school_jump_b.html)</small>
+
 **Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Shuffle](rhythmic_feel/index.md#shuffle) · [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba) · [8-bar Blues](song_form.md#8-bar-blues)
@@ -1228,6 +1397,21 @@ family: [swing](#fam-swing) · era: 1928–1945 · dance: [high](#ax-dance_relev
 A regional 1930s jazz style from Kansas City's 24-hour jam-session culture, more blues-based and relaxed than New York swing.
 
 **Distinguishing trait:** riff-based 'head arrangements' (by ear, not written) with a loose, laid-back groove, dominant saxophones, and antiphonal shout riffs (vs. the composed shout chorus of NY swing).
+
+**How it came about:** Kansas City
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") [Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.")<br>The blues, ragtime and boogie woogie of the region.</span>
+- **Add** <span><span class="sdts-recipe__outside">All-night clubs</span> <span class="sdts-recipe__when">1920s and 1930s</span><br>A city boss lets the night life run free. Musicians play together in the clubs all night.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s and 1930s</span><br>Players come and go, so the tunes are built from short repeated phrases that are quick to learn by heart.</span>
+- **Result** <span><span class="sdts-recipe__result">Kansas City Jazz</span><br>Loose, bluesy big band jazz with a strong drive. The saxophones stand out.</span>
+
+</div>
+
+**Did you know?** The producer John Hammond heard Count Basie's band from Kansas City on the radio and soon brought it to New York.
+
+<small>Sources: [Encyclopedia of the Great Plains](https://plainshumanities.unl.edu/encyclopedia/doc/egp.mus.025) · [University of Missouri-Kansas City](https://libweb.umkc.edu/spec-col/local627/text/introduction/blues.htm) · [KNKX public radio](https://www.knkx.org/jazz/2022-04-13/in-the-middle-of-america-nonstop-nightlife-fueled-the-improv-style-of-kansas-city-jazz)</small>
 
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
@@ -1936,6 +2120,19 @@ A fusion of blues with gospel/soul vocals, more polished and melodic than raw Ch
 
 **Distinguishing trait:** gospel vocal technique and horn-section polish, often climaxing in a vocal vamp build rather than an instrumental shout.
 
+**How it came about:** Southern United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") <span class="sdts-recipe__when">around 1950</span><br>The young singer Bobby Bland learns the blues in Memphis, at first by copying B. B. King.</span>
+- **Add** <span>[Gospel](../../model/vocabulary/genre.md#gospel "Sacred music of African-American churches blending African rhythmic patterns with Christian hymnody, built on emotional intensity, powerful choirs, and call-and-response.") <span class="sdts-recipe__when">1950s</span><br>Bland, who also sang in a gospel group, brings a preacher's way of singing into the blues.</span>
+- **Add** <span>[Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).") <span class="sdts-recipe__when">1980s</span><br>The record company Malaco in Mississippi mixes blues and soul on albums by Z. Z. Hill, Bland and others.</span>
+- **Result** <span><span class="sdts-recipe__result">Soul Blues</span><br>Blues with smooth and heartfelt singing, close to soul. Bland is considered its pioneer.</span>
+
+</div>
+
+<small>Sources: [Encyclopedia.com, on Bobby Bland](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/bland-bobby-blue-1930) · [Bangor Daily News, with the music historian Robert Pruter](https://www.bangordailynews.com/2013/06/24/news/bobby-blue-bland-dies-rhythm-and-blues-singer-was-83/) · [Mississippi Blues Trail](https://msbluestrail.org/blues-trail-markers/malaco-records)</small>
+
 **Typical feels:** [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
@@ -2241,6 +2438,22 @@ Vocal interpretation of the Great American Songbook, the voice as an instrument 
 
 **Distinguishing trait:** a sung 32-bar AABA chorus, with improvisation pared to a half-chorus scat or instrumental solo, and the narrative verse often dropped.
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.")<br>The blues singers of the stage come before the jazz singers.</span>
+- **Add** <span><span class="sdts-recipe__outside">Louis Armstrong</span> <span class="sdts-recipe__when">1920s</span><br>Armstrong sings freely with the beat and makes scat popular, which is singing with made-up sounds.</span>
+- **Result** <span><span class="sdts-recipe__result">Vocal Jazz</span><br>Singing that swings and is free to make things up.</span>
+
+</div>
+
+**Did you know?** In 1924 the bandleader Fletcher Henderson turned Armstrong down when Armstrong asked to sing on a record.
+
+**Not settled:** Who counts as a jazz singer. It is often hard to tell jazz singers from blues and pop singers.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/big-bands) · [Library of Congress blog](https://blogs.loc.gov/loc/2016/02/all-this-jazz/) · [Library of Congress](https://www.loc.gov/exhibits/jazz-singers/overview.html) · [NPR, on Armstrong the singer](https://www.npr.org/2007/08/22/13829155/louis-armstrong-the-singer)</small>
+
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac) · [Double 16](song_form.md#double-16)
@@ -2257,6 +2470,19 @@ family: [blues](#fam-blues) · era: 1940– · dance: [high](#ax-dance_relevance
 Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&B.
 
 **Distinguishing trait:** an uptown, swinging band sound with horns and piano (vs. the rawer, harmonica-and-slide sound of Chicago Blues).
+
+**How it came about:** California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Blues from Texas</span> <span class="sdts-recipe__when">1930s and 1940s</span><br>Blues musicians from Texas move to California. Among them are the guitarist T-Bone Walker and the pianist Charles Brown.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Walker sings the blues with a small jazz band. Brown learns from the playing of the jazz pianist Art Tatum.</span>
+- **Add** <span><span class="sdts-recipe__outside">Electric guitar</span><br>Walker makes the electric guitar the lead instrument of a blues band.</span>
+- **Result** <span><span class="sdts-recipe__result">West Coast Blues</span><br>A relaxed, jazzy blues from California, in which the piano often stands out.</span>
+
+</div>
+
+<small>Sources: [EBSCO, on T-Bone Walker](https://www.ebsco.com/research-starters/biography/t-bone-walker) · [National Endowment for the Arts, on Charles Brown](https://www.arts.gov/honors/heritage/charles-brown) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/urban-blues) · [All About Blues Music](https://www.allaboutbluesmusic.com/west-coast-blues)</small>
 
 **Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 

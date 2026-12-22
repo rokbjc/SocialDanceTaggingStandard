@@ -3691,3 +3691,573 @@
       title: CBC, Canadian public broadcaster
       url: https://www.cbc.ca/archives/the-achy-breaky-heart-dance-craze-of-1992-revisited-1.4873445
       read: '2026-12-22'
+
+- genre: Blues
+  place: Southern United States
+  start:
+    what:
+      - outside: Work songs and field calls
+        kind: genre
+      - genre: Spiritual
+      - outside: Folk ballads
+        kind: genre
+    text: Black Americans sing while they work, pray and tell stories. The blues grows out of these songs.
+    source: [rural]
+  result:
+    text: In the 1890s it becomes a kind of music of its own. It often tells of hard times in life.
+    source: [rural]
+  fact:
+    text: >-
+      In the 1920s, record companies first recorded blues from the stage. The blues of the countryside came a
+      few years later.
+    source: [rural]
+  unsettled:
+    text: >-
+      Where exactly it began. It is believed to come from the cotton farms, above all in the Mississippi
+      Delta, but early blues was hardly written down.
+    source: [rural, jstd]
+  sources:
+    rural:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/rural-folk-blues
+      read: '2026-12-22'
+    jstd:
+      title: JazzStandards.com
+      url: https://www.jazzstandards.com/theory/blues.htm
+      read: '2026-12-22'
+
+- genre: Classic Vaudeville Blues
+  place: United States
+  start:
+    what:
+      - genre: Blues
+    text: Women, many of whom learned to sing in church, take the blues on stage.
+    source: [vaud]
+  then:
+    - add:
+        outside: Traveling shows and vaudeville
+        kind: other
+      when: from the 1890s
+      text: They sing in traveling shows and variety theaters. A jazz band or a pianist plays with them.
+      source: [vaud]
+    - when: '1920'
+      text: Mamie Smith records "Crazy Blues". It sells very well and opens a new market for records.
+      source: [vaud]
+  result:
+    text: Blues for the stage, sung by star singers. Some almost shout, others sing lightly.
+    source: [vaud]
+  fact:
+    text: As early as 1903, Ma Rainey and her husband appeared as "Ma and Pa Rainey, Assassinators of the Blues".
+    source: [vaud]
+  sources:
+    vaud:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues
+      read: '2026-12-22'
+
+- genre: Chicago Blues
+  place: Chicago
+  start:
+    what:
+      - genre: Delta Blues
+    text: The blues of the Mississippi Delta, from the countryside.
+    source: [pbs]
+  then:
+    - add:
+        outside: The move north to the city
+        kind: other
+      when: 1920s to 1950s
+      text: >-
+        Many Black people leave the Delta for northern cities. The musicians among them play in the clubs and
+        streets of Chicago.
+      source: [pbs]
+    - add:
+        outside: Electric instruments
+        kind: other
+      when: late 1940s and 1950s
+      text: Muddy Waters and others play the old blues on electric guitar, with a band.
+      source: [pbs, urban]
+  result:
+    text: An electric city blues for a small band, often with a harmonica played into a microphone.
+    source: [urban]
+  sources:
+    pbs:
+      title: PBS, The Blues
+      url: https://www.pbs.org/theblues/roadtrip/chi-dethist.html
+      read: '2026-12-22'
+    urban:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/urban-blues
+      read: '2026-12-22'
+
+- genre: West Coast Blues
+  place: California
+  start:
+    what:
+      - outside: Blues from Texas
+        kind: genre
+    when: 1930s and 1940s
+    text: >-
+      Blues musicians from Texas move to California. Among them are the guitarist T-Bone Walker and the pianist
+      Charles Brown.
+    source: [walker, brown, abm]
+  then:
+    - add:
+        genre: Jazz
+      text: Walker sings the blues with a small jazz band. Brown learns from the playing of the jazz pianist Art Tatum.
+      source: [urban, brown]
+    - add:
+        outside: Electric guitar
+        kind: other
+      text: Walker makes the electric guitar the lead instrument of a blues band.
+      source: [walker]
+  result:
+    text: A relaxed, jazzy blues from California, in which the piano often stands out.
+    source: [brown, abm]
+  sources:
+    walker:
+      title: EBSCO, on T-Bone Walker
+      url: https://www.ebsco.com/research-starters/biography/t-bone-walker
+      read: '2026-12-22'
+    brown:
+      title: National Endowment for the Arts, on Charles Brown
+      url: https://www.arts.gov/honors/heritage/charles-brown
+      read: '2026-12-22'
+    urban:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/urban-blues
+      read: '2026-12-22'
+    abm:
+      title: All About Blues Music
+      url: https://www.allaboutbluesmusic.com/west-coast-blues
+      read: '2026-12-22'
+
+- genre: Jump Blues
+  place: United States
+  start:
+    what:
+      - genre: Big Band
+      - genre: Blues
+    text: Players from the big swing bands, and the blues.
+    source: [rhythm, jordan]
+  then:
+    - add:
+        outside: Small bands
+        kind: other
+      when: late 1930s and early 1940s
+      text: Louis Jordan leaves the big band sound and leads a small, tight group.
+      source: [jordan, jump]
+    - add:
+        genre: Boogie Woogie
+      text: The small bands keep the rolling boogie woogie bass and the short repeated horn phrases.
+      source: [rhythm]
+  result:
+    text: Lively party music from a small band with saxophones. It leads on to rock and roll.
+    source: [jump]
+  fact:
+    text: It is said that the music got its name because it made listeners jump to its beat.
+    source: [jordan]
+  sources:
+    rhythm:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/rhythm-blues
+      read: '2026-12-22'
+    jordan:
+      title: NPR, on Louis Jordan
+      url: https://www.npr.org/2008/03/04/87905064/louis-jordan-jukebox-king
+      read: '2026-12-22'
+    jump:
+      title: Tom Moon, NPR
+      url: https://www.npr.org/sections/allsongs/2009/06/rock_roll_summer_school_jump_b.html
+      read: '2026-12-22'
+
+- genre: Soul Blues
+  place: Southern United States
+  start:
+    what:
+      - genre: Blues
+    when: around 1950
+    text: The young singer Bobby Bland learns the blues in Memphis, at first by copying B. B. King.
+    source: [bland]
+  then:
+    - add:
+        genre: Gospel
+      when: 1950s
+      text: Bland, who also sang in a gospel group, brings a preacher's way of singing into the blues.
+      source: [bland, bdn]
+    - add:
+        genre: Soul
+      when: 1980s
+      text: The record company Malaco in Mississippi mixes blues and soul on albums by Z. Z. Hill, Bland and others.
+      source: [malaco]
+  result:
+    text: Blues with smooth and heartfelt singing, close to soul. Bland is considered its pioneer.
+    source: [bland, bdn]
+  sources:
+    bland:
+      title: Encyclopedia.com, on Bobby Bland
+      url: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/bland-bobby-blue-1930
+      read: '2026-12-22'
+    bdn:
+      title: Bangor Daily News, with the music historian Robert Pruter
+      url: https://www.bangordailynews.com/2013/06/24/news/bobby-blue-bland-dies-rhythm-and-blues-singer-was-83/
+      read: '2026-12-22'
+    malaco:
+      title: Mississippi Blues Trail
+      url: https://msbluestrail.org/blues-trail-markers/malaco-records
+      read: '2026-12-22'
+
+- genre: Jazz Blues
+  place: United States
+  start:
+    what:
+      - genre: Blues
+    text: The blues and jazz take shape at about the same time, around 1900.
+    source: [jstd]
+  then:
+    - add:
+        genre: Jazz
+      text: Jazz players take the usual pattern of a blues song and put in more chords as they play.
+      source: [jstd]
+  result:
+    text: Blues played the jazz way, by big bands and later by small modern groups.
+    source: [jstd]
+  sources:
+    jstd:
+      title: JazzStandards.com
+      url: https://www.jazzstandards.com/theory/blues.htm
+      read: '2026-12-22'
+
+- genre: Boogie Woogie
+  place: Southern United States
+  start:
+    what:
+      - genre: Blues
+      - genre: Ragtime
+    text: The blues of the countryside, and ragtime.
+    source: [boogie]
+  then:
+    - add:
+        outside: Rough bars and work camps
+        kind: other
+      when: late 1800s
+      text: Pianists play for dancing in rough bars and in the camps of loggers and railroad workers.
+      source: [boogie, marker]
+    - add:
+        outside: Steam trains
+        kind: other
+      text: It is said that the clatter of the trains inspired the rhythm.
+      source: [boogie, marker]
+  result:
+    text: Piano blues in which the left hand keeps a rolling bass and the right hand plays freely.
+    source: [boogie]
+  fact:
+    text: In Texas this piano style was called "fast western".
+    source: [boogie]
+  unsettled:
+    text: >-
+      Where it began. A Texas state marker says around the town of Marshall in the early 1870s. Carnegie Hall
+      speaks of taverns and camps all over the South.
+    source: [marker, boogie]
+  sources:
+    boogie:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/boogie-woogie
+      read: '2026-12-22'
+    marker:
+      title: Texas Historical Commission
+      url: https://atlas.thc.texas.gov/Details/5507017804
+      read: '2026-12-22'
+
+- genre: Hot Jazz
+  place: Chicago
+  start:
+    what:
+      - genre: New Orleans Jazz
+    text: In the jazz of New Orleans the band plays together, loosely.
+    source: [hot]
+  then:
+    - add:
+        outside: Louis Armstrong
+        kind: other
+      when: 1920s
+      text: >-
+        Armstrong moves from New Orleans to Chicago. With his Hot Five he records solos out front, while the
+        others back him up.
+      source: [nps, hot]
+  result:
+    text: Jazz in which one soloist can shine and make up new melodies.
+    source: [nps, hot]
+  sources:
+    hot:
+      title: EBSCO, on the Hot Five
+      url: https://www.ebsco.com/research-starters/music/armstrong-records-hot-five
+      read: '2026-12-22'
+    nps:
+      title: National Park Service
+      url: https://www.nps.gov/jazz/learn/historyculture/people_armstrong.htm
+      read: '2026-12-22'
+
+- genre: Big Band
+  place: United States
+  start:
+    what:
+      - genre: New Orleans Jazz
+    text: Small jazz bands of about seven players, who play many lines at once.
+    source: [bigband]
+  then:
+    - add:
+        outside: Larger bands
+        kind: other
+      when: 1920s
+      text: The bands grow to as many as 16 players.
+      source: [bigband]
+    - add:
+        outside: Written arrangements
+        kind: other
+      text: So many players cannot easily make it all up, so the music is more often written down.
+      source: [bigband]
+  result:
+    text: A large band in sections that answer each other, with room for solos.
+    source: [bigband]
+  sources:
+    bigband:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/big-bands
+      read: '2026-12-22'
+
+- genre: Kansas City Jazz
+  place: Kansas City
+  start:
+    what:
+      - genre: Blues
+      - genre: Ragtime
+      - genre: Boogie Woogie
+    text: The blues, ragtime and boogie woogie of the region.
+    source: [plains, umkc]
+  then:
+    - add:
+        outside: All-night clubs
+        kind: other
+      when: 1920s and 1930s
+      text: A city boss lets the night life run free. Musicians play together in the clubs all night.
+      source: [plains, knkx]
+    - when: 1920s and 1930s
+      text: Players come and go, so the tunes are built from short repeated phrases that are quick to learn by heart.
+      source: [plains]
+  result:
+    text: Loose, bluesy big band jazz with a strong drive. The saxophones stand out.
+    source: [plains, knkx]
+  fact:
+    text: >-
+      The producer John Hammond heard Count Basie's band from Kansas City on the radio and soon brought it to
+      New York.
+    source: [knkx]
+  sources:
+    plains:
+      title: Encyclopedia of the Great Plains
+      url: https://plainshumanities.unl.edu/encyclopedia/doc/egp.mus.025
+      read: '2026-12-22'
+    umkc:
+      title: University of Missouri-Kansas City
+      url: https://libweb.umkc.edu/spec-col/local627/text/introduction/blues.htm
+      read: '2026-12-22'
+    knkx:
+      title: KNKX public radio
+      url: https://www.knkx.org/jazz/2022-04-13/in-the-middle-of-america-nonstop-nightlife-fueled-the-improv-style-of-kansas-city-jazz
+      read: '2026-12-22'
+
+- genre: Gypsy Jazz
+  place: France
+  start:
+    what:
+      - outside: Music of French dance halls
+        kind: genre
+    text: Django Reinhardt, a young Roma musician, plays in the dance halls of Paris and with accordion players.
+    source: [django, nprd]
+  then:
+    - add:
+        genre: Jazz
+      when: around 1930
+      text: Reinhardt gets to know the records of Louis Armstrong, Duke Ellington and other American jazz musicians.
+      source: [django]
+    - when: '1934'
+      text: With the violinist Stéphane Grappelli, Reinhardt plays in the Quintet of the Hot Club of France.
+      source: [django, nprd]
+  result:
+    text: Jazz on strings, led by quick guitar and violin.
+    source: [nprd, django]
+  fact:
+    text: >-
+      A fire badly burned Reinhardt's left hand. The guitarist learned to play fast runs with just two of its
+      fingers.
+    source: [nprd]
+  sources:
+    django:
+      title: Encyclopedia.com, on Django Reinhardt
+      url: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django
+      read: '2026-12-22'
+    nprd:
+      title: NPR, on Django Reinhardt
+      url: https://www.npr.org/2010/01/22/122865782/django-reinhardt-100-years-of-hot-jazz
+      read: '2026-12-22'
+
+- genre: Vocal Jazz
+  place: United States
+  start:
+    what:
+      - genre: Classic Vaudeville Blues
+    text: The blues singers of the stage come before the jazz singers.
+    source: [vaud]
+  then:
+    - add:
+        outside: Louis Armstrong
+        kind: other
+      when: 1920s
+      text: Armstrong sings freely with the beat and makes scat popular, which is singing with made-up sounds.
+      source: [bigband, locblog]
+  result:
+    text: Singing that swings and is free to make things up.
+    source: [loc]
+  fact:
+    text: In 1924 the bandleader Fletcher Henderson turned Armstrong down when Armstrong asked to sing on a record.
+    source: [asing]
+  unsettled:
+    text: Who counts as a jazz singer. It is often hard to tell jazz singers from blues and pop singers.
+    source: [bigband, loc]
+  sources:
+    vaud:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues
+      read: '2026-12-22'
+    bigband:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/big-bands
+      read: '2026-12-22'
+    locblog:
+      title: Library of Congress blog
+      url: https://blogs.loc.gov/loc/2016/02/all-this-jazz/
+      read: '2026-12-22'
+    loc:
+      title: Library of Congress
+      url: https://www.loc.gov/exhibits/jazz-singers/overview.html
+      read: '2026-12-22'
+    asing:
+      title: NPR, on Armstrong the singer
+      url: https://www.npr.org/2007/08/22/13829155/louis-armstrong-the-singer
+      read: '2026-12-22'
+
+- genre: Funk
+  place: United States
+  start:
+    what:
+      - genre: Soul
+      - genre: Rhythm & Blues
+    text: Funk grows out of these two.
+    source: [funke]
+  then:
+    - add:
+        outside: James Brown
+        kind: other
+      when: mid-1960s
+      text: The singer James Brown gives the music several rhythms at once.
+      source: [funkc, funke]
+    - add:
+        outside: Hard-hit bass and rock sounds
+        kind: other
+      when: late 1960s
+      text: The band Sly and the Family Stone adds a hard-hit bass and sounds from rock.
+      source: [funkc]
+  result:
+    text: Dance music in which the rhythm matters more than the melody.
+    source: [funkc]
+  sources:
+    funke:
+      title: EBSCO, on funk
+      url: https://www.ebsco.com/research-starters/music/funk-music-genre
+      read: '2026-12-22'
+    funkc:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/funk
+      read: '2026-12-22'
+
+- genre: House
+  place: Chicago
+  start:
+    what:
+      - genre: Disco
+    text: Disco, played in New York clubs where many of the dancers are Black and gay.
+    source: [house]
+  then:
+    - add:
+        outside: New York club DJs
+        kind: other
+      when: '1977'
+      text: The DJ Frankie Knuckles comes from New York to play at a Chicago club, the Warehouse.
+      source: [house]
+    - add:
+        genre: Funk
+      text: Knuckles blends disco with funk and German electronic pop.
+      source: [nprh]
+    - add:
+        outside: Drum machines
+        kind: other
+      when: 1980s
+      text: DJs and producers make their own tracks with drum machines and other electronic instruments.
+      source: [nprh, house]
+  result:
+    text: Electronic dance music with a steady beat, named after the Warehouse.
+    source: [house]
+  fact:
+    text: >-
+      Knuckles first met the name on a bar sign that read "We play house music". A friend explained that it meant the
+      music of his own club.
+    source: [nprh]
+  sources:
+    house:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/house
+      read: '2026-12-22'
+    nprh:
+      title: NPR, people who were there
+      url: https://www.npr.org/2023/03/02/1160484070/chicago-birth-of-house-music
+      read: '2026-12-22'
+
+- genre: Dance Pop
+  place: United States and United Kingdom
+  start:
+    what:
+      - genre: Disco
+      - genre: Pop
+    when: around 1980
+    text: Disco goes out of fashion, but it lives on in other music. Its strong beat meets the catchy tunes of pop.
+    source: [quietus, wdp]
+  then:
+    - add:
+        outside: Drum machines and synthesizers
+        kind: other
+      when: early 1980s
+      text: In New York, Madonna uses them to write songs like those in the clubs. The first album comes out in 1983.
+      source: [quietus]
+    - add:
+        outside: British hit producers
+        kind: other
+      when: 1980s
+      text: Stock, Aitken and Waterman make the music first and then bring in one singer after another.
+      source: [sos]
+  result:
+    text: Catchy, simple pop songs with a strong beat for dancing.
+    source: [wdp]
+  sources:
+    quietus:
+      title: The Quietus, on Madonna's first album
+      url: https://thequietus.com/opinion-and-essays/anniversary/madonna-debut-album-review/
+      read: '2026-12-22'
+    sos:
+      title: Richard Buskin, Sound on Sound
+      url: https://www.soundonsound.com/node/4908985
+      read: '2026-12-22'
+    wdp:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Dance-pop
+      read: '2026-12-22'
