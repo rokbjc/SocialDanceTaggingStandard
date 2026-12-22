@@ -6,6 +6,8 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.5.0-beta.2] - 2026-12-22
+
 ### Added
 - The README of the repository opens with a picture of one record and its tags (`docs/images/banner.svg`, generated),
   compares three dances at one tempo (`docs/images/same-tempo.svg`, generated) and shows which dances the
