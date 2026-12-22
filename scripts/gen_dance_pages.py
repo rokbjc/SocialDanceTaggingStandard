@@ -11,6 +11,7 @@ import html
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote_plus
 
 import yaml
 from _origins import TITLE as ORIGIN_TITLE
@@ -92,24 +93,36 @@ def core_feels(dance: dict) -> list[str]:
 
 
 @functools.cache
-def evenings() -> list[dict]:
-    """The kinds of event with the dances that a source names for each."""
+def evenings() -> dict[str, list[dict]]:
+    """The dance -> the kinds of event where people dance it, the most usual first."""
     current = {v["canonical"] for pack in load("manifest.yaml")["packs"]
                for v in load(f"packs/{pack}/dances.yaml")["values"] if is_current_dance(v)}
-    entries = yaml.safe_load(EVENINGS.read_text(encoding="utf-8"))
-    for entry in entries:
-        name = entry.get("event", "an entry")
-        require(entry, {"event", "dances", "source"}, name, EVENINGS)
-        require(entry["source"], {"title", "url", "read"}, f"the source of {name}", EVENINGS)
-        if unknown := set(entry["dances"]) - current:
-            sys.exit(f"{EVENINGS.name}: {name} has unknown or deprecated dances: {', '.join(sorted(unknown))}")
-    return entries
+    data = yaml.safe_load(EVENINGS.read_text(encoding="utf-8"))
+    require(data, {"sources", "dances"}, "the file", EVENINGS)
+    for url, source in data["sources"].items():
+        require(source, {"title", "read"}, f"the source {url}", EVENINGS)
+    if unknown := data["dances"].keys() - current:
+        sys.exit(f"{EVENINGS.name}: unknown or deprecated dances: {', '.join(sorted(unknown))}")
+    used = set()
+    for name, places in data["dances"].items():
+        for place in places:
+            require(place, {"at", "search", "sources"}, f"a place of {name}", EVENINGS)
+            if not place["sources"]:
+                sys.exit(f"{EVENINGS.name}: {name} at {place['at']} has no source")
+            used.update(place["sources"])
+        if len({place["at"] for place in places}) < len(places):
+            sys.exit(f"{EVENINGS.name}: {name} names a kind of event twice")
+    if wrong := used ^ data["sources"].keys():
+        sys.exit(f"{EVENINGS.name}: sources that are not listed or not used: {', '.join(sorted(wrong))}")
+    return data["dances"]
 
 
 def danced_at(dance: dict) -> str:
-    """The events of the dance, each linked to its source."""
-    return " · ".join(f'[{e["event"]}]({e["source"]["url"]} "Source: {html.escape(e["source"]["title"])}")'
-                      for e in evenings() if dance["canonical"] in e["dances"])
+    """The kinds of event of the dance, each linked to a web search for such events."""
+    return " · ".join(f'[{place["at"]}](https://www.google.com/search?q={quote_plus(place["search"])} '
+                      f'"Search the web: {html.escape(place["search"])}")'
+                      + (f' ({place["where"]})' if "where" in place else "")
+                      for place in evenings().get(dance["canonical"], []))
 
 
 def facts(dance: dict, pack: str, with_music: bool) -> list[str]:

@@ -7,6 +7,7 @@ A dance to Spanish march music that plays with the theatre of the bullfight. The
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Dancesport competitions](https://www.google.com/search?q=dancesport+competition+latin "Search the web: dancesport competition latin") · [Village festivals](https://www.google.com/search?q=verbena+orquesta+pasodoble "Search the web: verbena orquesta pasodoble") (Spain) · [Tea dances](https://www.google.com/search?q=th%C3%A9+dansant+bal+musette+paso+doble "Search the web: thé dansant bal musette paso doble") (France and United Kingdom) · [Ballroom socials](https://www.google.com/search?q=ballroom+and+latin+social+dance+evening "Search the web: ballroom and latin social dance evening") · [Practice evenings](https://www.google.com/search?q=ballroom+dance+practice+evening "Search the web: ballroom dance practice evening") · [Weddings and family parties](https://www.google.com/search?q=pasodobles+para+bodas "Search the web: pasodobles para bodas") (Spain and Venezuela)</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Paso Doble`</span>
 

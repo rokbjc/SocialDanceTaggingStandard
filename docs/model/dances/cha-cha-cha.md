@@ -7,6 +7,7 @@ Partners take two slower steps and three quick ones in every four beats, with tu
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Dance socials](https://www.google.com/search?q=salsa+on2+social+cha+cha "Search the web: salsa on2 social cha cha") · [Dance halls](https://www.google.com/search?q=sal%C3%B3n+de+baile+chachach%C3%A1+danz%C3%B3n+mambo "Search the web: salón de baile chachachá danzón mambo") (Mexico City) · [Latin clubs and bars](https://www.google.com/search?q=salsa+club+night+cha+cha+cha+mambo "Search the web: salsa club night cha cha cha mambo")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Cha-Cha-Cha`</span>
 

@@ -7,7 +7,7 @@ A sharp partner dance to big band mambo. Partners change direction on the second
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Dance socials](https://www.google.com/search?q=mambo+salsa+on2+social "Search the web: mambo salsa on2 social") · [Festivals and congresses](https://www.google.com/search?q=mambo+salsa+on2+festival+congress "Search the web: mambo salsa on2 festival congress") · [Dance halls](https://www.google.com/search?q=sal%C3%B3n+de+baile+mambo+danz%C3%B3n+chachach%C3%A1 "Search the web: salón de baile mambo danzón chachachá") (Mexico City) · [Competitions](https://www.google.com/search?q=american+rhythm+mambo+ballroom+competition "Search the web: american rhythm mambo ballroom competition") · [Ballroom socials](https://www.google.com/search?q=ballroom+social+dance+mambo+cha-cha+rumba "Search the web: ballroom social dance mambo cha-cha rumba") (United States)</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Mambo`</span>
 

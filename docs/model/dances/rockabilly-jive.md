@@ -5,7 +5,7 @@ The main partner dance of the rockabilly and rock'n'roll scene; many dancers the
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Rockabilly weekends](https://www.vintageinn.ca/?p=5716 "Source: Viva Las Vegas, told by a dancer")</span>
+- <span>Danced at</span> <span markdown="span">[Rock'n'roll nights and record hops](https://www.google.com/search?q=rockabilly+jive+record+hop "Search the web: rockabilly jive record hop") · [Rockabilly weekends](https://www.google.com/search?q=rockabilly+weekender+jive+dancing "Search the web: rockabilly weekender jive dancing") · [Workshops with a live band](https://www.google.com/search?q=rockabilly+jive+workshop+live+band "Search the web: rockabilly jive workshop live band") · [Swing festivals and camps](https://www.google.com/search?q=swing+dance+festival+rockabilly+jive+workshops "Search the web: swing dance festival rockabilly jive workshops") (Germany)</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Rockabilly Jive`</span>
 

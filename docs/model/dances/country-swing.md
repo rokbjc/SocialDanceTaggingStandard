@@ -7,7 +7,7 @@ Swing danced to country songs. Instead of travelling around the room, the couple
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
+- <span>Danced at</span> <span markdown="span">[Country bars and honky-tonks](https://www.google.com/search?q=country+swing+dancing+bar "Search the web: country swing dancing bar") (United States) · [Country dance halls](https://www.google.com/search?q=country+swing+dance+hall+lessons+open+dancing "Search the web: country swing dance hall lessons open dancing") (United States) · [College country dance clubs](https://www.google.com/search?q=college+country+swing+dance+club "Search the web: college country swing dance club") (Western United States) · [Country dance festivals and competitions](https://www.google.com/search?q=country+swing+dance+competition "Search the web: country swing dance competition")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Swing`</span>
 

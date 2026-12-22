@@ -5,7 +5,7 @@ A lively partner dance. Partners face each other, mostly move along a line, and 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England") · [Rockabilly weekends](https://www.vintageinn.ca/?p=5716 "Source: Viva Las Vegas, told by a dancer")</span>
+- <span>Danced at</span> <span markdown="span">[Dance nights](https://www.google.com/search?q=boogie+woogie+dance+night "Search the web: boogie woogie dance night") (Europe) · [Practice sessions](https://www.google.com/search?q=boogie+woogie+dance+club+practice+night "Search the web: boogie woogie dance club practice night") · [Festivals and workshop weekends](https://www.google.com/search?q=boogie+woogie+dance+festival+workshops "Search the web: boogie woogie dance festival workshops") (Europe) · [Competitions](https://www.google.com/search?q=boogie+woogie+dance+competition "Search the web: boogie woogie dance competition")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Boogie Woogie`</span>
 

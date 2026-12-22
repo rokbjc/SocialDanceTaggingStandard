@@ -332,10 +332,6 @@
   border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
 }
 
-[dir] .md-typeset .sdts-scale--bipolar li {
-  grid-template-columns: 2.6rem 1fr auto;
-}
-
 .md-typeset .sdts-scale li > span:first-child {
   white-space: nowrap;
 }

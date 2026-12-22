@@ -7,6 +7,7 @@ A two-step for slower country songs. Where the ordinary two-step takes two slow 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Country dance festivals and competitions](https://www.google.com/search?q=country+dance+festival+triple+two+competition "Search the web: country dance festival triple two competition") · [Country dance socials](https://www.google.com/search?q=country+dance+social+triple+two+step "Search the web: country dance social triple two step") (United States)</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Triple Two-Step`</span>
 

@@ -7,7 +7,7 @@ A partner dance with waves that run through the body. The follower's upper body 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance")</span>
+- <span>Danced at</span> <span markdown="span">[Dance socials](https://www.google.com/search?q=brazilian+zouk+social+dance "Search the web: brazilian zouk social dance") · [Festivals and congresses](https://www.google.com/search?q=brazilian+zouk+congress+festival+marathon "Search the web: brazilian zouk congress festival marathon") · [Competitions](https://www.google.com/search?q=brazilian+zouk+jack+and+jill+competition "Search the web: brazilian zouk jack and jill competition") · [Practice sessions](https://www.google.com/search?q=Brazilian+zouk+practica "Search the web: Brazilian zouk practica") (United States)</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Zouk`</span>
 

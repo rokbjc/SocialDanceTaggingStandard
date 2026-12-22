@@ -7,7 +7,7 @@ A lively competition dance, also danced at ballroom evenings. Partners stay most
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://www.google.com/search?q=ballroom+and+latin+social+dance+evening "Search the web: ballroom and latin social dance evening") · [Tea dances](https://www.google.com/search?q=ballroom+tea+dance "Search the web: ballroom tea dance") · [Dancesport competitions](https://www.google.com/search?q=dancesport+competition+latin "Search the web: dancesport competition latin") · [Balls](https://www.google.com/search?q=Viennese+ball+ballroom+dancing "Search the web: Viennese ball ballroom dancing") · [Practice evenings](https://www.google.com/search?q=ballroom+dance+practice+evening "Search the web: ballroom dance practice evening") · [Weddings](https://www.google.com/search?q=Hochzeit+Tanzkurs+f%C3%BCr+G%C3%A4ste+Cha-Cha-Cha+Discofox "Search the web: Hochzeit Tanzkurs für Gäste Cha-Cha-Cha Discofox") (Germany)</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Cha-Cha (Intl)`, short for International</span>
 

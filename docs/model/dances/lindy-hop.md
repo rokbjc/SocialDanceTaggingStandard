@@ -5,7 +5,7 @@ A lively partner dance to swing music. Partners swing away from each other and b
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
+- <span>Danced at</span> <span markdown="span">[Swing socials](https://www.google.com/search?q=lindy+hop+weekly+social+dance "Search the web: lindy hop weekly social dance") · [Swing festivals and camps](https://www.google.com/search?q=lindy+hop+festival "Search the web: lindy hop festival") · [Lindy exchanges](https://www.google.com/search?q=lindy+exchange "Search the web: lindy exchange") · [Swing competitions](https://www.google.com/search?q=lindy+hop+competition "Search the web: lindy hop competition") · [Outdoor swing dances](https://www.google.com/search?q=lindy+hop+in+the+park "Search the web: lindy hop in the park") · [Clubs and bars with a live band](https://www.google.com/search?q=swing+dance+live+band "Search the web: swing dance live band")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Lindy Hop`</span>
 

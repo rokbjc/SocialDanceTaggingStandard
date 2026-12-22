@@ -7,7 +7,7 @@ A partner dance for parties and weddings. Partners stay mostly on the spot and t
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Discofox evenings](https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen "Source: Open Dance, university of Kaiserslautern")</span>
+- <span>Danced at</span> <span markdown="span">[Dance halls and discos](https://www.google.com/search?q=Discofox+Party "Search the web: Discofox Party") (Germany) · [Dance school parties](https://www.google.com/search?q=Discofox+Tanzabend+Tanzschule "Search the web: Discofox Tanzabend Tanzschule") (Germany) · [Weddings and balls](https://www.google.com/search?q=Discofox+Hochzeit+tanzen "Search the web: Discofox Hochzeit tanzen") (Germany) · [Mixed socials](https://www.google.com/search?q=Discofox+Salsa+Bachata+West+Coast+Swing+Tanzabend "Search the web: Discofox Salsa Bachata West Coast Swing Tanzabend") · [Competitions](https://www.google.com/search?q=Discofox+Turnier "Search the web: Discofox Turnier") · [Open-air dancing](https://www.google.com/search?q=Discofox+Open+Air+tanzen "Search the web: Discofox Open Air tanzen") (Germany)</span>
 - <span>Family</span> <span markdown="span">[Disco](../../model/vocabulary/dances/disco/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Discofox`</span>
 

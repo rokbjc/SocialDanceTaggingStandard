@@ -7,6 +7,7 @@ A slow, playful cha-cha danced to country songs. Couples take a small triple ste
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Country bars and honky-tonks](https://www.google.com/search?q=cowboy+cha+cha+country+bar+dancing+lessons "Search the web: cowboy cha cha country bar dancing lessons") · [Country dance festivals and competitions](https://www.google.com/search?q=country+dance+festival+cha+cha+workshops+competition "Search the web: country dance festival cha cha workshops competition") · [Country dance socials](https://www.google.com/search?q=country+western+social+dance+two-step+cha+cha "Search the web: country western social dance two-step cha cha") (United States)</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Cha-Cha`</span>
 

@@ -10,7 +10,7 @@ A five-step score of how clearly and predictably the music shows a dancer the be
 
 Rate how clearly and predictably the music shows a dancer the beat and the phrase over most of the track; a short intro or ending does not count. Count along or step to the track. Do not rate how strongly the track pulls people onto the floor. What counts as a break the band sets up stays a judgement.
 
-<div class="sdts-scale sdts-scale--unipolar" markdown="1">
+<div class="sdts-scale" markdown="1">
 
 - <span markdown="span">![1 of 5](../../../images/scales/danceability-2.svg)</span> <span>Most of the track has no beat to clap, so dancers stand or guess.</span> <span>write `2`</span>
 - <span markdown="span">![2 of 5](../../../images/scales/danceability-4.svg)</span> <span>A clear beat mostly, but stops, tempo changes or beatless passages lose dancers.</span> <span>write `4`</span>

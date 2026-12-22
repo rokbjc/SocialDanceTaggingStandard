@@ -5,7 +5,7 @@ Dancers keep their knees bent and their weight low. Partners often dance close, 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
+- <span>Danced at</span> <span markdown="span">[Blues dance nights](https://www.google.com/search?q=weekly+blues+dance+night+with+lesson "Search the web: weekly blues dance night with lesson") · [Blues festivals and weekends](https://www.google.com/search?q=blues+dance+festival "Search the web: blues dance festival") · [Blues competitions](https://www.google.com/search?q=blues+dance+competition+mix+and+match+strictly "Search the web: blues dance competition mix and match strictly") · [House parties](https://www.google.com/search?q=blues+dance+house+party "Search the web: blues dance house party") · [Bars with live blues](https://www.google.com/search?q=live+blues+bar+with+dance+floor "Search the web: live blues bar with dance floor") · [Late nights at swing festivals and exchanges](https://www.google.com/search?q=lindy+exchange+late+night+blues+dance "Search the web: lindy exchange late night blues dance")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Blues`</span>
 

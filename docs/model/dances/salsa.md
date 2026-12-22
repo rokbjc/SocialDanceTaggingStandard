@@ -7,7 +7,7 @@ A partner dance to salsa music. Partners take three steps in every four beats, t
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
+- <span>Danced at</span> <span markdown="span">[Dance socials](https://www.google.com/search?q=salsa+social+dance+night "Search the web: salsa social dance night") · [Latin clubs and bars](https://www.google.com/search?q=salsa+club+night "Search the web: salsa club night") · [Festivals and congresses](https://www.google.com/search?q=salsa+congress+festival "Search the web: salsa congress festival") · [Open-air dancing](https://www.google.com/search?q=outdoor+salsa+dancing "Search the web: outdoor salsa dancing") · [Competitions](https://www.google.com/search?q=salsa+dance+competition "Search the web: salsa dance competition")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Salsa`</span>
 

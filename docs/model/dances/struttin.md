@@ -5,6 +5,7 @@ Partners lean towards each other in a close hold, step on every beat, and each p
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Blues festivals and weekends](https://www.google.com/search?q=blues+dance+festival "Search the web: blues dance festival") · [Blues dance nights](https://www.google.com/search?q=blues+dance+night+with+lesson "Search the web: blues dance night with lesson") · [Blues classes and workshops](https://www.google.com/search?q=struttin+blues+dance+class "Search the web: struttin blues dance class")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Struttin'`</span>
 

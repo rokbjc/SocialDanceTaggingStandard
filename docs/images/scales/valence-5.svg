@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 26 26" width="26" height="26" role="img" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<title>0</title>
-<circle cx="12" cy="12" r="11.5" fill="#d3d3d0" stroke="none"/>
-<g fill="#1b1d23"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g>
-<path d="M6.8 15.80Q12 15.80 17.2 15.80" fill="none" stroke="#1b1d23" stroke-width="1.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 146 26" width="146" height="26" role="img" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<title>0 on a scale from -2 to +2</title>
+<g transform="translate(0)">
+<circle cx="12" cy="12" r="11" fill="none" stroke="#8b93a5"/><g fill="#8b93a5"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g><path d="M6.8 18.00Q12 9.80 17.2 18.00" fill="none" stroke="#8b93a5" stroke-width="1.8"/>
+</g>
+<g transform="translate(30)">
+<circle cx="12" cy="12" r="11" fill="none" stroke="#8b93a5"/><g fill="#8b93a5"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g><path d="M6.8 16.90Q12 12.80 17.2 16.90" fill="none" stroke="#8b93a5" stroke-width="1.8"/>
+</g>
+<g transform="translate(60)">
+<g><circle cx="12" cy="12" r="11" fill="#d3d3d0" stroke="#d3d3d0"/><g fill="#1b1d23"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g><path d="M6.8 15.80Q12 15.80 17.2 15.80" fill="none" stroke="#1b1d23" stroke-width="1.8"/></g>
+</g>
+<g transform="translate(90)">
+<circle cx="12" cy="12" r="11" fill="none" stroke="#8b93a5"/><g fill="#8b93a5"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g><path d="M6.8 14.70Q12 18.80 17.2 14.70" fill="none" stroke="#8b93a5" stroke-width="1.8"/>
+</g>
+<g transform="translate(120)">
+<circle cx="12" cy="12" r="11" fill="none" stroke="#8b93a5"/><g fill="#8b93a5"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g><path d="M6.8 13.60Q12 21.80 17.2 13.60" fill="none" stroke="#8b93a5" stroke-width="1.8"/>
+</g>
 </svg>

@@ -1,4 +1,5 @@
-"""The pictograms of the scale fields (spec: Scales): five drawings filled up to the value, or one face."""
+"""The pictograms of the scale fields (spec: Scales): five drawings filled up to the value, or five faces of
+which the value picks one."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -38,7 +39,7 @@ def scale_position(kind: str, value: int) -> str:
     """Where the value stands, as a reader sees it."""
     if kind == "unipolar":
         return f"{value / 2:g} of 5"
-    return f"{(value - 5) / 2:+g}" if value != 5 else "0"
+    return (f"{(value - 5) / 2:+g}" if value != 5 else "0") + " on a scale from -2 to +2"
 
 
 def _row(drawing: Drawing, value: int) -> list[str]:
@@ -58,19 +59,36 @@ def _row(drawing: Drawing, value: int) -> list[str]:
     return out
 
 
-def _face(value: int) -> list[str]:
-    """The mouth bends from sad to glad, and the colour goes from cold to warm."""
-    position = (value - 5) / 2
-    return [f'<circle cx="12" cy="12" r="11.5" fill="{FACE_COLOURS[value - 1]}" stroke="none"/>',
-            f'<g fill="{INK}"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g>',
+def _face(position: float, fill: str, ink: str) -> str:
+    """One face; the mouth bends from sad to glad."""
+    return (f'<circle cx="12" cy="12" r="11" fill="{fill}" stroke="{EMPTY if fill == "none" else fill}"/>'
+            f'<g fill="{ink}"><circle cx="8.2" cy="9.3" r="1.5"/><circle cx="15.8" cy="9.3" r="1.5"/></g>'
             f'<path d="M6.8 {15.8 - 1.1 * position:.2f}Q12 {15.8 + 3 * position:.2f} 17.2 {15.8 - 1.1 * position:.2f}" '
-            f'fill="none" stroke="{INK}" stroke-width="1.8"/>']
+            f'fill="none" stroke="{ink}" stroke-width="1.8"/>')
+
+
+def _faces(value: int) -> list[str]:
+    """The five anchors from sad to glad. The value colours its own face, or the touching halves of its two neighbours."""
+    out = []
+    for i, anchor in enumerate(scale_values("bipolar")[::2]):
+        position = (anchor - 5) / 2
+        out.append(f'<g transform="translate({i * (SLOT + GAP)})">')
+        if anchor != value:
+            out.append(_face(position, "none", EMPTY))
+        if abs(anchor - value) < 2:
+            clip = ""
+            if anchor != value:
+                left = 12 if anchor < value else -1
+                out.append(f'<clipPath id="half{i}"><rect x="{left}" y="-1" width="13" height="{SLOT + 2}"/></clipPath>')
+                clip = f' clip-path="url(#half{i})"'
+            out.append(f'<g{clip}>{_face(position, FACE_COLOURS[value - 1], INK)}</g>')
+        out.append("</g>")
+    return out
 
 
 def scale_picture(kind: str, pictogram: list[str], value: int) -> str:
-    drawn = _face(value) if kind == "bipolar" else _row(DRAWINGS[pictogram[0]], value)
-    width = (SLOT if kind == "bipolar" else 5 * SLOT + 4 * GAP) + 2 * PAD
-    height = SLOT + 2 * PAD
+    drawn = _faces(value) if kind == "bipolar" else _row(DRAWINGS[pictogram[0]], value)
+    width, height = 5 * SLOT + 4 * GAP + 2 * PAD, SLOT + 2 * PAD
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-PAD} {-PAD} {width} {height}" width="{width}" '
         f'height="{height}" role="img" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">',

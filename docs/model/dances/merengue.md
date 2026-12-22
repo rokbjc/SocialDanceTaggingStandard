@@ -7,7 +7,7 @@ Partners hold each other, step on every beat and turn slowly. Their bending knee
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Family and community parties](https://www.google.com/search?q=Dominican+party+merengue+music+dancing "Search the web: Dominican party merengue music dancing") · [Latin clubs and bars](https://www.google.com/search?q=latin+night+club+merengue+bachata+salsa "Search the web: latin night club merengue bachata salsa") · [Music festivals and street parties](https://www.google.com/search?q=festival+del+merengue "Search the web: festival del merengue") (Dominican Republic) · [Dance socials](https://www.google.com/search?q=latin+dance+social+salsa+bachata+merengue "Search the web: latin dance social salsa bachata merengue") · [Competitions](https://www.google.com/search?q=merengue+dance+competition "Search the web: merengue dance competition")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Merengue`</span>
 

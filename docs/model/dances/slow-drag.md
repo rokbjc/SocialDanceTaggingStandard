@@ -5,6 +5,7 @@ Partners hold each other close, shift their weight slowly and let their feet dra
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Blues dance nights](https://www.google.com/search?q=blues+dance+night+with+lesson "Search the web: blues dance night with lesson") · [Blues festivals and weekends](https://www.google.com/search?q=blues+dance+festival "Search the web: blues dance festival") · [Blues classes and workshops](https://www.google.com/search?q=slow+drag+blues+dance+class "Search the web: slow drag blues dance class")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Slow Drag`</span>
 

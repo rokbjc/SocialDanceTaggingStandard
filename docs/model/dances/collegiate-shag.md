@@ -5,7 +5,7 @@ A lively partner dance. Partners stay close, hop from foot to foot and often hol
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
+- <span>Danced at</span> <span markdown="span">[Shag weekends](https://www.google.com/search?q=collegiate+shag+festival "Search the web: collegiate shag festival") · [Swing socials](https://www.google.com/search?q=swing+dance+social+collegiate+shag "Search the web: swing dance social collegiate shag") · [Swing competitions](https://www.google.com/search?q=collegiate+shag+competition "Search the web: collegiate shag competition") · [Swing festivals and camps](https://www.google.com/search?q=swing+dance+festival+shag "Search the web: swing dance festival shag")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Collegiate Shag`</span>
 

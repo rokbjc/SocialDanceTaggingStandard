@@ -5,6 +5,7 @@ A slow dance to blues. The couple walks in a mix of slow and quick steps, then b
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Blues festivals and weekends](https://www.google.com/search?q=blues+dance+festival "Search the web: blues dance festival") · [Blues classes and workshops](https://www.google.com/search?q=Savoy+Walk+blues+dance+class "Search the web: Savoy Walk blues dance class")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Savoy Walk`</span>
 

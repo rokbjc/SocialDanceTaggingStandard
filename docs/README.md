@@ -80,7 +80,7 @@ An ordinary tag only says: Jazz
 
 - [Mood](standard/fields/id3/mood.md "Steer the room&#x27;s affect, pull a lift, a cool-down, or a peak by feel, and avoid jarring valence jumps.") <b>[Joyful](model/vocabulary/mood.md#joyful "Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony, bright major-key high energy."), [Confident](model/vocabulary/mood.md#confident "Cool, assured swagger and controlled power that makes you feel unbeatable, strutting tempo, in-the-pocket rhythm, authoritative delivery (Sinatra stepping onstage).")</b>
 - [Energy](standard/fields/sdts/energy.md "Build the night&#x27;s energy arc and contrast, pull an opener, a builder, a peak, a cool-down.") <b>![3 of 5](images/scales/energy-6.svg)</b>
-- [Valence](standard/fields/sdts/valence.md "Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records.") <b>![](images/scales/valence-7.svg) +1</b>
+- [Valence](standard/fields/sdts/valence.md "Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records.") <b>![+1 on a scale from -2 to +2](images/scales/valence-7.svg)</b>
 - *[Danceability](standard/fields/sdts/danceability.md "Separate floor tracks from listening music, and find the tracks a beginner or a class can dance without being caught out.")* <b>![3 of 5](images/scales/danceability-6.svg)</b>
 
 **[Sound & ensemble](standard/fields/README.md#sound-and-ensemble)**

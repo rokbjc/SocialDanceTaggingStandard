@@ -5,7 +5,7 @@ A close partner dance for fast swing music. Partners stand chest to chest, keep 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
+- <span>Danced at</span> <span markdown="span">[Balboa weekends](https://www.google.com/search?q=balboa+dance+weekend "Search the web: balboa dance weekend") · [Swing socials](https://www.google.com/search?q=swing+dance+social+balboa "Search the web: swing dance social balboa") · [Balboa nights](https://www.google.com/search?q=balboa+social+dance+night "Search the web: balboa social dance night") · [Swing festivals and camps](https://www.google.com/search?q=swing+dance+festival+balboa "Search the web: swing dance festival balboa") · [Swing competitions](https://www.google.com/search?q=balboa+dance+competition "Search the web: balboa dance competition")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Balboa`</span>
 

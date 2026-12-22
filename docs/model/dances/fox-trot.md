@@ -7,7 +7,7 @@ A social dance that mixes slow and quick walking steps. Couples walk and turn in
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Danced at</span> <span markdown="span">[Tea dances](https://www.google.com/search?q=ballroom+tea+dance "Search the web: ballroom tea dance") (United Kingdom) · [Ballroom socials](https://www.google.com/search?q=ballroom+social+dance+night "Search the web: ballroom social dance night") · [Dance school parties](https://www.google.com/search?q=ballroom+dance+studio+practice+party "Search the web: ballroom dance studio practice party") · [Weddings and family parties](https://www.google.com/search?q=foxtrot+wedding+dance+lessons "Search the web: foxtrot wedding dance lessons") (United States) · [Ballroom competitions](https://www.google.com/search?q=ballroom+dance+competition+foxtrot "Search the web: ballroom dance competition foxtrot") · [Balls](https://www.google.com/search?q=Viennese+ball "Search the web: Viennese ball") (Austria)</span>
 - <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Fox Trot`</span>
 

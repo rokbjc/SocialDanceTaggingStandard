@@ -5,7 +5,7 @@ Feet twist in and out, and legs kick forward and back. People dance it alone, wi
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
+- <span>Danced at</span> <span markdown="span">[Swing socials](https://www.google.com/search?q=swing+dance+social+charleston "Search the web: swing dance social charleston") · [Swing festivals and camps](https://www.google.com/search?q=swing+dance+festival+charleston+workshop "Search the web: swing dance festival charleston workshop") · [Swing competitions](https://www.google.com/search?q=solo+charleston+competition "Search the web: solo charleston competition") · [1920s parties](https://www.google.com/search?q=1920s+party+Charleston+lesson+live+jazz+band "Search the web: 1920s party Charleston lesson live jazz band") (United States) · [Outdoor swing dances](https://www.google.com/search?q=open+air+swing+dancing+Charleston+Lindy+Hop "Search the web: open air swing dancing Charleston Lindy Hop") (Germany and France)</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Charleston`</span>
 

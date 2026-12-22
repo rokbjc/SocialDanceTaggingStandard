@@ -7,6 +7,7 @@ A smooth, slow ballroom dance. Couples glide around the floor in long steps, and
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Dancesport competitions](https://www.google.com/search?q=dancesport+competition+standard "Search the web: dancesport competition standard") · [Practice evenings](https://www.google.com/search?q=ballroom+dance+practice+evening "Search the web: ballroom dance practice evening") (Germany) · [Balls](https://www.google.com/search?q=Ball+Tanzorchester+Slowfox+Standard+Latein "Search the web: Ball Tanzorchester Slowfox Standard Latein") (Germany and Austria) · [Ballroom socials](https://www.google.com/search?q=Tanzabend+Tanzparty+Standard+Latein+Slowfox "Search the web: Tanzabend Tanzparty Standard Latein Slowfox") (Germany and Austria) · [Tea dances](https://www.google.com/search?q=Tanztee+Standard+Latein+Slowfox+Livemusik "Search the web: Tanztee Standard Latein Slowfox Livemusik") (Germany)</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Slow Foxtrot`</span>
 

@@ -8,13 +8,13 @@ A standalone dark-to-bright scale with a neutral middle, the valence half of the
 
 Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count, so a quiet song can be as dark or as bright as a loud one. A low value means a dark record, not a bad one. Where one colour stops prevailing stays a judgement.
 
-<div class="sdts-scale sdts-scale--bipolar" markdown="1">
+<div class="sdts-scale" markdown="1">
 
-- <span markdown="span">![](../../../images/scales/valence-1.svg) -2</span> <span>Dark throughout: minor or brooding harmony, sad or bitter melody; dancers feel the ache.</span> <span>write `1`</span>
-- <span markdown="span">![](../../../images/scales/valence-3.svg) -1</span> <span>Mostly dark: brighter passages occur, but it keeps returning to dark; dancers stay serious.</span> <span>write `3`</span>
-- <span markdown="span">![](../../../images/scales/valence-5.svg) 0</span> <span>Dark and bright balance, or the mood stays plain; neither colour prevails.</span> <span>write `5`</span>
-- <span markdown="span">![](../../../images/scales/valence-7.svg) +1</span> <span>Mostly bright: darker passages occur, but it keeps returning to bright; dancers feel good.</span> <span>write `7`</span>
-- <span markdown="span">![](../../../images/scales/valence-9.svg) +2</span> <span>Bright throughout: major harmony, a warm or smiling melody; dancers feel glad.</span> <span>write `9`</span>
+- <span markdown="span">![-2 on a scale from -2 to +2](../../../images/scales/valence-1.svg)</span> <span>Dark throughout: minor or brooding harmony, sad or bitter melody; dancers feel the ache.</span> <span>write `1`</span>
+- <span markdown="span">![-1 on a scale from -2 to +2](../../../images/scales/valence-3.svg)</span> <span>Mostly dark: brighter passages occur, but it keeps returning to dark; dancers stay serious.</span> <span>write `3`</span>
+- <span markdown="span">![0 on a scale from -2 to +2](../../../images/scales/valence-5.svg)</span> <span>Dark and bright balance, or the mood stays plain; neither colour prevails.</span> <span>write `5`</span>
+- <span markdown="span">![+1 on a scale from -2 to +2](../../../images/scales/valence-7.svg)</span> <span>Mostly bright: darker passages occur, but it keeps returning to bright; dancers feel good.</span> <span>write `7`</span>
+- <span markdown="span">![+2 on a scale from -2 to +2](../../../images/scales/valence-9.svg)</span> <span>Bright throughout: major harmony, a warm or smiling melody; dancers feel glad.</span> <span>write `9`</span>
 
 </div>
 

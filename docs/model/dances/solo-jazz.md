@@ -5,6 +5,7 @@ Jazz dancing without a partner, also called vernacular or authentic jazz. Dancer
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Swing socials](https://www.google.com/search?q=swing+dance+social+solo+jazz "Search the web: swing dance social solo jazz") · [Swing festivals and camps](https://www.google.com/search?q=solo+jazz+dance+festival+lindy+hop "Search the web: solo jazz dance festival lindy hop") · [Swing competitions](https://www.google.com/search?q=solo+jazz+dance+competition+lindy+hop "Search the web: solo jazz dance competition lindy hop") · [Stage shows](https://www.google.com/search?q=solo+jazz+vernacular+jazz+dance+stage+show "Search the web: solo jazz vernacular jazz dance stage show") (United States)</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Solo Jazz`</span>
 
