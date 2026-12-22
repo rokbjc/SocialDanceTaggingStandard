@@ -10,6 +10,13 @@ All notable changes are documented here. Format follows
 - Every scale has pictograms (`pictogram` in `data/fields.yaml`, spec: Pictograms): a lightning bolt for `energy`, a
   pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
   `docs/images/scales/`.
+- The pages of Balboa and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
+  years and sources (`data/origins.yaml`).
+
+### Fixed
+- Laminu, Slow Balboa, Country Two-Step and Country Waltz have their core rhythmic feels. The list of feels no longer says
+  that no dance uses `Two-step` and `Western Swing Shuffle`.
+- The description of Country Cha-Cha no longer claims a straight backbeat, for which no source was found.
 
 ### Changed
 - **Breaking:** the five International dances with a relative of the same name have shorter names, which fit a player:

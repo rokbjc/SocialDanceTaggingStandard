@@ -34,6 +34,8 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
+from _origins import TITLE as ORIGIN_TITLE
+from _origins import origin_section
 from _vocabulary import VOCAB, dimension_file, is_current_dance, load, pack_file, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
@@ -315,6 +317,9 @@ def entry_body(v: dict, dim: str) -> list[str]:
             else:
                 out += [f"**Distinguishing trait:** {trait.strip()}", ""]
 
+    if dim == "genre" and (origin := origin_section(dim, v["canonical"])):
+        out += [f"**{ORIGIN_TITLE}:** {origin[0]}", *origin[1:]]
+
     # Typical rhythmic feels / song forms (genres only), each deep-linked to its entry on the feel / form
     # page (canonical name → the slug anchor value_entry emits above).
     for key, label, target in TYPICAL_LINKS:
@@ -576,9 +581,9 @@ def mood_grid(values: list) -> list[str]:
     return out
 
 
-SCENE_ORDER = ["swing", "blues", "tango", "ballroom", "street-latin"]
+SCENE_ORDER = ["swing", "blues", "tango", "ballroom", "street-latin", "country"]
 SCENE_TITLE = {"swing": "Swing", "blues": "Blues", "tango": "Tango (Argentine)",
-               "ballroom": "Ballroom (International)", "street-latin": "Street Latin"}
+               "ballroom": "Ballroom (International)", "street-latin": "Street Latin", "country": "Country"}
 _FEEL_SCENES: dict | None = None
 
 
@@ -617,7 +622,7 @@ def feel_by_scene(values: list) -> list[str]:
     extra = [v for v in values if v["id"] not in fs or not fs[v["id"]].get("scenes")]
     if extra:
         out += ["## Cross-genre & listening (no anchoring dance)", "",
-                "Feels with no social dance in the current packs, a flavour or listening groove, not a floor feel.", ""]
+                "No dance in the current packs has one of these feels as its core.", ""]
         for v in extra:
             out += [f'<a id="feel-{v["id"]}"></a>', ""] + value_entry(v, "rhythmic_feel")
     return out

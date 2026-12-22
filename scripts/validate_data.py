@@ -7,7 +7,8 @@ typical_song_forms, and typical_rhythmic_feels entry must name a canonical of th
 (see typical_reference_errors), and every review flag must be one the docs can render (see
 validation_marker_errors), and every parent must name a term of its dimension (see parent_errors), and
 every dance colour must be its own and readable on the dark theme (see dance_colour_errors), and every
-rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors).
+rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors). data/origins.yaml must also name
+current dances and genres and a source for every text (see _origins.origin_errors).
 
 Runs locally and in CI. Usage: python scripts/validate_data.py
 Requires: pyyaml, jsonschema  (pip install pyyaml jsonschema)
@@ -20,6 +21,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 import yaml
+from _origins import origin_errors
 from _scale_picture import DRAWINGS, FACES, pictogram_fits
 from jsonschema import Draft202012Validator
 
@@ -444,10 +446,13 @@ def main():
     invalid_doc = load_yaml(ROOT / "data" / "field-invalid-examples.yaml") or {}
     constraints_doc = load_yaml(ROOT / "data" / "field-constraints.yaml") or {}
 
+    origins_doc = load_yaml(ROOT / "data" / "origins.yaml") or []
+
     targets = [
         (fields_doc, "fields.schema.json"),
         (invalid_doc, "field-invalid-examples.schema.json"),
         (constraints_doc, "field-constraints.schema.json"),
+        (origins_doc, "origins.schema.json"),
     ]
     for data, schema_name in targets:
         schema = load_json(ROOT / "schemas" / schema_name)
@@ -455,6 +460,9 @@ def main():
         for err in sorted(validator.iter_errors(data), key=str):
             loc = "/".join(str(p) for p in err.absolute_path) or "(root)"
             errors.append(f"{schema_name} @ {loc}: {err.message}")
+
+    if not any(error.startswith("origins.schema.json") for error in errors):
+        errors += origin_errors(origins_doc, vocabulary_terms, load_yaml(ROOT / "data" / "dance-pages.yaml"))
 
     # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema: the shipped example and the
     # legacy-code fragment are what a DJ copies, so a broken one ships the mistake. Also assert the
