@@ -529,6 +529,23 @@ A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a 
 |---|---|
 | **Mambo** | it is slower, simpler and more on-the-beat with a charanga flute-and-strings sound rather than the faster brass-driven big-band attack, and its signature triple-step replaces mambo's break-step. |
 
+**How it came about:** Havana
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Danzón</span> <span class="sdts-recipe__outside">Danzón-mambo</span> <span class="sdts-recipe__when">late 1940s</span><br>The violinist Enrique Jorrín joins the band Orquesta América. He writes danzones, an older dance music, and knows their newer, livelier form, from which mambo also comes.</span>
+- **Mix** <span>Many dancers find the off-beat mambo hard. Jorrín writes simpler tunes with a clear first beat.</span>
+- **Mix** <span><span class="sdts-recipe__when">1953</span><br>His song "La Engañadora" becomes a big hit.</span>
+- **Result** <span><span class="sdts-recipe__result">Cha-Cha-Chá</span><br>An easier dance music than mambo, first played mainly by bands with a flute and violins.</span>
+
+</div>
+
+**Did you know?** "La Engañadora" means "the deceiver". The song is about a woman whose curves turn out to be cushions under her clothes.
+
+**Not settled:** Its start is put in the late 1940s, in 1951, when "La Engañadora" was first played, or in 1953, when it came out. Many say that the name copies the dancers' shuffling feet. The Cuban researcher Leonardo Acosta calls that a myth and thinks of the scraped gourd in the band, while Wikipedia also names the words of the song "Silver Star".
+
+<small>Sources: [Agustín Gurza, UCLA Frontera Collection](https://frontera.library.ucla.edu/blog/2016/10/genre-history-everybody-does-cha-cha-cha) · [Wikipedia, the music](https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_%28music%29) · [Wikipedia, the dance](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29) · [New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Cha_cha_cha) · [Wikipedia, the song](https://en.wikipedia.org/wiki/La_enga%C3%B1adora)</small>
+
 <sub>Aliases: Cha-Cha · Cha Cha · Chachachá · ChaChaCha</sub>
 
 </details>
@@ -1256,6 +1273,24 @@ Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo
 |---|---|
 | **Salsa** | it is the older big-band ancestor, brassier and more orchestral with longer instrumental riff sections, where Salsa is its tighter, song-driven 1970s codification. |
 
+**How it came about:** Cuba, Mexico City and New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Danzón</span> [Son Cubano](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).") <span class="sdts-recipe__when">late 1930s</span><br>In Cuba the brothers Orestes and Cachao López, of the band Arcaño y sus Maravillas, add a lively last part to the danzón, an older dance music. It borrows from son.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1940s</span><br>Arsenio Rodríguez, who leads a son band, plays a similar off-beat style.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.") <span class="sdts-recipe__when">1940s</span><br>Big bands arrange the new rhythm with the sound of American jazz.</span>
+- **Mix** <span><span class="sdts-recipe__when">1949</span><br>Dámaso Pérez Prado moves to Mexico City. His records make him known abroad as the face of mambo.</span>
+- **Result** <span><span class="sdts-recipe__result">Mambo</span><br>Lively Cuban dance music, best known in the sound of big bands.</span>
+
+</div>
+
+**Did you know?** Arsenio Rodríguez did not call his lively closing part mambo. He called it "diablo", the devil.
+
+**Not settled:** Who invented it. Some credit the López brothers, Arsenio Rodríguez claimed it as his, and American magazines called Pérez Prado its creator.
+
+<small>Sources: [Ernesto Lechner, music writer, for AARP](https://www.aarp.org/espanol/entretenimiento/musica-cultura/info-2019/canciones-clasicas-del-mambo-ernesto-lechner.html) · [Encyclopedia of Latin American History and Culture](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mambo) · [Juliet McMains, Palladium Mambo project](https://palladium-mambo.com/project.shtml) · [Wikipedia](https://en.wikipedia.org/wiki/Mambo_%28music%29) · [David F. García, music scholar](https://www.redalyc.org/pdf/377/37716112.pdf) · [Juliet McMains, dance historian](https://www.rem.routledge.com/articles/mambo-1)</small>
+
 <sub>Aliases: Mambo Cubano · Big-Band Mambo</sub>
 
 </details>
@@ -1702,6 +1737,24 @@ family: [regional](#fam-regional) · dance: [high](#ax-dance_relevance-high)
 Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.
 
 **Distinguishing trait:** a clave-locked, horn-driven dance form within the Latin family, faster and brighter than its son and mambo roots.
+
+**How it came about:** New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Son Cubano](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).") [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).") <span class="sdts-recipe__when">1960s</span><br>Musicians in New York, many of them Puerto Rican, play son, mambo and other Cuban styles their own way.</span>
+- **Add** <span><span class="sdts-recipe__outside">Puerto Rican bomba and plena</span><br>These styles from Puerto Rico are part of the mix too.</span>
+- **Add** <span><span class="sdts-recipe__outside">Fania Records</span> <span class="sdts-recipe__when">1964</span><br>Johnny Pacheco and Jerry Masucci start this record label. It later sells the music under one name.</span>
+- **Mix** <span><span class="sdts-recipe__when">1971</span><br>Fania's stars play at the Cheetah club. A film of the night follows and the music booms.</span>
+- **Result** <span><span class="sdts-recipe__result">Salsa</span><br>One name for New York dance music built mostly on Cuban rhythms.</span>
+
+</div>
+
+**Did you know?** The bandleader Tito Puente said that the only salsa he knew came in a bottle and was called ketchup. What he played was Cuban music.
+
+**Not settled:** Who gave it the name. The US Patent Office credits Pacheco and his partner, in the late 1960s. The historian Ned Sublette says that a radio host in Venezuela seems to be the first to use it as a name for the music, in 1964.
+
+<small>Sources: [Ned Sublette, music historian](https://daily.redbullmusicacademy.com/2013/05/bugalu-on-broadway) · [US National Park Service](https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm) · [US Patent and Trademark Office](https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa)</small>
 
 **Typical feels:** [Latin Clave](rhythmic_feel/index.md#latin-clave)
 

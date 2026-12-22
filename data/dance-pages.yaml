@@ -789,8 +789,8 @@
 
 - dance: Salsa
   intro: >-
-    A partner dance that grew up in the Latin clubs of New York in the 1960s and 1970s, out of Cuban son and mambo.
-    Partners take three steps in every four beats, turn a lot and sometimes let go to dance alone.
+    A partner dance to salsa music. Partners take three steps in every four beats, turn a lot and sometimes let go to
+    dance alone.
   beside: [Mambo, Son Cubano, Cha-Cha-Cha]
   videos:
     modern:
@@ -904,8 +904,7 @@
 
 - dance: Son Cubano
   intro: >-
-    The older Cuban partner dance from which salsa grew, born in the east of the island in the late nineteenth
-    century. Partners dance close, turn little and step off the strong beat.
+    A calm partner dance to Cuban son. Partners dance close, turn little and step off the strong beat.
   beside: [Salsa, Mambo, Cha-Cha-Cha]
   videos:
     modern:
@@ -927,8 +926,7 @@
 
 - dance: Cha-Cha-Cha
   intro: >-
-    The social form of the Cuban cha-cha-chá, danced since the 1950s and often played at salsa parties today. Partners
-    take two slower steps and three quick ones in every four beats, with turns and solo steps known from salsa.
+    Partners take two slower steps and three quick ones in every four beats, with turns and solo steps.
   beside: [Salsa, Mambo, Son Cubano, Cha-Cha (Intl)]
   videos:
     modern:
@@ -950,8 +948,8 @@
 
 - dance: Mambo
   intro: >-
-    The dance to Cuban-style big bands that filled New York's Palladium Ballroom in the 1940s and 1950s. Partners
-    change direction on the second beat and often let go to dance fast steps alone.
+    A sharp partner dance to big band mambo. Partners change direction on the second beat and often let go to dance fast
+    steps alone.
   beside: [Salsa, Son Cubano, Cha-Cha-Cha]
   videos:
     authentic:

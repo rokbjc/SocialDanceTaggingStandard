@@ -1547,3 +1547,343 @@
       title: Horacio Ferrer, Todotango
       url: https://www.todotango.com/english/artists/biography/1075/Sebastian-Piana/
       read: '2026-12-22'
+
+- dance: Son Cubano
+  place: Eastern Cuba, then Havana
+  start:
+    what:
+      - genre: Son Cubano
+    when: late 1800s
+    text: Son appears in the east of Cuba, as music and dance together.
+    source: [usc, cubaplus, unesco]
+  then:
+    - add:
+        outside: Cuban rumba
+        kind: dance
+      text: Son takes in dance forms of the rumba, an Afro-Cuban dance.
+      source: [usc]
+    - when: 1920s
+      text: In the cities son largely takes the place of the danzón, an older dance, as the favourite for dancing.
+      source: [usc]
+  result:
+    text: A dance for couples who hold each other close, with moving hips.
+    source: [cubaplus]
+  fact:
+    text: At first son had to hide from the authorities, who still went after Black drumming.
+    source: [usc]
+  unsettled:
+    text: How the first son dancers moved. We found no account of it from that time.
+    source: [usc, cubaplus]
+  sources:
+    usc:
+      title: Music in Global America, online course book
+      url: https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3
+      read: '2026-12-22'
+    cubaplus:
+      title: Cuba Plus magazine
+      url: https://www.cubaplusmagazine.com/en/news/apretaito-pero-relajao-asi-se-baila-el-son-cubano.html
+      read: '2026-12-22'
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299
+      read: '2026-12-22'
+
+- dance: Mambo
+  place: New York
+  start:
+    what:
+      - dance: Son Cubano
+    when: late 1940s
+    text: Dancers in New York build the new dance on Cuban son.
+    source: [mcmains, project]
+  then:
+    - add:
+        outside: American swing dancing
+        kind: dance
+      text: It lends turns.
+      source: [mcmains]
+    - add:
+        outside: Cuban rumba, Puerto Rican bomba and African American jazz dance
+        kind: dance
+      text: They lend solo steps, which dancers make up as they go.
+      source: [mcmains]
+    - text: It all mixes in the dance halls of New York, above all in Harlem and at the Palladium Ballroom.
+      source: [mcmains, project]
+  result:
+    text: A partner dance with free solo steps. By the early 1950s it is a craze in many countries.
+    source: [mcmains]
+  fact:
+    text: Jewish holiday resorts in the Catskill hills hired dozens of mambo bands and dancers every summer.
+    source: [mcmains]
+  sources:
+    mcmains: &cu_mcmains
+      title: Juliet McMains, dance historian
+      url: https://www.rem.routledge.com/articles/mambo-1
+      read: '2026-12-22'
+    project:
+      title: Juliet McMains, Palladium Mambo project
+      url: https://palladium-mambo.com/project.shtml
+      read: '2026-12-22'
+
+- genre: Mambo
+  place: Cuba, Mexico City and New York
+  start:
+    what:
+      - outside: Danzón
+        kind: genre
+      - genre: Son Cubano
+    when: late 1930s
+    text: >-
+      In Cuba the brothers Orestes and Cachao López, of the band Arcaño y sus Maravillas, add a lively last part to
+      the danzón, an older dance music. It borrows from son.
+    source: [lechner, encyclopedia, project, wikipedia]
+  then:
+    - when: early 1940s
+      text: Arsenio Rodríguez, who leads a son band, plays a similar off-beat style.
+      source: [encyclopedia, garcia]
+    - add:
+        genre: Jazz
+      when: 1940s
+      text: Big bands arrange the new rhythm with the sound of American jazz.
+      source: [garcia, mcmains]
+    - when: '1949'
+      text: Dámaso Pérez Prado moves to Mexico City. His records make him known abroad as the face of mambo.
+      source: [encyclopedia]
+  result:
+    text: Lively Cuban dance music, best known in the sound of big bands.
+    source: [encyclopedia, mcmains]
+  fact:
+    text: Arsenio Rodríguez did not call his lively closing part mambo. He called it "diablo", the devil.
+    source: [garcia]
+  unsettled:
+    text: >-
+      Who invented it. Some credit the López brothers, Arsenio Rodríguez claimed it as his, and American magazines
+      called Pérez Prado its creator.
+    source: [lechner, garcia]
+  sources:
+    lechner:
+      title: Ernesto Lechner, music writer, for AARP
+      url: https://www.aarp.org/espanol/entretenimiento/musica-cultura/info-2019/canciones-clasicas-del-mambo-ernesto-lechner.html
+      read: '2026-12-22'
+    encyclopedia:
+      title: Encyclopedia of Latin American History and Culture
+      url: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mambo
+      read: '2026-12-22'
+    project:
+      title: Juliet McMains, Palladium Mambo project
+      url: https://palladium-mambo.com/project.shtml
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Mambo_%28music%29
+      read: '2026-12-22'
+    garcia:
+      title: David F. García, music scholar
+      url: https://www.redalyc.org/pdf/377/37716112.pdf
+      read: '2026-12-22'
+    mcmains: *cu_mcmains
+
+- dance: Cha-Cha-Cha
+  place: Havana
+  start:
+    what:
+      - genre: Cha-Cha-Chá
+    when: early 1950s
+    text: Dancers in Havana take to a new, simpler music and add three quick steps to it.
+    source: [wikidance, wikimusic]
+  then:
+    - add:
+        outside: Afro-Cuban religious dances
+        kind: dance
+      text: One of them already had the same pattern of steps. It is likely that the new footwork comes from there.
+      source: [wikidance]
+    - when: by 1955
+      text: The dance is popular across Latin America, in the United States and in Western Europe.
+      source: [wikidance]
+  result:
+    text: A partner dance with three quick, small, gliding steps among the slower ones.
+    source: [newworld]
+  fact:
+    text: In its early days the dance was also called "triple mambo".
+    source: [newworld]
+  unsettled:
+    text: >-
+      Who made the steps. One account says that dancers at the Silver Star Club in Havana improvised them. Another
+      names one dancer, Águeda Álvarez.
+    source: [wikidance, history]
+  sources:
+    wikidance:
+      title: Wikipedia, the dance
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    wikimusic: &cu_wikicha
+      title: Wikipedia, the music
+      url: https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_%28music%29
+      read: '2026-12-22'
+    newworld: &cu_newworld
+      title: New World Encyclopedia
+      url: https://www.newworldencyclopedia.org/entry/Cha_cha_cha
+      read: '2026-12-22'
+    history:
+      title: The Cuban History, a history website
+      url: https://www.thecubanhistory.com/?p=91755
+      read: '2026-12-22'
+
+- genre: Cha-Cha-Chá
+  place: Havana
+  start:
+    what:
+      - outside: Danzón
+        kind: genre
+      - outside: Danzón-mambo
+        kind: genre
+    when: late 1940s
+    text: >-
+      The violinist Enrique Jorrín joins the band Orquesta América. He writes danzones, an older dance music, and knows
+      their newer, livelier form, from which mambo also comes.
+    source: [gurza, wikimusic, wikisong]
+  then:
+    - text: >-
+        Many dancers find the off-beat mambo hard. Jorrín writes simpler tunes with a clear first beat.
+      source: [wikidance, gurza]
+    - when: '1953'
+      text: His song "La Engañadora" becomes a big hit.
+      source: [gurza, wikidance]
+  result:
+    text: An easier dance music than mambo, first played mainly by bands with a flute and violins.
+    source: [gurza, wikimusic]
+  fact:
+    text: >-
+      "La Engañadora" means "the deceiver". The song is about a woman whose curves turn out to be cushions under her
+      clothes.
+    source: [wikisong]
+  unsettled:
+    text: >-
+      Its start is put in the late 1940s, in 1951, when "La Engañadora" was first played, or in 1953, when it came out.
+      Many say that the name copies the dancers' shuffling feet. The Cuban researcher Leonardo Acosta calls that a myth
+      and thinks of the scraped gourd in the band, while Wikipedia also names the words of the song "Silver Star".
+    source: [gurza, wikimusic, newworld, wikisong]
+  sources:
+    gurza:
+      title: Agustín Gurza, UCLA Frontera Collection
+      url: https://frontera.library.ucla.edu/blog/2016/10/genre-history-everybody-does-cha-cha-cha
+      read: '2026-12-22'
+    wikimusic: *cu_wikicha
+    wikidance:
+      title: Wikipedia, the dance
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    newworld: *cu_newworld
+    wikisong:
+      title: Wikipedia, the song
+      url: https://en.wikipedia.org/wiki/La_enga%C3%B1adora
+      read: '2026-12-22'
+
+- dance: Salsa
+  place: New York and Cuba
+  start:
+    what:
+      - dance: Mambo
+    when: 1970s
+    text: In New York the mambo dance turns into salsa dancing.
+    source: [mcmains, library]
+  then:
+    - add:
+        outside: American swing dancing
+        kind: dance
+      text: In New York the mambo also mixes with swing dancing and jazz music.
+      source: [library]
+    - add:
+        dance: Son Cubano
+      when: 1950s
+      text: Dancers in Havana make casino, mostly from son. Since the 1970s it is also known as Cuban salsa.
+      source: [casino, cubansalsa]
+    - when: mid-1990s
+      text: Salsa dance classes turn into a business, as people who did not learn it at home want to learn.
+      source: [interview]
+  result:
+    text: A partner dance with many styles, danced around the world.
+    source: [library, interview]
+  fact:
+    text: >-
+      By one account casino is named after a Havana club, the Casino Deportivo, where circles of couples swapped
+      partners.
+    source: [casino, rueda]
+  unsettled:
+    text: >-
+      What went into casino. Wikipedia counts mambo and American jive, a swing dance, as sources. A casino dancer
+      who writes about its history says that mambo had no part in it.
+    source: [rueda, casino]
+  sources:
+    mcmains: *cu_mcmains
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/salsa
+      read: '2026-12-22'
+    casino:
+      title: Son y Casino, a casino dancer's blog
+      url: https://sonycasino.com/2014/05/01/the-dance-of-casino-a-brief-history-and-definition/
+      read: '2026-12-22'
+    cubansalsa:
+      title: Wikipedia, Cuban salsa
+      url: https://en.wikipedia.org/wiki/Cuban_salsa
+      read: '2026-12-22'
+    rueda:
+      title: Wikipedia, Rueda de Casino
+      url: https://en.wikipedia.org/wiki/Rueda_de_Casino
+      read: '2026-12-22'
+    interview:
+      title: Juliet McMains, University of Washington interview
+      url: https://www.washington.edu/news/2016/01/15/salsa-dance-commerce-explored-in-juliet-mcmains-book-spinning-mambo-into-salsa/
+      read: '2026-12-22'
+
+- genre: Salsa
+  place: New York
+  start:
+    what:
+      - genre: Son Cubano
+      - genre: Mambo
+    when: 1960s
+    text: Musicians in New York, many of them Puerto Rican, play son, mambo and other Cuban styles their own way.
+    source: [sublette, parks, patent]
+  then:
+    - add:
+        outside: Puerto Rican bomba and plena
+        kind: genre
+      text: These styles from Puerto Rico are part of the mix too.
+      source: [parks]
+    - add:
+        outside: Fania Records
+        kind: other
+      when: '1964'
+      text: Johnny Pacheco and Jerry Masucci start this record label. It later sells the music under one name.
+      source: [sublette, parks, patent]
+    - when: '1971'
+      text: Fania's stars play at the Cheetah club. A film of the night follows and the music booms.
+      source: [parks]
+  result:
+    text: One name for New York dance music built mostly on Cuban rhythms.
+    source: [sublette, patent]
+  fact:
+    text: >-
+      The bandleader Tito Puente said that the only salsa he knew came in a bottle and was called ketchup. What he
+      played was Cuban music.
+    source: [parks]
+  unsettled:
+    text: >-
+      Who gave it the name. The US Patent Office credits Pacheco and his partner, in the late 1960s. The historian Ned
+      Sublette says that a radio host in Venezuela seems to be the first to use it as a name for the music, in 1964.
+    source: [patent, sublette]
+  sources:
+    sublette:
+      title: Ned Sublette, music historian
+      url: https://daily.redbullmusicacademy.com/2013/05/bugalu-on-broadway
+      read: '2026-12-22'
+    parks:
+      title: US National Park Service
+      url: https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm
+      read: '2026-12-22'
+    patent:
+      title: US Patent and Trademark Office
+      url: https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa
+      read: '2026-12-22'

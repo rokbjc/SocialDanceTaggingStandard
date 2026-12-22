@@ -1,6 +1,6 @@
 # Son Cubano
 
-The older Cuban partner dance from which salsa grew, born in the east of the island in the late nineteenth century. Partners dance close, turn little and step off the strong beat. Wikipedia: [Son cubano](https://en.wikipedia.org/wiki/Son_cubano).
+A calm partner dance to Cuban son. Partners dance close, turn little and step off the strong beat. Wikipedia: [Son cubano](https://en.wikipedia.org/wiki/Son_cubano).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
@@ -41,6 +41,25 @@ The older Cuban partner dance from which salsa grew, born in the east of the isl
     The song starts with a verse. Later a choir repeats one line and the singer makes up answers; this part is often faster, and the steps speed up with it.
 
 </div>
+
+## How it came about
+
+Eastern Cuba, then Havana
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Son Cubano (music)](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).") <span class="sdts-recipe__when">late 1800s</span><br>Son appears in the east of Cuba, as music and dance together.</span>
+- **Add** <span><span class="sdts-recipe__outside">Cuban rumba</span><br>Son takes in dance forms of the rumba, an Afro-Cuban dance.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>In the cities son largely takes the place of the danzón, an older dance, as the favourite for dancing.</span>
+- **Result** <span><span class="sdts-recipe__result">Son Cubano</span><br>A dance for couples who hold each other close, with moving hips.</span>
+
+</div>
+
+**Did you know?** At first son had to hide from the authorities, who still went after Black drumming.
+
+**Not settled:** How the first son dancers moved. We found no account of it from that time.
+
+<small>Sources: [Music in Global America, online course book](https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3) · [Cuba Plus magazine](https://www.cubaplusmagazine.com/en/news/apretaito-pero-relajao-asi-se-baila-el-son-cubano.html) · [UNESCO](https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299)</small>
 
 ## How fast
 

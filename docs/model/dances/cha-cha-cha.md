@@ -1,6 +1,6 @@
 # Cha-Cha-Cha
 
-The social form of the Cuban cha-cha-chá, danced since the 1950s and often played at salsa parties today. Partners take two slower steps and three quick ones in every four beats, with turns and solo steps known from salsa. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
+Partners take two slower steps and three quick ones in every four beats, with turns and solo steps. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
@@ -41,6 +41,25 @@ The social form of the Cuban cha-cha-chá, danced since the 1950s and often play
     In the Cuban style the musicians sing the verse together, and the flute and violins play between the sung lines. Couples can keep the steps simple under the voices and save the turns for the flute.
 
 </div>
+
+## How it came about
+
+Havana
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") <span class="sdts-recipe__when">early 1950s</span><br>Dancers in Havana take to a new, simpler music and add three quick steps to it.</span>
+- **Add** <span><span class="sdts-recipe__outside">Afro-Cuban religious dances</span><br>One of them already had the same pattern of steps. It is likely that the new footwork comes from there.</span>
+- **Mix** <span><span class="sdts-recipe__when">by 1955</span><br>The dance is popular across Latin America, in the United States and in Western Europe.</span>
+- **Result** <span><span class="sdts-recipe__result">Cha-Cha-Cha</span><br>A partner dance with three quick, small, gliding steps among the slower ones.</span>
+
+</div>
+
+**Did you know?** In its early days the dance was also called "triple mambo".
+
+**Not settled:** Who made the steps. One account says that dancers at the Silver Star Club in Havana improvised them. Another names one dancer, Águeda Álvarez.
+
+<small>Sources: [Wikipedia, the dance](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29) · [Wikipedia, the music](https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_%28music%29) · [New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Cha_cha_cha) · [The Cuban History, a history website](https://www.thecubanhistory.com/?p=91755)</small>
 
 ## How fast
 

@@ -1,6 +1,6 @@
 # Mambo
 
-The dance to Cuban-style big bands that filled New York's Palladium Ballroom in the 1940s and 1950s. Partners change direction on the second beat and often let go to dance fast steps alone. Wikipedia: [Mambo (dance)](https://en.wikipedia.org/wiki/Mambo_%28dance%29).
+A sharp partner dance to big band mambo. Partners change direction on the second beat and often let go to dance fast steps alone. Wikipedia: [Mambo (dance)](https://en.wikipedia.org/wiki/Mambo_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
@@ -46,6 +46,24 @@ The dance to Cuban-style big bands that filled New York's Palladium Ballroom in 
     Pérez Prado ended his phrases with a deep grunt. It tells dancers that one phrase is over and the next one starts.
 
 </div>
+
+## How it came about
+
+New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-recipe__when">late 1940s</span><br>Dancers in New York build the new dance on Cuban son.</span>
+- **Add** <span><span class="sdts-recipe__outside">American swing dancing</span><br>It lends turns.</span>
+- **Add** <span><span class="sdts-recipe__outside">Cuban rumba, Puerto Rican bomba and African American jazz dance</span><br>They lend solo steps, which dancers make up as they go.</span>
+- **Mix** <span>It all mixes in the dance halls of New York, above all in Harlem and at the Palladium Ballroom.</span>
+- **Result** <span><span class="sdts-recipe__result">Mambo</span><br>A partner dance with free solo steps. By the early 1950s it is a craze in many countries.</span>
+
+</div>
+
+**Did you know?** Jewish holiday resorts in the Catskill hills hired dozens of mambo bands and dancers every summer.
+
+<small>Sources: [Juliet McMains, dance historian](https://www.rem.routledge.com/articles/mambo-1) · [Juliet McMains, Palladium Mambo project](https://palladium-mambo.com/project.shtml)</small>
 
 ## How fast
 
