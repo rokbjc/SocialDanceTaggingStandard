@@ -17,8 +17,10 @@ public static class FieldIds
     public static readonly FieldId Genre = new("genre");
     /// <summary>The <c>mood</c> field, Mood. The track's emotional feel, placed on the vocabulary's Energy × Valence mood model.</summary>
     public static readonly FieldId Mood = new("mood");
-    /// <summary>The <c>vocality</c> field, Vocality. Captures whether anyone sings and in what role, instrumental versus a lead singer, an ensemble vocal, an occasional vocal feature over an otherwise instrumental track, or non-lyric voice like scat or spoken word, including the singer's gender where it applies.</summary>
+    /// <summary>The <c>vocality</c> field, Vocality. How much of the track is sung and how: instrumental, a mostly instrumental track with one sung part (Feature), or a vocal track, sung, scatted or spoken.</summary>
     public static readonly FieldId Vocality = new("vocality");
+    /// <summary>The <c>lead_vocal</c> field, Lead Vocal. Who sings the lead: one male singer, one female singer, two equal leads (Duet), or several singers together (Group).</summary>
+    public static readonly FieldId LeadVocal = new("lead_vocal");
     /// <summary>The <c>rhythmic_feel</c> field, Rhythmic Feel. The dominant rhythmic groove a dancer locks into, the pre-tempo axis (swung vs straight vs shuffle vs slow-drag) that separates two records at the same BPM and genre into different dances and floor energies.</summary>
     public static readonly FieldId RhythmicFeel = new("rhythmic_feel");
     /// <summary>The <c>instrumentation</c> field, Instrumentation (Ensemble). The performing-ensemble format of the recording, its size tier (solo through large) and idiom.</summary>
@@ -41,9 +43,9 @@ public static class FieldIds
     public static readonly FieldId ConfirmationGates = new("confirmation_gates");
     /// <summary>The <c>sdts_version</c> field, SDTS schema version. The SDTS schema version the file was last written / normalized under.</summary>
     public static readonly FieldId SdtsVersion = new("sdts_version");
-    /// <summary>The <c>energy</c> field, Energy. A standalone 1-10 rating of how hard the record is played, independent of both BPM and the mood's valence.</summary>
+    /// <summary>The <c>energy</c> field, Energy. A standalone five-step rating of how hard the record is played, independent of both BPM and the mood's valence.</summary>
     public static readonly FieldId Energy = new("energy");
-    /// <summary>The <c>valence</c> field, Valence. A standalone 1-10 brightness rating, the valence half of the energy × valence pair, carried as its own field exactly as energy is.</summary>
+    /// <summary>The <c>valence</c> field, Valence. A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is.</summary>
     public static readonly FieldId Valence = new("valence");
     /// <summary>The <c>tempo_stability</c> field, Tempo Stability. A one-word summary of how steady the pulse is across the track, derived from the variance of the FS_BEATS inter-beat intervals.</summary>
     public static readonly FieldId TempoStability = new("tempo_stability");
@@ -65,7 +67,7 @@ public static class FieldIds
     public static readonly FieldId FadeOutDuration = new("fade_out_duration");
     /// <summary>The <c>routine</c> field, Routine. Names the choreographed routines that are danced to this exact recording, and how well it fits each.</summary>
     public static readonly FieldId Routine = new("routine");
-    /// <summary>The <c>danceability</c> field, Danceability. A 1–10 beat-clarity / floor-readiness score answering "is this danceable, or is it a listening track?", the single dimension DJ guides rank above genre and BPM.</summary>
+    /// <summary>The <c>danceability</c> field, Danceability. A five-step score of how clearly and predictably the music shows a dancer the beat and the phrase, answering "is this a listening track, and can a beginner or a class dance it without being caught out?".</summary>
     public static readonly FieldId Danceability = new("danceability");
     /// <summary>The <c>lyric_language</c> field, Lyric Language. The language(s) of the sung or spoken words, the lyric language a DJ screens for crowd comprehension and sing-along sets.</summary>
     public static readonly FieldId LyricLanguage = new("lyric_language");
@@ -102,6 +104,12 @@ public static class FieldIds
     public static readonly FieldId Isrc = new("isrc");
     /// <summary>The <c>source_link</c> standard-library field, Source Link. The web page this recording's audio was obtained from, as one absolute https URL, standard library metadata (ID3 WOAS).</summary>
     public static readonly FieldId SourceLink = new("source_link");
+    /// <summary>The <c>original_artist</c> standard-library field, Original Artist. The original performer(s) of the work when this recording is a cover or a tribute, standard library metadata (ID3 TOPE).</summary>
+    public static readonly FieldId OriginalArtist = new("original_artist");
+    /// <summary>The <c>original_album</c> standard-library field, Original Album. The album, show or film the work originally appeared on, when this release differs, standard library metadata (ID3 TOAL).</summary>
+    public static readonly FieldId OriginalAlbum = new("original_album");
+    /// <summary>The <c>original_release_date</c> standard-library field, Original Release Date. The original release date of the work, distinct from the date of this release, standard library metadata (ID3 TDOR).</summary>
+    public static readonly FieldId OriginalReleaseDate = new("original_release_date");
 
     /// <summary>Every <see cref="FieldId"/> keyed by its raw <c>Value</c> (ordinal): the canonical
     /// wire-token lookup (e.g. confirmation-gate key resolution); legacy/alias spellings resolve above it.</summary>
@@ -111,6 +119,7 @@ public static class FieldIds
         Genre,
         Mood,
         Vocality,
+        LeadVocal,
         RhythmicFeel,
         Instrumentation,
         InstrumentLed,
@@ -152,5 +161,8 @@ public static class FieldIds
         Label,
         Isrc,
         SourceLink,
+        OriginalArtist,
+        OriginalAlbum,
+        OriginalReleaseDate,
     }.ToFrozenDictionary(id => id.Value, StringComparer.Ordinal);
 }

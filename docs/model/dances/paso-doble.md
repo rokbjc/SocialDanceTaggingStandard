@@ -2,9 +2,15 @@
 
 A dance to Spanish march music that plays with the theatre of the bullfight. The leader acts the bullfighter, the follower usually his cape, and both hold themselves tall and proud. Wikipedia: [Pasodoble](https://en.wikipedia.org/wiki/Pasodoble).
 
-⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`Paso Doble`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/cPdj0EWMTSg?start=9" title="Social paso doble in a dance hall (2017)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Social paso doble in a dance hall (2017)</strong><br>The social form, without the bullfight show. The couple marches with the beat in a proud, upright posture.</figcaption>
@@ -33,20 +39,44 @@ A dance to Spanish march music that plays with the theatre of the bullfight. The
 
 </div>
 
-## How fast
+## How it came about
+
+France
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Paso Doble (music)](../../model/vocabulary/genre.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).")<br>Spanish march music, later also played at bullfights.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1920s</span><br>French dance books describe a simple walking dance to it, with short steps, one to every beat.</span>
+- **Add** <span><span class="sdts-recipe__outside">Bullfight shows</span> <span class="sdts-recipe__when">by the 1930s</span><br>French teachers and dancers turn it into a drama. The leader is the bullfighter, the follower his cape.</span>
+- **Add** <span><span class="sdts-recipe__outside">English dance teachers</span> <span class="sdts-recipe__when">1947</span><br>Pierre brings it from Paris to Britain. He and colleagues put it on the first English list of Latin dances.</span>
+- **Result** <span><span class="sdts-recipe__result">Paso Doble</span><br>A proud, dramatic competition dance that acts out a bullfight.</span>
+
+</div>
+
+**Did you know?** One tune, "España cañí", is the usual music. It has breaks where the dancers strike a pose and hold it.
+
+**Not settled:** Whether the dance began in France or in Spain. Some French scholars say France, but Spain had this march music long before. A London dance book of 1926 says that the dance was popular in Spain long before the First World War.
+
+<small>Sources: [Wikipedia](https://en.wikipedia.org/wiki/Paso_doble) · [Library of Dance](https://www.libraryofdance.org/dances/paso-doble/) · [Marianka Swain, Dance Today](https://archives.dance/2012/10/the-paso-doble-by-marianka-swain/) · [George Pytlik, dance teacher](https://delta.dance/2015/01/paso-doble-spanish-dance-france/) · [Imperial Society of Teachers of Dancing](https://www.istd.org/dance/dance-genres/latin-american/)</small>
+
+## How to choose a song
+
+- **Tempo decides.** 120 to 124 beats a minute in competitions. The dance also works from 112 to 124.
+- **Rhythm must fit too.** [Paso Doble March](../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.").
+- **Genre is open.** This standard names no genre for this dance yet.
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it.
 
 <div class="sdts-tempo" markdown="1">
 
 - [Paso Doble](../../model/dances/paso-doble.md "A dramatic International Latin dance modelled on the Spanish bullfight, in which the leader portrays the matador and the follower his cape, danced to march-like paso doble music with a proud upright posture, heel-led progressive steps and stamping (appel) actions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:1.4%"></span></span> <span>120–124</span>
-- [Samba (Ballroom)](../../model/dances/samba-ballroom.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
-- [Cha-Cha-Cha (Ballroom)](../../model/dances/cha-cha-cha-ballroom.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
-- [Tango (International)](../../model/dances/tango-international.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+- [Samba (Intl)](../../model/dances/samba-intl.md "The International Latin ballroom samba, derived from Brazilian samba: a lively dance that travels around the floor with the characteristic samba bounce (rhythmic flexing of the knees) and figures such as voltas and bota fogos.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:20.0%;width:2.9%"></span></span> <span>96–104</span>
+- [Cha-Cha (Intl)](../../model/dances/cha-cha-intl.md "The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on hip action from straightening knees (Cuban motion).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:2.9%"></span></span> <span>120–128</span>
+- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England from the 1920s on; the staccato came in the 1930s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
 
 A recording that shows what dancers look for:
 
@@ -59,6 +89,6 @@ A recording that shows what dancers look for:
 
 ## In the tag
 
-Write `Paso Doble` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Pasodoble`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-paso-doble).
+Write `Paso Doble` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Pasodoble`. See it in the [list of dances](../../model/vocabulary/dances/ballroom/index.md#dance-paso-doble).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

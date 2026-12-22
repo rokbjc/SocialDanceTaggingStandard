@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard.Taxonomy;
+using SocialDanceTaggingStandard.Taxonomy.Selection;
 
 namespace SocialDanceTaggingStandard.Samples;
 
@@ -24,10 +25,10 @@ internal static class SetBuilder
 
         var library = new[]
         {
-            new Track("a.mp3", "#BLS; #SD", "Slow Drag", "Instrumental", "Bluesy", 72, null),
-            new Track("b.mp3", "Blues", "Shuffle", "Female", "Hot", 96, "7"),
-            new Track("c.mp3", "Lindy Hop; Balboa", "Jazz Swing 8ths", "Group", "Joyful", 184, "8"),
-            new Track("d.mp3", "Slow Drag", "Slow Drag", "Female", "Melancholic", 64, "3"),
+            new Track("a.mp3", "BLS; SD", "Slow Drag", "Instrumental", "Bluesy", 72, null),
+            new Track("b.mp3", "Blues", "Shuffle", "Vocal", "Hot", 96, "7"),
+            new Track("c.mp3", "Lindy Hop; Balboa", "Jazz Swing 8ths", "Vocal", "Joyful", 184, "8"),
+            new Track("d.mp3", "Slow Drag", "Slow Drag", "Feature", "Melancholic", 64, "3"),
         };
 
         var classPool = new List<string>();
@@ -55,6 +56,11 @@ internal static class SetBuilder
 
         Console.WriteLine($"  class pool (instrumental Slow Drag, 60-100 BPM): {string.Join(", ", classPool)}");
         Console.WriteLine($"  social arc by energy: {string.Join(" -> ", social.OrderBy(x => x.Energy).Select(x => $"{x.Path}({x.Energy})"))}");
+
+        var selector = new SongSelector(vocab);
+        var untagged = new SongTags { Genres = ["Big Band"], RhythmicFeel = "Jazz Swing 8ths", Bpm = 200 };
+        var suited = selector.Dances.Where(dance => selector.Evaluate(dance, untagged)?.Group == SelectionGroup.Fits);
+        Console.WriteLine($"  a big band record at 200 BPM without a dance tag suits: {string.Join(", ", suited)}");
     }
 
     // energy is a PROPOSED field; when absent, fall back to the mood term's 1–10 energy axis.

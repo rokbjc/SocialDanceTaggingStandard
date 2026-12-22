@@ -1,6 +1,6 @@
 # Dances and music
 
-Every [dance](vocabulary/dances.md) and every [rhythmic feel](vocabulary/rhythmic_feel.md) has a page that explains it
+Every [dance](vocabulary/dances/index.md) and every [rhythmic feel](vocabulary/rhythmic_feel/index.md) has a page that explains it
 through its music. This page shows the questions that the standard answers about a track. The **values** come from the [vocabulary](vocabulary/README.md); *how*
 they are stored in a file is a separate concern (see [usage scenarios](../standard/usage-scenarios.md)).
 
@@ -24,7 +24,7 @@ overwritten by automation.
 - **Dance ≠ genre.** *Genre* is what the music **is** (Swing, Chicago Blues); *dance* is what it's **for**
   on the floor. The same Swing record may be Lindy-only or also Balboa depending on tempo and feel, so
   danceability is its own axis.
-- **Shorthand resolves to one canonical name.** A DJ may type `#LH`, `LH`, or `Lindy`; all resolve to
+- **Shorthand resolves to one canonical name.** A DJ may type `LH` or `Lindy`; both resolve to
   **Lindy Hop**. The [vocabulary](vocabulary/README.md) lists every canonical value and its aliases.
 
 ## How the layers fit

@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Gates;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Internal;

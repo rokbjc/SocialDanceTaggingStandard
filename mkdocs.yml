@@ -22,6 +22,22 @@ theme:
     - scheme: slate
       toggle: { icon: material/weather-sunny, name: Light }
 
+# A group with one dance opens that dance in the menu; its own page is linked from the dance and the list of dances.
+not_in_nav: |
+  /model/vocabulary/dances/west-coast-swing/index.md
+  /model/vocabulary/dances/carolina-shag/index.md
+
+# A page that was published and then renamed keeps its old address: old file -> new file.
+plugins:
+  - search
+  - redirects:
+      redirect_maps:
+        model/dances/cha-cha-cha-ballroom.md: model/dances/cha-cha-intl.md
+        model/dances/jive-ballroom.md: model/dances/jive-intl.md
+        model/dances/rumba-ballroom.md: model/dances/rumba-intl.md
+        model/dances/samba-ballroom.md: model/dances/samba-intl.md
+        model/dances/tango-international.md: model/dances/tango-intl.md
+
 # The bar at the top of every page links here; {page} becomes the title of the page.
 extra:
   comment_form: https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page={page}
@@ -50,6 +66,7 @@ nav:
           - Sound & ensemble:
               - Genre: standard/fields/id3/genre.md
               - Vocality: standard/fields/sdts/vocality.md
+              - Lead Vocal: standard/fields/sdts/lead_vocal.md
               - Instrumentation: standard/fields/sdts/instrumentation.md
               - Instrument-Led: standard/fields/sdts/instrument_led.md
           - Recording character:
@@ -92,11 +109,13 @@ nav:
       - Vocabulary: model/vocabulary/README.md
       - Typical tracks: model/typical-tracks.md
       - Dances:
-          - Overview: model/vocabulary/dances.md
+          - model/vocabulary/dances/index.md
           - Swing:
-              - model/vocabulary/dances/swing.md
+              - model/vocabulary/dances/swing/index.md
               - Lindy Hop: model/dances/lindy-hop.md
               - Balboa: model/dances/balboa.md
+              - Slow Balboa: model/dances/slow-balboa.md
+              - Laminu: model/dances/laminu.md
               - Collegiate Shag: model/dances/collegiate-shag.md
               - St. Louis Shag: model/dances/st-louis-shag.md
               - Boogie Woogie: model/dances/boogie-woogie.md
@@ -105,10 +124,8 @@ nav:
               - Charleston: model/dances/charleston.md
               - Tap Dance: model/dances/tap-dance.md
               - Electro Swing: model/dances/electro-swing.md
-              - West Coast Swing: model/dances/west-coast-swing.md
-              - Carolina Shag: model/dances/carolina-shag.md
           - Blues:
-              - model/vocabulary/dances/blues.md
+              - model/vocabulary/dances/blues/index.md
               - Blues: model/dances/blues.md
               - Slow Drag: model/dances/slow-drag.md
               - Struttin': model/dances/struttin.md
@@ -118,25 +135,25 @@ nav:
               - Piedmont Triple: model/dances/piedmont-triple.md
               - Funky Butt: model/dances/funky-butt.md
           - Tango (Argentine):
-              - model/vocabulary/dances/tango.md
+              - model/vocabulary/dances/tango/index.md
               - Tango (Argentino): model/dances/tango-argentino.md
               - Vals: model/dances/vals.md
               - Milonga: model/dances/milonga.md
               - Canyengue: model/dances/canyengue.md
           - Ballroom (International):
-              - model/vocabulary/dances/ballroom.md
+              - model/vocabulary/dances/ballroom/index.md
               - Slow Waltz: model/dances/slow-waltz.md
-              - Tango (International): model/dances/tango-international.md
+              - Tango (Intl): model/dances/tango-intl.md
               - Viennese Waltz: model/dances/viennese-waltz.md
               - Slow Foxtrot: model/dances/slow-foxtrot.md
               - Quickstep: model/dances/quickstep.md
-              - Cha-Cha-Cha (Ballroom): model/dances/cha-cha-cha-ballroom.md
-              - Samba (Ballroom): model/dances/samba-ballroom.md
-              - Rumba (Ballroom): model/dances/rumba-ballroom.md
+              - Cha-Cha (Intl): model/dances/cha-cha-intl.md
+              - Samba (Intl): model/dances/samba-intl.md
+              - Rumba (Intl): model/dances/rumba-intl.md
               - Paso Doble: model/dances/paso-doble.md
-              - Jive (Ballroom): model/dances/jive-ballroom.md
+              - Jive (Intl): model/dances/jive-intl.md
           - Street Latin:
-              - model/vocabulary/dances/street-latin.md
+              - model/vocabulary/dances/street-latin/index.md
               - Salsa: model/dances/salsa.md
               - Bachata: model/dances/bachata.md
               - Merengue: model/dances/merengue.md
@@ -145,17 +162,28 @@ nav:
               - Son Cubano: model/dances/son-cubano.md
               - Cha-Cha-Cha: model/dances/cha-cha-cha.md
               - Mambo: model/dances/mambo.md
+          - West Coast Swing: model/dances/west-coast-swing.md
+          - Carolina Shag: model/dances/carolina-shag.md
           - Disco:
-              - model/vocabulary/dances/disco.md
+              - model/vocabulary/dances/disco/index.md
               - Hustle: model/dances/hustle.md
               - Discofox: model/dances/discofox.md
           - Early Social Dances:
-              - model/vocabulary/dances/early.md
+              - model/vocabulary/dances/early/index.md
               - One-Step: model/dances/one-step.md
               - Polka: model/dances/polka.md
               - Fox Trot: model/dances/fox-trot.md
+          - Country Western:
+              - model/vocabulary/dances/country/index.md
+              - Country Two-Step: model/dances/country-two-step.md
+              - Triple Two-Step: model/dances/triple-two-step.md
+              - Country Waltz: model/dances/country-waltz.md
+              - Country Cha-Cha: model/dances/country-cha-cha.md
+              - Country Swing: model/dances/country-swing.md
+              - Nightclub Two-Step: model/dances/nightclub-two-step.md
+              - Line Dance: model/dances/line-dance.md
       - Rhythmic feels:
-          - Overview: model/vocabulary/rhythmic_feel.md
+          - model/vocabulary/rhythmic_feel/index.md
           - Swing:
               - Jazz Swing 8ths: model/feels/jazz-swing-8ths.md
               - Manouche Swing: model/feels/manouche-swing.md
@@ -218,6 +246,7 @@ nav:
               - Mood: model/vocabulary/mood.md
           - Ensemble & voice:
               - Vocality: model/vocabulary/vocality.md
+              - Lead vocal: model/vocabulary/lead_vocal.md
               - Instrumentation: model/vocabulary/instrumentation.md
               - Instrument: model/vocabulary/instrument.md
           - Song form: model/vocabulary/song_form.md
@@ -236,7 +265,7 @@ nav:
       - Field rationale: standard/field-rationale.md
       - Author a profile with an LLM: standard/authoring-profile-llm.md
   - Spec:
-      - Overview: standard/spec.md
+      - Specification: standard/spec.md
       - Vocabulary alignment: standard/spec-alignment.md
       - Frame appendices: standard/spec-frames.md
       - Private frames: standard/fields/private-frames.md

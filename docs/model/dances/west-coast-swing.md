@@ -1,10 +1,17 @@
 # West Coast Swing
 
-A partner dance from California with roots in Lindy Hop. The follower moves back and forth along a line called the slot, and the connection between the partners stretches like elastic. People dance it to many kinds of music. Wikipedia: [West Coast Swing](https://en.wikipedia.org/wiki/West_Coast_Swing).
+A partner dance with a stretchy, elastic connection. The follower moves back and forth along a line called the slot, and people dance it to many kinds of music. Wikipedia: [West Coast Swing](https://en.wikipedia.org/wiki/West_Coast_Swing).
 
-⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/swing.md#expert-review-pending)
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/west-coast-swing/index.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England") · [Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York") · [Discofox evenings](https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen "Source: Open Dance, university of Kaiserslautern") · [Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
+- <span>Family</span> <span markdown="span">[West Coast Swing](../../model/vocabulary/dances/west-coast-swing/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`West Coast Swing`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/-jeJbGbhgmE?start=0" title="A social dance at Paris Swing Classic (2023)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: A social dance at Paris Swing Classic (2023)</strong><br>The follower travels back and forth along a line. Watch the arms stretch like elastic before each change of direction.</figcaption>
@@ -33,7 +40,31 @@ A partner dance from California with roots in Lindy Hop. The follower moves back
 
 </div>
 
-## How fast
+## How it came about
+
+California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-recipe__when">1930s</span><br>The Lindy Hop, made by Black dancers in New York, is popular all over the country. This dance grows from it.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1937</span><br>Dean Collins, a Lindy Hop dancer, moves to Los Angeles. His smooth way of dancing shapes swing there.</span>
+- **Add** <span><span class="sdts-recipe__outside">Arthur Murray dance schools</span> <span class="sdts-recipe__when">early 1950s</span><br>The teacher Laure Haile writes down the swing that people in California dance along a line. The schools call it Western Swing.</span>
+- **Add** <span>[Hustle](../../model/dances/hustle.md "A partner dance that began at house parties in the Bronx in the early 1970s and spread through the clubs of New York, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-recipe__when">1970s and 1980s</span><br>One dance historian says that dancers in Southern California borrow from the disco Hustle, above all its walking look. He finds that the older style was not much like the dance of today.</span>
+- **Result** <span><span class="sdts-recipe__result">West Coast Swing</span><br>A swing dance along a line, now called West Coast Swing.</span>
+
+</div>
+
+**Did you know?** The teacher Skippy Blair tells that an advert for "Western Swing" brought no new students. A newspaper editor suggested saying West Coast, and that worked.
+
+**Not settled:** When it got its name. Skippy Blair dates the new name to 1960, but Wikipedia tells of lessons in "The New West Coast Swing" in 1948. The state museum of California says that film makers wanted the dance along a line, while Wikipedia counts such stories as urban myths.
+
+<small>Sources: [California State Capitol Museum](https://capitolmuseum.ca.gov/state-symbols/dance/) · [Richard Powers, dance historian at Stanford](https://socialdance.stanford.edu/Syllabi/westcoast.htm) · [Skippy Blair, teacher who was there](https://www.worldsdc.com/wp-content/uploads/2022/03/Article-Evolution-of-WCS.pdf) · [Wikipedia](https://en.wikipedia.org/wiki/West_Coast_Swing)</small>
+
+## How to choose a song
+
+- **Tempo decides.** 80 to 130 beats a minute.
+- **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns."), [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.") and [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.").
+- **Genre helps.** [Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life."), [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments."), [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") or [Hip Hop](../../model/vocabulary/genre.md#hip-hop "Urban genre built on sampled or programmed beats, breakbeats and rapped vocals, born in 1970s New York.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -41,15 +72,13 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 - [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:14.3%;width:17.9%"></span></span> <span>80–130</span>
 - [Carolina Shag](../../model/dances/carolina-shag.md "A slotted partner dance from the 1940s Carolina coast, descended from the Carolina Jitterbug and the Little Apple and built on a six-count, eight-step basic (triple, triple, rock), danced to Carolina beach music; the official state dance of South Carolina (1984) and the official popular dance of North Carolina (2005).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
-- [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
-- [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Hustle](../../model/dances/hustle.md "A partner dance that began at house parties in the Bronx in the early 1970s and spread through the clubs of New York, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
+- [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Hip Hop](../../model/vocabulary/genre.md#hip-hop "Urban genre built on sampled or programmed beats, breakbeats and rapped vocals, born in 1970s New York.")
 
 Recordings that show what dancers look for:
 
@@ -66,6 +95,6 @@ Recordings that show what dancers look for:
 
 ## In the tag
 
-Write `West Coast Swing` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Westie`. See it in the [list of dances](../../model/vocabulary/dances/swing.md#dance-west-coast-swing).
+Write `West Coast Swing` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Westie`. See it in the [list of dances](../../model/vocabulary/dances/west-coast-swing/index.md#dance-west-coast-swing).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

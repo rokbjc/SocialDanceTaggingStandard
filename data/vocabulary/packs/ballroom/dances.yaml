@@ -15,7 +15,7 @@ values:
   canonical: Ballroom Standard
   aliases: []
   tradition: ballroom-international-standard
-  description: 'The International Standard group of DanceSport: Slow Waltz, Tango (International), Viennese Waltz, Slow Foxtrot and Quickstep. A group value, not a dance with its own steps.'
+  description: 'The International Standard group of DanceSport: Slow Waltz, Tango (Intl), Viennese Waltz, Slow Foxtrot and Quickstep. A group value, not a dance with its own steps.'
   display:
     code: BST
     emoji: 🩰
@@ -42,6 +42,8 @@ values:
   parent: ballroom-standard
   tempo_min: 84
   tempo_max: 90
+  tempo_wide_min: 84
+  tempo_wide_max: 93
   meter: 3/4
   description: 'The slowest International Standard dance: a smooth, progressive 3/4 ballroom waltz with
     continuous rise and fall, body sway and closed-hold turning figures travelling around the floor.
@@ -54,10 +56,11 @@ values:
     emoji: 💃
     icon: mdi:dance-ballroom
     color: '#FDBADF'
-  tempo_note: WDSF/WDC Slow Waltz 28-30 mpm x 3 beats (3/4) = 84-90 bpm
+  tempo_note: 'WDSF/WDC Slow Waltz 28-30 mpm x 3 beats (3/4) = 84-90 bpm. Wide band: Hollywood Ballroom DC recommends 84-93 for the International waltz.'
 - id: tango-international
-  canonical: Tango (International)
+  canonical: Tango (Intl)
   aliases:
+  - Tango (International)
   - Ballroom Tango
   - International Tango
   tradition: ballroom-international-standard
@@ -67,10 +70,10 @@ values:
   tempo_max: 132
   meter: 4/4
   description: 'The International Standard ballroom tango: a codified, progressive closed-hold dance
-    with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s
-    from the Argentine tango that reached Paris and London before the First World War. Distinguishing
-    trait: staccato, march-like action with no rise and fall (vs. the improvised close-embrace Argentine
-    tango).'
+    with sharp staccato head and foot actions and no rise and fall, standardised in England from the
+    1920s on; the staccato came in the 1930s. It comes from the Argentine tango that reached Paris and
+    London before the First World War. Distinguishing trait: staccato, march-like action with no rise
+    and fall (vs. the improvised close-embrace Argentine tango).'
   disambiguation: International Standard ballroom tango, staccato, codified. NOT Argentine social tango
     (tango/tango-argentino).
   display:
@@ -89,6 +92,8 @@ values:
   parent: ballroom-standard
   tempo_min: 174
   tempo_max: 180
+  tempo_wide_min: 150
+  tempo_wide_max: 190
   meter: 3/4
   description: 'The original fast waltz of Vienna, danced as almost continuous natural and reverse turns
     that travel around the floor in closed hold, with far less rise and fall than the Slow Waltz.
@@ -99,7 +104,7 @@ values:
     emoji: 💃
     icon: tabler:tornado
     color: '#9B6690'
-  tempo_note: WDSF/WDC Viennese Waltz 58-60 mpm x 3 beats (3/4) = 174-180 bpm
+  tempo_note: 'WDSF/WDC Viennese Waltz 58-60 mpm x 3 beats (3/4) = 174-180 bpm. Wide band: Hollywood Ballroom DC recommends 150-180, the DJ tips of Stanford social dance 160-190.'
 - id: foxtrot-slow
   canonical: Slow Foxtrot
   aliases:
@@ -132,6 +137,8 @@ values:
   parent: ballroom-standard
   tempo_min: 200
   tempo_max: 208
+  tempo_wide_min: 180
+  tempo_wide_max: 220
   meter: 4/4
   description: 'A fast, light International Standard dance in 4/4 that developed in 1920s England from
     the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs,
@@ -142,10 +149,11 @@ values:
     emoji: 💃
     icon: ph:high-heel
     color: '#E091FE'
-  tempo_note: WDSF/WDC Quickstep 50-52 mpm x 4 beats (4/4) = 200-208 bpm
+  tempo_note: 'WDSF/WDC Quickstep 50-52 mpm x 4 beats (4/4) = 200-208 bpm. Wide band: The DJ tips of Stanford social dance accept 180-220, Hollywood Ballroom DC recommends 192-208.'
 - id: cha-cha-ballroom
-  canonical: Cha-Cha-Cha (Ballroom)
+  canonical: Cha-Cha (Intl)
   aliases:
+  - Cha-Cha-Cha (Ballroom)
   - International Cha-Cha-Cha
   - International Cha Cha
   - Ballroom Cha-Cha-Cha
@@ -155,6 +163,8 @@ values:
   parent: ballroom-latin
   tempo_min: 120
   tempo_max: 128
+  tempo_wide_min: 112
+  tempo_wide_max: 128
   meter: 4/4
   description: 'The International Latin competition form of the Cuban cha-cha-chá: a lively 4/4 dance on
     the spot or gently travelling, built on the syncopated cha-cha chassé on the counts 4-and-1 and on
@@ -167,10 +177,11 @@ values:
     emoji: 🕺
     icon: game-icons:high-heel
     color: '#F7AB8C'
-  tempo_note: WDSF/WDC Cha-Cha-Cha 30-32 mpm x 4 beats (4/4) = 120-128 bpm
+  tempo_note: 'WDSF/WDC Cha-Cha-Cha 30-32 mpm x 4 beats (4/4) = 120-128 bpm. Wide band: Hollywood Ballroom DC recommends 112-128, the DJ tips of Stanford social dance 112-126.'
 - id: samba-ballroom
-  canonical: Samba (Ballroom)
+  canonical: Samba (Intl)
   aliases:
+  - Samba (Ballroom)
   - International Samba
   - Ballroom Samba
   tradition: ballroom-international-latin
@@ -192,8 +203,9 @@ values:
     color: '#C5786B'
   tempo_note: WDSF/WDC Samba 48-52 mpm x 2 beats (2/4) = 96-104 bpm
 - id: rumba-ballroom
-  canonical: Rumba (Ballroom)
+  canonical: Rumba (Intl)
   aliases:
+  - Rumba (Ballroom)
   - International Rumba
   - Ballroom Rumba
   tradition: ballroom-international-latin
@@ -201,6 +213,8 @@ values:
   parent: ballroom-latin
   tempo_min: 100
   tempo_max: 108
+  tempo_wide_min: 96
+  tempo_wide_max: 112
   meter: 4/4
   description: 'The International Latin rumba: a slow, sensual Latin competition dance, in 4/4
     with hip action from straightening knees (Cuban motion) and the step taken on beat 2 (counted
@@ -213,7 +227,7 @@ values:
     emoji: 🕺
     icon: game-icons:high-heel
     color: '#FB6C58'
-  tempo_note: WDSF/WDC Rumba 25-27 mpm x 4 beats (4/4) = 100-108 bpm
+  tempo_note: 'WDSF/WDC Rumba 25-27 mpm x 4 beats (4/4) = 100-108 bpm. Wide band: Hollywood Ballroom DC recommends 96-112 for the International rumba.'
 - id: paso-doble
   canonical: Paso Doble
   aliases:
@@ -223,6 +237,8 @@ values:
   parent: ballroom-latin
   tempo_min: 120
   tempo_max: 124
+  tempo_wide_min: 112
+  tempo_wide_max: 124
   meter: 2/4
   description: 'A dramatic International Latin dance modelled on the Spanish bullfight, in which the
     leader portrays the matador and the follower his cape, danced to march-like paso doble music with a
@@ -234,21 +250,24 @@ values:
     emoji: 🕺
     icon: game-icons:bull-horns
     color: '#D06600'
-  tempo_note: WDSF/WDC Paso Doble 60-62 mpm x 2 beats (2/4) = 120-124 bpm
+  tempo_note: 'WDSF/WDC Paso Doble 60-62 mpm x 2 beats (2/4) = 120-124 bpm. Wide band: Hollywood Ballroom DC recommends 112-124.'
 - id: jive-ballroom
-  canonical: Jive (Ballroom)
+  canonical: Jive (Intl)
   aliases:
+  - Jive (Ballroom)
   - International Jive
   tradition: ballroom-international-latin
   family: ballroom-latin
   parent: ballroom-latin
   tempo_min: 168
   tempo_max: 184
+  tempo_wide_min: 152
+  tempo_wide_max: 184
   meter: 4/4
-  description: 'The International Latin competition jive, codified in 1950s Britain from American
-    jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks
-    and flicks under a strict competition technique. Distinguishing trait: sharp kicks and flicks under
-    codified competition technique (vs. the social, improvised Rockabilly Jive).'
+  description: 'The International Latin competition jive, codified in Britain in the 1940s and 1950s
+    from American jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step
+    chassés, kicks and flicks under a strict competition technique. Distinguishing trait: sharp kicks
+    and flicks under codified competition technique (vs. the social, improvised Rockabilly Jive).'
   disambiguation: International Latin jive, the codified competition cousin of swing-era East Coast Swing
     (swing/east-coast-swing) and Rockabilly Jive (swing/rockabilly-jive).
   display:
@@ -256,4 +275,4 @@ values:
     emoji: 🕺
     icon: game-icons:high-heel
     color: '#DF9082'
-  tempo_note: WDSF/WDC Jive 42-46 mpm x 4 beats (4/4) = 168-184 bpm
+  tempo_note: 'WDSF/WDC Jive 42-46 mpm x 4 beats (4/4) = 168-184 bpm. Wide band: Hollywood Ballroom DC recommends 152-176, so the band goes down to 152.'

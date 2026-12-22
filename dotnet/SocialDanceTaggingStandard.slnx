@@ -17,6 +17,8 @@
     <Project Path="tests/SocialDanceTaggingStandard.Vorbis.Tests/SocialDanceTaggingStandard.Vorbis.Tests.csproj" />
     <Project Path="tests/SocialDanceTaggingStandard.Files.Tests/SocialDanceTaggingStandard.Files.Tests.csproj" />
     <Project Path="tests/SocialDanceTaggingStandard.MediaMonkey.Tests/SocialDanceTaggingStandard.MediaMonkey.Tests.csproj" />
+    <Project Path="tests/SocialDanceTaggingStandard.ConsumerTests/SocialDanceTaggingStandard.ConsumerTests.csproj" />
+    <Project Path="tests/SocialDanceTaggingStandard.ContainerOnlyTests/SocialDanceTaggingStandard.ContainerOnlyTests.csproj" />
   </Folder>
   <Folder Name="/samples/">
     <Project Path="samples/SocialDanceTaggingStandard.Samples/SocialDanceTaggingStandard.Samples.csproj" />

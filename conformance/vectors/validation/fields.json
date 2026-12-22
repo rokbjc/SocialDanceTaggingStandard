@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.1.0-draft",
+  "suite_version": "0.3.0-draft",
   "doc": "../../README.md",
   "fields": {
     "bpm": {
@@ -46,12 +46,12 @@
       },
       "cases": [
         {
-          "value": "3",
+          "value": "4",
           "valid": true,
           "error": null
         },
         {
-          "value": "5",
+          "value": "6",
           "valid": true,
           "error": null
         },
@@ -82,7 +82,7 @@
         "type": "int",
         "cardinality": "single",
         "min": 1,
-        "max": 10
+        "max": 9
       },
       "cases": [
         {
@@ -91,7 +91,7 @@
           "error": null
         },
         {
-          "value": "6",
+          "value": "5",
           "valid": true,
           "error": null
         },
@@ -106,7 +106,7 @@
           "error": "out_of_range"
         },
         {
-          "value": "11",
+          "value": "10",
           "valid": false,
           "error": "out_of_range"
         },
@@ -131,7 +131,7 @@
           "error": null
         },
         {
-          "value": "5",
+          "value": "6",
           "valid": true,
           "error": null
         },
@@ -870,6 +870,29 @@
           "error": null
         },
         {
+          "value": "Vocal",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "Feature",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "Scat",
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    "lead_vocal": {
+      "constraints": {
+        "type": "enum",
+        "cardinality": "single"
+      },
+      "cases": [
+        {
           "value": "Female",
           "valid": true,
           "error": null
@@ -880,12 +903,12 @@
           "error": null
         },
         {
-          "value": "Group",
+          "value": "Duet",
           "valid": true,
           "error": null
         },
         {
-          "value": "Feature",
+          "value": "Group",
           "valid": true,
           "error": null
         }

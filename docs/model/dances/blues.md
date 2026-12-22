@@ -1,8 +1,15 @@
 # Blues
 
-A family of African American dances that grew up with blues music in juke joints, at house parties and in ballrooms. Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
+- <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`Blues`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/xQc2GrKe-Kk?start=58" title="The Spirit Moves (about 1950)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Then: The Spirit Moves (about 1950)</strong><br>Dancers of the Savoy Ballroom. Watch the bent knees, the low weight and the small movements in a close hold.</figcaption>
@@ -35,22 +42,45 @@ A family of African American dances that grew up with blues music in juke joints
 
 </div>
 
-## How fast
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">African dance traditions</span><br>Enslaved Africans bring their dances to America. Traits of them live on in blues music and dancing.</span>
+- **Add** <span><span class="sdts-recipe__outside">Juke joints</span> <span class="sdts-recipe__when">after slavery ends</span><br>In the South, people dance in small shacks that sell drinks and have one or two local musicians.</span>
+- **Add** <span>[Blues (music)](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>The writer Zora Neale Hurston says that blues music was born in such places, and many dances too.</span>
+- **Add** <span><span class="sdts-recipe__outside">City house parties and ballrooms</span> <span class="sdts-recipe__when">1920s</span><br>Many Black people move north. They dance at parties in small flats, and to blues and jazz in ballrooms.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1900s</span><br>Lindy Hop dancers start to dance to blues late at night, and blues dance scenes of their own follow.</span>
+- **Result** <span><span class="sdts-recipe__result">Blues</span><br>A family of many dances to blues music, made up freely as people dance.</span>
+
+</div>
+
+**Did you know?** The name "blues dance" is new. Older dancers often just danced and did not sort their moves into kinds.
+
+**Not settled:** What the old dances looked like. Little was written down or filmed, and one name could cover many ways of dancing.
+
+<small>Sources: [Spurlock Museum, history of blues dance](https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html) · [Spurlock Museum, blues dancing exhibit](https://web.archive.org/web/20211127174233/https://www.spurlock.illinois.edu/exhibits/online/blues/) · [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Zora Neale Hurston, writer and folklorist](https://americainclass.org/wp-content/uploads/2012/07/NegroExpression.pdf) · [Wikipedia](https://en.wikipedia.org/wiki/Blues_dance) · [Vicci Moore, blues dance teacher](https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/)</small>
+
+## How to choose a song
+
+- **Tempo decides.** 60 to 120 beats a minute.
+- **Rhythm must fit too.** [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials."), [Compound Triplet](../../model/feels/compound-triplet.md "A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 8ths, giving a long, swaying, smooth character (slow blues ballads, doo-wop, gospel)."), [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter)."), [Soul Shuffle](../../model/feels/soul-shuffle.md "A shuffle with a mixed straight/triplet feel and a firm backbeat, blending a soul/R&amp;B horn-and-organ sensibility into the groove (1960s-70s soul)."), [Blues Shuffle](../../model/feels/blues-shuffle.md "The unmarked mid-tempo triplet shuffle with a backbeat that underpins most twelve-bar blues, the default blues-dance shuffle feel.") or [Delta Shuffle](../../model/feels/delta-shuffle.md "A triplet shuffle in the Mississippi Delta acoustic-blues tradition, raw and often loosely metered around a droning slide or fingerpicked guitar (Son House, Robert Johnson lineage)."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars."), [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z."), [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
 <div class="sdts-tempo" markdown="1">
 
-- [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
-- [Slow Drag](../../model/dances/slow-drag.md "The oldest documented African-American blues partner dance: a very slow, intimate close embrace where partners &#x27;drag&#x27; across the floor with minimal travel.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:0.0%;width:10.7%"></span></span> <span>40–70</span>
+- [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:7.1%;width:21.4%"></span></span> <span>60–120</span>
+- [Slow Drag](../../model/dances/slow-drag.md "One of the earliest known African-American blues partner dances: a very slow, intimate close embrace where partners &#x27;drag&#x27; their feet over the floor, mostly with little travel.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:0.0%;width:10.7%"></span></span> <span>40–70</span>
 - [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.9%"></span></span> <span>80–130</span>
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.") · [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")
 
 Recordings that show what dancers look for:
 
@@ -71,6 +101,6 @@ Recordings that show what dancers look for:
 
 ## In the tag
 
-Write `Blues` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Blues Dancing`. See it in the [list of dances](../../model/vocabulary/dances/blues.md#dance-blues).
+Write `Blues` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Blues Dancing`. See it in the [list of dances](../../model/vocabulary/dances/blues/index.md#dance-blues).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.TestKit;
 using SocialDanceTaggingStandard.Vorbis;

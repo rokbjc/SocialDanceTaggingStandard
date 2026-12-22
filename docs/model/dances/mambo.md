@@ -1,10 +1,17 @@
 # Mambo
 
-The dance to Cuban-style big bands that filled New York's Palladium Ballroom in the 1940s and 1950s. Partners change direction on the second beat and often let go to dance fast steps alone. Wikipedia: [Mambo (dance)](https://en.wikipedia.org/wiki/Mambo_%28dance%29).
+A sharp partner dance to big band mambo. Partners change direction on the second beat and often let go to dance fast steps alone. Wikipedia: [Mambo (dance)](https://en.wikipedia.org/wiki/Mambo_%28dance%29).
 
-⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin.md#expert-review-pending)
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`Mambo`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/1xDWNTe8gYw?start=59" title="The Spirit Moves (early 1950s)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Then: The Spirit Moves (early 1950s)</strong><br>Dancers of the Palladium Ballroom in New York, where this dance grew. Watch the fast feet and the solo steps, called shines.</figcaption>
@@ -37,22 +44,42 @@ The dance to Cuban-style big bands that filled New York's Palladium Ballroom in 
 
 </div>
 
-## How fast
+## How it came about
+
+New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-recipe__when">late 1940s</span><br>Dancers in New York build the new dance on Cuban son.</span>
+- **Add** <span><span class="sdts-recipe__outside">American swing dancing</span><br>It lends turns.</span>
+- **Add** <span><span class="sdts-recipe__outside">Cuban rumba, Puerto Rican bomba and African American jazz dance</span><br>They lend solo steps, which dancers make up as they go.</span>
+- **Mix** <span>It all mixes in the dance halls of New York, above all in Harlem and at the Palladium Ballroom.</span>
+- **Result** <span><span class="sdts-recipe__result">Mambo</span><br>A partner dance with free solo steps. By the early 1950s it is a craze in many countries.</span>
+
+</div>
+
+**Did you know?** Jewish holiday resorts in the Catskill hills hired dozens of mambo bands and dancers every summer.
+
+<small>Sources: [Juliet McMains, dance historian](https://www.rem.routledge.com/articles/mambo-1) · [Juliet McMains, Palladium Mambo project](https://palladium-mambo.com/project.shtml)</small>
+
+## How to choose a song
+
+- **Tempo decides.** About 160 to 210 beats a minute. This is an estimate.
+- **Rhythm must fit too.** [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
 <div class="sdts-tempo" markdown="1">
 
 - [Mambo](../../model/dances/mambo.md "The dance to Palladium-era big-band mambo in 1940s-50s New York: a sharp, energetic partner dance with fast footwork and solo shines on the second beat, danced to the horn-driven arrangements of Pérez Prado, Machito and Tito Puente.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:42.9%;width:17.9%"></span></span> <span>160–210</span>
-- [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown in 1960s-70s New York from Cuban son and mambo: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
+- [Salsa](../../model/dances/salsa.md "The global social partner dance to salsa music, grown from mambo in 1970s New York and, as casino, mostly from son in 1950s Havana: three weight changes in every four beats, with turn patterns and solo shines, danced in regional styles (LA On1, New York On2, Cuban casino in a circular pattern).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Son Cubano](../../model/dances/son-cubano.md "The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong beat) and subtle hip and shoulder movement.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:25.0%"></span></span> <span>140–210</span>
 - [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
 
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
+
 </div>
-
-## Which music
-
-Typical genres: [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 Recordings that show what dancers look for:
 
@@ -69,6 +96,6 @@ Recordings that show what dancers look for:
 
 ## In the tag
 
-Write `Mambo` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Mambo (On2)` or `Mambo On2` or `Palladium Mambo` or `Big-Band Mambo`. See it in the [list of dances](../../model/vocabulary/dances/street-latin.md#dance-mambo).
+Write `Mambo` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Mambo (On2)` or `Mambo On2` or `Palladium Mambo` or `Big-Band Mambo`. See it in the [list of dances](../../model/vocabulary/dances/street-latin/index.md#dance-mambo).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

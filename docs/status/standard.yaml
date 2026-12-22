@@ -1,5 +1,5 @@
 # Status ledger - the SDTS standard. One row per requirement id in requirements/standard.md, plus the two
-# deferred/roadmap items of the standard that have no requirement id (STD-ROADMAP-01/02, `release: post-v1.0`).
+# deferred/roadmap items of the standard that have no requirement id (STD-ROADMAP-01/02, `release: backlog`).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required content exists; evidence is a file path.
 #   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
@@ -200,6 +200,15 @@
     ConfirmationGatesTests.Parse_PrefersTheCanonicalToken_InAnyOrder passed on 2026-12-13.
   source: requirements/standard.md
 
+- id: STD-F-20
+  kind: requirement
+  title: An application that uses the selection rules puts each song in the group that the spec defines
+  status: proven
+  evidence: >-
+    docs/standard/spec.md §Conformance "Selection rules"; SelectionRuleConformanceTests.Group_MatchesVectors reproduced
+    conformance/vectors/selection/groups.json with SongSelector on 2026-12-22.
+  source: requirements/standard.md
+
 - id: STD-N-01
   kind: requirement
   title: Spec, field registry and vocabulary are mutually consistent, with no drift
@@ -274,7 +283,7 @@
   title: The standard is versioned; additive changes are minor; conformance is defined per version
   status: met
   evidence: >-
-    docs/standard/versioning.md; CHANGELOG.md; `version: 0.1.0-draft` in data/fields.yaml and
+    docs/standard/versioning.md; CHANGELOG.md; `version: 0.3.0-draft` in data/fields.yaml and
     `vocabulary_version: 0.1.0-draft` in data/vocabulary/manifest.yaml; scripts/validate_data.py checks that
     every vector's suite_version equals the spec version.
   source: requirements/standard.md
@@ -292,7 +301,7 @@
   kind: requirement
   title: Dance pack for the deferred `niche` family
   status: gap
-  release: post-v1.0
+  release: backlog
   evidence: >-
     data/vocabulary/manifest.yaml `deferred_dance_families` lists only niche; `early` is authored, and the
     Latin ballroom dances are the `ballroom-latin` group inside the `ballroom` pack. No directory for niche
@@ -303,7 +312,7 @@
   kind: requirement
   title: The `proposed` fields are promoted to `active` once validated and written to disk
   status: partial
-  release: post-v1.0
+  release: backlog
   evidence: >-
     README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 11 of the 33 fields in
     data/fields.yaml have status "proposed", 22 "active".

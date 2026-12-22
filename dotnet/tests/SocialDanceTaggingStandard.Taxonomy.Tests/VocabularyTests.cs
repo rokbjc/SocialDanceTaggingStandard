@@ -35,7 +35,7 @@ public sealed class VocabularyTests
     {
         Assert.Contains(PackIds.Swing, Vocab.Packs.Keys);
         Assert.Contains(PackIds.Blues, Vocab.Packs.Keys);
-        Assert.Equal(13, Vocab.Packs[PackIds.Swing].Dances.Terms.Count);
+        Assert.Equal(15, Vocab.Packs[PackIds.Swing].Dances.Terms.Count);
         Assert.Equal(8, Vocab.Packs[PackIds.Blues].Dances.Terms.Count);
     }
 
@@ -60,7 +60,7 @@ public sealed class VocabularyTests
     public void EnabledDances_MergesPacksDeduped()
     {
         var dances = Vocab.EnabledDances(PackIds.Swing, PackIds.Blues);
-        Assert.Equal(21, dances.Count);
+        Assert.Equal(23, dances.Count);
         Assert.Contains(dances, d => d.Canonical == "Blues");   // "Blues Dancing" is now an alias
         Assert.Contains(dances, d => d.Canonical == "Lindy Hop");
     }
@@ -115,8 +115,8 @@ public sealed class VocabularyTests
     public void Dances_Normalize_StripsGradeMarkersAndDedups()
     {
         var dances = Vocab.Dances(PackIds.Swing, PackIds.Blues);
-        var result = dances.Normalize(["Lindy Hop:edge?", "#LH", "Balboa"]);
-        // "Lindy Hop:edge?" and the "#LH" alias both resolve to Lindy Hop → deduped.
+        var result = dances.Normalize(["Lindy Hop:edge?", "LH", "Balboa"]);
+        // "Lindy Hop:edge?" and the code "LH" both resolve to Lindy Hop → deduped.
         Assert.Equal(["Lindy Hop", "Balboa"], result.Select(t => t.Canonical));
         Assert.True(dances.Contains("Slow Drag")); // blues pack folded in
     }

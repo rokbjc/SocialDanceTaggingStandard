@@ -1,0 +1,51 @@
+# At which kinds of event people dance a dance: the line "Danced at" on its page. Informative, no rule of the standard
+# uses it. scripts/gen_dance_pages.py checks the names.
+#
+# `source` is one real event or a text about such events that names the dances; it shows that this happens, not that it
+# is so everywhere. List only dances that the source names. A source counts only when somebody opened it and read it.
+# A dance may stand at several events; a dance without a source stands at none.
+
+- event: Swing weekends
+  dances: [Lindy Hop, Balboa, Collegiate Shag, Charleston, Boogie Woogie, Blues, West Coast Swing]
+  source: {title: "Jump Jive & Boogie Weekend, England", url: "https://www.areyoudancing.com/dance-event/680680", read: 2026-12-22}
+
+# The source says that Lindy Hop is a small part of the dancing there, so it is not listed.
+- event: Rockabilly weekends
+  dances: [Rockabilly Jive, Boogie Woogie]
+  source: {title: "Viva Las Vegas, told by a dancer", url: "https://www.vintageinn.ca/?p=5716", read: 2026-12-22}
+
+- event: Late nights after a swing dance
+  dances: [Slow Balboa]
+  source: {title: "Late Night Slow Bal Dance, Glen Echo Park", url: "https://glenechopark.org/node/4926", read: 2026-12-22}
+
+- event: Milongas (tango evenings)
+  dances: [Tango (Argentino), Vals, Milonga]
+  source: {title: "Playing Music for Milongas", url: "https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html", read: 2026-12-22}
+
+- event: Latin parties
+  dances: [Salsa, Bachata, Kizomba]
+  source: {title: "Latino Party, Dakar Latino Club", url: "https://www.salsavida.com/?p=40004", read: 2026-12-22}
+
+- event: Zouk nights
+  dances: [Zouk, Bachata, Kizomba]
+  source: {title: "Adam Zouk Night, Amsterdam, a room for each dance", url: "https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62", read: 2026-12-22}
+
+# "Foxtrot" at a social is the social Fox Trot. The East Coast Swing of the source is a deprecated value.
+- event: Ballroom socials
+  dances: [Slow Waltz, Viennese Waltz, Tango (Intl), Fox Trot, Quickstep, Rumba (Intl), Cha-Cha (Intl), Samba (Intl),
+           Mambo, Merengue, Bachata, Hustle, West Coast Swing]
+  source: {title: "Social dance, Glen Echo Park", url: "https://glenechopark.org/node/9322", read: 2026-12-22}
+
+- event: Mixed socials
+  dances: [Hustle, Salsa, West Coast Swing, Tango (Argentino)]
+  source: {title: "Friday Night Fever, New York", url: "https://www.steppingoutstudios.com/social-events1", read: 2026-12-22}
+
+# The source also names standard and Latin dances, but not which ones.
+- event: Discofox evenings
+  dances: [Discofox, West Coast Swing]
+  source: {title: "Open Dance, university of Kaiserslautern", url: "https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen", read: 2026-12-22}
+
+# Country Swing is the East Coast Swing of country halls.
+- event: Country dance nights
+  dances: [Country Two-Step, Nightclub Two-Step, Country Waltz, Country Swing, West Coast Swing, Line Dance]
+  source: {title: "Country Dancing Thursdays, Colvin Run", url: "https://www.ffxnow.com/?p=367280", read: 2026-12-22}

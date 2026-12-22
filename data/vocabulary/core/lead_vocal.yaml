@@ -1,0 +1,100 @@
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
+# Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
+#   python scripts/gen_vocab_docs.py
+#
+# Who sings the lead. Split from vocality in spec 0.3.0-draft: the combined legacy forms ("Vocal Male",
+# "Vocal Female (featured)") are aliases here and in vocality, so one old value resolves in both dimensions.
+dimension: lead_vocal
+layer: core
+values:
+- id: male
+  canonical: Male
+  aliases:
+  - Vocal Male
+  - Vocal Male Lead
+  - Vocal Male (lead)
+  - Vocal Male (featured)
+  - Vocal Male (featured as Scat)
+  - Male Vocal
+  - Male Lead
+  - Vocal M
+  - VM
+  - VXM
+  - VSM
+  - VWM
+  description: One male singer carries the lead.
+  examples:
+  - Frank Sinatra
+  - Louis Armstrong
+  - Big Joe Turner
+  - Cab Calloway
+  display:
+    code: M
+    emoji: 🧔
+    icon: mdi:face-man
+    color: '#5E35B1'
+- id: female
+  canonical: Female
+  aliases:
+  - Vocal Female
+  - Vocal Female Lead
+  - Vocal Female (lead)
+  - Vocal Female (featured)
+  - Vocal Female (featured as Scat)
+  - Female Vocal
+  - Female Lead
+  - Vocal F
+  - VF
+  - VXF
+  - VSF
+  - VWF
+  description: One female singer carries the lead.
+  examples:
+  - Ella Fitzgerald
+  - Billie Holiday
+  - Peggy Lee
+  - Bessie Smith
+  display:
+    code: F
+    emoji: 👩‍🎤
+    icon: mdi:face-woman
+    color: '#5E35B1'
+- id: duet
+  canonical: Duet
+  aliases:
+  - Vocal Duet
+  - VD
+  description: Two singers share the lead as equals, in any combination of voices.
+  examples:
+  - Ella Fitzgerald and Louis Armstrong
+  - Louis Prima and Keely Smith
+  - Baby, It's Cold Outside
+  display:
+    code: D
+    emoji: 👫
+    icon: mdi:account-multiple
+    color: '#5E35B1'
+- id: group
+  canonical: Group
+  aliases:
+  - Vocal Group
+  - Vocal Ensemble
+  - Vocal Ensemble (Male)
+  - Vocal Ensemble (Female)
+  - Vocal Trio
+  - Vocal Trio (Female)
+  - Vocal Trio (Male)
+  - Vocal Quartet
+  - VG
+  description: Several singers carry the lead together in harmony or in unison (doo-wop, a harmony trio or
+    quartet, a gospel choir). Backing singers behind one lead do not make a group.
+  examples:
+  - The Andrews Sisters
+  - The Ink Spots
+  - The Mills Brothers
+  - The Boswell Sisters
+  display:
+    code: G
+    emoji: 👥
+    icon: mdi:account-group
+    color: '#5E35B1'

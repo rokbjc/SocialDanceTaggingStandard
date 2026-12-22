@@ -819,7 +819,7 @@ public sealed class SocialDanceVocabulary
 
     /// <summary>
     /// All dance terms contributed by the named packs, deduped by id and in pack/catalog order:
-    /// e.g. <c>EnabledDances("swing", "blues")</c> for a swing+blues library.
+    /// e.g. <c>EnabledDances(PackIds.Swing, PackIds.Blues)</c> for a swing+blues library.
     /// </summary>
     public IReadOnlyList<VocabularyTerm> EnabledDances(params PackId[] packNames)
     {
@@ -1011,7 +1011,9 @@ public sealed class SocialDanceVocabulary
         {
             foreach (var kv in dict)
             {
-                result[Convert.ToString(kv.Key, CultureInfo.InvariantCulture) ?? string.Empty] = kv.Value;
+                var key = kv.Key as string
+                    ?? throw new SdtsVocabularyException("A key in the vocabulary document is a list or a map; a key must be text.");
+                result[key] = kv.Value;
             }
         }
         return result;

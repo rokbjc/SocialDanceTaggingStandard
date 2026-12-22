@@ -417,10 +417,10 @@ values:
   - 130
   - 200
   dance_relevance: high
-  description: 'An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes,
-    blues shouting, often humorous lyrics; the bridge between Swing and rock''n''roll. Distinguishing
-    trait: a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus
-    as the climax over the 12-bar form.'
+  description: 'An energetic, rowdy 1940s combo style, small band, strong backbeat, honking saxes, blues
+    shouting, often humorous lyrics; the bridge between Swing and rock''n''roll. Distinguishing trait: a
+    big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus as the
+    climax over the 12-bar form.'
   display:
     code: JB
     emoji: ⚡
@@ -1994,9 +1994,10 @@ values:
   dance_relevance: high
   typical_rhythmic_feels:
   - Straight 4
-  description: 'Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around
-    120-130 BPM with looped samples and synth basslines. Distinguishing trait: a repetitive four-on-the-floor
-    loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).'
+  description: 'Electronic dance music born in Chicago in the late 1970s and 1980s, built on a
+    four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines. Distinguishing
+    trait: a repetitive four-on-the-floor loop structure with build-and-drop arrangement (vs. the live,
+    orchestral Disco it descends from).'
   display:
     code: HSE
     emoji: 🏠
@@ -2660,20 +2661,22 @@ values:
   canonical: Bachata
   aliases:
   - Bachata Dominicana
+  parent: latin
   family: latin
   era_start: 1960
   dance_relevance: high
   bpm_range:
   - 108
   - 152
-  description: 'Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto
-    guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira;
-    long stigmatized as "música de amargue" before Juan Luis Guerra and later Aventura/Romeo Santos carried
-    it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that
-    the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa
-    social floors and ranging from traditional acoustic to modern sensual and urban bachata. Distinguishing
-    trait: vs Salsa requinto-guitar lead and a closed four-count tap-on-four step, where Salsa is horn-and-piano
-    (montuno) driven and locked to the eight-count clave.'
+  description: 'Dominican guitar-based dance music descended from bolero and son, defined by a lead
+    requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the
+    scraping güira; long looked down on, and later also called "música de amargue", before Juan Luis
+    Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a
+    syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core
+    street-latin social-floor genre, often shared on salsa social floors and ranging from traditional
+    acoustic to modern sensual and urban bachata. Distinguishing trait: vs Salsa requinto-guitar lead
+    and a closed four-count tap-on-four step, where Salsa is horn-and-piano (montuno) driven and locked
+    to the eight-count clave.'
   source: 'SDTS scene-completeness rework (2026-06): the dance-scene genre its scene''s dances are danced
     to, absent from the swing/blues-seeded catalog. Researched + adversarially verified via multi-agent
     workflow.'
@@ -2688,6 +2691,7 @@ values:
   - Bolero Cubano
   - Cuban Bolero
   - Bolero Romántico
+  parent: latin
   family: latin
   era_start: 1885
   dance_relevance: high
@@ -2717,19 +2721,20 @@ values:
   - Cha Cha
   - Chachachá
   - ChaChaCha
+  parent: latin
   family: latin
   era_start: 1953
   dance_relevance: high
   bpm_range:
   - 100
   - 135
-  description: 'A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower,
-    squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).
-    Its onomatopoeic name comes from the shuffled triple-step the dancers land on the 4-and-1, marked
-    by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified
-    International Latin ballroom dance. Distinguishing trait: vs Mambo it is slower, simpler and more
-    on-the-beat with a charanga flute-and-strings sound rather than the faster brass-driven big-band attack,
-    and its signature triple-step replaces mambo''s break-step.'
+  description: 'A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a
+    slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano,
+    güiro, timbales). Its name is often said to copy the sound of the shuffled triple-step the dancers
+    land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino
+    floors and is also a codified International Latin ballroom dance. Distinguishing trait: vs Mambo it
+    is slower, simpler and more on-the-beat with a charanga flute-and-strings sound rather than the
+    faster brass-driven big-band attack, and its signature triple-step replaces mambo''s break-step.'
   source: 'SDTS scene-completeness rework (2026-06): the dance-scene genre its scene''s dances are danced
     to, absent from the swing/blues-seeded catalog. Researched + adversarially verified via multi-agent
     workflow.'
@@ -2746,8 +2751,7 @@ values:
   bpm_range:
   - 80
   - 110
-  description: 'An Angolan popular genre that emerged in the early 1980s, blending the local semba tradition
-    with the smooth electronic production and rhythm of French-Caribbean zouk, sung mostly in Portuguese.
+  description: 'An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.
     It rides a slow, grounded 4/4 around 80-110 BPM with a soft, romantic groove built for the close-embrace
     partner dance of the same name. Its steady, unhurried pulse and warm synth-and-bass texture make it
     a central pillar of the street-latin social floor. Distinguishing trait: vs Zouk it keeps a slower,
@@ -2766,6 +2770,7 @@ values:
   aliases:
   - Mambo Cubano
   - Big-Band Mambo
+  parent: latin
   family: latin
   era_start: 1940
   dance_relevance: high
@@ -2794,6 +2799,7 @@ values:
   - Merengue Típico
   - Perico Ripiao
   - Merengue Dominicano
+  parent: latin
   family: latin
   era_start: 1850
   dance_relevance: high
@@ -2801,12 +2807,12 @@ values:
   - 120
   - 170
   description: 'The national dance music of the Dominican Republic, a fast, driving 2/4 march built on
-    the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded
-    into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with
-    marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social
-    dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata. Distinguishing
-    trait: vs Bachata it is a fast 2/4 march on tambora and güira rather than a slower 4/4 ballad led
-    by the requinto guitar.'
+    the tambora drum and the scraping güira, led first by string instruments, then by the accordion
+    (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue. It carries an
+    even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest
+    and most accessible of the Latin social dances. A floor staple across street-latin nights, played in
+    sets alongside salsa and bachata. Distinguishing trait: vs Bachata it is a fast 2/4 march on tambora
+    and güira rather than a slower 4/4 ballad led by the requinto guitar.'
   source: 'SDTS scene-completeness rework (2026-06): the dance-scene genre its scene''s dances are danced
     to, absent from the swing/blues-seeded catalog. Researched + adversarially verified via multi-agent
     workflow.'
@@ -2876,6 +2882,7 @@ values:
   - Yambú
   - Columbia
   - Rumba Guaguancó
+  parent: latin
   family: latin
   era_start: 1880
   dance_relevance: medium
@@ -2929,6 +2936,7 @@ values:
   aliases:
   - Cuban Son
   - Son Montuno
+  parent: latin
   family: latin
   era_start: 1900
   dance_relevance: high
@@ -2938,11 +2946,11 @@ values:
   description: 'The foundational Afro-Cuban genre from eastern Cuba''s Oriente, built on the son clave,
     the tres guitar''s syncopated guajeo, and a two-part form that opens with a sung verse and breaks
     into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío
-    Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is the trunk from
-    which mambo, cha-cha-chá, and salsa all grew, and it remains a living social-floor music in the casino/salsa
-    world, danced grounded on the contratiempo. Distinguishing trait: vs Salsa, son is the slower, sparser,
-    tres-led acoustic root, where salsa is its faster, brighter, horn-section-driven New York codification
-    of the same clave-and-montuno lineage.'
+    Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is a main root of
+    mambo and salsa, and it remains a living social-floor music in the casino/salsa world, danced
+    grounded on the contratiempo. Distinguishing trait: vs Salsa, son is the slower, sparser, tres-led
+    acoustic root, where salsa is its faster, brighter, horn-section-driven New York codification of the
+    same clave-and-montuno lineage.'
   source: 'SDTS scene-completeness rework (2026-06): the dance-scene genre its scene''s dances are danced
     to, absent from the swing/blues-seeded catalog. Researched + adversarially verified via multi-agent
     workflow.'
@@ -2989,17 +2997,17 @@ values:
   family: world
   era_start: 1980
   dance_relevance: high
+  # https://www.beatkey.app/how-to-make-zouk-music gives 80-100 for Brazilian zouk; faster zouk is Antillean or lambazouk.
   bpm_range:
+  - 80
   - 100
-  - 130
-  description: 'The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended
-    from the Antillean zouk of Kassav'' and Cape-Verdean coladeira and reshaped through Brazilian lambada
-    into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating,
-    melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection
-    rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop
-    remixes at the same tempo. Distinguishing trait: vs Kizomba it is lambada-derived with a syncopated,
-    count-and-a body-wave groove and floating melodic phrasing, where Kizomba is Angolan semba-derived
-    with a grounded, steady African pulse.'
+  description: 'The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage,
+    descended from the Antillean zouk of Kassav'', with the body-wave "tum-tchi-tchi" groove dancers
+    ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement,
+    head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch
+    it across zouk-pop and slowed-down R&B and pop remixes at the same tempo. Distinguishing trait: vs
+    Kizomba it has a syncopated, count-and-a body-wave groove and floating melodic phrasing, where
+    Kizomba is Angolan semba-derived with a grounded, steady African pulse.'
   source: 'SDTS scene-completeness rework (2026-06): the dance-scene genre its scene''s dances are danced
     to, absent from the swing/blues-seeded catalog. Researched + adversarially verified via multi-agent
     workflow.'

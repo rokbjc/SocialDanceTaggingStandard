@@ -86,9 +86,18 @@ public sealed class DanceVocabularyGapsTests
         => Assert.Null(Vocab.Dances([.. Vocab.Packs.Keys]).Resolve("Line Hustle"));
 
     [Theory]
+    [InlineData("Cha-Cha-Cha (Ballroom)", "Cha-Cha (Intl)")]
+    [InlineData("Samba (Ballroom)", "Samba (Intl)")]
+    [InlineData("Rumba (Ballroom)", "Rumba (Intl)")]
+    [InlineData("Jive (Ballroom)", "Jive (Intl)")]
+    [InlineData("Tango (International)", "Tango (Intl)")]
+    public void OldNameOfAnInternationalDance_ResolvesToTheNewName(string token, string canonical)
+        => Assert.Equal(canonical, Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Canonical);
+
+    [Theory]
     [InlineData("Cha-Cha-Cha", "cha-cha")]
     [InlineData("Cha Cha", "cha-cha")]
-    [InlineData("Cha-Cha-Cha (Ballroom)", "cha-cha-ballroom")]
+    [InlineData("Cha-Cha (Intl)", "cha-cha-ballroom")]
     [InlineData("International Cha Cha", "cha-cha-ballroom")]
     public void EachChaCha_IsItsOwnDance(string token, string id)
         => Assert.Equal(id, Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Id);
@@ -96,7 +105,7 @@ public sealed class DanceVocabularyGapsTests
     [Theory]
     [InlineData("Jive", "jive")]
     [InlineData("Rockabilly Jive", "rockabilly-jive")]
-    [InlineData("Jive (Ballroom)", "jive-ballroom")]
+    [InlineData("Jive (Intl)", "jive-ballroom")]
     public void EachJive_IsItsOwnDance(string token, string id)
         => Assert.Equal(id, Vocab.Dances([.. Vocab.Packs.Keys]).Resolve(token)!.Id);
 

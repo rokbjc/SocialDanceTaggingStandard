@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>SocialDanceTaggingStandard.Taxonomy</RootNamespace>
     <AssemblyName>SocialDanceTaggingStandard.Taxonomy</AssemblyName>
     <PackageId>SocialDanceTaggingStandard.Taxonomy</PackageId>
@@ -13,7 +13,7 @@
        resources and parses no YAML (AOT/trim-safe). YamlDotNet remains only for runtime user OVERLAYS
        (vocabulary.local.yaml) and for the drift-gate's on-disk YAML oracle. -->
   <ItemGroup>
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <PackageReference Update="Meziantou.Analyzer" Version="3.0.320">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>

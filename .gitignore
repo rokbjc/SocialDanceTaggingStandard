@@ -35,3 +35,7 @@ CLAUDE.md
 
 ## Internal maintainer runbook (owner-only; not part of the published standard).
 PUBLISHING.md
+
+## Local working files of tools and sessions
+.temp/
+.deslop/

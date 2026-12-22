@@ -1,4 +1,5 @@
 using SocialDanceTaggingStandard;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 
 namespace SocialDanceTaggingStandard.Samples;

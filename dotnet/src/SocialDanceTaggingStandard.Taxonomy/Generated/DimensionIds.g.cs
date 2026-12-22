@@ -13,6 +13,7 @@ public static class DimensionIds
     public static readonly DimensionId Mood = new("mood");
     public static readonly DimensionId RhythmicFeel = new("rhythmic_feel");
     public static readonly DimensionId Vocality = new("vocality");
+    public static readonly DimensionId LeadVocal = new("lead_vocal");
     public static readonly DimensionId Instrumentation = new("instrumentation");
     public static readonly DimensionId Instrument = new("instrument");
     public static readonly DimensionId RecordingContext = new("recording_context");

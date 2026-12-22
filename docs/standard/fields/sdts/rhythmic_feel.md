@@ -1,19 +1,12 @@
-# Rhythmic Feel &nbsp;·&nbsp; `rhythmic_feel`
+# Rhythmic Feel
 
-> Hold or deliberately switch the groove (shuffle vs straight vs slow-drag), the main blues flow lever beyond tempo.
-
-| | |
-|---|---|
-| **Type** | `enum` · single |
-| **Values** | SDTS baseline vocabulary -> Rhythmic Feels (canonical names + aliases) |
-| **Tag** | `TXXX:SDTS_RHYTHMIC_FEEL`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | active · Tempo & groove · SDTS-defined |
+**What it is for:** Hold or deliberately switch the groove (shuffle vs straight vs slow-drag), the main blues flow lever beyond tempo.
 
 The dominant rhythmic groove a dancer locks into, the pre-tempo axis (swung vs straight vs shuffle vs slow-drag) that separates two records at the same BPM and genre into different dances and floor energies. It is finer-grained than meter: meter only gates the beats-per-bar grouping, while feel captures the subdivision and accent character within that grouping.
 
 ## Values
 
-46 values. Select one to read what it means, or open [all of them on one page](../../../model/vocabulary/rhythmic_feel.md).
+46 values. Select one to read what it means, or open [all of them on one page](../../../model/vocabulary/rhythmic_feel/index.md).
 
 - **Swing:** [Jazz Swing 8ths](../../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") · [Manouche Swing](../../../model/feels/manouche-swing.md "The gypsy-jazz &#x27;la pompe&#x27; rhythm-guitar technique: two or more rhythm guitars strum all four beats with an alternating down-up chop and more weight on 2 and 4, to create nonstop drive without drums.") · [Bebop](../../../model/feels/bebop.md "A fast swung-triplet feel with off-beat accents and a light ride-cymbal pulse, the agile small-group jazz feel of 1940s bebop (Charlie Parker, Dizzy Gillespie).") · [Hard Bop Swing](../../../model/feels/hard-bop-swing.md "A swung-triplet feel with off-beat accents carrying a heavier blues-and-gospel groove, the soulful 1950s-60s development of bebop (Art Blakey, Horace Silver).")
 - **Bass line:** [Walking 4](../../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.") · [Boogie Shuffle](../../../model/feels/boogie-shuffle.md "The piano left hand (or bass) drives eight notes per bar (&#x27;8 to the bar&#x27;) as a rolling motor, the signature of boogie-woogie; the notes are usually swung, sometimes nearly even.") · [Stride](../../../model/feels/stride.md "A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 (&#x27;oom-pah-oom-pah&#x27;), rooted in the Harlem stride tradition.") · [Two-Beat](../../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.") · [Two-step](../../../model/feels/two-step.md "A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.")
@@ -26,18 +19,37 @@ The dominant rhythmic groove a dancer locks into, the pre-tempo axis (swung vs s
 - **March:** [Second Line](../../../model/feels/second-line.md "The specific New Orleans brass-band parade/procession drum feel: kick on 1 and 3 with a syncopated street-beat snare and dominant bass drum, played by a brass ensemble.") · [Paso Doble March](../../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.")
 - **Tango:** [Milonga con Traspié](../../../model/feels/milonga-con-traspie.md "The playful milonga whose dancers add traspié (contratiempo double-steps) over the habanera frame.") · [Tango Marcato](../../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.") · [Tango Síncopa](../../../model/feels/tango-sincopa.md "The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D&#x27;Arienzo, Biagi).") · [Tango Vals](../../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")
 
-**Rules.** Single value (cardinality single), one canonical Rhythmic Feel name (or alias resolving to one) from the controlled enum; resolve aliases to the canonical name before writing. Each value carries structured axes: pulse (2|3|4|mixed), subdivision (straight|triplet|bass-feel|mixed), accent (on-beat|off-beat|backbeat|clave|none). (`tier` ranks a feel inside its cluster, 1 = the general feel; it is absent for the 13 Latin, Brazilian, tango, march and waltz feels that have no general parent in their cluster, and those are ranked per dance scene through feel_scenes.yaml instead, so a single global rank never has to be swing-centric.) Beware name collisions: the 'Stride' feel vs the blues 'Stride' idiom, and the 'Slow Drag' feel vs the '#SD' Slow Drag occasion.
+## In the tag
 
-**Examples.** ✓ `Jazz Swing 8ths` · `Shuffle` · `Slow Drag` · `Stride` · `Manouche Swing`
+<div class="sdts-facts" markdown="1">
 
-**Avoid.**
+- <span>For example</span> <span markdown="span">`Jazz Swing 8ths` · `Shuffle` · `Slow Drag` · `Stride` · `Manouche Swing`</span>
+- <span>How many</span> <span markdown="span">one value</span>
+- <span>Stored in</span> <span markdown="span">`TXXX:SDTS_RHYTHMIC_FEEL`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4</span>
+
+</div>
+
+**Avoid**
+
 - `Swing`: too vague; use a catalog feel like `Jazz Swing 8ths`
 - `Jazz Swing 8ths; Shuffle`: single-valued; one primary feel
 - `Stride` meant as the blues idiom: beware the name collision; here it is the rhythmic feel
 
-**Notes.** Legacy on-disk mirror `COMM:Songs-DB_Custom4`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
+<details class="sdts-term" markdown="1">
+<summary>Exact rules, for programmers</summary>
 
-**Related.** [Genre](../id3/genre.md) · [Song Form](song_form.md) · [Tempo Stability](tempo_stability.md)
+- **Field id:** `rhythmic_feel`
+- **Type:** `enum`
+- **Values:** SDTS baseline vocabulary -> Rhythmic Feels (canonical names + aliases)
+- **Status:** active · Tempo & groove · SDTS-defined
+
+Single value (cardinality single), one canonical Rhythmic Feel name (or alias resolving to one) from the controlled enum; resolve aliases to the canonical name before writing. Each value carries structured axes: pulse (2|3|4|mixed), subdivision (straight|triplet|bass-feel|mixed), accent (on-beat|off-beat|backbeat|clave|none). (`tier` ranks a feel inside its cluster, 1 = the general feel; it is absent for the 13 Latin, Brazilian, tango, march and waltz feels that have no general parent in their cluster, and those are ranked per dance scene through feel_scenes.yaml instead, so a single global rank never has to be swing-centric.) Beware name collisions: the 'Stride' feel vs the blues 'Stride' idiom, and the 'Slow Drag' feel vs the '#SD' Slow Drag occasion.
+
+Legacy on-disk mirror `COMM:Songs-DB_Custom4`, kept for backward compatibility (see [Part 2 sync](../../../sync/tool-comparison.md)); NOT the canonical home.
+
+</details>
+
+**Related:** [Genre](../id3/genre.md) · [Song Form](song_form.md) · [Tempo Stability](tempo_stability.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

@@ -19,15 +19,15 @@ featured:
     vocality: Instrumental
     song_form: AABA
   # The other fields, in small print on the start page. A value without a vocabulary is written for a reader:
-  # 0:06 for 6000 ms, "no words" for zxx. Ratings and times are examples: they depend on the DJ and on the file.
+  # 0:06 for 6000 ms, "no words" for zxx. A scale has its stored number and is shown as pictograms. Ratings and times are examples: they depend on the DJ and on the file.
   more_tags:
     bpm: 169
     meter: "4/4"
     tempo_stability: stable
     mood: Joyful; Confident
-    energy: 6 of 10
-    valence: 8 of 10
-    danceability: 9 of 10
+    energy: 6
+    valence: 7
+    danceability: 6
     instrumentation: Big Band
     recording_context: Studio
     recording_quality_era: Electrical Mono
@@ -42,7 +42,7 @@ featured:
     fade_out_duration: 2 seconds
     rating: "★★★★★"
   # Fields that say nothing to a reader here; a new field goes into one of the two lists.
-  left_out: [theme, routine, original_title, fade_in_duration, regions, confirmation_gates, sdts_version]
+  left_out: [lead_vocal, theme, routine, original_title, fade_in_duration, regions, confirmation_gates, sdts_version]
   # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
   sections:
   - {name: Intro, detail: piano, bars: 4, loudness: 14}
@@ -54,7 +54,7 @@ featured:
 
 # A track belongs here when it passes both questions: dancers of this dance would name it as typical, and
 # a dancer who hears only the track would dance this dance to it. A dance without such a track is left out.
-# `start_page: true`: the dance is in the short table of the start page and large in its dance cloud.
+# `start_page: true`: the dance is in the short table of the start page.
 # `shows`: what the tracks of a dance say together.
 typical:
 - dance: "Lindy Hop"
@@ -79,6 +79,18 @@ typical:
      genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
      why: "The beat is too quick for big steps, so partners stay in a close hold and shuffle their feet near the floor. Balboa dancers know this recording well and also use it in competitions.",
      links: ["https://www.youtube.com/watch?v=55n45nDEz8Y"]}
+- dance: "Laminu"
+  tracks:
+  - {artist: "Artie Shaw and His Orchestra", title: "Star Dust",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "The band swings softly at about 85 beats a minute, so the couple has time for a full step on each beat. The long melody of the clarinet and the trumpet lets the partners stretch a turn across a phrase and stay close.",
+     links: ["https://www.youtube.com/watch?v=egX4LdHtWXg"]}
+- dance: "Slow Balboa"
+  tracks:
+  - {artist: "Duke Ellington and His Orchestra", title: "Never No Lament",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "A relaxed swing at about 80 beats a minute leaves room for small triple steps on each beat. Johnny Hodges plays a long, smooth saxophone line, and the couple glides through its turns with it.",
+     links: ["https://www.youtube.com/watch?v=mjtlyqwQ4OY"]}
 - dance: "St. Louis Shag"
   tracks:
   - {artist: "Benny Goodman", title: "Benny's Bugle",
@@ -234,7 +246,7 @@ typical:
      genre: "Country", rhythmic_feel: "Waltz",
      why: "Count three even beats with a strong first one: the couple lowers into it, then rises through the bar. At about 87 beats a minute, each long step has time to close.",
      links: ["https://www.youtube.com/watch?v=IuWqEKrvqcs"]}
-- dance: "Tango (International)"
+- dance: "Tango (Intl)"
   tracks:
   - {artist: "Malando", title: "La cumparsita",
      genre: "Tango", rhythmic_feel: "Tango Marcato",
@@ -263,7 +275,7 @@ typical:
      genre: "Vocal Jazz", rhythmic_feel: "Jazz Swing 8ths",
      why: "Fast, light swing keeps the couple bouncing through runs, hops and quick side steps at competition speed. Pauses in the music make it a better choice for experienced dancers than for a first quickstep.",
      links: ["https://www.youtube.com/watch?v=KsefOgWryjE"]}
-- dance: "Cha-Cha-Cha (Ballroom)"
+- dance: "Cha-Cha (Intl)"
   start_page: true
   shows: "One song, two genres"
   tracks:
@@ -275,13 +287,13 @@ typical:
      genre: "Rock", rhythmic_feel: "Cha-Cha-Chá",
      why: "Under the rock sound, the beat is still cha-cha-chá: even and square, with the three quick steps ending on beat one. The heavier drive suits stronger, sharper steps than Puente's version.",
      links: ["https://www.youtube.com/watch?v=U3XPzwjhSZw"]}
-- dance: "Samba (Ballroom)"
+- dance: "Samba (Intl)"
   tracks:
   - {artist: "Sérgio Mendes", title: "Mas Que Nada",
      genre: "Samba (Music)", rhythmic_feel: "Samba (Batucada)",
      why: "This is the 2006 version with The Black Eyed Peas. Its steady 100 beats a minute is the speed of competition samba, with time to finish each bounce and rolling step.",
      links: ["https://www.youtube.com/watch?v=ucD0gTr66ho"]}
-- dance: "Rumba (Ballroom)"
+- dance: "Rumba (Intl)"
   tracks:
   - {artist: "Doris Day", title: "Perhaps, Perhaps, Perhaps",
      genre: "Adult Standards", rhythmic_feel: "Bolero-Rumba",
@@ -293,7 +305,7 @@ typical:
      genre: "Paso Doble", rhythmic_feel: "Paso Doble March",
      why: "This two-beat march drives proud, straight walks, and its strong accents show when to stamp or hold a pose. Competition dancers usually fit their steps to the phrases and accents of this tune.",
      links: ["https://www.youtube.com/watch?v=XBkzLXlip6A"]}
-- dance: "Jive (Ballroom)"
+- dance: "Jive (Intl)"
   tracks:
   - {artist: "Elvis Presley", title: "Jailhouse Rock",
      genre: "Early Rock 'n' Roll", rhythmic_feel: "Backbeat",
@@ -456,3 +468,27 @@ typical:
      genre: "Sweet Band", rhythmic_feel: "Two-Beat",
      why: "Over this regular two-beat, a couple can mix slow walking steps of two beats with quick steps of one. The gentle tune suits a relaxed, smooth walk in hold, without hops.",
      links: ["https://www.youtube.com/watch?v=rdL7IcIamu0"]}
+- dance: "Country Two-Step"
+  tracks:
+  - {artist: "George Strait", title: "The Fireman",
+     genre: "Country", rhythmic_feel: "Two-step",
+     why: "The bass marks every other beat and the snare the beats between, at about 167 beats a minute. The quick-quick-slow-slow of the dance sits on this even beat, and couples travel steadily around the floor.",
+     links: ["https://www.youtube.com/watch?v=b6ZnjrvRu6Y"]}
+- dance: "Country Cha-Cha"
+  tracks:
+  - {artist: "Brooks & Dunn", title: "Neon Moon",
+     genre: "Country", rhythmic_feel: "Backbeat",
+     why: "An even ballad beat at about 102 beats a minute leaves time for two slow steps and the quick triple of the cha-cha. The eighth notes are straight, not swung, so the three quick steps stay even.",
+     links: ["https://www.youtube.com/watch?v=8IjOQmwlGmk"]}
+- dance: "Country Swing"
+  tracks:
+  - {artist: "Josh Turner", title: "Why Don't We Just Dance",
+     genre: "Country", rhythmic_feel: "Backbeat",
+     why: "A steady middle tempo of about 121 beats a minute gives the couple time for the triple steps and rock steps of swing. The drums keep a clear two and four that partners can turn on.",
+     links: ["https://www.youtube.com/watch?v=IH1Z9DEDqpk"]}
+- dance: "Line Dance"
+  tracks:
+  - {artist: "Brooks & Dunn", title: "Boot Scootin' Boogie",
+     genre: "Country", rhythmic_feel: "Backbeat",
+     why: "A line dance with the same name is done to this song. The beat stays even at about 131 beats a minute with no breaks, so a full room can count in eights and step together.",
+     links: ["https://www.youtube.com/watch?v=d05tQrhNMkA"]}

@@ -6,6 +6,301 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.5.0-beta.2] - 2026-12-22
+
+### Added
+- The README of the repository opens with a picture of one record and its tags (`docs/images/banner.svg`, generated),
+  compares three dances at one tempo (`docs/images/same-tempo.svg`, generated) and shows which dances the
+  selection rules find for the record. The details of the packages moved to `dotnet/README.md`.
+- Every scale has pictograms (`pictogram` in `data/fields.yaml`, spec: Pictograms): a lightning bolt for `energy`, a
+  pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
+  `docs/images/scales/`.
+- `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. Every
+  dance has a rule except Line Dance, whose songs follow the choreography. The spec
+  defines the groups that follow from a rule (spec: Selection rules); `conformance/vectors/selection/groups.json` pins them.
+- `SongSelector` in `SocialDanceTaggingStandard.Taxonomy.Selection` computes these groups in .NET.
+- The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
+  `Dance.TempoWide`. Balboa: 150–240 BPM. Seven ballroom dances have one for
+  social tempos.
+- Every dance page and the 29 genres people dance to most tell how they came about: a short recipe with years and sources
+  (`data/origins.yaml`).
+- The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
+
+### Security
+- `SocialDanceTaggingStandard.Taxonomy` uses YamlDotNet 18.1.2: in 18.1.0 a crafted YAML file could end the program
+  (GHSA-r5w3-c3gf-w53h).
+- A personal vocabulary file with a list or a map as a key is refused with `SdtsVocabularyException`; before, the key was
+  read as meaningless text.
+
+### Fixed
+- The C# examples in the documentation compile again: they pass `PackIds` and `DimensionIds` instead of strings.
+- The samples and the documentation no longer use codes with `#` (`#LH`) as if the baseline knew them.
+- The dance Son Cubano lists the genre Son Cubano among its typical genres.
+- Charleston, Boogie Woogie, Rockabilly Jive, Electro Swing, Triple Two-Step, One-Step and five blues dances have their
+  `meter`.
+- Brazilian Zouk has the tempo range of its music, 80–100 BPM in place of 100–130.
+- Bachata, Bolero, Cha-Cha-Chá, Mambo, Merengue, Rumba (Cuban) and Son Cubano have the parent genre `Latin`. `Latin` is
+  no longer a typical genre of single dances.
+- Laminu, Slow Balboa, Country Two-Step, Country Waltz and Chicago Triple have their core rhythmic feels. The list of feels no longer says
+  that no dance uses `Two-step` and `Western Swing Shuffle`.
+- The description of Country Cha-Cha no longer claims a straight backbeat, for which no source was found.
+
+### Changed
+- **Breaking:** the five International dances with a relative of the same name have shorter names, which fit a player:
+  `Cha-Cha (Intl)`, `Samba (Intl)`, `Rumba (Intl)`, `Jive (Intl)` and `Tango (Intl)`. The old names
+  (`Cha-Cha-Cha (Ballroom)`, `Tango (International)` and so on) are aliases, so tagged files still resolve; the ids
+  and the constants in `Dances` do not change.
+- **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
+  application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
+- The page of a dance with a selection rule has one section "How to choose a song" in place of "How fast" and "Which
+  music".
+- An application shows `energy` and `danceability` with their pictograms, no longer as stars; stars belong to `rating`.
+  The stored numbers do not change.
+- The documentation site: a field page starts with what the field is for and how to rate it, a dance page has a short
+  list of facts, the start page lists the dances by family, and tables and rhythm grids fit a phone. In the menu
+  the name of a dance group opens the page of the group, and West Coast Swing and Carolina Shag stand beside Swing,
+  because each has its own music and events; their tags still belong to the group `Swing`. The old addresses of the
+  five renamed dance pages lead to the new pages.
+
+## [0.5.0-beta.1] - 2026-12-19
+
+### Changed
+- **Breaking, spec `0.3.0-draft`: five-step scales.** Every scale field (`rating`, `energy`, `valence`, `danceability`)
+  is defined and shown in five steps with half steps between them (spec: Scales). A unipolar scale stores 1 to 10
+  and is shown as half stars (value / 2); a bipolar scale stores 1 to 9 around a neutral 5 and is shown as -2 to +2.
+  A scale has no `0`: an absent tag means unknown.
+- `energy`, `valence` and `danceability` define five anchors each, worded by what a dancer feels and what a DJ hears
+  (`scale` in `data/fields.yaml`, shown on the field pages). The anchors of `energy` keep the meaning of its old
+  even steps.
+- **Breaking:** `valence` is bipolar and stores 1 to 9 with 5 neutral; values 1 to 9 keep their number and a `10`
+  written before `0.3.0-draft` means `9`. The mood vocabulary's valence axis is 1 to 9 too (`Joyful` 10 → 9), and
+  `ValenceLevel` covers 1 to 9.
+- **Breaking:** `danceability` rates only how clearly and predictably the music shows a dancer the beat and the
+  phrase (4 stars: a beginner is never caught out; 5 stars: a class can drill a figure). Floor pull belongs to
+  `rating`. Tracks rated 8 to 10 for floor pull need a new value.
+
+- **Breaking:** `vocality` holds only how much of the track is sung: `Instrumental`, `Feature` or `Vocal`, with `Scat`
+  and `Spoken` as kinds of `Vocal`. Who sings is the new field `lead_vocal` (`SDTS_LEAD_VOCAL`: `Male`, `Female`,
+  `Duet`, `Group`), so a big-band track with a male vocal chorus is `Feature` and `Male` at once. The old values
+  and legacy forms (`Vocal Male`, `VXF`, `Vocal Female (featured)`) are aliases in both dimensions; a reader that
+  finds `Male`, `Female`, `Duet` or `Group` in `vocality` reads it as `Vocal` with that lead vocal.
+  `Vocalities.VocalMale`, `VocalFemale`, `VocalGroup` and `Duet` are removed; use `LeadVocals`.
+- **MediaMonkey:** the column Custom3 holds both fields as one text (`Vocal Male`, `Feature Female`), because
+  MediaMonkey has no free column. `MediaMonkeyMirror` joins them on export and splits them on import.
+  A value translator sees each part in its own field, and `WriteCanonical` and `GetCanonical` take `lead_vocal` too.
+
+### Added
+- Dances Laminu and Slow Balboa in the swing pack. `Slow Bal` and `SBL` now name Slow Balboa (70-110 BPM), no longer
+  Balboa, whose band stays 160-220.
+- The pack `country` (Country Western): Country Two-Step, Triple Two-Step, Country Waltz, Country Cha-Cha, Country
+  Swing, Nightclub Two-Step and Line Dance. Line Dance has no tempo band: a line dance's choreography goes into
+  `routine`. Polka takes the aliases `Country Polka` and `Western Polka`. `DanceTradition.CountryWestern`.
+- `lead_vocal`: the field, its vocabulary (`LeadVocals`, `Vocab.LeadVocal()`), `FieldIds.LeadVocal`,
+  `SdtsKeys.LeadVocal` and `SdtsRecord.LeadVocal`.
+- `VocalityColumn.Join` and `VocalityColumn.Split` for the text of MediaMonkey's column Custom3.
+- `ScaleKind` (`Unipolar`, `Bipolar`), `FieldMetadata.ScaleKind`, and `ScaleKind.MaxValue` and
+  `ScaleKind.Position(value)` for the stars or position a stored value is shown at.
+
+## [0.4.0-beta.1] - 2026-12-19
+
+Package version 0.4.0-beta.1. A consumer reads and writes MP3, MP4, FLAC and Opus files through `ISdtsContainer` alone,
+without naming a type of `.Id3`, `.Mp4` or `.Vorbis`.
+
+### Changed (breaking)
+- **The spec version is 0.2.0-draft** (it was 0.1.0-draft): new standard fields `original_artist`, `original_album` and
+  `original_release_date`, and the rules for rating owners and MediaMonkey columns. `SdtsStandard.Version`, the
+  `sdts_version` stamp and every conformance vector's `suite_version` change with it, so a file stamped
+  `sdts_version=0.1.0-draft` no longer compares as current.
+- **The container contract moved to the core package**, namespace `SocialDanceTaggingStandard.Containers`:
+  `ISdtsContainer`, `ISdtsLyrics`, `ISdtsKeyAndGain`, `ISdtsAudioData`, `ISdtsStreamFacts` and their value types,
+  `SdtsRecord`, `SdtsFile`, `InvolvedPerson`, `MusicianCredit`, `PopmRating`, `PopmOwner`, `SdtsAudioRange`,
+  `SdtsStreamFacts`, `Region` and `SdtsUnreadableFileException`. Replace `using SocialDanceTaggingStandard.Id3;` with
+  `using SocialDanceTaggingStandard.Containers;` where only these types are used. `ISdtsId3Tagged` and `Id3Tag` stay
+  in `.Id3`; `SdtsFile.OpenId3` and `EditId3` are now an extension block in `.Id3`, like `OpenMp4`, `OpenOgg`,
+  `OpenFlac` and the `.Files` openers. The protected helpers of `SdtsRecord` take a `TagKey`.
+- **`ISdtsContainer.UserText` is an `ISdtsListSource`** (it was an `ISdtsSource`): `GetValues(TagKey)` and
+  `SetValues(TagKey, IReadOnlyList<string>?)` read and write one value per element, so `"; "` inside a value is kept;
+  `[]` keeps a key present without a value, `null` removes it, and `PresentKeys` lists the present-empty keys that
+  `Keys` leaves out. MP3 writes one `TXXX` with several strings, MP4 one `----` item with one `data` atom per value,
+  Vorbis one field per value. An implementation of `ISdtsContainer` outside the library adds the new members below.
+- `ISdtsContainer` gains `Format`, `Capabilities`, `Ratings`, `SetRating(PopmOwner, int?)`, `OriginalArtists`,
+  `OriginalAlbum`, `OriginalReleaseDate` and `RawEntries`.
+- A value a format cannot hold is refused with `SdtsFieldNotSupportedException` (a `NotSupportedException`, with
+  `Format`, `Field`, `FieldId` and `Reason`) when it is set, before anything changes; the untyped
+  `NotSupportedException` of a comment with a description in MP4 and Vorbis comments, and the `ArgumentException` of a
+  Vorbis field name that cannot be written, are replaced by it. `Save` of WAV and AIFF throws it with
+  `RefusalReason.ReadOnlyFormat`.
+- `MediaMonkeyMirror` chooses its map by `ISdtsContainer.Format`: an Ogg file named `.mp3` mirrors to the Vorbis
+  columns instead of throwing, and a WAV or AIFF file mirrors to the `COMM:Songs-DB_*` frames like an MP3.
+
+### Added
+- **MediaMonkey columns on every container.** `MediaMonkeyColumns.Open(ISdtsContainer)` reads and writes Occasion,
+  Custom1 to Custom10 and Quality by `MmNamedColumns` id: `COMM:Songs-DB_*` and `TXXX:Quality` in ID3 (Occasion also
+  writes its `MusicMatch_Situation` twin), `----:com.apple.iTunes:<NAME>` in MP4, the field `<NAME>` in Vorbis
+  comments. Quality in Vorbis comments has no known home and is refused with `RefusalReason.NoHome`.
+  `MediaMonkeyColumns.KeyOf(column, TagFormat)` names where a column is stored.
+- **Ratings by owner.** `Ratings` lists `OwnedRating` (owner, POPM byte, source); `SetRating` writes ID3
+  `POPM:<owner>` and Vorbis `RATING:<owner>` as a fraction from 0.0 to 1.0. A bare Vorbis `RATING` with a `.` reads as
+  a fraction. MP4 keeps only the `no@email` rating and refuses another owner (`ContainerCapabilities.HasRatingOwners`).
+- **Original release fields.** `original_artist`, `original_album` and `original_release_date` are standard-library
+  fields: ID3 `TOPE`, `TOAL`, `TDOR` (`TORY` read in ID3v2.3), Vorbis `ORIGINALARTIST`, `ORIGINALALBUM`,
+  `ORIGINALDATE` (also reading `ORIGARTIST`, `ORIGALBUM`, `ORIGINALYEAR`, `ORIGYEAR`), MP4
+  `----:com.apple.iTunes:ORIGINAL ARTIST`, `ORIGINAL ALBUM`, `ORIGINAL DATE`, the names MediaMonkey 2024 writes (also
+  reading the names without a space, in any case). MediaMonkey writes the original title into `TOAL`. Vorbis comments
+  also read `UNSYNCEDLYRICS` when `LYRICS` is absent.
+- **Provenance.** `TagFormat`, `SourceKey` (`ForUserText`, `ForComment`, `Id3Frame`, `Mp4Atom`, `Mp4Freeform`,
+  `VorbisField`, `Matches`) and `FieldSources.Of(FieldId, TagFormat)`, generated from `data/fields.yaml`, name where a
+  value is stored. `data/fields.yaml` now names the Vorbis and MP4 homes of `key` and `isrc`; `source_link` has none and
+  says why.
+- **Raw view.** `ISdtsContainer.RawEntries` lists every ID3v2 frame, MP4 `ilst` atom or Vorbis comment field (and the
+  ID3 chunk frames of a FLAC file) in file order, duplicates and empty values kept, with the binary payload of a binary
+  entry and the region it can be written through (`RawTagEntry`, `TagRegion`, `IsPrivate`, `IsUserText`,
+  `IsComment`).
+- `ContainerCapabilities` tells whether a container saves, keeps comment descriptions and keeps ratings of other
+  owners. A file that TagLib# reads as possibly corrupt is not writable, and its `Save` throws
+  `SdtsUnreadableFileException` before anything is written (it was TagLib's `InvalidOperationException`).
+- `RawTagEntry.RegionKey`: the key of `UserText` or `Comments` that a writable raw entry is written through.
+- `ISdtsContainer.StoredGenres`: the genres of the container's own tag, without the ID3v1, APEv2 or RIFF INFO genres
+  that `Genres` falls back to in an ID3 container.
+- `ISdtsContainer.TrackNumber` and `DiscNumber`, read-only: the number before the total of ID3 `TRCK`/`TPOS`, MP4
+  `trkn`/`disk` and Vorbis `TRACKNUMBER`/`DISCNUMBER`; null when absent or 0.
+- `dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests`: a consumer of the core, `.Files` and `.MediaMonkey`
+  only, whose tests run on MP3, M4A, FLAC and Opus and whose metadata names no binding type.
+
+### Fixed
+- **Saving keeps what it did not change.** An MP3 whose tag is stored as ID3v2.4 writes every unchanged frame back
+  byte for byte, now also `APIC`, `POPM`, `UFID`, `GEOB`, `PCNT` and unknown frames; the tag is still saved as
+  ID3v2.4, so a file stored as ID3v2.3 is rewritten. A Vorbis comment keeps the spelling of its field names, its empty
+  fields and its vendor string; an Ogg file keeps the comment packet, while TagLib may lay out the header pages anew.
+- Saving an MP3 through `Id3File` no longer appends an ID3v1 tag (or any tag) behind the audio of a file that had
+  none; TagLib# 2.3.0 creates an ID3v1 tag in memory when it opens an MPEG file. An ID3v1 or APEv2 tag on disk stays
+  byte for byte.
+- The raw view of an MP3 gives the URL of a `WXXX` frame and the stored body as `Binary`, and the next save writes
+  the frame back unchanged; TagLib# lost its description and URL once it parsed the frame.
+- `UserText.SetValues(key, null)` and `SetValues(key, [])` remove a Vorbis field present only with empty values, and
+  setting `Lyrics` to null removes an empty `UNSYNCEDLYRICS`.
+- MP4 freeform items keep an empty value in a list as an empty `data` atom; a list of only empty values is refused
+  with `SdtsFieldNotSupportedException` (`ValueNotRepresentable`), since it would read back as no values. A key reads
+  an item named in another case when none has the exact name, and a write replaces every case variant with one item of
+  the given name. Before, a variant in another case was a separate key and was left beside the written item.
+- A FLAC file whose tags are only in an ID3v2 tag in front of the stream seeds the Vorbis comments also with the
+  original artist, album and release date and with every rating that has an owner.
+- `MediaMonkeyColumns` reads an ID3 column from a `COMM:Songs-DB_*` frame of any language, preferring the first
+  non-empty one; a write leaves one frame of the description, in the language `XXX`.
+
+## [0.3.0-beta.4] - 2026-12-18
+
+### Changed
+- **Fragmented MP4 is writable.** `Mp4File.Save` no longer throws `NotSupportedException` for a fragmented file. When the
+  movie box changes size, it moves every absolute offset that TagLib leaves behind: the `base_data_offset` of each `tfhd`
+  and the `moof_offset` of each `tfra` entry. A `moof_offset` moves by the shift of the top-level box it points into, a
+  `base_data_offset` by the shift of the box its data lies in (the base plus the `trun` data offset). A file whose
+  offsets a save could not keep is refused before anything is written: `SdtsUnreadableFileException` for boxes or
+  offsets that do not fit the file, `NotSupportedException` for more or fewer than one movie box, a `sidx` before it, an
+  offset or fragment data in it, the data of one track fragment on both sides of it, or a tag list in a `udta` outside
+  it. A 32-bit `tfra` offset that cannot hold its moved value undoes the save and throws `NotSupportedException`, the
+  file as it was. `InvalidOperationException` means that TagLib changed a top-level box other than the movie box: the
+  tags are written and the fragment offsets are not; no layout that passes the checks is known to reach it with
+  TagLib# 2.3.0. `Save` holds the file exclusively from the read of the offsets to the last write.
+  `FindAudioRange` stays null for a fragmented file.
+- The docs of the openers and of `ISdtsAudioData` say which lock makes an open throw `IOException`: on Windows another
+  handle with write access or without read sharing, on Linux and macOS only an exclusive one (`FileShare.None`).
+
+## [0.3.0-beta.3] - 2026-12-18
+
+### Added
+- **Audio range and audio digest.** `ISdtsAudioData` (`FindAudioRange()`, `OpenAudio()`) and `SdtsAudioRange` in
+  `SocialDanceTaggingStandard.Id3`, implemented by `Id3File`, `Mp4File` and `VorbisCommentFile` (`OggFile`, `FlacFile`):
+  the byte range of the audio without tags and a read-only stream of it. `SdtsAudioDigest.Compute(ISdtsContainer)` in
+  `SocialDanceTaggingStandard.Files` returns a SHA-256 digest that a tag-only change leaves unchanged: `sha256:` over the
+  audio range of MP3, MP4 and FLAC, `sha256-packets:` over the audio packets of Ogg (Opus and Vorbis), because a writer
+  renumbers Ogg pages on a tag change. `ComputeWhole` and `ComputeSampled` (`sha256-sampled:`, for an uncompressed range
+  over 16 MiB) serve a consumer's own containers. The result is null when the audio cannot be told apart from the
+  metadata. An MP3 without any tag is all audio, so its digest covers the whole file and stays the same after a first
+  save adds tags. A `sha256:` value on an Ogg file is the older form over the audio pages (`ComputeWhole` over
+  `FindAudioRange()`), which a tag change can alter; a consumer checks it that way and replaces it with the
+  `sha256-packets:` value. A FLAC file's trailing APEv2, ID3v2 and ID3v1 tags are found in any order and number, as
+  TagLib finds them, and an APEv2 tag in front of the stream is skipped like an ID3v2 tag.
+- The private frames `TXXX:FS_AUDIO_HASH` (the audio digest) and `TXXX:FS_DUPLICATE_GROUP` (duplicate grouping) in the
+  catalog of private frames.
+- **WAV and AIFF, read-only.** `WavFile` and `AiffFile` in `SocialDanceTaggingStandard.Id3` open `.wav` and `.aif`/`.aiff`
+  files, and `AudioFileFormats.Default` opens them by extension. They read the tag of the ID3 chunk (`id3 `, `ID3 ` or
+  `ID32`); in WAV, a field the chunk leaves empty falls back to the RIFF `INFO` list (`WavFile.Info`, `RiffInfo`,
+  `RiffInfoId`). An ID3v2.2 or ID3v2.3 chunk is read with its legacy text restored, so "AC/DC" stays one artist.
+  Duration, sample rate and bitrate come from the `fmt ` or `COMM` chunk; a missing one leaves them 0. A missing, empty or
+  cut-short `data` or `SSND` chunk leaves the audio range null, but the file opens. A set changes only memory, and `Save`
+  throws `NotSupportedException`. `SdtsAudioDigest.Compute` hashes the WAV `data` payload as `sha256-data:` (or
+  `sha256-data-sampled:` over 16 MiB, constants `DataPrefix` and `DataSampledPrefix`) and the AIFF sound data as
+  `sha256:` (or `sha256-sampled:`).
+- **Format descriptor.** `AudioFileFormat` with the factories `ReadWrite` and `ReadOnly` (each with an optional tags-only
+  opener), `AudioFileFormats.With(extensions, AudioFileFormat)` and `AudioFileFormats.TryGet`. `Edit` refuses a read-only
+  format with `NotSupportedException` before it opens the file.
+- **Tolerant open.** `AudioFileFormats.Load(file, parseBudget)` and `LoadTagsOnly` return an `AudioOpenResult`: `Opened`,
+  `Unsupported`, `Missing`, `Damaged` (with the `SdtsUnreadableFileException`) or `TimedOut` (the parse goes on in the
+  background; `Abandoned` completes when it ends and never faults). A locked or denied file still throws its
+  `IOException` or `UnauthorizedAccessException`, because a retry can succeed. `Timeout.InfiniteTimeSpan` parses on the
+  calling thread.
+- **Tags-only open.** `OpenTagsOnly` on `Id3File`, `WavFile`, `AiffFile`, `Mp4File`, `FlacFile`, `OggFile`,
+  `AudioFileFormat` and `AudioFileFormats` reads and saves the tags without parsing the audio; duration, bitrate, sample
+  rate and codec are then unknown.
+- **`SdtsUnreadableFileException`** (`File`, the TagLib exception as `InnerException`) in `SocialDanceTaggingStandard.Id3`.
+  It derives from `Exception`, not `IOException`, so that a retry handler does not retry a damaged file.
+- **Stream facts.** `ISdtsStreamFacts.StreamFacts` (`SdtsStreamFacts`: `SdtsAudioCodec`, `SdtsAudioContainer`, channels,
+  bits per sample of a lossless codec, `CodecDescription`) on every container. MP4 tells AAC, MP3 and ALAC by the sample
+  entry and its `esds` object type; WAV tells PCM and IEEE float, also inside `WAVE_FORMAT_EXTENSIBLE`; a codec it cannot
+  tell is `Unknown`. The wording of `CodecDescription` is TagLib's and may change.
+- **Key, lyrics and ReplayGain.** `ISdtsKeyAndGain` (`InitialKey`, `ReplayGainTrackGain`) and `ISdtsLyrics` (`Lyrics`) on
+  every container: ID3 `TKEY`, `USLT` and `TXXX:REPLAYGAIN_TRACK_GAIN`; Vorbis `INITIALKEY`, `LYRICS` and
+  `REPLAYGAIN_TRACK_GAIN`; MP4 `----:com.apple.iTunes:initialkey`, `©lyr` and the `REPLAYGAIN_TRACK_GAIN` freeform atom.
+  The ReplayGain name and the MP4 key name match in any case. A FLAC file reads a value its Vorbis comments lack from its
+  ID3 tag, field by field. `ReplayGainTrackGain` is a `Decibels` value (new in the core package: `TryParse` reads the
+  invariant culture with an optional `dB` suffix; `ToString` gives `-6.50 dB`); a first value that does not parse reads
+  as null. `VorbisCommentFile.CommentOrDescription` falls back from `COMMENT` to `DESCRIPTION`.
+- **ID3 frames without TagLib.** `Id3Tag` lists, reads, writes, copies and removes the frames of an ID3v2 tag: text
+  frames, `TXXX`, `COMM`, `USLT`, `PRIV` and `POPM` (`Id3Frame` and its sealed subclasses, `Id3TextEncoding`,
+  `Id3PrivateOwner`), plus the taxonomy accessors of `Id3TaxonomyExtensions` as members. `ISdtsId3Tagged.Id3Tag` gives it
+  for `Id3File`, `WavFile`, `AiffFile` (null without an ID3 chunk) and `FlacFile` (null without an ID3v2 tag).
+  `Id3Tag.CreateDetached()` makes an empty ID3v2.4 tag. `Id3UserTextSource` and `Id3CommentSource.Over` also take an
+  `Id3Tag`. A consumer needs no TagLibSharp reference for any of it.
+- `Id3Frames.TKEY`, `Id3Frames.TDRC` and `Id3Frames.TSRC`, generated from the standard-library fields of
+  `data/fields.yaml`.
+- `ISdtsKeyedSource.Keys` in the core package lists the keys of a user-text source in file order; the TXXX source of an
+  MP3, the freeform source of an MP4 file and the field source of an Ogg or FLAC file implement it.
+- `Mp4File.IsFragmented` tells before a `Save` that the file is fragmented and cannot be written.
+- `MmNamedColumns.Custom8` and `MmNamedColumns.Custom10`: every MediaMonkey comment column has a name, also when it is not
+  mirrored.
+
+### Changed
+- **Breaking:** the constructors of `Id3File`, `Mp4File`, `OggFile` and `FlacFile`, and `AudioFileFormats.Open` and
+  `SdtsFile.Open`, throw `SdtsUnreadableFileException` where they threw TagLib's `CorruptFileException`,
+  `UnsupportedFormatException` or `EndOfStreamException`, which is now its `InnerException`. A catch of a TagLib
+  exception no longer runs.
+- **Breaking:** `Id3File` sets the tag version to 4 when it opens a file, so `Save` writes an ID3v2.3 tag as ID3v2.4.
+  A host that sets TagLib's `Id3v2.Tag.ForceDefaultVersion` overrides this, and with ID3v2.3 the `TMCL` credits are lost.
+- `AudioFileFormats.Default` supports `.wav`, `.aif` and `.aiff`; `Supports` and `Open` accepted none of them before.
+  `Edit` and `SdtsFile.Edit` on them throw `NotSupportedException` without opening the file. A consumer that registered
+  its own WAV or AIFF format with `With` keeps it. A WAV digest of the built-in container starts with `sha256-data:`
+  and does not equal a `sha256:` or `sha256-sampled:` value a consumer computed over its own WAV range; an AIFF digest
+  covers the same bytes as before.
+- ID3 text is written with one encoding rule: an SDTS writer keeps a frame's encoding while the new text fits it and
+  writes UTF-8 otherwise; a new frame is UTF-8. The `Title`, `Album`, `Grouping`, `Year` and `Bpm` setters and the `TXXX`
+  and `COMM` sources no longer force UTF-8 on a Latin-1 frame.
+- A save through `Id3File`, `FlacFile` or `SaveKeepingMusicianCredits` widens a Latin-1 frame whose text no longer fits
+  to UTF-8, also one edited through the TagLib `Tag` (text, `TXXX`, `COMM`, `USLT`, `SYLT`, `USER`, `APIC`, `GEOB`);
+  before, the letters became `?`. `WXXX` is left as it is, because TagLib# 2.3.0 loses its URL once its fields are read.
+- A save writes every stored ID3v2.4 frame whose value did not change back byte for byte (text frames, `TXXX`, `COMM`,
+  `USLT`, `PRIV`), when the tag on disk is ID3v2.4 without tag-level unsynchronisation. A frame of size 0 or one that
+  cannot be parsed no longer makes the save throw; it is rendered from the tag, or dropped at size 0, as TagLib does.
+- An MP3's `Title`, `Artists`, `Album`, `Year`, `Comment` and `Genres` fall back to an APE tag, then to ID3v1, when the
+  ID3v2 value is empty, as TagLib's combined tag reads them. Once set, even to null, such a field reads only ID3v2.
+  The fallback tags are never written.
+- `SetCanonicalComment` keeps an existing empty-description `XXX` comment frame in place instead of replacing it.
+- A `Year` above 9999 removes `TDRC`.
+- Frame handles and the `Tag` stay valid after `Save`.
+- A FLAC file with only an ID3 tag copies `TKEY` to `INITIALKEY` and `USLT` to `LYRICS` when it is saved.
+- An MP4 `initialkey` atom is matched in any case; setting the key collapses `INITIALKEY` and `initialkey` atoms into one
+  `initialkey`.
+
 ## [0.2.0-beta.2] - 2026-12-14
 
 ### Changed

@@ -94,7 +94,7 @@ vocabulary:
         display: { code: BBR, emoji: "🎺", color: "#C0392B" }
   remove_terms: { genre: [reggaeton] }
   add_aliases:  { genre: { Swing: [My Swing] }, dances: { Lindy Hop: [Jitterbug] } }
-  remove_aliases: { dances: ["#BLB"] }
+  remove_aliases: { dances: [BLB] }
   rename:  { dances: [ { term: Balboa, label: "Bal" } ] }     # DISPLAY ONLY; canonical "Balboa" unchanged + auto-aliased
   re_grade: { genre: [ { term: Vocal Jazz, attribute: dance_relevance, value: low } ] }
 

@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.TestKit;
 using Xunit;
@@ -159,7 +160,7 @@ public sealed class LegacyId3TextTests : IDisposable
         Exception? expected = Record.Exception(() => TagLib.File.Create(file.FullName).Dispose());
         Exception? actual = Record.Exception(() => new Id3File(file).Dispose());
 
-        Assert.Equal(expected?.GetType(), actual?.GetType());
+        Assert.Equal(expected?.GetType(), actual is SdtsUnreadableFileException unreadable ? unreadable.InnerException?.GetType() : actual?.GetType());
     }
 
     private static void Retitle(FileInfo file)

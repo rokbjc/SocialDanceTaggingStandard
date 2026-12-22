@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.1.0-draft",
+  "suite_version": "0.3.0-draft",
   "doc": "../../../docs/standard/profile.md",
   "comment": "Personal Profile resolution-semantics vectors (profile.md §9, the one normative obligation). Each case builds a profile from `profile`, then runs one `kind`: 'project' (read-time IngestMapper.Project, expect exact per-dimension output), 'validate' (ProfileValidator, expect error/warning substrings), or 'hash' (resolve a term, assert StableHash(term.canonical) == StableHash(hash_of), proving the hashed value is the bare canonical, never the user- id or a display label). Display is never hashed and never asserted by a 'project' case. Resolved against the default baseline vocabulary (swing + blues packs).",
   "cases": [

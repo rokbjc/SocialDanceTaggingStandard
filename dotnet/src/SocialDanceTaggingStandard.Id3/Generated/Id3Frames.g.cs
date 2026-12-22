@@ -50,4 +50,12 @@ public static class Id3Frames
     public static readonly Id3FrameId TIPL = new("TIPL");
     /// <summary>ID3 standard frame <c>TMCL</c>, Musician Credits List.</summary>
     public static readonly Id3FrameId TMCL = new("TMCL");
+    /// <summary>ID3 standard frame <c>TKEY</c>, home of the <see cref="SocialDanceTaggingStandard.FieldIds.Key"/> standard-library field (Key).</summary>
+    public static readonly Id3FrameId TKEY = new("TKEY");
+    /// <summary>ID3 standard frame <c>TDRC</c>, home of the <see cref="SocialDanceTaggingStandard.FieldIds.Year"/> standard-library field (Year).</summary>
+    public static readonly Id3FrameId TDRC = new("TDRC");
+    /// <summary>ID3 standard frame <c>TSRC</c>, home of the <see cref="SocialDanceTaggingStandard.FieldIds.Isrc"/> standard-library field (ISRC).</summary>
+    public static readonly Id3FrameId TSRC = new("TSRC");
+    /// <summary>ID3 frame <c>TORY</c>, read as the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate"/> standard-library field (Original Release Date); a writer uses <c>TDOR</c>.</summary>
+    public static readonly Id3FrameId TORY = new("TORY");
 }

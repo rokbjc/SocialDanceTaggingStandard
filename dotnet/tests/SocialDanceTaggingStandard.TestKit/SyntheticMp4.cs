@@ -12,6 +12,11 @@ public static class SyntheticMp4
     private const int ChunkTableHeaderLength = 8;
     private const uint TextFlag = 1;
     private const uint TicksPerSecond = 1000;
+    private const uint SampleRate = 44_100;
+    private const byte EsDescriptorTag = 0x03;
+    private const byte DecoderConfigTag = 0x04;
+    private const byte DecoderSpecificTag = 0x05;
+    private const byte AudioStreamType = 0x15;
 
     public static readonly TimeSpan Duration = TimeSpan.FromSeconds(2);
 
@@ -20,25 +25,51 @@ public static class SyntheticMp4
     /// <summary>Writes ftyp, moov, optional boxes and mdat, with <c>stco</c> pointing at <see cref="Audio"/>.</summary>
     public static void Write(FileInfo file, byte[][] movieBoxes, byte[][] trackBoxes, byte[][] boxesBeforeAudio)
     {
-        byte[] Movie(uint audioOffset) => Box("moov",
+        byte[] type = FileType();
+        int audioStart = type.Length + Movie(0, movieBoxes, trackBoxes).Length + boxesBeforeAudio.Sum(box => box.Length) + HeaderLength;
+        byte[] content =
         [
-            Box("mvhd", [.. new byte[12], .. UInt(TicksPerSecond), .. UInt((uint)Duration.TotalSeconds * TicksPerSecond), .. new byte[80]]),
-            Box("trak",
-            [
-                Box("mdia", [Box("minf", [Box("stbl", [Box("stco", [.. UInt(0), .. UInt(1), .. UInt(audioOffset)])])])]),
-                .. trackBoxes,
-            ]),
-            .. movieBoxes,
-        ]);
-
-        byte[] type = Box("ftyp", Encoding.ASCII.GetBytes("M4A \0\0\0\0"));
-        int audioStart = type.Length + Movie(0).Length + boxesBeforeAudio.Sum(box => box.Length) + HeaderLength;
-        byte[] content = [.. type, .. Movie((uint)audioStart), .. boxesBeforeAudio.SelectMany(box => box), .. Box("mdat", Audio)];
+            .. type, .. Movie((uint)audioStart, movieBoxes, trackBoxes), .. boxesBeforeAudio.SelectMany(box => box), .. Box("mdat", Audio),
+        ];
         File.WriteAllBytes(file.FullName, content);
     }
 
     public static void Write(FileInfo file, params byte[][] items) =>
         Write(file, items.Length == 0 ? [] : [UserData(items)], [], []);
+
+    /// <summary>Writes ftyp, mdat and then moov, the layout of a file that is not optimized for streaming.</summary>
+    public static void WriteMovieLast(FileInfo file, params byte[][] items)
+    {
+        byte[] type = FileType();
+        byte[] movie = Movie((uint)(type.Length + HeaderLength), items.Length == 0 ? [] : [UserData(items)], []);
+        File.WriteAllBytes(file.FullName, [.. type, .. Box("mdat", Audio), .. movie]);
+    }
+
+    /// <summary>Writes a file whose track has a sound handler and <paramref name="sampleEntry"/> as its only sample
+    /// description.</summary>
+    public static void WriteSound(FileInfo file, byte[] sampleEntry)
+    {
+        byte[][] media = [Box("hdlr", [.. UInt(0), .. UInt(0), .. Encoding.ASCII.GetBytes("soun"), .. new byte[13]])];
+        byte[][] sampleTable = [Box("stsd", [.. UInt(0), .. UInt(1), .. sampleEntry])];
+        byte[] type = FileType();
+        int audioStart = type.Length + Movie(0, [], [], media, sampleTable).Length + HeaderLength;
+        File.WriteAllBytes(file.FullName, [.. type, .. Movie((uint)audioStart, [], [], media, sampleTable), .. Box("mdat", Audio)]);
+    }
+
+    /// <summary>An audio sample entry at 44.1 kHz, for example <c>mp4a</c> or <c>alac</c>.</summary>
+    public static byte[] SoundSampleEntry(string type, ushort channels, ushort bitsPerSample, params byte[][] children) => Box(type,
+    [
+        .. new byte[6], .. UShort(1), .. new byte[8], .. UShort(channels), .. UShort(bitsPerSample), .. new byte[4],
+        .. UInt((uint)SampleRate << 16), .. children.SelectMany(child => child),
+    ]);
+
+    /// <summary>An <c>esds</c> box whose decoder configuration names <paramref name="objectType"/>.</summary>
+    public static byte[] ElementaryStreamDescriptor(byte objectType) => Box("esds",
+    [
+        .. UInt(0), EsDescriptorTag, 22, 0, 1, 0,
+        DecoderConfigTag, 13, objectType, AudioStreamType, 0, 0, 0, .. UInt(0), .. UInt(0),
+        DecoderSpecificTag, 2, 0x12, 0x10,
+    ]);
 
     public static byte[] UserData(params byte[][] items) =>
         Box("udta", [Box("meta", [.. UInt(0), .. Box("hdlr", new byte[25]), .. Box("ilst", items)])]);
@@ -101,6 +132,21 @@ public static class SyntheticMp4
         return content[offset..(offset + Audio.Length)];
     }
 
+    private static byte[] FileType() => Box("ftyp", Encoding.ASCII.GetBytes("M4A \0\0\0\0"));
+
+    private static byte[] Movie(uint audioOffset, byte[][] movieBoxes, byte[][] trackBoxes) => Movie(audioOffset, movieBoxes, trackBoxes, [], []);
+
+    private static byte[] Movie(uint audioOffset, byte[][] movieBoxes, byte[][] trackBoxes, byte[][] mediaBoxes, byte[][] sampleTableBoxes) => Box("moov",
+    [
+        Box("mvhd", [.. new byte[12], .. UInt(TicksPerSecond), .. UInt((uint)Duration.TotalSeconds * TicksPerSecond), .. new byte[80]]),
+        Box("trak",
+        [
+            Box("mdia", [.. mediaBoxes, Box("minf", [Box("stbl", [.. sampleTableBoxes, Box("stco", [.. UInt(0), .. UInt(1), .. UInt(audioOffset)])])])]),
+            .. trackBoxes,
+        ]),
+        .. movieBoxes,
+    ]);
+
     private static IReadOnlyList<(string Type, byte[] Payload)> Children(byte[] content)
     {
         var boxes = new List<(string, byte[])>();
@@ -120,6 +166,13 @@ public static class SyntheticMp4
 
     private static IReadOnlyList<string> TextsOf(byte[] item) =>
         [.. Children(item).Where(box => box.Type == "data").Select(box => Encoding.UTF8.GetString(box.Payload[DataHeaderLength..]))];
+
+    private static byte[] UShort(ushort value)
+    {
+        byte[] bytes = new byte[sizeof(ushort)];
+        BinaryPrimitives.WriteUInt16BigEndian(bytes, value);
+        return bytes;
+    }
 
     private static byte[] UInt(uint value)
     {

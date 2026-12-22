@@ -1,4 +1,316 @@
 #nullable enable
+SocialDanceTaggingStandard.Containers.ContainerCapabilities
+SocialDanceTaggingStandard.Containers.ContainerCapabilities.<Clone>$() -> SocialDanceTaggingStandard.Containers.ContainerCapabilities!
+SocialDanceTaggingStandard.Containers.ContainerCapabilities.Equals(SocialDanceTaggingStandard.Containers.ContainerCapabilities? other) -> bool
+SocialDanceTaggingStandard.Containers.ContainerCapabilities.Format.get -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.ContainerCapabilities.HasCommentDescriptions.get -> bool
+SocialDanceTaggingStandard.Containers.ContainerCapabilities.HasRatingOwners.get -> bool
+SocialDanceTaggingStandard.Containers.ContainerCapabilities.IsWritable.get -> bool
+SocialDanceTaggingStandard.Containers.FieldSources
+SocialDanceTaggingStandard.Containers.ISdtsAudioData
+SocialDanceTaggingStandard.Containers.ISdtsAudioData.FindAudioRange() -> SocialDanceTaggingStandard.Containers.SdtsAudioRange?
+SocialDanceTaggingStandard.Containers.ISdtsAudioData.OpenAudio() -> System.IO.Stream?
+SocialDanceTaggingStandard.Containers.ISdtsContainer
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Album.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Album.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.AlbumArtists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.AlbumArtists.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Artists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Artists.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.AudioBitrate.get -> int
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Bpm.get -> int?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Bpm.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Capabilities.get -> SocialDanceTaggingStandard.Containers.ContainerCapabilities!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Comment.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Comment.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Comments.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Composers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Composers.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.DiscNumber.get -> int?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Duration.get -> System.TimeSpan
+SocialDanceTaggingStandard.Containers.ISdtsContainer.File.get -> System.IO.FileInfo?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Format.get -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Genres.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Genres.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Grouping.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Grouping.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.InvolvedPeople.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.InvolvedPerson>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.InvolvedPeople.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Labels.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Labels.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.LyricLanguages.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.LyricLanguages.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Lyricists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Lyricists.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Moods.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Moods.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.MusicianCredits.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.MusicianCredit>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.MusicianCredits.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.OriginalAlbum.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.OriginalAlbum.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.OriginalArtists.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.OriginalArtists.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.OriginalReleaseDate.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.OriginalReleaseDate.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Rating.get -> int?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Rating.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Ratings.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.OwnedRating>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.RawEntries.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.RawTagEntry!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.SampleRate.get -> int
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Save() -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.SetRating(SocialDanceTaggingStandard.Containers.PopmOwner owner, int? popmByte) -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.StoredGenres.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Title.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Title.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsContainer.TrackNumber.get -> int?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.UserText.get -> SocialDanceTaggingStandard.Sync.ISdtsListSource!
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Year.get -> int?
+SocialDanceTaggingStandard.Containers.ISdtsContainer.Year.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsKeyAndGain
+SocialDanceTaggingStandard.Containers.ISdtsKeyAndGain.InitialKey.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsKeyAndGain.InitialKey.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsKeyAndGain.ReplayGainTrackGain.get -> SocialDanceTaggingStandard.Decibels?
+SocialDanceTaggingStandard.Containers.ISdtsLyrics
+SocialDanceTaggingStandard.Containers.ISdtsLyrics.Lyrics.get -> string?
+SocialDanceTaggingStandard.Containers.ISdtsLyrics.Lyrics.set -> void
+SocialDanceTaggingStandard.Containers.ISdtsStreamFacts
+SocialDanceTaggingStandard.Containers.ISdtsStreamFacts.StreamFacts.get -> SocialDanceTaggingStandard.Containers.SdtsStreamFacts!
+SocialDanceTaggingStandard.Containers.InvolvedPerson
+SocialDanceTaggingStandard.Containers.InvolvedPerson.Deconstruct(out string! Role, out string! Name) -> void
+SocialDanceTaggingStandard.Containers.InvolvedPerson.Equals(SocialDanceTaggingStandard.Containers.InvolvedPerson other) -> bool
+SocialDanceTaggingStandard.Containers.InvolvedPerson.InvolvedPerson() -> void
+SocialDanceTaggingStandard.Containers.InvolvedPerson.InvolvedPerson(string! Role, string! Name) -> void
+SocialDanceTaggingStandard.Containers.InvolvedPerson.Name.get -> string!
+SocialDanceTaggingStandard.Containers.InvolvedPerson.Name.init -> void
+SocialDanceTaggingStandard.Containers.InvolvedPerson.Role.get -> string!
+SocialDanceTaggingStandard.Containers.InvolvedPerson.Role.init -> void
+SocialDanceTaggingStandard.Containers.MusicianCredit
+SocialDanceTaggingStandard.Containers.MusicianCredit.Deconstruct(out string! Instrument, out string! Name) -> void
+SocialDanceTaggingStandard.Containers.MusicianCredit.Equals(SocialDanceTaggingStandard.Containers.MusicianCredit other) -> bool
+SocialDanceTaggingStandard.Containers.MusicianCredit.Instrument.get -> string!
+SocialDanceTaggingStandard.Containers.MusicianCredit.Instrument.init -> void
+SocialDanceTaggingStandard.Containers.MusicianCredit.MusicianCredit() -> void
+SocialDanceTaggingStandard.Containers.MusicianCredit.MusicianCredit(string! Instrument, string! Name) -> void
+SocialDanceTaggingStandard.Containers.MusicianCredit.Name.get -> string!
+SocialDanceTaggingStandard.Containers.MusicianCredit.Name.init -> void
+SocialDanceTaggingStandard.Containers.OwnedRating
+SocialDanceTaggingStandard.Containers.OwnedRating.Deconstruct(out SocialDanceTaggingStandard.Containers.PopmOwner Owner, out int PopmByte, out SocialDanceTaggingStandard.Containers.SourceKey Source) -> void
+SocialDanceTaggingStandard.Containers.OwnedRating.Equals(SocialDanceTaggingStandard.Containers.OwnedRating other) -> bool
+SocialDanceTaggingStandard.Containers.OwnedRating.OwnedRating() -> void
+SocialDanceTaggingStandard.Containers.OwnedRating.OwnedRating(SocialDanceTaggingStandard.Containers.PopmOwner Owner, int PopmByte, SocialDanceTaggingStandard.Containers.SourceKey Source) -> void
+SocialDanceTaggingStandard.Containers.OwnedRating.Owner.get -> SocialDanceTaggingStandard.Containers.PopmOwner
+SocialDanceTaggingStandard.Containers.OwnedRating.Owner.init -> void
+SocialDanceTaggingStandard.Containers.OwnedRating.PopmByte.get -> int
+SocialDanceTaggingStandard.Containers.OwnedRating.PopmByte.init -> void
+SocialDanceTaggingStandard.Containers.OwnedRating.Source.get -> SocialDanceTaggingStandard.Containers.SourceKey
+SocialDanceTaggingStandard.Containers.OwnedRating.Source.init -> void
+SocialDanceTaggingStandard.Containers.PopmOwner
+SocialDanceTaggingStandard.Containers.PopmOwner.Deconstruct(out string! Value) -> void
+SocialDanceTaggingStandard.Containers.PopmOwner.Equals(SocialDanceTaggingStandard.Containers.PopmOwner other) -> bool
+SocialDanceTaggingStandard.Containers.PopmOwner.PopmOwner() -> void
+SocialDanceTaggingStandard.Containers.PopmOwner.PopmOwner(string! Value) -> void
+SocialDanceTaggingStandard.Containers.PopmOwner.Value.get -> string!
+SocialDanceTaggingStandard.Containers.PopmOwner.Value.init -> void
+SocialDanceTaggingStandard.Containers.PopmRating
+SocialDanceTaggingStandard.Containers.RawTagEntry
+SocialDanceTaggingStandard.Containers.RawTagEntry.<Clone>$() -> SocialDanceTaggingStandard.Containers.RawTagEntry!
+SocialDanceTaggingStandard.Containers.RawTagEntry.Binary.get -> System.ReadOnlyMemory<byte>?
+SocialDanceTaggingStandard.Containers.RawTagEntry.Binary.init -> void
+SocialDanceTaggingStandard.Containers.RawTagEntry.Deconstruct(out SocialDanceTaggingStandard.Containers.SourceKey Key, out System.Collections.Immutable.ImmutableArray<string!> Values, out System.ReadOnlyMemory<byte>? Binary, out SocialDanceTaggingStandard.Containers.TagRegion WritableRegion) -> void
+SocialDanceTaggingStandard.Containers.RawTagEntry.Equals(SocialDanceTaggingStandard.Containers.RawTagEntry? other) -> bool
+SocialDanceTaggingStandard.Containers.RawTagEntry.IsComment(SocialDanceTaggingStandard.TagKey key) -> bool
+SocialDanceTaggingStandard.Containers.RawTagEntry.IsPrivate(string! owner) -> bool
+SocialDanceTaggingStandard.Containers.RawTagEntry.IsUserText(SocialDanceTaggingStandard.TagKey key) -> bool
+SocialDanceTaggingStandard.Containers.RawTagEntry.Key.get -> SocialDanceTaggingStandard.Containers.SourceKey
+SocialDanceTaggingStandard.Containers.RawTagEntry.Key.init -> void
+SocialDanceTaggingStandard.Containers.RawTagEntry.RawTagEntry(SocialDanceTaggingStandard.Containers.SourceKey Key, System.Collections.Immutable.ImmutableArray<string!> Values, System.ReadOnlyMemory<byte>? Binary, SocialDanceTaggingStandard.Containers.TagRegion WritableRegion) -> void
+SocialDanceTaggingStandard.Containers.RawTagEntry.RegionKey.get -> SocialDanceTaggingStandard.TagKey?
+SocialDanceTaggingStandard.Containers.RawTagEntry.Values.get -> System.Collections.Immutable.ImmutableArray<string!>
+SocialDanceTaggingStandard.Containers.RawTagEntry.Values.init -> void
+SocialDanceTaggingStandard.Containers.RawTagEntry.WritableRegion.get -> SocialDanceTaggingStandard.Containers.TagRegion
+SocialDanceTaggingStandard.Containers.RawTagEntry.WritableRegion.init -> void
+SocialDanceTaggingStandard.Containers.RefusalReason
+SocialDanceTaggingStandard.Containers.RefusalReason.KeyNotRepresentable = 3 -> SocialDanceTaggingStandard.Containers.RefusalReason
+SocialDanceTaggingStandard.Containers.RefusalReason.NoHome = 1 -> SocialDanceTaggingStandard.Containers.RefusalReason
+SocialDanceTaggingStandard.Containers.RefusalReason.ReadOnlyFormat = 2 -> SocialDanceTaggingStandard.Containers.RefusalReason
+SocialDanceTaggingStandard.Containers.RefusalReason.ValueNotRepresentable = 4 -> SocialDanceTaggingStandard.Containers.RefusalReason
+SocialDanceTaggingStandard.Containers.Region
+SocialDanceTaggingStandard.Containers.Region.Deconstruct(out int StartMs, out int EndMs, out SocialDanceTaggingStandard.Containers.RegionKind Kind) -> void
+SocialDanceTaggingStandard.Containers.Region.EndMs.get -> int
+SocialDanceTaggingStandard.Containers.Region.EndMs.init -> void
+SocialDanceTaggingStandard.Containers.Region.Equals(SocialDanceTaggingStandard.Containers.Region other) -> bool
+SocialDanceTaggingStandard.Containers.Region.Kind.get -> SocialDanceTaggingStandard.Containers.RegionKind
+SocialDanceTaggingStandard.Containers.Region.Kind.init -> void
+SocialDanceTaggingStandard.Containers.Region.Region() -> void
+SocialDanceTaggingStandard.Containers.Region.Region(int StartMs, int EndMs, SocialDanceTaggingStandard.Containers.RegionKind Kind) -> void
+SocialDanceTaggingStandard.Containers.Region.StartMs.get -> int
+SocialDanceTaggingStandard.Containers.Region.StartMs.init -> void
+SocialDanceTaggingStandard.Containers.RegionKind
+SocialDanceTaggingStandard.Containers.RegionKind.MusicBoundary = 2 -> SocialDanceTaggingStandard.Containers.RegionKind
+SocialDanceTaggingStandard.Containers.RegionKind.Silence = 0 -> SocialDanceTaggingStandard.Containers.RegionKind
+SocialDanceTaggingStandard.Containers.RegionKind.Speech = 1 -> SocialDanceTaggingStandard.Containers.RegionKind
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Aac = 2 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Alac = 3 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Flac = 4 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.IeeeFloat = 8 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Mp3 = 1 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Opus = 6 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Pcm = 7 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Unknown = 0 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioCodec.Vorbis = 5 -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.Aiff = 6 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.Flac = 4 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.Mp4 = 2 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.MpegAudio = 1 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.Ogg = 3 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.Unknown = 0 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioContainer.Wav = 5 -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsAudioRange
+SocialDanceTaggingStandard.Containers.SdtsAudioRange.End.get -> long
+SocialDanceTaggingStandard.Containers.SdtsAudioRange.Equals(SocialDanceTaggingStandard.Containers.SdtsAudioRange other) -> bool
+SocialDanceTaggingStandard.Containers.SdtsAudioRange.Length.get -> long
+SocialDanceTaggingStandard.Containers.SdtsAudioRange.SdtsAudioRange() -> void
+SocialDanceTaggingStandard.Containers.SdtsAudioRange.SdtsAudioRange(long start, long end) -> void
+SocialDanceTaggingStandard.Containers.SdtsAudioRange.Start.get -> long
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.Field.get -> string!
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.FieldId.get -> SocialDanceTaggingStandard.FieldId?
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.Format.get -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.Reason.get -> SocialDanceTaggingStandard.Containers.RefusalReason
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.SdtsFieldNotSupportedException(SocialDanceTaggingStandard.Containers.TagFormat format, SocialDanceTaggingStandard.FieldId fieldId, SocialDanceTaggingStandard.Containers.RefusalReason reason) -> void
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.SdtsFieldNotSupportedException(SocialDanceTaggingStandard.Containers.TagFormat format, string! field, SocialDanceTaggingStandard.Containers.RefusalReason reason) -> void
+SocialDanceTaggingStandard.Containers.SdtsFieldNotSupportedException.SdtsFieldNotSupportedException(SocialDanceTaggingStandard.Containers.TagFormat format, string! field, SocialDanceTaggingStandard.Containers.RefusalReason reason, string! message) -> void
+SocialDanceTaggingStandard.Containers.SdtsFile
+SocialDanceTaggingStandard.Containers.SdtsFile.Bpm.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsFile.Bpm.set -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.Container.get -> SocialDanceTaggingStandard.Containers.ISdtsContainer!
+SocialDanceTaggingStandard.Containers.SdtsFile.Dispose() -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.Genre.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsFile.Genre.set -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.LyricLanguage.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsFile.LyricLanguage.set -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.Mood.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsFile.Mood.set -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.Rating.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsFile.Rating.set -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.Save() -> void
+SocialDanceTaggingStandard.Containers.SdtsFile.SdtsFile(SocialDanceTaggingStandard.Containers.ISdtsContainer! container) -> void
+SocialDanceTaggingStandard.Containers.SdtsKeys
+SocialDanceTaggingStandard.Containers.SdtsRecord
+SocialDanceTaggingStandard.Containers.SdtsRecord.ArtistCountries.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.ArtistCountries.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Danceability.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Danceability.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Dances.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.Dances.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.EndingType.get -> SocialDanceTaggingStandard.EndingType?
+SocialDanceTaggingStandard.Containers.SdtsRecord.EndingType.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Energy.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Energy.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.FadeInDuration.get -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.FadeInDuration.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.FadeOutDuration.get -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.FadeOutDuration.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Gates.get -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+SocialDanceTaggingStandard.Containers.SdtsRecord.Gates.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Get(SocialDanceTaggingStandard.TagKey key) -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.GetField(SocialDanceTaggingStandard.FieldId id) -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.GetGates(SocialDanceTaggingStandard.TagKey key) -> SocialDanceTaggingStandard.Gates.ConfirmationGates!
+SocialDanceTaggingStandard.Containers.SdtsRecord.GetInt(SocialDanceTaggingStandard.TagKey key) -> int?
+SocialDanceTaggingStandard.Containers.SdtsRecord.GetMs(SocialDanceTaggingStandard.TagKey key) -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.GetMulti(SocialDanceTaggingStandard.TagKey key) -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.GetScalar(SocialDanceTaggingStandard.TagKey key) -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Instrumentation.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Instrumentation.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.InstrumentsLed.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.InstrumentsLed.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.IntroDuration.get -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.IntroDuration.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.LeadVocal.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.LeadVocal.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Meter.get -> SocialDanceTaggingStandard.Meter?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Meter.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.OriginalTitle.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.OriginalTitle.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.OutroDuration.get -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.OutroDuration.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.PlaybackStart.get -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.PlaybackStart.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.PlaybackStop.get -> System.TimeSpan?
+SocialDanceTaggingStandard.Containers.SdtsRecord.PlaybackStop.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingContext.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingContext.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingOrigin.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingOrigin.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingQualityEra.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingQualityEra.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Regions.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.Region>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.Regions.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.RhythmicFeel.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.RhythmicFeel.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Routines.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.Routines.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SdtsRecord(SocialDanceTaggingStandard.Sync.ISdtsSource! source) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SdtsVersion.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.SdtsVersion.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Set(SocialDanceTaggingStandard.TagKey key, string? value) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SetField(SocialDanceTaggingStandard.FieldId id, string? value) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SetGates(SocialDanceTaggingStandard.TagKey key, SocialDanceTaggingStandard.Gates.ConfirmationGates! value) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SetInt(SocialDanceTaggingStandard.TagKey key, int? value) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SetMs(SocialDanceTaggingStandard.TagKey key, System.TimeSpan? value) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SetMulti(SocialDanceTaggingStandard.TagKey key, System.Collections.Generic.IEnumerable<string!>! values) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SetScalar(SocialDanceTaggingStandard.TagKey key, string? value) -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.SongForm.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.SongForm.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Source.get -> SocialDanceTaggingStandard.Sync.ISdtsSource!
+SocialDanceTaggingStandard.Containers.SdtsRecord.TempoStability.get -> SocialDanceTaggingStandard.TempoStability?
+SocialDanceTaggingStandard.Containers.SdtsRecord.TempoStability.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Themes.get -> System.Collections.Generic.IReadOnlyList<string!>!
+SocialDanceTaggingStandard.Containers.SdtsRecord.Themes.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Valence.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Valence.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.Vocality.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.Vocality.set -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.<Clone>$() -> SocialDanceTaggingStandard.Containers.SdtsStreamFacts!
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.BitsPerSample.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.BitsPerSample.init -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Channels.get -> int?
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Channels.init -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Codec.get -> SocialDanceTaggingStandard.Containers.SdtsAudioCodec
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Codec.init -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.CodecDescription.get -> string!
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.CodecDescription.init -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Container.get -> SocialDanceTaggingStandard.Containers.SdtsAudioContainer
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Container.init -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Deconstruct(out SocialDanceTaggingStandard.Containers.SdtsAudioCodec Codec, out SocialDanceTaggingStandard.Containers.SdtsAudioContainer Container, out int? Channels, out int? BitsPerSample, out string! CodecDescription) -> void
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Equals(SocialDanceTaggingStandard.Containers.SdtsStreamFacts? other) -> bool
+SocialDanceTaggingStandard.Containers.SdtsStreamFacts.SdtsStreamFacts(SocialDanceTaggingStandard.Containers.SdtsAudioCodec Codec, SocialDanceTaggingStandard.Containers.SdtsAudioContainer Container, int? Channels, int? BitsPerSample, string! CodecDescription) -> void
+SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException
+SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException.File.get -> System.IO.FileInfo!
+SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException.SdtsUnreadableFileException(System.IO.FileInfo! file, string! message) -> void
+SocialDanceTaggingStandard.Containers.SdtsUnreadableFileException.SdtsUnreadableFileException(System.IO.FileInfo! file, string! message, System.Exception! innerException) -> void
+SocialDanceTaggingStandard.Containers.SourceKey
+SocialDanceTaggingStandard.Containers.SourceKey.Equals(SocialDanceTaggingStandard.Containers.SourceKey other) -> bool
+SocialDanceTaggingStandard.Containers.SourceKey.Format.get -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.SourceKey.Id.get -> string!
+SocialDanceTaggingStandard.Containers.SourceKey.Matches(SocialDanceTaggingStandard.Containers.SourceKey other) -> bool
+SocialDanceTaggingStandard.Containers.SourceKey.Qualifier.get -> string?
+SocialDanceTaggingStandard.Containers.SourceKey.SourceKey() -> void
+SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.TagFormat.Id3v2 = 1 -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.TagFormat.Mp4 = 2 -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.TagFormat.VorbisComment = 3 -> SocialDanceTaggingStandard.Containers.TagFormat
+SocialDanceTaggingStandard.Containers.TagRegion
+SocialDanceTaggingStandard.Containers.TagRegion.Comments = 3 -> SocialDanceTaggingStandard.Containers.TagRegion
+SocialDanceTaggingStandard.Containers.TagRegion.None = 1 -> SocialDanceTaggingStandard.Containers.TagRegion
+SocialDanceTaggingStandard.Containers.TagRegion.UserText = 2 -> SocialDanceTaggingStandard.Containers.TagRegion
+SocialDanceTaggingStandard.Decibels
+SocialDanceTaggingStandard.Decibels.Decibels() -> void
+SocialDanceTaggingStandard.Decibels.Equals(SocialDanceTaggingStandard.Decibels other) -> bool
+SocialDanceTaggingStandard.Decibels.Value.get -> double
 SocialDanceTaggingStandard.EndingType
 SocialDanceTaggingStandard.EndingType.ColdStop = 2 -> SocialDanceTaggingStandard.EndingType
 SocialDanceTaggingStandard.EndingType.Definitive = 0 -> SocialDanceTaggingStandard.EndingType
@@ -34,6 +346,8 @@ SocialDanceTaggingStandard.FieldMetadata.Layer.get -> string!
 SocialDanceTaggingStandard.FieldMetadata.Layer.init -> void
 SocialDanceTaggingStandard.FieldMetadata.Scale.get -> System.Collections.Immutable.ImmutableArray<SocialDanceTaggingStandard.ScaleStep!>
 SocialDanceTaggingStandard.FieldMetadata.Scale.init -> void
+SocialDanceTaggingStandard.FieldMetadata.ScaleKind.get -> SocialDanceTaggingStandard.ScaleKind?
+SocialDanceTaggingStandard.FieldMetadata.ScaleKind.init -> void
 SocialDanceTaggingStandard.FieldMetadata.ScaleNote.get -> string?
 SocialDanceTaggingStandard.FieldMetadata.ScaleNote.init -> void
 SocialDanceTaggingStandard.Gates.ConfirmationGates
@@ -82,6 +396,13 @@ SocialDanceTaggingStandard.Meter._4 = 2 -> SocialDanceTaggingStandard.Meter
 SocialDanceTaggingStandard.Meter._44 = 5 -> SocialDanceTaggingStandard.Meter
 SocialDanceTaggingStandard.Meter._68 = 6 -> SocialDanceTaggingStandard.Meter
 SocialDanceTaggingStandard.MeterTokens
+SocialDanceTaggingStandard.ScaleKind
+SocialDanceTaggingStandard.ScaleKind.Bipolar = 1 -> SocialDanceTaggingStandard.ScaleKind
+SocialDanceTaggingStandard.ScaleKind.Unipolar = 0 -> SocialDanceTaggingStandard.ScaleKind
+SocialDanceTaggingStandard.ScaleKindExtensions
+SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind)
+SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind).MaxValue.get -> int
+SocialDanceTaggingStandard.ScaleKindExtensions.extension(SocialDanceTaggingStandard.ScaleKind).Position(int value) -> double
 SocialDanceTaggingStandard.ScaleStep
 SocialDanceTaggingStandard.ScaleStep.<Clone>$() -> SocialDanceTaggingStandard.ScaleStep!
 SocialDanceTaggingStandard.ScaleStep.Deconstruct(out int Value, out string! Description) -> void
@@ -142,6 +463,12 @@ SocialDanceTaggingStandard.Sync.FrameMigration.RemoveWhenTargetPresent.get -> bo
 SocialDanceTaggingStandard.Sync.FrameMigration.RemoveWhenTargetPresent.init -> void
 SocialDanceTaggingStandard.Sync.FrameMigration.ToKey.get -> SocialDanceTaggingStandard.TagKey
 SocialDanceTaggingStandard.Sync.FrameMigration.ToKey.init -> void
+SocialDanceTaggingStandard.Sync.ISdtsKeyedSource
+SocialDanceTaggingStandard.Sync.ISdtsKeyedSource.Keys.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+SocialDanceTaggingStandard.Sync.ISdtsListSource
+SocialDanceTaggingStandard.Sync.ISdtsListSource.GetValues(SocialDanceTaggingStandard.TagKey key) -> System.Collections.Generic.IReadOnlyList<string!>?
+SocialDanceTaggingStandard.Sync.ISdtsListSource.PresentKeys.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.TagKey>!
+SocialDanceTaggingStandard.Sync.ISdtsListSource.SetValues(SocialDanceTaggingStandard.TagKey key, System.Collections.Generic.IReadOnlyList<string!>? values) -> void
 SocialDanceTaggingStandard.Sync.ISdtsSource
 SocialDanceTaggingStandard.Sync.ISdtsSource.Contains(SocialDanceTaggingStandard.TagKey key) -> bool
 SocialDanceTaggingStandard.Sync.ISdtsSource.Get(SocialDanceTaggingStandard.TagKey key) -> string?
@@ -322,7 +649,27 @@ SocialDanceTaggingStandard.Validation.ValueListConstraints.ValueListConstraints(
 SocialDanceTaggingStandard.Validation.ValueListConstraints.ValueListConstraints(SocialDanceTaggingStandard.Validation.ValueListConstraints! original) -> void
 abstract SocialDanceTaggingStandard.Validation.FieldConstraints.<Clone>$() -> SocialDanceTaggingStandard.Validation.FieldConstraints!
 const SocialDanceTaggingStandard.Gates.GateContentCrc.HexLength = 4 -> int
-const SocialDanceTaggingStandard.SdtsStandard.Version = "0.1.0-draft" -> string!
+const SocialDanceTaggingStandard.SdtsStandard.Version = "0.3.0-draft" -> string!
+override SocialDanceTaggingStandard.Containers.ContainerCapabilities.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Containers.ContainerCapabilities.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.ContainerCapabilities.ToString() -> string!
+override SocialDanceTaggingStandard.Containers.InvolvedPerson.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.MusicianCredit.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.OwnedRating.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.PopmOwner.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.PopmOwner.ToString() -> string!
+override SocialDanceTaggingStandard.Containers.RawTagEntry.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Containers.RawTagEntry.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.RawTagEntry.ToString() -> string!
+override SocialDanceTaggingStandard.Containers.Region.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.SdtsAudioRange.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Equals(object? obj) -> bool
+override SocialDanceTaggingStandard.Containers.SdtsStreamFacts.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.SdtsStreamFacts.ToString() -> string!
+override SocialDanceTaggingStandard.Containers.SourceKey.GetHashCode() -> int
+override SocialDanceTaggingStandard.Containers.SourceKey.ToString() -> string!
+override SocialDanceTaggingStandard.Decibels.GetHashCode() -> int
+override SocialDanceTaggingStandard.Decibels.ToString() -> string!
 override SocialDanceTaggingStandard.FieldId.GetHashCode() -> int
 override SocialDanceTaggingStandard.FieldId.ToString() -> string!
 override SocialDanceTaggingStandard.FieldMetadata.Equals(object? obj) -> bool
@@ -397,6 +744,45 @@ override sealed SocialDanceTaggingStandard.Validation.EnumConstraint.Equals(Soci
 override sealed SocialDanceTaggingStandard.Validation.IntConstraint.Equals(SocialDanceTaggingStandard.Validation.FieldConstraints? other) -> bool
 override sealed SocialDanceTaggingStandard.Validation.StringConstraint.Equals(SocialDanceTaggingStandard.Validation.ValueListConstraints? other) -> bool
 override sealed SocialDanceTaggingStandard.Validation.ValueListConstraints.Equals(SocialDanceTaggingStandard.Validation.FieldConstraints? other) -> bool
+static SocialDanceTaggingStandard.Containers.ContainerCapabilities.ReadOnly(SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.ContainerCapabilities!
+static SocialDanceTaggingStandard.Containers.ContainerCapabilities.Writable(SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.ContainerCapabilities!
+static SocialDanceTaggingStandard.Containers.ContainerCapabilities.operator !=(SocialDanceTaggingStandard.Containers.ContainerCapabilities? left, SocialDanceTaggingStandard.Containers.ContainerCapabilities? right) -> bool
+static SocialDanceTaggingStandard.Containers.ContainerCapabilities.operator ==(SocialDanceTaggingStandard.Containers.ContainerCapabilities? left, SocialDanceTaggingStandard.Containers.ContainerCapabilities? right) -> bool
+static SocialDanceTaggingStandard.Containers.FieldSources.Of(SocialDanceTaggingStandard.FieldId field, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey?
+static SocialDanceTaggingStandard.Containers.FieldSources.ReadAliasesOf(SocialDanceTaggingStandard.FieldId field, SocialDanceTaggingStandard.Containers.TagFormat format) -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.SourceKey>!
+static SocialDanceTaggingStandard.Containers.InvolvedPerson.operator !=(SocialDanceTaggingStandard.Containers.InvolvedPerson left, SocialDanceTaggingStandard.Containers.InvolvedPerson right) -> bool
+static SocialDanceTaggingStandard.Containers.InvolvedPerson.operator ==(SocialDanceTaggingStandard.Containers.InvolvedPerson left, SocialDanceTaggingStandard.Containers.InvolvedPerson right) -> bool
+static SocialDanceTaggingStandard.Containers.MusicianCredit.operator !=(SocialDanceTaggingStandard.Containers.MusicianCredit left, SocialDanceTaggingStandard.Containers.MusicianCredit right) -> bool
+static SocialDanceTaggingStandard.Containers.MusicianCredit.operator ==(SocialDanceTaggingStandard.Containers.MusicianCredit left, SocialDanceTaggingStandard.Containers.MusicianCredit right) -> bool
+static SocialDanceTaggingStandard.Containers.OwnedRating.operator !=(SocialDanceTaggingStandard.Containers.OwnedRating left, SocialDanceTaggingStandard.Containers.OwnedRating right) -> bool
+static SocialDanceTaggingStandard.Containers.OwnedRating.operator ==(SocialDanceTaggingStandard.Containers.OwnedRating left, SocialDanceTaggingStandard.Containers.OwnedRating right) -> bool
+static SocialDanceTaggingStandard.Containers.PopmOwner.operator !=(SocialDanceTaggingStandard.Containers.PopmOwner left, SocialDanceTaggingStandard.Containers.PopmOwner right) -> bool
+static SocialDanceTaggingStandard.Containers.PopmOwner.operator ==(SocialDanceTaggingStandard.Containers.PopmOwner left, SocialDanceTaggingStandard.Containers.PopmOwner right) -> bool
+static SocialDanceTaggingStandard.Containers.PopmRating.FromHalfStars(int halfStars) -> int
+static SocialDanceTaggingStandard.Containers.PopmRating.ToHalfStars(int popmByte) -> int
+static SocialDanceTaggingStandard.Containers.RawTagEntry.operator !=(SocialDanceTaggingStandard.Containers.RawTagEntry? left, SocialDanceTaggingStandard.Containers.RawTagEntry? right) -> bool
+static SocialDanceTaggingStandard.Containers.RawTagEntry.operator ==(SocialDanceTaggingStandard.Containers.RawTagEntry? left, SocialDanceTaggingStandard.Containers.RawTagEntry? right) -> bool
+static SocialDanceTaggingStandard.Containers.Region.operator !=(SocialDanceTaggingStandard.Containers.Region left, SocialDanceTaggingStandard.Containers.Region right) -> bool
+static SocialDanceTaggingStandard.Containers.Region.operator ==(SocialDanceTaggingStandard.Containers.Region left, SocialDanceTaggingStandard.Containers.Region right) -> bool
+static SocialDanceTaggingStandard.Containers.SdtsAudioRange.operator !=(SocialDanceTaggingStandard.Containers.SdtsAudioRange left, SocialDanceTaggingStandard.Containers.SdtsAudioRange right) -> bool
+static SocialDanceTaggingStandard.Containers.SdtsAudioRange.operator ==(SocialDanceTaggingStandard.Containers.SdtsAudioRange left, SocialDanceTaggingStandard.Containers.SdtsAudioRange right) -> bool
+static SocialDanceTaggingStandard.Containers.SdtsRecord.ParseRegionKind(string? token) -> SocialDanceTaggingStandard.Containers.RegionKind?
+static SocialDanceTaggingStandard.Containers.SdtsRecord.RegionKindToken(SocialDanceTaggingStandard.Containers.RegionKind kind) -> string!
+static SocialDanceTaggingStandard.Containers.SdtsStreamFacts.Unknown.get -> SocialDanceTaggingStandard.Containers.SdtsStreamFacts!
+static SocialDanceTaggingStandard.Containers.SdtsStreamFacts.operator !=(SocialDanceTaggingStandard.Containers.SdtsStreamFacts? left, SocialDanceTaggingStandard.Containers.SdtsStreamFacts? right) -> bool
+static SocialDanceTaggingStandard.Containers.SdtsStreamFacts.operator ==(SocialDanceTaggingStandard.Containers.SdtsStreamFacts? left, SocialDanceTaggingStandard.Containers.SdtsStreamFacts? right) -> bool
+static SocialDanceTaggingStandard.Containers.SourceKey.ForComment(SocialDanceTaggingStandard.TagKey key, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey?
+static SocialDanceTaggingStandard.Containers.SourceKey.ForUserText(SocialDanceTaggingStandard.TagKey key, SocialDanceTaggingStandard.Containers.TagFormat format) -> SocialDanceTaggingStandard.Containers.SourceKey
+static SocialDanceTaggingStandard.Containers.SourceKey.Id3Frame(string! frameId) -> SocialDanceTaggingStandard.Containers.SourceKey
+static SocialDanceTaggingStandard.Containers.SourceKey.Id3Frame(string! frameId, string! qualifier) -> SocialDanceTaggingStandard.Containers.SourceKey
+static SocialDanceTaggingStandard.Containers.SourceKey.Mp4Atom(string! atomType) -> SocialDanceTaggingStandard.Containers.SourceKey
+static SocialDanceTaggingStandard.Containers.SourceKey.Mp4Freeform(string! mean, string! name) -> SocialDanceTaggingStandard.Containers.SourceKey
+static SocialDanceTaggingStandard.Containers.SourceKey.VorbisField(string! name) -> SocialDanceTaggingStandard.Containers.SourceKey
+static SocialDanceTaggingStandard.Containers.SourceKey.operator !=(SocialDanceTaggingStandard.Containers.SourceKey left, SocialDanceTaggingStandard.Containers.SourceKey right) -> bool
+static SocialDanceTaggingStandard.Containers.SourceKey.operator ==(SocialDanceTaggingStandard.Containers.SourceKey left, SocialDanceTaggingStandard.Containers.SourceKey right) -> bool
+static SocialDanceTaggingStandard.Decibels.TryParse(string? text, out SocialDanceTaggingStandard.Decibels value) -> bool
+static SocialDanceTaggingStandard.Decibels.operator !=(SocialDanceTaggingStandard.Decibels left, SocialDanceTaggingStandard.Decibels right) -> bool
+static SocialDanceTaggingStandard.Decibels.operator ==(SocialDanceTaggingStandard.Decibels left, SocialDanceTaggingStandard.Decibels right) -> bool
 static SocialDanceTaggingStandard.EndingTypeTokens.Parse(string? token) -> SocialDanceTaggingStandard.EndingType?
 static SocialDanceTaggingStandard.EndingTypeTokens.ToToken(this SocialDanceTaggingStandard.EndingType value) -> string!
 static SocialDanceTaggingStandard.FieldCatalog.For(SocialDanceTaggingStandard.FieldId field) -> SocialDanceTaggingStandard.FieldMetadata?
@@ -421,6 +807,8 @@ static SocialDanceTaggingStandard.GroupingTokens.Split(string? raw) -> string![]
 static SocialDanceTaggingStandard.Internal.StableHash.Of(string? value) -> string!
 static SocialDanceTaggingStandard.MeterTokens.Parse(string? token) -> SocialDanceTaggingStandard.Meter?
 static SocialDanceTaggingStandard.MeterTokens.ToToken(this SocialDanceTaggingStandard.Meter value) -> string!
+static SocialDanceTaggingStandard.ScaleKindExtensions.Position(this SocialDanceTaggingStandard.ScaleKind kind, int value) -> double
+static SocialDanceTaggingStandard.ScaleKindExtensions.get_MaxValue(SocialDanceTaggingStandard.ScaleKind kind) -> int
 static SocialDanceTaggingStandard.ScaleStep.operator !=(SocialDanceTaggingStandard.ScaleStep? left, SocialDanceTaggingStandard.ScaleStep? right) -> bool
 static SocialDanceTaggingStandard.ScaleStep.operator ==(SocialDanceTaggingStandard.ScaleStep? left, SocialDanceTaggingStandard.ScaleStep? right) -> bool
 static SocialDanceTaggingStandard.SdtsStandard.IsCurrent(string? stampedVersion) -> bool
@@ -471,6 +859,36 @@ static SocialDanceTaggingStandard.Validation.ValidationReport.operator !=(Social
 static SocialDanceTaggingStandard.Validation.ValidationReport.operator ==(SocialDanceTaggingStandard.Validation.ValidationReport? left, SocialDanceTaggingStandard.Validation.ValidationReport? right) -> bool
 static SocialDanceTaggingStandard.Validation.ValueListConstraints.operator !=(SocialDanceTaggingStandard.Validation.ValueListConstraints? left, SocialDanceTaggingStandard.Validation.ValueListConstraints? right) -> bool
 static SocialDanceTaggingStandard.Validation.ValueListConstraints.operator ==(SocialDanceTaggingStandard.Validation.ValueListConstraints? left, SocialDanceTaggingStandard.Validation.ValueListConstraints? right) -> bool
+static readonly SocialDanceTaggingStandard.Containers.PopmOwner.Default -> SocialDanceTaggingStandard.Containers.PopmOwner
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.ArtistCountry -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.ConfirmationGates -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Dance -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Danceability -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.EndingType -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Energy -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.FadeInDuration -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.FadeOutDuration -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.InstrumentLed -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Instrumentation -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.IntroDuration -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.LeadVocal -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Meter -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.OriginalTitle -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.OutroDuration -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.PlaybackStart -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.PlaybackStop -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RecordingContext -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RecordingOrigin -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RecordingQualityEra -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Regions -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RhythmicFeel -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Routine -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.SdtsVersion -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.SongForm -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.TempoStability -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Theme -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Valence -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Vocality -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.FieldCatalog.All -> System.Collections.Frozen.FrozenDictionary<SocialDanceTaggingStandard.FieldId, SocialDanceTaggingStandard.FieldMetadata!>!
 static readonly SocialDanceTaggingStandard.FieldIds.Album -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.AlbumArtist -> SocialDanceTaggingStandard.FieldId
@@ -494,10 +912,14 @@ static readonly SocialDanceTaggingStandard.FieldIds.IntroDuration -> SocialDance
 static readonly SocialDanceTaggingStandard.FieldIds.Isrc -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Key -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Label -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.LeadVocal -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.LyricLanguage -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Lyricist -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Meter -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Mood -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.OriginalAlbum -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.OriginalArtist -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.OriginalTitle -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.OutroDuration -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.PlaybackStart -> SocialDanceTaggingStandard.FieldId
@@ -524,6 +946,19 @@ virtual SocialDanceTaggingStandard.Validation.FieldConstraints.EqualityContract.
 virtual SocialDanceTaggingStandard.Validation.FieldConstraints.Equals(SocialDanceTaggingStandard.Validation.FieldConstraints? other) -> bool
 virtual SocialDanceTaggingStandard.Validation.FieldConstraints.PrintMembers(System.Text.StringBuilder! builder) -> bool
 virtual SocialDanceTaggingStandard.Validation.ValueListConstraints.Equals(SocialDanceTaggingStandard.Validation.ValueListConstraints? other) -> bool
+~override SocialDanceTaggingStandard.Containers.InvolvedPerson.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Containers.InvolvedPerson.ToString() -> string
+~override SocialDanceTaggingStandard.Containers.MusicianCredit.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Containers.MusicianCredit.ToString() -> string
+~override SocialDanceTaggingStandard.Containers.OwnedRating.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Containers.OwnedRating.ToString() -> string
+~override SocialDanceTaggingStandard.Containers.PopmOwner.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Containers.Region.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Containers.Region.ToString() -> string
+~override SocialDanceTaggingStandard.Containers.SdtsAudioRange.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Containers.SdtsAudioRange.ToString() -> string
+~override SocialDanceTaggingStandard.Containers.SourceKey.Equals(object obj) -> bool
+~override SocialDanceTaggingStandard.Decibels.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.FieldId.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.TagKey.Equals(object obj) -> bool
 ~override SocialDanceTaggingStandard.Validation.FieldValidationResult.Equals(object obj) -> bool

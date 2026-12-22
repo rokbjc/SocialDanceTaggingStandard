@@ -1,6 +1,12 @@
-# Social-Dance Tagging Standard (SDTS): field catalog
+# Specification
 
-The concrete per-field definition of SDTS. Machine-readable companion: [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml).
+A field is one fact about a track, such as its energy. The standard says what the fact means, which values it can have
+and under which name each kind of file stores it:
+
+![One field, energy with the value 8, and its name in an MP3, a FLAC or Ogg, and an MP4 file](../images/one-field.svg)
+
+To read what a single field means, open the [field reference](fields/README.md). The rest of this page is for people who
+write software. Machine-readable companion: [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml).
 Tool interoperability (how these fields compare to other taggers): [`../sync/tool-comparison.md`](../sync/tool-comparison.md).
 
 > **Notational conventions.** The key words **MUST**, **MUST NOT**, **REQUIRED**, **SHOULD**, **SHOULD NOT**,
@@ -20,7 +26,7 @@ satisfies all of the following:
 
 - **Conformance vectors.** A conforming reader/writer MUST reproduce every applicable case in
   [`conformance/vectors/`](https://github.com/rokbjc/SocialDanceTaggingStandard/tree/HEAD/conformance): `hash.json`
-  (StableHash), `reader/unknown-fields.json` (content a reader does not recognise), `sync/reconcile.json` (the 3-way reconcile matrix), and `validation/fields.json` (per-field
+  (StableHash), `reader/unknown-fields.json` (content a reader does not recognise), `selection/groups.json` ([selection rules](#selection-rules), only for an application that supports them), `sync/reconcile.json` (the 3-way reconcile matrix), and `validation/fields.json` (per-field
   value validation). These vectors are the cross-language contract; an implementation that diverges from them
   is non-conforming.
 - **Binding triangle.** A portable field MUST use the same name across containers (the
@@ -69,6 +75,17 @@ satisfies all of the following:
   2024 deletes `PERFORMER` from `.opus` files when it saves them; in `.flac` files it joins the values into one field.
 - **Record label.** The label is stored in `TPUB` (Vorbis `LABEL`, MP4 `LABEL`). A writer MUST NOT put it in `TALB`,
   which holds the album title.
+- **Original release.** The original performer, album and release date of the work are stored in `TOPE`, `TOAL` and
+  `TDOR` (in ID3v2.3 `TORY`, a year only), in Vorbis comments as `ORIGINALARTIST`, `ORIGINALALBUM` and
+  `ORIGINALDATE`, and in MP4 as the freeform items `----:com.apple.iTunes:ORIGINAL ARTIST`, `ORIGINAL ALBUM` and
+  `ORIGINAL DATE`, the names MediaMonkey 2024 writes. A writer MUST use these names. A reader MUST also accept the
+  names in `read_aliases` of
+  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml): Vorbis
+  `ORIGARTIST`, `ORIGALBUM`, `ORIGINALYEAR` and `ORIGYEAR`, MP4 `ORIGINALARTIST`, `ORIGINALALBUM` and `ORIGINALDATE`.
+  It MUST match MP4 freeform names ignoring case. The date is a full date (`1956-03-12`) or a year. MediaMonkey writes
+  the original *title* into `TOAL` and into MP4 `ORIGINAL ALBUM`; a reader cannot tell it from an album title, and a
+  tool that copies such a value to another container carries the ambiguity with it. The original title has its own
+  field, `original_title`.
 - **Confirmation gates.** A writer MUST use field ids as the tokens of `confirmation_gates` (`bpm:1; genre:2`). A reader
   MUST also accept the tokens `BPM`, `Key`, `Genres`, `Moods` and `Occasions`, which older files carry, as `bpm`, `key`,
   `genre`, `mood` and `dance`; when both spellings of one field are present, the field id wins. Every other token MUST
@@ -103,10 +120,45 @@ satisfies all of the following:
 - **Tempo bands.** A validator SHOULD report a track whose `bpm` is outside the
   [bands](#tempo-bands-genre-dance) of all its dances and genres as a warning, and MUST NOT reject the track for it. A
   consumer MUST NOT use a band to remove a dance from a track.
-- **Star ratings in Vorbis comments.** A `RATING` from 1 to 5 comes from a tool that counts whole stars; a reader SHOULD
-  read it as that many stars.
-- **Presentation of scales.** An application MAY show `energy` and `danceability` as half-stars, and SHOULD NOT show
-  `valence` as stars. The stored value stays the integer.
+- **Selection rules.** Support for the [selection rules](#selection-rules) is optional. An application that supports
+  them MUST put a song in the first group of the table there that applies. Inside a group, songs in the comfort band
+  SHOULD come first, then songs in the wide band, then the rest; among equals, the song with more yes answers in
+  `helps` SHOULD come first. The application SHOULD show how many songs it hides because they do not fit.
+- **Ratings in Vorbis comments and MP4.** A `RATING` field without an owner holds the rating of the POPM owner
+  `no@email` (`popm_owner` in `data/fields.yaml`) as an integer from 0 to 100. A `RATING` from 1 to 5 comes from a
+  tool that counts whole stars; a reader SHOULD read it as that many stars. A `RATING` that contains a `.` is a
+  fraction of five stars from 0.0 to 1.0; a reader SHOULD read it so. `RATING:<owner>` holds the rating of the POPM
+  owner `<owner>` as a fraction from 0.0 to 1.0, the form of Quod Libet and Picard; a writer that keeps the rating of
+  another owner MUST use that form and MUST NOT write it to the field without an owner. MP4 holds one rating, the
+  `rate` atom of `no@email`; a writer MUST NOT store the rating of another owner in an MP4 file.
+- **MediaMonkey columns.** MediaMonkey 5 sorts and filters on its columns Occasion, Custom1 to Custom10 and Quality
+  (`mediamonkey_columns` in `data/fields.yaml`). In ID3 they are `COMM:Songs-DB_Occasion` and `COMM:Songs-DB_Custom1`
+  to `COMM:Songs-DB_Custom10`, in the language `XXX`, and `TXXX:Quality`. In MP4 they are the freeform items
+  `----:com.apple.iTunes:OCCASION`, `CUSTOM1` to `CUSTOM10` and `QUALITY`; MediaMonkey 2024 reads them only in upper
+  case under that mean. A reader SHOULD read such an item in another case when none has the exact name; a writer MUST
+  write the upper-case name and SHOULD remove the items of the same name in another case. In ID3 a reader SHOULD read
+  the column from a `COMM` frame of another language when none is in `XXX`, and a writer SHOULD leave one frame of the
+  description, in `XXX`. In Vorbis comments they are the fields `OCCASION` and `CUSTOM1` to `CUSTOM10`. The Vorbis name
+  of Quality is not known, so a writer MUST NOT write Quality to Vorbis comments. A column is a mirror for MediaMonkey;
+  a field that the standard maps to a column keeps its own home (see **Frozen frames** and **Private fields**).
+- **The column Custom3 holds two fields.** MediaMonkey has no free column for `lead_vocal`, so Custom3 holds
+  `vocality` and `lead_vocal` as one text: the canonical name of `vocality`, a space and the canonical name of
+  `lead_vocal` (`Vocal Male`, `Feature Female`, `Scat Duet`), or the name of `vocality` alone when `lead_vocal` is
+  absent. A writer of the column MUST write that form. A reader of the column SHOULD split it at the last space
+  when the last word is a canonical name of `lead_vocal`, read such a name alone as `Vocal` with that lead, and
+  SHOULD otherwise resolve the whole text in both dimensions, since a legacy form such as `Vocal Female (featured)`
+  is an alias in each. The two `SDTS_*` fields
+  stay separate; only the column joins them.
+- **Vocality written before spec 0.3.0.** `vocality` once held who sings. A reader that finds `Male`, `Female`,
+  `Duet` or `Group` in `vocality` SHOULD read it as `vocality` `Vocal` and that value of `lead_vocal`, unless the
+  file has its own `lead_vocal`. A tool that rewrites the file SHOULD store both fields in the new form.
+- **Scales.** A writer MUST store a [scale](#scales) field in `TXXX:SDTS_*` as its plain integer, never as a
+  step count or a position. An application SHOULD show a unipolar scale as five steps filled in halves (steps = value / 2)
+  and a bipolar scale as a position from -2 to +2 around a neutral middle (position = (value - 5) / 2), both with the
+  [pictograms](#pictograms) of the field, and SHOULD NOT show them as stars, which belong to `rating`. An application that cannot draw a half step MUST show the number with it. A writer MUST NOT
+  write `0` to a scale field: an absent tag means unknown.
+- **Valence written before spec 0.3.0.** A tool that finds `valence` `10` SHOULD replace it with `9`, which has the
+  same meaning on the 1-9 scale; values 1 to 9 keep their number.
 - **Packs.** An implementation MAY support only a subset of dance packs (e.g. swing + blues), but MUST NOT
   emit dance values outside the packs it claims to support.
 
@@ -228,16 +280,84 @@ meaningful axis for it).
   dance (the ballroom pack: WDSF/WDC), the band is that competition tempo, recorded in the dance's
   `tempo_note`, and is narrower than social practice (a social Quickstep at 196 BPM is outside the
   200–208 band and still a Quickstep). A dance band serves to rank or to warn (the rule is
-  in [Conformance](#conformance)). A second, social band is not defined; adding
-  a field later is non-breaking.
+  in [Conformance](#conformance)), or to group search results by a
+  [selection rule](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/vocabulary/selection_rules.yaml);
+  it never changes the `dance` field. The wide band of such a dance holds the social tempos that a source gives for it.
+- **The wide band.** A dance may also carry `tempo_wide_min`/`tempo_wide_max` (Balboa: 150–240): the tempos at which it
+  can still be danced, though not in comfort for everyone. It holds the comfort band, and here a range that a source
+  gives for beginners or for its top level does count. The `tempo_note` names the source; a dance without a source has
+  no wide band. The warning in [Conformance](#conformance) reads the comfort band only.
 - The bands are guidance owned by the SDTS baseline vocabulary; a deployment that wants a tighter or looser band
   applies a [vocabulary customization](../model/vocabulary/README.md), not a spec change. The only hard
   tempo bound is the global `bpm` envelope (`min`/`max`) in `validation/fields.json`.
 
-## Perceptual scales: `rating`, `energy`, `valence`, `danceability`
+## Selection rules
 
-These four perceptual fields carry a small ordinal scale, but they do **not** share one type: `rating` is the
-standard star rating, while `energy`, `valence` and `danceability` are a plain 1-10 integer.
+A selection rule tells an application which songs to offer for a dance. The rules and the answers of each field (yes,
+no, unknown) are in
+[`selection_rules.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/vocabulary/selection_rules.yaml).
+The first group of this table that applies is the group of the song (the rule is in [Conformance](#conformance)):
+
+| Group | When |
+|---|---|
+| `tagged` | The field `dance` of the song already names the dance. |
+| `does_not_fit` | An entry of `decides` says no, or the song has a value from `rules_out`. |
+| `fits` | Every entry of `decides` says yes, and the rhythm or the genre says yes. |
+| `check` | The rhythm or the genre says yes, or the genre is related. A person has to look at the song. |
+| `too_few_tags` | Every other song. |
+
+Only the fields that `decides` and `helps` name count for `fits` and `check`. A genre is related when it has the same top
+ancestor (`parent`) as a typical genre of the dance: Jazz is related to Big Band.
+
+## Scales
+
+A **scale** is a field whose value is a judgement on one axis: `rating`, `energy`, `valence` and `danceability`
+(`scale_kind` in [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml)
+for the three `SDTS_*` scales).
+Every scale is thought of, defined and shown in **five steps with half steps between them**: five steps are few
+enough that two taggings of one track land on the same value, and the half step keeps the finer choice.
+
+| | Unipolar | Bipolar |
+|---|---|---|
+| Axis | from least to most | two opposite poles around a neutral middle |
+| Fields | `energy`, `danceability` | `valence` |
+| Stored | integer 1 to 10 | integer 1 to 9 |
+| Anchors (defined steps) | 2, 4, 6, 8, 10 | 1, 3, 5, 7, 9 |
+| Shown as | steps = value / 2 (up to 5) | position = (value - 5) / 2 (-2 to +2) |
+
+- **Anchors.** A field defines its five anchors (`scale`, shown on the field's page and in
+  `FieldMetadata.Scale`). An anchor says what a dancer does or feels at that step and names something a DJ can
+  check by listening; `scale_note` says what to rate and where the choice stays a judgement. No anchor refers to
+  BPM or to another scale.
+- **Half steps.** A value between two anchors means "between the two". On a unipolar scale the value 1 is half a
+  step, below the first anchor.
+- **No zero.** A scale has no `0`. An absent tag means unknown, and a reader never invents a value for it.
+- **`rating`** has the same five steps with half steps, shown as stars, but keeps the storage of its standard frames (below):
+  its 0 means "unrated", which a reader treats as absent, and it has no `scale_kind`.
+- **Kinds.** A unipolar scale says how much of something a track has, so its drawings fill up from
+  the left. A bipolar scale has no
+  better end: a low `valence` is a dark record, not a bad one, which is why it has a true neutral middle and it is
+  shown as one face with a number and not as an amount.
+- **A new scale field** gives `scale_kind`, `pictogram`, the range of its kind in `data/field-constraints.yaml` and five
+  anchors; `scripts/validate_data.py` checks all of them.
+- **Applies only to numeric judgements.** Categorical ordinals stay enums (e.g. `tempo_stability`, and the inline
+  `dances` purity / `routines` fitness grades).
+
+### Pictograms
+
+Each scale has its own drawing, so a reader sees at once which field a number belongs to. In plain text the emoji
+stands for the drawing. A value between two steps fills half a drawing, or bends the mouth halfway.
+
+| Field | Drawing | Emoji | Example |
+|---|---|---|---|
+| `energy` | five lightning bolts | ⚡ | ![4 of 5](../images/scales/energy-8.svg) `8` |
+| `danceability` | five pairs of footprints | 👣 | ![3 of 5](../images/scales/danceability-6.svg) `6` |
+| `valence` | one face, from sad to glad, with its position | 🙁 🙂 | ![](../images/scales/valence-7.svg) +1 `7` |
+| `rating` | five stars | ★ | ★★★★☆ |
+
+The face shows the mood of the music, not its quality: a sad face is a dark record, not a bad one.
+
+### Scale fields
 
 - **`rating`** is the **standard 5-star rating in half-star steps**: 11 levels (`0, 0.5, 1.0, … 5.0`), where
   `0` = unrated. It is carried in the standard `POPM` frame (a single popularity byte on disk under owner
@@ -246,29 +366,24 @@ standard star rating, while `energy`, `valence` and `danceability` are a plain 1
   count carried in `POPM` (not an SDTS field shape), `rating` is deliberately **not** in
   `data/field-constraints.yaml` or the validation vectors: the POPM-byte ↔ half-star mapping is its contract.
   In MP4 the same rating is the `rate` atom, and in Vorbis comments the `RATING` field: an integer 0-100 as text,
-  10 per half-star (3.5 stars = `70`). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
-  64, 118, 128, 186, 192, 242, 255; a reader takes the nearest step.
-- **`energy` / `valence` / `danceability`** are plain integers **1-10** in `TXXX:SDTS_*` (~5-6 = typical). Do
-  **not** copy POPM's 0-255 byte: that is a POPM serialization quirk (lossy, app-specific thresholds,
-  over-granular). The free TXXX field stores the plain number (e.g. `7`), and the conformance vectors validate
-  it as an integer in range.
-- **Orientation** differs by field and is part of each field's contract: `energy` and `danceability` run
-  1 = lowest → 10 = highest, while `valence` runs 1 = darkest → 10 = brightest, an *unsigned* axis, not a
-  quality score, so a low valence is a dark record and not a bad one.
-- **Steps.** A field can describe every step of its scale (`scale` in
-  [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml), shown
-  on the field's page). A step names something a person can check by listening, so two tagging sessions give
-  the same number; `scale_note` says what to rate and where the choice stays a judgement. No step refers to
-  BPM or to another scale.
+  10 per half-star (4 stars = `80`); the ratings of other POPM owners follow the rule **Ratings in Vorbis comments
+  and MP4** in [Conformance](#conformance). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
+  64, 118, 128, 186, 192, 242, 255; a reader takes the nearest step. Its stars are the DJ's own judgement of
+  whether a track is worth playing, including how strongly it pulls dancers onto the floor; the standard
+  defines no anchors for them.
+- **`energy`, `valence` and `danceability`** are plain integers in `TXXX:SDTS_*`. Do **not** copy POPM's 0-255
+  byte: that is a POPM serialization quirk (lossy, app-specific thresholds, over-granular). The free TXXX field
+  stores the plain number (e.g. `8`), and the conformance vectors validate it as an integer in range.
+- **`danceability`** rates only how clearly and predictably the music shows a dancer the beat and the phrase:
+  4 steps means a beginner is never caught out, 5 steps that a class can drill a figure. It does not rate floor
+  pull: groove research finds the strongest urge to move at moderate syncopation, which makes a track less
+  predictable, so the two cannot share one number. Floor pull belongs to `rating`.
 - **`energy` and `valence` are the two halves of one grid** and share the substrate of the mood vocabulary's
-  own `energy`/`valence` axes, so a track's tagged coordinate and its moods' coordinates compare without
-  rescaling. They stay **separate fields** rather than one packed value: a DJ tags, searches and sorts on
-  drive and brightness independently, and either half is meaningful with the other absent. Discretising the
-  pair into a 3×3 or 5×5 grid is a **consumer** presentation choice: the standard stores the raw 1-10.
-- **Presentation:** half-stars suit `energy` / `danceability` (1 = ½★, 2 = 1★, … 10 = 5★); `rating` already is a star
-  value. They do not suit `valence`: a star run reads as better-to-worse, which its orientation is not.
-- Applies only to NUMERIC perceptual fields. Categorical ordinals stay enums (e.g. `tempo_stability`, and the
-  inline `dances` purity / `routines` fitness grades).
+  own `energy` (1-10) and `valence` (1-9) axes, so a track's tagged coordinate and its moods' coordinates compare
+  without rescaling. They stay **separate fields** rather than one packed value: a DJ tags, searches and sorts on
+  drive and brightness independently, either half is meaningful with the other absent, and any combination
+  occurs (a quiet, tender song is low energy and bright). Discretising the pair into a 3×3 or 5×5 grid is a
+  **consumer** presentation choice: the standard stores the raw numbers.
 
 ## Alignment with public vocabularies
 

@@ -4,9 +4,9 @@ The **mood** vocabulary: each value's canonical name (what is stored), the alias
 
 A track stores them in the field [Mood](../../standard/fields/id3/mood.md).
 
-Axes, **energy** (1–10, 1 = lowest arousal, 10 = highest); **valence** (1–10, 1 = darkest, 10 = brightest).
+Axes, **energy** (1–10, 1 = lowest arousal, 10 = highest); **valence** (1–9, 1 = darkest, 5 = neutral, 9 = brightest).
 
-Each value carries a 1–10 **energy × valence** coordinate on the [Russell circumplex](https://en.wikipedia.org/wiki/Emotion_classification#Circumplex_model) plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same 1–10, since discretisation is the consumer's choice, not the standard's:
+Each value carries an **energy** (1–10) × **valence** (1–9, neutral 5) coordinate on the [Russell circumplex](https://en.wikipedia.org/wiki/Emotion_classification#Circumplex_model) plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same numbers, since discretisation is the consumer's choice, not the standard's:
 
 | energy ↓ / valence → | Bright | Neutral | Dark |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Each value carries a 1–10 **energy × valence** coordinate on the [Russell cir
 
 ### 😄 Joyful `JOY`
 
-energy: 8 · valence: 10
+energy: 8 · valence: 9
 
 Pure, unfiltered, celebratory happiness that lifts you up without complexity or irony, bright major-key high energy.
 

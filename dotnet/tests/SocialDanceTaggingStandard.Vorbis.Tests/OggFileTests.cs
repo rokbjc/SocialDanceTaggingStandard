@@ -1,4 +1,5 @@
 using System.Reflection;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.TestKit;
 using SocialDanceTaggingStandard.Vorbis;
@@ -140,13 +141,13 @@ public sealed class OggFileTests : IDisposable
     }
 
     [Fact]
-    public void Save_WritesUpperCaseNames_AndDropsFieldsWithoutAValue()
+    public void Save_KeepsTheSpellingOfNames_AndFieldsWithoutAValue_AndWritesANewNameInUpperCase()
     {
         SyntheticOpus.Write(_file, "mixedCase=x", "EMPTY=");
 
-        SdtsFile.EditOgg(_file, sdts => sdts.Dances = ["Balboa"]);
+        SdtsFile.EditOgg(_file, sdts => sdts.Container.UserText.Set(new TagKey("sdts_dances"), "Balboa"));
 
-        Assert.Equal(["MIXEDCASE=x", "SDTS_DANCES=Balboa"], SyntheticOpus.ReadComments(_file));
+        Assert.Equal(["mixedCase=x", "EMPTY=", "SDTS_DANCES=Balboa"], SyntheticOpus.ReadComments(_file));
     }
 
     [Theory]
@@ -258,7 +259,9 @@ public sealed class OggFileTests : IDisposable
         SyntheticOpus.Write(_file);
         using var file = new OggFile(_file);
 
-        Assert.Throws<NotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
-        Assert.Throws<ArgumentException>(() => file.UserText.Set(new TagKey("A=B"), "x"));
+        var refusal = Assert.Throws<SdtsFieldNotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
+        Assert.Equal(RefusalReason.KeyNotRepresentable, refusal.Reason);
+        var badName = Assert.Throws<SdtsFieldNotSupportedException>(() => file.UserText.Set(new TagKey("A=B"), "x"));
+        Assert.Equal((TagFormat.VorbisComment, "A=B", RefusalReason.KeyNotRepresentable), (badName.Format, badName.Field, badName.Reason));
     }
 }

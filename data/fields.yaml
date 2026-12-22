@@ -4,7 +4,7 @@
 # status: active = written to files today, shape frozen | proposed = new SDTS field, not yet written | frozen-legacy
 # Binding triangle: ID3 TXXX:NAME = Vorbis NAME = MP4 ----:com.apple.iTunes:NAME
 # other_tools: how the field compares across other taggers/players (see docs/sync/tool-comparison.md)
-version: 0.1.0-draft
+version: 0.3.0-draft
 fields:
   - id: "dance"
     display_name: "Dance"
@@ -68,7 +68,7 @@ fields:
     data_type: "enum"
     cardinality: "multi"
     value_source: "SDTS baseline vocabulary -> Moods (canonical names on the Energy x Valence grid)"
-    allowed_values: "Closed enum, multi-value; values joined with '; '. Stored as canonical text; each value carries an Energy axis and a Valence axis, each a 1-10 ordinal on the vocabulary's energy×valence mood model (the consumer discretises to a 3×3 / 5×5 grid). Multi-value captures tracks that shift or sit between cells."
+    allowed_values: "Closed enum, multi-value; values joined with '; '. Stored as canonical text; each value carries an Energy axis and a Valence axis, an Energy ordinal 1-10 and a Valence ordinal 1-9 (neutral 5) on the vocabulary's energy×valence mood model (the consumer discretises to a 3×3 / 5×5 grid). Multi-value captures tracks that shift or sit between cells."
     id3_current: "TMOO"
     id3_proposed: "TMOO, keep the standard frame; do NOT mint TXXX:SDTS_MOOD (routing rule 1: standard concept with a real ID3 frame uses the frame)."
     vorbis: "MOOD"
@@ -94,25 +94,49 @@ fields:
     data_type: "enum"
     cardinality: "single"
     value_source: "SDTS baseline vocabulary -> Vocality (canonical names + aliases)"
-    allowed_values: "Single canonical value per track (enum, cardinality single). Must resolve to a canonical Vocality name; one designated generic value serves as the fallback for mixed/uncertain tracks. Legacy free-text comment-tag forms (e.g. 'Vocal Male' / 'VM' / '(vm)') resolve to canonical values via aliases."
-    id3_current: "COMM:Songs-DB_Custom3 (lang XXX)"
+    allowed_values: "Single canonical value per track (enum, cardinality single): Instrumental, Feature or Vocal, with Scat and Spoken as kinds of Vocal. Who sings is the separate field lead_vocal. The values Male, Female, Duet and Group written before spec 0.3.0 are aliases of Vocal; a reader that finds one also reads it as that lead_vocal value (spec: Conformance). Legacy comment-tag forms (e.g. 'Vocal Male' / 'VM') resolve via aliases in both fields."
+    id3_current: "COMM:Songs-DB_Custom3 (lang XXX), shared with lead_vocal: the column holds both values as one text, e.g. 'Vocal Male' (spec: MediaMonkey columns)"
     id3_proposed: "TXXX:SDTS_VOCALITY"
     vorbis: "SDTS_VOCALITY"
     mm5_mirror: true
     mp4: "----:com.apple.iTunes:SDTS_VOCALITY"
     delimiter: "-"
     authority: "both"
-    description: "Captures whether anyone sings and in what role, instrumental versus a lead singer, an ensemble vocal, an occasional vocal feature over an otherwise instrumental track, or non-lyric voice like scat or spoken word, including the singer's gender where it applies. It describes the presence and character of the voice, not the words sung (lyric language is a separate field)."
-    rationale: "DJs filter on vocality constantly: instrumentals for classes and jams, vocals for social sets, avoiding back-to-back same-singer. Promoting it from comment tags to a structured single-value field makes it queryable and validatable instead of buried in free text."
+    description: "How much of the track is sung and how: instrumental, a mostly instrumental track with one sung part (Feature), or a vocal track, sung, scatted or spoken. It does not say who sings (lead_vocal) or in which language (lyric_language)."
+    rationale: "DJs filter on vocality constantly: instrumentals for classes and jams, vocals for social sets. Who sings is a separate choice, so it is a separate field: a big-band track with a male vocal chorus is Feature and Male at once, which one value could not hold."
     type: "enum"
-    dj_use: "Alternate instrumental vs vocal and male vs female leads for variety; pull instrumentals for classes/jams or vocals to draw the crowd."
-    other_tools: "No mainstream tool has a single instrumental-vs-vocal + lead-type field. Closest is relational: MusicBrainz models it via the recording-work 'performance' relationship's 'instrumental' attribute and artist-recording 'vocal' performer relationships (reach files as performer:vocals); Discogs uses credit Roles ('Lead Vocals'); Apple treats 'Instrumental'/'Male Version' as title-version suffixes. MediaMonkey/MusicBee/JRiver/foobar2000 have no native field. SDTS folds instrumental/vocal + lead composition into one flat enum: SDTS-specific in shape, with clear relational prior art for the instrumental/vocal distinction."
+    dj_use: "Alternate instrumental and vocal tracks; pull instrumentals for classes and jams, or vocals to draw the crowd."
+    other_tools: "No mainstream tool has a single instrumental-vs-vocal field. Closest is relational: MusicBrainz models it via the recording-work 'performance' relationship's 'instrumental' attribute; Apple treats 'Instrumental' as a title-version suffix. MediaMonkey/MusicBee/JRiver/foobar2000 have no native field."
     examples:
       - "Instrumental"
+      - "Vocal"
+      - "Feature"
+      - "Scat"
+  - id: "lead_vocal"
+    display_name: "Lead Vocal"
+    group: "taxonomy-core-a"
+    layer: "taxonomy"
+    status: "active"
+    data_type: "enum"
+    cardinality: "single"
+    value_source: "SDTS baseline vocabulary -> Lead Vocal (canonical names + aliases)"
+    allowed_values: "Single canonical value per track (enum, cardinality single): Male, Female, Duet or Group. Absent on an instrumental track. Legacy comment-tag forms (e.g. 'Vocal Male' / 'VM' / 'Vocal Trio (Female)') resolve via aliases."
+    id3_current: "COMM:Songs-DB_Custom3 (lang XXX), shared with vocality: the column holds both values as one text, e.g. 'Feature Female' (spec: MediaMonkey columns)"
+    id3_proposed: "TXXX:SDTS_LEAD_VOCAL"
+    vorbis: "SDTS_LEAD_VOCAL"
+    mp4: "----:com.apple.iTunes:SDTS_LEAD_VOCAL"
+    delimiter: "-"
+    authority: "both"
+    description: "Who sings the lead: one male singer, one female singer, two equal leads (Duet), or several singers together (Group). Backing singers behind one lead do not make a group. It is a category, not a name: the singers' names are credits (TMCL)."
+    rationale: "A DJ alternates male and female leads to keep a set varied and avoids two duets in a row. Split from vocality in spec 0.3.0, so that it combines with every kind of vocal: a Feature, a Scat or a Spoken track has a lead singer too."
+    type: "enum"
+    dj_use: "Alternate male and female leads for variety, and spread duets and vocal groups through a set."
+    other_tools: "MusicBrainz credits 'lead vocals' as a performer relationship with the singer's name, not a category; Pandora's music genome has a 'gender of lead vocalist' attribute. MediaMonkey/MusicBee/JRiver/foobar2000 have no native field."
+    examples:
       - "Female"
       - "Male"
+      - "Duet"
       - "Group"
-      - "Feature"
   - id: "rhythmic_feel"
     display_name: "Rhythmic Feel"
     group: "taxonomy-core-a"
@@ -156,7 +180,7 @@ fields:
     mp4: "----:com.apple.iTunes:SDTS_INSTRUMENTATION"
     delimiter: "-"
     authority: "both"
-    description: "The performing-ensemble format of the recording, its size tier (solo through large) and idiom. Distinct from instrument_led (which lead voice carries the track) and vocality (presence and gender of vocals): instrumentation is about the shape and weight of the whole group, not who fronts it or whether anyone sings."
+    description: "The performing-ensemble format of the recording, its size tier (solo through large) and idiom. Distinct from instrument_led (which lead voice carries the track), vocality (how much is sung) and lead_vocal (who sings): instrumentation is about the shape and weight of the whole group, not who fronts it or whether anyone sings."
     rationale: "A social-dance DJ reads ensemble to gauge floor weight and authenticity: a Big Band fills a hall and drives an energetic Lindy crowd, a Solo Piano or Vocal+Piano duo sets a slow blues / late-night mood. It is the fastest single-value cue for 'how big does this sound' separate from BPM or genre."
     type: "enum"
     dj_use: "Balance big-band 'meat' against small-combo texture and alternate ensemble size for variety."
@@ -336,13 +360,15 @@ fields:
     allowed_values: "0-5 stars in half-star steps internally (0, 0.5 … 5.0 → 11 levels); on disk a single POPM popularimeter byte 0-255 (the canonical MM-compatible mapping in `popm_bytes`: a writer uses that byte, a reader takes the nearest one; byte 32 reads as 1.5 stars)"
     # Index = half-stars (0 = unrated, 10 = five stars).
     popm_bytes: [0, 13, 1, 54, 64, 118, 128, 186, 192, 242, 255]
+    # The POPM owner whose byte is the rating; the Vorbis RATING and the MP4 rate atom hold this owner's rating.
+    popm_owner: "no@email"
     id3_current: "POPM with email/owner 'no@email' (frozen), the popularity byte is the on-disk source of truth"
     id3_proposed: "POPM (keep). A 0-5 star rating is the POPM frame's defined purpose; do NOT reinvent it as TXXX:SDTS_RATING, it would shadow a real frame and break every other tagger that reads POPM."
-    vorbis: "RATING (de-facto 0-100; map the 11 half-star levels onto the 0-100 convention on write)"
-    mp4: "rate (text atom, integer 0-100, 10 per half-star), the only home; do NOT write a freeform ----:com.apple.iTunes:RATING, MediaMonkey ignores it"
+    vorbis: "RATING (de-facto 0-100, the rating of the owner no@email; map the 11 half-star levels onto the 0-100 convention on write). RATING:<owner> holds the rating of another POPM owner as a fraction 0.0-1.0 (the Quod Libet and Picard form)"
+    mp4: "rate (text atom, integer 0-100, 10 per half-star), the only home; do NOT write a freeform ----:com.apple.iTunes:RATING, MediaMonkey ignores it. MP4 holds one rating only, that of the owner no@email (MediaMonkey 2024.2 writes rate as text, measured in .m4a)"
     delimiter: "- (single value, no delimiter)"
     authority: "reference-impl"
-    description: "The DJ's quality/usability rating of the track on a 0-5 scale in half-star increments. Internally carried as half-stars; on disk it is a single POPM popularity byte under owner 'no@email' so MediaMonkey and JRiver read the same stars. It is a workflow judgement (is this track worth playing), distinct from danceability or energy."
+    description: "The DJ's quality/usability rating of the track on a 0-5 scale in half-star increments. Internally carried as half-stars; on disk it is a single POPM popularity byte under owner 'no@email' so MediaMonkey and JRiver read the same stars. It is a workflow judgement (is this track worth playing), distinct from danceability or energy, and it is where a DJ records how strongly a track pulls dancers onto the floor, which danceability does not rate. Its stars are the DJ's own judgement: the standard defines no anchors for them."
     rationale: "A DJ prunes a large library down to gig-ready tracks; the star rating is the at-a-glance keep/skip signal surfaced next to the Custom2 pool marker in the editor. POPM (not a custom TXXX) is mandatory because MM5 and JRiver both sort and filter on the native rating column."
     type: "rating"
     dj_use: "Your fastest trust signal mid-set, 'which of my 150-BPM tracks is actually a killer'."
@@ -412,44 +438,36 @@ fields:
     status: "active"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range (1-10); human-set, optionally seeded from audio energy estimate"
-    allowed_values: "discrete integer 1-10 (1 = softest playing, 10 = full force; ~5-6 typical). Part of the 1-10 rating-scale family. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte."
-    scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Where normal playing becomes hard playing stays a judgement, above all on old recordings: judge the playing, not the loudness of the transfer."
+    value_source: "numeric range (1-10, shown as half steps); human-set, optionally seeded from audio energy estimate"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): steps = value / 2, so 2 = 1 step, 10 = 5 steps and 1 = half a step. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Stored as a plain integer in TXXX:SDTS_ENERGY, NOT a 0-255 byte. There is no 0: an absent tag means unknown."
+    scale_kind: "unipolar"
+    pictogram: ["⚡"]
+    scale_note: "Rate how hard the record is played over most of its length; a short intro or ending does not count. Listen for how much of the track is played hard and where the rests fall. Judge the playing, not the loudness of the transfer, above all on old recordings. Where normal playing becomes hard playing stays a judgement."
     scale:
-      - value: 1
-        description: "Soft throughout; one or two parts, with gaps of silence."
       - value: 2
-        description: "Soft throughout; several parts, no gaps."
-      - value: 3
-        description: "Held back throughout; no accent stands out."
+        description: "Soft from start to end, nothing rises; dancers move small, with almost no push."
       - value: 4
-        description: "Held back, with a few gentle accents or one small lift."
-      - value: 5
-        description: "Normal force throughout; no section rises above the rest."
+        description: "Mostly held back with a few gentle accents; dancers mark them but stay small."
       - value: 6
-        description: "Normal force, with one or two sections clearly above the rest."
-      - value: 7
-        description: "Hard playing for about half of the track."
+        description: "Medium force with one or two harder sections where dancers can go bigger."
       - value: 8
-        description: "Hard playing for most of the track, with short rests."
-      - value: 9
-        description: "Hard playing throughout, and it keeps building."
+        description: "Hard for most of the track, with short rests; dancers move big and grounded."
       - value: 10
-        description: "Full force from the first bars to the last; no section could be played harder."
+        description: "Full force throughout, nothing could be played harder; dancers never settle."
     id3_current: "n/a (new field): today only implicit in TMOO via the mood's energy axis"
     id3_proposed: "TXXX:SDTS_ENERGY (docs previously floated TXXX:SB_ENERGY to avoid the contested bare ENERGYLEVEL; SDTS uses SDTS_ENERGY)"
     vorbis: "SDTS_ENERGY"
     mp4: "----:com.apple.iTunes:SDTS_ENERGY"
     delimiter: "- (single value)"
     authority: "reference-impl"
-    description: "A standalone 1-10 rating of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 3. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness)."
-    rationale: "Energy is THE set-pacing lever for building and releasing a night's arc, but the mood grid welds energy to valence (you cannot say 'high energy, dark') and offers only three steps. A 1-10 standalone field lets the DJ sequence opener→builder→peak→cooldown by drive rather than by tempo or mood. Chosen as 1-10 (not 1-5 or 0-100): ten steps give finer set-pacing granularity than five, and it aligns with Mixed In Key's ENERGYLEVEL 1-10 read-alias."
+    description: "A standalone five-step rating of how hard the record is played, independent of both BPM and the mood's valence. That is the part of floor-drive a listener can check: a slow grinding blues can be energy 8 at 70 BPM; a bright mid-tempo novelty can be energy 4. Decouples the 'how much does this lift the floor' lever from the energy×valence mood grid, which is too coarse (only high/medium/low and always tied to brightness)."
+    rationale: "Energy is THE set-pacing lever for building and releasing a night's arc, but the mood grid welds energy to valence (you cannot say 'high energy, dark') and offers only three steps. A standalone field lets the DJ sequence opener→builder→peak→cooldown by drive rather than by tempo or mood. Five defined steps are few enough that two taggings of one track agree; the half steps keep the set-pacing granularity of ten values, and the stored 1-10 aligns with Mixed In Key's ENERGYLEVEL 1-10 read-alias."
     type: "rating"
     dj_use: "Build the night's energy arc and contrast, pull an opener, a builder, a peak, a cool-down."
     other_tools: "No standardized energy frame. Mixed In Key writes energy as TXXX:EnergyLevel / ENERGYLEVEL (casing inconsistent across versions; some versions push 'Energy N' into the COMM comment), read by Serato/Traktor; beaTunes/Spotify expose computed values. SDTS uses a clean structured TXXX:SDTS_ENERGY (consider documenting ENERGYLEVEL as a read alias) rather than overloading COMM. The 1-10 is the human analogue of the Spotify/Echo Nest 'energy' (arousal/intensity) audio feature (0.0-1.0); Spotify deprecated that endpoint for new apps on 2024-11-27: a practical reason to store it as a first-class tag."
     examples:
-      - "3"
-      - "5"
+      - "4"
+      - "6"
       - "8"
   - id: "valence"
     display_name: "Valence"
@@ -458,44 +476,36 @@ fields:
     status: "active"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range (1-10); human-set, optionally seeded from the track's moods or an audio valence estimate"
-    allowed_values: "discrete integer 1-10 (1 = darkest, 10 = brightest; ~5-6 typical). Part of the 1-10 rating-scale family, and the same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte."
-    scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count. The border between 4 and 6, and step 9, stay a judgement."
+    value_source: "numeric range (1-9, centred on 5); human-set, optionally seeded from the track's moods or an audio valence estimate"
+    allowed_values: "discrete integer 1-9 on a bipolar five-step scale (spec: Scales): 1 = darkest, 5 = neutral, 9 = brightest, shown as -2 to +2 in half steps (position = (value - 5) / 2). The anchors are 1, 3, 5, 7 and 9; an even value lies between its two neighbours. The same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte. There is no 0: an absent tag means unknown. A file tagged before spec 0.3.0 may hold 10, which means 9."
+    scale_kind: "bipolar"
+    pictogram: ["🙁", "🙂"]
+    scale_note: "Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count, so a quiet song can be as dark or as bright as a loud one. A low value means a dark record, not a bad one. Where one colour stops prevailing stays a judgement."
     scale:
       - value: 1
-        description: "Bleak throughout; nothing in the melody, harmony or voice brightens it."
-      - value: 2
-        description: "Dark throughout, with one or two brief lighter moments."
+        description: "Dark throughout: minor or brooding harmony, sad or bitter melody; dancers feel the ache."
       - value: 3
-        description: "Dark for most of the track; a minor or heavy blues colour prevails and lighter passages are short."
-      - value: 4
-        description: "More dark than bright; lighter passages are clear, but the music keeps returning to the dark."
+        description: "Mostly dark: brighter passages occur, but it keeps returning to dark; dancers stay serious."
       - value: 5
-        description: "Neither dark nor bright; neither side prevails."
-      - value: 6
-        description: "Slightly more bright than dark; a wistful or blue colour returns in places."
+        description: "Dark and bright balance, or the mood stays plain; neither colour prevails."
       - value: 7
-        description: "Bright for most of the track; darker passages are short."
-      - value: 8
-        description: "Bright throughout and warm; no passage turns dark."
+        description: "Mostly bright: darker passages occur, but it keeps returning to bright; dancers feel good."
       - value: 9
-        description: "Bright throughout and cheerful; the voice or the soloists sound as if they smile."
-      - value: 10
-        description: "Openly joyful from the first bars to the last; nothing could sound brighter."
+        description: "Bright throughout: major harmony, a warm or smiling melody; dancers feel glad."
     id3_current: "n/a (new field), today only implicit in TMOO via the mood's valence axis"
     id3_proposed: "TXXX:SDTS_VALENCE"
     vorbis: "SDTS_VALENCE"
     mp4: "----:com.apple.iTunes:SDTS_VALENCE"
     delimiter: "- (single value)"
     authority: "reference-impl"
-    description: "A standalone 1-10 brightness rating, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged."
-    rationale: "Energy became a standalone field because the mood grid welds drive to brightness; the identical argument holds for the other axis, and leaving it out left the grid half-tagged. A track carries zero or more moods, so a consumer wanting one valence coordinate must fold a multi-value set through a rule the standard does not define, and gets nothing at all for an untagged track. A first-class field makes the coordinate a stated fact instead of a per-consumer inference. Kept at 1-10 so track valence, track energy and the vocabulary's own energy/valence axes share one substrate and can be compared without rescaling; any 3x3 / 5x5 discretisation stays a consumer choice."
+    description: "A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 4 / valence 7. Independent of BPM and of which moods are tagged."
+    rationale: "Energy became a standalone field because the mood grid welds drive to brightness; the identical argument holds for the other axis, and leaving it out left the grid half-tagged. A track carries zero or more moods, so a consumer wanting one valence coordinate must fold a multi-value set through a rule the standard does not define, and gets nothing at all for an untagged track. A first-class field makes the coordinate a stated fact instead of a per-consumer inference. Stored as 1-9 because valence has two poles and needs a true neutral middle, which a scale with an even number of values lacks; the vocabulary's own valence axis uses the same 1-9, so track valence and mood valence compare without rescaling. Any 3x3 / 5x5 discretisation stays a consumer choice."
     type: "rating"
     dj_use: "Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records."
-    other_tools: "No tagger has a valence frame: Mixed In Key writes energy only, beaTunes and MediaMonkey expose mood text. The 1-10 is the human analogue of the Spotify/Echo Nest 'valence' audio feature (0.0-1.0, deprecated for new apps 2024-11-27) and of Essentia's valence models: a practical reason to store it as a first-class tag rather than re-derive it. The axis itself is the valence dimension of Russell's circumplex model of affect (1980), the same plane the mood vocabulary is placed on."
+    other_tools: "No tagger has a valence frame: Mixed In Key writes energy only, beaTunes and MediaMonkey expose mood text. The 1-9 has the nine points of the Self-Assessment Manikin used in music-emotion research, and is the human analogue of the Spotify/Echo Nest 'valence' audio feature (0.0-1.0, deprecated for new apps 2024-11-27) and of Essentia's valence models: a practical reason to store it as a first-class tag rather than re-derive it. The axis itself is the valence dimension of Russell's circumplex model of affect (1980), the same plane the mood vocabulary is placed on."
     examples:
       - "3"
-      - "6"
+      - "5"
       - "9"
   - id: "tempo_stability"
     display_name: "Tempo Stability"
@@ -744,44 +754,36 @@ fields:
     status: "proposed"
     data_type: "int"
     cardinality: "single"
-    value_source: "numeric range 1–10; human-set, optionally seeded from beat-clarity in FS_BEATS analysis then human-confirmed"
-    allowed_values: "discrete integer 1-10 (1 = barely danceable / listening-only, 10 = irresistible floor track). Part of the 1-10 rating-scale family. Plain integer in TXXX:SDTS_DANCEABILITY."
-    scale_note: "Rate how easily a dancer finds the beat and stays with it over most of the track; a short intro or ending does not count. Steps 1 to 7 can be checked by stepping to the track; 8 to 10 stay a judgement."
+    value_source: "numeric range 1-10, shown as half steps; human-set, optionally seeded from beat clarity in FS_BEATS analysis then human-confirmed"
+    allowed_values: "discrete integer 1-10 on a unipolar five-step scale (spec: Scales): steps = value / 2, so 2 = 1 step (listening music), 8 = 4 steps (a beginner is never caught out), 10 = 5 steps (a class can drill a figure) and 1 = half a step. The anchors are 2, 4, 6, 8 and 10; an odd value lies between its two neighbours. Plain integer in TXXX:SDTS_DANCEABILITY. There is no 0: an absent tag means unknown."
+    scale_kind: "unipolar"
+    pictogram: ["👣"]
+    scale_note: "Rate how clearly and predictably the music shows a dancer the beat and the phrase over most of the track; a short intro or ending does not count. Count along or step to the track. Do not rate how strongly the track pulls people onto the floor. What counts as a break the band sets up stays a judgement."
     scale:
-      - value: 1
-        description: "No steady pulse to step to."
       - value: 2
-        description: "A pulse in some passages only; most of the track cannot be stepped to."
-      - value: 3
-        description: "A pulse is there, but it takes several bars to find and gets lost again."
+        description: "Most of the track has no beat to clap, so dancers stand or guess."
       - value: 4
-        description: "The beat is easy to find, but stops, tempo changes or long passages without rhythm interrupt it."
-      - value: 5
-        description: "A clear beat from start to end, with some irregular phrases or breaks that catch a dancer out."
+        description: "A clear beat mostly, but stops, tempo changes or beatless passages lose dancers."
       - value: 6
-        description: "A clear beat and regular phrases; an experienced dancer predicts every change."
-      - value: 7
-        description: "As 6, and a beginner keeps the beat without help."
+        description: "Steady beat throughout; experienced dancers predict every break or odd phrase, beginners miss some."
       - value: 8
-        description: "As 7, and the groove holds and pulls you along throughout."
-      - value: 9
-        description: "As 8, and the breaks and accents invite a dancer to play with them."
+        description: "Beginners never lose beat or phrase; few breaks, each set up at a phrase end."
       - value: 10
-        description: "As 9, and people get up to dance within the first phrase."
+        description: "A class can drill a figure throughout: one phrase length, no breaks or stops."
     id3_current: "n/a (new field)"
     id3_proposed: "TXXX:SDTS_DANCEABILITY"
     vorbis: "SDTS_DANCEABILITY"
     mp4: "----:com.apple.iTunes:SDTS_DANCEABILITY"
     delimiter: "-"
     authority: "reference-impl"
-    description: "A 1–10 beat-clarity / floor-readiness score answering \"is this danceable, or is it a listening track?\", the single dimension DJ guides rank above genre and BPM. It decouples \"good music\" from \"good FLOOR music\": a beloved torch ballad can be a 2, an average jump tune a 7. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
-    rationale: "Per handoff section B (medium priority): \"DJ guides rank danceability above genre/BPM.\" The current taxonomy has no way to flag a track as listening-only versus floor-filling; energy and BPM both miss it (high-energy listening pieces exist). A confirmable numeric makes \"pull me only 8 and up\" possible."
+    description: "A five-step score of how clearly and predictably the music shows a dancer the beat and the phrase, answering \"is this a listening track, and can a beginner or a class dance it without being caught out?\". It is not how strongly the track pulls people onto the floor: groove research finds the strongest pull at moderate syncopation, which makes a track less predictable, so one number cannot hold both. Floor pull belongs to the DJ's rating. A beloved floor-filler full of breaks can be 3 of 5, an average steady tune 4. Auto-derivable as a first pass from beat-grid pulse strength in the FS_BEATS cache, then human-confirmed (gate-able)."
+    rationale: "DJ guides rank a clearly heard beat above genre and BPM, and a beginner set or a class needs tracks without surprises. Energy and BPM both miss it (high-energy listening pieces exist). Keeping floor pull out makes every step checkable by counting along, and \"4 stars and up\" becomes the beginner filter."
     type: "rating"
-    dj_use: "Separate genuine floor tracks from listening-only music."
-    other_tools: "No native tag field in any tagger; exists only as a computed value (Echo Nest 0-1 / Essentia / Spotify Audio Features), stored ad-hoc in TXXX or a DB. SDTS defines TXXX:SDTS_DANCEABILITY as the human-confirmed 1-10 analogue; Spotify deprecated its audio-features endpoint for new apps on 2024-11-27, so the open computed source is Essentia/AcousticBrainz."
+    dj_use: "Separate floor tracks from listening music, and find the tracks a beginner or a class can dance without being caught out."
+    other_tools: "No native tag field in any tagger; exists only as a computed value (Echo Nest 0-1 / Essentia / Spotify Audio Features), stored ad-hoc in TXXX or a DB. Those scores also measure beat regularity rather than the urge to move, and BallroomDJ likewise keeps a song's dance Level apart from its Rating. SDTS defines TXXX:SDTS_DANCEABILITY as the human-confirmed analogue; Spotify deprecated its audio-features endpoint for new apps on 2024-11-27, so the open computed source is Essentia/AcousticBrainz."
     examples:
       - "10"
-      - "5"
+      - "6"
       - "2"
   - id: "lyric_language"
     display_name: "Lyric Language"
@@ -791,7 +793,7 @@ fields:
     data_type: "enum"
     cardinality: "multi"
     value_source: "ISO 639-2 three-letter language codes (external standard, not an SDTS vocabulary)"
-    allowed_values: "ISO 639-2 codes in lower case, e.g. eng, fra, deu, ita, spa, slv; the code zxx (no linguistic content) marks a track without words (cross-check against Vocality=Instrumental). Where ISO 639-2 has two codes for a language, use the terminology code (fra, deu); a reader also meets the bibliographic one (fre, ger) in files of other tools. Multi-value for multilingual tracks. Unset = unknown."
+    allowed_values: "ISO 639-2 codes in lower case, e.g. eng, fra, deu, ita, spa, slv; the code zxx (no linguistic content) marks a track without words (cross-check against vocality Instrumental). Where ISO 639-2 has two codes for a language, use the terminology code (fra, deu); a reader also meets the bibliographic one (fre, ger) in files of other tools. Multi-value for multilingual tracks. Unset = unknown."
     id3_current: "TLAN"
     id3_proposed: "TLAN, the standard frame is the only home; do NOT mint TXXX:SDTS_LYRIC_LANGUAGE"
     vorbis: "LANGUAGE"
@@ -799,7 +801,7 @@ fields:
     delimiter: "; "
     authority: "both"
     description: "The language(s) of the sung or spoken words, the lyric language a DJ screens for crowd comprehension and sing-along sets. This is the content language of the words themselves, not the language tagged on the recording's metadata. Where Vocality captures the presence and type of voice, this captures what tongue that voice is in."
-    rationale: "A DJ in a non-English-speaking scene (or a themed multilingual social) needs to know the lyric language for crowd comprehension and sing-along sets. Vocality already captures presence/type of voice but not the language; this fills that gap without overloading the vocality field."
+    rationale: "A DJ in a non-English-speaking scene (or a themed multilingual social) needs to know the lyric language for crowd comprehension and sing-along sets. Vocality and lead_vocal capture how much is sung and by whom, but not the language; this fills that gap without overloading the vocality field."
     type: "enum[]"
     dj_use: "Filter by sung language for language-specific rooms or sing-along sets."
     other_tools: "Standard frame TLAN (ID3, ISO 639-2), LANGUAGE in Vorbis comments and as an MP4 freeform atom: Picard, Mp3tag, Kid3, MusicBee, beets, MediaMonkey, JRiver, foobar2000."
@@ -909,6 +911,8 @@ fields:
 # FieldId so a consumer can key a taxonomy-agnostic field map without magic strings, but no spec section, no
 # field doc, and no SDTS_ frame. Each names the standard ID3 frame it derives from where one exists, and the
 # Vorbis field and MP4 atom the reference implementation reads and writes; the id itself is frame-independent.
+# `read_aliases` lists further names a reader accepts in each container (a writer uses only the home name);
+# MP4 freeform names are matched ignoring case. `unbound` gives the reason a container has no name for the field.
 standard_fields:
   - id: "title"
     display_name: "Title"
@@ -931,6 +935,9 @@ standard_fields:
   - id: "key"
     display_name: "Key"
     frame: "TKEY"
+    vorbis: "INITIALKEY"
+    mp4: "----:com.apple.iTunes:initialkey"
+    notes: "The MP4 name is lower case as Picard and TagLib write it; a reader matches it ignoring case."
     description: "Musical key, standard library metadata (ID3 TKEY)."
   - id: "grouping"
     display_name: "Grouping"
@@ -971,11 +978,48 @@ standard_fields:
   - id: "isrc"
     display_name: "ISRC"
     frame: "TSRC"
+    vorbis: "ISRC"
+    mp4: "----:com.apple.iTunes:ISRC"
+    notes: "ISRC is the Vorbis field the Xiph comment recommendation lists; the MP4 freeform name is the one Picard and TagLib write."
     description: "The International Standard Recording Code of this recording, standard library metadata (ID3 TSRC)."
   - id: "source_link"
     display_name: "Source Link"
     frame: "WOAS"
+    unbound:
+      vorbis: "No Vorbis comment name for the ID3 frame WOAS is in common use; the standard defines none until one is."
+      mp4: "No MP4 atom or freeform name for the ID3 frame WOAS is in common use; the standard defines none until one is."
     description: "The web page this recording's audio was obtained from, as one absolute https URL, standard library metadata (ID3 WOAS)."
+  - id: "original_artist"
+    display_name: "Original Artist"
+    frame: "TOPE"
+    vorbis: "ORIGINALARTIST"
+    mp4: "----:com.apple.iTunes:ORIGINAL ARTIST"
+    read_aliases:
+      vorbis: ["ORIGARTIST"]
+      mp4: ["----:com.apple.iTunes:ORIGINALARTIST"]
+    notes: "The MP4 name with a space is the one MediaMonkey 2024.2 writes (measured in .m4a); Picard and TagLib write ORIGINALARTIST, which a reader also accepts. ORIGARTIST is the Mp3tag name. Several performers are separate values, as in TPE1."
+    description: "The original performer(s) of the work when this recording is a cover or a tribute, standard library metadata (ID3 TOPE)."
+  - id: "original_album"
+    display_name: "Original Album"
+    frame: "TOAL"
+    vorbis: "ORIGINALALBUM"
+    mp4: "----:com.apple.iTunes:ORIGINAL ALBUM"
+    read_aliases:
+      vorbis: ["ORIGALBUM"]
+      mp4: ["----:com.apple.iTunes:ORIGINALALBUM"]
+    notes: "MediaMonkey writes its original TITLE here, in ID3 TOAL and in MP4 ORIGINAL ALBUM alike (measured in .m4a with MediaMonkey 2024.2), not the original album. A reader cannot tell the two meanings apart from the value; the original title has its own field, original_title. Copying such a value to another container carries the ambiguity with it. ORIGALBUM is the Mp3tag name."
+    description: "The album, show or film the work originally appeared on, when this release differs, standard library metadata (ID3 TOAL)."
+  - id: "original_release_date"
+    display_name: "Original Release Date"
+    frame: "TDOR"
+    vorbis: "ORIGINALDATE"
+    mp4: "----:com.apple.iTunes:ORIGINAL DATE"
+    read_aliases:
+      id3: ["TORY"]
+      vorbis: ["ORIGINALYEAR", "ORIGYEAR"]
+      mp4: ["----:com.apple.iTunes:ORIGINALDATE"]
+    notes: "A full date (YYYY-MM-DD) or a bare year. TORY is the year-only ID3v2.3 frame. The MP4 name with a space is the one MediaMonkey 2024.2 writes (measured in .m4a, as 1956-03-12); Picard writes originaldate, Kodi reads only that lower-case name."
+    description: "The original release date of the work, distinct from the date of this release, standard library metadata (ID3 TDOR)."
 
 # The Vorbis field and MP4 freeform name (the same text in both) of each credit in the ID3 frames TIPL and TMCL.
 # A value is the person alone under a role's own name, and "Person (role)" or "Person (instrument)" under the two
@@ -996,6 +1040,39 @@ credit_tags:
     - role: "DJ-mix"
       name: "DJMIXER"
       aliases: ["djmixer"]
+
+# MediaMonkey 5's own columns, the slots MediaMonkey sorts and filters on. `id3` is the frame of the column in ID3,
+# `name` its Vorbis field and MP4 freeform name (under com.apple.iTunes), the same text in both. A column a field of
+# the standard reuses is named by that field's `id3_current`. `unbound` gives the reason a container has no name.
+# The MP4 names were measured with MediaMonkey 2024.2 in .m4a files, the Opus and Ogg names are in
+# docs/sync/sync-strategy.md; the FLAC names are not measured.
+mediamonkey_columns:
+  - id3: "COMM:Songs-DB_Occasion"
+    name: "OCCASION"
+  - id3: "COMM:Songs-DB_Custom1"
+    name: "CUSTOM1"
+  - id3: "COMM:Songs-DB_Custom2"
+    name: "CUSTOM2"
+  - id3: "COMM:Songs-DB_Custom3"
+    name: "CUSTOM3"
+  - id3: "COMM:Songs-DB_Custom4"
+    name: "CUSTOM4"
+  - id3: "COMM:Songs-DB_Custom5"
+    name: "CUSTOM5"
+  - id3: "COMM:Songs-DB_Custom6"
+    name: "CUSTOM6"
+  - id3: "COMM:Songs-DB_Custom7"
+    name: "CUSTOM7"
+  - id3: "COMM:Songs-DB_Custom8"
+    name: "CUSTOM8"
+  - id3: "COMM:Songs-DB_Custom9"
+    name: "CUSTOM9"
+  - id3: "COMM:Songs-DB_Custom10"
+    name: "CUSTOM10"
+  - id3: "TXXX:Quality"
+    name: "QUALITY"
+    unbound:
+      vorbis: "Not measured: MediaMonkey writes QUALITY in MP4 files, its name in Vorbis comments is unknown."
 
 standard_frames:
   - frame: "TIT2"
@@ -1173,3 +1250,7 @@ reference_impl_private:
   - frame: "TXXX:FS_MANUAL_GAIN"
     legacy: ["TXXX:SG_MANUAL_GAIN"]
     purpose: "Playback gain trim the DJ sets for a track, in dB; separate from the measured ReplayGain."
+  - frame: "TXXX:FS_AUDIO_HASH"
+    purpose: "Digest of the audio bytes without tags, computed by SdtsAudioDigest.Compute (package SocialDanceTaggingStandard.Files). 'sha256:<64 lowercase hex>': SHA-256 over the whole audio byte range of an MP3, MP4 or FLAC file, or over the sound data of an AIFF file (its SSND chunk after the offset). 'sha256-data:<64 lowercase hex>': SHA-256 over the payload of the data chunk of a WAV file. 'sha256-sampled:<64 lowercase hex>' and 'sha256-data-sampled:<64 lowercase hex>': an AIFF or WAV range over 16 MiB (SdtsAudioDigest.ComputeSampled for a consumer's own container); SHA-256 over the range length (8-byte little-endian) and 32 evenly spaced 64 KiB blocks, block i at start + (length - 65536) * i / 31. 'sha256-packets:<64 lowercase hex>': an Ogg file; SHA-256 over its audio packets, each preceded by its length (4-byte little-endian), because a writer renumbers Ogg pages on a tag change. A 'sha256:' value on an Ogg file is the older form over its audio pages (SdtsAudioDigest.ComputeWhole over the range of ISdtsAudioData.FindAudioRange), which a tag change can alter; it is checked by computing it that way and replaced by the 'sha256-packets:' value. Absent when the audio cannot be told apart from the metadata; never the whole file in place of the audio (an MP3 without any tag is all audio, so its range is the whole file)."
+  - frame: "TXXX:FS_DUPLICATE_GROUP"
+    purpose: "Duplicate grouping of a track (JSON object {\"group\", \"recording\", \"transfer\", \"primary\", \"proposed\"}): group, recording and transfer are GUIDs in the 'D' format (lowercase, hyphenated, 36 characters); primary and proposed are booleans. A missing key means unknown."

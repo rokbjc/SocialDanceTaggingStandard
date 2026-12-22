@@ -3,6 +3,16 @@
   display: block;
 }
 
+/* The links of the theme are too dark to read on the black bar. */
+.md-banner a {
+  color: #ffb27a;
+}
+
+.md-typeset :is(h1, h2) {
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
 .md-path.sdts-trail {
   margin: 0;
   padding: 0;
@@ -12,6 +22,7 @@
 }
 
 .sdts-trail .md-path__list {
+  scrollbar-width: none;
   margin: 0 auto;
   padding: 0.35rem 0.6rem;
 }
@@ -149,45 +160,14 @@
   }
 }
 
-/* The start page: every dance as a word, coloured by its pack. */
-.md-typeset .sdts-cloud {
-  --word-lightness: 27%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: baseline;
-  gap: 0.1rem 0.9rem;
-  margin: 1.2rem 0;
-  line-height: 1.35;
+/* The start page: the dances of each family. */
+[dir] .md-typeset .sdts-facts.sdts-families li {
+  grid-template-columns: 10.5rem 1fr;
 }
 
-[data-md-color-scheme="slate"] .sdts-cloud {
-  --word-lightness: 72%;
-}
-
-.md-typeset .sdts-cloud a {
-  color: hsl(var(--word-hue) 75% var(--word-lightness));
-  font-size: 0.85rem;
-}
-
-.md-typeset .sdts-cloud a:is(:hover, :focus) {
-  text-decoration: underline;
-}
-
-.md-typeset .sdts-cloud__large a {
-  font-size: 1.45rem;
+.md-typeset .sdts-families li > a {
   font-weight: 700;
 }
-
-.sdts-cloud__0 { --word-hue: 28; }
-.sdts-cloud__1 { --word-hue: 215; }
-.sdts-cloud__2 { --word-hue: 350; }
-.sdts-cloud__3 { --word-hue: 285; }
-.sdts-cloud__4 { --word-hue: 130; }
-.sdts-cloud__5 { --word-hue: 185; }
-.sdts-cloud__6 { --word-hue: 50; }
-.sdts-cloud__7 { --word-hue: 250; }
-.sdts-cloud__8 { --word-hue: 320; }
 
 /* The start page: the other tags of the record, in small print. */
 .md-typeset .sdts-sheet {
@@ -253,6 +233,148 @@
   font-style: normal;
 }
 
+.md-typeset .sdts-videos:is(:has(figure ~ figure), :not(:has(figure))) > .sdts-facts {
+  grid-column: 1 / -1;
+}
+
+/* How a dance or a genre came about: the instruction, then the ingredient and what it gave. */
+[dir] .md-typeset .sdts-recipe ul {
+  margin: 0;
+}
+
+[dir] .md-typeset .sdts-recipe li {
+  display: grid;
+  grid-template-columns: 4.6rem 1fr;
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.md-typeset .sdts-recipe li > strong {
+  padding-top: 0.1rem;
+  text-align: right;
+}
+
+.md-typeset .sdts-recipe li > span {
+  padding: 0 0 0.9rem 0.9rem;
+  border-left: 0.1rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .sdts-recipe li:last-child > span {
+  border-color: #b55a0c;
+}
+
+.md-typeset .sdts-recipe a,
+.sdts-recipe__outside,
+.sdts-recipe__result {
+  display: inline-block;
+  margin-bottom: 0.2rem;
+  padding: 0 0.5rem;
+  border: 0.05rem solid currentcolor;
+  border-radius: 0.2rem;
+}
+
+.sdts-recipe__outside {
+  border-style: dashed;
+}
+
+.sdts-recipe__result {
+  border: 0.1rem solid #b55a0c;
+  font-weight: 700;
+}
+
+.sdts-recipe__when {
+  color: var(--md-default-fg-color--light);
+}
+
+/* Facts in lines: the name of a fact, then the fact. */
+[dir] .md-typeset .sdts-facts ul {
+  margin: 0;
+  border-top: 0.2rem solid #b55a0c;
+}
+
+[dir] .md-typeset .sdts-facts li {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.6rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.45rem 0;
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .sdts-facts li > span:first-child {
+  color: var(--md-default-fg-color--light);
+}
+
+/* A scale: the pictograms of a value, its meaning, and the stored number. */
+.md-typeset img[src*="/scales/"] {
+  height: 1rem;
+  vertical-align: -0.2rem;
+}
+
+.md-typeset .sdts-sheet img[src*="/scales/"] {
+  height: 0.8rem;
+}
+
+[dir] .md-typeset .sdts-scale ul {
+  margin: 0;
+  border-top: 0.2rem solid #b55a0c;
+}
+
+[dir] .md-typeset .sdts-scale li {
+  display: grid;
+  grid-template-columns: 6rem 1fr auto;
+  gap: 0.1rem 0.9rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.4rem 0;
+  list-style: none;
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+[dir] .md-typeset .sdts-scale--bipolar li {
+  grid-template-columns: 2.6rem 1fr auto;
+}
+
+.md-typeset .sdts-scale li > span:first-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 44rem) {
+  [dir] .md-typeset .sdts-facts.sdts-families li {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  [dir] .md-typeset .sdts-scale li {
+    grid-template-columns: 1fr auto;
+  }
+
+  .md-typeset .sdts-scale li > span:nth-child(2) {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  /* The genre tables keep the name, the era, the tempo and how much the genre is danced. */
+  .md-typeset table:has(.sdts-range) :is(th, td):is(:nth-child(2), :nth-child(5)) {
+    display: none;
+  }
+
+  /* The dance tables keep the name, the tempo and the genres; the page of a dance has its other names. */
+  .md-typeset table:has([id^="dance-"]) :is(th, td):is(:nth-child(2), :nth-child(3), :nth-child(4)) {
+    display: none;
+  }
+
+  .md-typeset table:is(:has(.sdts-range), :has([id^="dance-"])) :is(th, td) {
+    min-width: 0;
+    padding-inline: 0.4rem;
+  }
+
+  .sdts-range {
+    min-width: 4rem;
+  }
+}
+
 [dir] .md-typeset .sdts-tempo ul {
   margin: 0;
 }
@@ -271,10 +393,31 @@
   background: var(--md-code-bg-color);
 }
 
+/* The scale under the bands, in the column of the bands. */
+.md-typeset .sdts-tempo__axis {
+  display: grid;
+  grid-template-columns: 8rem 1fr 3.6rem;
+  gap: 0.5rem;
+  font-size: 0.65rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.sdts-tempo__axis > div {
+  position: relative;
+  grid-column: 2;
+  height: 1.2rem;
+  border-top: 0.05rem solid var(--md-default-fg-color--lighter);
+}
+
+.sdts-tempo__axis span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+
 .md-typeset .sdts-tempo__band {
   position: absolute;
   height: 100%;
-  background: var(--md-default-fg-color--lightest);
+  background: #a3a8b5;
 }
 
 .md-typeset .sdts-tempo__this {
@@ -418,4 +561,36 @@
 
 .sdts-rhythm__on {
   filter: brightness(1.3);
+}
+
+/* On a phone the name of an instrument stands above its line, so the whole bar fits. */
+@media (max-width: 44rem) {
+  .sdts-rhythm__roll {
+    grid-template-columns: 1fr;
+    min-width: 0;
+  }
+
+  .sdts-rhythm__roll > div:nth-child(2) {
+    display: none;
+  }
+
+  .sdts-rhythm__lines {
+    left: 0;
+  }
+
+  .sdts-rhythm__name {
+    position: relative;
+    z-index: 2;
+    background: var(--md-default-bg-color);
+  }
+
+  .sdts-rhythm__name small {
+    display: inline;
+    margin-left: 0.4rem;
+  }
+
+  .sdts-rhythm__stroke {
+    padding-left: 0.1rem;
+    font-size: 0.55rem;
+  }
 }

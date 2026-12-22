@@ -34,7 +34,9 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
-from _vocabulary import VOCAB, guest_packs, is_current_dance, load, page_pack, slug, value_page
+from _origins import TITLE as ORIGIN_TITLE
+from _origins import origin_section
+from _vocabulary import VOCAB, dimension_file, is_current_dance, load, pack_file, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -64,6 +66,7 @@ CHIP_LABEL = {"dance_relevance": "dance", "bpm_range": "bpm", "subdivision": "su
 # Columns for the TABLE-layout (short) dimensions: between Code and Description.
 COLS = {
     "vocality": ["aliases"],
+    "lead_vocal": ["aliases"],
     "theme": ["aliases"],
     "recording_context": ["aliases"],
     "recording_quality_era": ["era", "aliases"],
@@ -94,11 +97,12 @@ TIER_LEGEND = {
 
 # Optional per-dimension explanatory note rendered under the axes legend.
 DIM_NOTE = {
-    "vocality": "Codes read as `V` (vocal) + an optional **type** (`X` featured · `S` scat · `W` "
-                "spoken · `G` group · `D` duet; omit for a plain lead) + an optional **gender suffix** "
-                "(`M` male · `F` female). So `VM` = male lead, `VX` = featured (any gender), `VXM` = "
-                "featured male, `VSF` = scat female; `V` alone is a generic vocal and `INS` is "
-                "instrumental. Gendered variants are well-formed even where no separate value exists yet.",
+    "vocality": "Codes read as `V` (vocal) + an optional **kind** (`X` featured · `S` scat · `W` spoken); "
+                "`INS` is instrumental. Who sings is the separate dimension "
+                "[Lead vocal](lead_vocal.md). The combined codes of earlier versions (`VM` male lead, `VXF` "
+                "featured female, `VSM` scat male) resolve in both dimensions.",
+    "lead_vocal": "Split from [Vocality](vocality.md) in spec 0.3.0. A combined value of earlier versions such as "
+                  "`Vocal Male` or `VXF` resolves here to who sings and in Vocality to how much is sung.",
 }
 
 
@@ -135,12 +139,12 @@ def code(v: dict) -> str:
     return f"`{c}`" if c else ""
 
 
-def written_in(dim: str, up: str = "../../") -> list[str]:
+def written_in(dim: str) -> list[str]:
     """The sentence that leads from the values of a dimension to the field that stores them, if one does."""
     field = backing_field(dim)
     if field is None:
         return []
-    return [f"A track stores them in the field [{humanize(field)}]({up}standard/fields/{folder_for(field)}/{field}.md).", ""]
+    return [f"A track stores them in the field [{humanize(field)}](../../standard/fields/{folder_for(field)}/{field}.md).", ""]
 
 
 def layout_for(dim: str, doc: dict) -> str:
@@ -313,13 +317,16 @@ def entry_body(v: dict, dim: str) -> list[str]:
             else:
                 out += [f"**Distinguishing trait:** {trait.strip()}", ""]
 
+    if dim == "genre" and (origin := origin_section(dim, v["canonical"])):
+        out += [f"**{ORIGIN_TITLE}:** {origin[0]}", *origin[1:]]
+
     # Typical rhythmic feels / song forms (genres only), each deep-linked to its entry on the feel / form
     # page (canonical name → the slug anchor value_entry emits above).
     for key, label, target in TYPICAL_LINKS:
         references = v.get(key) or []
         if references:
             out += [f"**{label}:** "
-                    + " · ".join(f"[{cell(x)}]({target}.md#{slug(x)})" for x in references), ""]
+                    + " · ".join(f"[{cell(x)}]({dimension_file(target)}#{slug(x)})" for x in references), ""]
 
     if dim == "rhythmic_feel":
         out += [f"🔊 [Hear and see {cell(v['canonical'])}](../{value_page(dim, v)})", ""]
@@ -359,8 +366,8 @@ def grouped(values: list, key: str, order: list) -> list:
 
 
 # ── Dances: per-pack pages under a "Dances" section (presentation grouping; SDTS docs authority) ──
-# The dance dimension is emitted as one landing page (dances.md, the section index) plus one page per
-# pack (dances/<pack>.md), so the left nav and each page's TOC surface the pack→family hierarchy instead
+# The dance dimension is emitted as one landing page (dances/index.md, the section index) plus one page per
+# pack (dances/<pack>/index.md), so the left nav and each page's TOC surface the pack→family hierarchy instead
 # of one 100+-line flat dump. Pure presentation: family membership and pack assignment are catalog-owned
 # (data/vocabulary/packs/**) and untouched: this only decides how families are SHOWN within a pack.
 #
@@ -382,9 +389,6 @@ SECONDARY_NOTE = ("These styles are valid and taggable but sit **outside the pri
                   "peers of the partner dances above.")
 
 
-GUESTS_TITLE = "Scenes of their own"
-GUESTS_NOTE = ("These dances come from swing and have their own music and events. Each is a separate pack, so an "
-               "application can offer it without the others.")
 GROUPS_SECTION = "groups"
 GROUPS_NOTE = ("The name of a group is a tag value too, but not a dance with steps of its own. "
                "Write it when a track suits the whole group and not one dance in particular.")
@@ -414,7 +418,7 @@ def deprecation_notes(vals: list) -> list[str]:
 
 def dance_name(v: dict) -> str:
     name = cell(v["canonical"])
-    return f"[{name}](../../dances/{slug(v['canonical'])}.md)" if is_current_dance(v) else name
+    return f"[{name}](../dances/{slug(v['canonical'])}.md)" if is_current_dance(v) else name
 
 
 def cross_pack_parent_names(pack_name: str) -> dict:
@@ -460,7 +464,7 @@ def dance_table(vals: list, parent_names: dict) -> list[str]:
 
 
 def dance_pack_page(pack_name: str) -> str:
-    """One page per dance pack (dances/<pack>.md): families as H2 sections so the nav + per-page TOC
+    """One page per dance pack (dances/<pack>/index.md): families as H2 sections so the nav + per-page TOC
     show the pack→family hierarchy. Presentation grouping per PACK_PRESENTATION (fold / secondary)."""
     meta = load(f"packs/{pack_name}/pack.yaml")
     doc = load(f"packs/{pack_name}/dances.yaml")
@@ -483,7 +487,7 @@ def dance_pack_page(pack_name: str) -> str:
     out = [f"# {title} dances", ""]
     if meta.get("description"):
         out += [cell(meta["description"]), ""]
-    out += written_in("dances", up="../../../")
+    out += written_in("dances")
     if meta.get("validation") == REVIEW_PENDING:
         out += review_banner("the dances in this pack are")
 
@@ -504,20 +508,13 @@ def dance_pack_page(pack_name: str) -> str:
             out += [f"### {humanize(fam)}", ""]
             out += dance_table(by_fam[fam], parent_names)
 
-    if guests := guest_packs(pack_name):
-        out += [f"## {GUESTS_TITLE}", "", GUESTS_NOTE, ""]
-        if any(load(f"packs/{guest}/pack.yaml").get("validation") == REVIEW_PENDING for guest in guests):
-            out += review_banner("the dances in this section are")
-        out += dance_table([v for guest in guests for v in load(f"packs/{guest}/dances.yaml")["values"]], parent_names)
-
     out += [GEN_NOTE, ""]
     return "\n".join(out)
 
 
 def dances_index_page(manifest: dict) -> str:
-    """The Dances landing page (dances.md), the "Dances" nav section index. Explains the pack/family
-    model and the tempo/genre patterns, then links out to one page per pack. (Kept at dances.md so the
-    inbound links from README, docs/README and the generated field docs still resolve.)"""
+    """The Dances landing page (dances/index.md), the "Dances" nav section index. Explains the pack/family
+    model and the tempo/genre patterns, then links out to one page per pack."""
     packs = manifest.get("packs", [])
     out = ["# Dances",
            "",
@@ -540,11 +537,9 @@ def dances_index_page(manifest: dict) -> str:
         meta = load(f"packs/{pack_name}/pack.yaml")
         title = meta.get("display_name", humanize(pack_name))
         desc = cell(meta.get("description")) or ""
-        page = page_pack(pack_name)
-        anchor = "" if page == pack_name else f"#{slug(GUESTS_TITLE)}"
-        line = f"- **[{title}](dances/{page}.md{anchor})**"
+        line = f"- **[{title}]({pack_file(pack_name)})**"
         if meta.get("validation") == REVIEW_PENDING:
-            line += f" [⚠](dances/{page}.md#{slug(REVIEW_PENDING)} \"Expert review pending\")"
+            line += f" [⚠]({pack_file(pack_name)}#{slug(REVIEW_PENDING)} \"Expert review pending\")"
         out.append(f"{line}, {desc}" if desc else line)
     deferred = manifest.get("deferred_dance_families", [])
     if deferred:
@@ -556,8 +551,9 @@ def dances_index_page(manifest: dict) -> str:
 
 
 def _band3(n, axis):
-    """Fold a 1–10 mood axis coordinate to its 3-bucket band ([1-4]/[5-6]/[7-10]) for the docs grid.
-    The stored value is the 1–10 number; 3×3 and 5×5 are non-normative consumer discretisations."""
+    """Fold a mood axis coordinate to its 3-bucket band ([1-4]/[5-6]/[7-hi]) for the docs grid. Valence 4 is
+    half a step to the dark side and stays dark, as the moods placed there read dark.
+    The stored value is the number; 3×3 and 5×5 are non-normative consumer discretisations."""
     if n is None:
         return None
     n = int(n)
@@ -572,9 +568,9 @@ def mood_grid(values: list) -> list[str]:
     for v in values:
         key = (_band3(v.get("energy"), "energy"), _band3(v.get("valence"), "valence"))
         cellmap.setdefault(key, []).append(cell(v.get("canonical")))
-    out = ["Each value carries a 1–10 **energy × valence** coordinate on the "
+    out = ["Each value carries an **energy** (1–10) × **valence** (1–9, neutral 5) coordinate on the "
            "[Russell circumplex](https://en.wikipedia.org/wiki/Emotion_classification#Circumplex_model) "
-           "plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same 1–10, since "
+           "plane; this grid folds them to the 3×3 view, a 5×5 or finer view buckets the same numbers, since "
            "discretisation is the consumer's choice, not the standard's:", "",
            "| energy ↓ / valence → | " + " | ".join(humanize(x) for x in valence) + " |",
            "|---|" + "---|" * len(valence)]
@@ -585,9 +581,9 @@ def mood_grid(values: list) -> list[str]:
     return out
 
 
-SCENE_ORDER = ["swing", "blues", "tango", "ballroom", "street-latin"]
+SCENE_ORDER = ["swing", "blues", "tango", "ballroom", "street-latin", "country"]
 SCENE_TITLE = {"swing": "Swing", "blues": "Blues", "tango": "Tango (Argentine)",
-               "ballroom": "Ballroom (International)", "street-latin": "Street Latin"}
+               "ballroom": "Ballroom (International)", "street-latin": "Street Latin", "country": "Country"}
 _FEEL_SCENES: dict | None = None
 
 
@@ -626,7 +622,7 @@ def feel_by_scene(values: list) -> list[str]:
     extra = [v for v in values if v["id"] not in fs or not fs[v["id"]].get("scenes")]
     if extra:
         out += ["## Cross-genre & listening (no anchoring dance)", "",
-                "Feels with no social dance in the current packs, a flavour or listening groove, not a floor feel.", ""]
+                "No dance in the current packs has one of these feels as its core.", ""]
         for v in extra:
             out += [f'<a id="feel-{v["id"]}"></a>', ""] + value_entry(v, "rhythmic_feel")
     return out
@@ -837,10 +833,10 @@ def index_page(manifest: dict) -> str:
            f"The normative value sets a track is tagged with (baseline `{version}`). "
            "This is a generated, browsable view of the hand-maintained value sets in `data/vocabulary/`.",
            "",
-           "- **[Dances](dances.md)**, the dance packs (" + ", ".join(humanize(p) for p in packs)
+           "- **[Dances](dances/index.md)**, the dance packs (" + ", ".join(humanize(p) for p in packs)
            + "): each dance with its tempo band, aliases, and typical genres.",
            "- **Musical dimensions**, the shared music vocabulary, one page per dimension:",
-           "  " + " · ".join(f"[{humanize(d)}]({d}.md)" for d in dims),
+           "  " + " · ".join(f"[{humanize(d)}]({dimension_file(d)})" for d in dims),
            "",
            "Deferred dance families (not yet built): "
            + ", ".join(humanize(f) for f in manifest.get("deferred_dance_families", [])) + ".",
@@ -881,6 +877,7 @@ DIM_TYPES = {
     "mood": ("Mood", "Moods"),
     "rhythmic_feel": ("RhythmicFeel", "RhythmicFeels"),
     "vocality": ("Vocality", "Vocalities"),
+    "lead_vocal": ("LeadVocal", "LeadVocals"),
     "instrumentation": ("Instrumentation", "Instrumentations"),
     "instrument": ("Instrument", "Instruments"),
     "recording_context": ("RecordingContext", "RecordingContexts"),
@@ -1317,6 +1314,36 @@ def emit_baseline_vocabulary(manifest: dict) -> int:
     return n_terms
 
 
+def emit_selection_rules() -> int:
+    """Emit Generated/BaselineSelectionRules.g.cs: selection_rules.yaml, with the core rhythmic feels of each dance."""
+    rules = load("selection_rules.yaml")["rules"]
+    feel_ids = {v["canonical"]: v["id"] for v in load("core/rhythmic_feel.yaml")["values"]}
+    core_feels = {dance: [feel for feel, scene in feel_scenes().items() if dance in (scene.get("anchors") or [])]
+                  for dance in rules}
+
+    def fields(names: list) -> str:
+        return "[" + ", ".join(f"FieldIds.{pascal_case(n)}" for n in names) + "]"
+
+    def strings(values: list) -> str:
+        return "[" + ", ".join(cs_string(v) for v in values) + "]"
+
+    body = [header("gen_vocab_docs.py", "data/vocabulary/"),
+            "using System.Collections.Frozen;\nusing System.Collections.Generic;\n\n",
+            "namespace SocialDanceTaggingStandard.Taxonomy.Selection;\n\n",
+            "/// <summary>The selection rules of the baseline (data/vocabulary/selection_rules.yaml), by dance id.</summary>\n",
+            "internal static class BaselineSelectionRules\n{\n",
+            "    public static readonly FrozenDictionary<string, SelectionRule> ByDance = new Dictionary<string, SelectionRule>\n",
+            "    {\n"]
+    for dance, rule in rules.items():
+        decides = ", ".join(fields([entry] if isinstance(entry, str) else entry["first_of"]) for entry in rule["decides"])
+        ruled_out = [feel_ids[name] for name in (rule.get("rules_out") or {}).get("rhythmic_feel", [])]
+        body.append(f"        [{cs_string(dance)}] = new([{decides}], {fields(rule.get('helps') or [])}, "
+                    f"{strings(core_feels[dance])}, {strings(ruled_out)}),\n")
+    body.append("    }.ToFrozenDictionary(System.StringComparer.Ordinal);\n}\n")
+    write_cs(SRC / "SocialDanceTaggingStandard.Taxonomy" / "Generated" / "BaselineSelectionRules.g.cs", "".join(body))
+    return len(rules)
+
+
 # ── Typed per-term attributes (Phase D) ──────────────────────────────────────────────────────────
 # Each dimension's attributes become typed members on its catalog record, generated from the SAME YAML
 # as the runtime bag and drift-gated against it (CatalogAttributeDrift). WHICH key maps to which
@@ -1339,18 +1366,29 @@ ENUM_DEFS = {
                        ("BallroomInternationalStandard", "ballroom-international-standard"), ("BluesVernacular", "blues-vernacular"),
                        ("CarolinaShag", "carolina-shag"), ("EarlySocial", "early-social"), ("StreetLatin", "street-latin"),
                        ("SwingVernacular", "swing-vernacular"), ("WestCoastSwing", "west-coast-swing"),
-                       ("Disco", "disco")],
+                       ("Disco", "disco"), ("CountryWestern", "country-western")],
 }
 
 # ordinal 1..N axis levels (a data/vocabulary/ axis declared with `range: [lo, hi]` instead of `values`):
 # a typed int wrapper, its own type so an EnergyLevel is never assignable where a ValenceLevel is expected
 # (guideline 1). Range is enforced at generation time: a value outside [lo, hi] fails loudly. The stored
 # value is the raw 1..N number; 3×3 / 5×5 grids are non-normative CONSUMER discretisations, not in the type.
-# name -> (lo, hi, yaml_axis, blurb).
-LEVEL_DEFS = {
-    "EnergyLevel": (1, 10, "energy", "arousal / activation (1 = lowest, 10 = highest)"),
-    "ValenceLevel": (1, 10, "valence", "musical brightness (1 = darkest, 10 = brightest)"),
+# name -> (dimension, yaml_axis); the range and orientation come from that axis in core/<dimension>.yaml.
+LEVEL_AXES = {
+    "EnergyLevel": ("mood", "energy"),
+    "ValenceLevel": ("mood", "valence"),
 }
+
+
+@functools.cache
+def level_def(name: str) -> tuple[int, int, str, str]:
+    """(lo, hi, axis, orientation) of a level type, read from the `range` axis that declares it."""
+    dim, axis = LEVEL_AXES[name]
+    declared = next((a for a in load(f"core/{dim}.yaml").get("axes") or [] if a.get("name") == axis), None)
+    if declared is None or len(declared.get("range") or []) != 2:
+        raise SystemExit(f"gen_vocab_docs: core/{dim}.yaml declares no `range: [lo, hi]` axis '{axis}' for {name}")
+    lo, hi = (int(x) for x in declared["range"])
+    return lo, hi, axis, str(declared.get("orientation", ""))
 
 # dimension -> [(yaml_key, cs_property, kind)]; kind: str|int|double|list|bpm|audio|enum:<Name>|level:<Name>.
 ATTR_SCHEMA = {
@@ -1367,6 +1405,7 @@ ATTR_SCHEMA = {
                       ("tier", "Tier", "int"), ("bpm_range", "BpmRange", "bpm"), ("audio", "Audio", "audio"),
                       ("source", "Source", "str")],
     "vocality": [("parent", "Parent", "str"), ("examples", "Examples", "list")],
+    "lead_vocal": [("examples", "Examples", "list")],
     "instrumentation": [("size", "Size", "enum:EnsembleSize"), ("typical_genres", "TypicalGenres", "list")],
     "instrument": [("tier", "Scope", "enum:InstrumentScope"), ("parent", "Parent", "str"),
                        ("typical_examples", "TypicalExamples", "list"),
@@ -1384,6 +1423,7 @@ ATTR_SCHEMA = {
     "dances": [("tradition", "Tradition", "enum:DanceTradition"), ("family", "Family", "str"),
                ("parent", "Parent", "str"),
                (("tempo_min", "tempo_max"), "Tempo", "tempo"),  # one tempo band, like genre/feel BpmRange
+               (("tempo_wide_min", "tempo_wide_max"), "TempoWide", "tempo"),
                ("typical_genres", "TypicalGenres", "list"), ("meter", "Meter", "str"),
                ("disambiguation", "Disambiguation", "str"), ("tempo_note", "TempoNote", "str"),
                ("replaced_by", "ReplacedBy", "str")],
@@ -1414,7 +1454,7 @@ def _attr_value_expr(kind: str, v) -> str:
         return f"{kind[5:]}.{_enum_member(kind[5:], v)}"
     if kind.startswith("level:"):
         name = kind[6:]
-        iv, (lo, hi, *_rest) = int(v), LEVEL_DEFS[name]
+        iv, (lo, hi, *_rest) = int(v), level_def(name)
         if not lo <= iv <= hi:
             raise SystemExit(f"gen_vocab_docs: {name} value {v!r} out of range {lo}..{hi}")
         return f"new {name}({iv})"
@@ -1490,8 +1530,9 @@ def emit_vocab_enums() -> int:
         body.append(f"    public static {enum}? Parse(string? token) => token switch\n    {{\n")
         body += [f"        {cs_string(tok)} => {enum}.{m},\n" for m, tok in members]
         body.append("        _ => null,\n    };\n}\n\n")
-    for name, (lo, hi, axis, blurb) in LEVEL_DEFS.items():
-        body.append(f"/// <summary>An ordinal <c>{axis}</c> level {lo}–{hi} (data/vocabulary/), {blurb}. Its own\n")
+    for name in LEVEL_AXES:
+        lo, hi, axis, orientation = level_def(name)
+        body.append(f"/// <summary>An ordinal <c>{axis}</c> level {lo}–{hi} (data/vocabulary/), {xml_escape(orientation)}. Its own\n")
         body.append(f"/// type so a {name} is never assignable where another axis level is expected (CLAUDE.md guideline 1).</summary>\n")
         body.append(f"public readonly record struct {name}(int Value) : System.IComparable<{name}>\n{{\n")
         body.append("    /// <summary>Ordinal comparison by <see cref=\"Value\"/>.</summary>\n")
@@ -1500,7 +1541,7 @@ def emit_vocab_enums() -> int:
         body.append("    public override string ToString() => Value.ToString(System.Globalization.CultureInfo.InvariantCulture);\n")
         body.append("}\n\n")
     write_cs(tax / "VocabularyEnums.g.cs", "".join(body))
-    return len(ENUM_DEFS) + len(LEVEL_DEFS)
+    return len(ENUM_DEFS) + len(LEVEL_AXES)
 
 
 def _drift_checks(schema: list) -> list[str]:
@@ -1619,23 +1660,31 @@ def emit_catalog_attribute_drift(dims: list, packs: list) -> None:
     write_cs(tax / "CatalogAttributeDrift.g.cs", "".join(body))
 
 
+def write_page(name: str, page: str) -> None:
+    """Writes a page of the vocabulary browser. The page is written for the top folder, so in a deeper one its links go up."""
+    path = OUT / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    up = "../" * name.count("/")
+    page = re.sub(r'(\]\(|(?:href|src)=")(?![a-z]+:|#|/)', lambda link: link[1] + up, page)
+    path.write_text(page, encoding="utf-8", newline="\n")
+
+
 def main() -> None:
     manifest = load("manifest.yaml")
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "README.md").write_text(index_page(manifest), encoding="utf-8", newline="\n")
-    # Dances: a landing page (dances.md, the "Dances" nav section index) + one page per pack under dances/.
-    (OUT / "dances.md").write_text(dances_index_page(manifest), encoding="utf-8", newline="\n")
-    (OUT / "dances").mkdir(exist_ok=True)
-    for pack_name in (name for name in manifest.get("packs", []) if page_pack(name) == name):
-        (OUT / "dances" / f"{pack_name}.md").write_text(dance_pack_page(pack_name), encoding="utf-8", newline="\n")
+    write_page("README.md", index_page(manifest))
+    write_page(dimension_file("dances"), dances_index_page(manifest))
+    for pack_name in manifest.get("packs", []):
+        write_page(pack_file(pack_name), dance_pack_page(pack_name))
     for dim in listed_dimensions(manifest):
-        (OUT / f"{dim}.md").write_text(dimension_page(dim, load(f"core/{dim}.yaml")), encoding="utf-8", newline="\n")
+        write_page(dimension_file(dim), dimension_page(dim, load(f"core/{dim}.yaml")))
     nd, npk, nc = emit_vocab_ids(manifest)
     print(f"Wrote typed vocab ids: DimensionIds ({nd}), PackIds ({npk}), term catalogs ({nc} terms)")
     nb = emit_baseline_vocabulary(manifest)
     print(f"Wrote compiled baseline vocabulary: BaselineVocabulary.g.cs ({nb} terms)")
+    print(f"Wrote compiled selection rules: BaselineSelectionRules.g.cs ({emit_selection_rules()} dances)")
     print(f"Wrote vocabulary browser to {OUT.relative_to(ROOT)} "
           f"({len(manifest.get('packs', []))} packs, "
           f"{len(manifest.get('core', {}).get('dimensions', []))} dimensions)")

@@ -2,9 +2,16 @@
 
 The waltz of the tango family, danced to tango orchestras that play in three. Partners keep the tango embrace and the tango walk, but they turn more and stop less. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
-⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango.md#expert-review-pending)
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas")</span>
+- <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`Vals`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/_YF74-mZ10I?start=10" title="Paula Duarte and Michael Nadtochi in London (2018)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Paula Duarte and Michael Nadtochi in London (2018)</strong><br>The embrace is the same as in tango, but the steps flow on and turn with the three beats of the waltz. There are few pauses.</figcaption>
@@ -33,7 +40,30 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 
 </div>
 
-## How fast
+## How it came about
+
+Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European waltz</span> <span class="sdts-recipe__when">early 1800s</span><br>People dance the waltz from Europe, most of all the richer ones.</span>
+- **Add** <span>[Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-recipe__when">early 1900s</span><br>The city's young street men dance everything in the tango way, even the waltz.</span>
+- **Add** <span>[Vals (music)](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")<br>Tango musicians write and play waltzes too. One local kind is made for dancing.</span>
+- **Result** <span><span class="sdts-recipe__result">Vals</span><br>A waltz danced with the steps of tango. The dancers turn more and pause less.</span>
+
+</div>
+
+**Did you know?** In Europe the waltz once shocked people because partners held each other. In 1825 it was still called indecent.
+
+**Not settled:** When tango steps in the waltz became a habit. A tango school calls it fairly new. But a newspaper from the early 1900s already tells of street dancers who do it.
+
+<small>Sources: [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/) · [Roberto Grassi, Todotango](https://www.todotango.com/historias/cronica/404/El-baile-popular-o-simplemente-la-milonga/) · [Silvina Argüello, doctoral thesis](https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf) · [Los Angeles Tango Academy](https://www.latangoacademy.com/blog/the-three-faces-of-tango) · [Entender el mundo, quoting historians and old newspapers](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [Marcelo Solís, tango teacher](https://escuelatangoba.com/marcelosolis/history-of-tango-part-3/)</small>
+
+## How to choose a song
+
+- **Tempo helps.** 180 to 240 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre decides.** [Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Viennese Waltz and Slow Waltz, the numbers are those in ballroom competitions.
 
@@ -45,11 +75,9 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Viennese Waltz](../../model/dances/viennese-waltz.md "The original fast waltz of Vienna, danced as almost continuous natural and reverse turns that travel around the floor in closed hold, with far less rise and fall than the Slow Waltz.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:47.9%;width:2.1%"></span></span> <span>174–180</span>
 - [Slow Waltz](../../model/dances/slow-waltz.md "The slowest International Standard dance: a smooth, progressive 3/4 ballroom waltz with continuous rise and fall, body sway and closed-hold turning figures travelling around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:15.7%;width:2.1%"></span></span> <span>84–90</span>
 
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
+
 </div>
-
-## Which music
-
-Typical genres: [Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")
 
 A recording that shows what dancers look for:
 
@@ -62,6 +90,6 @@ A recording that shows what dancers look for:
 
 ## In the tag
 
-Write `Vals` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Tango Waltz` or `Vals Cruzado`. See it in the [list of dances](../../model/vocabulary/dances/tango.md#dance-vals).
+Write `Vals` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Tango Waltz` or `Vals Cruzado`. See it in the [list of dances](../../model/vocabulary/dances/tango/index.md#dance-vals).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

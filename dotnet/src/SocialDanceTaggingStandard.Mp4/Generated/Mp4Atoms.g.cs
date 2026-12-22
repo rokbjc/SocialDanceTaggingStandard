@@ -6,7 +6,8 @@
 
 namespace SocialDanceTaggingStandard.Mp4;
 
-/// <summary>The MP4 home atoms of the standard fields (data/fields.yaml <c>mp4</c>).</summary>
+/// <summary>The MP4 home atoms of the standard fields (data/fields.yaml <c>mp4</c>), and the further
+/// freeform names a reader accepts (<c>read_aliases</c>). Freeform names are matched ignoring case.</summary>
 public static class Mp4Atoms
 {
     /// <summary><c>©gen</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Genre"/> field.</summary>
@@ -25,6 +26,8 @@ public static class Mp4Atoms
     public static readonly Mp4AtomType Artist = new("©ART");
     /// <summary><c>©alb</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Album"/> field.</summary>
     public static readonly Mp4AtomType Album = new("©alb");
+    /// <summary><c>----:com.apple.iTunes:initialkey</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Key"/> field.</summary>
+    public static readonly Mp4FreeformName Key = new("initialkey");
     /// <summary><c>©grp</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Grouping"/> field.</summary>
     public static readonly Mp4AtomType Grouping = new("©grp");
     /// <summary><c>©day</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Year"/> field.</summary>
@@ -37,4 +40,18 @@ public static class Mp4Atoms
     public static readonly Mp4FreeformName Lyricist = new("LYRICIST");
     /// <summary><c>----:com.apple.iTunes:LABEL</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Label"/> field.</summary>
     public static readonly Mp4FreeformName Label = new("LABEL");
+    /// <summary><c>----:com.apple.iTunes:ISRC</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Isrc"/> field.</summary>
+    public static readonly Mp4FreeformName Isrc = new("ISRC");
+    /// <summary><c>----:com.apple.iTunes:ORIGINAL ARTIST</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalArtist"/> field.</summary>
+    public static readonly Mp4FreeformName OriginalArtist = new("ORIGINAL ARTIST");
+    /// <summary><c>----:com.apple.iTunes:ORIGINAL ALBUM</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalAlbum"/> field.</summary>
+    public static readonly Mp4FreeformName OriginalAlbum = new("ORIGINAL ALBUM");
+    /// <summary><c>----:com.apple.iTunes:ORIGINAL DATE</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate"/> field.</summary>
+    public static readonly Mp4FreeformName OriginalReleaseDate = new("ORIGINAL DATE");
+    /// <summary>Further names a reader accepts for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalArtist"/> field; a writer uses <see cref="OriginalArtist"/>.</summary>
+    public static readonly IReadOnlyList<Mp4FreeformName> OriginalArtistReadAliases = [new("ORIGINALARTIST")];
+    /// <summary>Further names a reader accepts for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalAlbum"/> field; a writer uses <see cref="OriginalAlbum"/>.</summary>
+    public static readonly IReadOnlyList<Mp4FreeformName> OriginalAlbumReadAliases = [new("ORIGINALALBUM")];
+    /// <summary>Further names a reader accepts for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate"/> field; a writer uses <see cref="OriginalReleaseDate"/>.</summary>
+    public static readonly IReadOnlyList<Mp4FreeformName> OriginalReleaseDateReadAliases = [new("ORIGINALDATE")];
 }

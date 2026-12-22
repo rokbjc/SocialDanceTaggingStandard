@@ -1,6 +1,5 @@
 # Status ledger - the .NET reference library. One row per requirement id in requirements/library.md,
-# plus the one v1.0 checklist item (§5) that no LIB row covers (LIB-DOD-05) and the one roadmap item of the
-# library that has no requirement id (LIB-ROADMAP-01, `release: post-v1.0`).
+# plus the one public-release checklist item (§5) that no LIB row covers (LIB-DOD-05).
 # Statuses: gap | buildable | partial | met | proven | blocked ("accepted" is set by the owner only).
 #   met    = the required behaviour exists; evidence is a file path.
 #   proven = met, and the named automated check passed when run on 2026-12-13 at commit 13d248c
@@ -130,7 +129,7 @@
   title: SdtsFile is a whole-record gateway; a consumer names no TagLib type
   status: proven
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/SdtsFile.cs; SdtsFileTests.Container_Backed_Fields_And_Save_RoundTrip passed;
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsFile.cs; SdtsFileTests.Container_Backed_Fields_And_Save_RoundTrip passed;
     dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled in the Release build and the CI check "Consumer probe names no
     TagLib type" (`git grep TagLib` over the probe) found no match.
   source: requirements/library.md
@@ -138,10 +137,12 @@
 - id: LIB-F-13
   kind: requirement
   title: The MP4 binding reads and writes a whole SDTS record through SdtsFile and names no TagLib type
-  status: proven
+  status: met
   evidence: >-
     dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs; Mp4FileTests passed on 2026-12-13;
-    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type.
+    dotnet/samples/SocialDanceTaggingStandard.ConsumerProbe compiled and names no TagLib type;
+    the fragmented-file clause: dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4FragmentOffsets.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4FragmentedSaveTests.cs (not yet run by the pipeline).
   source: requirements/library.md
 
 - id: LIB-F-14
@@ -167,7 +168,8 @@
   title: Every container reads and writes credits, composers, lyricists and labels; an MP3 save keeps musician credits
   status: proven
   evidence: >-
-    dotnet/src/SocialDanceTaggingStandard.Id3/ISdtsContainer.cs and MusicianCreditSaveExtensions.cs,
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsContainer.cs,
+    dotnet/src/SocialDanceTaggingStandard.Id3/MusicianCreditSaveExtensions.cs,
     dotnet/src/Shared/CreditFields.cs; MusicianCreditSaveTests, Mp4FileTests.Credits_AreOneJoinedAtomPerName and
     OggFileTests.Credits_AreRepeatedFields passed on 2026-12-13.
   source: requirements/library.md
@@ -188,6 +190,205 @@
     dotnet/src/SocialDanceTaggingStandard.Vorbis/FlacFile.cs; FlacFileTests passed on 2026-12-13.
   source: requirements/library.md
 
+- id: LIB-F-19
+  kind: requirement
+  title: A consumer gets the audio range, an audio stream and a retag-invariant audio digest without TagLib
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsAudioData.cs and SdtsAudioRange.cs,
+    dotnet/src/SocialDanceTaggingStandard.Files/SdtsAudioDigest.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Files.Tests/SdtsAudioDigestTests.cs and ConsumerAudioDigest.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/SdtsAudioRangeTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-20
+  kind: requirement
+  title: WAV and AIFF files open read-only with their tag, audio properties, audio range and digest
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/WavFile.cs, AiffFile.cs and RiffInfo.cs,
+    dotnet/src/SocialDanceTaggingStandard.Files/AudioFileFormat.cs and SdtsAudioDigest.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/WavFileTests.cs and AiffFileTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Files.Tests/ReadOnlyFormatTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-21
+  kind: requirement
+  title: Every container reports the stream facts of its audio without TagLib
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsStreamFacts.cs and ISdtsStreamFacts.cs,
+    dotnet/src/Shared/TagLibStreamFacts.cs; dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/StreamFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4KeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-22
+  kind: requirement
+  title: A consumer edits the frames of an ID3v2 tag without referencing TagLibSharp
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3Tag.cs, Id3Frame.cs and ISdtsId3Tagged.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagTests.cs and Id3FallbackTagTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.ConsumerTests/Id3FramesWithoutTagLibTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-23
+  kind: requirement
+  title: Opening a file reports opened, unsupported, missing, damaged or timed out without a TagLib exception
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Files/AudioOpenResult.cs and AudioFileFormats.cs,
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsUnreadableFileException.cs, dotnet/src/Shared/TagLibFileOpen.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Files.Tests/AudioOpenTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/LegacyId3TextTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-24
+  kind: requirement
+  title: Saving an ID3v2 tag keeps unchanged frames byte for byte and never loses a letter to Latin-1
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3TagSave.cs, dotnet/src/Shared/Id3TextEncodings.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagSaveTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-25
+  kind: requirement
+  title: Every container reads and writes the key and lyrics and reads the ReplayGain track gain
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsKeyAndGain.cs and ISdtsLyrics.cs,
+    dotnet/src/SocialDanceTaggingStandard/Decibels.cs, dotnet/src/Shared/Id3KeyFrames.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3KeyAndLyricsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4KeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Tests/DecibelsTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-26
+  kind: requirement
+  title: User-text keys are listed, a fragmented MP4 is told in advance and every MediaMonkey comment column is named
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Sync/ISdtsKeyedSource.cs,
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs,
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/Generated/MmNamedColumns.g.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4FileTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisKeyLyricsAndFactsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3TagTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyNamedColumnTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-27
+  kind: requirement
+  title: The container contract is in the core, so a consumer reads and writes every format without a binding type
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsContainer.cs and SdtsFile.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/NamesNoBindingTypeTests.cs and the other tests of that
+    project, which reference only the core, .Files, .MediaMonkey and the TestKit.
+  source: requirements/library.md
+
+- id: LIB-F-28
+  kind: requirement
+  title: MediaMonkey columns are read and written over any container, chosen by its tag format
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyColumns.cs and MediaMonkeyMirror.cs;
+    dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyColumnsTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/MediaMonkeyColumnTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-29
+  kind: requirement
+  title: User text is a list source with present-empty keys and removal on every container
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Sync/ISdtsListSource.cs, dotnet/src/SocialDanceTaggingStandard.Id3/Id3UserTextSource.cs,
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4FreeformSource.cs, dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisFieldSource.cs;
+    dotnet/tests/SocialDanceTaggingStandard.Id3.Tests/Id3ContainerMembersTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Mp4.Tests/Mp4ContainerContractTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.Vorbis.Tests/VorbisContainerTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-30
+  kind: requirement
+  title: Ratings are listed and set by owner; MP4 refuses an owner other than no@email
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/OwnedRating.cs and ISdtsContainer.cs,
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3ContainerFrames.cs, dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4File.cs,
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisCommentFile.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and the container tests of
+    LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-31
+  kind: requirement
+  title: Lyrics, lyric languages, credits and the original artist, album and date on every container
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/ISdtsContainer.cs and ISdtsLyrics.cs, data/fields.yaml
+    (original_artist, original_album, original_release_date);
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and the container tests of
+    LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-32
+  kind: requirement
+  title: Every value names its source key, which equals the key of its raw entry
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/SourceKey.cs and TagFormat.cs,
+    dotnet/src/SocialDanceTaggingStandard/Generated/FieldSources.g.cs (scripts/gen_ids.py),
+    dotnet/src/SocialDanceTaggingStandard.MediaMonkey/MediaMonkeyColumns.cs (KeyOf);
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and MediaMonkeyColumnTests.cs.
+  source: requirements/library.md
+
+- id: LIB-F-33
+  kind: requirement
+  title: The raw view lists every frame, atom or comment field in file order
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/RawTagEntry.cs, dotnet/src/Shared/Id3RawFrames.cs,
+    dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4ItemList.cs, dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisCommentFile.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/RawViewAndSaveTests.cs and TagOracle.cs and the
+    container tests of LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-34
+  kind: requirement
+  title: Saving one changed field keeps every other entry and the audio
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Id3/Id3TagSave.cs, dotnet/src/SocialDanceTaggingStandard.Mp4/Mp4ItemList.cs,
+    dotnet/src/SocialDanceTaggingStandard.Vorbis/VorbisComments.cs, VorbisCommentHeader.cs, FlacCommentHeader.cs and
+    OggCommentHeader.cs; dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/RawViewAndSaveTests.cs and the
+    container tests of LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-35
+  kind: requirement
+  title: A value a format cannot hold is refused with a typed exception before anything changes
+  status: met
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard/Containers/SdtsFieldNotSupportedException.cs and ContainerCapabilities.cs;
+    dotnet/tests/SocialDanceTaggingStandard.ContainerOnlyTests/ContainerFieldTests.cs and MediaMonkeyColumnTests.cs,
+    dotnet/tests/SocialDanceTaggingStandard.MediaMonkey.Tests/MediaMonkeyColumnsTests.cs and the container tests of
+    LIB-F-29.
+  source: requirements/library.md
+
+- id: LIB-F-36
+  kind: requirement
+  title: SongSelector puts a song in the group that the selection rules of the standard give it for a dance
+  status: proven
+  evidence: >-
+    dotnet/src/SocialDanceTaggingStandard.Taxonomy/Selection/SongSelector.cs; SelectionRuleConformanceTests and
+    SongSelectorTests in dotnet/tests/SocialDanceTaggingStandard.Taxonomy.Tests passed on 2026-12-22.
+  source: requirements/library.md
+
 - id: LIB-N-01
   kind: requirement
   title: The generated compile-time catalogs agree with the runtime-loaded vocabulary value for value
@@ -199,12 +400,12 @@
 
 - id: LIB-N-02
   kind: requirement
-  title: Packages target net8.0, depend only on TagLibSharp and YamlDotNet, and core pulls in neither
+  title: Packages target net10.0, depend only on TagLibSharp and YamlDotNet, and core pulls in neither
   status: met
   evidence: >-
-    dotnet/src/*/*.csproj all set net8.0; dotnet/src/SocialDanceTaggingStandard/SocialDanceTaggingStandard.csproj has no PackageReference; the packed
-    SocialDanceTaggingStandard 0.1.0 nuspec lists no dependency, Id3, Mp4, Vorbis and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
-    YamlDotNet 18.0.0. The Release build succeeded.
+    dotnet/src/*/*.csproj all set net10.0; dotnet/src/SocialDanceTaggingStandard/SocialDanceTaggingStandard.csproj has no PackageReference; the packed
+    SocialDanceTaggingStandard 0.5.0-beta.1 nuspec lists no dependency, Id3, Mp4, Vorbis and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
+    YamlDotNet 18.1.0. The Release build succeeded.
   source: requirements/library.md
 
 - id: LIB-N-03
@@ -299,7 +500,7 @@
 
 - id: LIB-DOD-05
   kind: requirement
-  title: mkdocs build --strict is clean (v1.0 checklist item 5)
+  title: mkdocs build --strict is clean (public-release checklist item 5)
   status: proven
   evidence: >-
     CI job "Docs site (mkdocs --strict)" (.github/workflows/ci.yml) reproduced locally with mkdocs 1.6.1 and

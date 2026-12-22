@@ -14,7 +14,7 @@ values:
   canonical: Swing
   aliases: []
   tradition: swing-vernacular
-  description: 'The umbrella for the swing-descended partner and solo dances: the swing-era dances (Lindy Hop, Balboa, the Shags, Rockabilly Jive, Boogie Woogie, Solo Jazz, Charleston, Electro Swing) and the swing-descended West Coast Swing and Carolina Shag. A group value, not a dance with its own steps: tag it when a track suits swing dancing in general without singling out one dance.'
+  description: 'The umbrella for the swing-descended partner and solo dances: the swing-era dances (Lindy Hop, Balboa, Slow Balboa, Laminu, the Shags, Rockabilly Jive, Boogie Woogie, Solo Jazz, Charleston, Electro Swing) and the swing-descended West Coast Swing and Carolina Shag. A group value, not a dance with its own steps: tag it when a track suits swing dancing in general without singling out one dance.'
   display:
     code: SWG
     emoji: 🎷
@@ -39,7 +39,7 @@ values:
   - Kansas City Jazz
   - Gypsy Jazz
   - Vocal Jazz
-  description: The core swing partner dance, born in Harlem's Savoy Ballroom in the late 1920s-30s, built
+  description: The core swing partner dance, born in Harlem in the late 1920s, built
     on the 8-count swingout with a knee-driven bounce and heavy improvisation. Distinguished by the wide
     range of music it fits (~120-200 BPM at social evenings) and by serving as the default dance at any
     swing event.
@@ -52,29 +52,86 @@ values:
   canonical: Balboa
   aliases:
   - BLB
-  - Slow Bal
-  - SBL
   tradition: swing-vernacular
   family: swing-partner
   parent: swing
   tempo_min: 160
   tempo_max: 220
+  tempo_wide_min: 150
+  tempo_wide_max: 240
   tempo_note: Social band in beats per minute. DJs on swingdjs.dance give 160 as a low end and 180-220 as the best range.
     Swingcats calls music above 220 fast even for Balboa. Brisbane Balboa Swing says advanced dancers struggle at 230.
-    Faster music is for shows, contests and experts.
+    Faster music is for shows, contests and experts. Brisbane keeps 150-170 for beginners, and at 120-150 some dancers
+    switch to Lindy Hop. The wide band runs from Brisbane's beginners at 150 to 240, the top level of Hot Rhythm Holiday.
+    Below about 110 the dance is Slow Balboa.
   typical_genres:
   - Big Band
   - Swing
   - Gypsy Jazz
-  description: A close-embrace swing dance from 1930s Southern California for fast tempos, where the feet
+  description: A close-embrace swing dance from Southern California for fast tempos, where the feet
     stay minimal and shuffling while the rhythm is expressed through the body. Its distinguishing trait
     is subtle, near-invisible footwork that works in crowds and at speeds where Lindy Hop becomes exhausting
-    (vs Collegiate Shag, which solves fast tempos with energetic vertical hopping instead).
+    (vs Collegiate Shag, which solves fast tempos with energetic vertical hopping instead, and vs Slow Balboa, the same
+    close hold with triple steps and gliding turns on slow music).
   display:
     code: BAL
     emoji: 👞
     icon: mdi:shoe-heel
     color: '#E68A2E'
+- id: laminu
+  canonical: Laminu
+  aliases:
+  - Laminoo
+  - Lamineaux
+  tradition: swing-vernacular
+  family: swing-partner
+  parent: swing
+  tempo_min: 70
+  tempo_max: 95
+  tempo_note: Social band in beats per minute. Dan Guest (lindycircle.com), who learned the dance from the original dancer
+    Ray Cunningham, gives about 70 to 95; his Laminu music list runs from 71 to 96. Balboa, Baby! Vienna asks for very slow
+    swing. No second source with numbers was found.
+  typical_genres:
+  - Swing
+  - Big Band
+  - Vocal Jazz
+  description: A close-hold swing partner dance for slow music from Long Beach, California. It grew out of Balboa in the
+    1940s, was a dance of its own by the late 1940s and was widely danced in the 1950s. Its distinguishing trait is a travelling
+    close-hold dance with larger steps, more body movement and a directional step ball-change at 70 to 95 BPM (vs Balboa,
+    which keeps the same close hold but stays nearly on the spot with tiny shuffling steps for fast music).
+  display:
+    code: LMN
+    emoji: 🌙
+    icon: mdi:weather-night
+    color: '#B87038'
+- id: slow-balboa
+  canonical: Slow Balboa
+  aliases:
+  - Slow Bal
+  tradition: swing-vernacular
+  family: swing-partner
+  parent: swing
+  tempo_min: 70
+  tempo_max: 110
+  tempo_note: 'Social band in beats per minute. Brisbane Balboa Swing tells DJs to play 70-110 swing tunes for Slow Bal.
+    Slowfeet Studio gives 70-100, Toronto Bal Weekend under 100. The California Balboa Classic counts 80 as Slow Bal and
+    expects its top level to dance it at about 70. A teachers'' playlist by Olga and Andreas runs 70-120. Swingcats calls
+    150-200 slow Balboa: that is the slow end of Balboa, not this dance.'
+  typical_genres:
+  - Swing
+  - Big Band
+  - Vocal Jazz
+  description: 'A close-embrace swing dance for slow swing and ballads, mostly below about 110 BPM, shaped by the Southern
+    California dancer Dean Raftery and taught as its own subject since the mid-2000s, with its own weekends and competitions.
+    It keeps Balboa''s chest-to-chest hold but adds triple steps to the basic and travels in long, gliding turns. Distinguishing
+    trait: a flowing, whole-body glide on slow music (vs Balboa, which keeps the feet small to survive fast tempos, and
+    vs Laminu, the Long Beach slow dance of the 1940s and 1950s with larger steps and more body movement, which loose usage
+    sometimes counts as a style of Slow Balboa).'
+  display:
+    code: SBL
+    emoji: 🌊
+    icon: mdi:wave
+    color: '#C9965A'
 - id: collegiate-shag
   canonical: Collegiate Shag
   tradition: swing-vernacular
@@ -159,7 +216,7 @@ values:
   replaced_by: rockabilly-jive
   description: 'The retired general name for the social European jive that grew out of the American jitterbug in the 1940s; its
     current name in the standard is Rockabilly Jive. Distinguishing trait: a social dance without a competition technique
-    (vs. Jive (Ballroom)).'
+    (vs. Jive (Intl)).'
   disambiguation: A retired general name; use Rockabilly Jive (swing/rockabilly-jive). NOT the International Latin
     competition dance (ballroom/jive-ballroom).
   display:
@@ -180,6 +237,9 @@ values:
   tempo_note: 'Estimate: no social range was found. Swiss sport office BASPO advises 104-152 BPM for schools. Dutch
     Boogie Association contests (bars x 4): slow 108-120, recreational fast 160-168, main class fast 184-192. Band 120-180,
     with the top just below main class contest speed.'
+  # https://www.soundbrenner.com/blogs/articles/boogie-woogie
+  # https://en.wikipedia.org/wiki/Boogie-woogie
+  meter: 4/4
   typical_genres:
   - Boogie Woogie
   - Jump Blues
@@ -206,6 +266,8 @@ values:
   tempo_note: 'Estimate: no source gives a tempo for this dance itself. Jive to 1950s music is given as 144-192 BPM
     (Ballatino studios, 36-48 bars) and 140-184 (Wikipedia, Single-time swing, 35-46 bars); social jive in general as
     128-165 (dancewithmeusa.com). Band 140-185.'
+  # For jive to rock and roll: https://dancewithmeusa.com/how-to-dance-jive/
+  meter: 4/4
   typical_genres:
   - Rockabilly
   - Early Rock 'n' Roll
@@ -214,8 +276,8 @@ values:
   description: 'The social jive of the rockabilly and rock''n''roll scene, danced to medium and fast records of the 1950s
     and to the bands that revive them. The basic takes four beats, and the joined hands pump the beat and lead the turns.
     Distinguishing trait: the partners do not mirror each other; the leader steps from side to side while the follower
-    steps back and forward (vs. the mirrored, six-count Jive (Ballroom) and the six-count Boogie Woogie).'
-  disambiguation: NOT Jive (Ballroom) (ballroom/jive-ballroom) and NOT acrobatic Rock'n'Roll,
+    steps back and forward (vs. the mirrored, six-count Jive (Intl) and the six-count Boogie Woogie).'
+  disambiguation: NOT Jive (Intl) (ballroom/jive-ballroom) and NOT acrobatic Rock'n'Roll,
     a competition sport.
   display:
     code: RBJ
@@ -254,6 +316,9 @@ values:
   tempo_note: Estimate for social dancing, in beats per minute. Danza Academy's table gives 140-200 and LODance gives
     180-220. ISTD, as cited by LODance, gives 120-160 for Charleston and 160-260 for Lindy Charleston. Wikipedia puts
     solo 1920s Charleston above 200, without a source.
+  # https://www.dancetime.com/?p=2527
+  # https://extrachill.com/?p=14071
+  meter: 4/4
   typical_genres:
   - Hot Jazz
   - Stride Piano
@@ -301,10 +366,12 @@ values:
   tempo_note: 'Estimate: no source gives a social tempo for the dance, only for the music. Electro swing typically runs
     at 110-128 BPM (melodigging.com) or 120-130 (acestudio.ai, thecatrave.com). Band 110-140 follows the tempo range
     of the genre in this standard.'
+  # https://www.masterclass.com/articles/what-is-electro-swing
+  meter: 4/4
   typical_genres:
   - Electro Swing
-  description: An uncodified freestyle dance done to electro swing music, mixing Lindy Hop, solo jazz,
-    hip-hop and shuffle dance, largely a YouTube and party-event phenomenon. Distinguished by having no
+  description: An uncodified freestyle dance done to electro swing music, mixing Charleston, Lindy Hop,
+    solo jazz, shuffle and other street dances, largely a YouTube and party-event phenomenon. Distinguished by having no
     formal basis and being mostly solo and performative; it is rarely danced at true swing socials (vs
     the codified vernacular swing dances).
   display:

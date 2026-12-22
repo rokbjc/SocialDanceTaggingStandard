@@ -19,6 +19,8 @@ This repo holds three kinds of thing, with **different contribution rules**:
 |---|---|---|
 | `data/fields.yaml`, `data/field-invalid-examples.yaml` | `docs/standard/fields/**` | `python scripts/gen_field_docs.py` |
 | `data/vocabulary/**` (see Track B) | `docs/model/**`, the value lists in `docs/standard/fields/**`, the marked parts of `docs/README.md`, the compiled C# baseline | `python scripts/gen_vocab_docs.py`, `gen_field_docs.py`, `gen_start_page.py`, `gen_dance_pages.py`, `gen_feel_pages.py` |
+| `data/dance-evenings.yaml` | `docs/model/dances/**` | `python scripts/gen_dance_pages.py` |
+| `data/origins.yaml` | `docs/model/dances/**`, `docs/model/vocabulary/genre.md` | `python scripts/gen_dance_pages.py`, `gen_vocab_docs.py` |
 | `data/dance-pages.yaml`, `data/dance-links.yaml`, `data/example-tracks.yaml` | `docs/model/dances/**`, `docs/model/typical-tracks.md`, the marked parts of `docs/README.md` | `python scripts/gen_start_page.py`, `gen_dance_pages.py` |
 | `data/feel-pages.yaml` | `docs/model/feels/**`, `docs/images/feels/**` | `python scripts/gen_feel_pages.py` |
 | `docs/standard/spec.md`, `docs/sync/**`, `README.md` |: (edit directly) | - |
@@ -72,6 +74,24 @@ python scripts/gen_field_docs.py && git diff --exit-code docs/standard/fields da
 # 2. .NET builds + tests pass (uses the compiled-in baseline vocabulary)
 cd dotnet && dotnet build SocialDanceTaggingStandard.slnx && dotnet test
 ```
+
+## Preview the docs locally
+
+The documentation site (MkDocs Material) is built from `docs/` and published from `main`. To browse it on
+your machine, with live reload on every edit (Python 3.12+):
+
+```bash
+python -m pip install -r requirements-docs.txt
+python -m mkdocs serve
+```
+
+Then open <http://127.0.0.1:8000>. The same build runs in CI as `python -m mkdocs build --strict`, which fails
+on broken links and orphaned pages: run it before opening a pull request.
+
+The field reference and the vocabulary pages are generated: edit `data/fields.yaml` or `data/vocabulary/`,
+then run `python scripts/gen_field_docs.py`, `python scripts/gen_vocab_docs.py`, `python scripts/gen_start_page.py`,
+`python scripts/gen_dance_pages.py` and `python scripts/gen_feel_pages.py` instead of editing the generated Markdown.
+The pages of the rhythmic feels play their pattern only on the built site; GitHub shows a picture of it.
 
 ## Branches and pull requests
 

@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.1.0-draft",
+  "suite_version": "0.3.0-draft",
   "description": "Content a conforming reader does not recognise. 'tags' are the stored SDTS_* values (ID3 TXXX description = Vorbis field = MP4 freeform name). A reader returns 'expect' without an error: the values of multi-value fields, the vocabulary terms they resolve to ('dance_terms'), null for a value it cannot use, and the confirmed gates. 'kept' names the tags that stay unchanged when a writer sets SDTS_DANCES to 'Balboa' and saves.",
   "cases": [
     {

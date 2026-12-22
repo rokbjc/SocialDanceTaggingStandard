@@ -1,0 +1,493 @@
+{
+  "suite_version": "0.3.0-draft",
+  "doc": "../../../docs/standard/spec.md",
+  "description": "Which group a song belongs to for one dance, by data/vocabulary/selection_rules.yaml (spec: Selection rules). 'dance' is the id of the dance that is looked for; 'tags' holds the fields of the song by field id, 'confirmed_gates' the fields a person confirmed. 'group' is the result; 'tempo' the band of the dance that holds the BPM (comfort, wide or null); 'helps' the fields of 'helps' that say yes. The data in data/vocabulary/ decides the answers, so a changed band, genre list or anchor may change a case.",
+  "cases": [
+    {
+      "name": "every field fits",
+      "dance": "balboa",
+      "tags": {"bpm":190,"rhythmic_feel":"Jazz Swing 8ths","genre":["Big Band"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "the rhythm alone supports the tempo",
+      "dance": "balboa",
+      "tags": {"bpm":190,"rhythmic_feel":"Walking 4"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "without a rhythm the genre decides",
+      "dance": "balboa",
+      "tags": {"bpm":190,"genre":["Big Band"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "the lowest comfortable tempo",
+      "dance": "balboa",
+      "tags": {"bpm":160,"genre":["Swing"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "below comfort, inside the wide band",
+      "dance": "balboa",
+      "tags": {"bpm":159,"genre":["Swing"]},
+      "expect": {"group":"fits","tempo":"wide","helps":["genre"]}
+    },
+    {
+      "name": "the highest tempo of the wide band",
+      "dance": "balboa",
+      "tags": {"bpm":240,"genre":["Swing"]},
+      "expect": {"group":"fits","tempo":"wide","helps":["genre"]}
+    },
+    {
+      "name": "above the wide band",
+      "dance": "balboa",
+      "tags": {"bpm":241,"genre":["Swing"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "half of the real tempo, not confirmed",
+      "dance": "balboa",
+      "tags": {"bpm":95,"genre":["Swing"]},
+      "expect": {"group":"check","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "the same low tempo, confirmed by a person",
+      "dance": "balboa",
+      "tags": {"bpm":95,"genre":["Swing"],"confirmed_gates":["bpm"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "double the real tempo, not confirmed",
+      "dance": "balboa",
+      "tags": {"bpm":380,"genre":["Swing"]},
+      "expect": {"group":"check","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "no tempo",
+      "dance": "balboa",
+      "tags": {"genre":["Big Band"]},
+      "expect": {"group":"check","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "tempo alone is not enough",
+      "dance": "balboa",
+      "tags": {"bpm":190},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "no tags",
+      "dance": "balboa",
+      "tags": {},
+      "expect": {"group":"too_few_tags","tempo":null,"helps":[]}
+    },
+    {
+      "name": "a rhythm of another dance outweighs the genre",
+      "dance": "balboa",
+      "tags": {"bpm":190,"rhythmic_feel":"Latin Clave","genre":["Big Band"]},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "one of two genres is enough",
+      "dance": "balboa",
+      "tags": {"bpm":190,"genre":["Pop","Big Band"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a related genre beside an unrelated one",
+      "dance": "balboa",
+      "tags": {"bpm":190,"genre":["Pop","Jazz"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a genre outside the vocabulary beside an unrelated one",
+      "dance": "balboa",
+      "tags": {"bpm":190,"genre":["A Later Genre","Pop"]},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a related genre is not a yes",
+      "dance": "balboa",
+      "tags": {"bpm":190,"genre":["Jazz"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "an unrelated genre",
+      "dance": "balboa",
+      "tags": {"bpm":190,"genre":["Pop"]},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a rhythm outside the vocabulary counts as missing",
+      "dance": "balboa",
+      "tags": {"bpm":190,"rhythmic_feel":"A Later Feel","genre":["Big Band"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a person already tagged the dance",
+      "dance": "balboa",
+      "tags": {"dance":["Balboa"],"bpm":100,"genre":["Pop"]},
+      "expect": {"group":"tagged","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the tag of another dance changes nothing",
+      "dance": "balboa",
+      "tags": {"dance":["Lindy Hop"],"bpm":190},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre is enough",
+      "dance": "milonga",
+      "tags": {"genre":["Milonga"]},
+      "expect": {"group":"fits","tempo":null,"helps":[]}
+    },
+    {
+      "name": "a tempo inside the band only helps",
+      "dance": "milonga",
+      "tags": {"bpm":100,"genre":["Milonga"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "a tempo outside the band changes nothing",
+      "dance": "milonga",
+      "tags": {"bpm":140,"genre":["Milonga"],"confirmed_gates":["bpm"]},
+      "expect": {"group":"fits","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the rhythm decides when the genre is only related",
+      "dance": "milonga",
+      "tags": {"bpm":100,"genre":["Tango"],"rhythmic_feel":"Habanera"},
+      "expect": {"group":"fits","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "another rhythm with a related genre",
+      "dance": "milonga",
+      "tags": {"bpm":100,"genre":["Tango"],"rhythmic_feel":"Tango Marcato"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "a related genre without a rhythm",
+      "dance": "milonga",
+      "tags": {"bpm":100,"genre":["Tango"]},
+      "expect": {"group":"check","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "an unrelated genre outweighs the rhythm",
+      "dance": "milonga",
+      "tags": {"bpm":100,"genre":["Hot Jazz"],"rhythmic_feel":"Habanera"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "genre and tempo",
+      "dance": "vals",
+      "tags": {"bpm":200,"genre":["Vals"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "the waltz of another dance",
+      "dance": "vals",
+      "tags": {"bpm":180,"rhythmic_feel":"Viennese Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "tempo decides, a helping genre supports it",
+      "dance": "west-coast-swing",
+      "tags": {"bpm":100,"genre":["Pop"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "any rhythm that is not ruled out",
+      "dance": "west-coast-swing",
+      "tags": {"bpm":100,"genre":["Pop"],"rhythmic_feel":"Backbeat"},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a ruled-out rhythm",
+      "dance": "west-coast-swing",
+      "tags": {"bpm":100,"genre":["Pop"],"rhythmic_feel":"Cha-Cha-Chá"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a genre that only helps cannot exclude",
+      "dance": "west-coast-swing",
+      "tags": {"bpm":100,"genre":["Tango"]},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "too fast",
+      "dance": "west-coast-swing",
+      "tags": {"bpm":150,"genre":["Pop"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "rhythm and tempo",
+      "dance": "slow-drag",
+      "tags": {"bpm":55,"rhythmic_feel":"Slow Drag"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the parent of a listed genre is only related",
+      "dance": "slow-drag",
+      "tags": {"bpm":55,"genre":["Blues"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "double the real tempo of a listed genre",
+      "dance": "slow-drag",
+      "tags": {"bpm":110,"genre":["Delta Blues"]},
+      "expect": {"group":"check","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "the same high tempo, confirmed by a person",
+      "dance": "slow-drag",
+      "tags": {"bpm":110,"genre":["Delta Blues"],"confirmed_gates":["bpm"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "genre alone decides",
+      "dance": "funky-butt",
+      "tags": {"genre":["Funk"]},
+      "expect": {"group":"fits","tempo":null,"helps":[]}
+    },
+    {
+      "name": "a field that the rule does not name is ignored",
+      "dance": "funky-butt",
+      "tags": {"bpm":300,"rhythmic_feel":"Backbeat","genre":["Funk"]},
+      "expect": {"group":"fits","tempo":null,"helps":[]}
+    },
+    {
+      "name": "another genre",
+      "dance": "funky-butt",
+      "tags": {"genre":["Big Band"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "rhythm and tempo, no genre in the rule",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"rhythmic_feel":"Waltz"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a genre that the rule does not name changes nothing",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"rhythmic_feel":"Waltz","genre":["Country"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the rhythm decides and is missing",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"genre":["Country"]},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the rhythm without a tempo",
+      "dance": "waltz-slow",
+      "tags": {"rhythmic_feel":"Waltz"},
+      "expect": {"group":"check","tempo":null,"helps":[]}
+    },
+    {
+      "name": "another rhythm at the right tempo",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"rhythmic_feel":"Backbeat"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "tempo and genre, no rhythm",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Hot Jazz"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a shared rhythm with a related genre",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Jazz"],"rhythmic_feel":"Two-Beat"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a shared rhythm with an unrelated genre",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Pop"],"rhythmic_feel":"Two-Beat"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "tempo, rhythm and genre all decide",
+      "dance": "polka",
+      "tags": {"bpm":115,"rhythmic_feel":"Two-Beat","genre":["Folk"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "one of three deciding fields is missing",
+      "dance": "polka",
+      "tags": {"bpm":115,"genre":["Folk"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre fits, the rhythm does not",
+      "dance": "polka",
+      "tags": {"bpm":115,"rhythmic_feel":"Waltz","genre":["Folk"]},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a broad genre in the tempo band",
+      "dance": "nightclub-two-step",
+      "tags": {"bpm":82,"genre":["Soft Rock"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "three beats in a bar",
+      "dance": "nightclub-two-step",
+      "tags": {"bpm":88,"genre":["Country"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre decides and is missing",
+      "dance": "nightclub-two-step",
+      "tags": {"bpm":82},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a helping rhythm",
+      "dance": "electro-swing-dance",
+      "tags": {"bpm":125,"genre":["Electro Swing"],"rhythmic_feel":"Straight 4"},
+      "expect": {"group":"fits","tempo":"comfort","helps":["rhythmic_feel"]}
+    },
+    {
+      "name": "a helping rhythm cannot replace the genre",
+      "dance": "electro-swing-dance",
+      "tags": {"bpm":125,"rhythmic_feel":"Straight 4"},
+      "expect": {"group":"check","tempo":"comfort","helps":["rhythmic_feel"]}
+    },
+    {
+      "name": "another genre with the helping rhythm",
+      "dance": "electro-swing-dance",
+      "tags": {"bpm":125,"genre":["Tango"],"rhythmic_feel":"Straight 4"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["rhythmic_feel"]}
+    },
+    {
+      "name": "rhythm without a tempo in the rule",
+      "dance": "chicago-triple",
+      "tags": {"rhythmic_feel":"Chicago Shuffle"},
+      "expect": {"group":"fits","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the genre stands in for the rhythm",
+      "dance": "chicago-triple",
+      "tags": {"genre":["Chicago Blues"]},
+      "expect": {"group":"fits","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "another rhythm of the same genre",
+      "dance": "chicago-triple",
+      "tags": {"rhythmic_feel":"Compound Triplet","genre":["Chicago Blues"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "tempo and genre of two dances, this one",
+      "dance": "triple-two-step",
+      "tags": {"bpm":160,"genre":["Country"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a tempo below the band",
+      "dance": "triple-two-step",
+      "tags": {"bpm":100,"genre":["Country"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the genre fits and the rhythm is not ruled out",
+      "dance": "discofox",
+      "tags": {"bpm":120,"genre":["Pop"],"rhythmic_feel":"Backbeat"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a ruled-out rhythm outweighs a genre that decides first",
+      "dance": "discofox",
+      "tags": {"bpm":120,"genre":["Pop"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a tango",
+      "dance": "tango-argentino",
+      "tags": {"bpm":125,"genre":["Tango"],"rhythmic_feel":"Tango Marcato"},
+      "expect": {"group":"fits","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "a tango waltz tagged with the genre Tango",
+      "dance": "tango-argentino",
+      "tags": {"bpm":200,"genre":["Tango"],"rhythmic_feel":"Tango Vals"},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the genre with the name of the dance, no rhythm",
+      "dance": "son-cubano",
+      "tags": {"bpm":170,"genre":["Son Cubano"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a polka is not tap music",
+      "dance": "tap-dance",
+      "tags": {"bpm":115,"genre":["Folk"],"rhythmic_feel":"Two-Beat"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a country waltz at the tempo of the dance",
+      "dance": "triple-two-step",
+      "tags": {"bpm":155,"genre":["Country"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a jazz waltz",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Hot Jazz"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a rag at the tempo of the dance",
+      "dance": "one-step",
+      "tags": {"bpm":120,"genre":["Ragtime"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a blues waltz",
+      "dance": "funky-butt",
+      "tags": {"genre":["Funk"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "a social tempo below the competition band",
+      "dance": "quickstep",
+      "tags": {"bpm":196,"rhythmic_feel":"Jazz Swing 8ths"},
+      "expect": {"group":"fits","tempo":"wide","helps":[]}
+    },
+    {
+      "name": "the parent genre alone",
+      "dance": "bachata",
+      "tags": {"bpm":125,"genre":["Latin"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the parent genre beside the genre of another dance",
+      "dance": "bachata",
+      "tags": {"bpm":125,"genre":["Latin","Cha-Cha-Chá"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the parent genre with the rhythm of the dance",
+      "dance": "bachata",
+      "tags": {"bpm":125,"genre":["Latin"],"rhythmic_feel":"Bachata (Derecho)"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre of the dance beside its parent",
+      "dance": "cha-cha",
+      "tags": {"bpm":120,"genre":["Latin","Cha-Cha-Chá"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a rag at a social tempo",
+      "dance": "tap-dance",
+      "tags": {"bpm":120,"genre":["Ragtime"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    }
+  ]
+}

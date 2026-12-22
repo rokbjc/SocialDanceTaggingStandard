@@ -1,3 +1,4 @@
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Files;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Mp4;
@@ -89,10 +90,10 @@ public sealed class AudioFileFormatsTests : IDisposable
     [Fact]
     public void With_AddsAFormat_WithoutChangingTheOriginal()
     {
-        var file = new FileInfo(Path.Join(_directory.FullName, "song.aiff"));
+        var file = new FileInfo(Path.Join(_directory.FullName, "song.wma"));
         var opened = new ContainerDouble();
 
-        AudioFileFormats extended = AudioFileFormats.Default.With([".aiff"], _ => opened);
+        AudioFileFormats extended = AudioFileFormats.Default.With([".wma"], _ => opened);
 
         Assert.Same(opened, extended.Open(file));
         Assert.True(extended.Supports(file));
@@ -149,7 +150,7 @@ public sealed class AudioFileFormatsTests : IDisposable
     /// <summary>The shape of a downstream standard: a record derived from <see cref="SdtsFile"/> with private keys.</summary>
     private sealed class ExtendedFile(ISdtsContainer container) : SdtsFile(container)
     {
-        private static readonly Id3UserTextDescription CueKey = new("XX_CUE");
+        private static readonly TagKey CueKey = new("XX_CUE");
 
         public string? Cue { get => GetScalar(CueKey); set => SetScalar(CueKey, value); }
     }

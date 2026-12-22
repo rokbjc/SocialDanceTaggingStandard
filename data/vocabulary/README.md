@@ -17,8 +17,8 @@ two separate vocabularies: they share all of `core/` and differ only in their da
 
 ```
 core/                       shared MUSIC dimensions (one set, every pack reuses)
-  genre.yaml  mood.yaml  rhythmic_feel.yaml  vocality.yaml  instrumentation.yaml
-  instrument.yaml  recording_context.yaml  recording_quality_era.yaml
+  genre.yaml  mood.yaml  rhythmic_feel.yaml  vocality.yaml  lead_vocal.yaml
+  instrumentation.yaml  instrument.yaml  recording_context.yaml  recording_quality_era.yaml
   theme.yaml  song_form.yaml  credit_role.yaml  routine.yaml
 packs/<scene>/              DANCE dimension, partitioned by dance `family`
   swing/  dances.yaml  pack.yaml
@@ -55,7 +55,7 @@ docs flag the pack's page and its line in the dances index. .NET exposes both as
 A pack is a hand-authored dance set for a scene: `packs/<scene>/dances.yaml` (the dances) plus
 `pack.yaml` (its metadata, `display_name`, `description`, `extends: core`, dance `families`). To add a
 scene, add a `packs/<scene>/` directory and list it in `manifest.yaml`. Current packs: `swing`,
-`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `disco`, `early`.
+`blues`, `ballroom`, `street-latin`, `tango`, `west-coast-swing`, `carolina-shag`, `disco`, `early`, `country`.
 
 A new pack holds at least two dances. A single dance goes into the pack of its nearest relatives. `west-coast-swing`
 and `carolina-shag` are older than this rule and stay packs, because libraries load them by name; the documentation
@@ -71,17 +71,23 @@ sub-style granularity (tanda/cortina, On1/On2, International-vs-American ballroo
 - **`parent` is a strict tree.** A dance has at most one `parent`, the id of a dance in the same
   dimension, and a term is a *group* exactly when another term names it as `parent`. Groups: `swing` (the
   swing-era dances, West Coast Swing and Carolina Shag), `ballroom-standard`, `ballroom-latin`,
-  `street-latin`, `argentine-tango-family`; the blues idioms and Slow Drag hang under the dance `blues-dancing`
-  (Blues). A group value has no `family`, `tradition` or tempo. `tap-dance` has no parent: it is a
+  `street-latin`, `argentine-tango-family`, `country-western`; the blues idioms and Slow Drag hang under the dance `blues-dancing`
+  (Blues). A group value has no `family` or tempo; it may carry the `tradition` of its members. `tap-dance` has no parent: it is a
   stage form. A dance that seems to belong to two groups gets two ids instead: `rockabilly-jive` (swing) and
   `jive-ballroom` (Ballroom Latin) are separate dances. `scripts/validate_data.py` rejects an unknown parent, a
   self-parent and a loop.
 - **A dance colour is the dance's own.** No two dances share a `display.color`, none sits within 0.04 of
   another in OKLab, and every one keeps 3:1 contrast against `#121212`, so a chip stays readable on the
   dark theme. The colour still follows the tradition's hue band, but no longer repeats inside it.
-- **`tempo_min`/`tempo_max` is a typical social-floor band, not a limit** (spec: Tempo bands). The
+- **`tempo_min`/`tempo_max` is a typical social-floor band, not a limit** (spec: Tempo bands). A dance whose tempo
+  belongs to each choreography has no band: `Line Dance`, where the `routine` names the sequence. The
   ballroom pack records the WDSF/WDC competition tempo, which is narrower than social practice; its
   `tempo_note` says so.
+- **`tempo_wide_min`/`tempo_wide_max` is optional**: the tempos at which the dance can still be danced, wider than the
+  comfortable band. A dance gets it only with a source in `tempo_note`.
+- **`selection_rules.yaml` says which tags show that a song suits a dance**, and how much each one counts. It names
+  fields and never repeats a value of the dance. A dance without a rule has no entry; the header of the file explains
+  the keys.
 - **`tier` on a rhythmic feel ranks it inside its cluster** (1 = the general feel). The 13 feels without
   one have no general parent in their cluster (the Latin, Brazilian, tango, march and waltz feels), so
   `feel_scenes.yaml` ranks them per dance scene; the validator requires every feel to have a tier or a
@@ -114,15 +120,17 @@ tag bindings stay dependency-light:
 using SocialDanceTaggingStandard.Taxonomy;
 
 var vocab = SocialDanceVocabulary.LoadDefault();
-vocab.Dimension("genre").Resolve("Swing");          // canonical/alias lookup
-vocab.Packs["swing"].Dances.Resolve("LH");          // → "Lindy Hop" (bare display code)
-vocab.EnabledDances("swing", "blues");              // merged dance set for a swing+blues library
-vocab.IsValid("mood", "Happy");                     // membership check (alias-aware)
-vocab.Normalize("genre", new[]{"Swing","Big Band"}); // dedup + parent/child hierarchy resolution
+vocab.Dimension(DimensionIds.Genre)?.Resolve("Swing");   // canonical/alias lookup
+vocab.Packs[PackIds.Swing].Dances.Resolve("LH");         // → "Lindy Hop" (bare display code)
+vocab.EnabledDances(PackIds.Swing, PackIds.Blues);   // merged dance set for a swing+blues library
+vocab.IsValid(DimensionIds.Mood, "Happy");            // membership check (alias-aware)
+vocab.Normalize(DimensionIds.Genre, new[]{"Swing","Big Band"}); // dedup + parent/child hierarchy resolution
 
-var lindy = vocab.Packs["swing"].Dances.Resolve("Lindy Hop");
-lindy.Display.Code;   // "LH"    lindy.Display.Emoji;  // "🤸"
-lindy.Display.Icon;   // "mdi:dance-ballroom" (Iconify, any set)   lindy.Display.Color;  // "#E0A030"
+var display = vocab.Packs[PackIds.Swing].Dances.Resolve("Lindy Hop")?.Display;
+var code  = display?.Code;    // "LH"
+var emoji = display?.Emoji;   // "🤸"
+var icon  = display?.Icon;    // "game-icons:high-kick" (Iconify, any set)
+var color = display?.Color;   // "#E6433B"
 ```
 
 **Rich descriptions are canonical.** Each term's `description` is the authoritative prose for that value:
@@ -135,7 +143,7 @@ model-tuned decision rules) stays on the consumer side; SDTS stays vendor-neutra
 ## Customizing it (per-developer)
 
 The baseline is immutable; a deployment can layer its own edits on top (add/override aliases, add or
-remove terms, opt out of the legacy `#` codes) without forking the data. Two equivalent ways:
+remove terms, bring back personal `#` codes) without forking the data. Two equivalent ways:
 
 **Data overlay** (`<name>.sdvo.yaml`, language-neutral: see `vocabulary.local.example.sdvo.yaml`, and
 `examples/legacy-hash-codes.sdvo.yaml` for the relocated personal `#` codes):
@@ -147,9 +155,9 @@ var vocab = SocialDanceVocabulary.LoadDefault(new FileInfo("my.sdvo.yaml"));
 ```csharp
 var vocab = SocialDanceVocabulary.LoadDefault()
     .Customize()
-        .AddAlias("genre", "Swing", "My Swing")
-        .AddAlias("dances", "Lindy Hop", "#LH")   // your own shorthand, on a pack dance term
-        .AddTerm("genre", myTerm)
+        .AddAlias(DimensionIds.Genre, "Swing", "My Swing")
+        .AddAlias(SocialDanceVocabulary.DancesDimension, "Lindy Hop", "#LH")   // your own shorthand, on a pack dance term
+        .AddTerm(DimensionIds.Genre, myTerm)
     .Build();
 ```
 

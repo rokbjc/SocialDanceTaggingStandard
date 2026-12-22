@@ -1,81 +1,23 @@
-using TagLib;
-using TagLib.Id3v2;
 using File = TagLib.File;
-using Tag = TagLib.Id3v2.Tag;
 
 namespace SocialDanceTaggingStandard.Id3;
 
-/// <summary>Saves a TagLib# file without losing its musician credits.</summary>
+/// <summary>Saves a TagLib# file without losing its musician credits or the bytes of its unchanged ID3v2.4 frames.</summary>
 public static class MusicianCreditSaveExtensions
 {
     extension(File file)
     {
         /// <summary>
-        /// Saves the file and keeps its TMCL frame. <see cref="File.Save"/> of TagLib# 2.3.0 removes TMCL unless the
-        /// caller used <see cref="TagLib.Tag.PerformersRole"/>. When both exist, the TMCL frame wins and
-        /// <see cref="TagLib.Tag.PerformersRole"/> is cleared.
+        /// Saves the file. Its ID3v2 tag keeps its <c>TMCL</c> frame, which <see cref="File.Save"/> of TagLib# 2.3.0 removes
+        /// unless the caller used <see cref="TagLib.Tag.PerformersRole"/>; when both exist, the <c>TMCL</c> frame wins and
+        /// <see cref="TagLib.Tag.PerformersRole"/> is cleared. A Latin-1 frame whose text no longer fits Latin-1 is written as
+        /// UTF-8. A text, comment or lyrics frame whose values equal those of its frame in the ID3v2.4 tag on disk is
+        /// written back byte for byte, whatever encoding was set in memory.
         /// </summary>
         public void SaveKeepingMusicianCredits()
         {
             ArgumentNullException.ThrowIfNull(file);
-
-            if (file.GetTag(TagTypes.Id3v2, create: false) is not Tag tag
-                || tag.GetFrames(Id3Frames.TMCL.Value).ToArray() is not { Length: > 0 } credits)
-            {
-                file.Save();
-                return;
-            }
-
-            FrameCarrier[] carriers = [.. credits.Select(frame => new FrameCarrier(frame))];
-            tag.PerformersRole = [];
-            Replace(tag, credits, carriers);
-            try
-            {
-                file.Save();
-            }
-            finally
-            {
-                Replace(tag, carriers, credits);
-            }
+            Id3TagSave.Save(file);
         }
-    }
-
-    private static void Replace(Tag tag, IEnumerable<Frame> removed, IEnumerable<Frame> added)
-    {
-        foreach (Frame frame in removed)
-        {
-            tag.RemoveFrame(frame);
-        }
-
-        foreach (Frame frame in added)
-        {
-            tag.AddFrame(frame);
-        }
-    }
-
-    /// <summary>Hides a frame from TagLib under another id and writes the bytes of the hidden frame.</summary>
-    private sealed class FrameCarrier : Frame
-    {
-        private const string CarrierId = "XMCL";
-        private const byte Id3v24 = 4;
-
-        private readonly Frame _hidden;
-
-        internal FrameCarrier(Frame hidden)
-            : base(CarrierId, Id3v24)
-        {
-            _hidden = hidden;
-            Flags = hidden.Flags;
-        }
-
-        public override ByteVector Render(byte version)
-        {
-            _hidden.Flags = Flags;
-            return _hidden.Render(version);
-        }
-
-        protected override void ParseFields(ByteVector data, byte version) => throw new NotSupportedException();
-
-        protected override ByteVector RenderFields(byte version) => throw new NotSupportedException();
     }
 }

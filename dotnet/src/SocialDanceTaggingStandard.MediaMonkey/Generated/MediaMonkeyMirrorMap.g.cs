@@ -5,25 +5,25 @@
 #nullable enable
 
 using SocialDanceTaggingStandard;
-using SocialDanceTaggingStandard.Id3;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Sync;
 
 namespace SocialDanceTaggingStandard.MediaMonkey;
 
 /// <summary>The canonical SDTS_* (TXXX) ⇄ MediaMonkey COMM:Songs-DB_* key map for the fields flagged
-/// `mm5_mirror: true` in data/fields.yaml. Every row is built from the typed FieldId / SdtsFrames / MmColumns
+/// `mm5_mirror: true` in data/fields.yaml. Every row is built from the typed FieldId / SdtsKeys / MmColumns
 /// constants, so a frame id is never re-spelled here (CLAUDE.md coding guidelines 1 + 2).</summary>
 public static class MediaMonkeyMirrorMap
 {
     /// <summary>The mm5_mirror field set, in data/fields.yaml document order.</summary>
     public static readonly IReadOnlyList<FieldMirror> Map =
     [
-        new FieldMirror(FieldIds.Dance, new TagKey(SdtsFrames.Dance.Value), new TagKey(MmColumns.SongsDBOccasion.Value)),
-        new FieldMirror(FieldIds.Vocality, new TagKey(SdtsFrames.Vocality.Value), new TagKey(MmColumns.SongsDBCustom3.Value)),
-        new FieldMirror(FieldIds.RhythmicFeel, new TagKey(SdtsFrames.RhythmicFeel.Value), new TagKey(MmColumns.SongsDBCustom4.Value)),
-        new FieldMirror(FieldIds.Instrumentation, new TagKey(SdtsFrames.Instrumentation.Value), new TagKey(MmColumns.SongsDBCustom5.Value)),
-        new FieldMirror(FieldIds.InstrumentLed, new TagKey(SdtsFrames.InstrumentLed.Value), new TagKey(MmColumns.SongsDBCustom7.Value)),
-        new FieldMirror(FieldIds.Theme, new TagKey(SdtsFrames.Theme.Value), new TagKey(MmColumns.SongsDBCustom9.Value)),
-        new FieldMirror(FieldIds.SongForm, new TagKey(SdtsFrames.SongForm.Value), new TagKey(MmColumns.SongsDBCustom6.Value)),
+        new FieldMirror(FieldIds.Dance, SdtsKeys.Dance, new TagKey(MmColumns.SongsDBOccasion.Value)),
+        new FieldMirror(FieldIds.Vocality, SdtsKeys.Vocality, new TagKey(MmColumns.SongsDBCustom3.Value)),
+        new FieldMirror(FieldIds.RhythmicFeel, SdtsKeys.RhythmicFeel, new TagKey(MmColumns.SongsDBCustom4.Value)),
+        new FieldMirror(FieldIds.Instrumentation, SdtsKeys.Instrumentation, new TagKey(MmColumns.SongsDBCustom5.Value)),
+        new FieldMirror(FieldIds.InstrumentLed, SdtsKeys.InstrumentLed, new TagKey(MmColumns.SongsDBCustom7.Value)),
+        new FieldMirror(FieldIds.Theme, SdtsKeys.Theme, new TagKey(MmColumns.SongsDBCustom9.Value)),
+        new FieldMirror(FieldIds.SongForm, SdtsKeys.SongForm, new TagKey(MmColumns.SongsDBCustom6.Value)),
     ];
 }

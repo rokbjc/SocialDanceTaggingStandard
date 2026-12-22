@@ -1,4 +1,4 @@
-"""The pictures on the start page: a record, and the sections of a track on a line of bars.
+"""The pictures of a track: a record, the sections on a line of bars, and the banner of the root README.
 
 The wave is drawn, not measured.
 """
@@ -91,3 +91,54 @@ def track_picture(sections: list[dict]) -> str:
                              attributes=f' font-size="16" font-weight="600" fill="{COLOUR[letter]}"'))
         bar += bars
     return "\n".join([*out, "</svg>", ""])
+
+
+CARD_WIDTH, CARD_HEIGHT, CARD_GAP = 232, 92, 14
+CARDS_LEFT, CARDS_TOP, CARDS_PER_ROW = 446, 192, 3
+
+
+def _card(index: int, label: str, value: str) -> list[str]:
+    """One tag of the banner; the first one is the answer and stands out."""
+    x = CARDS_LEFT + index % CARDS_PER_ROW * (CARD_WIDTH + CARD_GAP)
+    y = CARDS_TOP + index // CARDS_PER_ROW * (CARD_HEIGHT + CARD_GAP)
+    background, label_colour, value_colour = (("#ffb066", "#5a3206", "#1a1f3d") if index == 0
+                                              else ("#2f3a78", "#b9c2ee", "#ffffff"))
+    return [f'<rect x="{x}" y="{y}" width="{CARD_WIDTH}" height="{CARD_HEIGHT}" rx="14" fill="{background}"/>',
+            f'<text x="{x + 18}" y="{y + 34}" font-size="16" fill="{label_colour}">{html.escape(label)}</text>',
+            f'<text x="{x + 18}" y="{y + 67}" font-size="23" font-weight="700" fill="{value_colour}">'
+            f"{html.escape(value)}</text>"]
+
+
+def banner_picture(track: dict, cards: list[tuple[str, str]], footer: str) -> str:
+    """The question of a DJ, a record, its ordinary tag and what the tags of the standard add."""
+    artist, title = html.escape(track["artist"]), html.escape(track["title"])
+    ordinary = html.escape(track["ordinary"]["genre"])
+    grooves = [f'<circle r="{r}" fill="none" stroke="#3a3a40"/>' for r in range(82, 164, 8)]
+    answers = [line for index, (label, value) in enumerate(cards) for line in _card(index, label, value)]
+    spoken = html.escape(", ".join(f"{label}: {value}" for label, value in cards))
+    return "\n".join([
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" '
+        'role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">',
+        f"<title>Which dance is this record for? {artist}, {title}. An ordinary tag says {ordinary}. "
+        f"With SDTS: {spoken}.</title>",
+        "<style>.light{animation:turn 9s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}"
+        "@media (prefers-reduced-motion:reduce){.light{animation:none}}</style>",
+        '<rect width="1200" height="470" rx="24" fill="#1a1f3d"/>',
+        '<g transform="translate(222 222)">',
+        '<circle r="172" fill="#17171a" stroke="#4a4a52" stroke-width="2"/>', *grooves,
+        '<path class="light" d="M0 0-84-145A168 168 0 0 1-40-163ZM0 0 84 145A168 168 0 0 1 40 163Z" fill="#fff" '
+        'opacity="0.13"/>',
+        '<circle r="76" fill="#c76a14"/>', '<circle r="5" fill="#f7f7f5"/>',
+        f'<g fill="#fff" text-anchor="middle"><text y="-26" font-size="15" font-weight="700">{title}</text>'
+        f'<text y="32" font-size="14">{artist}</text><text y="52" font-size="14">{track["year"]}</text></g>',
+        "</g>",
+        f'<text x="{CARDS_LEFT}" y="80" font-size="43" font-weight="800" fill="#fff">'
+        "Which dance is this record for?</text>",
+        f'<g font-size="21"><text x="{CARDS_LEFT}" y="134" fill="#b9c2ee">An ordinary tag says</text>'
+        f'<rect x="{CARDS_LEFT + 208}" y="109" width="{32 + 11 * len(track["ordinary"]["genre"])}" height="36" rx="18" '
+        'fill="none" stroke="#7d88c4"/>'
+        f'<text x="{CARDS_LEFT + 224}" y="134" fill="#fff">{ordinary}</text>'
+        f'<text x="{CARDS_LEFT}" y="174" fill="#ffb066" font-weight="700">These tags say</text></g>',
+        *answers,
+        f'<text x="{CARDS_LEFT}" y="434" font-size="20" fill="#b9c2ee">{html.escape(footer)}</text>',
+        "</svg>", ""])

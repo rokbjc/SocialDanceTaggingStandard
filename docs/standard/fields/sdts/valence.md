@@ -1,42 +1,55 @@
-# Valence &nbsp;·&nbsp; `valence`
+# Valence
 
-> Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records.
+**What it is for:** Pick by brightness independently of drive (a dark peak, a bright cool-down) and avoid jarring valence jumps between records.
 
-| | |
-|---|---|
-| **Type** | `rating` · single |
-| **Values** | numeric range (1-10); human-set, optionally seeded from the track's moods or an audio valence estimate |
-| **Tag** | `TXXX:SDTS_VALENCE`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | active · Mood & energy · SDTS-defined |
+A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 4 / valence 7. Independent of BPM and of which moods are tagged.
 
-A standalone 1-10 brightness rating, the valence half of the energy × valence pair, carried as its own field exactly as energy is. Captures how dark or bright the record reads: a driving minor-key stomp can be energy 8 / valence 3, a gentle sunny ballad energy 3 / valence 8. Independent of BPM and of which moods are tagged.
+## How to rate it
 
-**Rules.** discrete integer 1-10 (1 = darkest, 10 = brightest; ~5-6 typical). Part of the 1-10 rating-scale family, and the same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte.
+Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count, so a quiet song can be as dark or as bright as a loud one. A low value means a dark record, not a bad one. Where one colour stops prevailing stays a judgement.
 
-**Examples.** ✓ `3` · `6` · `9`
+<div class="sdts-scale sdts-scale--bipolar" markdown="1">
 
-**Scale.** Rate how dark or bright the record sounds over most of its length: its melody, harmony and tone of voice; a short intro or ending does not count. What the lyrics say, how hard the band plays and the tempo do not count. The border between 4 and 6, and step 9, stay a judgement.
+- <span markdown="span">![](../../../images/scales/valence-1.svg) -2</span> <span>Dark throughout: minor or brooding harmony, sad or bitter melody; dancers feel the ache.</span> <span>write `1`</span>
+- <span markdown="span">![](../../../images/scales/valence-3.svg) -1</span> <span>Mostly dark: brighter passages occur, but it keeps returning to dark; dancers stay serious.</span> <span>write `3`</span>
+- <span markdown="span">![](../../../images/scales/valence-5.svg) 0</span> <span>Dark and bright balance, or the mood stays plain; neither colour prevails.</span> <span>write `5`</span>
+- <span markdown="span">![](../../../images/scales/valence-7.svg) +1</span> <span>Mostly bright: darker passages occur, but it keeps returning to bright; dancers feel good.</span> <span>write `7`</span>
+- <span markdown="span">![](../../../images/scales/valence-9.svg) +2</span> <span>Bright throughout: major harmony, a warm or smiling melody; dancers feel glad.</span> <span>write `9`</span>
 
-| Step | Meaning |
-|---|---|
-| 1 | Bleak throughout; nothing in the melody, harmony or voice brightens it. |
-| 2 | Dark throughout, with one or two brief lighter moments. |
-| 3 | Dark for most of the track; a minor or heavy blues colour prevails and lighter passages are short. |
-| 4 | More dark than bright; lighter passages are clear, but the music keeps returning to the dark. |
-| 5 | Neither dark nor bright; neither side prevails. |
-| 6 | Slightly more bright than dark; a wistful or blue colour returns in places. |
-| 7 | Bright for most of the track; darker passages are short. |
-| 8 | Bright throughout and warm; no passage turns dark. |
-| 9 | Bright throughout and cheerful; the voice or the soloists sound as if they smile. |
-| 10 | Openly joyful from the first bars to the last; nothing could sound brighter. |
+</div>
 
-**Avoid.**
-- `0` or `11`: out of range; valence is 1–10
+<small>Values in between are allowed: [how scales work](../../spec.md#scales).</small>
+
+## In the tag
+
+<div class="sdts-facts" markdown="1">
+
+- <span>For example</span> <span markdown="span">`3` · `5` · `9`</span>
+- <span>How many</span> <span markdown="span">one value</span>
+- <span>Stored in</span> <span markdown="span">`TXXX:SDTS_VALENCE`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4</span>
+
+</div>
+
+**Avoid**
+
+- `0` or `10`: out of range; valence is 1 to 9 with 5 neutral (a 10 from before spec 0.3.0 means 9)
 - `bright`: it's a number; the named affect lives in mood
 - a low number to mean 'a weak track': valence is dark↔bright, not bad↔good; quality is `rating`
-- `8` copied from the mood's own valence: the field is the TRACK's coordinate, not a mood echo
+- `7` copied from the mood's own valence: the field is the TRACK's coordinate, not a mood echo
 
-**Related.** [Energy](energy.md) · [Mood](../id3/mood.md) · [Rhythmic Feel](rhythmic_feel.md)
+<details class="sdts-term" markdown="1">
+<summary>Exact rules, for programmers</summary>
+
+- **Field id:** `valence`
+- **Type:** `rating`
+- **Values:** numeric range (1-9, centred on 5); human-set, optionally seeded from the track's moods or an audio valence estimate
+- **Status:** active · Mood & energy · SDTS-defined
+
+discrete integer 1-9 on a bipolar five-step scale (spec: Scales): 1 = darkest, 5 = neutral, 9 = brightest, shown as -2 to +2 in half steps (position = (value - 5) / 2). The anchors are 1, 3, 5, 7 and 9; an even value lies between its two neighbours. The same substrate as the mood dimension's valence axis. Stored as a plain integer in TXXX:SDTS_VALENCE, NOT a 0-255 byte. There is no 0: an absent tag means unknown. A file tagged before spec 0.3.0 may hold 10, which means 9.
+
+</details>
+
+**Related:** [Energy](energy.md) · [Mood](../id3/mood.md) · [Rhythmic Feel](rhythmic_feel.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

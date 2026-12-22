@@ -1,11 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>SocialDanceTaggingStandard.Files</RootNamespace>
     <AssemblyName>SocialDanceTaggingStandard.Files</AssemblyName>
     <PackageId>SocialDanceTaggingStandard.Files</PackageId>
-    <Description>One way to open every file format of the Social-Dance Tagging Standard (SDTS): picks the MP3, MP4, Ogg or FLAC binding by file extension, and lets a consumer add formats and open its own record type.</Description>
+    <Description>One way to open every file format of the Social-Dance Tagging Standard (SDTS): picks the MP3, MP4, Ogg, FLAC, WAV or AIFF binding by file extension, reports a missing, damaged or too slow file as a result, and lets a consumer add formats and open its own record type.</Description>
   </PropertyGroup>
 
   <ItemGroup>

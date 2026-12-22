@@ -4,7 +4,7 @@
 #pragma warning disable CS1591  // generated members; doc source of truth is data/fields.yaml
 #nullable enable
 
-using SocialDanceTaggingStandard.Id3;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Sync;
 
 namespace SocialDanceTaggingStandard.MediaMonkey;
@@ -16,12 +16,12 @@ public static class MediaMonkeyNamedColumnMap
     /// <summary>The mm5_mirror field set, in data/fields.yaml document order.</summary>
     public static readonly IReadOnlyList<FieldMirror> Map =
     [
-        new FieldMirror(FieldIds.Dance, new TagKey(SdtsFrames.Dance.Value), MmNamedColumns.Occasion),
-        new FieldMirror(FieldIds.Vocality, new TagKey(SdtsFrames.Vocality.Value), MmNamedColumns.Custom3),
-        new FieldMirror(FieldIds.RhythmicFeel, new TagKey(SdtsFrames.RhythmicFeel.Value), MmNamedColumns.Custom4),
-        new FieldMirror(FieldIds.Instrumentation, new TagKey(SdtsFrames.Instrumentation.Value), MmNamedColumns.Custom5),
-        new FieldMirror(FieldIds.InstrumentLed, new TagKey(SdtsFrames.InstrumentLed.Value), MmNamedColumns.Custom7),
-        new FieldMirror(FieldIds.Theme, new TagKey(SdtsFrames.Theme.Value), MmNamedColumns.Custom9),
-        new FieldMirror(FieldIds.SongForm, new TagKey(SdtsFrames.SongForm.Value), MmNamedColumns.Custom6),
+        new FieldMirror(FieldIds.Dance, SdtsKeys.Dance, MmNamedColumns.Occasion),
+        new FieldMirror(FieldIds.Vocality, SdtsKeys.Vocality, MmNamedColumns.Custom3),
+        new FieldMirror(FieldIds.RhythmicFeel, SdtsKeys.RhythmicFeel, MmNamedColumns.Custom4),
+        new FieldMirror(FieldIds.Instrumentation, SdtsKeys.Instrumentation, MmNamedColumns.Custom5),
+        new FieldMirror(FieldIds.InstrumentLed, SdtsKeys.InstrumentLed, MmNamedColumns.Custom7),
+        new FieldMirror(FieldIds.Theme, SdtsKeys.Theme, MmNamedColumns.Custom9),
+        new FieldMirror(FieldIds.SongForm, SdtsKeys.SongForm, MmNamedColumns.Custom6),
     ];
 }

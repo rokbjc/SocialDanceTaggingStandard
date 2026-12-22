@@ -1,10 +1,16 @@
 # Polka
 
-A quick couple dance that came from Bohemia in the nineteenth century and spread over Europe and America. The steps have a small hop in them, and couples turn as they travel around the floor. Wikipedia: [Polka](https://en.wikipedia.org/wiki/Polka).
+A quick couple dance. The steps have a small hop in them, and couples turn as they travel around the floor. Wikipedia: [Polka](https://en.wikipedia.org/wiki/Polka).
 
-⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early.md#expert-review-pending)
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)
 
-<div class="sdts-videos">
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`Polka`</span>
+
+</div>
 <figure>
 <iframe src="https://www.youtube-nocookie.com/embed/NK8chvcykP4?start=5" title="Aurora Cavazzin and Koen Dhondt (2021)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 <figcaption><strong>Now: Aurora Cavazzin and Koen Dhondt (2021)</strong><br>Watch the small hop before the three quick steps, and the turns that carry the couple around.</figcaption>
@@ -33,13 +39,31 @@ A quick couple dance that came from Bohemia in the nineteenth century and spread
 
 </div>
 
-## How fast
+## How it came about
 
-105–125 beats per minute on a social floor.
+Bohemia, now part of the Czech Republic
 
-## Which music
+<div class="sdts-recipe" markdown="1">
 
-Typical genres: [Folk](../../model/vocabulary/genre.md#folk "Acoustic, vocal, narrative-driven music rooted in each nation&#x27;s traditional music, plus the 1950s-60s revival (Dylan, Baez, Seeger).")
+- **Start with** <span><span class="sdts-recipe__outside">Bohemian folk dances</span> <span class="sdts-recipe__outside">Turning waltz</span> **?**<br>Some call it a folk dance of Bohemia. One historian thinks it more likely grew out of the waltz.</span>
+- **Add** <span><span class="sdts-recipe__outside">Czech patriots</span> <span class="sdts-recipe__when">1830s</span><br>In Prague, people who want their own Czech culture take up the dance as a sign of it.</span>
+- **Mix** <span><span class="sdts-recipe__when">1839</span><br>A band from Prague plays it in Vienna with great success.</span>
+- **Mix** <span><span class="sdts-recipe__when">1840s</span><br>The Prague teacher Johann Raab dances it in Paris. Soon London and America are wild about it too.</span>
+- **Result** <span><span class="sdts-recipe__result">Polka</span><br>A quick dance in which couples hop and whirl in each other's arms.</span>
+
+</div>
+
+**Did you know?** It was such a craze that clothes, hats, streets and dishes were named after it, and polka dots too.
+
+**Not settled:** Who invented it. A popular story names a servant girl, Anna Sležák, in a small Bohemian town. The historian Rich March thinks such a story is most likely a later romantic tale.
+
+<small>Sources: [Victoria and Albert Museum](https://collections.vam.ac.uk/item/O106094/polka--from--le-print-brandard-john/) · [JSTOR Daily, on historian Rich March](https://daily.jstor.org/the-rebellious-scandalous-origins-of-polka) · [Daniela Stavělová, Encyclopedia of Romantic Nationalism](https://ernie.uva.nl/viewer.p/21/56/object/122-160726) · [Vienna Institute for Strauss Research](https://www.johann-strauss.at/en/forschung/forschungssplitter/johann-strauss-vater-bringt-die-polka-nach-wien/) · [Maja Trochimczyk, University of Southern California](https://polishmusic.usc.edu/?p=3933)</small>
+
+## How to choose a song
+
+- **Tempo decides.** 105 to 125 beats a minute.
+- **Rhythm must fit too.** [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.").
+- **Genre must fit too.** [Folk](../../model/vocabulary/genre.md#folk "Acoustic, vocal, narrative-driven music rooted in each nation&#x27;s traditional music, plus the 1950s-60s revival (Dylan, Baez, Seeger).") or [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.").
 
 Recordings that show what dancers look for:
 
@@ -60,6 +84,6 @@ Recordings that show what dancers look for:
 
 ## In the tag
 
-Write `Polka` in the field [Dance](../../standard/fields/sdts/dance.md). See it in the [list of dances](../../model/vocabulary/dances/early.md#dance-polka).
+Write `Polka` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Country Polka` or `Western Polka`. See it in the [list of dances](../../model/vocabulary/dances/early/index.md#dance-polka).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

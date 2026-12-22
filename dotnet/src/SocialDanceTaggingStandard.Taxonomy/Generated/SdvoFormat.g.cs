@@ -35,6 +35,7 @@ public static class SdvoFormat
         "mood",
         "rhythmic_feel",
         "vocality",
+        "lead_vocal",
         "instrumentation",
         "instrument",
         "recording_context",

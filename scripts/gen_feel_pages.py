@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generate one page per rhythmic feel (docs/model/feels/) and the picture of its pattern (docs/images/feels/).
+"""Generate one page per rhythmic feel (docs/model/feels/), the picture of its pattern (docs/images/feels/) and the
+picture of three dances at one tempo for the root README (docs/images/same-tempo.svg).
 
 Sources: data/feel-pages.yaml (the pattern and what to listen for) and data/vocabulary/. The browser draws and plays
 the same pattern with docs/javascripts/sdts-rhythm.js.
@@ -14,7 +15,7 @@ import sys
 from pathlib import Path
 
 import yaml
-from _vocabulary import is_current_dance, link, load, slug, value_page
+from _vocabulary import dimension_file, is_current_dance, link, load, slug, value_page
 from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK, player
 from gen_field_docs import ROOT, first_sentence
 
@@ -32,6 +33,12 @@ STROKE = re.compile("[Xx]-*")
 NAME_WIDTH, GRID_WIDTH, LANE_HEIGHT, LANE_GAP, HEAD = 190, 560, 34, 6, 26
 BACKGROUND, LANE, TEXT, LINE = "#1e2129", "#262a34", "#e6e6e6", "#aab2c5"
 FEEL_COLOUR, OTHER_COLOUR = "#ff9d4d", "#7d8596"
+SOFT_HEIGHT = 0.45  # of a loud stroke
+
+COMPARISON = ROOT / "docs" / "images" / "same-tempo.svg"
+COMPARED_BPM = 120
+# Feel -> a dance of it. A row shows the first lane of the pattern, the instrument that leads the feel.
+COMPARED = {"Straight 4": "Hustle", "Jazz Swing 8ths": "Lindy Hop", "Cha-Cha-Chá": "Cha-Cha-Cha"}
 
 
 def stop(feel: str, problem: str) -> None:
@@ -85,13 +92,55 @@ def picture(drawn: dict) -> str:
                 f'<text x="8" y="{top + 22}" font-size="14" fill="{TEXT}">{html.escape(lane["name"])}</text>']
         colour = FEEL_COLOUR if lane["key"] else OTHER_COLOUR
         for stroke in lane["strokes"]:
-            size = LANE_HEIGHT if stroke["loud"] else LANE_HEIGHT * 0.45
+            size = LANE_HEIGHT if stroke["loud"] else LANE_HEIGHT * SOFT_HEIGHT
             out.append(f'<rect x="{x(stroke["step"])}" y="{top + LANE_HEIGHT - size:.1f}" rx="3" fill="{colour}" '
                        f'width="{GRID_WIDTH * stroke["length"] / steps - 3:.1f}" height="{size:.1f}"/>')
     for beat in range(drawn["beats"]):
         first, left = beat % drawn["beatsPerBar"] == 0, x(beat * drawn["stepsPerBeat"])
         out += [f'<path d="M{left} 4V{height}" stroke="{"#fff" if first else LINE}" stroke-width="{3 if first else 1}"/>',
                 f'<text x="{left + 6}" y="19" font-size="14" fill="{TEXT}">{beat % drawn["beatsPerBar"] + 1}</text>']
+    return "\n".join([*out, "</svg>", ""])
+
+
+def comparison_picture(entries: dict[str, dict], feels: dict[str, dict]) -> str:
+    """Dances at one tempo, each with the leading instrument of its feel over the same bar."""
+    beats, left, beat_width, top, row_height, bar_height = 4, 330, 209, 84, 88, 70
+    height = top + len(COMPARED) * row_height + 12
+    grid = beat_width * beats
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {height}" width="1200" height="{height}" '
+           'role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">',
+           f"<title>{COMPARED_BPM} beats per minute, three dances: {', '.join(COMPARED.values())}</title>",
+           f"<style>.now{{animation:play {beats * 60 / COMPARED_BPM:g}s linear infinite}}"
+           f"@keyframes play{{to{{transform:translateX({grid}px)}}}}"
+           "@media (prefers-reduced-motion:reduce){.now{display:none}}</style>",
+           f'<rect width="1200" height="{height}" rx="24" fill="#1a1f3d"/>',
+           f'<text x="32" y="62" font-size="21" font-weight="700" fill="#fff">{COMPARED_BPM} beats per minute, 4/4</text>']
+    for beat in range(beats):
+        out.append(f'<text x="{left + beat * beat_width + 4}" y="62" font-size="18" fill="#b9c2ee">'
+                   f"{beat + 1}</text>")
+    for row, (name, dance_name) in enumerate(COMPARED.items()):
+        entry, y = entries[name], top + row * row_height
+        dance = next((d for d in dances_with(feels[name]) if d["canonical"] == dance_name), None)
+        if dance is None or not dance["tempo_min"] <= COMPARED_BPM <= dance["tempo_max"]:
+            stop(name, f"{dance_name} at {COMPARED_BPM} BPM does not fit the comparison picture")
+        drawn = pattern(entry)
+        if drawn["beats"] != beats:
+            stop(name, f"the comparison picture needs a pattern of {beats} beats")
+        lead, step = drawn["lanes"][0], beat_width / drawn["stepsPerBeat"]
+        out += [f'<text x="32" y="{y + 31}" font-size="24" font-weight="700" fill="#ffb066">'
+                f"{html.escape(dance_name)}</text>",
+                f'<text x="32" y="{y + 55}" font-size="16" fill="#b9c2ee">'
+                f"{html.escape(name)} · {html.escape(lead['name'])}</text>",
+                f'<rect x="{left}" y="{y}" width="{grid}" height="{bar_height}" rx="10" fill="#2f3a78"/>']
+        for stroke in lead["strokes"]:
+            x, width = left + stroke["step"] * step, stroke["length"] * step - 4
+            size = bar_height if stroke["loud"] else bar_height * SOFT_HEIGHT
+            stroke_top = y + bar_height - size
+            out += [f'<rect x="{x:.1f}" y="{stroke_top:.1f}" width="{width:.1f}" height="{size:.1f}" rx="8" '
+                    'fill="#ffb066"/>',
+                    f'<text x="{x + width / 2:.1f}" y="{stroke_top + size / 2 + 6:.1f}" font-size="17" font-weight="600" '
+                    f'fill="#1a1f3d" text-anchor="middle">{html.escape(stroke["word"])}</text>']
+    out.append(f'<path class="now" d="M{left} {top - 8}V{height - 26}" stroke="#fff" stroke-width="4"/>')
     return "\n".join([*out, "</svg>", ""])
 
 
@@ -146,7 +195,7 @@ def in_the_tag(feel: dict) -> list[str]:
             f"Write `{feel['canonical']}` in the field [Rhythmic Feel]({DOCS_ROOT}standard/fields/sdts/rhythmic_feel.md). "
             + (f"Programs also understand {also}. " if also else "")
             + "Read its full definition and its properties in the "
-            f"[list of feels]({DOCS_ROOT}model/vocabulary/rhythmic_feel.md#{slug(feel['canonical'])}).", ""]
+            f"[list of feels]({DOCS_ROOT}model/vocabulary/{dimension_file('rhythmic_feel')}#{slug(feel['canonical'])}).", ""]
 
 
 def feel_page(entry: dict, feel: dict, feels: dict[str, dict]) -> str:
@@ -195,6 +244,8 @@ def main() -> None:
     entries = page_entries(feels)
     replace_all(OUT, {f"{slug(e['feel'])}.md": feel_page(e, feels[e["feel"]], feels) for e in entries})
     replace_all(PICTURES, {f"{slug(e['feel'])}.svg": picture(pattern(e)) for e in entries})
+    comparison = comparison_picture({e["feel"]: e for e in entries}, feels)
+    COMPARISON.write_text(comparison, encoding="utf-8", newline="\n")
     print(f"Wrote {len(entries)} pages of rhythmic feels and their pictures")
 
 

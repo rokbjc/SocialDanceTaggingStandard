@@ -19,7 +19,12 @@
       "type": "array",
       "items": { "$ref": "#/$defs/standard_field" }
     },
-    "credit_tags": { "$ref": "#/$defs/credit_tags" }
+    "credit_tags": { "$ref": "#/$defs/credit_tags" },
+    "mediamonkey_columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/mediamonkey_column" }
+    }
   },
   "$defs": {
     "standard_field": {
@@ -32,7 +37,44 @@
         "frame": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{3}$" },
         "vorbis": { "type": "string", "minLength": 1 },
         "mp4": { "type": "string", "minLength": 4 },
+        "read_aliases": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "description": "Further names a reader accepts for the field in each container; a writer uses only the home name.",
+          "properties": {
+            "id3": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{3}$" } },
+            "vorbis": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+            "mp4": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 4 } }
+          }
+        },
+        "unbound": { "$ref": "#/$defs/unbound" },
+        "notes": { "type": "string", "minLength": 1 },
         "description": { "type": "string", "minLength": 1 }
+      },
+      "not": { "anyOf": [
+        { "required": ["vorbis", "unbound"], "properties": { "unbound": { "required": ["vorbis"] } } },
+        { "required": ["mp4", "unbound"], "properties": { "unbound": { "required": ["mp4"] } } }
+      ] }
+    },
+    "unbound": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "Why a container has no name for this entry, per container.",
+      "properties": {
+        "vorbis": { "type": "string", "minLength": 1 },
+        "mp4": { "type": "string", "minLength": 1 }
+      }
+    },
+    "mediamonkey_column": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id3", "name"],
+      "properties": {
+        "id3": { "type": "string", "pattern": "^(COMM:Songs-DB_|TXXX:)[A-Za-z0-9]+$", "description": "The ID3 frame of the column: a COMM description or a TXXX description." },
+        "name": { "type": "string", "pattern": "^[A-Z0-9]+$", "description": "The Vorbis field and MP4 freeform name of the column." },
+        "unbound": { "$ref": "#/$defs/unbound" }
       }
     },
     "credit_tags": {
@@ -80,11 +122,24 @@
         "authority": { "enum": ["both", "reference-impl", "vocabulary"] },
         "value_source": { "type": "string" },
         "allowed_values": { "type": "string" },
+        "scale_kind": {
+          "enum": ["unipolar", "bipolar"],
+          "description": "The field is a five-step scale (spec: Scales). unipolar: stored 1-10, shown as five pictograms filled in half steps (value / 2). bipolar: stored 1-9 around a neutral 5, shown as -2 to +2 ((value - 5) / 2)."
+        },
+        "pictogram": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "The emoji of a scale field: one for a unipolar scale, the faces of the low and the high pole for a bipolar one. scripts/_scale_picture.py holds the drawing of each."
+        },
         "scale_note": { "type": "string", "minLength": 1, "description": "What to rate on the scale, and where the choice stays a judgement." },
         "scale": {
           "type": "array",
-          "minItems": 2,
-          "description": "One description per step of an integer scale, lowest first. validate_data.py checks the steps against min/max in field-constraints.yaml.",
+          "minItems": 5,
+          "maxItems": 5,
+          "description": "The five anchors of the scale, lowest first. validate_data.py checks their values against scale_kind and min/max in field-constraints.yaml.",
           "items": {
             "type": "object",
             "additionalProperties": false,
@@ -107,6 +162,7 @@
           "uniqueItems": true,
           "description": "the POPM byte of each half-star step, index 0 (unrated) to 10 (five stars)"
         },
+        "popm_owner": { "type": "string", "minLength": 1, "description": "rating only: the POPM owner whose byte is the rating, and whose rating the Vorbis RATING field and the MP4 rate atom hold." },
         "delimiter": { "type": "string" },
         "legacy_tokens": {
           "type": "object",
@@ -125,7 +181,7 @@
           "items": { "type": ["string", "number"] }
         }
       },
-      "dependentRequired": { "scale": ["scale_note"], "scale_note": ["scale"] }
+      "dependentRequired": { "scale": ["scale_note", "scale_kind", "pictogram"], "scale_note": ["scale"] }
     },
     "private_frame": {
       "type": "object",

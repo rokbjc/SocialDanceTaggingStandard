@@ -1,0 +1,19 @@
+# SDTS baseline vocabulary: hand-maintained normative value set (edit directly).
+# Bindings live in data/fields.yaml. Regenerate derived artifacts after editing:
+#   python scripts/gen_vocab_docs.py
+#
+pack: country
+display_name: Country Western
+description: The dances of the country dance hall, the partner dances that UCWDC codifies and the line dance. Polka is in the early pack.
+extends: core
+source: SDTS-authored (researched 2026-12-19; UCWDC, teacher and DJ sources in the tempo_note)
+validation: expert-review-pending
+families:
+- country-partner
+- country-line
+traditions:
+- country-western
+family_labels:
+  country-partner: "Country partner"
+  country-line: "Line dance"
+dances: dances.yaml

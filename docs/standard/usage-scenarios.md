@@ -17,7 +17,7 @@ runnable counterpart in
     `SocialDanceTaggingStandard.Files`), the low-level **ID3 sources**
     (`Id3UserTextSource` over `TXXX`, `Id3CommentSource` over `COMM`), the **MediaMonkey bridge**
     (`MediaMonkeyMirror`), **value-level translation**
-    (`TaxonomyValueTranslator` resolves `#LH` ⇄ `Lindy Hop` inside sync, opt-in; the default is the
+    (`TaxonomyValueTranslator` resolves `LH` ⇄ `Lindy Hop` inside sync, opt-in; the default is the
     no-op `IdentityValueTranslator`), the **taxonomy** (`SocialDanceVocabulary`, alias→canonical
     resolution, validation, normalization), the per-value **`FieldValidator`**, and the normative
     **`StableHash`**.
@@ -39,11 +39,11 @@ The scenarios:
 | [6](#6-pre-gig-tag-audit) | Pre-gig tag audit / lint | Validation · Taxonomy |
 | [7](#7-portable-cue-points) | Portable cue points & playback automation | Id3 |
 | [8](#8-the-confirmation-gate-trust-boundary) | Audio enrichment + gate trust boundary | Sync (StableHash) |
-| [9](#9-cross-source-duplicate-merge) | Cross-source duplicate merge | Taxonomy (StableHash) |
+| [9](#9-cross-source-duplicate-merge) | Cross-source duplicate merge | Taxonomy (StableHash) · Files (audio digest) |
 | [10](#10-how-a-consumer-app-consumes-sdts) | How a consumer app consumes SDTS (integration view) | Sync · Taxonomy · MediaMonkey |
 | [11](#11-add-a-new-dance-to-the-vocabulary) | Add a new dance (vocabulary extension) | direct vocabulary edit · scripts |
 | [12](#12-customize-the-vocabulary-for-your-deployment) | Customize the vocabulary for your deployment | Taxonomy (overlay API) |
-| [13](#13-read-and-write-any-supported-file) | One code path for MP3, MP4 and Opus files | Mp4 · Vorbis · MediaMonkey |
+| [13](#13-read-and-write-any-supported-file) | One code path for MP3, MP4, Opus, FLAC, WAV and AIFF files | Files · Mp4 · Vorbis · MediaMonkey |
 
 ---
 
@@ -56,7 +56,8 @@ at 250) and genre. The command must lift the legacy columns into portable `TXXX:
 in step, and **not** clobber the confirmed BPM/genre.
 
 **Fields.** `dance`, `rhythmic_feel`, `instrumentation`, `song_form`, `instrument_led`, `theme`,
-`vocality` (the 7 mirrored fields): `bpm`/`genre` are handled outside the mirror.
+`vocality` with `lead_vocal` (the 7 mirrored columns; `Custom3` holds the last two as one text): `bpm`/`genre`
+are handled outside the mirror.
 
 ```csharp
 var options = MirrorSyncOptions.Default with
@@ -71,9 +72,9 @@ SyncReport report = mirror.Sync();                  // reconciles the 7 mapped f
 if (report.HasUnresolvedConflicts) { /* park in a human queue */ }
 
 // The sync seam is value-agnostic. Either canonicalize the imported dances yourself (here) or pass
-// TaxonomyValueTranslator to resolve '#LH' <-> 'Lindy Hop' inside sync (scenario 10):
-var dances = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
-// "#LH; Bal"  ->  "Lindy Hop; Balboa"
+// TaxonomyValueTranslator to resolve 'LH' <-> 'Lindy Hop' inside sync (scenario 10):
+var dances = SocialDanceVocabulary.LoadDefault().Dances(PackIds.Swing, PackIds.Blues);
+// "LH; Bal"  ->  "Lindy Hop; Balboa"
 mirror.Flush();   // persists the TXXX:SDTS_MM5_SYNC baseline + saves the file
 ```
 
@@ -127,17 +128,33 @@ pool in the 60–100 BPM band and sequences the social as opener → peak → co
 
 ```csharp
 var vocab    = SocialDanceVocabulary.LoadDefault();
-var danceDim = vocab.Dances("swing", "blues");
-var feelDim  = vocab.Dimension("rhythmic_feel")!;
+var danceDim = vocab.Dances(PackIds.Swing, PackIds.Blues);
+var feelDim  = vocab.Dimension(DimensionIds.RhythmicFeel)!;
 var slowDrag = feelDim.Resolve("Slow Drag");
 
 using var file = SdtsFile.OpenId3(path);
 
 var dances = danceDim.Normalize(file.Dances);
-bool blues = dances.Any(d => d.Id is "blues-dancing" or "slow-drag");        // "#BLS; #SD" resolves here
+bool blues = dances.Any(d => d.Id is "blues-dancing" or "slow-drag");        // "BLS; SD" resolves here
 
 int bpm = file.Bpm ?? 0;   // bpm is the standard TBPM frame: the gateway surfaces it as file.Bpm
 if (blues && /* vocality is instrumental && feel is slow-drag && */ bpm is >= 60 and <= 100) { /* class pool */ }
+```
+
+**Songs without a dance tag.** `SongSelector` (namespace `SocialDanceTaggingStandard.Taxonomy.Selection`) offers songs that nobody has tagged with the dance yet, by the
+[selection rules](spec.md#selection-rules):
+
+```csharp
+var selector = new SongSelector(vocab);
+var result = selector.Evaluate(danceDim.Resolve("Slow Drag")!, new SongTags
+{
+    Dances = file.Dances,
+    Genres = file.Genre,
+    RhythmicFeel = file.RhythmicFeel,
+    Bpm = file.Bpm,
+    BpmConfirmed = file.Gates.IsConfirmed(FieldIds.Bpm),
+});
+// result.Group: Tagged, Fits, Check, TooFewTags or DoesNotFit
 ```
 
 **Why this is SDTS-specific.** `dance` answers *which* social dances a track serves (genre cannot);
@@ -179,7 +196,7 @@ sync until a human decides; the one-sided edit still imports in the same run. `P
 DJ's call. After `Flush()`, MediaMonkey and foobar read identical dances.
 
 **Gaps.** `mood`/`genre`/`rating` aren't in the map (out of this mirror's scope). Identity translation only:
-a `#LH`-coded mirror value would compare byte-for-byte as different from `Lindy Hop` and surface a
+a `LH`-coded mirror value would compare byte-for-byte as different from `Lindy Hop` and surface a
 spurious conflict. There is no separate read-only conflict-inspection API: the report comes from a real
 `Sync()` (which also performs the one-sided imports/exports).
 
@@ -246,14 +263,14 @@ FieldValidationResult r = FieldValidator.Validate("400", bpm);   // r.IsValid ==
 FieldValidator.Validate("Lindy Hop; Blues:traditional", dances); // -> bad_grade
 
 // Pass 2: vocabulary/alias (FieldValidator does NOT check membership for open enums)
-var dim = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
-dim.Resolve("#LH")?.Canonical;       // "Lindy Hop"  (alias -> canonical)
-dim.Resolve("Lindyhop");             // null         (no fuzzy match -> needs_manual_fix)
+var dim = SocialDanceVocabulary.LoadDefault().Dances(PackIds.Swing, PackIds.Blues);
+var known   = dim.Resolve("LH")?.Canonical;  // "Lindy Hop"  (code or alias -> canonical)
+var unknown = dim.Resolve("Lindyhop");       // null         (no fuzzy match -> needs_manual_fix)
 ```
 
 **Why two passes.** `FieldValidator` is per-value **shape** only; it intentionally skips membership
-for open enum fields, so canonicalizing DJ shorthand (`#LH` → `Lindy Hop`, `Bal` → `Balboa`,
-`#BLS` → `Blues`) requires the separate taxonomy package and its alias-aware `Dimension.Resolve`.
+for open enum fields, so canonicalizing DJ shorthand (`LH` → `Lindy Hop`, `Bal` → `Balboa`,
+`BLS` → `Blues`) requires the separate taxonomy package and its alias-aware `Dimension.Resolve`.
 
 **Gaps.** No `FieldConstraints` loader/registry: you hand-build constraints (or deserialize the conformance
 vectors). No whole-record validator. `FieldConstraints.Delimiter` is dead config (`"; "` is hardcoded).
@@ -338,9 +355,25 @@ foreach (var (key, value) in secondary.Tags)
 **Outcome.** The primary keeps its present values and gains the secondary's missing ones; the merged
 `dance` is canonicalized the same way as a normalize pass.
 
-**What SDTS actually provides here.** The gate ledger + `StableHash` (for the content CRC) and the taxonomy
-canonicalization. The pick-primary heuristic and the merge policy are the consumer's: SDTS does not ship a
-merger.
+**Same audio, different tags.** Two files whose audio digests are equal hold the same audio bytes, whatever their
+tags say:
+
+```csharp
+using SocialDanceTaggingStandard.Containers;
+using SocialDanceTaggingStandard.Files;
+
+using SdtsFile a = SdtsFile.Open(first);
+using SdtsFile b = SdtsFile.Open(second);
+string? digestA = SdtsAudioDigest.Compute(a.Container);  // null when the audio cannot be told apart from the tags
+bool sameAudio = digestA is not null && digestA == SdtsAudioDigest.Compute(b.Container);
+```
+
+The digest is `sha256:` over the audio byte range of MP3, MP4 and FLAC and `sha256-packets:` over the audio packets of
+Ogg, so a retag never changes it. It is not a fingerprint: two rips of one recording have different digests.
+
+**What SDTS actually provides here.** The gate ledger + `StableHash` (for the content CRC), the audio digest
+(`SdtsAudioDigest`) and the taxonomy canonicalization. The pick-primary heuristic and the merge policy are the
+consumer's: SDTS does not ship a merger.
 
 ---
 
@@ -354,7 +387,7 @@ pipeline. Scenarios 1–9 are tasks; this is the composition view.
 **The three seams the consumer fills.**
 
 - **A taxonomy-backed `IValueTranslator`.** The library now ships `TaxonomyValueTranslator` (backed by
-  `SocialDanceVocabulary`); wire it into a binding's `translator` and `#LH` ⇄ `Lindy Hop` is resolved
+  `SocialDanceVocabulary`); wire it into a binding's `translator` and `LH` ⇄ `Lindy Hop` is resolved
   *inside* sync: closing the manual canonicalize step from scenario 1. (`IdentityValueTranslator` stays
   the pass-through default.)
 - **Private `FS_*` caches on the same file** (the beat grid, and any JSON blob: e.g. a consumer's
@@ -369,13 +402,13 @@ pipeline. Scenarios 1–9 are tasks; this is the composition view.
 var vocab = SocialDanceVocabulary.LoadDefault();
 var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
 using var mm = MediaMonkeyMirror.Open(path, MirrorSyncOptions.Default,
-    translator: new TaxonomyValueTranslator(vocab, "; ", "swing", "blues"),
+    translator: new TaxonomyValueTranslator(vocab, "; ", PackIds.Swing, PackIds.Blues),
     additionalFields: extra);
-mm.Sync();    // now '#LH; Bal' in the MM Occasion column imports as 'Lindy Hop; Balboa'
+mm.Sync();    // now 'LH; Bal' in the MM Occasion column imports as 'Lindy Hop; Balboa'
 mm.Flush();
 ```
 
-**Outcome.** One engine, now value-aware: the legacy `#LH; Bal` imports as `Lindy Hop; Balboa` automatically;
+**Outcome.** One engine, now value-aware: the legacy `LH; Bal` imports as `Lindy Hop; Balboa` automatically;
 the private `fs_energy` reconciles and `FS_BEATS` sits untouched, exactly as mapped; gated fields are
 protected by the consumer's policy. SDTS supplies the mechanism (and now the translator); the consumer wires
 it and adds its own private storage (`FS_*`), extra mappings (`additionalFields`), and gate policy.
@@ -398,7 +431,6 @@ dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 # data/vocabulary/packs/swing/dances.yaml: add an entry under `values:`
 - id: collegiate-shag
   canonical: Collegiate Shag
-  aliases: ['#CSH']
   tradition: swing-vernacular
   family: swing-partner
   tempo_min: 180
@@ -410,7 +442,7 @@ dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 python scripts/gen_vocab_docs.py    # compile the C# baseline + regenerate docs/model/vocabulary/ (browser lists it)
 python scripts/validate_data.py     # data validity + cross-checks: CI gate
 cd dotnet && dotnet test            # the drift gate confirms the compiled baseline matches the YAML
-# LoadDefault().Dances("swing","blues").Resolve("Collegiate Shag") now resolves (canonical + #CSH)
+# LoadDefault().Dances(PackIds.Swing, PackIds.Blues).Resolve("Collegiate Shag") now resolves
 ```
 
 **What validates / generates.** `gen_vocab_docs.py` compiles the term into `BaselineVocabulary.g.cs` + the
@@ -429,10 +461,10 @@ aliases/terms of existing dimensions; new dances are added here, or a whole new 
 
 ## 12. Customize the vocabulary for your deployment
 
-**Who / trigger.** A studio deploys SDTS but its DJs never use the legacy `#LH` codes and want a house alias for a
+**Who / trigger.** A studio deploys SDTS, but its DJs tag with their own `#LH` codes and want a house alias for a
 genre, without forking the baseline data.
 
-**Two layers, routed deliberately.** *Value* customization (aliases, terms, the `#`-code opt-out) is an
+**Two layers, routed deliberately.** *Value* customization (aliases, terms, personal `#` codes) is an
 **immutable baseline + overlay** in the Taxonomy package; *field→frame mapping* customization (private fields,
 which frame a field uses) stays in the Sync layer (`additionalFields` / `MirrorMap.Compose`, scenario 10). The
 overlay never mutates the baseline: `With()` returns a NEW vocabulary; a `"dances"` key fans out to every pack.
@@ -441,9 +473,9 @@ overlay never mutates the baseline: `With()` returns a NEW vocabulary; a `"dance
 // Fluent builder (runtime):
 var vocab = SocialDanceVocabulary.LoadDefault()
     .Customize()
-        .RemoveAlias("dances", "#LH")            // opt out of the legacy '#' convention (codes ship bare: LH)
-        .AddAlias("genre", "Swing", "My Swing")  // house shorthand
-        .AddTerm("genre", new VocabularyTerm("balkan-brass", "Balkan Brass",
+        .AddAlias(SocialDanceVocabulary.DancesDimension, "Lindy Hop", "#LH")  // a personal code; the baseline has only the bare LH
+        .AddAlias(DimensionIds.Genre, "Swing", "My Swing")  // house shorthand
+        .AddTerm(DimensionIds.Genre, new VocabularyTerm("balkan-brass", "Balkan Brass",
                  new[] { "Brass BG" }, false, new Dictionary<string, object?>()))
     .Build();                                    // -> a NEW vocabulary; baseline untouched
 
@@ -462,8 +494,7 @@ implement `IValueTranslator`. Display (code/icon/color) → edit the term's `dis
 
 **Distinctiveness.** Value/vocabulary edits are an immutable-baseline overlay (builder OR YAML, both → `With` → a
 new vocabulary, never a fork), while field→frame mapping is `additionalFields`/`MirrorMap.Compose`. The headline
-move (opting out of the `#`-codes per-deployment) needs no data fork because codes ship bare and `#LH` is only
-an alias.
+move (adding personal `#` codes per deployment) needs no data fork, because such a code is only an alias.
 
 **Gaps.** `AddTerm` is **core-dimensions only**: a new *dance* is a data activity (scenario 11 / authored pack),
 not a runtime term. Display customization is generate-time only (no runtime override). There is no
@@ -473,11 +504,11 @@ not a runtime term. Display customization is generate-time only (no runtime over
 
 ## 13. Read and write any supported file
 
-**Who:** an app whose library holds `.m4a`, `.opus` and `.flac` files next to MP3.
+**Who:** an app whose library holds `.m4a`, `.opus`, `.flac`, `.wav` and `.aiff` files next to MP3.
 
 ```csharp
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Files;
-using SocialDanceTaggingStandard.Id3;
 
 if (AudioFileFormats.Default.Supports(file))             // by file extension; the file is not read
 {
@@ -499,19 +530,64 @@ mediaMonkey.Sync();
 mediaMonkey.Flush();
 ```
 
-**Own formats and own record type.** A standard that builds on SDTS adds a format by implementing `ISdtsContainer`, and
-opens every file as its own class. `With` returns a copy, so nothing global changes:
+**WAV and AIFF are read-only.** `.wav`, `.aif` and `.aiff` files open with the tag of their ID3 chunk (in WAV, the RIFF
+`INFO` values fill the fields the chunk leaves empty), their audio properties and their audio digest. `Edit` refuses
+them before it opens the file:
 
 ```csharp
-AudioFileFormats formats = AudioFileFormats.Default.With([".wav"], file => new WavContainer(file));
-formats.Edit(file, container => new MyRecord(container), record => record.Dances = ["Blues"]);
+if (AudioFileFormats.Default.TryGet(file, out AudioFileFormat? format) && !format.IsReadOnly)
+{
+    SdtsFile.Edit(file, sdts => sdts.Dances = ["Blues"]);
+}
 ```
+
+**A scan that does not stop.** `Load` reports a file that is missing, damaged or slower to parse than its budget as a
+case of the result; only a locked or denied file throws, because a retry can succeed. `LoadTagsOnly` skips the audio and
+is faster when only the tags are needed:
+
+```csharp
+switch (AudioFileFormats.Default.LoadTagsOnly(file, TimeSpan.FromSeconds(5)))
+{
+    case AudioOpenResult.Opened(var container):
+        using (container) { index.Add(file, container.Title, container.Artists); }
+        break;
+    case AudioOpenResult.Damaged(_, var error):
+        report.Add(file, error.Message);
+        break;
+    case AudioOpenResult.TimedOut timedOut:
+        report.Add(file, $"not parsed within {timedOut.Budget}");
+        break;
+}   // Unsupported and Missing are the other cases
+```
+
+**Own formats and own record type.** A standard that builds on SDTS adds a format by implementing `ISdtsContainer`, as
+read-write or read-only, and opens every file as its own class. `With` returns a copy, so nothing global changes:
+
+```csharp
+AudioFileFormats formats = AudioFileFormats.Default.With([".dsf"], AudioFileFormat.ReadOnly(file => new DsfContainer(file)));
+using MyRecord record = formats.Open(file, container => new MyRecord(container));   // MyRecord derives from SdtsFile
+```
+
+**Frames that the record has no field for.** A container that carries ID3 (MP3, WAV, AIFF, and FLAC with an ID3 tag)
+gives its tag as `Id3Tag` through `ISdtsId3Tagged`, without a TagLib type:
+
+```csharp
+if (container is ISdtsId3Tagged { Id3Tag: { } tag })
+{
+    IReadOnlyList<string> grouping = tag.GetText(Id3Frames.TIT1);
+    tag.SetPrivate(new Id3PrivateOwner("com.example.app"), payload);
+}
+```
+
+Every container also gives the key, the lyrics and the ReplayGain track gain (`ISdtsKeyAndGain`, `ISdtsLyrics`) and
+the codec, channels and bits per sample (`ISdtsStreamFacts`).
 
 `Rating` is a POPM byte on every container. MP4, Ogg and FLAC files store half-star steps, so a byte between two steps
 reads back as the byte of the nearest step.
 
-**Gaps.** A fragmented MP4 (a streaming download) is read-only: `Save` throws `NotSupportedException`. Only
-MP3 has a home for a comment with a description; writing one elsewhere throws the same exception. An `SDTS_*` value in an
+**Gaps.** A fragmented MP4 (a streaming download, `Mp4File.IsFragmented`) is written with its fragment offsets moved,
+but its audio range is unknown, so `SdtsAudioDigest` returns null for it. WAV and AIFF files are read-only. Only
+MP3 has a home for a comment with a description; writing one elsewhere throws `NotSupportedException`. An `SDTS_*` value in an
 ID3 tag at the start of a FLAC file is not read. Code that saves through TagLib# itself must call
 `SaveKeepingMusicianCredits()` instead of `Save()`, because TagLib# 2.3.0 drops the `TMCL` frame.
 

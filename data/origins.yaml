@@ -1,0 +1,4317 @@
+# How a dance or a music genre came about: a short recipe on its page. Informative, no rule of the standard uses it.
+# Shape: schemas/origins.schema.json. The other rules are in scripts/_origins.py; scripts/validate_data.py checks both.
+#
+# `start` is what was there first; `maybe: true` when the sources do not agree on it. A row of `then` with `add` brings a
+# new ingredient, a row without it tells what happened. `result` is the dance or the genre itself.
+# An ingredient is a `dance` or a `genre` of the standard (its canonical name), or `outside` for anything else.
+# `source` names keys of `sources`. A source counts only when somebody opened it and read the passage (`read`).
+# Texts are short, plain and homely. No tempo, meter or listening advice; those have their own place on the page.
+
+- dance: Balboa
+  place: Newport Beach, California
+  start:
+    maybe: true
+    what:
+      - dance: Fox Trot
+      - dance: Charleston
+      - dance: Collegiate Shag
+      - outside: Rhumba
+        kind: dance
+    text: Nobody knows for certain which older dance it grew from. Dancers and historians name these.
+    source: [circle]
+  then:
+    - add:
+        outside: Crowded dance floors
+        kind: other
+      when: 1920s or early 1930s
+      text: There is little room, so the steps become small.
+      source: [sherman, library, circle, swungover]
+    - add:
+        outside: Dance hall rules
+        kind: other
+      text: Old dancers say that some halls did not let partners break away from each other. So the hold stays closed.
+      source: [library, swungover]
+  result:
+    text: A close dance with small steps, named after the Balboa Peninsula.
+    source: [library, circle]
+  fact:
+    text: The Rendezvous Ballroom on the peninsula had room for 1,500 dancing couples.
+    source: [sherman, circle]
+  unsettled:
+    text: >-
+      When it began. Some of the old dancers believed that it was there in the 1920s, but we found no paper or film from
+      that time. The researcher Lewis Orchard finds that it came up with swing music in the early 1930s.
+      Wikipedia gives 1932 as the first record, without saying which one.
+    source: [swungover, wikipedia]
+  sources:
+    sherman:
+      title: Sherman Library
+      url: https://thesherman.org/?p=35232
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/balboa
+      read: '2026-12-22'
+    circle:
+      title: The Lindy Circle
+      url: https://www.lindycircle.com/history/balboa/
+      read: '2026-12-22'
+    swungover:
+      title: Bobby White, dance historian
+      url: https://swungover.wordpress.com/2019/01/17/swing-history-101-socal-swings-1935-1939-ish/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Balboa_%28dance%29
+      read: '2026-12-22'
+
+- dance: Kizomba
+  place: Angola
+  start:
+    what:
+      - outside: Semba
+        kind: dance
+    when: from the 1950s
+    text: An older Angolan partner dance. It gives the steps.
+    source: [ndongala]
+  then:
+    - add:
+        genre: Kizomba
+      when: 1980s
+      text: New music from Luanda. It is slower than the music for semba.
+      source: [ndongala, noticias, euronews]
+    - when: 1990s
+      text: The new music becomes popular. Dancers fit their semba steps to its slower beat.
+      source: [ndongala]
+    - text: Teachers in Lisbon set the steps, so that other people can learn them too.
+      source: [noticias]
+  result:
+    text: Semba steps on a slower beat, with some movements of its own.
+    source: [ndongala]
+  fact:
+    text: The word kizomba means "party" in Kimbundu, one of the languages of Angola.
+    source: [ndongala, noticias, euronews]
+  unsettled:
+    text: Whether it is a dance of its own. Many Angolans see it as semba danced to slower music.
+    source: [ndongala]
+  sources:
+    ndongala: &ndongala
+      title: José N'dongala, Kizomba teachers course
+      url: http://kizombalove.com/wp-content/uploads/2016/02/Kizombalove-Syllabus.pdf
+      read: '2026-12-22'
+    noticias: &noticias
+      title: Diário de Notícias
+      url: https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html
+      read: '2026-12-22'
+    euronews: &euronews
+      title: Euronews
+      url: https://www.euronews.com/2019/05/29/explore-angola-kizomba-music-helps-renew-angola-s-cultural-identity
+      read: '2026-12-22'
+
+- genre: Kizomba
+  place: Angola
+  start:
+    what:
+      - outside: Semba
+        kind: genre
+    text: The traditional dance music of Angola.
+    source: [ndongala]
+  then:
+    - add:
+        outside: French Caribbean zouk
+        kind: genre
+      when: 1980s
+      text: The band Kassav' from Guadeloupe plays in Angola, and its music leaves a mark on the local one.
+      source: [ndongala]
+    - when: early 1980s
+      text: Musicians at parties mix the styles on the new synthesizers and slow semba down.
+      source: [noticias, euronews]
+  result:
+    text: Slower than semba, and usually very romantic.
+    source: [ndongala]
+  sources:
+    ndongala: *ndongala
+    noticias: *noticias
+    euronews: *euronews
+
+- genre: Swing
+  place: United States
+  start:
+    what:
+      - genre: Jazz
+    text: Players improvise solos.
+    source: [georgia, carnegie]
+  then:
+    - add:
+        outside: Big bands in New York
+        kind: other
+      when: 1920s
+      text: Each group of instruments gets its own written part, and the solos fit in between.
+      source: [carnegie, georgia]
+    - add:
+        outside: Bands in Kansas City
+        kind: other
+      when: 1930s
+      text: Brass and woodwinds answer each other with short phrases that repeat.
+      source: [carnegie]
+  result:
+    text: Music of large bands that fills the dance floors from the 1930s to the mid-1940s.
+    source: [carnegie]
+  fact:
+    text: In 1931 Duke Ellington wrote a song called "It Don't Mean a Thing (If It Ain't Got That Swing)".
+    source: [carnegie]
+  sources:
+    carnegie:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/swing-bands
+      read: '2026-12-22'
+    georgia:
+      title: New Georgia Encyclopedia
+      url: https://www.georgiaencyclopedia.org/articles/arts-culture/fletcher-henderson-1897-1952/
+      read: '2026-12-22'
+
+- dance: Collegiate Shag
+  place: United States
+  start:
+    maybe: true
+    what:
+      - outside: Flea Hop
+        kind: dance
+      - outside: Turkey Trot
+        kind: dance
+    text: Little was written down, so nobody knows for certain. Dance historians name these two.
+    source: [loggins, frommelt]
+  then:
+    - add:
+        outside: African American dancers
+        kind: other
+      when: 1920s
+      text: Some accounts say the dance starts among them.
+      source: [martin, library]
+    - add:
+        outside: College students
+        kind: other
+      text: They dance it in their own way, and people call that way collegiate.
+      source: [loggins]
+    - when: 1930s
+      text: The whole country dances it, under many names.
+      source: [library, martin]
+  result:
+    text: A lively partner dance with quick little hops and kicks.
+    source: [martin, loggins]
+  fact:
+    text: A dance book from 1935 lists the same quick hop as Florida Hop and Dime Jig.
+    source: [martin]
+  unsettled:
+    text: >-
+      Whether one man invented it. Lewis Phillip Hall said he made up a dance called the Shag in 1927, but that may
+      have been a different dance.
+    source: [loggins, martin]
+  sources:
+    loggins:
+      title: Peter Loggins, dance historian
+      url: https://shag.lt/the-collegiate-shag-history/
+      read: '2026-12-22'
+    martin:
+      title: Ryan Martin, shag dancer
+      url: https://livecollegiateshag.wixsite.com/dance/collegiate-shag-history
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/collegiate-shag/brk/
+      read: '2026-12-22'
+    frommelt:
+      title: Christian Frommelt, dance researcher
+      url: https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/
+      read: '2026-12-22'
+
+- dance: St. Louis Shag
+  place: St. Louis, Missouri
+  start:
+    maybe: true
+    what:
+      - dance: Charleston
+    text: Some accounts lead back to the Charleston.
+    source: [history, hop, shaglt]
+  then:
+    - add:
+        outside: Hop Toddle
+        kind: dance
+      when: 1920s
+      text: It seems to be the city's own Charleston for couples, and dancers show it in contests.
+      source: [hop]
+    - add:
+        outside: Black dancers of St. Louis
+        kind: other
+      text: Most of the early white dancers say that Black dancers danced it well before they did.
+      source: [shaglt]
+    - when: about 1935
+      text: It seems to take shape around this time. Dancers mix it with Lindy Hop.
+      source: [history, shaglt]
+  result:
+    text: A fast dance with stomps and kicks that starts side by side. In St. Louis it is simply the Shag.
+    source: [history, hop, shaglt]
+  fact:
+    text: >-
+      In 1926 Los Angeles goes wild for a dance called the St. Louis Hop. A dance teacher from St. Louis goes to look,
+      and finds the Flea Hop she knows from home.
+    source: [hop]
+  unsettled:
+    text: Which dance it grew from. St. Louis Magazine names Lindy Hop and not the Charleston.
+    source: [history, shaglt, magazine]
+  sources:
+    history:
+      title: Christian Frommelt, dance researcher
+      url: https://stlouisshag.com/history/
+      read: '2026-12-22'
+    hop:
+      title: Frommelt on the Hop Toddle
+      url: https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/
+      read: '2026-12-22'
+    shaglt:
+      title: Shag.lt
+      url: https://shag.lt/st-louis-shag/
+      read: '2026-12-22'
+    magazine:
+      title: St. Louis Magazine
+      url: https://www.stlmag.com/Swing-Out/
+      read: '2026-12-22'
+
+- dance: Tap Dance
+  place: United States
+  start:
+    what:
+      - outside: West African step dances
+        kind: dance
+      - outside: Irish jig
+        kind: dance
+    when: 1600s and 1700s
+    text: >-
+      Enslaved West Africans, and people from Britain and Ireland, bring their step dances to America. There the dances
+      slowly mix.
+    source: [hill]
+  then:
+    - add:
+        outside: Clog dance
+        kind: dance
+      when: 1840s
+      text: It comes from Lancashire in England, with wooden soles.
+      source: [hill]
+    - add:
+        genre: Ragtime
+      when: about 1900
+      text: Its off-beat rhythms reach the stage and change the dance a lot.
+      source: [hill]
+    - add:
+        outside: Metal plates
+        kind: other
+      when: early 1900s
+      text: Dancers put them on their shoes, and the steps ring out.
+      source: [hill]
+  result:
+    text: A dance that you hear as well as see. It grows up side by side with jazz.
+    source: [hill]
+  fact:
+    text: The clog dancer Jennie Worrell hid two bullets in each hollow heel. They made her sound faster than she was.
+    source: [hill]
+  unsettled:
+    text: When the dances mixed. Hill says the 1600s and 1700s, Sadler's Wells says the early 1800s.
+    source: [hill, wells]
+  sources:
+    hill:
+      title: Constance Valis Hill, dance historian
+      url: https://www.folkstreams.net/contexts/tap-dance-in-america-a-short-history-by-constance-valis-hill
+      read: '2026-12-22'
+    wells:
+      title: Sadler's Wells
+      url: https://www.sadlerswells.com/discover-dance/more-about-dance/tap/
+      read: '2026-12-22'
+
+- dance: Laminu
+  place: Long Beach, California
+  start:
+    what:
+      - dance: Balboa
+    text: Young people in Long Beach dance it too.
+    source: [circle]
+  then:
+    - add:
+        outside: Slow songs
+        kind: other
+      when: probably the 1940s
+      text: Some of them like slow music best, and their dancing changes to fit it.
+      source: [circle]
+  result:
+    text: A slow, close dance. It takes larger steps than Balboa and covers more of the floor.
+    source: [circle]
+  fact:
+    text: >-
+      One of the old dancers said the name comes from a college club called Lambda Nu, after two Greek letters. A
+      teacher looked for the club and found no trace of it.
+    source: [circle]
+  unsettled:
+    text: Whether it is a kind of Slow Balboa. Some people count it as one, others keep the two apart.
+    source: [fortanasce, circle, hall]
+  sources:
+    circle:
+      title: The Lindy Circle
+      url: https://www.lindycircle.com/history/laminu/
+      read: '2026-12-22'
+    fortanasce:
+      title: Interview with Mickey Fortanasce, teacher
+      url: https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/
+      read: '2026-12-22'
+    hall:
+      title: California Swing Dance Hall of Fame
+      url: https://csdhof.com/hof-inductees/dean-raftery
+      read: '2026-12-22'
+
+- dance: Slow Balboa
+  place: Southern California
+  start:
+    what:
+      - dance: Balboa
+    text: Balboa dancers like to dance to slow songs too.
+    source: [circle]
+  then:
+    - add:
+        outside: Dean Raftery's own way
+        kind: other
+      text: Raftery, one of the old Balboa dancers, dances to slow music with his wife Nancy. He calls it Slow Bal.
+      source: [fortanasce, blog]
+    - when: 2000s
+      text: He teaches it, and younger dancers fall for it and add steps of their own.
+      source: [blog, hall]
+  result:
+    text: A slow, smooth Balboa with triple steps.
+    source: [fortanasce, blog]
+  unsettled:
+    text: >-
+      How old it is. A dance school says it goes back to the 1940s. A pupil of Raftery says that people today learn it
+      the way Raftery and his wife danced it around 1990, and that Raftery danced it before then too.
+    source: [slowfeet, blog, fortanasce]
+  sources:
+    circle:
+      title: The Lindy Circle
+      url: https://www.lindycircle.com/history/balboa/
+      read: '2026-12-22'
+    fortanasce:
+      title: Interview with Mickey Fortanasce, teacher
+      url: https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/
+      read: '2026-12-22'
+    blog:
+      title: Fortanasce on Slow Balboa
+      url: https://www.kellyandmickey.com/post/so-what-is-slow-balboa
+      read: '2026-12-22'
+    hall:
+      title: California Swing Dance Hall of Fame
+      url: https://csdhof.com/hof-inductees/dean-raftery
+      read: '2026-12-22'
+    slowfeet:
+      title: Slowfeet Studio
+      url: https://slowfeetstudio.nl/about-slow-bal-2/
+      read: '2026-12-22'
+
+- dance: Boogie Woogie
+  place: Europe
+  start:
+    what:
+      - dance: Lindy Hop
+      - outside: Jitterbug
+        kind: dance
+    text: Swing dances from the United States.
+    source: [dutch, summer]
+  then:
+    - add:
+        outside: American soldiers
+        kind: other
+      when: 1940s
+      text: >-
+        They bring the dances to Europe. In Germany, the soldiers' clubs slowly open to local people, who dance there
+        too.
+      source: [lurk, dutch, taz]
+    - add:
+        genre: Early Rock 'n' Roll
+      when: 1950s
+      text: The dance fits the new music well, and more and more people dance it.
+      source: [dutch, summer]
+  result:
+    text: A European partner dance of its own, danced at parties and in contests.
+    source: [summer, dutch]
+  fact:
+    text: >-
+      A woman moved from East to West Berlin in 1949, and dancing was one of her reasons. She was already crossing over
+      to dance at the Americans.
+    source: [taz]
+  unsettled:
+    text: >-
+      When it got its name. A Berlin club says that Boogie Woogie came to Germany as a new dance right after the war. A
+      Dutch association says that most countries called it rock'n'roll until contests changed the name in the early
+      1990s.
+    source: [berlin, dutch]
+  sources:
+    dutch:
+      title: Dutch Boogie Association
+      url: https://dutchboogieassociation.nl/en/about-boogie-woogie/
+      read: '2026-12-22'
+    summer:
+      title: Summer Jamboree festival
+      url: https://www.summerjamboree.com/en/1940s/boogie-woogie/
+      read: '2026-12-22'
+    lurk:
+      title: Lurklurk, a dancer's history page
+      url: https://www.lurklurk.org/lindyhop/history.html
+      read: '2026-12-22'
+    taz:
+      title: taz on Lena Rudeck's book
+      url: https://taz.de/Buch-ueber-westalliierte-Soldatenclubs/!5947669
+      read: '2026-12-22'
+    berlin:
+      title: Boogie Club Berlin
+      url: http://web.archive.org/web/20130120063016/http://www.boogie-club-berlin.de:80/alles.htm
+      read: '2026-12-22'
+
+- dance: Rockabilly Jive
+  place: United States and Britain
+  start:
+    what:
+      - outside: Jitterbug
+        kind: dance
+    when: from 1942
+    text: American soldiers make it popular in British dance halls. Some halls ban it.
+    source: [wdyt, coop]
+  then:
+    - add:
+        genre: Early Rock 'n' Roll
+      when: 1950s
+      text: People jive to the new music. In Britain the dance becomes simpler, and most people teach themselves.
+      source: [wdyt, sweeney]
+    - add:
+        genre: Rockabilly
+      when: late 1970s
+      text: Rockabilly fans in Europe bring the dance back.
+      source: [comets]
+  result:
+    text: The partner dance of the rockabilly scene.
+    source: [comets]
+  fact:
+    text: In 1956 a London cinema showed the film Blackboard Jungle, and the Teddy boys jived in the aisles.
+    source: [elephant]
+  unsettled:
+    text: >-
+      How the old jive became the dance of today. The jive of the 1940s and 1950s is well described, but we found no
+      dated source for the name Rockabilly Jive. One club says the dance began in the United States in the mid-1950s.
+    source: [comets, wdyt]
+  sources:
+    wdyt:
+      title: Who Do You Think You Are? magazine
+      url: https://www.whodoyouthinkyouaremagazine.com/feature/dance-halls
+      read: '2026-12-22'
+    coop:
+      title: Co-op Jive
+      url: https://coopjive.co.uk/history/
+      read: '2026-12-22'
+    sweeney:
+      title: John Sweeney, jive teacher
+      url: https://modernjive.com/history/history2.html
+      read: '2026-12-22'
+    comets:
+      title: Comets
+      url: https://comets.fi/en/rockabilly-dance/
+      read: '2026-12-22'
+    elephant:
+      title: Elephant and Castle, local history
+      url: https://elephantandcastle.org.uk/a-brief-history/teddy-boys/
+      read: '2026-12-22'
+
+- dance: Electro Swing
+  place: Europe
+  start:
+    what:
+      - dance: Charleston
+      - dance: Lindy Hop
+    text: Dances of the old swing and jazz years. Electro swing moves remind people of them.
+    source: [diel, column]
+  then:
+    - add:
+        genre: Electro Swing
+      when: 2000s
+      text: New music that mixes old swing with electronic beats. London gets a club night for it in 2009.
+      source: [column, hollywood]
+    - add:
+        outside: Melbourne Shuffle
+        kind: dance
+      when: 2010s
+      text: The German dancer Sven Otten mixes it with the Charleston, and millions watch his videos.
+      source: [marta, wikipedia]
+  result:
+    text: A dance without fixed rules or a partner. Dancers share their videos online.
+    source: [smilin, diel]
+  fact:
+    text: Otten learned to dance from online videos and filmed himself in his room.
+    source: [est]
+  sources:
+    diel:
+      title: Tanzschule Diel
+      url: https://tanzschule-diel.de/tanz-abc/
+      read: '2026-12-22'
+    column:
+      title: Monumental Movement
+      url: https://monumental-movement.jp/en/column-electro-swing/
+      read: '2026-12-22'
+    hollywood:
+      title: Interview with Nick Hollywood, club founder
+      url: https://electroswingthing.com/10-questions-to-nick-hollywood/
+      read: '2026-12-22'
+    smilin:
+      title: Interview with the dancer Smilin
+      url: https://electroswingthing.com/10-questions-to-smilin/
+      read: '2026-12-22'
+    marta:
+      title: Agency page of Sven Otten
+      url: https://www.martapr.com/svenotten
+      read: '2026-12-22'
+    est:
+      title: Electro Swing Thing on Otten
+      url: https://electroswingthing.com/sven-otten/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Sven_Otten
+      read: '2026-12-22'
+
+- dance: Lindy Hop
+  place: Harlem, New York
+  start:
+    what:
+      - dance: Charleston
+      - outside: Breakaway
+        kind: dance
+    when: 1920s
+    text: The Charleston gives the footwork. In the breakaway, partners let go of the close hold and improvise.
+    source: [wikipedia, thesis]
+  then:
+    - add:
+        outside: A dance marathon
+        kind: other
+      when: '1928'
+      text: >-
+        George Snowden and Mattie Purnell dance in it for days. Snowden later says that the new dance starts there, with a
+        fling outward and a few steps alone.
+      source: [thesis]
+    - add:
+        genre: Swing
+      when: 1930s
+      text: The new swing music is smoother, and so the dance flows more.
+      source: [thesis, archive1]
+    - when: 1930s
+      text: At the Savoy Ballroom, Frankie Manning and other young dancers let their partners fly through the air.
+      source: [nea, archive2]
+  result:
+    text: A dance in which partners swing apart and come together again.
+    source: [thesis]
+  fact:
+    text: Snowden once said that it all began with a mistake. His partner lost her grip, and he covered it up.
+    source: [thesis]
+  unsettled:
+    text: >-
+      Where it began and who named it. Snowden also said that he danced the marathon with steps from the Savoy, so the
+      dance may be older. A popular story says he named it there after the pilot Charles Lindbergh. Papers of that
+      summer write Lindbergh Hop, and Lindy Hop is first found in September 1928. Nobody knows who chose the name.
+    source: [thesis, archive2, congress]
+  sources:
+    thesis:
+      title: Harri Heinilä, historian, doctoral thesis
+      url: https://helda.helsinki.fi/handle/10138/159332
+      read: '2026-12-22'
+    archive1:
+      title: National Jazz Archive, part 1
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1
+      read: '2026-12-22'
+    archive2:
+      title: National Jazz Archive, part 2
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+      read: '2026-12-22'
+    nea:
+      title: National Endowment for the Arts
+      url: https://arts.gov/honors/heritage/frankie-manning
+      read: '2026-12-22'
+    congress:
+      title: Library of Congress
+      url: https://www.loc.gov/loc/lcib/9513/afc.html
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/History_of_Lindy_Hop
+      read: '2026-12-22'
+
+- dance: Charleston
+  place: South Carolina and New York
+  start:
+    maybe: true
+    what:
+      - outside: Ring shout
+        kind: dance
+      - outside: Cotillion
+        kind: dance
+    text: Nobody can say who made it or where. Historians and a pianist who played for the dancers name these.
+    source: [lincoln, library]
+  then:
+    - add:
+        outside: The move to New York
+        kind: other
+      when: 1910s
+      text: >-
+        Black people from South Carolina move to New York and bring their steps. James P. Johnson plays the piano for
+        them.
+      source: [soundamerican, lincoln, library]
+    - add:
+        outside: A Broadway show
+        kind: other
+      when: '1923'
+      text: Runnin' Wild has a Charleston number with a song by Johnson. Soon people dance it far and wide.
+      source: [library, lincoln, stanford]
+  result:
+    text: The dance craze of the 1920s, danced alone or with a partner.
+    source: [stanford]
+  fact:
+    text: Johnson said that at first it was just an ordinary cotillion step, and it had no name.
+    source: [soundamerican, lincoln]
+  unsettled:
+    text: >-
+      Who or what it is named after. Many say the city. The pianist Willie Smith recalled that some people named it after
+      Russell Brown, a dancer from that city whose nickname was Charleston.
+    source: [library, lincoln]
+  sources:
+    library:
+      title: Charleston County Public Library
+      url: https://www.ccpl.org/charleston-time-machine/tracing-roots-charleston-dance
+      read: '2026-12-22'
+    lincoln:
+      title: Lincoln Center
+      url: https://lincolncenter.org/article/the-makings-of-a-broadway-hit-the-charleston-james-p-johnson-and-san-juan-hill
+      read: '2026-12-22'
+    soundamerican:
+      title: Sound American
+      url: https://soundamerican.org/issues/alien/james-p-johnson-carolina-shout-charleston
+      read: '2026-12-22'
+    stanford:
+      title: Stanford University, social dance
+      url: https://socialdance.stanford.edu/Syllabi/jazz_age.htm
+      read: '2026-12-22'
+
+- dance: Solo Jazz
+  place: United States
+  start:
+    what:
+      - outside: West African dance
+        kind: dance
+      - outside: European dance
+        kind: dance
+    text: Enslaved Africans keep parts of their own dancing. On the plantations it mixes with European dance.
+    source: [textbook]
+  then:
+    - add:
+        genre: Jazz
+      text: Black dancers answer the new music with footwork of their own, alone or with a partner.
+      source: [archive1]
+    - add:
+        dance: Charleston
+      when: 1920s
+      text: You can dance it without holding anyone. The jazz steps of the 1930s work the same way.
+      source: [archive2]
+    - when: 1980s
+      text: >-
+        New dancers learn from the old Savoy dancers. Frankie Manning gives them the Shim Sham, an old tap routine,
+        without the taps.
+      source: [revival, capetown]
+  result:
+    text: Jazz dancing without a partner, improvised or in a known routine.
+    source: [archive1, archive2]
+  fact:
+    text: The Shim Sham was first called the Goofus, because people danced it in a goofy way.
+    source: [spirit]
+  unsettled:
+    text: >-
+      Who first called the old jazz dances authentic. A teacher names the dancer Pepsi Bethel. The historian Harri
+      Heinilä finds the word in 1959, with the writer Marshall Stearns, and with Bethel only in the 1970s.
+    source: [archive1, thesis]
+  sources:
+    textbook:
+      title: LibreTexts, dance textbook
+      url: https://human.libretexts.org/Bookshelves/Dance/Dance_Studies%3A_Choreographing_Dance_and_Life_%28Worth%29/05%3A_American_Jazz_Dance/5.02%3A_A_Brief_History_of_Jazz_Dance
+      read: '2026-12-22'
+    archive1:
+      title: National Jazz Archive, part 1
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1
+      read: '2026-12-22'
+    archive2:
+      title: National Jazz Archive, part 2
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+      read: '2026-12-22'
+    revival:
+      title: Heinilä on the 1980s
+      url: https://authenticjazzdance.wordpress.com/wp-content/uploads/2024/05/who-started-the-revival-of-interest-in-the-lindy-hop-in-the-1980s.pdf
+      read: '2026-12-22'
+    capetown:
+      title: Cape Town Swing
+      url: https://capetownswing.co.za/2023/06/the-shim-sham-a-brief-history-of-a-swing-dance-institution/
+      read: '2026-12-22'
+    spirit:
+      title: Dance Spirit
+      url: https://dancespirit.com/the_shim_sham_a_tap_tradition/
+      read: '2026-12-22'
+    thesis:
+      title: Harri Heinilä, historian, doctoral thesis
+      url: https://helda.helsinki.fi/handle/10138/159332
+      read: '2026-12-22'
+
+- dance: Blues
+  place: United States
+  start:
+    what:
+      - outside: African dance traditions
+        kind: dance
+    text: Enslaved Africans bring their dances to America. Traits of them live on in blues music and dancing.
+    source: [history, wikipedia]
+  then:
+    - add:
+        outside: Juke joints
+        kind: other
+      when: after slavery ends
+      text: In the South, people dance in small shacks that sell drinks and have one or two local musicians.
+      source: [history]
+    - add:
+        genre: Blues
+      text: The writer Zora Neale Hurston says that blues music was born in such places, and many dances too.
+      source: [hurston]
+    - add:
+        outside: City house parties and ballrooms
+        kind: other
+      when: 1920s
+      text: Many Black people move north. They dance at parties in small flats, and to blues and jazz in ballrooms.
+      source: [history, styles]
+    - when: late 1900s
+      text: Lindy Hop dancers start to dance to blues late at night, and blues dance scenes of their own follow.
+      source: [history]
+  result:
+    text: A family of many dances to blues music, made up freely as people dance.
+    source: [exhibit, styles]
+  fact:
+    text: The name "blues dance" is new. Older dancers often just danced and did not sort their moves into kinds.
+    source: [exhibit, styles]
+  unsettled:
+    text: >-
+      What the old dances looked like. Little was written down or filmed, and one name could cover many ways of
+      dancing.
+    source: [styles, room]
+  sources:
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    exhibit:
+      title: Spurlock Museum, blues dancing exhibit
+      url: https://web.archive.org/web/20211127174233/https://www.spurlock.illinois.edu/exhibits/online/blues/
+      read: '2026-12-22'
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    hurston:
+      title: Zora Neale Hurston, writer and folklorist
+      url: https://americainclass.org/wp-content/uploads/2012/07/NegroExpression.pdf
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Blues_dance
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+
+- dance: Slow Drag
+  place: American South
+  start:
+    when: 1890s to 1900s
+    text: >-
+      People dance it all over Louisiana. The musician Charlie Love remembers couples who hang on to each other and move
+      back and forth in one spot all night.
+    source: [landscape]
+  then:
+    - add:
+        genre: Ragtime
+      text: Love plays a "more raggy" music for the less fashionable people in town. It is one of their favorite dances.
+      source: [landscape, wikipedia]
+    - add:
+        genre: Blues
+      text: In the juke joints, small bars of the South, people dance it to slow blues.
+      source: [landscape, wikipedia]
+    - when: '1929'
+      text: The Broadway play Harlem puts it on stage, and white critics are shocked.
+      source: [wikipedia]
+  result:
+    text: A very close and slow couple dance, with dragging feet and moving hips.
+    source: [landscape, wikipedia]
+  fact:
+    text: The composer Scott Joplin wrote down how to do a slow drag for the last number of his opera Treemonisha.
+    source: [landscape]
+  unsettled:
+    text: >-
+      What exactly the name means. Some danced it on one spot and others moved across the floor. A dance historian
+      says that many ways of dancing shared one name.
+    source: [landscape]
+  sources:
+    landscape:
+      title: Julie Brown, blues dance teacher
+      url: https://bluesjazzbookclub.com/2018/09/01/a-landscape-of-slow-drag/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Slow_drag_%28dance%29
+      read: '2026-12-22'
+
+- dance: Struttin'
+  place: Memphis, Tennessee
+  start:
+    what:
+      - outside: Beale Street bars
+        kind: other
+    text: Dance teachers say that it comes from the clubs of Memphis and was danced in small bars on Beale Street.
+    source: [room, ace]
+  then:
+    - add:
+        genre: Delta Blues
+      when: 1930s or 1940s to 1950s
+      text: People dance it to fast blues. A museum names the blues of the Mississippi Delta.
+      source: [styles, room]
+  result:
+    text: The partners lean towards each other, and each has room for their own fancy footwork.
+    source: [styles, room]
+  unsettled:
+    text: >-
+      When it started. A museum says the 1940s, and a blues dance teacher says the 1930s. We found no record from
+      that time.
+    source: [styles, room]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+    ace:
+      title: Ace Dances, dance teachers
+      url: https://www.acedances.com/blues-dances.html
+      read: '2026-12-22'
+
+- dance: Savoy Walk
+  place: Harlem, New York
+  start:
+    what:
+      - outside: The Walk
+        kind: dance
+    text: Couples at the Savoy Ballroom dance the Walk. It is related to two other walking dances, Fox Trot and Peabody.
+    source: [stone, powers]
+  then:
+    - add:
+        genre: Blues
+      text: Dancers do it to the slower blues that the bands play between fast numbers.
+      source: [stone, ace]
+    - add:
+        outside: Fred Astaire and Ginger Rogers
+        kind: other
+      text: The dancing of these two film stars, a favorite in Harlem theaters, inspires it.
+      source: [stone]
+    - add:
+        dance: Lindy Hop
+      text: Dancers bring the Lindy Hop ear for music and love of tricks.
+      source: [stone]
+  result:
+    text: Slow and quick walking steps, broken up by turns and lifts that follow the melody.
+    source: [stone, styles]
+  fact:
+    text: Couples usually danced the Walk around the edge of the room, while others did the Lindy Hop in the middle.
+    source: [powers]
+  unsettled:
+    text: >-
+      What the name covers. The historian Damon Stone keeps it for the walk to blues and calls the one to swing music
+      Swing Walk. The teacher Richard Powers uses it for a fast walk much like the Fox Trot, and says that people at the
+      Savoy often just called it the Walk.
+    source: [powers, stone]
+  sources:
+    stone:
+      title: Damon Stone, blues dance historian
+      url: https://bluesjazzbookclub.com/2017/12/27/a-brief-introduction-to-savoy-walk/
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, taught by Norma Miller of the Savoy
+      url: http://socialdance.stanford.edu/syllabi/The_Walk_Catalina_2013.pdf
+      read: '2026-12-22'
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    ace:
+      title: Ace Dances, dance teachers
+      url: https://www.acedances.com/blues-dances.html
+      read: '2026-12-22'
+
+- dance: Texas Shuffle
+  place: United States
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  result:
+    text: >-
+      A dance with sliding, shuffling feet. Partners pull apart and press together to make turns. It goes with West
+      Coast blues, which Texas musicians play in California.
+    source: [styles, room]
+  unsettled:
+    text: >-
+      The name points to Texas, but the museum ties the dance to blues played in California. We found no source that
+      says where or when the dance began, or who named it.
+    source: [styles, room]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+
+- dance: Chicago Triple
+  place: Chicago
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  then:
+    - add:
+        genre: Chicago Blues
+      text: The dance is made in Chicago for the more electric blues of the city, which has a shuffle beat.
+      source: [styles]
+  result:
+    text: A dance built on a basic step in three quick parts, which dancers leave and come back to.
+    source: [styles, room]
+  unsettled:
+    text: >-
+      Who made the dance, and in which year. We found no source that says it. A blog says in passing that a
+      Chicago triple-step was becoming a blues dance in the 1960s.
+    source: [club]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+    club:
+      title: Blues and Jazz Dance Book Club, a blog
+      url: https://bluesjazzbookclub.com/2019/12/15/what-we-know-about-boogaloo-the-dance-of-the-1960s/
+      read: '2026-12-22'
+
+- dance: Piedmont Triple
+  place: Foothills of the Appalachian Mountains
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  then:
+    - add:
+        genre: Piedmont Blues
+      when: 1920s
+      text: Dance teachers say that the dance comes from the foothills of the Appalachians, alongside the music.
+      source: [ace]
+  result:
+    text: >-
+      A relaxed but fast, shuffling step in three quick parts. It goes with the finger-picked guitar blues of the
+      Piedmont, the land between the Atlantic coast and the Appalachian Mountains.
+    source: [styles]
+  unsettled:
+    text: >-
+      How old the dance is. The teachers say the 1920s, but a museum gives that date only for the music. We found no
+      record of the dance from that time.
+    source: [ace, styles]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    ace:
+      title: Ace Dances, dance teachers
+      url: https://www.acedances.com/blues-dances.html
+      read: '2026-12-22'
+
+- dance: Funky Butt
+  place: United States
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  then:
+    - when: late 1800s
+      text: Books and songs already mention the Funky Butt.
+      source: [styles]
+    - add:
+        outside: A tune called Funky Butt
+        kind: other
+      when: around 1900
+      text: >-
+        In New Orleans, the horn player Buddy Bolden is known for this tune. One scholar says that it may have
+        inspired the dance.
+      source: [reader, congress]
+  result:
+    text: Dancers step to the side and rock the hips back, balancing against the weight of the partner.
+    source: [styles]
+  fact:
+    text: >-
+      The singer Coot Grant remembered watching it as a child, through a peephole, in her father's rough bar in
+      Birmingham, Alabama.
+    source: [reader]
+  unsettled:
+    text: >-
+      Where it began, and which came first, the dance or the tune. The name is also linked to the smell of a hall
+      full of sweaty people.
+    source: [reader, flood]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    reader:
+      title: Anthony Bolden, scholar, in The Common Reader
+      url: https://commonreader.wustl.edu/blue-funk/
+      read: '2026-12-22'
+    congress:
+      title: Library of Congress blog
+      url: https://blogs.loc.gov/now-see-hear/2014/11/the-elusive-buddy-bolden/
+      read: '2026-12-22'
+    flood:
+      title: The 1937 Flood, a band newsletter
+      url: https://1937flood.substack.com/p/buddy-boldens-blues
+      read: '2026-12-22'
+
+- dance: Tango (Argentino)
+  place: Buenos Aires and Montevideo
+  start:
+    maybe: true
+    what:
+      - dance: Polka
+      - outside: Mazurka
+        kind: dance
+      - outside: Habanera
+        kind: dance
+    when: by the 1880s
+    text: In these dances the partners hold each other.
+    source: [gobello, blaya]
+  then:
+    - add:
+        outside: Candombe
+        kind: dance
+      text: >-
+        Young men from the edge of town, the compadritos, copy the bends and breaks of Black dancers.
+        They use them while holding a partner.
+      source: [gobello, mason, natgeo]
+    - add:
+        dance: Milonga
+      text: This dance comes just before tango. For a time people mix up the two names.
+      source: [mason, gobello]
+    - add:
+        outside: Dance halls called academias
+        kind: other
+      when: 1880s
+      text: Women are hired to dance with the guests. Tango grows there next to many other dances.
+      source: [blaya, gobello]
+    - when: early 1910s
+      text: Tango becomes a craze in Paris and New York.
+      source: [mason, natgeo]
+    - when: 1920s
+      text: A calmer ballroom style takes over. It softens the boldest moves and keeps the walk and the embrace.
+      source: [gobello, natgeo]
+  result:
+    text: A couple dance that grows up among the poor of two port cities.
+    source: [unesco, blaya]
+  fact:
+    text: >-
+      In the early days there were few women in town. People could often be seen dancing in the street, men with men.
+    source: [blaya]
+  unsettled:
+    text: >-
+      What it grew from. Historians name different dances and give Black dancers a larger or smaller part. A popular
+      story puts its birth in brothels, and the writer Ricardo García Blaya calls that wrong.
+    source: [gobello, blaya, mason]
+  sources:
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/decisions/4.COM/13.01
+      read: '2026-12-22'
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting the historian José Gobello
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    mason:
+      title: George Mason University, Hearing the Americas
+      url: https://hearingtheamericas.org/s/the-americas/page/tango.html
+      read: '2026-12-22'
+    natgeo:
+      title: National Geographic
+      url: https://www.nationalgeographic.com/premium/article/tango-birth-origins-dance-ballroom-buenos-aires-argentina
+      read: '2026-12-22'
+
+- dance: Vals
+  place: Buenos Aires and Montevideo
+  start:
+    what:
+      - outside: European waltz
+        kind: dance
+    when: early 1800s
+    text: People dance the waltz from Europe, most of all the richer ones.
+    source: [blaya, arguello]
+  then:
+    - add:
+        dance: Tango (Argentino)
+      when: early 1900s
+      text: The city's young street men dance everything in the tango way, even the waltz.
+      source: [gobello, solis]
+    - add:
+        genre: Vals
+      text: Tango musicians write and play waltzes too. One local kind is made for dancing.
+      source: [blaya, grassi]
+  result:
+    text: A waltz danced with the steps of tango. The dancers turn more and pause less.
+    source: [grassi, academy]
+  fact:
+    text: >-
+      In Europe the waltz once shocked people because partners held each other. In 1825 it was still called indecent.
+    source: [academy]
+  unsettled:
+    text: >-
+      When tango steps in the waltz became a habit. A tango school calls it fairly new. But a newspaper from the early
+      1900s already tells of street dancers who do it.
+    source: [academy, gobello]
+  sources:
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/
+      read: '2026-12-22'
+    grassi:
+      title: Roberto Grassi, Todotango
+      url: https://www.todotango.com/historias/cronica/404/El-baile-popular-o-simplemente-la-milonga/
+      read: '2026-12-22'
+    arguello:
+      title: Silvina Argüello, doctoral thesis
+      url: https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf
+      read: '2026-12-22'
+    academy:
+      title: Los Angeles Tango Academy
+      url: https://www.latangoacademy.com/blog/the-three-faces-of-tango
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting historians and old newspapers
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    solis:
+      title: Marcelo Solís, tango teacher
+      url: https://escuelatangoba.com/marcelosolis/history-of-tango-part-3/
+      read: '2026-12-22'
+
+- dance: Milonga
+  place: Buenos Aires
+  start:
+    maybe: true
+    what:
+      - outside: Candombe
+        kind: dance
+    when: by 1883
+    text: >-
+      The writer Ventura Lynch says that the city's young street men made it up to mock the dances of Black people.
+      An old Black woman later tells a magazine that they copied it from her people.
+    source: [otero, gobello]
+  then:
+    - add:
+        genre: Milonga
+      text: Singers from the countryside bring their milonga songs to town. Young men make up dances to them.
+      source: [gobello, piana]
+    - add:
+        outside: Habanera
+        kind: dance
+      text: The dancers bring in the moves they use in the habanera, the polka and the mazurka.
+      source: [gobello, mason]
+    - text: At first the dancers stand apart. Later they hold each other, and often two men dance together.
+      source: [otero]
+    - when: 1930s
+      text: New milonga songs from the city reach the ballrooms.
+      source: [piana]
+  result:
+    text: A dance that comes before tango and feeds it. Today many tango steps are used in it too.
+    source: [mason, gobello, academy]
+  fact:
+    text: The word milonga comes from Kimbundu, a language of Angola. It means "word" or "words".
+    source: [gobello, wikipedia]
+  unsettled:
+    text: >-
+      What it grew from. Lynch calls it a mockery of Black dances. A university project calls it a new way to
+      dance to the habanera.
+    source: [otero, mason]
+  sources:
+    otero:
+      title: Isaac Otero, Crónicas de la Emigración
+      url: https://www.cronicasdelaemigracion.com/opinion/isaac-otero/iniciales-testimonios-milonga-tango/20180430115754086082.html
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting the historian José Gobello
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    piana:
+      title: Sebastián Piana, composer, in his last interview
+      url: https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/
+      read: '2026-12-22'
+    mason:
+      title: George Mason University, Hearing the Americas
+      url: https://hearingtheamericas.org/s/the-americas/page/tango.html
+      read: '2026-12-22'
+    academy:
+      title: Los Angeles Tango Academy
+      url: https://www.latangoacademy.com/blog/the-three-faces-of-tango
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia in Spanish
+      url: https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29
+      read: '2026-12-22'
+
+- dance: Canyengue
+  place: Buenos Aires
+  start:
+    what:
+      - dance: Tango (Argentino)
+    when: around 1900
+    text: An early way to dance tango among the poor at the edge of town.
+    source: [denniston, palermo]
+  then:
+    - when: by the 1920s
+      text: Calmer styles take over, and the old way fades.
+      source: [denniston, palermo]
+    - add:
+        outside: One dancer's childhood memory
+        kind: other
+      when: early 1990s
+      text: Rodolfo Cieri remembers steps that his father showed him at seven. He shows them with his wife María.
+      source: [denniston]
+    - add:
+        outside: Two teachers
+        kind: other
+      when: 1990s
+      text: Marta Antón and Luis Grondona spread the style, and young dancers take to it.
+      source: [denniston, anton, grondona]
+  result:
+    text: A very close dance with bent knees and short steps, an old style made anew.
+    source: [palermo, denniston]
+  fact:
+    text: Canyengue also names a way to play the double bass, by hitting the strings with the hand or the bow.
+    source: [thompson]
+  unsettled:
+    text: >-
+      How close today's dance is to the old one. Christine Denniston writes that one man's memories cannot bring back a
+      whole style. A writer on Todotango tells another story: the dancer José Méndez created canyengue out of the
+      showier tango from the edge of town.
+    source: [denniston, grassi]
+  sources:
+    denniston:
+      title: Christine Denniston, writer on tango
+      url: https://www.history-of-tango.com/canyengue.html
+      read: '2026-12-22'
+    palermo:
+      title: Palermo Online
+      url: https://palermonline.com.ar/wordpress/el-estilo-canyengue-en-el-tango/
+      read: '2026-12-22'
+    anton:
+      title: Gustavo Benzecry Sabá on Marta Antón, Todotango
+      url: https://www.todotango.com/english/artists/biography/1865/Marta-Anton/
+      read: '2026-12-22'
+    grondona:
+      title: Gustavo Benzecry Sabá on Luis Grondona, Todotango
+      url: https://www.todotango.com/english/artists/biography/1798/Luis-Grondona/
+      read: '2026-12-22'
+    grassi:
+      title: Roberto Grassi, Todotango
+      url: https://www.todotango.com/historias/cronica/404/El-baile-popular-o-simplemente-la-milonga/
+      read: '2026-12-22'
+    thompson:
+      title: Néstor Pinsón, Todotango
+      url: https://www.todotango.com/english/artists/biography/974/Leopoldo-Thompson/
+      read: '2026-12-22'
+
+- genre: Tango
+  place: Buenos Aires and Montevideo
+  start:
+    maybe: true
+    what:
+      - outside: Habanera
+        kind: genre
+      - genre: Milonga
+    when: late 1800s
+    text: Researchers mostly name these two as the closest ancestors.
+    source: [villar, mason]
+  then:
+    - add:
+        outside: Music of European newcomers
+        kind: other
+      text: Spanish and Italian immigrants add their music, from dance tunes to opera and Italian songs.
+      source: [blaya, villar]
+    - add:
+        outside: The bandoneon
+        kind: other
+      when: 1910s
+      text: Tango bands on records play with this German squeezebox.
+      source: [mason, gobello]
+    - when: 1920s
+      text: The habanera beat fades. Songs with words appear, and the arrangements grow richer.
+      source: [mason]
+  result:
+    text: The music of the tango, which also brings singing, poetry and dance.
+    source: [unesco]
+  fact:
+    text: Street barrel organs carried tango from one neighbourhood to the next.
+    source: [blaya]
+  unsettled:
+    text: >-
+      How African it is, and where its name comes from. Some hear the rhythm of candombe in it, while others find only
+      European roots in the music. The word may be African, Spanish or Portuguese.
+    source: [villar, mason]
+  sources:
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/decisions/4.COM/13.01
+      read: '2026-12-22'
+    villar:
+      title: Antonio Rodríguez Villar, Todotango
+      url: https://www.todotango.com/english/history/chronicle/9/Tango-and-our-native-music
+      read: '2026-12-22'
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting historians and old newspapers
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    mason:
+      title: George Mason University, Hearing the Americas
+      url: https://hearingtheamericas.org/s/the-americas/page/tango.html
+      read: '2026-12-22'
+
+- genre: Vals
+  place: Buenos Aires and Montevideo
+  start:
+    what:
+      - outside: European waltz
+        kind: genre
+    when: early 1800s
+    text: It comes as music without words, played for dancing in the homes of the better-off.
+    source: [arguello]
+  then:
+    - add:
+        outside: Travelling singers with guitars
+        kind: other
+      text: Common people take up the waltz beat. This local waltz is called vals criollo.
+      source: [blaya]
+    - add:
+        outside: European immigrants
+        kind: other
+      text: Newcomers from Europe help to polish it.
+      source: [blaya]
+    - add:
+        genre: Tango
+      when: 1910s
+      text: Tango musicians take waltzes into their bands, write new ones and record them.
+      source: [blaya, arguello]
+  result:
+    text: The local waltz as tango bands play it, sometimes called tango waltz.
+    source: [blaya]
+  fact:
+    text: Rosita Melo wrote the well known waltz "Desde el alma" at the age of 14.
+    source: [selles]
+  unsettled:
+    text: >-
+      Which European waltz it grew from. Some think that poor immigrants brought simple village waltzes that shaped it.
+      The researcher Silvina Argüello found no good record of those, and found the marks of the ballroom waltz.
+    source: [arguello]
+  sources:
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/
+      read: '2026-12-22'
+    arguello:
+      title: Silvina Argüello, doctoral thesis
+      url: https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf
+      read: '2026-12-22'
+    selles:
+      title: Roberto Selles, Todotango
+      url: https://www.todotango.com/english/history/chronicle/183/Desde-el-alma-Desde-el-alma-a-romantic-criollo-waltz/
+      read: '2026-12-22'
+
+- genre: Milonga
+  place: Argentina and Uruguay
+  start:
+    maybe: true
+    what:
+      - outside: Guajira
+        kind: genre
+      - outside: Candombe
+        kind: genre
+    when: 1800s
+    text: A song of the countryside, sung to the guitar. Singers make up verses in it and try to outdo each other.
+    source: [wikipedia, piana]
+  then:
+    - add:
+        outside: Habanera
+        kind: genre
+      when: 1880s
+      text: In town it lives next to the habanera and becomes music to dance to.
+      source: [gobello]
+    - when: '1884'
+      text: The singer Gabino Ezeiza brings the milonga into a singing duel, as his rival later tells.
+      source: [wikipedia]
+    - add:
+        outside: Sebastián Piana and Homero Manzi
+        kind: other
+      when: '1931'
+      text: >-
+        Their "Milonga sentimental" is the first city milonga that becomes widely known. It keeps the simple beat but
+        has a clear tune, like a tango to be sung.
+      source: [piana, ferrer, wikipedia]
+  result:
+    text: A country song that also becomes music of the city, sung and danced.
+    source: [piana, gobello]
+  fact:
+    text: >-
+      Manzi told Piana that he knew nothing about milongas. Piana wrote the music of "Milonga sentimental" in half an
+      hour.
+    source: [piana]
+  unsettled:
+    text: >-
+      What it grew from. Some trace it to the guajira, a song form from Spain and Cuba. The singer Gabino Ezeiza is
+      reported to have called it a child of candombe.
+    source: [wikipedia, gobello]
+  sources:
+    wikipedia:
+      title: Wikipedia in Spanish
+      url: https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting the historian José Gobello
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    piana:
+      title: Sebastián Piana, composer, in his last interview
+      url: https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/
+      read: '2026-12-22'
+    ferrer:
+      title: Horacio Ferrer, Todotango
+      url: https://www.todotango.com/english/artists/biography/1075/Sebastian-Piana/
+      read: '2026-12-22'
+
+- dance: Son Cubano
+  place: Eastern Cuba, then Havana
+  start:
+    what:
+      - genre: Son Cubano
+    when: late 1800s
+    text: Son appears in the east of Cuba, as music and dance together.
+    source: [usc, cubaplus, unesco]
+  then:
+    - add:
+        outside: Cuban rumba
+        kind: dance
+      text: Son takes in dance forms of the rumba, an Afro-Cuban dance.
+      source: [usc]
+    - when: 1920s
+      text: In the cities son largely takes the place of the danzón, an older dance, as the favourite for dancing.
+      source: [usc]
+  result:
+    text: A dance for couples who hold each other close, with moving hips.
+    source: [cubaplus]
+  fact:
+    text: At first son had to hide from the authorities, who still went after Black drumming.
+    source: [usc]
+  unsettled:
+    text: How the first son dancers moved. We found no account of it from that time.
+    source: [usc, cubaplus]
+  sources:
+    usc:
+      title: Music in Global America, online course book
+      url: https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3
+      read: '2026-12-22'
+    cubaplus:
+      title: Cuba Plus magazine
+      url: https://www.cubaplusmagazine.com/en/news/apretaito-pero-relajao-asi-se-baila-el-son-cubano.html
+      read: '2026-12-22'
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299
+      read: '2026-12-22'
+
+- dance: Mambo
+  place: New York
+  start:
+    what:
+      - dance: Son Cubano
+    when: late 1940s
+    text: Dancers in New York build the new dance on Cuban son.
+    source: [mcmains, project]
+  then:
+    - add:
+        outside: American swing dancing
+        kind: dance
+      text: It lends turns.
+      source: [mcmains]
+    - add:
+        outside: Cuban rumba, Puerto Rican bomba and African American jazz dance
+        kind: dance
+      text: They lend solo steps, which dancers make up as they go.
+      source: [mcmains]
+    - text: It all mixes in the dance halls of New York, above all in Harlem and at the Palladium Ballroom.
+      source: [mcmains, project]
+  result:
+    text: A partner dance with free solo steps. By the early 1950s it is a craze in many countries.
+    source: [mcmains]
+  fact:
+    text: Jewish holiday resorts in the Catskill hills hired dozens of mambo bands and dancers every summer.
+    source: [mcmains]
+  sources:
+    mcmains: &cu_mcmains
+      title: Juliet McMains, dance historian
+      url: https://www.rem.routledge.com/articles/mambo-1
+      read: '2026-12-22'
+    project:
+      title: Juliet McMains, Palladium Mambo project
+      url: https://palladium-mambo.com/project.shtml
+      read: '2026-12-22'
+
+- genre: Mambo
+  place: Cuba, Mexico City and New York
+  start:
+    what:
+      - outside: Danzón
+        kind: genre
+      - genre: Son Cubano
+    when: late 1930s
+    text: >-
+      In Cuba the brothers Orestes and Cachao López, of the band Arcaño y sus Maravillas, add a lively last part to
+      the danzón, an older dance music. It borrows from son.
+    source: [lechner, encyclopedia, project, wikipedia]
+  then:
+    - when: early 1940s
+      text: Arsenio Rodríguez, who leads a son band, plays a similar off-beat style.
+      source: [encyclopedia, garcia]
+    - add:
+        genre: Jazz
+      when: 1940s
+      text: Big bands arrange the new rhythm with the sound of American jazz.
+      source: [garcia, mcmains]
+    - when: '1949'
+      text: Dámaso Pérez Prado moves to Mexico City. His records make him known abroad as the face of mambo.
+      source: [encyclopedia]
+  result:
+    text: Lively Cuban dance music, best known in the sound of big bands.
+    source: [encyclopedia, mcmains]
+  fact:
+    text: Arsenio Rodríguez did not call his lively closing part mambo. He called it "diablo", the devil.
+    source: [garcia]
+  unsettled:
+    text: >-
+      Who invented it. Some credit the López brothers, Arsenio Rodríguez claimed it as his, and American magazines
+      called Pérez Prado its creator.
+    source: [lechner, garcia]
+  sources:
+    lechner:
+      title: Ernesto Lechner, music writer, for AARP
+      url: https://www.aarp.org/espanol/entretenimiento/musica-cultura/info-2019/canciones-clasicas-del-mambo-ernesto-lechner.html
+      read: '2026-12-22'
+    encyclopedia:
+      title: Encyclopedia of Latin American History and Culture
+      url: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mambo
+      read: '2026-12-22'
+    project:
+      title: Juliet McMains, Palladium Mambo project
+      url: https://palladium-mambo.com/project.shtml
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Mambo_%28music%29
+      read: '2026-12-22'
+    garcia:
+      title: David F. García, music scholar
+      url: https://www.redalyc.org/pdf/377/37716112.pdf
+      read: '2026-12-22'
+    mcmains: *cu_mcmains
+
+- dance: Cha-Cha-Cha
+  place: Havana
+  start:
+    what:
+      - genre: Cha-Cha-Chá
+    when: early 1950s
+    text: Dancers in Havana take to a new, simpler music and add three quick steps to it.
+    source: [wikidance, wikimusic]
+  then:
+    - add:
+        outside: Afro-Cuban religious dances
+        kind: dance
+      text: One of them already had the same pattern of steps. It is likely that the new footwork comes from there.
+      source: [wikidance]
+    - when: by 1955
+      text: The dance is popular across Latin America, in the United States and in Western Europe.
+      source: [wikidance]
+  result:
+    text: A partner dance with three quick, small, gliding steps among the slower ones.
+    source: [newworld]
+  fact:
+    text: In its early days the dance was also called "triple mambo".
+    source: [newworld]
+  unsettled:
+    text: >-
+      Who made the steps. One account says that dancers at the Silver Star Club in Havana improvised them. Another
+      names one dancer, Águeda Álvarez.
+    source: [wikidance, history]
+  sources:
+    wikidance:
+      title: Wikipedia, the dance
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    wikimusic: &cu_wikicha
+      title: Wikipedia, the music
+      url: https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_%28music%29
+      read: '2026-12-22'
+    newworld: &cu_newworld
+      title: New World Encyclopedia
+      url: https://www.newworldencyclopedia.org/entry/Cha_cha_cha
+      read: '2026-12-22'
+    history:
+      title: The Cuban History, a history website
+      url: https://www.thecubanhistory.com/?p=91755
+      read: '2026-12-22'
+
+- genre: Cha-Cha-Chá
+  place: Havana
+  start:
+    what:
+      - outside: Danzón
+        kind: genre
+      - outside: Danzón-mambo
+        kind: genre
+    when: late 1940s
+    text: >-
+      The violinist Enrique Jorrín joins the band Orquesta América. He writes danzones, an older dance music, and knows
+      their newer, livelier form, from which mambo also comes.
+    source: [gurza, wikimusic, wikisong]
+  then:
+    - text: >-
+        Many dancers find the off-beat mambo hard. Jorrín writes simpler tunes with a clear first beat.
+      source: [wikidance, gurza]
+    - when: '1953'
+      text: His song "La Engañadora" becomes a big hit.
+      source: [gurza, wikidance]
+  result:
+    text: An easier dance music than mambo, first played mainly by bands with a flute and violins.
+    source: [gurza, wikimusic]
+  fact:
+    text: >-
+      "La Engañadora" means "the deceiver". The song is about a woman whose curves turn out to be cushions under her
+      clothes.
+    source: [wikisong]
+  unsettled:
+    text: >-
+      Its start is put in the late 1940s, in 1951, when "La Engañadora" was first played, or in 1953, when it came out.
+      Many say that the name copies the dancers' shuffling feet. The Cuban researcher Leonardo Acosta calls that a myth
+      and thinks of the scraped gourd in the band, while Wikipedia also names the words of the song "Silver Star".
+    source: [gurza, wikimusic, newworld, wikisong]
+  sources:
+    gurza:
+      title: Agustín Gurza, UCLA Frontera Collection
+      url: https://frontera.library.ucla.edu/blog/2016/10/genre-history-everybody-does-cha-cha-cha
+      read: '2026-12-22'
+    wikimusic: *cu_wikicha
+    wikidance:
+      title: Wikipedia, the dance
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    newworld: *cu_newworld
+    wikisong:
+      title: Wikipedia, the song
+      url: https://en.wikipedia.org/wiki/La_enga%C3%B1adora
+      read: '2026-12-22'
+
+- dance: Salsa
+  place: New York and Cuba
+  start:
+    what:
+      - dance: Mambo
+    when: 1970s
+    text: In New York the mambo dance turns into salsa dancing.
+    source: [mcmains, library]
+  then:
+    - add:
+        outside: American swing dancing
+        kind: dance
+      text: In New York the mambo also mixes with swing dancing and jazz music.
+      source: [library]
+    - add:
+        dance: Son Cubano
+      when: 1950s
+      text: Dancers in Havana make casino, mostly from son. Since the 1970s it is also known as Cuban salsa.
+      source: [casino, cubansalsa]
+    - when: mid-1990s
+      text: Salsa dance classes turn into a business, as people who did not learn it at home want to learn.
+      source: [interview]
+  result:
+    text: A partner dance with many styles, danced around the world.
+    source: [library, interview]
+  fact:
+    text: >-
+      By one account casino is named after a Havana club, the Casino Deportivo, where circles of couples swapped
+      partners.
+    source: [casino, rueda]
+  unsettled:
+    text: >-
+      What went into casino. Wikipedia counts mambo and American jive, a swing dance, as sources. A casino dancer
+      who writes about its history says that mambo had no part in it.
+    source: [rueda, casino]
+  sources:
+    mcmains: *cu_mcmains
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/salsa
+      read: '2026-12-22'
+    casino:
+      title: Son y Casino, a casino dancer's blog
+      url: https://sonycasino.com/2014/05/01/the-dance-of-casino-a-brief-history-and-definition/
+      read: '2026-12-22'
+    cubansalsa:
+      title: Wikipedia, Cuban salsa
+      url: https://en.wikipedia.org/wiki/Cuban_salsa
+      read: '2026-12-22'
+    rueda:
+      title: Wikipedia, Rueda de Casino
+      url: https://en.wikipedia.org/wiki/Rueda_de_Casino
+      read: '2026-12-22'
+    interview:
+      title: Juliet McMains, University of Washington interview
+      url: https://www.washington.edu/news/2016/01/15/salsa-dance-commerce-explored-in-juliet-mcmains-book-spinning-mambo-into-salsa/
+      read: '2026-12-22'
+
+- genre: Salsa
+  place: New York
+  start:
+    what:
+      - genre: Son Cubano
+      - genre: Mambo
+    when: 1960s
+    text: Musicians in New York, many of them Puerto Rican, play son, mambo and other Cuban styles their own way.
+    source: [sublette, parks, patent]
+  then:
+    - add:
+        outside: Puerto Rican bomba and plena
+        kind: genre
+      text: These styles from Puerto Rico are part of the mix too.
+      source: [parks]
+    - add:
+        outside: Fania Records
+        kind: other
+      when: '1964'
+      text: Johnny Pacheco and Jerry Masucci start this record label. It later sells the music under one name.
+      source: [sublette, parks, patent]
+    - when: '1971'
+      text: Fania's stars play at the Cheetah club. A film of the night follows and the music booms.
+      source: [parks]
+  result:
+    text: One name for New York dance music built mostly on Cuban rhythms.
+    source: [sublette, patent]
+  fact:
+    text: >-
+      The bandleader Tito Puente said that the only salsa he knew came in a bottle and was called ketchup. What he
+      played was Cuban music.
+    source: [parks]
+  unsettled:
+    text: >-
+      Who gave it the name. The US Patent Office credits Pacheco and his partner, in the late 1960s. The historian Ned
+      Sublette says that a radio host in Venezuela seems to be the first to use it as a name for the music, in 1964.
+    source: [patent, sublette]
+  sources:
+    sublette:
+      title: Ned Sublette, music historian
+      url: https://daily.redbullmusicacademy.com/2013/05/bugalu-on-broadway
+      read: '2026-12-22'
+    parks:
+      title: US National Park Service
+      url: https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm
+      read: '2026-12-22'
+    patent:
+      title: US Patent and Trademark Office
+      url: https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa
+      read: '2026-12-22'
+
+- dance: Viennese Waltz
+  place: Austria
+  start:
+    maybe: true
+    what:
+      - outside: Ländler
+        kind: dance
+      - outside: Older spinning folk dances
+        kind: dance
+    text: Country dances in which couples turn round and round.
+    source: [habsburg, philharmonic]
+  then:
+    - when: late 1700s
+      text: The waltz pushes the minuet, a formal older dance, off the dance floor.
+      source: [habsburg]
+    - when: 1814 and 1815
+      text: Europe's leaders meet in Vienna and many balls are held. From there the waltz wins over the world.
+      source: [philharmonic, habsburg]
+    - add:
+        outside: Joseph Lanner and Johann Strauss
+        kind: other
+      when: after 1815
+      text: These band leaders give the waltz a Viennese style. Dancers stop hopping and glide in circles.
+      source: [habsburg]
+  result:
+    text: A fast waltz in which the couple keeps turning, to the right or to the left.
+    source: [philharmonic]
+  fact:
+    text: >-
+      The ballroom teachers of the Imperial Society of Teachers of Dancing in England fully accepted it only in 2010.
+    source: [istd]
+  unsettled:
+    text: >-
+      Whether it grew out of the Ländler. Some say so, but newer research sees the two as siblings that grew side by
+      side. Some authors also point to the volta, a couple dance of the 1500s.
+    source: [habsburg, philharmonic, natgeo]
+  sources:
+    habsburg:
+      title: Habsburg history website
+      url: https://habsburger.net/en/chapter/viennese-waltz
+      read: '2026-12-22'
+    philharmonic:
+      title: Berliner Philharmoniker
+      url: https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz
+      read: '2026-12-22'
+    natgeo:
+      title: National Geographic
+      url: https://www.nationalgeographic.com/history/history-magazine/article/history-waltz-dance-vienna
+      read: '2026-12-22'
+    istd:
+      title: Imperial Society of Teachers of Dancing
+      url: https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom
+      read: '2026-12-22'
+
+- dance: Slow Waltz
+  place: England
+  start:
+    what:
+      - outside: Old turning waltz
+        kind: dance
+      - outside: Boston
+        kind: dance
+    text: The waltz of the 1800s, which turns and turns, and the Boston, a newer, smoother waltz.
+    source: [buckland, circle]
+  then:
+    - add:
+        outside: Gliding walks of newer dances
+        kind: other
+      when: about 1918
+      text: Dancers in London take long gliding steps, slow, quick, quick. They use them in the waltz too.
+      source: [buckland]
+    - when: '1919'
+      text: The waltz comes back, played more slowly than during the war.
+      source: [buckland]
+    - when: early 1920s
+      text: London teachers and leading dancers work out a new way to dance it, called the English waltz.
+      source: [buckland]
+  result:
+    text: A slow, smooth waltz, also called the English waltz.
+    source: [buckland, philharmonic]
+  fact:
+    text: >-
+      In 1934 couples still danced it upright. By 1936 the leading handbook asked them to sway gently from side to
+      side, which the historian Richard Powers traces to the rumba.
+    source: [powers]
+  unsettled:
+    text: >-
+      Where the Boston comes from. Some say it is a slow American form of the Viennese waltz, but one writer who looked
+      found no reliable explanation for its name or origin.
+    source: [images]
+  sources:
+    buckland:
+      title: Theresa Buckland, dance historian
+      url: https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf
+      read: '2026-12-22'
+    circle:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+    philharmonic:
+      title: Berliner Philharmoniker
+      url: https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    images:
+      title: Images Musicales, sheet music blog
+      url: https://blog.imagesmusicales.be/the-slow-slower-slowest-boston-waltz/
+      read: '2026-12-22'
+
+- dance: One-Step
+  place: United States
+  start:
+    maybe: true
+    what:
+      - outside: Turkey Trot
+        kind: dance
+      - outside: Grizzly Bear
+        kind: dance
+    text: Lively couple dances of the early 1900s, named after animals.
+    source: [library, circle]
+  then:
+    - add:
+        genre: Ragtime
+      when: early 1900s
+      text: New music with a skipping beat, which African Americans developed. People dance the new dances to it.
+      source: [ragtime]
+    - add:
+        outside: Vernon and Irene Castle
+        kind: other
+      when: '1912'
+      text: This married couple dances the new dances in a proper way, so that all sorts of people take them up.
+      source: [ragtime]
+    - when: 1910s
+      text: Polite dancers drop the wild moves of the animal dances and call the calmer dance One-Step.
+      source: [library]
+  result:
+    text: Plain walking, one step to each beat, with no set order of steps.
+    source: [ragtime, steps]
+  fact:
+    text: >-
+      By 1920 the name sounded old-fashioned. So many people went on dancing the One-Step and called it by the newer
+      name, Fox-Trot.
+    source: [jazzage]
+  unsettled:
+    text: >-
+      What it grew from. Some call it a tamed Turkey Trot or Grizzly Bear. Richard Powers lists it beside those dances
+      and says it was first called the Four-Step.
+    source: [library, ragtime]
+  sources:
+    ragtime:
+      title: Richard Powers, Stanford dance historian
+      url: https://socialdance.stanford.edu/syllabi/ragtime_dance.htm
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/castle-walk/
+      read: '2026-12-22'
+    steps:
+      title: Library of Dance, One-Step page
+      url: https://www.libraryofdance.org/dances/ragtime-one-step/
+      read: '2026-12-22'
+    jazzage:
+      title: Richard Powers, Stanford dance historian, on the 1920s
+      url: https://socialdance.stanford.edu/Syllabi/jazz_age.htm
+      read: '2026-12-22'
+    circle:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+
+- dance: Fox Trot
+  place: United States
+  start:
+    maybe: true
+    what:
+      - dance: One-Step
+      - outside: Ragtime two-step
+        kind: dance
+    text: Walking dances to ragtime. It most likely began as a change to the One-Step.
+    source: [routledge, ottawa]
+  then:
+    - add:
+        outside: African American dancers
+        kind: other
+      when: before 1914
+      text: >-
+        The dancer Vernon Castle sees it in a club for Black people, says a story written down in 1919. A headline of
+        1914 has the Castles call it a Black step.
+      source: [library, lincoln]
+    - add:
+        outside: The Memphis Blues
+        kind: other
+      text: >-
+        The Castles' band leader, James Reese Europe, plays this tune slowly. The Castles make up a dance to it, as its
+        composer W.C. Handy tells the story.
+      source: [olaf, lincoln]
+    - when: July 1914
+      text: A New York paper says that the stage dancers Billy Kent and Jeanette Warner have made up the Fox Trot.
+      source: [popik]
+    - when: '1914'
+      text: Vernon and Irene Castle make the dance popular. They show it on a tour of 30 cities.
+      source: [lincoln, ottawa]
+  result:
+    text: A social dance that mixes slow and quick walking steps.
+    source: [routledge, ottawa]
+  fact:
+    text: The Castles first called it the Bunny Hug, as W.C. Handy told it in the story of his life.
+    source: [olaf]
+  unsettled:
+    text: >-
+      Whether the stage comic Harry Fox invented it and gave it his name. Many say so, and a newspaper of 1923 did too.
+      But two writers who searched the papers of the 1910s found nothing there that links him to the dance.
+    source: [routledge, popik, library]
+  sources:
+    routledge:
+      title: Susan Cook, Routledge Encyclopedia of Modernism
+      url: https://rem.routledge.com/articles/foxtrot
+      read: '2026-12-22'
+    ottawa:
+      title: University of Ottawa, silent film music project
+      url: https://omeka.uottawa.ca/silentfilmmusiccanada/exhibits/show/unusual-foxtrots/foxtrot-history-style
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/fox-trot/
+      read: '2026-12-22'
+    popik:
+      title: Barry Popik, word researcher, with newspapers of 1914
+      url: https://barrypopik.com/blog/foxtrot_dance
+      read: '2026-12-22'
+    lincoln:
+      title: Lincoln Center
+      url: https://lincolncenter.org/article/james-reese-europes-musical-journey
+      read: '2026-12-22'
+    olaf:
+      title: St. Olaf College student project
+      url: https://pages.stolaf.edu/americanmusic/2015/03/03/the-foxtrot-w-c-handy-the-castles-and-an-animal-obsession/
+      read: '2026-12-22'
+
+- dance: Slow Foxtrot
+  place: England
+  start:
+    what:
+      - dance: Fox Trot
+    text: The American dance, which joins the waltz in London ballrooms in the 1910s.
+    source: [istd, buckland]
+  then:
+    - add:
+        outside: Long gliding walks
+        kind: other
+      when: about 1918
+      text: >-
+        Dancers in London take gliding steps, slow, quick, quick. Josephine Bradley, one of them, saw the English style
+        start there.
+      source: [buckland]
+    - when: about 1920
+      text: Bands in London play the foxtrot more slowly, which invites longer steps.
+      source: [buckland]
+    - add:
+        outside: Josephine Bradley and G. K. Anderson
+        kind: other
+      when: early 1920s
+      text: This pair does well in contests and is admired for its foxtrot. Their dancing helps to settle the style.
+      source: [buckland]
+    - when: '1924'
+      text: >-
+        The Imperial Society of Teachers of Dancing starts a ballroom group. It sets down how to dance the foxtrot and
+        three other dances.
+      source: [istd]
+  result:
+    text: A slow foxtrot with long, gliding steps.
+    source: [buckland]
+  fact:
+    text: >-
+      One of its steps, the feather, is said to come from an accident. A man's shiny leather shoes stuck together, so he
+      had to step to the outside.
+    source: [names]
+  sources:
+    istd:
+      title: Imperial Society of Teachers of Dancing
+      url: https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom
+      read: '2026-12-22'
+    buckland:
+      title: Theresa Buckland, dance historian
+      url: https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf
+      read: '2026-12-22'
+    names:
+      title: Dan and Sandi Finch, round dance teachers, on a book by Oliver Wessel-Therhorn
+      url: https://www.rounddancing.net/dance/articles/guest/finch/names.html
+      read: '2026-12-22'
+
+- dance: Quickstep
+  place: England
+  start:
+    what:
+      - dance: Fox Trot
+    text: The foxtrot, danced fast.
+    source: [tempo, dancepedia]
+  then:
+    - add:
+        outside: Faster dance bands
+        kind: other
+      when: 1920s
+      text: >-
+        Bands in Britain play foxtrots faster and faster. This helps to make the fast foxtrot a dance of its own.
+      source: [dancepedia]
+    - add:
+        dance: Charleston
+      when: about 1925
+      text: It reaches England and leaves a strong mark on the fast foxtrot.
+      source: [circle, buckland]
+    - when: '1927'
+      text: >-
+        A yearly contest, the Star championship, drops the One-Step. In its place comes the fast foxtrot mixed with the
+        Charleston.
+      source: [dancepedia]
+    - when: '1929'
+      text: A big meeting of English dance teachers fixes its speed, much faster than the slow foxtrot.
+      source: [tempo]
+  result:
+    text: A fast, light ballroom dance with runs, hops and steps where the feet close.
+    source: [finch, dancepedia]
+  fact:
+    text: >-
+      A leading judge wrote that it went through an odd phase, mostly because dancers in contests wanted to please the
+      crowd.
+    source: [powers]
+  unsettled:
+    text: >-
+      Who started it, and when. Some name Frank Ford and Molly Spain, and Ford is said to have won a contest with it in
+      1927. But by another account, teachers in London spoke of the fast and slow foxtrot as two dances in 1924.
+    source: [skate, finch, dancepedia]
+  sources:
+    tempo:
+      title: Richard Powers, dance historian, on tempos
+      url: https://www.richardpowers.com/tempo-schism
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian, on English style
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    buckland:
+      title: Theresa Buckland, dance historian
+      url: https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf
+      read: '2026-12-22'
+    dancepedia:
+      title: Salsa Vida dance guide, citing the historian Allison Abra
+      url: https://www.salsavida.com/dancepedia/quickstep/
+      read: '2026-12-22'
+    circle:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+    skate:
+      title: Skate Guard, figure skating history blog
+      url: https://www.skateguardblog.com/2018/05/a-quick-minute-for-quickstep.html
+      read: '2026-12-22'
+    finch:
+      title: Dan and Sandi Finch, round dance teachers
+      url: https://rounddancing.net/dance/articles/guest/finch/afewnotesquickstep.html
+      read: '2026-12-22'
+
+- dance: Polka
+  place: Bohemia, now part of the Czech Republic
+  start:
+    maybe: true
+    what:
+      - outside: Bohemian folk dances
+        kind: dance
+      - outside: Turning waltz
+        kind: dance
+    text: Some call it a folk dance of Bohemia. One historian thinks it more likely grew out of the waltz.
+    source: [museum, jstor]
+  then:
+    - add:
+        outside: Czech patriots
+        kind: other
+      when: 1830s
+      text: In Prague, people who want their own Czech culture take up the dance as a sign of it.
+      source: [ernie]
+    - when: '1839'
+      text: A band from Prague plays it in Vienna with great success.
+      source: [strauss]
+    - when: 1840s
+      text: The Prague teacher Johann Raab dances it in Paris. Soon London and America are wild about it too.
+      source: [ernie, museum, jstor]
+  result:
+    text: A quick dance in which couples hop and whirl in each other's arms.
+    source: [jstor]
+  fact:
+    text: It was such a craze that clothes, hats, streets and dishes were named after it, and polka dots too.
+    source: [usc]
+  unsettled:
+    text: >-
+      Who invented it. A popular story names a servant girl, Anna Sležák, in a small Bohemian town. The historian Rich
+      March thinks such a story is most likely a later romantic tale.
+    source: [strauss, jstor]
+  sources:
+    museum:
+      title: Victoria and Albert Museum
+      url: https://collections.vam.ac.uk/item/O106094/polka--from--le-print-brandard-john/
+      read: '2026-12-22'
+    jstor:
+      title: JSTOR Daily, on historian Rich March
+      url: https://daily.jstor.org/the-rebellious-scandalous-origins-of-polka
+      read: '2026-12-22'
+    ernie:
+      title: Daniela Stavělová, Encyclopedia of Romantic Nationalism
+      url: https://ernie.uva.nl/viewer.p/21/56/object/122-160726
+      read: '2026-12-22'
+    strauss:
+      title: Vienna Institute for Strauss Research
+      url: https://www.johann-strauss.at/en/forschung/forschungssplitter/johann-strauss-vater-bringt-die-polka-nach-wien/
+      read: '2026-12-22'
+    usc:
+      title: Maja Trochimczyk, University of Southern California
+      url: https://polishmusic.usc.edu/?p=3933
+      read: '2026-12-22'
+
+- dance: West Coast Swing
+  place: California
+  start:
+    what:
+      - dance: Lindy Hop
+    when: 1930s
+    text: The Lindy Hop, made by Black dancers in New York, is popular all over the country. This dance grows from it.
+    source: [museum, powers]
+  then:
+    - when: about 1937
+      text: Dean Collins, a Lindy Hop dancer, moves to Los Angeles. His smooth way of dancing shapes swing there.
+      source: [wikipedia, powers]
+    - add:
+        outside: Arthur Murray dance schools
+        kind: other
+      when: early 1950s
+      text: >-
+        The teacher Laure Haile writes down the swing that people in California dance along a line. The schools call it
+        Western Swing.
+      source: [blair, wikipedia]
+    - add:
+        dance: Hustle
+      when: 1970s and 1980s
+      text: >-
+        One dance historian says that dancers in Southern California borrow from the disco Hustle, above all its walking
+        look. He finds that the older style was not much like the dance of today.
+      source: [powers]
+  result:
+    text: A swing dance along a line, now called West Coast Swing.
+    source: [wikipedia, blair]
+  fact:
+    text: >-
+      The teacher Skippy Blair tells that an advert for "Western Swing" brought no new students. A newspaper editor
+      suggested saying West Coast, and that worked.
+    source: [blair]
+  unsettled:
+    text: >-
+      When it got its name. Skippy Blair dates the new name to 1960, but Wikipedia tells of lessons in "The New West
+      Coast Swing" in 1948. The state museum of California says that film makers wanted the dance along a line, while
+      Wikipedia counts such stories as urban myths.
+    source: [blair, wikipedia, museum]
+  sources:
+    museum:
+      title: California State Capitol Museum
+      url: https://capitolmuseum.ca.gov/state-symbols/dance/
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian at Stanford
+      url: https://socialdance.stanford.edu/Syllabi/westcoast.htm
+      read: '2026-12-22'
+    blair:
+      title: Skippy Blair, teacher who was there
+      url: https://www.worldsdc.com/wp-content/uploads/2022/03/Article-Evolution-of-WCS.pdf
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/West_Coast_Swing
+      read: '2026-12-22'
+
+- dance: Carolina Shag
+  place: Beaches of North and South Carolina
+  start:
+    maybe: true
+    what:
+      - outside: Jitterbug
+        kind: dance
+      - outside: Big Apple
+        kind: dance
+    when: 1930s and 1940s
+    text: >-
+      Few agree on where it comes from. A writer on the shag says it likely grows from the Jitterbug, a circle dance
+      called the Big Apple and the dancing in Black dance halls.
+    source: [facing, encyclopedia]
+  then:
+    - add:
+        genre: Rhythm & Blues
+      when: 1940s
+      text: White dancers on the coast discover this Black music. It makes their dancing slower and smoother.
+      source: [encyclopedia]
+    - add:
+        outside: Charlie's Place, a Black night club
+        kind: other
+      when: late 1940s
+      text: >-
+        In Myrtle Beach, Black and white people dance there together. The encyclopedia of South Carolina calls it a key
+        place for the shag.
+      source: [encyclopedia, sunnews]
+  result:
+    text: A smooth, quick dance along a line, danced to beach music.
+    source: [tourism]
+  fact:
+    text: In 1950 the Ku Klux Klan attacked Charlie's Place and fired hundreds of shots into the club.
+    source: [sunnews]
+  unsettled:
+    text: >-
+      When it began and where its name comes from. The state tourism page says that Black dancers began it in the late
+      1930s, while old white dancers say that it took its modern form in the late 1940s. One of them first heard the
+      name at Charlie's Place, but Wikipedia names a beach in each of the two states.
+    source: [tourism, encyclopedia, wikipedia]
+  sources:
+    facing:
+      title: Facing South, quoting the shag writer Bo Bryan
+      url: https://www.facingsouth.org/2001/01/shag-dancing
+      read: '2026-12-22'
+    encyclopedia:
+      title: South Carolina Encyclopedia
+      url: https://www.scencyclopedia.org/sce/entries/shag/
+      read: '2026-12-22'
+    tourism:
+      title: South Carolina tourism office
+      url: https://discoversouthcarolina.com/articles/celebrating-the-shag-south-carolinas-state-dance
+      read: '2026-12-22'
+    sunnews:
+      title: The Sun News, a Myrtle Beach newspaper
+      url: https://news.yahoo.com/night-kkk-attacked-charlie-place-153000680.html
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Carolina_shag
+      read: '2026-12-22'
+
+- dance: Hustle
+  place: The Bronx, New York
+  start:
+    maybe: true
+    what:
+      - dance: Mambo
+      - dance: Salsa
+      - outside: Jitterbug
+        kind: dance
+    when: early 1970s
+    text: >-
+      Puerto Rican teenagers make it. Some name mambo and salsa as its roots, others the swing dancing of the 1950s.
+    source: [historical, washington, powers]
+  then:
+    - when: about 1972
+      text: >-
+        At house parties, elders do not like a slow and very close dance called the 500. The teenagers make a politer
+        one, at first without turns.
+      source: [wikipedia, historical]
+    - add:
+        genre: Disco
+      when: 1970s
+      text: Disco brings partner dancing back to the clubs. The dancers add turns and fancier steps.
+      source: [powers, historical]
+    - when: 1975 to 1978
+      text: >-
+        Van McCoy's hit song "The Hustle" helps the dance along. The film Saturday Night Fever then fills the clubs, but
+        many of the new people dance alone.
+      source: [historical, powers]
+  result:
+    text: A fast partner dance with many turns.
+    source: [historical]
+  fact:
+    text: >-
+      From the summer of 1974 there were Hustle parties at a recreation center in the Bronx. Gang members left the signs
+      of their gang at the door, and for a time there was less gang violence.
+    source: [historical]
+  unsettled:
+    text: >-
+      What it grew from. The Bronx historical society says that it came straight from salsa, and a dancer who studies it
+      names mambo, salsa and swing. The dance historian Richard Powers says that its steps are those of the swing that
+      teenagers danced in the 1950s.
+    source: [washington, historical, powers]
+  sources:
+    historical:
+      title: The Bronx County Historical Society
+      url: https://bronxhistoricalsociety.org/dance/2
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian at Stanford
+      url: https://socialdance.stanford.edu/Syllabi/70s_dances.htm
+      read: '2026-12-22'
+    washington:
+      title: University of Washington, on a Hustle researcher
+      url: https://artsci.washington.edu/news/2023-06/love-hustle
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Hustle_%28dance%29
+      read: '2026-12-22'
+
+- dance: Discofox
+  place: Europe
+  start:
+    what:
+      - dance: Fox Trot
+    text: Couples change the foxtrot so that it fits disco music.
+    source: [wikide, levinetics]
+  then:
+    - add:
+        outside: Solo dancing in discos
+        kind: other
+      when: 1970s
+      text: People dance freely on their own. Then they take hold of a partner again.
+      source: [school, wikien]
+    - add:
+        genre: Disco
+      when: 1970s
+      text: In the discos the floors are small and full, so the couple dances almost on the spot.
+      source: [wikide, club]
+    - add:
+        outside: Swing, Latin and rock 'n' roll dances
+        kind: other
+      text: They give turns and figures where the arms wrap around each other.
+      source: [wikide, levinetics]
+    - when: 1970s
+      text: A dance school says that people first call it Beatfox.
+      source: [school]
+  result:
+    text: A simple couple dance that is very popular in Germany, Austria and Switzerland.
+    source: [wikide]
+  fact:
+    text: >-
+      Dance schools share a world list of dances to teach. In 1979 the Discofox took the place of a dance called the
+      Beat on it.
+    source: [programme, club]
+  unsettled:
+    text: >-
+      When it began, and its tie to the American Hustle. German Wikipedia points to about 1967, a dance school to 1973
+      or 1974. Most pages say that the Hustle came up at the same time, but one dance platform says that the Discofox
+      grew from it.
+    source: [wikide, school, wikien, levinetics, udansa]
+  sources:
+    wikide:
+      title: German Wikipedia
+      url: https://de.wikipedia.org/wiki/Discofox
+      read: '2026-12-22'
+    wikien:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Discofox
+      read: '2026-12-22'
+    udansa:
+      title: udansa, a dance platform
+      url: https://udansa.com/de/tanz-ratgeber/tanzmusik/geschichte-der-tanzmusik-genres/discofox-geschichte-vom-hustle-zum-partytanz-klassiker
+      read: '2026-12-22'
+    school:
+      title: Tanzschule Schmitt, a German dance school
+      url: https://www.tanzschule-schmitt-seehaus.de/taenze/discofox
+      read: '2026-12-22'
+    levinetics:
+      title: Levinetics, a dance school in Hamburg
+      url: https://levinetics.de/disco-fox/
+      read: '2026-12-22'
+    club:
+      title: VfL Tanzsport, a sports club page
+      url: https://vfl-tanzsport.de/discofox-der-vielseitige-allrounder-im-tanzsport/
+      read: '2026-12-22'
+    programme:
+      title: German Wikipedia on the World Dance Programme
+      url: https://de.wikipedia.org/wiki/Welttanzprogramm
+      read: '2026-12-22'
+
+- genre: Disco
+  place: New York and Philadelphia
+  start:
+    what:
+      - genre: Soul
+      - genre: Funk
+      - outside: Latin American music
+        kind: genre
+    when: early 1970s
+    text: DJs play these records for dancers at house parties, loft parties and other underground places in New York.
+    source: [carnegie]
+  then:
+    - add:
+        outside: Black, Latino and gay dancers
+        kind: other
+      when: early 1970s
+      text: They are most of the crowd in this new club life, and the DJ becomes its star.
+      source: [carnegie]
+    - add:
+        outside: Studio musicians in Philadelphia
+        kind: other
+      text: At the Philadelphia International label they make the steady disco beat.
+      source: [carnegie]
+    - when: late 1970s
+      text: The film Saturday Night Fever carries disco to a wide public.
+      source: [carnegie]
+  result:
+    text: Dance music with a steady bass drum on every beat, often with rich strings.
+    source: [carnegie]
+  fact:
+    text: >-
+      In 1979 a radio DJ in Chicago blew up thousands of records, most of them disco, in a baseball park between two
+      games.
+    source: [carnegie]
+  sources:
+    carnegie:
+      title: Carnegie Hall, by the music scholar Portia Maultsby
+      url: https://timeline.carnegiehall.org/genres/disco
+      read: '2026-12-22'
+
+- dance: Bachata
+  place: Dominican Republic
+  start:
+    what:
+      - outside: Bolero dancing
+        kind: dance
+    text: Couples dance the bolero in a close hold. The bachata step seems to grow out of it.
+    source: [bachatawiki, salsavida]
+  then:
+    - add:
+        genre: Bachata
+      when: 1960s
+      text: People dance to this new guitar music at parties, in bars and at family gatherings.
+      source: [salsavida, bachatawiki]
+    - when: late 1990s
+      text: Dance schools abroad start to teach steps from side to side. Dominicans dance in a small square.
+      source: [bachatawiki, library]
+    - add:
+        dance: Zouk
+      when: 2000s
+      text: In Spain a new style grows, called sensual bachata. It takes flowing body moves from Brazilian zouk.
+      source: [wlrn, salsavida, bachatawiki]
+  result:
+    text: A partner dance with three steps and a tap or a hip move, now danced all over the world.
+    source: [bachatawiki, library]
+  fact:
+    text: At first the word bachata meant a backyard party with food, drink, music and dancing.
+    source: [pacini]
+  sources:
+    bachatawiki:
+      title: Wikipedia, Bachata dance
+      url: https://en.wikipedia.org/wiki/Bachata_%28dance%29
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/articles/history-of-bachata-dance-music/
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/bachata
+      read: '2026-12-22'
+    wlrn:
+      title: Wilfredo José Burgos Matos, scholar of Dominican culture
+      url: https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation
+      read: '2026-12-22'
+    pacini:
+      title: Deborah Pacini Hernandez, anthropologist
+      url: https://revista.drclas.harvard.edu/book/dominican-bachata
+      read: '2026-12-22'
+
+- genre: Bachata
+  place: Dominican Republic
+  start:
+    what:
+      - genre: Bolero
+      - genre: Son Cubano
+    text: Guitar songs from the countryside, shaped by Cuban bolero and son.
+    source: [unesco, wlrn, pacini]
+  then:
+    - when: '1962'
+      text: José Manuel Calderón records songs that are often called the first bachata records.
+      source: [wlrn, diario, controversy]
+    - add:
+        outside: Electric guitars and the güira
+        kind: other
+      text: Players bring in electric guitars. A metal scraper, the güira, takes the place of the maracas.
+      source: [pacini]
+    - when: '1990'
+      text: Juan Luis Guerra's album Bachata Rosa brings the music to listeners who looked down on it.
+      source: [pacini, wlrn]
+  result:
+    text: Guitar music about love and heartbreak, known around the world.
+    source: [wlrn, unesco]
+  fact:
+    text: For years only one radio station in the capital, Radio Guarachita, played bachata.
+    source: [pacini, wlrn]
+  unsettled:
+    text: >-
+      When it became a style of its own. Many point to the records of 1962, but the sociologist Tommy García calls those
+      boleros. García and the anthropologist Deborah Pacini Hernandez see a style of its own in the 1980s.
+    source: [controversy, diario, pacini]
+  sources:
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514
+      read: '2026-12-22'
+    wlrn:
+      title: Wilfredo José Burgos Matos, scholar of Dominican culture
+      url: https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation
+      read: '2026-12-22'
+    pacini:
+      title: Deborah Pacini Hernandez, anthropologist
+      url: https://revista.drclas.harvard.edu/book/dominican-bachata
+      read: '2026-12-22'
+    diario:
+      title: Diario Libre, José Manuel Calderón speaks
+      url: https://www.diariolibre.com/revista/musica/jose-manuel-calderon-la-bachata-es-el-unico-fenomeno-musical-con-fecha-de-nacimiento-GJ15850547
+      read: '2026-12-22'
+    controversy:
+      title: Diario Libre, on the dispute
+      url: https://diariolibre.com/revista/musica/el-origen-de-la-bachata-genera-controversia-KE15884187
+      read: '2026-12-22'
+
+- dance: Merengue
+  place: Dominican Republic
+  start:
+    maybe: true
+    what:
+      - outside: European contradance
+        kind: dance
+      - outside: African dance traditions
+        kind: other
+    text: Couples take their hold from European ballroom dances. African influences mix in.
+    source: [afropop, salsavida]
+  then:
+    - when: '1854'
+      text: A newspaper prints the word merengue. People of the time find fault with the dance.
+      source: [ministry, salsavida, acento]
+    - when: 1930s
+      text: The ruler Rafael Trujillo has merengue played at balls of the rich.
+      source: [austerlitz, afropop]
+  result:
+    text: The national dance of the Dominican Republic, danced in pairs who move in circles.
+    source: [unesco, salsavida]
+  fact:
+    text: A legend says that the step copies a wounded soldier who limped. It is folklore, not proven history.
+    source: [salsavida, library]
+  unsettled:
+    text: >-
+      Where and when it began. Some say that people knew it before 1844, but the word is first found in print in 1854.
+      The scholar Paul Austerlitz says that merengue was played all over the Caribbean in the 1800s, and people argue
+      about its link to the meringue of Haiti.
+    source: [eldia, ministry, afropop, acento]
+  sources:
+    afropop:
+      title: Paul Austerlitz, music scholar, on Afropop
+      url: https://afropop.org/articles/10658
+      read: '2026-12-22'
+    austerlitz:
+      title: Paul Austerlitz, essay on merengue
+      url: https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/dancepedia/merengue-dance/
+      read: '2026-12-22'
+    ministry:
+      title: Foreign Ministry of the Dominican Republic
+      url: https://mirex.gob.do/wp-content/uploads/2025/02/brochure_merengue.pdf
+      read: '2026-12-22'
+    acento:
+      title: Acento, Dominican newspaper
+      url: https://acento.com.do/cultura/merengue-un-ritmo-que-abrazo-la-dominicanidad-9779648.html
+      read: '2026-12-22'
+    eldia:
+      title: El Día, Dominican newspaper
+      url: https://eldia.com.do/el-merengue-dominicano/
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/vintage-merengue
+      read: '2026-12-22'
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162
+      read: '2026-12-22'
+
+- genre: Merengue
+  place: Dominican Republic
+  start:
+    maybe: true
+    what:
+      - outside: European contradance music
+        kind: genre
+      - outside: African music
+        kind: other
+    text: Dance music in three parts, like the European contradance, with African influences. Guitars lead it.
+    source: [afropop]
+  then:
+    - add:
+        outside: Accordion
+        kind: other
+      when: late 1800s
+      text: The accordion comes from Germany and takes over from the string instruments.
+      source: [afropop, eldia]
+    - add:
+        genre: Jazz
+      when: 1930s
+      text: Big bands play it with a touch of jazz, and a radio station helps to spread it.
+      source: [afropop, austerlitz]
+    - when: after 1961
+      text: Smaller bands with horns take over and play it fast.
+      source: [afropop, eldia]
+  result:
+    text: Music with a strong, steady beat from a drum and a metal scraper, led by an accordion or by horns.
+    source: [salsavida]
+  fact:
+    text: The accordion player Nico Lora made up songs about the news, so people said he was like a journalist.
+    source: [afropop]
+  sources:
+    afropop:
+      title: Paul Austerlitz, music scholar, on Afropop
+      url: https://afropop.org/articles/10658
+      read: '2026-12-22'
+    austerlitz:
+      title: Paul Austerlitz, essay on merengue
+      url: https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf
+      read: '2026-12-22'
+    eldia:
+      title: El Día, Dominican newspaper
+      url: https://eldia.com.do/el-merengue-dominicano/
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/dancepedia/merengue-dance/
+      read: '2026-12-22'
+
+- dance: Zouk
+  place: Brazil
+  start:
+    what:
+      - outside: Lambada
+        kind: dance
+    when: 1980s
+    text: A close Brazilian partner dance that becomes a craze around the world.
+    source: [council, navarro]
+  then:
+    - add:
+        outside: French Caribbean zouk
+        kind: genre
+      when: early 1990s
+      text: The lambada craze fades. Dancers carry on to slower zouk records and change their moves to fit.
+      source: [council, navarro, fox]
+    - add:
+        outside: Samba de Gafieira
+        kind: dance
+      text: Teachers in Rio make the dance easier to learn. They borrow from other Brazilian dances.
+      source: [navarro]
+    - when: '2006'
+      text: Teachers meet and vote for the name Brazilian zouk.
+      source: [council]
+  result:
+    text: A smooth partner dance with flowing body moves and rolls of the head.
+    source: [fox, council]
+  fact:
+    text: >-
+      Rio had an event called the Burial of Lambada. The first zouk teachers say that DJs were unhappy because so many
+      people wanted lambada.
+    source: [navarro]
+  unsettled:
+    text: >-
+      Where it was born and whether it is new. A council of zouk teachers names Rio, while others name Porto Seguro.
+      Some say that it is still lambada, danced to other music.
+    source: [council, fox, revista]
+  sources:
+    council:
+      title: Brazilian Zouk Dance Council
+      url: https://www.brazilianzoukcouncil.com/educational/history/origin-bzdc
+      read: '2026-12-22'
+    navarro:
+      title: Navarro, Buarque and Menegaldo, university researchers
+      url: https://seer.ufrgs.br/index.php/presenca/article/download/134784/90183
+      read: '2026-12-22'
+    fox:
+      title: Fox News
+      url: https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s
+      read: '2026-12-22'
+    revista:
+      title: Revista FT, article defending lambada
+      url: https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/
+      read: '2026-12-22'
+
+- genre: Brazilian Zouk
+  place: French Caribbean, Paris and Brazil
+  start:
+    what:
+      - outside: French Caribbean zouk
+        kind: genre
+    when: around 1980
+    text: In Paris, the band Kassav' mixes Caribbean rhythms with drum machines and synthesizers.
+    source: [redbull, fox]
+  then:
+    - when: 1980s
+      text: The new music spreads in the Caribbean and also plays on the radio in northern Brazil.
+      source: [fox]
+    - when: 1990s
+      text: Slower and more romantic zouk songs appear. It seems that they suit the dancers in Brazil well.
+      source: [discovering]
+    - add:
+        genre: Rhythm & Blues
+      text: Dancers also bring in R&B, pop and hip hop.
+      source: [wikipedia, salsavida]
+  result:
+    text: A mix for the zouk dance floor, from Caribbean zouk to pop songs and remixes by DJs.
+    source: [salsavida, revista]
+  fact:
+    text: A 1984 hit by Kassav' says in Creole that zouk is the only medicine we have.
+    source: [redbull, discovering]
+  unsettled:
+    text: >-
+      Whether this is a style of music at all. A dance blog says that Brazilian zouk is a dance without its own music.
+      We found no source that describes a Brazilian style of zouk music.
+    source: [discovering]
+  sources:
+    redbull:
+      title: Red Bull Music Academy
+      url: https://daily.redbullmusicacademy.com/2015/12/zouk-feature
+      read: '2026-12-22'
+    fox:
+      title: Fox News
+      url: https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s
+      read: '2026-12-22'
+    discovering:
+      title: Discovering Kizomba, dance blog
+      url: https://discoveringkizomba.com/zouk-caribbean-brazilian/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia, Brazilian Zouk
+      url: https://en.wikipedia.org/wiki/Brazilian_Zouk
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance website
+      url: https://www.salsavida.com/dancepedia/brazilian-zouk/
+      read: '2026-12-22'
+    revista:
+      title: Revista FT, article defending lambada
+      url: https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/
+      read: '2026-12-22'
+
+- dance: Tango (Intl)
+  place: England
+  start:
+    what:
+      - dance: Tango (Argentino)
+    when: from about 1912
+    text: The dance from Argentina reaches London by way of Paris, in a tamer form.
+    source: [early, p10tango]
+  then:
+    - when: 1920 to 1922
+      text: Teachers in England meet and agree on the basic steps of the tango, then on its tunes and its speed.
+      source: [p10tango, bdc]
+    - add:
+        outside: German competition dancers
+        kind: other
+      when: mid-1930s
+      text: They dance it in a sharper, snappier way, like a march. English dancers take this up.
+      source: [p10tango, wellington, rust]
+  result:
+    text: A sharp ballroom tango without any rising and sinking, danced in competitions all over the world.
+    source: [p10tango, wtango]
+  fact:
+    text: >-
+      The quick turn of the head pleased the crowd more than the judges, a judge of that time wrote. Dancers kept
+      doing it, and it became part of the style.
+    source: [powers, p10tango]
+  unsettled:
+    text: >-
+      Who made it so sharp. A teacher of today says that Germans did it. Philip Richardson, who was there, said
+      that Argentines brought the crisp leg movement about 1933, and that Germany then exaggerated it.
+    source: [p10tango]
+  sources:
+    early:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+    p10tango:
+      title: Nicola Rayner, Dance Today
+      url: https://archives.dance/2012/11/perfect-10-the-tango/
+      read: '2026-12-22'
+    bdc:
+      title: British Dance Council
+      url: https://www.britishdancecouncil.com/history-of-the-bdc-and-wdc/
+      read: '2026-12-22'
+    wellington:
+      title: Wellington School of Dance
+      url: https://www.wellingtonschoolofdance.co.uk/a-history-of-the-development-of-ballroom-dancing-in-the-uk-1918-1939
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, dance historian
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    wtango:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Ballroom_tango
+      read: '2026-12-22'
+    rust: &b2_rust
+      title: Frances Rust, sociologist, thesis of 1968
+      url: https://repository.royalholloway.ac.uk/file/2187f0ed-7fb5-499a-b448-54c0bff01523/1/10098156.pdf
+      read: '2026-12-22'
+
+- dance: Cha-Cha (Intl)
+  place: England
+  start:
+    what:
+      - dance: Cha-Cha-Cha
+    when: early 1950s
+    text: >-
+      A new dance in Cuba, with three quick steps. The London teacher Pierre and his partner Doris Lavelle see it there.
+    source: [p10cha, wpierre]
+  then:
+    - when: about 1952
+      text: They bring the rhythm and several new figures back to London and teach it as a new dance.
+      source: [p10cha]
+    - when: by 1955
+      text: A London teachers' society adds it to the four Latin dances that it already teaches.
+      source: [wpierre, guapacha]
+    - add:
+        outside: Competition dancers
+        kind: other
+      when: 1960s
+      text: Walter Laird and other leading dancers develop it further. His book of the steps is still in use.
+      source: [wcha, sweeney]
+  result:
+    text: The competition cha-cha, with sharper movements and showier arms than the dance it came from.
+    source: [p10cha]
+  unsettled:
+    text: >-
+      The year of the trip to Cuba. Two accounts say 1952. Wikipedia lists trips in 1951 and 1953, and warns that
+      the dates in Doris Lavelle's own book are not right.
+    source: [p10cha, guapacha, wrumba]
+  sources:
+    p10cha:
+      title: Marianka Swain, Dance Today
+      url: https://archives.dance/2013/02/perfect-10-the-cha-cha-cha-by-marianka-swain/
+      read: '2026-12-22'
+    wpierre: &b2_wpierre
+      title: Wikipedia on Pierre
+      url: https://en.wikipedia.org/wiki/Monsieur_Pierre
+      read: '2026-12-22'
+    wcha:
+      title: Wikipedia on the cha-cha-cha
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    guapacha:
+      title: Round Dancing, a dance teachers' article
+      url: https://rounddancing.net/dance/articles/guest/finch/guapacha.html
+      read: '2026-12-22'
+    sweeney: &b2_sweeney
+      title: John Sweeney, jive teacher
+      url: https://modernjive.com/history/history3.html
+      read: '2026-12-22'
+    wrumba: &b2_wrumba
+      title: Wikipedia on ballroom rumba
+      url: https://en.wikipedia.org/wiki/Ballroom_rumba
+      read: '2026-12-22'
+
+- dance: Samba (Intl)
+  place: Paris and England
+  start:
+    what:
+      - outside: Maxixe
+        kind: dance
+    when: before 1914
+    text: >-
+      A Brazilian couple dance that is popular in Europe before the First World War. Many movements of the ballroom
+      samba are thought to come from it.
+    source: [rust, lodsamba]
+  then:
+    - add:
+        outside: Brazilian samba
+        kind: dance
+      when: '1922'
+      text: >-
+        The dancer Duque brings the newer samba from Brazil to Paris. A Paris dance magazine prints lessons, and says
+        that it recalls the maxixe but has new steps.
+      source: [dansons]
+    - add:
+        outside: English dance teachers
+        kind: other
+      when: 1940s
+      text: >-
+        American teachers show a samba to teachers in London about the end of the Second World War. In 1947 it goes
+        into the first English list of Latin dances.
+      source: [rust, istdlat]
+    - when: early 1960s
+      text: The champion Walter Laird and his partner Lorraine develop the competition dance.
+      source: [p10samba, sweeney]
+  result:
+    text: A ballroom dance that travels around the floor, with a bounce from bending and straightening the knees.
+    source: [p10samba, wsamba]
+  fact:
+    text: The British Princess Margaret loved to dance the samba. Soon it was very popular in London and other cities.
+    source: [rust]
+  unsettled:
+    text: >-
+      Who made samba a ballroom dance, and when it came to England. One account credits Duque and his partner Gaby in
+      Paris, another credits British teachers. Some say it reached England in the 1930s, others about 1945.
+    source: [clifford, salsasamba, early, rust]
+  sources:
+    rust: *b2_rust
+    lodsamba:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/samba/
+      read: '2026-12-22'
+    dansons:
+      title: Dansons, Paris dance magazine, August 1922
+      url: https://www.libraryofdance.org/manuals/1922-Peters-Dansons-12_%28CND%29.pdf
+      read: '2026-12-22'
+    istdlat: &b2_istdlat
+      title: Imperial Society of Teachers of Dancing
+      url: https://www.istd.org/dance/dance-genres/latin-american/
+      read: '2026-12-22'
+    p10samba:
+      title: Rachelle Stretch, Dance Today
+      url: https://archives.dance/2013/01/perfect-10-the-samba-by-rachelle-stretch/
+      read: '2026-12-22'
+    sweeney: *b2_sweeney
+    wsamba:
+      title: Wikipedia on ballroom samba
+      url: https://en.wikipedia.org/wiki/Samba_%28ballroom%29
+      read: '2026-12-22'
+    clifford:
+      title: Paul F. Clifford, notes on samba
+      url: https://www.oocities.org/sd_au/samba/sambanotes1.html
+      read: '2026-12-22'
+    salsasamba:
+      title: SalsaVida, dance site
+      url: https://www.salsavida.com/dancepedia/ballroom-samba/
+      read: '2026-12-22'
+    early:
+      title: Early Dance Circle
+      url: https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/
+      read: '2026-12-22'
+
+- dance: Rumba (Intl)
+  place: England
+  start:
+    what:
+      - outside: American square rumba
+        kind: dance
+    when: by 1934
+    text: A rumba from the United States, stepped in a box shape. London teachers take it up, among them Pierre.
+    source: [wpierre, powers, rust]
+  then:
+    - add:
+        outside: Cuban bolero-son
+        kind: dance
+      when: 1947 and 1948
+      text: >-
+        Pierre visits Cuba and learns that Cubans start on another beat. Back in London he and his partner Doris
+        Lavelle teach the Cuban way.
+      source: [p10rumba, wpierre, wrumba]
+    - when: '1955'
+      text: English teachers at last agree on their official steps, with the rumba danced the Cuban way.
+      source: [wpierre, finch]
+  result:
+    text: A slow competition dance. With each step the hips settle over the foot that carries the weight.
+    source: [wrumba, wpierre]
+  fact:
+    text: >-
+      In places like Germany the box rumba held on much longer. The fight between teachers got a name, the Rumba War.
+    source: [p10rumba, wpetrides]
+  unsettled:
+    text: >-
+      Where the box rumba came from. Most accounts call it American. A dance magazine says that Pierre made it himself,
+      after he saw Cubans and other immigrants dance in Paris in the 1920s.
+    source: [wpierre, rust, p10rumba]
+  sources:
+    wpierre: *b2_wpierre
+    powers:
+      title: Richard Powers, dance historian
+      url: https://www.richardpowers.com/english-ballroom-style
+      read: '2026-12-22'
+    p10rumba:
+      title: Alison Gallagher-Hughes, Dance Today
+      url: https://archives.dance/2012/12/perfect-10-the-rumba-by-alison-gallagher-hughes/
+      read: '2026-12-22'
+    wrumba: *b2_wrumba
+    finch:
+      title: Sandi and Dan Finch, round dance teachers
+      url: https://rounddancing.net/dance/articles/guest/finch/historylatinrhythms.html
+      read: '2026-12-22'
+    wpetrides:
+      title: Wikipedia on Dimitri Petrides
+      url: https://en.wikipedia.org/wiki/Dimitri_Petrides
+      read: '2026-12-22'
+    rust: *b2_rust
+
+- dance: Paso Doble
+  place: France
+  start:
+    what:
+      - genre: Paso Doble
+    text: Spanish march music, later also played at bullfights.
+    source: [wpaso]
+  then:
+    - when: early 1920s
+      text: French dance books describe a simple walking dance to it, with short steps, one to every beat.
+      source: [lodpaso]
+    - add:
+        outside: Bullfight shows
+        kind: other
+      when: by the 1930s
+      text: French teachers and dancers turn it into a drama. The leader is the bullfighter, the follower his cape.
+      source: [p10paso, delta]
+    - add:
+        outside: English dance teachers
+        kind: other
+      when: '1947'
+      text: Pierre brings it from Paris to Britain. He and colleagues put it on the first English list of Latin dances.
+      source: [istdlat, p10paso]
+  result:
+    text: A proud, dramatic competition dance that acts out a bullfight.
+    source: [p10paso, wpaso]
+  fact:
+    text: One tune, "España cañí", is the usual music. It has breaks where the dancers strike a pose and hold it.
+    source: [delta, wpaso]
+  unsettled:
+    text: >-
+      Whether the dance began in France or in Spain. Some French scholars say France, but Spain had this march music
+      long before. A London dance book of 1926 says that the dance was popular in Spain long before the First World War.
+    source: [wpaso, lodpaso]
+  sources:
+    wpaso:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Paso_doble
+      read: '2026-12-22'
+    lodpaso:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/paso-doble/
+      read: '2026-12-22'
+    p10paso:
+      title: Marianka Swain, Dance Today
+      url: https://archives.dance/2012/10/the-paso-doble-by-marianka-swain/
+      read: '2026-12-22'
+    delta:
+      title: George Pytlik, dance teacher
+      url: https://delta.dance/2015/01/paso-doble-spanish-dance-france/
+      read: '2026-12-22'
+    istdlat: *b2_istdlat
+
+- dance: Jive (Intl)
+  place: Britain
+  start:
+    what:
+      - dance: Lindy Hop
+      - outside: Jitterbug
+        kind: dance
+    when: late 1930s and 1940s
+    text: >-
+      Young people in Britain try these American swing dances. From 1942 American soldiers bring them over and make
+      them much more popular.
+    source: [rust, syncopated]
+  then:
+    - add:
+        outside: British dance teachers
+        kind: other
+      when: 1940s
+      text: They tame the wild jitterbug into a calmer ballroom dance, and people call it jive.
+      source: [jazzarchive, syncopated, rust]
+    - when: '1947'
+      text: A London teachers' society puts it on its first list of Latin dances, as American Swing (Jive).
+      source: [istdlat]
+    - when: 1960s
+      text: It joins the Latin dances in international competitions, though it comes from the United States.
+      source: [sweeney, finch2]
+  result:
+    text: A very fast competition dance with quick triple steps, kicks and turns.
+    source: [salsavida, sweeney]
+  fact:
+    text: Many dance halls did not want it. Even in the 1950s, there were still signs that said "No Jive".
+    source: [rust]
+  unsettled:
+    text: >-
+      When it became a competition dance. A jive teacher says that four Latin dances and the jive were put together in
+      1960. An article by two dance teachers says that the jive came in as the fifth dance in 1968.
+    source: [sweeney, finch2]
+  sources:
+    rust: *b2_rust
+    syncopated:
+      title: Dave Doyle, The Syncopated Times
+      url: https://syncopatedtimes.com/the-complex-history-of-british-swing-dancing/
+      read: '2026-12-22'
+    jazzarchive:
+      title: National Jazz Archive, by a dance teacher
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+      read: '2026-12-22'
+    istdlat: *b2_istdlat
+    sweeney: *b2_sweeney
+    finch2:
+      title: Sandi and Dan Finch, round dance teachers
+      url: http://www.rounddancing.net/dance/articles/guest/finch/allamerican.html
+      read: '2026-12-22'
+    salsavida:
+      title: SalsaVida, dance site
+      url: https://www.salsavida.com/dancepedia/jive/
+      read: '2026-12-22'
+
+- dance: Country Two-Step
+  place: Texas
+  start:
+    maybe: true
+    what:
+      - dance: Fox Trot
+      - outside: Waltz
+        kind: dance
+      - dance: Polka
+    text: >-
+      Sources do not agree. Many point to the foxtrot. A Texas historian says it likely starts with the waltz and other
+      dances from Europe. It is also said to be related to the polka.
+    source: [library, tpr, highways, sosebee, wikitwo]
+  then:
+    - add:
+        genre: Western Swing
+      when: late 1930s to 1950s
+      text: At Western swing dances, people dance foxtrots and simple two-steps.
+      source: [wikiwestern, highways]
+    - when: '1980'
+      text: >-
+        Until then the country two-step is mainly a Texas dance. The film Urban Cowboy makes country dancing popular far
+        beyond Texas.
+      source: [library, highways]
+  result:
+    text: A couple dance that goes around the floor in quick and slow steps.
+    source: [wikitwo]
+  fact:
+    text: >-
+      An older ballroom dance was also called the two-step. In Europe people named it after an American march, The
+      Washington Post.
+    source: [marine]
+  unsettled:
+    text: >-
+      What it grew from, and its name. A Texas dance writer, Betty Casey, is quoted as saying that the step was first
+      called a foxtrot and is wrongly called the Texas Two-Step.
+    source: [wikitwo, sosebee]
+  sources:
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/country/
+      read: '2026-12-22'
+    highways:
+      title: Texas Highways magazine
+      url: https://texashighways.com/culture/texas-two-step/
+      read: '2026-12-22'
+    tpr:
+      title: Texas Public Radio
+      url: https://www.tpr.org/arts-culture/2023-04-06/why-is-the-two-step-danced-differently-in-austin-than-in-other-parts-of-texas-and-the-u-s
+      read: '2026-12-22'
+    sosebee:
+      title: Scott Sosebee, Texas history professor
+      url: https://www.easttexashistorical.org/ath/dancin-texas-style-the-origin-of-the-texas-two-step-jan-19-2025
+      read: '2026-12-22'
+    wikitwo:
+      title: Wikipedia, two-step
+      url: https://en.wikipedia.org/wiki/Country-western_two-step
+      read: '2026-12-22'
+    wikiwestern:
+      title: Wikipedia, western dance
+      url: https://en.wikipedia.org/wiki/Country%E2%80%93western_dance
+      read: '2026-12-22'
+    marine:
+      title: United States Marine Band
+      url: https://www.marineband.marines.mil/News/Article/494880/web-exclusive-the-washington-post-turns-125
+      read: '2026-12-22'
+
+- dance: Triple Two-Step
+  place: Dallas and Fort Worth, Texas
+  start:
+    maybe: true
+    what:
+      - dance: Country Two-Step
+    text: >-
+      It can be seen as a two-step in which each slow step becomes three small ones. But one account says that the
+      cowboy two-step with triple steps is the older one.
+    source: [store, faq]
+  then:
+    - add:
+        outside: East Coast Swing
+        kind: dance
+      text: >-
+        The steps follow nearly the same rhythm as in this dance, and some moves are borrowed from swing. People often
+        call it "swing on the move".
+      source: [store]
+    - when: from the 1970s
+      text: >-
+        A dance shop page says that the dance is mainly developed around Dallas and Fort Worth and changes a lot
+        from the 1970s on.
+      source: [store]
+    - when: after 1989
+      text: More people dance it, and a country dance council adds it to its competitions.
+      source: [council]
+  result:
+    text: A dance around the floor. Twice the couple takes three small steps, then two walking steps follow.
+    source: [store]
+  unsettled:
+    text: >-
+      How old it is and which two-step came first. The names are not clear either. Some say that the Fort Worth Shuffle
+      is the same dance, others that it differs a little.
+    source: [faq, store, highways, wikitwo]
+  sources:
+    store:
+      title: The Dance Store, a dance video shop
+      url: http://www.thedancestoreonline.com/ballroom-dance-instruction/triple-two-step-free-lessons.htm
+      read: '2026-12-22'
+    faq:
+      title: Questions and answers of an old dance newsgroup
+      url: https://www.eijkhout.net/rad/dance_specific/twostep.html
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    highways:
+      title: Texas Highways magazine
+      url: https://texashighways.com/culture/texas-two-step/
+      read: '2026-12-22'
+    wikitwo:
+      title: Wikipedia, two-step
+      url: https://en.wikipedia.org/wiki/Country-western_two-step
+      read: '2026-12-22'
+
+- dance: Country Waltz
+  place: Texas and the American West
+  start:
+    when: 1800s
+    what:
+      - outside: Waltz
+        kind: dance
+    text: A dance from Europe. Settlers bring it with them to the American West.
+    source: [plains, duree]
+  then:
+    - when: before cars were common
+      text: In ranch country, cowboys dance to a fiddle. The evening usually starts with a waltz.
+      source: [craddock]
+    - add:
+        genre: Western Swing
+      when: late 1930s to 1950s
+      text: At Western swing dances, people dance "cowboy" and "Mexican" waltzes.
+      source: [wikiwestern]
+    - when: '1989'
+      text: A new country dance council takes the waltz from ballroom dancing into its competitions.
+      source: [council]
+  result:
+    text: A waltz with gliding steps that suit cowboy boots.
+    source: [wikiwestern]
+  fact:
+    text: >-
+      A cowboy held a large handkerchief in his right hand while he danced, so that he did not soil the lady's dress.
+    source: [craddock]
+  unsettled:
+    text: >-
+      When it became slower than the old waltz. The dance writer Richard Duree says once that this happened in the Old
+      West, and elsewhere that the waltz stayed quick into the 1930s.
+    source: [duree, dureewaltz]
+  sources:
+    plains:
+      title: Encyclopedia of the Great Plains, University of Nebraska
+      url: https://plainshumanities.unl.edu/encyclopedia/doc/egp.fol.014.html
+      read: '2026-12-22'
+    duree:
+      title: Richard Duree, dance writer, on the Old West
+      url: https://socalfolkdance.org/articles/dance_old_west_duree.htm
+      read: '2026-12-22'
+    dureewaltz:
+      title: Richard Duree, on the cowboy waltz
+      url: https://socalfolkdance.org/articles/cowboy_waltz_duree.htm
+      read: '2026-12-22'
+    craddock:
+      title: J. R. Craddock, in a book of Texas folklore
+      url: https://sacred-texts.com/ame/cig/cig09.htm
+      read: '2026-12-22'
+    wikiwestern:
+      title: Wikipedia, western dance
+      url: https://en.wikipedia.org/wiki/Country%E2%80%93western_dance
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+
+- dance: Country Cha-Cha
+  place: United States
+  start:
+    what:
+      - dance: Cha-Cha-Cha
+    when: 1950s
+    text: The Cuban cha-cha is popular in the United States by 1955.
+    source: [wikicha]
+  then:
+    - when: '1989'
+      text: >-
+        A new country dance council takes popular ballroom dances into its competitions. The cha-cha is one of them.
+      source: [council]
+  result:
+    text: A cha-cha danced to country music.
+    source: [bella, council]
+  unsettled:
+    text: >-
+      When and where people first danced a cha-cha to country songs. We found no source that tells it.
+    source: [council, bella]
+  sources:
+    wikicha:
+      title: Wikipedia, cha-cha-cha
+      url: https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    bella:
+      title: Bella Ballroom, a dance studio
+      url: https://www.bellaballroom.com/dance-lessons/latin-dance/cha-cha/
+      read: '2026-12-22'
+
+- dance: Country Swing
+  place: United States
+  start:
+    what:
+      - dance: Lindy Hop
+    text: >-
+      The older swing dances, the Lindy Hop and the jitterbug that comes from it. Their spins and turns live on in
+      country swing.
+    source: [heikkila, outlaw, stephanie]
+  then:
+    - add:
+        genre: Western Swing
+      when: 1930s and 1940s
+      text: Dancers in western dance halls fit swing moves to Western swing music.
+      source: [heikkila, outlaw]
+    - add:
+        dance: Hustle
+      when: late 1970s
+      text: >-
+        Disco fades and country music gets popular. People come back to country dancing, and use swing and disco dances
+        such as the Hustle as a model.
+      source: [stephanie, outlaw, heikkila]
+    - add:
+        outside: East Coast Swing
+        kind: dance
+      when: '1989'
+      text: A new country dance council takes this ballroom kind of swing into its competitions.
+      source: [council]
+  result:
+    text: A swing dance for country music that stays on one spot, with turns, dips and tricks.
+    source: [library, outlaw]
+  unsettled:
+    text: >-
+      When these dances came together. One country swing teacher writes that it is hard to say when or why.
+    source: [stephanie]
+  sources:
+    heikkila:
+      title: Lori Heikkila, on the DanceFest pages
+      url: https://www.oocities.org/dancefest/Articles/CWhist.html
+      read: '2026-12-22'
+    outlaw:
+      title: Outlaw Dance, a country swing school
+      url: https://www.outlawdance.com/post/modern-country-swing
+      read: '2026-12-22'
+    stephanie:
+      title: Country Swing AZ, a teacher named Stephanie
+      url: https://countryswingaz.com/about/
+      read: '2026-12-22'
+    council:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/country/
+      read: '2026-12-22'
+
+- dance: Nightclub Two-Step
+  place: California
+  start:
+    when: mid-1960s
+    text: >-
+      Buddy Schwimmer, a young dancer, wants a dance for slow love songs and makes one.
+    source: [library, council, fame]
+  then:
+    - add:
+        outside: Surfer Stomp
+        kind: dance
+      when: 1960s
+      text: Schwimmer says that one of its moves comes from this dance of simple steps to the side.
+      source: [wikinight]
+    - when: late 1990s
+      text: Country dance competitions and festivals take it in.
+      source: [dancetime, ucwdc]
+  result:
+    text: A smooth couple dance for slow songs, with side steps and small rock steps.
+    source: [dancetime, wikinight]
+  unsettled:
+    text: >-
+      When it was made. The California Swing Dance Hall of Fame says 1964, but other pages say the 1970s. One of them
+      says that Schwimmer made it together with others in crowded dance clubs.
+    source: [fame, dancetime, rounds]
+  sources:
+    library:
+      title: Library of Dance
+      url: https://libraryofdance.org/dances/nightclub
+      read: '2026-12-22'
+    council:
+      title: World Swing Dance Council
+      url: https://worldsdc.com/hall-of-fame/buddy-schwimmer-2006/
+      read: '2026-12-22'
+    fame:
+      title: California Swing Dance Hall of Fame
+      url: https://csdhof.com/hof-inductees/buddy-schwimmer
+      read: '2026-12-22'
+    wikinight:
+      title: Wikipedia, nightclub two-step
+      url: https://en.wikipedia.org/wiki/Nightclub_two_step
+      read: '2026-12-22'
+    dancetime:
+      title: DanceTime, a dance site by Pattie Wells
+      url: https://www.dancetime.com/?p=2504
+      read: '2026-12-22'
+    ucwdc:
+      title: United Country Western Dance Council
+      url: https://ucwdc.org/about/history/our-story/
+      read: '2026-12-22'
+    rounds:
+      title: A history of dance rhythms for round dancers
+      url: https://rounddancing.net/dance/articles/whererhythmshistory.html
+      read: '2026-12-22'
+
+- dance: Line Dance
+  place: United States
+  start:
+    maybe: true
+    what:
+      - outside: European folk dances
+        kind: dance
+      - outside: African dance traditions
+        kind: dance
+    text: >-
+      The first steps are not clear. Some point to folk dances that came from Europe, others to dances that enslaved
+      Africans brought to America.
+    source: [wikiline, fase, newsone]
+  then:
+    - add:
+        genre: Disco
+      when: 1970s
+      text: >-
+        Many line dances are made for disco songs. Some say that the line dance of today is born on the disco floors.
+      source: [wikiline, kool, fase]
+    - add:
+        genre: Country
+      when: 1970s and 1980s
+      text: >-
+        People line dance to country music too. New line dances are made for country songs and danced in country bars.
+      source: [wikiline, fase]
+    - when: '1992'
+      text: >-
+        Billy Ray Cyrus has a hit with Achy Breaky Heart. Its video shows a line dance, and a line dance craze follows.
+      source: [monthly, cbc]
+  result:
+    text: A dance in rows, without partners, in which everybody does the same steps over and over.
+    source: [wikiline]
+  fact:
+    text: >-
+      The Achy Breaky dance helped to sell the song. A month before the music video was on television, country clubs got
+      a video that taught the steps.
+    source: [et]
+  unsettled:
+    text: >-
+      Where and when it began. A line dance writer, Christy Lane, is quoted as saying that ten people would probably
+      give ten different answers.
+    source: [wikiline]
+  sources:
+    wikiline:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Line_dance
+      read: '2026-12-22'
+    kool:
+      title: Kool Kickers, a line dance group
+      url: https://www.koolkickerslinedancing.com/history/
+      read: '2026-12-22'
+    fase:
+      title: Fase, University of the Arts London
+      url: https://fase.arts.ac.uk/?p=844
+      read: '2026-12-22'
+    newsone:
+      title: NewsOne, on the Black history of line dancing
+      url: https://newsone.com/6047917/family-reunion-vibes-the-black-history-of-line-dancing
+      read: '2026-12-22'
+    et:
+      title: Entertainment Tonight
+      url: https://www.etonline.com/music/213498_achy_breaky_heart_by_billy_ray_cyrus_turns_25
+      read: '2026-12-22'
+    monthly:
+      title: Texas Monthly magazine
+      url: https://www.texasmonthly.com/arts-entertainment/come-dancing/
+      read: '2026-12-22'
+    cbc:
+      title: CBC, Canadian public broadcaster
+      url: https://www.cbc.ca/archives/the-achy-breaky-heart-dance-craze-of-1992-revisited-1.4873445
+      read: '2026-12-22'
+
+- genre: Blues
+  place: Southern United States
+  start:
+    what:
+      - outside: Work songs and field calls
+        kind: genre
+      - genre: Spiritual
+      - outside: Folk ballads
+        kind: genre
+    text: Black Americans sing while they work, pray and tell stories. The blues grows out of these songs.
+    source: [rural]
+  result:
+    text: In the 1890s it becomes a kind of music of its own. It often tells of hard times in life.
+    source: [rural]
+  fact:
+    text: >-
+      In the 1920s, record companies first recorded blues from the stage. The blues of the countryside came a
+      few years later.
+    source: [rural]
+  unsettled:
+    text: >-
+      Where exactly it began. It is believed to come from the cotton farms, above all in the Mississippi
+      Delta, but early blues was hardly written down.
+    source: [rural, jstd]
+  sources:
+    rural:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/rural-folk-blues
+      read: '2026-12-22'
+    jstd:
+      title: JazzStandards.com
+      url: https://www.jazzstandards.com/theory/blues.htm
+      read: '2026-12-22'
+
+- genre: Classic Vaudeville Blues
+  place: United States
+  start:
+    what:
+      - genre: Blues
+    text: Women, many of whom learned to sing in church, take the blues on stage.
+    source: [vaud]
+  then:
+    - add:
+        outside: Traveling shows and vaudeville
+        kind: other
+      when: from the 1890s
+      text: They sing in traveling shows and variety theaters. A jazz band or a pianist plays with them.
+      source: [vaud]
+    - when: '1920'
+      text: Mamie Smith records "Crazy Blues". It sells very well and opens a new market for records.
+      source: [vaud]
+  result:
+    text: Blues for the stage, sung by star singers. Some almost shout, others sing lightly.
+    source: [vaud]
+  fact:
+    text: As early as 1903, Ma Rainey and her husband appeared as "Ma and Pa Rainey, Assassinators of the Blues".
+    source: [vaud]
+  sources:
+    vaud:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues
+      read: '2026-12-22'
+
+- genre: Chicago Blues
+  place: Chicago
+  start:
+    what:
+      - genre: Delta Blues
+    text: The blues of the Mississippi Delta, from the countryside.
+    source: [pbs]
+  then:
+    - add:
+        outside: The move north to the city
+        kind: other
+      when: 1920s to 1950s
+      text: >-
+        Many Black people leave the Delta for northern cities. The musicians among them play in the clubs and
+        streets of Chicago.
+      source: [pbs]
+    - add:
+        outside: Electric instruments
+        kind: other
+      when: late 1940s and 1950s
+      text: Muddy Waters and others play the old blues on electric guitar, with a band.
+      source: [pbs, urban]
+  result:
+    text: An electric city blues for a small band, often with a harmonica played into a microphone.
+    source: [urban]
+  sources:
+    pbs:
+      title: PBS, The Blues
+      url: https://www.pbs.org/theblues/roadtrip/chi-dethist.html
+      read: '2026-12-22'
+    urban:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/urban-blues
+      read: '2026-12-22'
+
+- genre: West Coast Blues
+  place: California
+  start:
+    what:
+      - outside: Blues from Texas
+        kind: genre
+    when: 1930s and 1940s
+    text: >-
+      Blues musicians from Texas move to California. Among them are the guitarist T-Bone Walker and the pianist
+      Charles Brown.
+    source: [walker, brown, abm]
+  then:
+    - add:
+        genre: Jazz
+      text: Walker sings the blues with a small jazz band. Brown learns from the playing of the jazz pianist Art Tatum.
+      source: [urban, brown]
+    - add:
+        outside: Electric guitar
+        kind: other
+      text: Walker makes the electric guitar the lead instrument of a blues band.
+      source: [walker]
+  result:
+    text: A relaxed, jazzy blues from California, in which the piano often stands out.
+    source: [brown, abm]
+  sources:
+    walker:
+      title: EBSCO, on T-Bone Walker
+      url: https://www.ebsco.com/research-starters/biography/t-bone-walker
+      read: '2026-12-22'
+    brown:
+      title: National Endowment for the Arts, on Charles Brown
+      url: https://www.arts.gov/honors/heritage/charles-brown
+      read: '2026-12-22'
+    urban:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/urban-blues
+      read: '2026-12-22'
+    abm:
+      title: All About Blues Music
+      url: https://www.allaboutbluesmusic.com/west-coast-blues
+      read: '2026-12-22'
+
+- genre: Jump Blues
+  place: United States
+  start:
+    what:
+      - genre: Big Band
+      - genre: Blues
+    text: Players from the big swing bands, and the blues.
+    source: [rhythm, jordan]
+  then:
+    - add:
+        outside: Small bands
+        kind: other
+      when: late 1930s and early 1940s
+      text: Louis Jordan leaves the big band sound and leads a small, tight group.
+      source: [jordan, jump]
+    - add:
+        genre: Boogie Woogie
+      text: The small bands keep the rolling boogie woogie bass and the short repeated horn phrases.
+      source: [rhythm]
+  result:
+    text: Lively party music from a small band with saxophones. It leads on to rock and roll.
+    source: [jump]
+  fact:
+    text: It is said that the music got its name because it made listeners jump to its beat.
+    source: [jordan]
+  sources:
+    rhythm:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/rhythm-blues
+      read: '2026-12-22'
+    jordan:
+      title: NPR, on Louis Jordan
+      url: https://www.npr.org/2008/03/04/87905064/louis-jordan-jukebox-king
+      read: '2026-12-22'
+    jump:
+      title: Tom Moon, NPR
+      url: https://www.npr.org/sections/allsongs/2009/06/rock_roll_summer_school_jump_b.html
+      read: '2026-12-22'
+
+- genre: Soul Blues
+  place: Southern United States
+  start:
+    what:
+      - genre: Blues
+    when: around 1950
+    text: The young singer Bobby Bland learns the blues in Memphis, at first by copying B. B. King.
+    source: [bland]
+  then:
+    - add:
+        genre: Gospel
+      when: 1950s
+      text: Bland, who also sang in a gospel group, brings a preacher's way of singing into the blues.
+      source: [bland, bdn]
+    - add:
+        genre: Soul
+      when: 1980s
+      text: The record company Malaco in Mississippi mixes blues and soul on albums by Z. Z. Hill, Bland and others.
+      source: [malaco]
+  result:
+    text: Blues with smooth and heartfelt singing, close to soul. Bland is considered its pioneer.
+    source: [bland, bdn]
+  sources:
+    bland:
+      title: Encyclopedia.com, on Bobby Bland
+      url: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/bland-bobby-blue-1930
+      read: '2026-12-22'
+    bdn:
+      title: Bangor Daily News, with the music historian Robert Pruter
+      url: https://www.bangordailynews.com/2013/06/24/news/bobby-blue-bland-dies-rhythm-and-blues-singer-was-83/
+      read: '2026-12-22'
+    malaco:
+      title: Mississippi Blues Trail
+      url: https://msbluestrail.org/blues-trail-markers/malaco-records
+      read: '2026-12-22'
+
+- genre: Jazz Blues
+  place: United States
+  start:
+    what:
+      - genre: Blues
+    text: The blues and jazz take shape at about the same time, around 1900.
+    source: [jstd]
+  then:
+    - add:
+        genre: Jazz
+      text: Jazz players take the usual pattern of a blues song and put in more chords as they play.
+      source: [jstd]
+  result:
+    text: Blues played the jazz way, by big bands and later by small modern groups.
+    source: [jstd]
+  sources:
+    jstd:
+      title: JazzStandards.com
+      url: https://www.jazzstandards.com/theory/blues.htm
+      read: '2026-12-22'
+
+- genre: Boogie Woogie
+  place: Southern United States
+  start:
+    what:
+      - genre: Blues
+      - genre: Ragtime
+    text: The blues of the countryside, and ragtime.
+    source: [boogie]
+  then:
+    - add:
+        outside: Rough bars and work camps
+        kind: other
+      when: late 1800s
+      text: Pianists play for dancing in rough bars and in the camps of loggers and railroad workers.
+      source: [boogie, marker]
+    - add:
+        outside: Steam trains
+        kind: other
+      text: It is said that the clatter of the trains inspired the rhythm.
+      source: [boogie, marker]
+  result:
+    text: Piano blues in which the left hand keeps a rolling bass and the right hand plays freely.
+    source: [boogie]
+  fact:
+    text: In Texas this piano style was called "fast western".
+    source: [boogie]
+  unsettled:
+    text: >-
+      Where it began. A Texas state marker says around the town of Marshall in the early 1870s. Carnegie Hall
+      speaks of taverns and camps all over the South.
+    source: [marker, boogie]
+  sources:
+    boogie:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/boogie-woogie
+      read: '2026-12-22'
+    marker:
+      title: Texas Historical Commission
+      url: https://atlas.thc.texas.gov/Details/5507017804
+      read: '2026-12-22'
+
+- genre: Hot Jazz
+  place: Chicago
+  start:
+    what:
+      - genre: New Orleans Jazz
+    text: In the jazz of New Orleans the band plays together, loosely.
+    source: [hot]
+  then:
+    - add:
+        outside: Louis Armstrong
+        kind: other
+      when: 1920s
+      text: >-
+        Armstrong moves from New Orleans to Chicago. With his Hot Five he records solos out front, while the
+        others back him up.
+      source: [nps, hot]
+  result:
+    text: Jazz in which one soloist can shine and make up new melodies.
+    source: [nps, hot]
+  sources:
+    hot:
+      title: EBSCO, on the Hot Five
+      url: https://www.ebsco.com/research-starters/music/armstrong-records-hot-five
+      read: '2026-12-22'
+    nps:
+      title: National Park Service
+      url: https://www.nps.gov/jazz/learn/historyculture/people_armstrong.htm
+      read: '2026-12-22'
+
+- genre: Big Band
+  place: United States
+  start:
+    what:
+      - genre: New Orleans Jazz
+    text: Small jazz bands of about seven players, who play many lines at once.
+    source: [bigband]
+  then:
+    - add:
+        outside: Larger bands
+        kind: other
+      when: 1920s
+      text: The bands grow to as many as 16 players.
+      source: [bigband]
+    - add:
+        outside: Written arrangements
+        kind: other
+      text: So many players cannot easily make it all up, so the music is more often written down.
+      source: [bigband]
+  result:
+    text: A large band in sections that answer each other, with room for solos.
+    source: [bigband]
+  sources:
+    bigband:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/big-bands
+      read: '2026-12-22'
+
+- genre: Kansas City Jazz
+  place: Kansas City
+  start:
+    what:
+      - genre: Blues
+      - genre: Ragtime
+      - genre: Boogie Woogie
+    text: The blues, ragtime and boogie woogie of the region.
+    source: [plains, umkc]
+  then:
+    - add:
+        outside: All-night clubs
+        kind: other
+      when: 1920s and 1930s
+      text: A city boss lets the night life run free. Musicians play together in the clubs all night.
+      source: [plains, knkx]
+    - when: 1920s and 1930s
+      text: Players come and go, so the tunes are built from short repeated phrases that are quick to learn by heart.
+      source: [plains]
+  result:
+    text: Loose, bluesy big band jazz with a strong drive. The saxophones stand out.
+    source: [plains, knkx]
+  fact:
+    text: >-
+      The producer John Hammond heard Count Basie's band from Kansas City on the radio and soon brought it to
+      New York.
+    source: [knkx]
+  sources:
+    plains:
+      title: Encyclopedia of the Great Plains
+      url: https://plainshumanities.unl.edu/encyclopedia/doc/egp.mus.025
+      read: '2026-12-22'
+    umkc:
+      title: University of Missouri-Kansas City
+      url: https://libweb.umkc.edu/spec-col/local627/text/introduction/blues.htm
+      read: '2026-12-22'
+    knkx:
+      title: KNKX public radio
+      url: https://www.knkx.org/jazz/2022-04-13/in-the-middle-of-america-nonstop-nightlife-fueled-the-improv-style-of-kansas-city-jazz
+      read: '2026-12-22'
+
+- genre: Gypsy Jazz
+  place: France
+  start:
+    what:
+      - outside: Music of French dance halls
+        kind: genre
+    text: Django Reinhardt, a young Roma musician, plays in the dance halls of Paris and with accordion players.
+    source: [django, nprd]
+  then:
+    - add:
+        genre: Jazz
+      when: around 1930
+      text: Reinhardt gets to know the records of Louis Armstrong, Duke Ellington and other American jazz musicians.
+      source: [django]
+    - when: '1934'
+      text: With the violinist Stéphane Grappelli, Reinhardt plays in the Quintet of the Hot Club of France.
+      source: [django, nprd]
+  result:
+    text: Jazz on strings, led by quick guitar and violin.
+    source: [nprd, django]
+  fact:
+    text: >-
+      A fire badly burned Reinhardt's left hand. The guitarist learned to play fast runs with just two of its
+      fingers.
+    source: [nprd]
+  sources:
+    django:
+      title: Encyclopedia.com, on Django Reinhardt
+      url: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django
+      read: '2026-12-22'
+    nprd:
+      title: NPR, on Django Reinhardt
+      url: https://www.npr.org/2010/01/22/122865782/django-reinhardt-100-years-of-hot-jazz
+      read: '2026-12-22'
+
+- genre: Vocal Jazz
+  place: United States
+  start:
+    what:
+      - genre: Classic Vaudeville Blues
+    text: The blues singers of the stage come before the jazz singers.
+    source: [vaud]
+  then:
+    - add:
+        outside: Louis Armstrong
+        kind: other
+      when: 1920s
+      text: Armstrong sings freely with the beat and makes scat popular, which is singing with made-up sounds.
+      source: [bigband, locblog]
+  result:
+    text: Singing that swings and is free to make things up.
+    source: [loc]
+  fact:
+    text: In 1924 the bandleader Fletcher Henderson turned Armstrong down when Armstrong asked to sing on a record.
+    source: [asing]
+  unsettled:
+    text: Who counts as a jazz singer. It is often hard to tell jazz singers from blues and pop singers.
+    source: [bigband, loc]
+  sources:
+    vaud:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues
+      read: '2026-12-22'
+    bigband:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/big-bands
+      read: '2026-12-22'
+    locblog:
+      title: Library of Congress blog
+      url: https://blogs.loc.gov/loc/2016/02/all-this-jazz/
+      read: '2026-12-22'
+    loc:
+      title: Library of Congress
+      url: https://www.loc.gov/exhibits/jazz-singers/overview.html
+      read: '2026-12-22'
+    asing:
+      title: NPR, on Armstrong the singer
+      url: https://www.npr.org/2007/08/22/13829155/louis-armstrong-the-singer
+      read: '2026-12-22'
+
+- genre: Funk
+  place: United States
+  start:
+    what:
+      - genre: Soul
+      - genre: Rhythm & Blues
+    text: Funk grows out of these two.
+    source: [funke]
+  then:
+    - add:
+        outside: James Brown
+        kind: other
+      when: mid-1960s
+      text: The singer James Brown gives the music several rhythms at once.
+      source: [funkc, funke]
+    - add:
+        outside: Hard-hit bass and rock sounds
+        kind: other
+      when: late 1960s
+      text: The band Sly and the Family Stone adds a hard-hit bass and sounds from rock.
+      source: [funkc]
+  result:
+    text: Dance music in which the rhythm matters more than the melody.
+    source: [funkc]
+  sources:
+    funke:
+      title: EBSCO, on funk
+      url: https://www.ebsco.com/research-starters/music/funk-music-genre
+      read: '2026-12-22'
+    funkc:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/funk
+      read: '2026-12-22'
+
+- genre: House
+  place: Chicago
+  start:
+    what:
+      - genre: Disco
+    text: Disco, played in New York clubs where many of the dancers are Black and gay.
+    source: [house]
+  then:
+    - add:
+        outside: New York club DJs
+        kind: other
+      when: '1977'
+      text: The DJ Frankie Knuckles comes from New York to play at a Chicago club, the Warehouse.
+      source: [house]
+    - add:
+        genre: Funk
+      text: Knuckles blends disco with funk and German electronic pop.
+      source: [nprh]
+    - add:
+        outside: Drum machines
+        kind: other
+      when: 1980s
+      text: DJs and producers make their own tracks with drum machines and other electronic instruments.
+      source: [nprh, house]
+  result:
+    text: Electronic dance music with a steady beat, named after the Warehouse.
+    source: [house]
+  fact:
+    text: >-
+      Knuckles first met the name on a bar sign that read "We play house music". A friend explained that it meant the
+      music of his own club.
+    source: [nprh]
+  sources:
+    house:
+      title: Carnegie Hall
+      url: https://timeline.carnegiehall.org/genres/house
+      read: '2026-12-22'
+    nprh:
+      title: NPR, people who were there
+      url: https://www.npr.org/2023/03/02/1160484070/chicago-birth-of-house-music
+      read: '2026-12-22'
+
+- genre: Dance Pop
+  place: United States and United Kingdom
+  start:
+    what:
+      - genre: Disco
+      - genre: Pop
+    when: around 1980
+    text: Disco goes out of fashion, but it lives on in other music. Its strong beat meets the catchy tunes of pop.
+    source: [quietus, wdp]
+  then:
+    - add:
+        outside: Drum machines and synthesizers
+        kind: other
+      when: early 1980s
+      text: In New York, Madonna uses them to write songs like those in the clubs. The first album comes out in 1983.
+      source: [quietus]
+    - add:
+        outside: British hit producers
+        kind: other
+      when: 1980s
+      text: Stock, Aitken and Waterman make the music first and then bring in one singer after another.
+      source: [sos]
+  result:
+    text: Catchy, simple pop songs with a strong beat for dancing.
+    source: [wdp]
+  sources:
+    quietus:
+      title: The Quietus, on Madonna's first album
+      url: https://thequietus.com/opinion-and-essays/anniversary/madonna-debut-album-review/
+      read: '2026-12-22'
+    sos:
+      title: Richard Buskin, Sound on Sound
+      url: https://www.soundonsound.com/node/4908985
+      read: '2026-12-22'
+    wdp:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Dance-pop
+      read: '2026-12-22'
+
+- genre: Son Cubano
+  place: Eastern Cuba, then Havana
+  start:
+    what:
+      - outside: Spanish country song and guitar
+        kind: genre
+      - outside: African call-and-answer singing and percussion
+        kind: genre
+    when: late 1800s
+    text: In the hills of eastern Cuba the two traditions grow into a simple country music.
+    source: [fiu, usc, wikipedia, unesco]
+  then:
+    - when: '1909'
+      text: A new army sends soldiers far from home. It seems that men from the east bring son to Havana this way.
+      source: [fiu, usc]
+    - add:
+        genre: Rumba (Cuban)
+      when: around 1910
+      text: In Havana son meets the rumba and likely takes over its clave, a repeating beat tapped on two sticks.
+      source: [wikipedia, usc]
+    - when: 1920s
+      text: Bands of six players become the usual son band, and radio helps the music grow.
+      source: [wikipedia, usc]
+  result:
+    text: A lead singer and a choir answer each other, over guitar, percussion and the tres, a Cuban kind of guitar.
+    source: [fiu, usc]
+  fact:
+    text: >-
+      People long believed that son was born in the 1500s. In 1971 the researcher Alberto Muguercia showed that this
+      was wrong.
+    source: [fiu]
+  unsettled:
+    text: >-
+      Where it took shape. Many name the eastern hills, while some researchers say that kinds of son were all over the
+      island. Peter Manuel suggests that much of its shape comes from the contradanza, a dance music in Havana.
+    source: [wikipedia]
+  sources:
+    fiu:
+      title: Cristóbal Díaz Ayala's record history, Florida International University
+      url: https://latinpop.fiu.edu/VIII%20El%20son.pdf
+      read: '2026-12-22'
+    usc:
+      title: Music in Global America, online course book
+      url: https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Son_cubano
+      read: '2026-12-22'
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299
+      read: '2026-12-22'

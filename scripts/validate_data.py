@@ -7,7 +7,10 @@ typical_song_forms, and typical_rhythmic_feels entry must name a canonical of th
 (see typical_reference_errors), and every review flag must be one the docs can render (see
 validation_marker_errors), and every parent must name a term of its dimension (see parent_errors), and
 every dance colour must be its own and readable on the dark theme (see dance_colour_errors), and every
-rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors).
+rhythmic feel must be ranked by a tier or a scene (see feel_rank_errors), and every wide tempo band must hold
+the comfortable one (see wide_tempo_errors), and every selection rule must read data that its dance has
+(see selection_rule_errors).
+data/origins.yaml must also name current dances and genres and a source for every text (see _origins.origin_errors).
 
 Runs locally and in CI. Usage: python scripts/validate_data.py
 Requires: pyyaml, jsonschema  (pip install pyyaml jsonschema)
@@ -20,6 +23,8 @@ from pathlib import Path
 from typing import NamedTuple
 
 import yaml
+from _origins import origin_errors
+from _scale_picture import DRAWINGS, FACES, pictogram_fits
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -294,6 +299,53 @@ def feel_rank_errors(terms: list[tuple[str, str, dict]], feel_scenes: dict) -> l
     return errors
 
 
+def wide_tempo_errors(terms: list[tuple[str, str, dict]]) -> list[str]:
+    """Report every wide tempo band that is incomplete or does not reach beyond the comfortable band it surrounds."""
+    errors = []
+    for source, dimension, term in terms:
+        wide = (term.get("tempo_wide_min"), term.get("tempo_wide_max"))
+        if dimension != "dances" or wide == (None, None):
+            continue
+        comfortable = (term.get("tempo_min"), term.get("tempo_max"))
+        where = f"{source}: dance '{term.get('id')}'"
+        if not all(isinstance(bpm, int) for bpm in (*wide, *comfortable)):
+            errors.append(f"{where} needs tempo_min, tempo_max, tempo_wide_min and tempo_wide_max as whole numbers")
+        elif not (wide[0] <= comfortable[0] and comfortable[1] <= wide[1] and wide != comfortable):
+            errors.append(f"{where} wide tempo {wide} must hold the comfortable tempo {comfortable} and reach beyond it")
+    return errors
+
+
+def selection_rule_errors(terms: list[tuple[str, str, dict]], rules: dict, feel_scenes: dict) -> list[str]:
+    """Report every selection rule whose dance does not exist, is a group or retired, or lacks what the rule reads."""
+    dances = {term.get("id"): term for _, dimension, term in terms if dimension == "dances"}
+    anchored = {dance for feel in feel_scenes.values() for dance in feel.get("anchors") or []}
+    feels = {term.get("canonical"): term.get("id") for _, dimension, term in terms if dimension == "rhythmic_feel"}
+    errors = []
+    for dance_id, rule in rules.items():
+        where = f"selection_rules.yaml: '{dance_id}'"
+        dance = dances.get(dance_id)
+        if dance is None or "family" not in dance or dance.get("deprecated"):
+            errors.append(f"{where} is not a current dance with steps of its own")
+            continue
+        read = set(rule.get("helps", []))
+        for step in rule["decides"]:
+            read |= set(step["first_of"]) if isinstance(step, dict) else {step}
+        sources = {"bpm": ("tempo_min", "tempo_min" in dance),
+                   "genre": ("typical_genres", bool(dance.get("typical_genres"))),
+                   "rhythmic_feel": ("anchor in feel_scenes.yaml", dance_id in anchored)}
+        errors += [f"{where} reads {field}, but the dance has no {source}"
+                   for field, (source, present) in sources.items() if field in read and not present]
+        for name in rule.get("rules_out", {}).get("rhythmic_feel", []):
+            if name not in feels:
+                errors.append(f"{where} rules out '{name}', which is not a rhythmic_feel canonical")
+            elif dance_id in (feel_scenes.get(feels[name], {}).get("anchors") or []):
+                errors.append(f"{where} rules out '{name}', a core rhythm of the dance in feel_scenes.yaml")
+        firsts = {step["first_of"][0] if isinstance(step, dict) else step for step in rule["decides"]}
+        if "rules_out" in rule and "rhythmic_feel" in firsts:
+            errors.append(f"{where} rules out rhythms, although its rhythmic_feel already excludes every other rhythm")
+    return errors
+
+
 def _grouping_declaration_errors(source: str, attribute: str, keys: list, labels: dict, terms: list[dict],
                                  exempt: set[str]) -> list[str]:
     """Report a grouping whose keys, labels and term filings disagree.
@@ -353,20 +405,36 @@ def grouping_errors(manifest: dict) -> list[str]:
     return errors
 
 
+# The stored range of each scale kind (spec: Scales); the five anchors are every second value ending at the top.
+SCALE_RANGES = {"unipolar": (1, 10), "bipolar": (1, 9)}
+
+
 def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
-    """Report every field whose `scale` does not describe each step from its constraint's min to its max, in order."""
+    """Report every field whose `scale` does not describe the five anchors of its `scale_kind`, in order,
+    or whose min and max in field-constraints.yaml are not the range of that kind."""
     errors = []
     for field in fields:
         if "scale" not in field:
             continue
-        constraint = constraints.get(field["id"]) or {}
-        if "min" not in constraint or "max" not in constraint:
-            errors.append(f"fields.yaml: '{field['id']}' has a scale but no min and max in field-constraints.yaml")
+        kind = field.get("scale_kind")
+        if kind not in SCALE_RANGES:
+            errors.append(f"fields.yaml: '{field['id']}' has a scale but scale_kind {kind!r} is not one of {sorted(SCALE_RANGES)}")
             continue
-        expected = list(range(constraint["min"], constraint["max"] + 1))
+        constraint = constraints.get(field["id"]) or {}
+        declared = (constraint.get("min"), constraint.get("max"))
+        if declared != SCALE_RANGES[kind]:
+            errors.append(f"field-constraints.yaml: '{field['id']}' is a {kind} scale, so min and max must be "
+                          f"{SCALE_RANGES[kind]}, not {declared}")
+            continue
+        top = SCALE_RANGES[kind][1]
+        expected = list(range(top - 8, top + 1, 2))
+        pictogram = field.get("pictogram") or []
+        if not pictogram_fits(kind, pictogram):
+            allowed = " and ".join(FACES) if kind == "bipolar" else f"one of {', '.join(DRAWINGS)}"
+            errors.append(f"fields.yaml: '{field['id']}' is a {kind} scale, so pictogram must be {allowed}, not {pictogram}")
         described = [step.get("value") for step in field["scale"]]
         if described != expected:
-            errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected {expected}")
+            errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected the anchors {expected}")
     return errors
 
 
@@ -421,16 +489,22 @@ def main():
     errors += parent_errors(vocabulary_terms)
     errors += dance_colour_errors(vocabulary_terms)
     errors += grouping_errors(load_yaml(VOCAB / "manifest.yaml"))
-    errors += feel_rank_errors(vocabulary_terms, load_yaml(VOCAB / "feel_scenes.yaml").get("feels") or {})
+    feel_scenes = load_yaml(VOCAB / "feel_scenes.yaml").get("feels") or {}
+    errors += feel_rank_errors(vocabulary_terms, feel_scenes)
+    errors += wide_tempo_errors(vocabulary_terms)
 
     fields_doc = load_yaml(ROOT / "data" / "fields.yaml")
     invalid_doc = load_yaml(ROOT / "data" / "field-invalid-examples.yaml") or {}
     constraints_doc = load_yaml(ROOT / "data" / "field-constraints.yaml") or {}
+    selection_doc = load_yaml(VOCAB / "selection_rules.yaml") or {}
+    origins_doc = load_yaml(ROOT / "data" / "origins.yaml") or []
 
     targets = [
         (fields_doc, "fields.schema.json"),
         (invalid_doc, "field-invalid-examples.schema.json"),
         (constraints_doc, "field-constraints.schema.json"),
+        (selection_doc, "selection-rules.schema.json"),
+        (origins_doc, "origins.schema.json"),
     ]
     for data, schema_name in targets:
         schema = load_json(ROOT / "schemas" / schema_name)
@@ -438,6 +512,11 @@ def main():
         for err in sorted(validator.iter_errors(data), key=str):
             loc = "/".join(str(p) for p in err.absolute_path) or "(root)"
             errors.append(f"{schema_name} @ {loc}: {err.message}")
+    if Draft202012Validator(load_json(ROOT / "schemas" / "selection-rules.schema.json")).is_valid(selection_doc):
+        errors += selection_rule_errors(vocabulary_terms, selection_doc["rules"], feel_scenes)
+
+    if not any(error.startswith("origins.schema.json") for error in errors):
+        errors += origin_errors(origins_doc, vocabulary_terms, load_yaml(ROOT / "data" / "dance-pages.yaml"))
 
     # Every *.sdvo.yaml in the repo is an INSTANCE of the overlay schema: the shipped example and the
     # legacy-code fragment are what a DJ copies, so a broken one ships the mistake. Also assert the
@@ -445,7 +524,8 @@ def main():
     # persisted-file-formats.md asks for: modeline -> shipped schema -> version).
     overlay_schema = load_json(ROOT / "schemas" / "sdvo.schema.json")
     overlay_validator = Draft202012Validator(overlay_schema)
-    overlays = sorted(ROOT.glob("**/*.sdvo.yaml"))
+    # A folder whose name starts with a dot is not shipped; .claude/worktrees/ holds other checkouts of this repository.
+    overlays = sorted(ROOT.glob("[!.]*/**/*.sdvo.yaml"))
     if not overlays:
         errors.append("no *.sdvo.yaml instances found, the shipped example should be one")
     for path in overlays:
@@ -491,7 +571,7 @@ def main():
     # suite_version MUST equal it (single source of truth, see docs/standard/versioning.md).
     spec_version = fields_doc.get("version")
     for rel in ("vectors/hash.json", "vectors/sync/reconcile.json", "vectors/validation/fields.json",
-                "vectors/reader/unknown-fields.json"):
+                "vectors/reader/unknown-fields.json", "vectors/selection/groups.json"):
         vpath = ROOT / "conformance" / rel
         if vpath.exists():
             sv = load_json(vpath).get("suite_version")

@@ -1,26 +1,38 @@
-# Playback Stop (cue-out) &nbsp;·&nbsp; `playback_stop`
+# Playback Stop (cue-out)
 
-> Cut a fade-out or applause tail so the next track comes in tight.
-
-| | |
-|---|---|
-| **Type** | `int (ms)` · single |
-| **Values** | milliseconds from the file start (absent = play to the end) |
-| **Tag** | `TXXX:SDTS_PLAYBACK_STOP`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4 |
-| **Status** | active · Structure & cueing · SDTS-defined |
+**What it is for:** Cut a fade-out or applause tail so the next track comes in tight.
 
 The point (ms) where playback should stop, the cue-out. Cuts a long fade-out, an applause tail, or hidden-track silence so the next track comes in cleanly. Absent means play to the end. Pairs with playback_start as the portable equivalent of JRiver [Playback Range] / iTunes Stop Time.
 
-**Rules.** positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end. Valid without playback_start.
+## In the tag
 
-**Examples.** ✓ `195000` · `201500`
+<div class="sdts-facts" markdown="1">
 
-**Avoid.**
+- <span>For example</span> <span markdown="span">`195000` · `201500`</span>
+- <span>How many</span> <span markdown="span">one value</span>
+- <span>Stored in</span> <span markdown="span">`TXXX:SDTS_PLAYBACK_STOP`, same `SDTS_` name across ID3 TXXX · Vorbis · MP4</span>
+
+</div>
+
+**Avoid**
+
 - `195`: that's seconds; use ms (`195000`)
 - a value ≤ playback_start: the cue-out must come after the cue-in
 - using it as a resume/bookmark: it's a fixed cue-out, not a moving position
 
-**Related.** [Playback Start (cue-in)](playback_start.md) · [Fade-out](fade_out_duration.md) · [Outro Duration](outro_duration.md)
+<details class="sdts-term" markdown="1">
+<summary>Exact rules, for programmers</summary>
+
+- **Field id:** `playback_stop`
+- **Type:** `int (ms)`
+- **Values:** milliseconds from the file start (absent = play to the end)
+- **Status:** active · Structure & cueing · SDTS-defined
+
+positive integer milliseconds; must be > playback_start and <= track length. Absent = play to the end. Valid without playback_start.
+
+</details>
+
+**Related:** [Playback Start (cue-in)](playback_start.md) · [Fade-out](fade_out_duration.md) · [Outro Duration](outro_duration.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

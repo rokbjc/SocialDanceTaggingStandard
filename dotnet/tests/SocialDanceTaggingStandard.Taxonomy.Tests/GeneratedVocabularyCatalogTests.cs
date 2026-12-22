@@ -62,6 +62,7 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void MoodAttrs_MatchRuntime() => AssertAttrs(Moods.All, Dim("mood"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void RhythmicFeelAttrs_MatchRuntime() => AssertAttrs(RhythmicFeels.All, Dim("rhythmic_feel"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void VocalityAttrs_MatchRuntime() => AssertAttrs(Vocalities.All, Dim("vocality"), x => x.Canonical, (x, t) => x.Check(t));
+    [Fact] public void LeadVocalAttrs_MatchRuntime() => AssertAttrs(LeadVocals.All, Dim("lead_vocal"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void InstrumentationAttrs_MatchRuntime() => AssertAttrs(Instrumentations.All, Dim("instrumentation"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void InstrumentLedAttrs_MatchRuntime() => AssertAttrs(Instruments.All, Dim("instrument"), x => x.Canonical, (x, t) => x.Check(t));
     [Fact] public void RecordingContextAttrs_MatchRuntime() => AssertAttrs(RecordingContexts.All, Dim("recording_context"), x => x.Canonical, (x, t) => x.Check(t));
@@ -78,6 +79,7 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void Moods_MatchRuntime() => AssertCatalog(Moods.All, Dim("mood"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void RhythmicFeels_MatchRuntime() => AssertCatalog(RhythmicFeels.All, Dim("rhythmic_feel"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void Vocalities_MatchRuntime() => AssertCatalog(Vocalities.All, Dim("vocality"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
+    [Fact] public void LeadVocals_MatchRuntime() => AssertCatalog(LeadVocals.All, Dim("lead_vocal"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void Instrumentations_MatchRuntime() => AssertCatalog(Instrumentations.All, Dim("instrumentation"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void Instruments_MatchRuntime() => AssertCatalog(Instruments.All, Dim("instrument"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void RecordingContexts_MatchRuntime() => AssertCatalog(RecordingContexts.All, Dim("recording_context"), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
@@ -91,18 +93,17 @@ public sealed class GeneratedVocabularyCatalogTests
     [Fact] public void BallroomDances_MatchRuntime() => AssertCatalog(Dances.Ballroom.All, PackDances(PackIds.Ballroom), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
     [Fact] public void StreetLatinDances_MatchRuntime() => AssertCatalog(Dances.StreetLatin.All, PackDances(PackIds.StreetLatin), x => (x.Code.Value, x.Canonical, x.Aliases, x.Description));
 
-    // The widened mood axes: every catalog mood carries a 1–10 energy×valence coordinate and the level
-    // type orders ordinally. Guards the range + type contract only: placement is hand-owned and free to
-    // re-tune (a moved value stays in range), so this deliberately does NOT lock specific coordinates.
+    // Guards the range + type contract only: placement is hand-owned and free to re-tune (a moved value
+    // stays in range), so this deliberately does NOT lock specific coordinates.
     [Fact]
-    public void Moods_carry_ordinal_1to10_coordinates()
+    public void Moods_carry_energy_1to10_and_valence_1to9_coordinates()
     {
         foreach (var m in Moods.All)
         {
             Assert.NotNull(m.Energy);
             Assert.NotNull(m.Valence);
-            Assert.InRange(m.Energy!.Value.Value, 1, 10);
-            Assert.InRange(m.Valence!.Value.Value, 1, 10);
+            Assert.InRange(m.Energy!.Value.Value, 1, ScaleKind.Unipolar.MaxValue);
+            Assert.InRange(m.Valence!.Value.Value, 1, ScaleKind.Bipolar.MaxValue);
         }
 
         Assert.True(new EnergyLevel(3).CompareTo(new EnergyLevel(7)) < 0);

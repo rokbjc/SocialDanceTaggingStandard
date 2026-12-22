@@ -1,6 +1,8 @@
 using System.Reflection;
+using SocialDanceTaggingStandard.Containers;
 using SocialDanceTaggingStandard.Id3;
 using SocialDanceTaggingStandard.Mp4;
+using SocialDanceTaggingStandard.Sync;
 using SocialDanceTaggingStandard.TestKit;
 using Xunit;
 
@@ -110,7 +112,6 @@ public sealed class Mp4FileTests : IDisposable
         [
             Cover,
             SyntheticMp4.Freeform("com.serato.dj", "SDTS_DANCES", "other mean"),
-            SyntheticMp4.Freeform(Mean, "sdts_dances", "other case"),
             SyntheticMp4.Freeform(Mean, "BARCODE", "1", "2"),
             SyntheticMp4.Text("©day", "1938-05-01"),
             SyntheticMp4.Box("trkn", [SyntheticMp4.Data(0, [0, 0, 0, 3, 0, 9, 0, 0])]),
@@ -236,15 +237,56 @@ public sealed class Mp4FileTests : IDisposable
     }
 
     [Fact]
-    public void FragmentedFile_IsReadable_ButRefusesToSave()
+    public void IsFragmented_IsTrue_ForAFileWithAMovieFragment()
     {
-        SyntheticMp4.Write(_file, [SyntheticMp4.UserData(SyntheticMp4.Freeform(Mean, "SDTS_DANCES", "Balboa"))], [], [SyntheticMp4.Empty("moof")]);
-        byte[] before = File.ReadAllBytes(_file.FullName);
-        using SdtsFile sdts = SdtsFile.OpenMp4(_file);
+        SyntheticMp4.Write(_file, [SyntheticMp4.UserData()], [], [SyntheticMp4.Empty("moof")]);
 
-        Assert.Equal(["Balboa"], sdts.Dances);
-        Assert.Throws<NotSupportedException>(sdts.Save);
-        Assert.Equal(before, File.ReadAllBytes(_file.FullName));
+        using var mp4 = new Mp4File(_file);
+
+        Assert.True(mp4.IsFragmented);
+    }
+
+    [Fact]
+    public void IsFragmented_IsFalse_ForAPlainFile_BeforeAndAfterSave()
+    {
+        SyntheticMp4.Write(_file);
+        using var mp4 = new Mp4File(_file);
+
+        Assert.False(mp4.IsFragmented);
+        mp4.Title = "Saved";
+        mp4.Save();
+        Assert.False(mp4.IsFragmented);
+    }
+
+    [Fact]
+    public void UserTextKeys_ListTheFreeformAtoms_InFileOrder()
+    {
+        SyntheticMp4.Write(_file,
+            SyntheticMp4.Freeform(Mean, "ZETA", "1"),
+            SyntheticMp4.Text("©nam", "Title"),
+            SyntheticMp4.Freeform(Mean, "CUSTOM8", "Live"),
+            SyntheticMp4.Freeform("com.example", "OTHER", "x"),
+            SyntheticMp4.Freeform(Mean, "ALPHA", "2"),
+            SyntheticMp4.Freeform(Mean, "ZETA", "3"));
+
+        using var mp4 = new Mp4File(_file);
+        var keyed = Assert.IsAssignableFrom<ISdtsKeyedSource>(mp4.UserText);
+
+        Assert.Equal(["ZETA", "CUSTOM8", "ALPHA"], keyed.Keys.Select(key => key.Value));
+        Assert.All(keyed.Keys, key => Assert.True(keyed.Contains(key)));
+    }
+
+    [Fact]
+    public void UserTextKeys_FollowEdits_ANewKeyComingLast()
+    {
+        SyntheticMp4.Write(_file, SyntheticMp4.Freeform(Mean, "ZETA", "1"), SyntheticMp4.Freeform(Mean, "ALPHA", "2"));
+        using var mp4 = new Mp4File(_file);
+        var keyed = (ISdtsKeyedSource)mp4.UserText;
+
+        keyed.Remove(new TagKey("ZETA"));
+        keyed.Set(new TagKey("NEW"), "3");
+
+        Assert.Equal(["ALPHA", "NEW"], keyed.Keys.Select(key => key.Value));
     }
 
     [Fact]
@@ -267,7 +309,8 @@ public sealed class Mp4FileTests : IDisposable
         SyntheticMp4.Write(_file);
         using var file = new Mp4File(_file);
 
-        Assert.Throws<NotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
+        var refusal = Assert.Throws<SdtsFieldNotSupportedException>(() => file.Comments.Set(new TagKey("Songs-DB_Custom3"), "x"));
+        Assert.Equal(RefusalReason.KeyNotRepresentable, refusal.Reason);
         Assert.Throws<ArgumentOutOfRangeException>(() => file.Bpm = ushort.MaxValue + 1);
         Assert.Null(file.Comments.Get(new TagKey("Songs-DB_Custom3")));
     }

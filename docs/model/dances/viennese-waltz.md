@@ -1,8 +1,18 @@
 # Viennese Waltz
 
-The fast waltz, known from the balls of Vienna. Couples turn almost without a break while they travel around the room. Wikipedia: [Viennese waltz](https://en.wikipedia.org/wiki/Viennese_waltz).
+A fast waltz for couples. They turn almost without a break while they travel around the room. Wikipedia: [Viennese waltz](https://en.wikipedia.org/wiki/Viennese_waltz).
 
-⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom.md#expert-review-pending)
+⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
+
+<div class="sdts-videos" markdown="1">
+<div class="sdts-facts" markdown="1">
+
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
+- <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
+- <span>In the tag</span> <span markdown="span">`Viennese Waltz`</span>
+
+</div>
+</div>
 
 ## What to listen for
 
@@ -14,7 +24,7 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
 
 -   **Twice the speed of a slow waltz**
 
-    About 180 beats go by in a minute. The couple has no time to stop between one turn and the next.
+    The couple has no time to stop between one turn and the next.
 
 -   **A quiet opening**
 
@@ -26,7 +36,31 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
 
 </div>
 
-## How fast
+## How it came about
+
+Austria
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Ländler</span> <span class="sdts-recipe__outside">Older spinning folk dances</span> **?**<br>Country dances in which couples turn round and round.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1700s</span><br>The waltz pushes the minuet, a formal older dance, off the dance floor.</span>
+- **Mix** <span><span class="sdts-recipe__when">1814 and 1815</span><br>Europe's leaders meet in Vienna and many balls are held. From there the waltz wins over the world.</span>
+- **Add** <span><span class="sdts-recipe__outside">Joseph Lanner and Johann Strauss</span> <span class="sdts-recipe__when">after 1815</span><br>These band leaders give the waltz a Viennese style. Dancers stop hopping and glide in circles.</span>
+- **Result** <span><span class="sdts-recipe__result">Viennese Waltz</span><br>A fast waltz in which the couple keeps turning, to the right or to the left.</span>
+
+</div>
+
+**Did you know?** The ballroom teachers of the Imperial Society of Teachers of Dancing in England fully accepted it only in 2010.
+
+**Not settled:** Whether it grew out of the Ländler. Some say so, but newer research sees the two as siblings that grew side by side. Some authors also point to the volta, a couple dance of the 1500s.
+
+<small>Sources: [Habsburg history website](https://habsburger.net/en/chapter/viennese-waltz) · [Berliner Philharmoniker](https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz) · [National Geographic](https://www.nationalgeographic.com/history/history-magazine/article/history-waltz-dance-vienna) · [Imperial Society of Teachers of Dancing](https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom)</small>
+
+## How to choose a song
+
+- **Tempo decides.** 174 to 180 beats a minute in competitions. The dance also works from 150 to 190.
+- **Rhythm must fit too.** [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.").
+- **Genre is open.** This standard names no genre for this dance yet.
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Vals, the numbers are those on a social floor.
 
@@ -37,9 +71,9 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:21.4%"></span></span> <span>180–240</span>
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
 
-</div>
+<div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
-## Which music
+</div>
 
 A recording that shows what dancers look for:
 
@@ -52,6 +86,6 @@ A recording that shows what dancers look for:
 
 ## In the tag
 
-Write `Viennese Waltz` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Viennese` or `Quick Waltz`. See it in the [list of dances](../../model/vocabulary/dances/ballroom.md#dance-viennese-waltz).
+Write `Viennese Waltz` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Viennese` or `Quick Waltz`. See it in the [list of dances](../../model/vocabulary/dances/ballroom/index.md#dance-viennese-waltz).
 
 <!-- Generated by scripts/gen_dance_pages.py; its first lines list the sources. -->

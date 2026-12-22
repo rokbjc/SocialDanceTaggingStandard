@@ -56,24 +56,47 @@ public sealed class FieldCatalogTests
         => Assert.Null(FieldCatalog.For(new FieldId(fieldId))!.BackingDimension);
 
     [Theory]
-    [InlineData("energy")]
-    [InlineData("valence")]
-    [InlineData("danceability")]
-    public void Scale_DescribesEveryStepFrom1To10(string fieldId)
+    [InlineData("energy", ScaleKind.Unipolar, new[] { 2, 4, 6, 8, 10 })]
+    [InlineData("danceability", ScaleKind.Unipolar, new[] { 2, 4, 6, 8, 10 })]
+    [InlineData("valence", ScaleKind.Bipolar, new[] { 1, 3, 5, 7, 9 })]
+    public void Scale_DescribesFiveDistinctAnchorsOfItsKind(string fieldId, ScaleKind kind, int[] anchors)
     {
         var field = FieldCatalog.For(new FieldId(fieldId))!;
 
-        Assert.Equal(Enumerable.Range(1, 10), field.Scale.Select(step => step.Value));
-        Assert.Equal(10, field.Scale.Select(step => step.Description).Distinct().Count());
+        Assert.Equal(kind, field.ScaleKind);
+        Assert.Equal(anchors, field.Scale.Select(step => step.Value));
+        Assert.Equal(5, field.Scale.Select(step => step.Description).Distinct().Count());
         Assert.False(string.IsNullOrWhiteSpace(field.ScaleNote));
     }
 
-    [Fact]
-    public void Scale_IsEmpty_ForAFieldWithoutStepDescriptions()
+    [Theory]
+    [InlineData("bpm")]     // a number, not a judgement
+    [InlineData("rating")]  // stars, but stored in its standard frames (POPM, rate, RATING), not as 1 to 10
+    public void Scale_IsEmpty_ForAFieldWithoutAnSdtsScale(string fieldId)
     {
-        var bpm = FieldCatalog.For(FieldIds.Bpm)!;
+        var field = FieldCatalog.For(new FieldId(fieldId))!;
 
-        Assert.Empty(bpm.Scale);
-        Assert.Null(bpm.ScaleNote);
+        Assert.Null(field.ScaleKind);
+        Assert.Empty(field.Scale);
+        Assert.Null(field.ScaleNote);
     }
+
+    [Theory]
+    [InlineData(ScaleKind.Unipolar, 1, 0.5)]
+    [InlineData(ScaleKind.Unipolar, 7, 3.5)]
+    [InlineData(ScaleKind.Unipolar, 10, 5.0)]
+    [InlineData(ScaleKind.Bipolar, 1, -2.0)]
+    [InlineData(ScaleKind.Bipolar, 4, -0.5)]
+    [InlineData(ScaleKind.Bipolar, 5, 0.0)]
+    [InlineData(ScaleKind.Bipolar, 9, 2.0)]
+    public void Position_FollowsTheFixedRuleOfItsKind(ScaleKind kind, int value, double expected)
+        => Assert.Equal(expected, kind.Position(value));
+
+    [Theory]
+    [InlineData(ScaleKind.Unipolar, 0)]
+    [InlineData(ScaleKind.Unipolar, 11)]
+    [InlineData(ScaleKind.Bipolar, 0)]
+    [InlineData(ScaleKind.Bipolar, 10)]
+    public void Position_RejectsAValueOutsideTheStoredRange(ScaleKind kind, int value)
+        => Assert.Throws<ArgumentOutOfRangeException>(() => kind.Position(value));
 }

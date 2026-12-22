@@ -24,7 +24,7 @@ internal static class MergeGuardedByGates
         });
         var youtube = new Copy("YtMusic.mp3", 128, new Dictionary<string, string?>(StringComparer.Ordinal)
         {
-            ["SDTS_DANCES"] = "#LH; Bal",       // richer, but in shorthand
+            ["SDTS_DANCES"] = "LH; Bal",       // richer, but in shorthand
             ["SDTS_THEME"] = "Late Night",      // the primary is missing this
         });
 

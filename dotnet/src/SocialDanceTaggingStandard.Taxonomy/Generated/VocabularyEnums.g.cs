@@ -258,6 +258,8 @@ public enum DanceTradition
     WestCoastSwing,
     /// <summary><c>disco</c></summary>
     Disco,
+    /// <summary><c>country-western</c></summary>
+    CountryWestern,
 }
 
 /// <summary>YAML-token round-trip for <see cref="DanceTradition"/>.</summary>
@@ -276,6 +278,7 @@ public static class DanceTraditionTokens
         DanceTradition.SwingVernacular => "swing-vernacular",
         DanceTradition.WestCoastSwing => "west-coast-swing",
         DanceTradition.Disco => "disco",
+        DanceTradition.CountryWestern => "country-western",
         _ => throw new System.ArgumentOutOfRangeException(nameof(value)),
     };
 
@@ -292,11 +295,12 @@ public static class DanceTraditionTokens
         "swing-vernacular" => DanceTradition.SwingVernacular,
         "west-coast-swing" => DanceTradition.WestCoastSwing,
         "disco" => DanceTradition.Disco,
+        "country-western" => DanceTradition.CountryWestern,
         _ => null,
     };
 }
 
-/// <summary>An ordinal <c>energy</c> level 1–10 (data/vocabulary/), arousal / activation (1 = lowest, 10 = highest). Its own
+/// <summary>An ordinal <c>energy</c> level 1–10 (data/vocabulary/), 1 = lowest arousal, 10 = highest. Its own
 /// type so a EnergyLevel is never assignable where another axis level is expected (CLAUDE.md guideline 1).</summary>
 public readonly record struct EnergyLevel(int Value) : System.IComparable<EnergyLevel>
 {
@@ -306,7 +310,7 @@ public readonly record struct EnergyLevel(int Value) : System.IComparable<Energy
     public override string ToString() => Value.ToString(System.Globalization.CultureInfo.InvariantCulture);
 }
 
-/// <summary>An ordinal <c>valence</c> level 1–10 (data/vocabulary/), musical brightness (1 = darkest, 10 = brightest). Its own
+/// <summary>An ordinal <c>valence</c> level 1–9 (data/vocabulary/), 1 = darkest, 5 = neutral, 9 = brightest. Its own
 /// type so a ValenceLevel is never assignable where another axis level is expected (CLAUDE.md guideline 1).</summary>
 public readonly record struct ValenceLevel(int Value) : System.IComparable<ValenceLevel>
 {

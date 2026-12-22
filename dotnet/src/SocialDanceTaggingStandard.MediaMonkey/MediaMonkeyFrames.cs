@@ -8,7 +8,7 @@ namespace SocialDanceTaggingStandard.MediaMonkey;
 /// the legacy MediaMonkey <c>COMM:"Songs-DB_*"</c> frames that hold them on existing files.
 /// <para>
 /// Frame names are frozen identities; this is a <b>key map only</b>. There is deliberately
-/// <b>no value translation</b>: mapping, say, <c>#LH</c> ⇄
+/// <b>no value translation</b>: mapping, say, <c>LH</c> ⇄
 /// <c>Lindy Hop</c> is the taxonomy layer's job, not this key map's, so the bridge moves raw strings verbatim
 /// (<see cref="IdentityValueTranslator"/>).
 /// </para>

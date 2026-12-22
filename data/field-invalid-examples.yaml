@@ -5,11 +5,11 @@
 
 # --- Taxonomy core (A) ---
 dance:
-  - "`#LH` as the STORED value: the canonical form is the name `Lindy Hop`; `#LH` is an alias (genre model)"
+  - "`#LH` as the STORED value: the canonical form is the name `Lindy Hop`; `#LH` is one DJ's shorthand and resolves only where a personal vocabulary adds it"
   - "`Lindy Hop, Balboa`: wrong delimiter; multi-value uses `; ` → `Lindy Hop; Balboa`"
   - "a name that is neither a catalog Dance Style canonical name nor an alias of one"
   - "`Blues:traditional`, the purity grade is `core`/`edge`/`fusion`, not free-text"
-  - "migrating a `#`-code by just dropping the `#`: the two namespaces are NOT parallel: `#SLS` is an alias of **Salsa**, while bare `SLS` is the display code of **St. Louis Shag**. Resolve through the vocabulary; never rewrite the token by hand"
+  - "migrating a `#`-code by just dropping the `#`: the two namespaces are NOT parallel: in the old personal codes `#SLS` was **Salsa**, while bare `SLS` is the display code of **St. Louis Shag**. Resolve through the vocabulary; never rewrite the token by hand"
   - "purity stored in a separate field: it rides INLINE on the dance name (`Blues:fusion`), because purity is per-(track×dance)"
 genre:
   - "`Swing/Big Band`: use `; ` not `/` → `Swing; Big Band`"
@@ -20,9 +20,14 @@ mood:
   - "`Joyful/Hot`: use `; ` → `Joyful; Hot`"
   - "writing it to `TXXX:MOOD` instead of `TMOO`, that shadows the real standard frame"
 vocality:
-  - "`Instrumental; Male`: single-valued; pick the one dominant vocality"
-  - "`(vm)`: legacy comment form; it resolves to `Male`, don't store the raw token"
-  - "`Vocals`, not canonical; use `Vocal` as the generic fallback"
+  - "`Instrumental; Vocal`: single-valued; pick the one that holds for most of the track"
+  - "`Male`: who sings is `lead_vocal`; write `Vocal` here and `Male` there"
+  - "`Vocals`, not canonical; use `Vocal`"
+lead_vocal:
+  - "`Male; Female`: single-valued; two equal leads are `Duet`"
+  - "`Group` for one lead with backing singers: the lead decides, e.g. `Female`"
+  - "`Ella Fitzgerald`: a singer's name is a credit (TMCL), not a lead-vocal category"
+  - "any value on an instrumental track: leave the field absent"
 rhythmic_feel:
   - "`Swing`: too vague; use a catalog feel like `Jazz Swing 8ths`"
   - "`Jazz Swing 8ths; Shuffle`: single-valued; one primary feel"
@@ -73,14 +78,14 @@ sdts_version:
 
 # --- Tempo & structure ---
 energy:
-  - "`0` or `11`: out of range; energy is 1–10"
+  - "`0` or `11`: out of range; energy is 1 to 10, and an absent tag means unknown"
   - "`200`: don't copy POPM's 0–255 byte; store the plain integer"
   - "`high`: it's a number; the qualitative axis lives in mood"
 valence:
-  - "`0` or `11`: out of range; valence is 1–10"
+  - "`0` or `10`: out of range; valence is 1 to 9 with 5 neutral (a 10 from before spec 0.3.0 means 9)"
   - "`bright`: it's a number; the named affect lives in mood"
   - "a low number to mean 'a weak track': valence is dark↔bright, not bad↔good; quality is `rating`"
-  - "`8` copied from the mood's own valence: the field is the TRACK's coordinate, not a mood echo"
+  - "`7` copied from the mood's own valence: the field is the TRACK's coordinate, not a mood echo"
 tempo_stability:
   - "`fast`: that's a speed (a 'Tempo' false friend), not stability; use `stable`/`drift`/…"
   - "`stable; drift`: single-valued"
@@ -127,9 +132,10 @@ routine:
   - "`Shim Sham:primary`, the tier is one of original, alternative and experimental"
   - "`#ShimSham`: that's the dance tag in SDTS_DANCES; this field declares THE recording (`Shim Sham:original`)"
 danceability:
-  - "`0` or `11`: out of range; 1–10"
+  - "`0` or `11`: out of range; 1 to 10, and an absent tag means unknown"
   - "`200`: a plain integer, not a POPM byte"
   - "`danceable`: it's a number, not a word"
+  - "a high number for a floor-filler full of breaks: danceability rates how predictable the beat and phrase are; floor pull is `rating`"
 # --- Proposed: content & provenance ---
 original_title:
   - "the same string as TIT2: leave it EMPTY when this recording IS the work; a consumer falls back to TIT2"

@@ -11,10 +11,10 @@ cd dotnet && dotnet build SocialDanceTaggingStandard.slnx -c Release   # release
 cd dotnet && dotnet test SocialDanceTaggingStandard.slnx
 dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes
 python scripts/validate_data.py                  # data/ against schemas/ + vocabulary cross-checks
-python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/
-python scripts/gen_vocab_docs.py                 # data/vocabulary/ -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
+python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/ + docs/images/scales/ + docs/images/one-field.svg
+python scripts/gen_vocab_docs.py                 # data/vocabulary/ + origins.yaml -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
 python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
-python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + example tracks + vocabulary -> docs/model/dances/
+python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + dance-evenings.yaml + origins.yaml + example tracks + vocabulary -> docs/model/dances/
 python scripts/gen_feel_pages.py                # data/feel-pages.yaml + vocabulary -> docs/model/feels/ + docs/images/feels/
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
@@ -41,20 +41,22 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 |---|---|
 | `data/fields.yaml` | field registry: schema, bindings, field `status`, spec `version` |
 | `data/vocabulary/` | hand-maintained values: `core/` = music dimensions, `packs/<name>/` = dances of one family, `manifest.yaml` = index. Rules: `data/vocabulary/README.md` |
+| `data/dance-evenings.yaml` | at which kinds of event a dance is danced, with a source for each; informative. Rules: the head of the file |
+| `data/origins.yaml` | how a dance or a genre came about, with sources; informative. Rules: the head of the file, `schemas/origins.schema.json`, `scripts/_origins.py` |
 | `docs/standard/spec.md` | the spec; normative rules are in §Conformance |
-| `requirements/` | `standard.md` (STD-*), `library.md` (LIB-* and the v1.0 checklist) |
+| `requirements/` | `standard.md` (STD-*), `library.md` (LIB-* and the public-release checklist) |
 | `conformance/vectors/` | language-neutral vectors that the .NET tests reproduce |
 | `schemas/` | JSON Schemas for the data, overlay and profile files |
 | `scripts/` | Python generators and `validate_data.py` |
-| `dotnet/src/SocialDanceTaggingStandard` | `SocialDanceTaggingStandard`: format-neutral model, `Sync/` mirror engine, `Validation/`, `Gates/`. No container dependency, no YAML dependency |
+| `dotnet/src/SocialDanceTaggingStandard` | `SocialDanceTaggingStandard`: format-neutral model, `Containers/` container contract (`ISdtsContainer`, the `SdtsFile` gateway, `SourceKey`, `FieldSources`), `Sync/` mirror engine, `Validation/`, `Gates/`. No container dependency, no YAML dependency |
 | `dotnet/src/SocialDanceTaggingStandard.Taxonomy` | `SocialDanceTaggingStandard.Taxonomy`: compiled-in baseline vocabulary, alias and value resolution, overlays and profiles, path ingest. The only package that references YamlDotNet |
-| `dotnet/src/SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3`: ID3v2.4 binding over TagLibSharp. `SdtsFile` is the consumer gateway and exposes no TagLib type |
+| `dotnet/src/SocialDanceTaggingStandard.Id3` | `SocialDanceTaggingStandard.Id3`: ID3v2.4 binding over TagLibSharp (`Id3File`, `SdtsFile.OpenId3`); the `SdtsFile` gateway exposes no TagLib type, while `Id3File.Tag`, the constructors of `Id3Tag`, `Id3CommentSource` and `Id3UserTextSource` and the extension blocks over TagLib types (`Id3TaxonomyExtensions`, `LegacyId3TextExtensions`, `MusicianCreditSaveExtensions`) do; `Id3Tag` edits ID3 frames without TagLib types; `WavFile` and `AiffFile` open WAV and AIFF read-only through their ID3 chunk |
 | `dotnet/src/SocialDanceTaggingStandard.Mp4` | `SocialDanceTaggingStandard.Mp4`: MP4 binding over TagLibSharp (`Mp4File`, `SdtsFile.OpenMp4`) |
 | `dotnet/src/SocialDanceTaggingStandard.Vorbis` | `SocialDanceTaggingStandard.Vorbis`: Vorbis comment binding over TagLibSharp for `.opus`, `.ogg` and `.flac` (`OggFile`, `FlacFile`, `SdtsFile.OpenOgg`, `SdtsFile.OpenFlac`) |
-| `dotnet/src/SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files`: opens a file by its extension (`SdtsFile.Open`, `AudioFileFormats`, extensible with a consumer's formats and record type). The only package that references all bindings |
+| `dotnet/src/SocialDanceTaggingStandard.Files` | `SocialDanceTaggingStandard.Files`: opens a file by its extension (`SdtsFile.Open`, `AudioFileFormats`, extensible with a consumer's read-write or read-only formats and record type; `Load` returns an `AudioOpenResult` within a parse budget), and `SdtsAudioDigest`. The only package that references all bindings |
 | `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` | `SocialDanceTaggingStandard.MediaMonkey`: mirror of SDTS fields to MediaMonkey's columns (`COMM:Songs-DB_*` in MP3, `CUSTOMn` and `OCCASION` in MP4, Ogg and FLAC) |
-| `dotnet/src/Shared` | internal helpers compiled into `.Mp4` and `.Vorbis`, `MultiValueText.cs` also into `.Id3`; not a project |
-| `dotnet/tests` | xUnit test projects and `SocialDanceTaggingStandard.TestKit` |
+| `dotnet/src/Shared` | internal helpers compiled into `.Mp4` and `.Vorbis`, the files listed in `SocialDanceTaggingStandard.Id3.csproj` also into `.Id3`, and `MultiValueText.cs` also into the core, so it must stay free of TagLib; not a project |
+| `dotnet/tests` | xUnit test projects and `SocialDanceTaggingStandard.TestKit`; `SocialDanceTaggingStandard.ConsumerTests` has no TagLibSharp reference, so what compiles there needs no TagLib type; `SocialDanceTaggingStandard.ContainerOnlyTests` references only the core, `.Files` and `.MediaMonkey`, and a metadata scan proves it names no `.Id3`, `.Mp4` or `.Vorbis` type |
 | `dotnet/samples` | `SocialDanceTaggingStandard.Samples` (usage scenarios), `SocialDanceTaggingStandard.ConsumerProbe` (compiles only if a consumer needs no TagLib type) |
 
 A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manifest.yaml`.
@@ -116,7 +118,6 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 
 ## Deviations from common defaults
 
-- The packages target `net8.0`: they are public libraries and `net8.0` reaches the most consumers.
-  `LangVersion` stays `14.0`.
+- `LangVersion` stays `14.0`: the repository builds with the .NET 10 SDK, and C# 15 needs the .NET 11 SDK.
 - The tests use plain xUnit `Assert` and no assertion library, to keep the repository free of an extra test
   dependency.
