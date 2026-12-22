@@ -24,6 +24,8 @@ All notable changes are documented here. Format follows
 ### Security
 - `SocialDanceTaggingStandard.Taxonomy` uses YamlDotNet 18.1.2: in 18.1.0 a crafted YAML file could end the program
   (GHSA-r5w3-c3gf-w53h).
+- A personal vocabulary file with a list or a map as a key is refused with `SdtsVocabularyException`; before, the key was
+  read as meaningless text.
 
 ### Fixed
 - The C# examples in the documentation compile again: they pass `PackIds` and `DimensionIds` instead of strings.

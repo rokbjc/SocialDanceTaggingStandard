@@ -1011,7 +1011,9 @@ public sealed class SocialDanceVocabulary
         {
             foreach (var kv in dict)
             {
-                result[Convert.ToString(kv.Key, CultureInfo.InvariantCulture) ?? string.Empty] = kv.Value;
+                var key = kv.Key as string
+                    ?? throw new SdtsVocabularyException("A key in the vocabulary document is a list or a map; a key must be text.");
+                result[key] = kv.Value;
             }
         }
         return result;

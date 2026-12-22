@@ -36,6 +36,27 @@ public sealed class VocabularyErrorContractTests
         }
     }
 
+    // A YamlDotNet below 18.1.2 ends the whole test host here instead of failing the test.
+    [Theory]
+    [InlineData("? &loop [*loop]\n: x\n")]
+    [InlineData("add_aliases:\n  mood:\n    ? &loop [*loop]\n    : [Sunshiney]\n")]
+    public void Load_KeyThatContainsItself_ThrowsTranslatedException(string yaml)
+    {
+        Assert.Throws<SdtsVocabularyException>(() => SocialDanceVocabulary.LoadOverlay(new StringReader(yaml)));
+        Assert.Throws<SdtsVocabularyException>(() => SocialDanceVocabulary.LoadProfile(new StringReader(yaml)));
+        Assert.False(SocialDanceVocabulary.TryLoadOverlay(new StringReader(yaml), out _));
+    }
+
+    [Theory]
+    [InlineData("add_aliases: &loop\n  mood: *loop\n")]
+    [InlineData("add_terms:\n  mood: &loop\n    - *loop\n")]
+    [InlineData("add_terms:\n  mood:\n    - &loop\n      canonical: Sunshiney\n      display: *loop\n")]
+    public void Load_AliasToItsOwnParent_Returns(string yaml)
+    {
+        Assert.NotNull(SocialDanceVocabulary.LoadOverlay(new StringReader(yaml)));
+        Assert.NotNull(SocialDanceVocabulary.LoadProfile(new StringReader(yaml)));
+    }
+
     [Fact]
     public void LoadOverlay_MissingFile_LeavesIoErrorRaw()
     {
