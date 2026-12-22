@@ -428,6 +428,24 @@
       "dance": "tap-dance",
       "tags": {"bpm":115,"genre":["Folk"],"rhythmic_feel":"Two-Beat"},
       "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a country waltz at the tempo of the dance",
+      "dance": "triple-two-step",
+      "tags": {"bpm":155,"genre":["Country"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a jazz waltz",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Hot Jazz"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a rag at the tempo of the dance",
+      "dance": "one-step",
+      "tags": {"bpm":120,"genre":["Ragtime"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
     }
   ]
 }

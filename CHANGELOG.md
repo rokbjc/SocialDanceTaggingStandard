@@ -21,6 +21,7 @@ All notable changes are documented here. Format follows
 
 ### Fixed
 - The dance Son Cubano lists the genre Son Cubano among its typical genres.
+- Charleston, Boogie Woogie and Triple Two-Step have their `meter`, 4/4.
 - Laminu, Slow Balboa, Country Two-Step, Country Waltz and Chicago Triple have their core rhythmic feels. The list of feels no longer says
   that no dance uses `Two-step` and `Western Swing Shuffle`.
 - The description of Country Cha-Cha no longer claims a straight backbeat, for which no source was found.

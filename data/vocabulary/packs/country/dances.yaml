@@ -72,6 +72,8 @@ values:
     sheet), read here as half count, because UCWDC lists 'She Ain't In It' (Jon Pardi) at 83 and songbpm.com gives the record
     93. Wikipedia says the dance is usually danced to slower music than the Two-Step. No social teacher or DJ source was
     found.
+  # https://ucwdc.org/wp-content/uploads/2026/08/Standards-for-Partner-Dance.pdf
+  meter: 4/4
   typical_genres:
   - Country
   description: 'The UCWDC two-step for slower country songs: the two slow walks of the two-step become triple steps (1 and

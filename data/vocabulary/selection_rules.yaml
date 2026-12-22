@@ -44,6 +44,9 @@ rules:
     helps: [genre]
   boogie-woogie-dance:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   rockabilly-jive:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
   solo-jazz:
@@ -51,6 +54,9 @@ rules:
     helps: [genre]
   charleston:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   tap-dance:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
   electro-swing-dance:
@@ -187,6 +193,9 @@ rules:
     helps: [genre]
   triple-two-step:
     decides: [bpm, genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   country-waltz:
     decides: [bpm, rhythmic_feel, genre]
   country-cha-cha:

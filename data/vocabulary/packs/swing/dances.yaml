@@ -237,6 +237,9 @@ values:
   tempo_note: 'Estimate: no social range was found. Swiss sport office BASPO advises 104-152 BPM for schools. Dutch
     Boogie Association contests (bars x 4): slow 108-120, recreational fast 160-168, main class fast 184-192. Band 120-180,
     with the top just below main class contest speed.'
+  # https://www.soundbrenner.com/blogs/articles/boogie-woogie
+  # https://en.wikipedia.org/wiki/Boogie-woogie
+  meter: 4/4
   typical_genres:
   - Boogie Woogie
   - Jump Blues
@@ -311,6 +314,9 @@ values:
   tempo_note: Estimate for social dancing, in beats per minute. Danza Academy's table gives 140-200 and LODance gives
     180-220. ISTD, as cited by LODance, gives 120-160 for Charleston and 160-260 for Lindy Charleston. Wikipedia puts
     solo 1920s Charleston above 200, without a source.
+  # https://www.dancetime.com/?p=2527
+  # https://extrachill.com/?p=14071
+  meter: 4/4
   typical_genres:
   - Hot Jazz
   - Stride Piano
