@@ -274,7 +274,7 @@
 - dance: Electro Swing
   intro: >-
     A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle
-    and hip hop moves. There is no fixed basic step.
+    and other street dance moves. There is no fixed basic step.
   beside: [Charleston, Solo Jazz, Lindy Hop]
   videos:
     modern:
@@ -296,9 +296,7 @@
 
 - dance: Blues
   intro: >-
-    A family of African American dances that grew up with blues music in juke joints, at house parties and in
-    ballrooms. Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed
-    pattern.
+    Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern.
   beside: [Slow Drag, West Coast Swing, Lindy Hop]
   videos:
     authentic:
@@ -327,8 +325,7 @@
 
 - dance: Slow Drag
   intro: >-
-    The oldest blues dance for couples that we know of, from the juke joints of the American South. Partners hold each
-    other close, shift their weight slowly and let their feet drag over the floor.
+    Partners hold each other close, shift their weight slowly and let their feet drag over the floor.
   beside: [Blues, West Coast Swing, Lindy Hop]
   videos:
     modern:
@@ -350,8 +347,7 @@
 
 - dance: Struttin'
   intro: >-
-    A blues dance from the small bars of Beale Street in Memphis, danced there from the 1930s to the 1950s. Partners
-    lean towards each other in a close hold, step on every beat, and each plays with their own footwork.
+    Partners lean towards each other in a close hold, step on every beat, and each plays with their own footwork.
   beside: []
   videos:
     modern:
@@ -373,8 +369,7 @@
 
 - dance: Savoy Walk
   intro: >-
-    A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the room in a mix of slow and quick
-    steps, then breaks the walk with turns and dips.
+    A slow dance to blues. The couple walks in a mix of slow and quick steps, then breaks the walk with turns and lifts.
   beside: []
   videos:
     modern:
@@ -396,8 +391,8 @@
 
 - dance: Texas Shuffle
   intro: >-
-    A blues dance that began in California, where musicians from Texas had moved in the 1940s. The couple moves back
-    and forth along one line, with sliding feet, and partners stretch away from each other and come back.
+    A blues dance with sliding feet. The couple moves back and forth along one line, and partners stretch away from each
+    other and come back.
   beside: []
   videos:
     modern:
@@ -419,8 +414,8 @@
 
 - dance: Chicago Triple
   intro: >-
-    A lively blues dance made in Chicago for the electric bands of the city. Its base is a triple step, three steps in
-    two beats, and dancers leave it and come back to it as the music asks.
+    A lively blues dance for electric bands. Its base is a triple step, three steps in two beats, and dancers leave it
+    and come back to it as the music asks.
   beside: []
   videos:
     modern:
@@ -442,8 +437,8 @@
 
 - dance: Piedmont Triple
   intro: >-
-    A relaxed blues dance from the hills of the American Southeast, danced to acoustic guitar. The couple stays on one
-    spot while the feet keep up a small, shuffling triple step.
+    A relaxed blues dance, danced to acoustic guitar. The couple stays on one spot while the feet keep up a small,
+    shuffling triple step.
   beside: []
   videos:
     modern:
@@ -465,8 +460,8 @@
 
 - dance: Funky Butt
   intro: >-
-    A blues dance with a name known since the late nineteenth century. The couple steps from side to side, two beats
-    each way, and the hips swing back so that each partner balances the other.
+    The couple steps from side to side, two beats each way, and the hips swing back so that each partner balances the
+    other.
   beside: []
   videos:
     modern:
@@ -488,8 +483,7 @@
 
 - dance: Tango (Argentino)
   intro: >-
-    A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise
-    every step.
+    Partners walk around the floor in a close embrace. They improvise every step.
   beside: [Vals, Milonga, Canyengue, Tango (Intl)]
   videos:
     modern:
@@ -557,8 +551,7 @@
 
 - dance: Canyengue
   intro: >-
-    An early way to dance tango, danced again today after a revival. Partners hold each other cheek to cheek, bend
-    their knees and take short, rhythmic steps.
+    Partners hold each other cheek to cheek and bend their knees. They take short, rhythmic steps.
   beside: [Tango (Argentino), Milonga, Vals]
   videos:
     modern:
@@ -580,8 +573,7 @@
 
 - dance: Slow Waltz
   intro: >-
-    The slow ballroom waltz, also called the English waltz. Couples travel around the floor in long turns, and they
-    rise and sink with the music.
+    The slow ballroom waltz. Couples travel around the floor in long turns, and they rise and sink with the music.
   beside: [Viennese Waltz, Slow Foxtrot, Vals]
   videos:
     modern:
@@ -603,8 +595,7 @@
 
 - dance: Tango (Intl)
   intro: >-
-    The ballroom tango, based on the dance from Argentina and given fixed rules in England in the 1920s. Couples move
-    with sharp steps and sudden stops, and they do not rise and sink.
+    Couples move in a close hold with sharp steps and sudden stops, and they do not rise and sink.
   beside: [Tango (Argentino), Slow Foxtrot, Paso Doble, Canyengue]
   videos:
     modern:
@@ -626,8 +617,7 @@
 
 - dance: Viennese Waltz
   intro: >-
-    The fast waltz, known from the balls of Vienna. Couples turn almost without a break while they travel around the
-    room.
+    A fast waltz for couples. They turn almost without a break while they travel around the room.
   beside: [Slow Waltz, Vals, Quickstep]
   videos: {}
   listen:
@@ -642,8 +632,7 @@
 
 - dance: Slow Foxtrot
   intro: >-
-    The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in long steps, and one movement runs
-    into the next.
+    A smooth, slow ballroom dance. Couples glide around the floor in long steps, and one movement runs into the next.
   beside: [Quickstep, Slow Waltz, Tango (Intl)]
   videos:
     modern:
@@ -665,8 +654,7 @@
 
 - dance: Quickstep
   intro: >-
-    A fast, light ballroom dance that grew out of the foxtrot and the Charleston in England in the 1920s. Couples run,
-    hop and skip across the floor in ballroom hold.
+    A fast, light ballroom dance. Couples run, hop and skip across the floor in ballroom hold.
   beside: [Slow Foxtrot, Charleston, Balboa, Lindy Hop]
   videos:
     modern:
@@ -688,8 +676,8 @@
 
 - dance: Cha-Cha (Intl)
   intro: >-
-    The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings. Partners stay mostly on the spot,
-    with sharp hip movement and three quick steps at the end of each bar.
+    A lively competition dance, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip
+    movement and three quick steps at the end of each bar.
   beside: [Cha-Cha-Cha, Rumba (Intl), Samba (Intl), Hustle]
   videos:
     modern:
@@ -711,8 +699,7 @@
 
 - dance: Samba (Intl)
   intro: >-
-    The ballroom form of a Brazilian dance. Couples travel around the floor, and a soft bend and stretch of the knees
-    gives the dance its bounce.
+    Couples travel around the floor, and a soft bend and stretch of the knees gives the dance its bounce.
   beside: [Cha-Cha (Intl), Rumba (Intl), Paso Doble, Merengue]
   videos: {}
   listen:
@@ -727,8 +714,8 @@
 
 - dance: Rumba (Intl)
   intro: >-
-    A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in one place, and the hips move as the
-    weight settles after each step.
+    A slow and romantic dance. Partners stay almost in one place, and the hips move as the weight settles after each
+    step.
   beside: [Cha-Cha (Intl), Samba (Intl), Bachata, Son Cubano]
   videos:
     modern:
@@ -773,8 +760,7 @@
 
 - dance: Jive (Intl)
   intro: >-
-    The fastest of the ballroom Latin dances. It came from the American jitterbug, which soldiers brought to Europe
-    around 1940, and dancers stay on the spot with springy knees, kicks and flicks.
+    The fastest of the ballroom Latin dances. Dancers stay on the spot with springy knees, kicks and flicks.
   beside: [Rockabilly Jive, Boogie Woogie, Lindy Hop]
   videos:
     modern:
@@ -796,8 +782,8 @@
 
 - dance: Salsa
   intro: >-
-    A partner dance that grew up in the Latin clubs of New York in the 1960s and 1970s, out of Cuban son and mambo.
-    Partners take three steps in every four beats, turn a lot and sometimes let go to dance alone.
+    A partner dance to salsa music. Partners take three steps in every four beats, turn a lot and sometimes let go to
+    dance alone.
   beside: [Mambo, Son Cubano, Cha-Cha-Cha]
   videos:
     modern:
@@ -819,8 +805,7 @@
 
 - dance: Bachata
   intro: >-
-    A partner dance from the Dominican Republic, created in the 1960s to guitar music of the same name. Partners take
-    three steps to one side and mark the fourth beat with a tap or a hip movement, then go back.
+    Partners take three steps to one side, mark the fourth beat with a tap or a hip movement, and go back.
   beside: [Merengue, Salsa, Zouk]
   videos:
     modern:
@@ -842,8 +827,8 @@
 
 - dance: Merengue
   intro: >-
-    The national dance of the Dominican Republic. Partners hold each other, step on every beat and turn slowly, and
-    their bending knees make the hips swing from side to side.
+    Partners hold each other, step on every beat and turn slowly. Their bending knees make the hips swing from side to
+    side.
   beside: [Bachata, Salsa, Cha-Cha-Cha]
   videos:
     modern:
@@ -887,9 +872,7 @@
 
 - dance: Zouk
   intro: >-
-    A partner dance from Brazil that grew out of the lambada in the early 1990s, when its dancers changed to zouk
-    records from the French Caribbean. Waves run through the body, and the follower's upper body and head can move in
-    wide circles.
+    A partner dance with waves that run through the body. The follower's upper body and head can move in wide circles.
   beside: [Kizomba, Bachata, West Coast Swing]
   videos:
     modern:
@@ -911,8 +894,7 @@
 
 - dance: Son Cubano
   intro: >-
-    The older Cuban partner dance from which salsa grew, born in the east of the island in the late nineteenth
-    century. Partners dance close, turn little and step off the strong beat.
+    A calm partner dance to Cuban son. Partners dance close, turn little and step off the strong beat.
   beside: [Salsa, Mambo, Cha-Cha-Cha]
   videos:
     modern:
@@ -934,8 +916,7 @@
 
 - dance: Cha-Cha-Cha
   intro: >-
-    The social form of the Cuban cha-cha-chá, danced since the 1950s and often played at salsa parties today. Partners
-    take two slower steps and three quick ones in every four beats, with turns and solo steps known from salsa.
+    Partners take two slower steps and three quick ones in every four beats, with turns and solo steps.
   beside: [Salsa, Mambo, Son Cubano, Cha-Cha (Intl)]
   videos:
     modern:
@@ -957,8 +938,8 @@
 
 - dance: Mambo
   intro: >-
-    The dance to Cuban-style big bands that filled New York's Palladium Ballroom in the 1940s and 1950s. Partners
-    change direction on the second beat and often let go to dance fast steps alone.
+    A sharp partner dance to big band mambo. Partners change direction on the second beat and often let go to dance fast
+    steps alone.
   beside: [Salsa, Son Cubano, Cha-Cha-Cha]
   videos:
     authentic:
@@ -987,8 +968,8 @@
 
 - dance: West Coast Swing
   intro: >-
-    A partner dance from California with roots in Lindy Hop. The follower moves back and forth along a line called the
-    slot, and the connection between the partners stretches like elastic. People dance it to many kinds of music.
+    A partner dance with a stretchy, elastic connection. The follower moves back and forth along a line called the slot,
+    and people dance it to many kinds of music.
   beside: [Carolina Shag, Hustle, Blues, Lindy Hop]
   videos:
     modern:
@@ -1010,8 +991,8 @@
 
 - dance: Carolina Shag
   intro: >-
-    A smooth partner dance from the beaches of North and South Carolina in the 1940s. Partners move forward and back
-    along a line, keep the upper body quiet and show their skill in the feet.
+    A smooth partner dance done to beach music. Partners move forward and back along a line, keep the upper body quiet
+    and show their skill in the feet.
   beside: [West Coast Swing, Hustle, Lindy Hop]
   videos:
     modern:
@@ -1033,8 +1014,7 @@
 
 - dance: Hustle
   intro: >-
-    A partner dance that Puerto Rican teenagers started in the Bronx in the early 1970s and the disco clubs of New
-    York made famous. Partners keep changing places, fast and smooth, and the follower spins a lot.
+    A partner dance to disco music. Partners keep changing places, fast and smooth, and the follower spins a lot.
   beside: [West Coast Swing, Carolina Shag, Cha-Cha-Cha]
   videos:
     modern:
@@ -1056,8 +1036,7 @@
 
 - dance: Discofox
   intro: >-
-    A partner dance from the discos of Europe in the 1970s, still danced at parties and weddings in Germany, Austria and
-    Switzerland. Partners stay mostly on the spot and turn under their joined hands.
+    A partner dance for parties and weddings. Partners stay mostly on the spot and turn under their joined hands.
   beside: [Hustle, Slow Foxtrot, West Coast Swing, Cha-Cha-Cha]
   videos:
     modern:
@@ -1079,8 +1058,7 @@
 
 - dance: One-Step
   intro: >-
-    A walking dance of the 1910s for couples, danced to ragtime. There is one step for every beat, and no fixed order
-    of figures.
+    A walking dance for couples. There is one step for every beat, and no fixed order of figures.
   beside: []
   videos:
     authentic:
@@ -1109,8 +1087,7 @@
 
 - dance: Polka
   intro: >-
-    A quick couple dance that came from Bohemia in the nineteenth century and spread over Europe and America. The
-    steps have a small hop in them, and couples turn as they travel around the floor.
+    A quick couple dance. The steps have a small hop in them, and couples turn as they travel around the floor.
   beside: []
   videos:
     modern:
@@ -1132,8 +1109,7 @@
 
 - dance: Fox Trot
   intro: >-
-    The American social dance of 1914 that mixes slow and quick walking steps, still danced at social evenings. Couples
-    walk and turn in a close hold, in a relaxed way. The ballroom Slow Foxtrot came from it.
+    A social dance that mixes slow and quick walking steps. Couples walk and turn in a close hold, in a relaxed way.
   beside: []
   videos:
     authentic:

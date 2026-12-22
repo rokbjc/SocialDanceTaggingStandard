@@ -31,6 +31,22 @@ A slow, playful cha-cha danced to country songs. Couples take a small triple ste
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-recipe__when">1950s</span><br>The Cuban cha-cha is popular in the United States by 1955.</span>
+- **Mix** <span><span class="sdts-recipe__when">1989</span><br>A new country dance council takes popular ballroom dances into its competitions. The cha-cha is one of them.</span>
+- **Result** <span><span class="sdts-recipe__result">Country Cha-Cha</span><br>A cha-cha danced to country music.</span>
+
+</div>
+
+**Not settled:** When and where people first danced a cha-cha to country songs. We found no source that tells it.
+
+<small>Sources: [Wikipedia, cha-cha-cha](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29) · [United Country Western Dance Council](https://ucwdc.org/about/history/our-story/) · [Bella Ballroom, a dance studio](https://www.bellaballroom.com/dance-lessons/latin-dance/cha-cha/)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 100 to 115 beats a minute.

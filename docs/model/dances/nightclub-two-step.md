@@ -32,6 +32,23 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 
 </div>
 
+## How it came about
+
+California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__when">mid-1960s</span><br>Buddy Schwimmer, a young dancer, wants a dance for slow love songs and makes one.</span>
+- **Add** <span><span class="sdts-recipe__outside">Surfer Stomp</span> <span class="sdts-recipe__when">1960s</span><br>Schwimmer says that one of its moves comes from this dance of simple steps to the side.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1990s</span><br>Country dance competitions and festivals take it in.</span>
+- **Result** <span><span class="sdts-recipe__result">Nightclub Two-Step</span><br>A smooth couple dance for slow songs, with side steps and small rock steps.</span>
+
+</div>
+
+**Not settled:** When it was made. The California Swing Dance Hall of Fame says 1964, but other pages say the 1970s. One of them says that Schwimmer made it together with others in crowded dance clubs.
+
+<small>Sources: [Library of Dance](https://libraryofdance.org/dances/nightclub) · [World Swing Dance Council](https://worldsdc.com/hall-of-fame/buddy-schwimmer-2006/) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/buddy-schwimmer) · [Wikipedia, nightclub two-step](https://en.wikipedia.org/wiki/Nightclub_two_step) · [DanceTime, a dance site by Pattie Wells](https://www.dancetime.com/?p=2504) · [United Country Western Dance Council](https://ucwdc.org/about/history/our-story/) · [A history of dance rhythms for round dancers](https://rounddancing.net/dance/articles/whererhythmshistory.html)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 75 to 90 beats a minute.

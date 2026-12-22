@@ -1,6 +1,6 @@
 # Tango (Intl)
 
-The ballroom tango, based on the dance from Argentina and given fixed rules in England in the 1920s. Couples move with sharp steps and sudden stops, and they do not rise and sink. Wikipedia: [Ballroom tango](https://en.wikipedia.org/wiki/Ballroom_tango).
+Couples move in a close hold with sharp steps and sudden stops, and they do not rise and sink. Wikipedia: [Ballroom tango](https://en.wikipedia.org/wiki/Ballroom_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -40,6 +40,25 @@ The ballroom tango, based on the dance from Argentina and given fixed rules in E
 
 </div>
 
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-recipe__when">from about 1912</span><br>The dance from Argentina reaches London by way of Paris, in a tamer form.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920 to 1922</span><br>Teachers in England meet and agree on the basic steps of the tango, then on its tunes and its speed.</span>
+- **Add** <span><span class="sdts-recipe__outside">German competition dancers</span> <span class="sdts-recipe__when">mid-1930s</span><br>They dance it in a sharper, snappier way, like a march. English dancers take this up.</span>
+- **Result** <span><span class="sdts-recipe__result">Tango (Intl)</span><br>A sharp ballroom tango without any rising and sinking, danced in competitions all over the world.</span>
+
+</div>
+
+**Did you know?** The quick turn of the head pleased the crowd more than the judges, a judge of that time wrote. Dancers kept doing it, and it became part of the style.
+
+**Not settled:** Who made it so sharp. A teacher of today says that Germans did it. Philip Richardson, who was there, said that Argentines brought the crisp leg movement about 1933, and that Germany then exaggerated it.
+
+<small>Sources: [Early Dance Circle](https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/) · [Nicola Rayner, Dance Today](https://archives.dance/2012/11/perfect-10-the-tango/) · [British Dance Council](https://www.britishdancecouncil.com/history-of-the-bdc-and-wdc/) · [Wellington School of Dance](https://www.wellingtonschoolofdance.co.uk/a-history-of-the-development-of-ballroom-dancing-in-the-uk-1918-1939) · [Richard Powers, dance historian](https://www.richardpowers.com/english-ballroom-style) · [Wikipedia](https://en.wikipedia.org/wiki/Ballroom_tango) · [Frances Rust, sociologist, thesis of 1968](https://repository.royalholloway.ac.uk/file/2187f0ed-7fb5-499a-b448-54c0bff01523/1/10098156.pdf)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 120 to 132 beats a minute.
@@ -50,11 +69,11 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 
 <div class="sdts-tempo" markdown="1">
 
-- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England from the 1920s on; the staccato came in the 1930s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
 - [Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:10.7%"></span></span> <span>110–140</span>
 - [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
 - [Paso Doble](../../model/dances/paso-doble.md "A dramatic International Latin dance modelled on the Spanish bullfight, in which the leader portrays the matador and the follower his cape, danced to march-like paso doble music with a proud upright posture, heel-led progressive steps and stamping (appel) actions.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:1.4%"></span></span> <span>120–124</span>
-- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, revived in the 1990s and danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

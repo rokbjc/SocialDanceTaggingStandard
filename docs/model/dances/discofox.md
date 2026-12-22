@@ -1,6 +1,6 @@
 # Discofox
 
-A partner dance from the discos of Europe in the 1970s, still danced at parties and weddings in Germany, Austria and Switzerland. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
+A partner dance for parties and weddings. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)
 
@@ -40,6 +40,27 @@ A partner dance from the discos of Europe in the 1970s, still danced at parties 
 
 </div>
 
+## How it came about
+
+Europe
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.")<br>Couples change the foxtrot so that it fits disco music.</span>
+- **Add** <span><span class="sdts-recipe__outside">Solo dancing in discos</span> <span class="sdts-recipe__when">1970s</span><br>People dance freely on their own. Then they take hold of a partner again.</span>
+- **Add** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") <span class="sdts-recipe__when">1970s</span><br>In the discos the floors are small and full, so the couple dances almost on the spot.</span>
+- **Add** <span><span class="sdts-recipe__outside">Swing, Latin and rock 'n' roll dances</span><br>They give turns and figures where the arms wrap around each other.</span>
+- **Mix** <span><span class="sdts-recipe__when">1970s</span><br>A dance school says that people first call it Beatfox.</span>
+- **Result** <span><span class="sdts-recipe__result">Discofox</span><br>A simple couple dance that is very popular in Germany, Austria and Switzerland.</span>
+
+</div>
+
+**Did you know?** Dance schools share a world list of dances to teach. In 1979 the Discofox took the place of a dance called the Beat on it.
+
+**Not settled:** When it began, and its tie to the American Hustle. German Wikipedia points to about 1967, a dance school to 1973 or 1974. Most pages say that the Hustle came up at the same time, but one dance platform says that the Discofox grew from it.
+
+<small>Sources: [German Wikipedia](https://de.wikipedia.org/wiki/Discofox) · [Wikipedia](https://en.wikipedia.org/wiki/Discofox) · [udansa, a dance platform](https://udansa.com/de/tanz-ratgeber/tanzmusik/geschichte-der-tanzmusik-genres/discofox-geschichte-vom-hustle-zum-partytanz-klassiker) · [Tanzschule Schmitt, a German dance school](https://www.tanzschule-schmitt-seehaus.de/taenze/discofox) · [Levinetics, a dance school in Hamburg](https://levinetics.de/disco-fox/) · [VfL Tanzsport, a sports club page](https://vfl-tanzsport.de/discofox-der-vielseitige-allrounder-im-tanzsport/) · [German Wikipedia on the World Dance Programme](https://de.wikipedia.org/wiki/Welttanzprogramm)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 110 to 130 beats a minute.
@@ -51,7 +72,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo" markdown="1">
 
 - [Discofox](../../model/dances/discofox.md "A social partner dance that grew up in the discos of Europe in the 1970s, danced to disco, pop and Schlager: a basic pattern of three beats, two steps and a tap, that runs across the 4/4 bar, mostly on the spot, with turns and wrapped arm figures.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
-- [Hustle](../../model/dances/hustle.md "A partner dance from the New York clubs of the 1970s, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
+- [Hustle](../../model/dances/hustle.md "A partner dance that began at house parties in the Bronx in the early 1970s and spread through the clubs of New York, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:21.4%;width:10.7%"></span></span> <span>100–130</span>
 - [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
 - [West Coast Swing](../../model/dances/west-coast-swing.md "A slotted partner dance that grew out of Lindy Hop in mid-20th-century Southern California: the follower travels back and forth along an imaginary line (the slot) while the leader stays largely in it, with stretch, compression and an elastic connection.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:14.3%;width:17.9%"></span></span> <span>80–130</span>
 - [Cha-Cha-Cha](../../model/dances/cha-cha-cha.md "The social partner dance to Cuban cha-cha-chá, born in Havana in the early 1950s, taken up at New York&#x27;s Palladium Ballroom and still danced at salsa parties: two slower steps and three quick ones in every four beats, with turns known from salsa and solo steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>

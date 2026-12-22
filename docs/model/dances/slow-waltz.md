@@ -1,6 +1,6 @@
 # Slow Waltz
 
-The slow ballroom waltz, also called the English waltz. Couples travel around the floor in long turns, and they rise and sink with the music. Wikipedia: [International standard waltz](https://en.wikipedia.org/wiki/International_standard_waltz).
+The slow ballroom waltz. Couples travel around the floor in long turns, and they rise and sink with the music. Wikipedia: [International standard waltz](https://en.wikipedia.org/wiki/International_standard_waltz).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -39,6 +39,26 @@ The slow ballroom waltz, also called the English waltz. Couples travel around th
     Some figures have four, five or six steps in a bar. Then the feet are quick while the music stays slow.
 
 </div>
+
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Old turning waltz</span> <span class="sdts-recipe__outside">Boston</span><br>The waltz of the 1800s, which turns and turns, and the Boston, a newer, smoother waltz.</span>
+- **Add** <span><span class="sdts-recipe__outside">Gliding walks of newer dances</span> <span class="sdts-recipe__when">about 1918</span><br>Dancers in London take long gliding steps, slow, quick, quick. They use them in the waltz too.</span>
+- **Mix** <span><span class="sdts-recipe__when">1919</span><br>The waltz comes back, played more slowly than during the war.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1920s</span><br>London teachers and leading dancers work out a new way to dance it, called the English waltz.</span>
+- **Result** <span><span class="sdts-recipe__result">Slow Waltz</span><br>A slow, smooth waltz, also called the English waltz.</span>
+
+</div>
+
+**Did you know?** In 1934 couples still danced it upright. By 1936 the leading handbook asked them to sway gently from side to side, which the historian Richard Powers traces to the rumba.
+
+**Not settled:** Where the Boston comes from. Some say it is a slow American form of the Viennese waltz, but one writer who looked found no reliable explanation for its name or origin.
+
+<small>Sources: [Theresa Buckland, dance historian](https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf) · [Early Dance Circle](https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/) · [Berliner Philharmoniker](https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz) · [Richard Powers, dance historian](https://www.richardpowers.com/english-ballroom-style) · [Images Musicales, sheet music blog](https://blog.imagesmusicales.be/the-slow-slower-slowest-boston-waltz/)</small>
 
 ## How to choose a song
 

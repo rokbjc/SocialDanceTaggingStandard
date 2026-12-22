@@ -32,6 +32,26 @@ The waltz of the country dance hall. Couples glide around the floor in boots, on
 
 </div>
 
+## How it came about
+
+Texas and the American West
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Waltz</span> <span class="sdts-recipe__when">1800s</span><br>A dance from Europe. Settlers bring it with them to the American West.</span>
+- **Mix** <span><span class="sdts-recipe__when">before cars were common</span><br>In ranch country, cowboys dance to a fiddle. The evening usually starts with a waltz.</span>
+- **Add** <span>[Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") <span class="sdts-recipe__when">late 1930s to 1950s</span><br>At Western swing dances, people dance "cowboy" and "Mexican" waltzes.</span>
+- **Mix** <span><span class="sdts-recipe__when">1989</span><br>A new country dance council takes the waltz from ballroom dancing into its competitions.</span>
+- **Result** <span><span class="sdts-recipe__result">Country Waltz</span><br>A waltz with gliding steps that suit cowboy boots.</span>
+
+</div>
+
+**Did you know?** A cowboy held a large handkerchief in his right hand while he danced, so that he did not soil the lady's dress.
+
+**Not settled:** When it became slower than the old waltz. The dance writer Richard Duree says once that this happened in the Old West, and elsewhere that the waltz stayed quick into the 1930s.
+
+<small>Sources: [Encyclopedia of the Great Plains, University of Nebraska](https://plainshumanities.unl.edu/encyclopedia/doc/egp.fol.014.html) · [Richard Duree, dance writer, on the Old West](https://socalfolkdance.org/articles/dance_old_west_duree.htm) · [Richard Duree, on the cowboy waltz](https://socalfolkdance.org/articles/cowboy_waltz_duree.htm) · [J. R. Craddock, in a book of Texas folklore](https://sacred-texts.com/ame/cig/cig09.htm) · [Wikipedia, western dance](https://en.wikipedia.org/wiki/Country%E2%80%93western_dance) · [United Country Western Dance Council](https://ucwdc.org/about/history/our-story/)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** About 85 to 100 beats a minute. This is an estimate.

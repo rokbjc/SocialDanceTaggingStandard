@@ -31,6 +31,24 @@ A two-step for slower country songs. Where the ordinary two-step takes two slow 
 
 </div>
 
+## How it came about
+
+Dallas and Fort Worth, Texas
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Country Two-Step](../../model/dances/country-two-step.md "The national dance of the Texas dance hall: a couple travels counterclockwise in closed hold with quick, quick, slow, slow steps, the leader walking forward, with turns and wraps worked into the travel.") **?**<br>It can be seen as a two-step in which each slow step becomes three small ones. But one account says that the cowboy two-step with triple steps is the older one.</span>
+- **Add** <span><span class="sdts-recipe__outside">East Coast Swing</span><br>The steps follow nearly the same rhythm as in this dance, and some moves are borrowed from swing. People often call it "swing on the move".</span>
+- **Mix** <span><span class="sdts-recipe__when">from the 1970s</span><br>A dance shop page says that the dance is mainly developed around Dallas and Fort Worth and changes a lot from the 1970s on.</span>
+- **Mix** <span><span class="sdts-recipe__when">after 1989</span><br>More people dance it, and a country dance council adds it to its competitions.</span>
+- **Result** <span><span class="sdts-recipe__result">Triple Two-Step</span><br>A dance around the floor. Twice the couple takes three small steps, then two walking steps follow.</span>
+
+</div>
+
+**Not settled:** How old it is and which two-step came first. The names are not clear either. Some say that the Fort Worth Shuffle is the same dance, others that it differs a little.
+
+<small>Sources: [The Dance Store, a dance video shop](http://www.thedancestoreonline.com/ballroom-dance-instruction/triple-two-step-free-lessons.htm) · [Questions and answers of an old dance newsgroup](https://www.eijkhout.net/rad/dance_specific/twostep.html) · [United Country Western Dance Council](https://ucwdc.org/about/history/our-story/) · [Texas Highways magazine](https://texashighways.com/culture/texas-two-step/) · [Wikipedia, two-step](https://en.wikipedia.org/wiki/Country-western_two-step)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** About 150 to 170 beats a minute. This is an estimate.

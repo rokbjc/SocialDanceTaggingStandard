@@ -1,6 +1,6 @@
 # Tango (Argentino)
 
-A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise every step. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
+Partners walk around the floor in a close embrace. They improvise every step. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)
 
@@ -40,6 +40,28 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 
 </div>
 
+## How it came about
+
+Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Polka](../../model/dances/polka.md "A lively couple dance in 2/4 that spread from Bohemia across Europe and the Americas in the nineteenth century, built on a hop-step-close pattern turned around the floor.") <span class="sdts-recipe__outside">Mazurka</span> <span class="sdts-recipe__outside">Habanera</span> **?** <span class="sdts-recipe__when">by the 1880s</span><br>In these dances the partners hold each other.</span>
+- **Add** <span><span class="sdts-recipe__outside">Candombe</span><br>Young men from the edge of town, the compadritos, copy the bends and breaks of Black dancers. They use them while holding a partner.</span>
+- **Add** <span>[Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.")<br>This dance comes just before tango. For a time people mix up the two names.</span>
+- **Add** <span><span class="sdts-recipe__outside">Dance halls called academias</span> <span class="sdts-recipe__when">1880s</span><br>Women are hired to dance with the guests. Tango grows there next to many other dances.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1910s</span><br>Tango becomes a craze in Paris and New York.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>A calmer ballroom style takes over. It softens the boldest moves and keeps the walk and the embrace.</span>
+- **Result** <span><span class="sdts-recipe__result">Tango (Argentino)</span><br>A couple dance that grows up among the poor of two port cities.</span>
+
+</div>
+
+**Did you know?** In the early days there were few women in town. People could often be seen dancing in the street, men with men.
+
+**Not settled:** What it grew from. Historians name different dances and give Black dancers a larger or smaller part. A popular story puts its birth in brothels, and the writer Ricardo García Blaya calls that wrong.
+
+<small>Sources: [UNESCO](https://ich.unesco.org/en/decisions/4.COM/13.01) · [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/) · [Entender el mundo, quoting the historian José Gobello](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [George Mason University, Hearing the Americas](https://hearingtheamericas.org/s/the-americas/page/tango.html) · [National Geographic](https://www.nationalgeographic.com/premium/article/tango-birth-origins-dance-ballroom-buenos-aires-argentina)</small>
+
 ## How to choose a song
 
 - **Tempo helps.** 110 to 140 beats a minute.
@@ -53,8 +75,8 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.0%;width:10.7%"></span></span> <span>110–140</span>
 - [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:21.4%"></span></span> <span>180–240</span>
 - [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:12.5%;width:16.1%"></span></span> <span>75–120</span>
-- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
-- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, revived in the 1990s and danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England from the 1920s on; the staccato came in the 1930s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

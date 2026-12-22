@@ -1,6 +1,6 @@
 # Funky Butt
 
-A blues dance with a name known since the late nineteenth century. The couple steps from side to side, two beats each way, and the hips swing back so that each partner balances the other. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+The couple steps from side to side, two beats each way, and the hips swing back so that each partner balances the other. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -37,11 +37,30 @@ A blues dance with a name known since the late nineteenth century. The couple st
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1800s</span><br>Books and songs already mention the Funky Butt.</span>
+- **Add** <span><span class="sdts-recipe__outside">A tune called Funky Butt</span> <span class="sdts-recipe__when">around 1900</span><br>In New Orleans, the horn player Buddy Bolden is known for this tune. One scholar says that it may have inspired the dance.</span>
+- **Result** <span><span class="sdts-recipe__result">Funky Butt</span><br>Dancers step to the side and rock the hips back, balancing against the weight of the partner.</span>
+
+</div>
+
+**Did you know?** The singer Coot Grant remembered watching it as a child, through a peephole, in her father's rough bar in Birmingham, Alabama.
+
+**Not settled:** Where it began, and which came first, the dance or the tune. The name is also linked to the smell of a hall full of sweaty people.
+
+<small>Sources: [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Spurlock Museum, history of blues dance](https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html) · [Anthony Bolden, scholar, in The Common Reader](https://commonreader.wustl.edu/blue-funk/) · [Library of Congress blog](https://blogs.loc.gov/now-see-hear/2014/11/the-elusive-buddy-bolden/) · [The 1937 Flood, a band newsletter](https://1937flood.substack.com/p/buddy-boldens-blues)</small>
+
 ## How to choose a song
 
 - **Tempo is open.** This standard has no tempo for this dance yet.
 - **Rhythm is open.** This standard names no rhythm for this dance yet.
-- **Genre decides.** [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars."), [West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B."), [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") or [Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).").
+- **Genre decides.** [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars."), [West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B."), [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy 1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") or [Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).").
 
 A recording that shows what dancers look for:
 

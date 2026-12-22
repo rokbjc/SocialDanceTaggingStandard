@@ -1,6 +1,6 @@
 # Texas Shuffle
 
-A blues dance that began in California, where musicians from Texas had moved in the 1940s. The couple moves back and forth along one line, with sliding feet, and partners stretch away from each other and come back. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+A blues dance with sliding feet. The couple moves back and forth along one line, and partners stretch away from each other and come back. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -36,6 +36,21 @@ A blues dance that began in California, where musicians from Texas had moved in 
     The small triple rhythm stays low in the body. The dancers do not need to show every step of it.
 
 </div>
+
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
+- **Result** <span><span class="sdts-recipe__result">Texas Shuffle</span><br>A dance with sliding, shuffling feet. Partners pull apart and press together to make turns. It goes with West Coast blues, which Texas musicians play in California.</span>
+
+</div>
+
+**Not settled:** The name points to Texas, but the museum ties the dance to blues played in California. We found no source that says where or when the dance began, or who named it.
+
+<small>Sources: [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Spurlock Museum, history of blues dance](https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html) · [Vicci Moore, blues dance teacher](https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/)</small>
 
 ## How to choose a song
 

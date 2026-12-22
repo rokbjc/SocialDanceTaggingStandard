@@ -85,6 +85,18 @@ def source_errors(where: str, entry: dict) -> list[str]:
             + [f"{where}: source '{key}' is listed but not used" for key in sorted(entry["sources"].keys() - used)])
 
 
+def coverage_errors(entries: list[dict], vocabulary_terms: list[tuple]) -> list[str]:
+    """Every current dance needs an entry, and so does every genre that people often dance to and a dance names."""
+    dances = [term for _, dimension, term in vocabulary_terms if dimension == "dances" and is_current_dance(term)]
+    danced = {genre for dance in dances for genre in dance.get("typical_genres") or []}
+    needed = [("dance", dance["canonical"]) for dance in dances]
+    needed += [("genre", term["canonical"]) for _, dimension, term in vocabulary_terms
+               if dimension == "genre" and term["canonical"] in danced and term.get("dance_relevance") == "high"
+               and not term.get("deprecated")]
+    present = {(kind_of(e), e[kind_of(e)]) for e in entries}
+    return [f"origins.yaml: {kind} '{name}' has no entry" for kind, name in needed if (kind, name) not in present]
+
+
 def origin_errors(entries: list[dict], vocabulary_terms: list[tuple], dance_pages: list[dict]) -> list[str]:
     """Problems in entries that fit the schema. `vocabulary_terms` holds (source, dimension id, term)."""
     current: dict[str, set[str]] = {"dance": set(), "genre": set()}
@@ -97,7 +109,7 @@ def origin_errors(entries: list[dict], vocabulary_terms: list[tuple], dance_page
             current[kind].add(term["canonical"])
             taken[kind] |= {name.casefold() for name in (term["canonical"], *(term.get("aliases") or []))}
 
-    errors = []
+    errors = coverage_errors(entries, vocabulary_terms)
     subjects = Counter((kind_of(e), e[kind_of(e)]) for e in entries)
     errors += [f"origins.yaml: {kind} '{name}' is listed more than once"
                for (kind, name), count in subjects.items() if count > 1]

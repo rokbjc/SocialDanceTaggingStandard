@@ -1,6 +1,6 @@
 # One-Step
 
-A walking dance of the 1910s for couples, danced to ragtime. There is one step for every beat, and no fixed order of figures. Wikipedia: [One-Step](https://en.wikipedia.org/wiki/One-Step).
+A walking dance for couples. There is one step for every beat, and no fixed order of figures. Wikipedia: [One-Step](https://en.wikipedia.org/wiki/One-Step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)
 
@@ -42,6 +42,26 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
     Ragtime pieces are built of several tunes, and most are played twice. A new tune is a good moment for a turn or a change of direction.
 
 </div>
+
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Turkey Trot</span> <span class="sdts-recipe__outside">Grizzly Bear</span> **?**<br>Lively couple dances of the early 1900s, named after animals.</span>
+- **Add** <span>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") <span class="sdts-recipe__when">early 1900s</span><br>New music with a skipping beat, which African Americans developed. People dance the new dances to it.</span>
+- **Add** <span><span class="sdts-recipe__outside">Vernon and Irene Castle</span> <span class="sdts-recipe__when">1912</span><br>This married couple dances the new dances in a proper way, so that all sorts of people take them up.</span>
+- **Mix** <span><span class="sdts-recipe__when">1910s</span><br>Polite dancers drop the wild moves of the animal dances and call the calmer dance One-Step.</span>
+- **Result** <span><span class="sdts-recipe__result">One-Step</span><br>Plain walking, one step to each beat, with no set order of steps.</span>
+
+</div>
+
+**Did you know?** By 1920 the name sounded old-fashioned. So many people went on dancing the One-Step and called it by the newer name, Fox-Trot.
+
+**Not settled:** What it grew from. Some call it a tamed Turkey Trot or Grizzly Bear. Richard Powers lists it beside those dances and says it was first called the Four-Step.
+
+<small>Sources: [Richard Powers, Stanford dance historian](https://socialdance.stanford.edu/syllabi/ragtime_dance.htm) · [Library of Dance](https://www.libraryofdance.org/dances/castle-walk/) · [Library of Dance, One-Step page](https://www.libraryofdance.org/dances/ragtime-one-step/) · [Richard Powers, Stanford dance historian, on the 1920s](https://socialdance.stanford.edu/Syllabi/jazz_age.htm) · [Early Dance Circle](https://www.earlydancecircle.co.uk/resources/dance-through-history/20th-century-dance/)</small>
 
 ## How to choose a song
 

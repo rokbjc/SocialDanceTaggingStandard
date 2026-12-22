@@ -1,6 +1,6 @@
 # Viennese Waltz
 
-The fast waltz, known from the balls of Vienna. Couples turn almost without a break while they travel around the room. Wikipedia: [Viennese waltz](https://en.wikipedia.org/wiki/Viennese_waltz).
+A fast waltz for couples. They turn almost without a break while they travel around the room. Wikipedia: [Viennese waltz](https://en.wikipedia.org/wiki/Viennese_waltz).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -35,6 +35,26 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
     The waltzes of the Strauss family join several tunes into one piece. Couples can turn to the right for a while, then change and turn to the left.
 
 </div>
+
+## How it came about
+
+Austria
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Ländler</span> <span class="sdts-recipe__outside">Older spinning folk dances</span> **?**<br>Country dances in which couples turn round and round.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1700s</span><br>The waltz pushes the minuet, a formal older dance, off the dance floor.</span>
+- **Mix** <span><span class="sdts-recipe__when">1814 and 1815</span><br>Europe's leaders meet in Vienna and many balls are held. From there the waltz wins over the world.</span>
+- **Add** <span><span class="sdts-recipe__outside">Joseph Lanner and Johann Strauss</span> <span class="sdts-recipe__when">after 1815</span><br>These band leaders give the waltz a Viennese style. Dancers stop hopping and glide in circles.</span>
+- **Result** <span><span class="sdts-recipe__result">Viennese Waltz</span><br>A fast waltz in which the couple keeps turning, to the right or to the left.</span>
+
+</div>
+
+**Did you know?** The ballroom teachers of the Imperial Society of Teachers of Dancing in England fully accepted it only in 2010.
+
+**Not settled:** Whether it grew out of the Ländler. Some say so, but newer research sees the two as siblings that grew side by side. Some authors also point to the volta, a couple dance of the 1500s.
+
+<small>Sources: [Habsburg history website](https://habsburger.net/en/chapter/viennese-waltz) · [Berliner Philharmoniker](https://berliner-philharmoniker.de/en/stories/11-facts-viennese-waltz) · [National Geographic](https://www.nationalgeographic.com/history/history-magazine/article/history-waltz-dance-vienna) · [Imperial Society of Teachers of Dancing](https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom)</small>
 
 ## How to choose a song
 

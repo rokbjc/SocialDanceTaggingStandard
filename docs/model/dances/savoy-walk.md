@@ -1,6 +1,6 @@
 # Savoy Walk
 
-A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the room in a mix of slow and quick steps, then breaks the walk with turns and dips. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+A slow dance to blues. The couple walks in a mix of slow and quick steps, then breaks the walk with turns and lifts. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -36,6 +36,26 @@ A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the
     The horn holds a note and the line comes to rest. A couple can keep a dip or a stop for this moment.
 
 </div>
+
+## How it came about
+
+Harlem, New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">The Walk</span><br>Couples at the Savoy Ballroom dance the Walk. It is related to two other walking dances, Fox Trot and Peabody.</span>
+- **Add** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>Dancers do it to the slower blues that the bands play between fast numbers.</span>
+- **Add** <span><span class="sdts-recipe__outside">Fred Astaire and Ginger Rogers</span><br>The dancing of these two film stars, a favorite in Harlem theaters, inspires it.</span>
+- **Add** <span>[Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.")<br>Dancers bring the Lindy Hop ear for music and love of tricks.</span>
+- **Result** <span><span class="sdts-recipe__result">Savoy Walk</span><br>Slow and quick walking steps, broken up by turns and lifts that follow the melody.</span>
+
+</div>
+
+**Did you know?** Couples usually danced the Walk around the edge of the room, while others did the Lindy Hop in the middle.
+
+**Not settled:** What the name covers. The historian Damon Stone keeps it for the walk to blues and calls the one to swing music Swing Walk. The teacher Richard Powers uses it for a fast walk much like the Fox Trot, and says that people at the Savoy often just called it the Walk.
+
+<small>Sources: [Damon Stone, blues dance historian](https://bluesjazzbookclub.com/2017/12/27/a-brief-introduction-to-savoy-walk/) · [Richard Powers, taught by Norma Miller of the Savoy](http://socialdance.stanford.edu/syllabi/The_Walk_Catalina_2013.pdf) · [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Ace Dances, dance teachers](https://www.acedances.com/blues-dances.html)</small>
 
 ## How to choose a song
 

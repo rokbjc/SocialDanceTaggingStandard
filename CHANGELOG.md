@@ -15,8 +15,8 @@ All notable changes are documented here. Format follows
   defines the groups that follow from a rule (spec: Selection rules); `conformance/vectors/selection/groups.json` pins them.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
-- The pages of the swing dances and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
-  years and sources (`data/origins.yaml`).
+- Every dance page and the 29 genres people dance to most tell how they came about: a short recipe with years and sources
+  (`data/origins.yaml`).
 - The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 
 ### Fixed

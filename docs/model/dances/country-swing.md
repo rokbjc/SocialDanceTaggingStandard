@@ -32,6 +32,24 @@ Swing danced to country songs. Instead of travelling around the room, the couple
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.")<br>The older swing dances, the Lindy Hop and the jitterbug that comes from it. Their spins and turns live on in country swing.</span>
+- **Add** <span>[Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") <span class="sdts-recipe__when">1930s and 1940s</span><br>Dancers in western dance halls fit swing moves to Western swing music.</span>
+- **Add** <span>[Hustle](../../model/dances/hustle.md "A partner dance that began at house parties in the Bronx in the early 1970s and spread through the clubs of New York, danced to disco and later to pop and house: a pattern of three beats (&amp;1 2 3) that runs across the 4/4 bar, with light leads, many turns and a follower who keeps travelling.") <span class="sdts-recipe__when">late 1970s</span><br>Disco fades and country music gets popular. People come back to country dancing, and use swing and disco dances such as the Hustle as a model.</span>
+- **Add** <span><span class="sdts-recipe__outside">East Coast Swing</span> <span class="sdts-recipe__when">1989</span><br>A new country dance council takes this ballroom kind of swing into its competitions.</span>
+- **Result** <span><span class="sdts-recipe__result">Country Swing</span><br>A swing dance for country music that stays on one spot, with turns, dips and tricks.</span>
+
+</div>
+
+**Not settled:** When these dances came together. One country swing teacher writes that it is hard to say when or why.
+
+<small>Sources: [Lori Heikkila, on the DanceFest pages](https://www.oocities.org/dancefest/Articles/CWhist.html) · [Outlaw Dance, a country swing school](https://www.outlawdance.com/post/modern-country-swing) · [Country Swing AZ, a teacher named Stephanie](https://countryswingaz.com/about/) · [United Country Western Dance Council](https://ucwdc.org/about/history/our-story/) · [Library of Dance](https://www.libraryofdance.org/dances/country/)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 115 to 150 beats a minute.

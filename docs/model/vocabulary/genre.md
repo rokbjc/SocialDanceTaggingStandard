@@ -282,13 +282,31 @@ Anthemic, polished album-oriented rock built for big venues with big hooks and s
 
 family: [latin](#fam-latin) · era: 1960– · dance: [high](#ax-dance_relevance-high) · bpm: 108–152
 
-Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as "música de amargue" before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
+Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called "música de amargue", before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
 | **Salsa** | requinto-guitar lead and a closed four-count tap-on-four step, where Salsa is horn-and-piano (montuno) driven and locked to the eight-count clave. |
+
+**How it came about:** Dominican Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Bolero](../../model/vocabulary/genre.md#bolero "A slow, romantic Latin-American ballad born in late-19th-century Santiago de Cuba and spread across the Hispanic world by the guitar trios romanticos and orchestral crooners.") [Son Cubano](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).")<br>Guitar songs from the countryside, shaped by Cuban bolero and son.</span>
+- **Mix** <span><span class="sdts-recipe__when">1962</span><br>José Manuel Calderón records songs that are often called the first bachata records.</span>
+- **Add** <span><span class="sdts-recipe__outside">Electric guitars and the güira</span><br>Players bring in electric guitars. A metal scraper, the güira, takes the place of the maracas.</span>
+- **Mix** <span><span class="sdts-recipe__when">1990</span><br>Juan Luis Guerra's album Bachata Rosa brings the music to listeners who looked down on it.</span>
+- **Result** <span><span class="sdts-recipe__result">Bachata</span><br>Guitar music about love and heartbreak, known around the world.</span>
+
+</div>
+
+**Did you know?** For years only one radio station in the capital, Radio Guarachita, played bachata.
+
+**Not settled:** When it became a style of its own. Many point to the records of 1962, but the sociologist Tommy García calls those boleros. García and the anthropologist Deborah Pacini Hernandez see a style of its own in the 1980s.
+
+<small>Sources: [UNESCO](https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514) · [Wilfredo José Burgos Matos, scholar of Dominican culture](https://www.wlrn.org/light/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation) · [Deborah Pacini Hernandez, anthropologist](https://revista.drclas.harvard.edu/book/dominican-bachata) · [Diario Libre, José Manuel Calderón speaks](https://www.diariolibre.com/revista/musica/jose-manuel-calderon-la-bachata-es-el-unico-fenomeno-musical-con-fecha-de-nacimiento-GJ15850547) · [Diario Libre, on the dispute](https://diariolibre.com/revista/musica/el-origen-de-la-bachata-genera-controversia-KE15884187)</small>
 
 <sub>Aliases: Bachata Dominicana</sub>
 
@@ -354,6 +372,19 @@ The large ensemble format (12-25 players) organized into sax, trumpet, trombone 
 
 **Distinguishing trait:** a 'wall of sound' with sectional riffs where the shout chorus and ride-out are the most explicit and dynamically distinct of any swing genre; it's a format, not a genre.
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[New Orleans Jazz](../../model/vocabulary/genre.md#new-orleans-jazz "The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat &#x27;second line&#x27; feel.")<br>Small jazz bands of about seven players, who play many lines at once.</span>
+- **Add** <span><span class="sdts-recipe__outside">Larger bands</span> <span class="sdts-recipe__when">1920s</span><br>The bands grow to as many as 16 players.</span>
+- **Add** <span><span class="sdts-recipe__outside">Written arrangements</span><br>So many players cannot easily make it all up, so the music is more often written down.</span>
+- **Result** <span><span class="sdts-recipe__result">Big Band</span><br>A large band in sections that answer each other, with room for solos.</span>
+
+</div>
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/big-bands)</small>
+
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes)
@@ -385,6 +416,21 @@ family: [blues](#fam-blues) · era: 1900– · dance: [high](#ax-dance_relevance
 The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.
 
 **Distinguishing trait:** cyclic repetition of 12-bar choruses with AAB lyric phrasing and call-and-response between voice and instrument, rather than a dramatic arc.
+
+**How it came about:** Southern United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Work songs and field calls</span> [Spiritual](../../model/vocabulary/genre.md#spiritual "Older African-American religious folk songs that predate and feed into gospel, communal hymns from the slavery and post-emancipation eras.") <span class="sdts-recipe__outside">Folk ballads</span><br>Black Americans sing while they work, pray and tell stories. The blues grows out of these songs.</span>
+- **Result** <span><span class="sdts-recipe__result">Blues</span><br>In the 1890s it becomes a kind of music of its own. It often tells of hard times in life.</span>
+
+</div>
+
+**Did you know?** In the 1920s, record companies first recorded blues from the stage. The blues of the countryside came a few years later.
+
+**Not settled:** Where exactly it began. It is believed to come from the cotton farms, above all in the Mississippi Delta, but early blues was hardly written down.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/rural-folk-blues) · [JazzStandards.com](https://www.jazzstandards.com/theory/blues.htm)</small>
 
 **Typical feels:** [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
@@ -431,6 +477,23 @@ A driving piano style with a repeating 'eight-to-the-bar' ostinato bass in the l
 
 **Distinguishing trait:** the left hand flows continuously like a motor (vs. stride's leaping bass-chord 'oom-pah'), creating a hypnotic, danceable groove.
 
+**How it came about:** Southern United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.")<br>The blues of the countryside, and ragtime.</span>
+- **Add** <span><span class="sdts-recipe__outside">Rough bars and work camps</span> <span class="sdts-recipe__when">late 1800s</span><br>Pianists play for dancing in rough bars and in the camps of loggers and railroad workers.</span>
+- **Add** <span><span class="sdts-recipe__outside">Steam trains</span><br>It is said that the clatter of the trains inspired the rhythm.</span>
+- **Result** <span><span class="sdts-recipe__result">Boogie Woogie</span><br>Piano blues in which the left hand keeps a rolling bass and the right hand plays freely.</span>
+
+</div>
+
+**Did you know?** In Texas this piano style was called "fast western".
+
+**Not settled:** Where it began. A Texas state marker says around the town of Marshall in the early 1870s. Carnegie Hall speaks of taverns and camps all over the South.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/boogie-woogie) · [Texas Historical Commission](https://atlas.thc.texas.gov/Details/5507017804)</small>
+
 **Typical feels:** [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues)
@@ -461,13 +524,31 @@ A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, An
 
 family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance-high) · bpm: 100–130
 
-The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav' and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
+The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav', with the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
-| **Kizomba** | it is lambada-derived with a syncopated, count-and-a body-wave groove and floating melodic phrasing, where Kizomba is Angolan semba-derived with a grounded, steady African pulse. |
+| **Kizomba** | it has a syncopated, count-and-a body-wave groove and floating melodic phrasing, where Kizomba is Angolan semba-derived with a grounded, steady African pulse. |
+
+**How it came about:** French Caribbean, Paris and Brazil
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">French Caribbean zouk</span> <span class="sdts-recipe__when">around 1980</span><br>In Paris, the band Kassav' mixes Caribbean rhythms with drum machines and synthesizers.</span>
+- **Mix** <span><span class="sdts-recipe__when">1980s</span><br>The new music spreads in the Caribbean and also plays on the radio in northern Brazil.</span>
+- **Mix** <span><span class="sdts-recipe__when">1990s</span><br>Slower and more romantic zouk songs appear. It seems that they suit the dancers in Brazil well.</span>
+- **Add** <span>[Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.")<br>Dancers also bring in R&amp;B, pop and hip hop.</span>
+- **Result** <span><span class="sdts-recipe__result">Brazilian Zouk</span><br>A mix for the zouk dance floor, from Caribbean zouk to pop songs and remixes by DJs.</span>
+
+</div>
+
+**Did you know?** A 1984 hit by Kassav' says in Creole that zouk is the only medicine we have.
+
+**Not settled:** Whether this is a style of music at all. A dance blog says that Brazilian zouk is a dance without its own music. We found no source that describes a Brazilian style of zouk music.
+
+<small>Sources: [Red Bull Music Academy](https://daily.redbullmusicacademy.com/2015/12/zouk-feature) · [Fox News](https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s) · [Discovering Kizomba, dance blog](https://discoveringkizomba.com/zouk-caribbean-brazilian/) · [Wikipedia, Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk) · [SalsaVida, dance website](https://www.salsavida.com/dancepedia/brazilian-zouk/) · [Revista FT, article defending lambada](https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/)</small>
 
 <sub>Aliases: Zouk · Lambada-Zouk · Zouk-Lambada</sub>
 
@@ -521,13 +602,30 @@ An intimate vocal-jazz performance style for small supper clubs before a seated 
 
 family: [latin](#fam-latin) · era: 1953– · dance: [high](#ax-dance_relevance-high) · bpm: 100–135
 
-A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its onomatopoeic name comes from the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
+A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its name is often said to copy the sound of the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
 | **Mambo** | it is slower, simpler and more on-the-beat with a charanga flute-and-strings sound rather than the faster brass-driven big-band attack, and its signature triple-step replaces mambo's break-step. |
+
+**How it came about:** Havana
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Danzón</span> <span class="sdts-recipe__outside">Danzón-mambo</span> <span class="sdts-recipe__when">late 1940s</span><br>The violinist Enrique Jorrín joins the band Orquesta América. He writes danzones, an older dance music, and knows their newer, livelier form, from which mambo also comes.</span>
+- **Mix** <span>Many dancers find the off-beat mambo hard. Jorrín writes simpler tunes with a clear first beat.</span>
+- **Mix** <span><span class="sdts-recipe__when">1953</span><br>His song "La Engañadora" becomes a big hit.</span>
+- **Result** <span><span class="sdts-recipe__result">Cha-Cha-Chá</span><br>An easier dance music than mambo, first played mainly by bands with a flute and violins.</span>
+
+</div>
+
+**Did you know?** "La Engañadora" means "the deceiver". The song is about a woman whose curves turn out to be cushions under her clothes.
+
+**Not settled:** Its start is put in the late 1940s, in 1951, when "La Engañadora" was first played, or in 1953, when it came out. Many say that the name copies the dancers' shuffling feet. The Cuban researcher Leonardo Acosta calls that a myth and thinks of the scraped gourd in the band, while Wikipedia also names the words of the song "Silver Star".
+
+<small>Sources: [Agustín Gurza, UCLA Frontera Collection](https://frontera.library.ucla.edu/blog/2016/10/genre-history-everybody-does-cha-cha-cha) · [Wikipedia, the music](https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_%28music%29) · [Wikipedia, the dance](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29) · [New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Cha_cha_cha) · [Wikipedia, the song](https://en.wikipedia.org/wiki/La_enga%C3%B1adora)</small>
 
 <sub>Aliases: Cha-Cha · Cha Cha · Chachachá · ChaChaCha</sub>
 
@@ -558,6 +656,19 @@ family: [blues](#fam-blues) · era: 1945– · dance: [high](#ax-dance_relevance
 The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin' Wolf and amplified for loud city bars.
 
 **Distinguishing trait:** a steady, danceable shuffle groove held by a full band with amplified harmonica and electric guitar (vs. the irregular solo Delta Blues).
+
+**How it came about:** Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.")<br>The blues of the Mississippi Delta, from the countryside.</span>
+- **Add** <span><span class="sdts-recipe__outside">The move north to the city</span> <span class="sdts-recipe__when">1920s to 1950s</span><br>Many Black people leave the Delta for northern cities. The musicians among them play in the clubs and streets of Chicago.</span>
+- **Add** <span><span class="sdts-recipe__outside">Electric instruments</span> <span class="sdts-recipe__when">late 1940s and 1950s</span><br>Muddy Waters and others play the old blues on electric guitar, with a band.</span>
+- **Result** <span><span class="sdts-recipe__result">Chicago Blues</span><br>An electric city blues for a small band, often with a harmonica played into a microphone.</span>
+
+</div>
+
+<small>Sources: [PBS, The Blues](https://www.pbs.org/theblues/roadtrip/chi-dethist.html) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/urban-blues)</small>
 
 **Typical feels:** [Chicago Shuffle](rhythmic_feel/index.md#chicago-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
@@ -599,6 +710,21 @@ family: [blues](#fam-blues) · era: 1920–1935 · dance: [high](#ax-dance_relev
 Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.
 
 **Distinguishing trait:** a theatrical 'shouting' vocal over a New Orleans-style band, the first commercially successful blues, opening with a Tin Pan Alley verse before the 12-bar choruses.
+
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>Women, many of whom learned to sing in church, take the blues on stage.</span>
+- **Add** <span><span class="sdts-recipe__outside">Traveling shows and vaudeville</span> <span class="sdts-recipe__when">from the 1890s</span><br>They sing in traveling shows and variety theaters. A jazz band or a pianist plays with them.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920</span><br>Mamie Smith records "Crazy Blues". It sells very well and opens a new market for records.</span>
+- **Result** <span><span class="sdts-recipe__result">Classic Vaudeville Blues</span><br>Blues for the stage, sung by star singers. Some almost shout, others sing lightly.</span>
+
+</div>
+
+**Did you know?** As early as 1903, Ma Rainey and her husband appeared as "Ma and Pa Rainey, Assassinators of the Blues".
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues)</small>
 
 **Typical feels:** [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
@@ -718,6 +844,19 @@ Up-tempo pop engineered for the dance floor with a strong beat, hooks and club p
 
 **Distinguishing trait:** the most dance-floor-oriented branch of Pop, prioritizing a driving beat over the gentler mainstream pop song.
 
+**How it came about:** United States and United Kingdom
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") <span class="sdts-recipe__when">around 1980</span><br>Disco goes out of fashion, but it lives on in other music. Its strong beat meets the catchy tunes of pop.</span>
+- **Add** <span><span class="sdts-recipe__outside">Drum machines and synthesizers</span> <span class="sdts-recipe__when">early 1980s</span><br>In New York, Madonna uses them to write songs like those in the clubs. The first album comes out in 1983.</span>
+- **Add** <span><span class="sdts-recipe__outside">British hit producers</span> <span class="sdts-recipe__when">1980s</span><br>Stock, Aitken and Waterman make the music first and then bring in one singer after another.</span>
+- **Result** <span><span class="sdts-recipe__result">Dance Pop</span><br>Catchy, simple pop songs with a strong beat for dancing.</span>
+
+</div>
+
+<small>Sources: [The Quietus, on Madonna's first album](https://thequietus.com/opinion-and-essays/anniversary/madonna-debut-album-review/) · [Richard Buskin, Sound on Sound](https://www.soundonsound.com/node/4908985) · [Wikipedia](https://en.wikipedia.org/wiki/Dance-pop)</small>
+
 </details>
 
 <details class="sdts-term" markdown="1">
@@ -745,6 +884,22 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.
 
 **Distinguishing trait:** an insistent four-on-the-floor pulse with off-beat hi-hats built for continuous dancing (vs. the backbeat-driven Soul and Funk it grew from).
+
+**How it came about:** New York and Philadelphia
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).") [Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).") <span class="sdts-recipe__outside">Latin American music</span> <span class="sdts-recipe__when">early 1970s</span><br>DJs play these records for dancers at house parties, loft parties and other underground places in New York.</span>
+- **Add** <span><span class="sdts-recipe__outside">Black, Latino and gay dancers</span> <span class="sdts-recipe__when">early 1970s</span><br>They are most of the crowd in this new club life, and the DJ becomes its star.</span>
+- **Add** <span><span class="sdts-recipe__outside">Studio musicians in Philadelphia</span><br>At the Philadelphia International label they make the steady disco beat.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1970s</span><br>The film Saturday Night Fever carries disco to a wide public.</span>
+- **Result** <span><span class="sdts-recipe__result">Disco</span><br>Dance music with a steady bass drum on every beat, often with rich strings.</span>
+
+</div>
+
+**Did you know?** In 1979 a radio DJ in Chicago blew up thousands of records, most of them disco, in a baseball park between two games.
+
+<small>Sources: [Carnegie Hall, by the music scholar Portia Maultsby](https://timeline.carnegiehall.org/genres/disco)</small>
 
 **Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4)
 
@@ -899,6 +1054,19 @@ Rhythm-first dance music stripping soul down to a syncopated groove with a heavy
 
 **Distinguishing trait:** emphasis on the locked rhythmic groove over melody or vocal narrative (vs. its melodic, gospel-vocal parent Soul).
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).") [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.")<br>Funk grows out of these two.</span>
+- **Add** <span><span class="sdts-recipe__outside">James Brown</span> <span class="sdts-recipe__when">mid-1960s</span><br>The singer James Brown gives the music several rhythms at once.</span>
+- **Add** <span><span class="sdts-recipe__outside">Hard-hit bass and rock sounds</span> <span class="sdts-recipe__when">late 1960s</span><br>The band Sly and the Family Stone adds a hard-hit bass and sounds from rock.</span>
+- **Result** <span><span class="sdts-recipe__result">Funk</span><br>Dance music in which the rhythm matters more than the melody.</span>
+
+</div>
+
+<small>Sources: [EBSCO, on funk](https://www.ebsco.com/research-starters/music/funk-music-genre) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/funk)</small>
+
 <sub>Aliases: Funky</sub>
 
 </details>
@@ -939,6 +1107,21 @@ family: [jazz](#fam-jazz) · era: 1934– · dance: [high](#ax-dance_relevance-h
 A uniquely European acoustic style created by Django Reinhardt in 1930s France, fusing Roma (manouche) tradition with American jazz.
 
 **Distinguishing trait:** the dry, percussive 'la pompe' rhythm guitar and a string-only lineup (no drums, no horns), with virtuosic lead guitar and violin.
+
+**How it came about:** France
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Music of French dance halls</span><br>Django Reinhardt, a young Roma musician, plays in the dance halls of Paris and with accordion players.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.") <span class="sdts-recipe__when">around 1930</span><br>Reinhardt gets to know the records of Louis Armstrong, Duke Ellington and other American jazz musicians.</span>
+- **Mix** <span><span class="sdts-recipe__when">1934</span><br>With the violinist Stéphane Grappelli, Reinhardt plays in the Quintet of the Hot Club of France.</span>
+- **Result** <span><span class="sdts-recipe__result">Gypsy Jazz</span><br>Jazz on strings, led by quick guitar and violin.</span>
+
+</div>
+
+**Did you know?** A fire badly burned Reinhardt's left hand. The guitarist learned to play fast runs with just two of its fingers.
+
+<small>Sources: [Encyclopedia.com, on Django Reinhardt](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django) · [NPR, on Django Reinhardt](https://www.npr.org/2010/01/22/122865782/django-reinhardt-100-years-of-hot-jazz)</small>
 
 **Typical feels:** [Manouche Swing](rhythmic_feel/index.md#manouche-swing) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
@@ -1009,6 +1192,18 @@ The 1920s evolution of New Orleans Jazz led by Louis Armstrong's Hot Five/Seven,
 
 **Distinguishing trait:** a featured soloist (Armstrong's trumpet) carries a whole chorus, with stop-time breaks and scat singing, before the collective ride-out.
 
+**How it came about:** Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[New Orleans Jazz](../../model/vocabulary/genre.md#new-orleans-jazz "The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat &#x27;second line&#x27; feel.")<br>In the jazz of New Orleans the band plays together, loosely.</span>
+- **Add** <span><span class="sdts-recipe__outside">Louis Armstrong</span> <span class="sdts-recipe__when">1920s</span><br>Armstrong moves from New Orleans to Chicago. With his Hot Five he records solos out front, while the others back him up.</span>
+- **Result** <span><span class="sdts-recipe__result">Hot Jazz</span><br>Jazz in which one soloist can shine and make up new melodies.</span>
+
+</div>
+
+<small>Sources: [EBSCO, on the Hot Five](https://www.ebsco.com/research-starters/music/armstrong-records-hot-five) · [National Park Service](https://www.nps.gov/jazz/learn/historyculture/people_armstrong.htm)</small>
+
 **Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Ragtime](song_form.md#ragtime)
@@ -1022,9 +1217,25 @@ The 1920s evolution of New Orleans Jazz led by Louis Armstrong's Hot Five/Seven,
 
 family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
-Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.
+Electronic dance music born in Chicago in the late 1970s and 1980s, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.
 
 **Distinguishing trait:** a repetitive four-on-the-floor loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).
+
+**How it came about:** Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.")<br>Disco, played in New York clubs where many of the dancers are Black and gay.</span>
+- **Add** <span><span class="sdts-recipe__outside">New York club DJs</span> <span class="sdts-recipe__when">1977</span><br>The DJ Frankie Knuckles comes from New York to play at a Chicago club, the Warehouse.</span>
+- **Add** <span>[Funk](../../model/vocabulary/genre.md#funk "Rhythm-first dance music stripping soul down to a syncopated groove with a heavy &#x27;one&#x27;, percussive guitar and slap bass (James Brown).")<br>Knuckles blends disco with funk and German electronic pop.</span>
+- **Add** <span><span class="sdts-recipe__outside">Drum machines</span> <span class="sdts-recipe__when">1980s</span><br>DJs and producers make their own tracks with drum machines and other electronic instruments.</span>
+- **Result** <span><span class="sdts-recipe__result">House</span><br>Electronic dance music with a steady beat, named after the Warehouse.</span>
+
+</div>
+
+**Did you know?** Knuckles first met the name on a bar sign that read "We play house music". A friend explained that it meant the music of his own club.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/house) · [NPR, people who were there](https://www.npr.org/2023/03/02/1160484070/chicago-birth-of-house-music)</small>
 
 **Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4)
 
@@ -1096,6 +1307,18 @@ A crossover classification for tunes that are simultaneously jazz and blues, the
 
 **Distinguishing trait:** it works on both the swing and blues dance floors, sitting in the space between pure jazz (too much blues form/feel) and pure blues (too much jazz harmony).
 
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>The blues and jazz take shape at about the same time, around 1900.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Jazz players take the usual pattern of a blues song and put in more chords as they play.</span>
+- **Result** <span><span class="sdts-recipe__result">Jazz Blues</span><br>Blues played the jazz way, by big bands and later by small modern groups.</span>
+
+</div>
+
+<small>Sources: [JazzStandards.com](https://www.jazzstandards.com/theory/blues.htm)</small>
+
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4) · [Bebop](rhythmic_feel/index.md#bebop)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes) · [AABA](song_form.md#aaba)
@@ -1139,9 +1362,24 @@ A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments,
 
 family: [blues](#fam-blues) · era: 1940–1955 · dance: [high](#ax-dance_relevance-high) · bpm: 130–200
 
-An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock'n'roll.
+An energetic, rowdy 1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock'n'roll.
 
 **Distinguishing trait:** a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus as the climax over the 12-bar form.
+
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") [Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>Players from the big swing bands, and the blues.</span>
+- **Add** <span><span class="sdts-recipe__outside">Small bands</span> <span class="sdts-recipe__when">late 1930s and early 1940s</span><br>Louis Jordan leaves the big band sound and leads a small, tight group.</span>
+- **Add** <span>[Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.")<br>The small bands keep the rolling boogie woogie bass and the short repeated horn phrases.</span>
+- **Result** <span><span class="sdts-recipe__result">Jump Blues</span><br>Lively party music from a small band with saxophones. It leads on to rock and roll.</span>
+
+</div>
+
+**Did you know?** It is said that the music got its name because it made listeners jump to its beat.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/rhythm-blues) · [NPR, on Louis Jordan](https://www.npr.org/2008/03/04/87905064/louis-jordan-jukebox-king) · [Tom Moon, NPR](https://www.npr.org/sections/allsongs/2009/06/rock_roll_summer_school_jump_b.html)</small>
 
 **Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Shuffle](rhythmic_feel/index.md#shuffle) · [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
@@ -1159,6 +1397,21 @@ family: [swing](#fam-swing) · era: 1928–1945 · dance: [high](#ax-dance_relev
 A regional 1930s jazz style from Kansas City's 24-hour jam-session culture, more blues-based and relaxed than New York swing.
 
 **Distinguishing trait:** riff-based 'head arrangements' (by ear, not written) with a loose, laid-back groove, dominant saxophones, and antiphonal shout riffs (vs. the composed shout chorus of NY swing).
+
+**How it came about:** Kansas City
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") [Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.")<br>The blues, ragtime and boogie woogie of the region.</span>
+- **Add** <span><span class="sdts-recipe__outside">All-night clubs</span> <span class="sdts-recipe__when">1920s and 1930s</span><br>A city boss lets the night life run free. Musicians play together in the clubs all night.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s and 1930s</span><br>Players come and go, so the tunes are built from short repeated phrases that are quick to learn by heart.</span>
+- **Result** <span><span class="sdts-recipe__result">Kansas City Jazz</span><br>Loose, bluesy big band jazz with a strong drive. The saxophones stand out.</span>
+
+</div>
+
+**Did you know?** The producer John Hammond heard Count Basie's band from Kansas City on the radio and soon brought it to New York.
+
+<small>Sources: [Encyclopedia of the Great Plains](https://plainshumanities.unl.edu/encyclopedia/doc/egp.mus.025) · [University of Missouri-Kansas City](https://libweb.umkc.edu/spec-col/local627/text/introduction/blues.htm) · [KNKX public radio](https://www.knkx.org/jazz/2022-04-13/in-the-middle-of-america-nonstop-nightlife-fueled-the-improv-style-of-kansas-city-jazz)</small>
 
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
@@ -1256,6 +1509,24 @@ Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo
 |---|---|
 | **Salsa** | it is the older big-band ancestor, brassier and more orchestral with longer instrumental riff sections, where Salsa is its tighter, song-driven 1970s codification. |
 
+**How it came about:** Cuba, Mexico City and New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Danzón</span> [Son Cubano](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).") <span class="sdts-recipe__when">late 1930s</span><br>In Cuba the brothers Orestes and Cachao López, of the band Arcaño y sus Maravillas, add a lively last part to the danzón, an older dance music. It borrows from son.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1940s</span><br>Arsenio Rodríguez, who leads a son band, plays a similar off-beat style.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.") <span class="sdts-recipe__when">1940s</span><br>Big bands arrange the new rhythm with the sound of American jazz.</span>
+- **Mix** <span><span class="sdts-recipe__when">1949</span><br>Dámaso Pérez Prado moves to Mexico City. His records make him known abroad as the face of mambo.</span>
+- **Result** <span><span class="sdts-recipe__result">Mambo</span><br>Lively Cuban dance music, best known in the sound of big bands.</span>
+
+</div>
+
+**Did you know?** Arsenio Rodríguez did not call his lively closing part mambo. He called it "diablo", the devil.
+
+**Not settled:** Who invented it. Some credit the López brothers, Arsenio Rodríguez claimed it as his, and American magazines called Pérez Prado its creator.
+
+<small>Sources: [Ernesto Lechner, music writer, for AARP](https://www.aarp.org/espanol/entretenimiento/musica-cultura/info-2019/canciones-clasicas-del-mambo-ernesto-lechner.html) · [Encyclopedia of Latin American History and Culture](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mambo) · [Juliet McMains, Palladium Mambo project](https://palladium-mambo.com/project.shtml) · [Wikipedia](https://en.wikipedia.org/wiki/Mambo_%28music%29) · [David F. García, music scholar](https://www.redalyc.org/pdf/377/37716112.pdf) · [Juliet McMains, dance historian](https://www.rem.routledge.com/articles/mambo-1)</small>
+
 <sub>Aliases: Mambo Cubano · Big-Band Mambo</sub>
 
 </details>
@@ -1265,13 +1536,29 @@ Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo
 
 family: [latin](#fam-latin) · era: 1850– · dance: [high](#ax-dance_relevance-high) · bpm: 120–170
 
-The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
+The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
 | **Bachata** | it is a fast 2/4 march on tambora and güira rather than a slower 4/4 ballad led by the requinto guitar. |
+
+**How it came about:** Dominican Republic
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European contradance music</span> <span class="sdts-recipe__outside">African music</span> **?**<br>Dance music in three parts, like the European contradance, with African influences. Guitars lead it.</span>
+- **Add** <span><span class="sdts-recipe__outside">Accordion</span> <span class="sdts-recipe__when">late 1800s</span><br>The accordion comes from Germany and takes over from the string instruments.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.") <span class="sdts-recipe__when">1930s</span><br>Big bands play it with a touch of jazz, and a radio station helps to spread it.</span>
+- **Mix** <span><span class="sdts-recipe__when">after 1961</span><br>Smaller bands with horns take over and play it fast.</span>
+- **Result** <span><span class="sdts-recipe__result">Merengue</span><br>Music with a strong, steady beat from a drum and a metal scraper, led by an accordion or by horns.</span>
+
+</div>
+
+**Did you know?** The accordion player Nico Lora made up songs about the news, so people said he was like a journalist.
+
+<small>Sources: [Paul Austerlitz, music scholar, on Afropop](https://afropop.org/articles/10658) · [Paul Austerlitz, essay on merengue](https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44125/files/2026/02/Austerlitz.pdf) · [El Día, Dominican newspaper](https://eldia.com.do/el-merengue-dominicano/) · [SalsaVida, dance website](https://www.salsavida.com/dancepedia/merengue-dance/)</small>
 
 <sub>Aliases: Merengue Típico · Perico Ripiao · Merengue Dominicano</sub>
 
@@ -1302,6 +1589,24 @@ The fast, playful member of the Rioplatense tango family, built on the syncopate
 | vs | how it differs |
 |---|---|
 | **Tango** | it rides the habanera double-time 2/4 cell with a light, bouncing swing rather than the grounded marcato 4/4 walking pulse. |
+
+**How it came about:** Argentina and Uruguay
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Guajira</span> <span class="sdts-recipe__outside">Candombe</span> **?** <span class="sdts-recipe__when">1800s</span><br>A song of the countryside, sung to the guitar. Singers make up verses in it and try to outdo each other.</span>
+- **Add** <span><span class="sdts-recipe__outside">Habanera</span> <span class="sdts-recipe__when">1880s</span><br>In town it lives next to the habanera and becomes music to dance to.</span>
+- **Mix** <span><span class="sdts-recipe__when">1884</span><br>The singer Gabino Ezeiza brings the milonga into a singing duel, as his rival later tells.</span>
+- **Add** <span><span class="sdts-recipe__outside">Sebastián Piana and Homero Manzi</span> <span class="sdts-recipe__when">1931</span><br>Their "Milonga sentimental" is the first city milonga that becomes widely known. It keeps the simple beat but has a clear tune, like a tango to be sung.</span>
+- **Result** <span><span class="sdts-recipe__result">Milonga</span><br>A country song that also becomes music of the city, sung and danced.</span>
+
+</div>
+
+**Did you know?** Manzi told Piana that he knew nothing about milongas. Piana wrote the music of "Milonga sentimental" in half an hour.
+
+**Not settled:** What it grew from. Some trace it to the guajira, a song form from Spain and Cuba. The singer Gabino Ezeiza is reported to have called it a child of candombe.
+
+<small>Sources: [Wikipedia in Spanish](https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29) · [Entender el mundo, quoting the historian José Gobello](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [Sebastián Piana, composer, in his last interview](https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/) · [Horacio Ferrer, Todotango](https://www.todotango.com/english/artists/biography/1075/Sebastian-Piana/)</small>
 
 <sub>Aliases: Milonga Porteña · Milonga Ciudadana · Milonga Argentina</sub>
 
@@ -1685,6 +1990,24 @@ Energetic Afro-Cuban dance music built on the clave, montuno piano and a full ho
 
 **Distinguishing trait:** a clave-locked, horn-driven dance form within the Latin family, faster and brighter than its son and mambo roots.
 
+**How it came about:** New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Son Cubano](../../model/vocabulary/genre.md#son-cubano "The foundational Afro-Cuban genre from eastern Cuba&#x27;s Oriente, built on the son clave, the tres guitar&#x27;s syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club).") [Mambo](../../model/vocabulary/genre.md#mambo "Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente).") <span class="sdts-recipe__when">1960s</span><br>Musicians in New York, many of them Puerto Rican, play son, mambo and other Cuban styles their own way.</span>
+- **Add** <span><span class="sdts-recipe__outside">Puerto Rican bomba and plena</span><br>These styles from Puerto Rico are part of the mix too.</span>
+- **Add** <span><span class="sdts-recipe__outside">Fania Records</span> <span class="sdts-recipe__when">1964</span><br>Johnny Pacheco and Jerry Masucci start this record label. It later sells the music under one name.</span>
+- **Mix** <span><span class="sdts-recipe__when">1971</span><br>Fania's stars play at the Cheetah club. A film of the night follows and the music booms.</span>
+- **Result** <span><span class="sdts-recipe__result">Salsa</span><br>One name for New York dance music built mostly on Cuban rhythms.</span>
+
+</div>
+
+**Did you know?** The bandleader Tito Puente said that the only salsa he knew came in a bottle and was called ketchup. What he played was Cuban music.
+
+**Not settled:** Who gave it the name. The US Patent Office credits Pacheco and his partner, in the late 1960s. The historian Ned Sublette says that a radio host in Venezuela seems to be the first to use it as a name for the music, in 1964.
+
+<small>Sources: [Ned Sublette, music historian](https://daily.redbullmusicacademy.com/2013/05/bugalu-on-broadway) · [US National Park Service](https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm) · [US Patent and Trademark Office](https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa)</small>
+
 **Typical feels:** [Latin Clave](rhythmic_feel/index.md#latin-clave)
 
 **Typical song forms:** [Irregular](song_form.md#irregular)
@@ -1761,13 +2084,31 @@ Mellow, melodic rock with smooth production, gentle vocals and subdued instrumen
 
 family: [latin](#fam-latin) · era: 1900– · dance: [high](#ax-dance_relevance-high) · bpm: 140–180
 
-The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is the trunk from which mambo, cha-cha-chá, and salsa all grew, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
+The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is a main root of mambo and salsa, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
 | **Salsa** | son is the slower, sparser, tres-led acoustic root, where salsa is its faster, brighter, horn-section-driven New York codification of the same clave-and-montuno lineage. |
+
+**How it came about:** Eastern Cuba, then Havana
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Spanish country song and guitar</span> <span class="sdts-recipe__outside">African call-and-answer singing and percussion</span> <span class="sdts-recipe__when">late 1800s</span><br>In the hills of eastern Cuba the two traditions grow into a simple country music.</span>
+- **Mix** <span><span class="sdts-recipe__when">1909</span><br>A new army sends soldiers far from home. It seems that men from the east bring son to Havana this way.</span>
+- **Add** <span>[Rumba (Cuban)](../../model/vocabulary/genre.md#rumba-cuban "Secular Afro-Cuban folkloric music from the dockside solares of Havana and Matanzas, built entirely on layered congas/cajón, claves, palitos and call-and-response vocals with no melodic instruments.") <span class="sdts-recipe__when">around 1910</span><br>In Havana son meets the rumba and likely takes over its clave, a repeating beat tapped on two sticks.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>Bands of six players become the usual son band, and radio helps the music grow.</span>
+- **Result** <span><span class="sdts-recipe__result">Son Cubano</span><br>A lead singer and a choir answer each other, over guitar, percussion and the tres, a Cuban kind of guitar.</span>
+
+</div>
+
+**Did you know?** People long believed that son was born in the 1500s. In 1971 the researcher Alberto Muguercia showed that this was wrong.
+
+**Not settled:** Where it took shape. Many name the eastern hills, while some researchers say that kinds of son were all over the island. Peter Manuel suggests that much of its shape comes from the contradanza, a dance music in Havana.
+
+<small>Sources: [Cristóbal Díaz Ayala's record history, Florida International University](https://latinpop.fiu.edu/VIII%20El%20son.pdf) · [Music in Global America, online course book](https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3) · [Wikipedia](https://en.wikipedia.org/wiki/Son_cubano) · [UNESCO](https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299)</small>
 
 <sub>Aliases: Cuban Son · Son Montuno</sub>
 
@@ -1796,6 +2137,19 @@ family: [blues](#fam-blues) · era: 1960– · dance: [high](#ax-dance_relevance
 A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&B (Bobby 'Blue' Bland, Z.Z. Hill).
 
 **Distinguishing trait:** gospel vocal technique and horn-section polish, often climaxing in a vocal vamp build rather than an instrumental shout.
+
+**How it came about:** Southern United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.") <span class="sdts-recipe__when">around 1950</span><br>The young singer Bobby Bland learns the blues in Memphis, at first by copying B. B. King.</span>
+- **Add** <span>[Gospel](../../model/vocabulary/genre.md#gospel "Sacred music of African-American churches blending African rhythmic patterns with Christian hymnody, built on emotional intensity, powerful choirs, and call-and-response.") <span class="sdts-recipe__when">1950s</span><br>Bland, who also sang in a gospel group, brings a preacher's way of singing into the blues.</span>
+- **Add** <span>[Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).") <span class="sdts-recipe__when">1980s</span><br>The record company Malaco in Mississippi mixes blues and soul on albums by Z. Z. Hill, Bland and others.</span>
+- **Result** <span><span class="sdts-recipe__result">Soul Blues</span><br>Blues with smooth and heartfelt singing, close to soul. Bland is considered its pioneer.</span>
+
+</div>
+
+<small>Sources: [Encyclopedia.com, on Bobby Bland](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/bland-bobby-blue-1930) · [Bangor Daily News, with the music historian Robert Pruter](https://www.bangordailynews.com/2013/06/24/news/bobby-blue-bland-dies-rhythm-and-blues-singer-was-83/) · [Mississippi Blues Trail](https://msbluestrail.org/blues-trail-markers/malaco-records)</small>
 
 **Typical feels:** [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 
@@ -1972,6 +2326,24 @@ Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dra
 
 **Distinguishing trait:** built for the tango embrace with its characteristic marcato pulse and bandoneon lead, a specific dance form within the broader South America regional marker.
 
+**How it came about:** Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Habanera</span> [Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).") **?** <span class="sdts-recipe__when">late 1800s</span><br>Researchers mostly name these two as the closest ancestors.</span>
+- **Add** <span><span class="sdts-recipe__outside">Music of European newcomers</span><br>Spanish and Italian immigrants add their music, from dance tunes to opera and Italian songs.</span>
+- **Add** <span><span class="sdts-recipe__outside">The bandoneon</span> <span class="sdts-recipe__when">1910s</span><br>Tango bands on records play with this German squeezebox.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>The habanera beat fades. Songs with words appear, and the arrangements grow richer.</span>
+- **Result** <span><span class="sdts-recipe__result">Tango</span><br>The music of the tango, which also brings singing, poetry and dance.</span>
+
+</div>
+
+**Did you know?** Street barrel organs carried tango from one neighbourhood to the next.
+
+**Not settled:** How African it is, and where its name comes from. Some hear the rhythm of candombe in it, while others find only European roots in the music. The word may be African, Spanish or Portuguese.
+
+<small>Sources: [UNESCO](https://ich.unesco.org/en/decisions/4.COM/13.01) · [Antonio Rodríguez Villar, Todotango](https://www.todotango.com/english/history/chronicle/9/Tango-and-our-native-music) · [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/) · [Entender el mundo, quoting historians and old newspapers](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [George Mason University, Hearing the Americas](https://hearingtheamericas.org/s/the-americas/page/tango.html)</small>
+
 **Typical feels:** [Tango Marcato](rhythmic_feel/index.md#tango-marcato) · [Habanera](rhythmic_feel/index.md#habanera)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [AABB](song_form.md#aabb)
@@ -2053,6 +2425,24 @@ The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by th
 |---|---|
 | **Tango** | it is in 3/4 felt one-per-bar with a rotary, sweeping flow, where tango is a marcato 4/4 with sharp staccato accents and walked steps. |
 
+**How it came about:** Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European waltz</span> <span class="sdts-recipe__when">early 1800s</span><br>It comes as music without words, played for dancing in the homes of the better-off.</span>
+- **Add** <span><span class="sdts-recipe__outside">Travelling singers with guitars</span><br>Common people take up the waltz beat. This local waltz is called vals criollo.</span>
+- **Add** <span><span class="sdts-recipe__outside">European immigrants</span><br>Newcomers from Europe help to polish it.</span>
+- **Add** <span>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") <span class="sdts-recipe__when">1910s</span><br>Tango musicians take waltzes into their bands, write new ones and record them.</span>
+- **Result** <span><span class="sdts-recipe__result">Vals</span><br>The local waltz as tango bands play it, sometimes called tango waltz.</span>
+
+</div>
+
+**Did you know?** Rosita Melo wrote the well known waltz "Desde el alma" at the age of 14.
+
+**Not settled:** Which European waltz it grew from. Some think that poor immigrants brought simple village waltzes that shaped it. The researcher Silvina Argüello found no good record of those, and found the marks of the ballroom waltz.
+
+<small>Sources: [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/) · [Silvina Argüello, doctoral thesis](https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf) · [Roberto Selles, Todotango](https://www.todotango.com/english/history/chronicle/183/Desde-el-alma-Desde-el-alma-a-romantic-criollo-waltz/)</small>
+
 <sub>Aliases: Tango Vals · Tango Waltz · Vals Criollo · Vals Cruzado</sub>
 
 </details>
@@ -2065,6 +2455,22 @@ family: [jazz](#fam-jazz) · era: 1930– · dance: [high](#ax-dance_relevance-h
 Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).
 
 **Distinguishing trait:** a sung 32-bar AABA chorus, with improvisation pared to a half-chorus scat or instrumental solo, and the narrative verse often dropped.
+
+**How it came about:** United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.")<br>The blues singers of the stage come before the jazz singers.</span>
+- **Add** <span><span class="sdts-recipe__outside">Louis Armstrong</span> <span class="sdts-recipe__when">1920s</span><br>Armstrong sings freely with the beat and makes scat popular, which is singing with made-up sounds.</span>
+- **Result** <span><span class="sdts-recipe__result">Vocal Jazz</span><br>Singing that swings and is free to make things up.</span>
+
+</div>
+
+**Did you know?** In 1924 the bandleader Fletcher Henderson turned Armstrong down when Armstrong asked to sing on a record.
+
+**Not settled:** Who counts as a jazz singer. It is often hard to tell jazz singers from blues and pop singers.
+
+<small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/vaudevilleclassic-blues) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/big-bands) · [Library of Congress blog](https://blogs.loc.gov/loc/2016/02/all-this-jazz/) · [Library of Congress](https://www.loc.gov/exhibits/jazz-singers/overview.html) · [NPR, on Armstrong the singer](https://www.npr.org/2007/08/22/13829155/louis-armstrong-the-singer)</small>
 
 **Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
@@ -2082,6 +2488,19 @@ family: [blues](#fam-blues) · era: 1940– · dance: [high](#ax-dance_relevance
 Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&B.
 
 **Distinguishing trait:** an uptown, swinging band sound with horns and piano (vs. the rawer, harmonica-and-slide sound of Chicago Blues).
+
+**How it came about:** California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Blues from Texas</span> <span class="sdts-recipe__when">1930s and 1940s</span><br>Blues musicians from Texas move to California. Among them are the guitarist T-Bone Walker and the pianist Charles Brown.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Walker sings the blues with a small jazz band. Brown learns from the playing of the jazz pianist Art Tatum.</span>
+- **Add** <span><span class="sdts-recipe__outside">Electric guitar</span><br>Walker makes the electric guitar the lead instrument of a blues band.</span>
+- **Result** <span><span class="sdts-recipe__result">West Coast Blues</span><br>A relaxed, jazzy blues from California, in which the piano often stands out.</span>
+
+</div>
+
+<small>Sources: [EBSCO, on T-Bone Walker](https://www.ebsco.com/research-starters/biography/t-bone-walker) · [National Endowment for the Arts, on Charles Brown](https://www.arts.gov/honors/heritage/charles-brown) · [Carnegie Hall](https://timeline.carnegiehall.org/genres/urban-blues) · [All About Blues Music](https://www.allaboutbluesmusic.com/west-coast-blues)</small>
 
 **Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 

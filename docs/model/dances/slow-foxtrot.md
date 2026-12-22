@@ -1,6 +1,6 @@
 # Slow Foxtrot
 
-The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in long steps, and one movement runs into the next. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
+A smooth, slow ballroom dance. Couples glide around the floor in long steps, and one movement runs into the next. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -39,6 +39,25 @@ The smooth, slow ballroom form of the foxtrot. Couples glide around the floor in
 
 </div>
 
+## How it came about
+
+England
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.")<br>The American dance, which joins the waltz in London ballrooms in the 1910s.</span>
+- **Add** <span><span class="sdts-recipe__outside">Long gliding walks</span> <span class="sdts-recipe__when">about 1918</span><br>Dancers in London take gliding steps, slow, quick, quick. Josephine Bradley, one of them, saw the English style start there.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1920</span><br>Bands in London play the foxtrot more slowly, which invites longer steps.</span>
+- **Add** <span><span class="sdts-recipe__outside">Josephine Bradley and G. K. Anderson</span> <span class="sdts-recipe__when">early 1920s</span><br>This pair does well in contests and is admired for its foxtrot. Their dancing helps to settle the style.</span>
+- **Mix** <span><span class="sdts-recipe__when">1924</span><br>The Imperial Society of Teachers of Dancing starts a ballroom group. It sets down how to dance the foxtrot and three other dances.</span>
+- **Result** <span><span class="sdts-recipe__result">Slow Foxtrot</span><br>A slow foxtrot with long, gliding steps.</span>
+
+</div>
+
+**Did you know?** One of its steps, the feather, is said to come from an accident. A man's shiny leather shoes stuck together, so he had to step to the outside.
+
+<small>Sources: [Imperial Society of Teachers of Dancing](https://istd.org/dance/dance-genres/modern-ballroom/history-of-modern-ballroom) · [Theresa Buckland, dance historian](https://pure.roehampton.ac.uk/ws/files/743667/Part_1_Waltz_original_submission.pdf) · [Dan and Sandi Finch, round dance teachers, on a book by Oliver Wessel-Therhorn](https://www.rounddancing.net/dance/articles/guest/finch/names.html)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 112 to 120 beats a minute.
@@ -52,7 +71,7 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 - [Slow Foxtrot](../../model/dances/slow-foxtrot.md "The International Standard slow foxtrot: a smooth progressive closed-hold dance in 4/4 built on long gliding strides, soft rise and fall and unbroken flowing movement, refined in 1920s England from the American social fox trot of the 1910s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:25.7%;width:2.9%"></span></span> <span>112–120</span>
 - [Quickstep](../../model/dances/quickstep.md "A fast, light International Standard dance in 4/4 that developed in 1920s England from the quick-time foxtrot and the Charleston, combining gliding progressive figures with quick runs, hops, skips and chassés.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:57.1%;width:2.9%"></span></span> <span>200–208</span>
 - [Slow Waltz](../../model/dances/slow-waltz.md "The slowest International Standard dance: a smooth, progressive 3/4 ballroom waltz with continuous rise and fall, body sway and closed-hold turning figures travelling around the floor.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:15.7%;width:2.1%"></span></span> <span>84–90</span>
-- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England in the 1920s from the Argentine tango that reached Paris and London before the First World War.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
+- [Tango (Intl)](../../model/dances/tango-intl.md "The International Standard ballroom tango: a codified, progressive closed-hold dance with sharp staccato head and foot actions and no rise and fall, standardised in England from the 1920s on; the staccato came in the 1930s.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:4.3%"></span></span> <span>120–132</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

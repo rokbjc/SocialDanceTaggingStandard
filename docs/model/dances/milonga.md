@@ -40,6 +40,27 @@ The quick and playful dance of the tango family, also the name of a tango dance 
 
 </div>
 
+## How it came about
+
+Buenos Aires
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Candombe</span> **?** <span class="sdts-recipe__when">by 1883</span><br>The writer Ventura Lynch says that the city's young street men made it up to mock the dances of Black people. An old Black woman later tells a magazine that they copied it from her people.</span>
+- **Add** <span>[Milonga (music)](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).")<br>Singers from the countryside bring their milonga songs to town. Young men make up dances to them.</span>
+- **Add** <span><span class="sdts-recipe__outside">Habanera</span><br>The dancers bring in the moves they use in the habanera, the polka and the mazurka.</span>
+- **Mix** <span>At first the dancers stand apart. Later they hold each other, and often two men dance together.</span>
+- **Mix** <span><span class="sdts-recipe__when">1930s</span><br>New milonga songs from the city reach the ballrooms.</span>
+- **Result** <span><span class="sdts-recipe__result">Milonga</span><br>A dance that comes before tango and feeds it. Today many tango steps are used in it too.</span>
+
+</div>
+
+**Did you know?** The word milonga comes from Kimbundu, a language of Angola. It means "word" or "words".
+
+**Not settled:** What it grew from. Lynch calls it a mockery of Black dances. A university project calls it a new way to dance to the habanera.
+
+<small>Sources: [Isaac Otero, Crónicas de la Emigración](https://www.cronicasdelaemigracion.com/opinion/isaac-otero/iniciales-testimonios-milonga-tango/20180430115754086082.html) · [Entender el mundo, quoting the historian José Gobello](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [Sebastián Piana, composer, in his last interview](https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/) · [George Mason University, Hearing the Americas](https://hearingtheamericas.org/s/the-americas/page/tango.html) · [Los Angeles Tango Academy](https://www.latangoacademy.com/blog/the-three-faces-of-tango) · [Wikipedia in Spanish](https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29)</small>
+
 ## How to choose a song
 
 - **Tempo helps.** 75 to 120 beats a minute.
@@ -53,7 +74,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 - [Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:12.5%;width:16.1%"></span></span> <span>75–120</span>
 - [Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:10.7%"></span></span> <span>110–140</span>
 - [Vals](../../model/dances/vals.md "The Argentine tango waltz (vals criollo): danced with the tango embrace and walking vocabulary to 3/4 tango-orchestra waltzes, stepping mainly on the accented first beat of each bar with a continuous, rotating flow.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:21.4%"></span></span> <span>180–240</span>
-- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
+- [Canyengue](../../model/dances/canyengue.md "An early-20th-century tango style from the arrabal (working-class outskirts) of Buenos Aires, revived in the 1990s and danced in a very close, offset embrace with bent knees and grounded, playful rhythmic steps on a strongly marked 2/4 pulse.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:25.0%;width:7.1%"></span></span> <span>110–130</span>
 
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 

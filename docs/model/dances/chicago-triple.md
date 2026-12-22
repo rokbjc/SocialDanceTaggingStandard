@@ -1,6 +1,6 @@
 # Chicago Triple
 
-A lively blues dance made in Chicago for the electric bands of the city. Its base is a triple step, three steps in two beats, and dancers leave it and come back to it as the music asks. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+A lively blues dance for electric bands. Its base is a triple step, three steps in two beats, and dancers leave it and come back to it as the music asks. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -36,6 +36,22 @@ A lively blues dance made in Chicago for the electric bands of the city. Its bas
     In some songs the band hits one beat and waits. The couple can stop too, and return to the triple step with the band.
 
 </div>
+
+## How it came about
+
+Chicago
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
+- **Add** <span>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")<br>The dance is made in Chicago for the more electric blues of the city, which has a shuffle beat.</span>
+- **Result** <span><span class="sdts-recipe__result">Chicago Triple</span><br>A dance built on a basic step in three quick parts, which dancers leave and come back to.</span>
+
+</div>
+
+**Not settled:** Who made the dance, and in which year. We found no source that says it. A blog says in passing that a Chicago triple-step was becoming a blues dance in the 1960s.
+
+<small>Sources: [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Spurlock Museum, history of blues dance](https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html) · [Vicci Moore, blues dance teacher](https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/) · [Blues and Jazz Dance Book Club, a blog](https://bluesjazzbookclub.com/2019/12/15/what-we-know-about-boogaloo-the-dance-of-the-1960s/)</small>
 
 ## How to choose a song
 

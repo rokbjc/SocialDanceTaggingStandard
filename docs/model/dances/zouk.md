@@ -1,6 +1,6 @@
 # Zouk
 
-A partner dance from Brazil that grew out of the lambada in the early 1990s, when its dancers changed to zouk records from the French Caribbean. Waves run through the body, and the follower's upper body and head can move in wide circles. Wikipedia: [Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk).
+A partner dance with waves that run through the body. The follower's upper body and head can move in wide circles. Wikipedia: [Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
 
@@ -40,11 +40,31 @@ A partner dance from Brazil that grew out of the lambada in the early 1990s, whe
 
 </div>
 
+## How it came about
+
+Brazil
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Lambada</span> <span class="sdts-recipe__when">1980s</span><br>A close Brazilian partner dance that becomes a craze around the world.</span>
+- **Add** <span><span class="sdts-recipe__outside">French Caribbean zouk</span> <span class="sdts-recipe__when">early 1990s</span><br>The lambada craze fades. Dancers carry on to slower zouk records and change their moves to fit.</span>
+- **Add** <span><span class="sdts-recipe__outside">Samba de Gafieira</span><br>Teachers in Rio make the dance easier to learn. They borrow from other Brazilian dances.</span>
+- **Mix** <span><span class="sdts-recipe__when">2006</span><br>Teachers meet and vote for the name Brazilian zouk.</span>
+- **Result** <span><span class="sdts-recipe__result">Zouk</span><br>A smooth partner dance with flowing body moves and rolls of the head.</span>
+
+</div>
+
+**Did you know?** Rio had an event called the Burial of Lambada. The first zouk teachers say that DJs were unhappy because so many people wanted lambada.
+
+**Not settled:** Where it was born and whether it is new. A council of zouk teachers names Rio, while others name Porto Seguro. Some say that it is still lambada, danced to other music.
+
+<small>Sources: [Brazilian Zouk Dance Council](https://www.brazilianzoukcouncil.com/educational/history/origin-bzdc) · [Navarro, Buarque and Menegaldo, university researchers](https://seer.ufrgs.br/index.php/presenca/article/download/134784/90183) · [Fox News](https://www.foxnews.com/lifestyle/brazils-zouk-dancing-gains-loyal-following-in-u-s) · [Revista FT, article defending lambada](https://revistaft.com.br/zouk-lambada-lambazouk-zouk-brasileiro-mitos-verdades-e-evolucao/)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 70 to 100 beats a minute.
 - **Rhythm must fit too.** [Zouk-Lambada](../../model/feels/zouk-lambada.md "A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.").
+- **Genre helps.** [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27;, with the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 

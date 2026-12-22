@@ -1,6 +1,6 @@
 # Jive (Intl)
 
-The fastest of the ballroom Latin dances. It came from the American jitterbug, which soldiers brought to Europe around 1940, and dancers stay on the spot with springy knees, kicks and flicks. Wikipedia: [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29).
+The fastest of the ballroom Latin dances. Dancers stay on the spot with springy knees, kicks and flicks. Wikipedia: [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
 
@@ -39,6 +39,26 @@ The fastest of the ballroom Latin dances. It came from the American jitterbug, w
 
 </div>
 
+## How it came about
+
+Britain
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-recipe__outside">Jitterbug</span> <span class="sdts-recipe__when">late 1930s and 1940s</span><br>Young people in Britain try these American swing dances. From 1942 American soldiers bring them over and make them much more popular.</span>
+- **Add** <span><span class="sdts-recipe__outside">British dance teachers</span> <span class="sdts-recipe__when">1940s</span><br>They tame the wild jitterbug into a calmer ballroom dance, and people call it jive.</span>
+- **Mix** <span><span class="sdts-recipe__when">1947</span><br>A London teachers' society puts it on its first list of Latin dances, as American Swing (Jive).</span>
+- **Mix** <span><span class="sdts-recipe__when">1960s</span><br>It joins the Latin dances in international competitions, though it comes from the United States.</span>
+- **Result** <span><span class="sdts-recipe__result">Jive (Intl)</span><br>A very fast competition dance with quick triple steps, kicks and turns.</span>
+
+</div>
+
+**Did you know?** Many dance halls did not want it. Even in the 1950s, there were still signs that said "No Jive".
+
+**Not settled:** When it became a competition dance. A jive teacher says that four Latin dances and the jive were put together in 1960. An article by two dance teachers says that the jive came in as the fifth dance in 1968.
+
+<small>Sources: [Frances Rust, sociologist, thesis of 1968](https://repository.royalholloway.ac.uk/file/2187f0ed-7fb5-499a-b448-54c0bff01523/1/10098156.pdf) · [Dave Doyle, The Syncopated Times](https://syncopatedtimes.com/the-complex-history-of-british-swing-dancing/) · [National Jazz Archive, by a dance teacher](https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2) · [Imperial Society of Teachers of Dancing](https://www.istd.org/dance/dance-genres/latin-american/) · [John Sweeney, jive teacher](https://modernjive.com/history/history3.html) · [Sandi and Dan Finch, round dance teachers](http://www.rounddancing.net/dance/articles/guest/finch/allamerican.html) · [SalsaVida, dance site](https://www.salsavida.com/dancepedia/jive/)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 168 to 184 beats a minute.
@@ -49,7 +69,7 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 
 <div class="sdts-tempo" markdown="1">
 
-- [Jive (Intl)](../../model/dances/jive-intl.md "The International Latin competition jive, codified in 1950s Britain from American jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks and flicks under a strict competition technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:45.7%;width:5.7%"></span></span> <span>168–184</span>
+- [Jive (Intl)](../../model/dances/jive-intl.md "The International Latin competition jive, codified in Britain in the 1940s and 1950s from American jitterbug and swing: a very fast, bouncy 4/4 dance on the spot built on triple-step chassés, kicks and flicks under a strict competition technique.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:45.7%;width:5.7%"></span></span> <span>168–184</span>
 - [Rockabilly Jive](../../model/dances/rockabilly-jive.md "The social jive of the rockabilly and rock&#x27;n&#x27;roll scene, danced to medium and fast records of the 1950s and to the bands that revive them.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:35.7%;width:16.1%"></span></span> <span>140–185</span>
 - [Boogie Woogie](../../model/dances/boogie-woogie.md "An energetic partner dance set to boogie woogie, rock&#x27;n&#x27;roll and rockabilly, with a strong European competitive scene (WRRC).") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:21.4%"></span></span> <span>120–180</span>
 - [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
