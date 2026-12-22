@@ -8,6 +8,7 @@ A slow partner dance, chest to chest. Partners have time for extra small steps a
 - <span>Tempo</span> <span markdown="span">**70–110** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")</span>
 - <span>Rhythm</span> <span markdown="span">[Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</span>
+- <span>Danced at</span> <span markdown="span">[Late nights after a swing dance](https://glenechopark.org/node/4926 "Source: Late Night Slow Bal Dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Slow Balboa`</span>
 
@@ -40,6 +41,23 @@ A slow partner dance, chest to chest. Partners have time for extra small steps a
 
 </div>
 
+## How it came about
+
+Southern California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")<br>Balboa dancers like to dance to slow songs too.</span>
+- **Add** <span><span class="sdts-recipe__outside">Dean Raftery's own way</span><br>Raftery, one of the old Balboa dancers, dances to slow music with his wife Nancy. He calls it Slow Bal.</span>
+- **Mix** <span><span class="sdts-recipe__when">2000s</span><br>He teaches it, and younger dancers fall for it and add steps of their own.</span>
+- **Result** <span><span class="sdts-recipe__result">Slow Balboa</span><br>A slow, smooth Balboa with triple steps.</span>
+
+</div>
+
+**Not settled:** How old it is. A dance school says it goes back to the 1940s. A pupil of Raftery says that people today learn it the way Raftery and his wife danced it around 1990, and that Raftery danced it before then too.
+
+<small>Sources: [The Lindy Circle](https://www.lindycircle.com/history/balboa/) · [Interview with Mickey Fortanasce, teacher](https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/) · [Fortanasce on Slow Balboa](https://www.kellyandmickey.com/post/so-what-is-slow-balboa) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/dean-raftery) · [Slowfeet Studio](https://slowfeetstudio.nl/about-slow-bal-2/)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -68,23 +86,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Duke Ellington and His Orchestra: Never No Lament**<br>A relaxed swing at about 80 beats a minute leaves room for small triple steps on each beat. Johnny Hodges plays a long, smooth saxophone line, and the couple glides through its turns with it.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-Southern California
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span>[Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")<br>Balboa dancers like to dance to slow songs too.</span>
-- **Add** <span><span class="sdts-recipe__outside">Dean Raftery's own way</span><br>Raftery, one of the old Balboa dancers, dances to slow music with his wife Nancy. He calls it Slow Bal.</span>
-- **Mix** <span><span class="sdts-recipe__when">2000s</span><br>He teaches it, and younger dancers fall for it and add steps of their own.</span>
-- **Result** <span><span class="sdts-recipe__result">Slow Balboa</span><br>A slow, smooth Balboa with triple steps.</span>
-
-</div>
-
-**Not settled:** How old it is. A dance school says it goes back to the 1940s. A pupil of Raftery says that people today learn it the way Raftery and his wife danced it around 1990, and that Raftery danced it before then too.
-
-<small>Sources: [The Lindy Circle](https://www.lindycircle.com/history/balboa/) · [Interview with Mickey Fortanasce, teacher](https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/) · [Fortanasce on Slow Balboa](https://www.kellyandmickey.com/post/so-what-is-slow-balboa) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/dean-raftery) · [Slowfeet Studio](https://slowfeetstudio.nl/about-slow-bal-2/)</small>
 
 ## In the tag
 

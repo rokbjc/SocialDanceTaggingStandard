@@ -9,6 +9,7 @@ The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings
 
 - <span>Tempo</span> <span markdown="span">**120–128** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Cha-Cha (Intl)`, short for International</span>
 

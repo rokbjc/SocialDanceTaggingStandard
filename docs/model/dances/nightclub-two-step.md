@@ -9,6 +9,7 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 
 - <span>Tempo</span> <span markdown="span">**75–90** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Soft Rock](../../model/vocabulary/genre.md#soft-rock "Mellow, melodic rock with smooth production, gentle vocals and subdued instrumentation.")</span>
+- <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Nightclub Two-Step`</span>
 

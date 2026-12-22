@@ -7,6 +7,7 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Vals`</span>
 

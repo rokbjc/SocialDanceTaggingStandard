@@ -8,6 +8,7 @@ A lively partner dance. Partners face each other, mostly move along a line, and 
 - <span>Tempo</span> <span markdown="span">**120–180** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")</span>
 - <span>Rhythm</span> <span markdown="span">[Boogie Shuffle](../../model/feels/boogie-shuffle.md "The piano left hand (or bass) drives eight notes per bar (&#x27;8 to the bar&#x27;) as a rolling motor, the signature of boogie-woogie; the notes are usually swung, sometimes nearly even.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).") · [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).")</span>
+- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England") · [Rockabilly weekends](https://www.vintageinn.ca/?p=5716 "Source: Viva Las Vegas, told by a dancer")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Boogie Woogie`</span>
 
@@ -40,6 +41,25 @@ A lively partner dance. Partners face each other, mostly move along a line, and 
 
 </div>
 
+## How it came about
+
+Europe
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-recipe__outside">Jitterbug</span><br>Swing dances from the United States.</span>
+- **Add** <span><span class="sdts-recipe__outside">American soldiers</span> <span class="sdts-recipe__when">1940s</span><br>They bring the dances to Europe. In Germany, the soldiers' clubs slowly open to local people, who dance there too.</span>
+- **Add** <span>[Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") <span class="sdts-recipe__when">1950s</span><br>The dance fits the new music well, and more and more people dance it.</span>
+- **Result** <span><span class="sdts-recipe__result">Boogie Woogie</span><br>A European partner dance of its own, danced at parties and in contests.</span>
+
+</div>
+
+**Did you know?** A woman moved from East to West Berlin in 1949, and dancing was one of her reasons. She was already crossing over to dance at the Americans.
+
+**Not settled:** When it got its name. A Berlin club says that Boogie Woogie came to Germany as a new dance right after the war. A Dutch association says that most countries called it rock'n'roll until contests changed the name in the early 1990s.
+
+<small>Sources: [Dutch Boogie Association](https://dutchboogieassociation.nl/en/about-boogie-woogie/) · [Summer Jamboree festival](https://www.summerjamboree.com/en/1940s/boogie-woogie/) · [Lurklurk, a dancer's history page](https://www.lurklurk.org/lindyhop/history.html) · [taz on Lena Rudeck's book](https://taz.de/Buch-ueber-westalliierte-Soldatenclubs/!5947669) · [Boogie Club Berlin](http://web.archive.org/web/20130120063016/http://www.boogie-club-berlin.de:80/alles.htm)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Jive (Intl), the numbers are those in ballroom competitions.
@@ -67,25 +87,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Louis Jordan: Caldonia**<br>The fast long-short beat drives the dancers' bounce and quick kicks. Several times the band stops for a shout, so couples can freeze and start again together when the beat returns.<br>[Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-Europe
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span>[Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-recipe__outside">Jitterbug</span><br>Swing dances from the United States.</span>
-- **Add** <span><span class="sdts-recipe__outside">American soldiers</span> <span class="sdts-recipe__when">1940s</span><br>They bring the dances to Europe. In Germany, the soldiers' clubs slowly open to local people, who dance there too.</span>
-- **Add** <span>[Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") <span class="sdts-recipe__when">1950s</span><br>The dance fits the new music well, and more and more people dance it.</span>
-- **Result** <span><span class="sdts-recipe__result">Boogie Woogie</span><br>A European partner dance of its own, danced at parties and in contests.</span>
-
-</div>
-
-**Did you know?** A woman moved from East to West Berlin in 1949, and dancing was one of her reasons. She was already crossing over to dance at the Americans.
-
-**Not settled:** When it got its name. A Berlin club says that Boogie Woogie came to Germany as a new dance right after the war. A Dutch association says that most countries called it rock'n'roll until contests changed the name in the early 1990s.
-
-<small>Sources: [Dutch Boogie Association](https://dutchboogieassociation.nl/en/about-boogie-woogie/) · [Summer Jamboree festival](https://www.summerjamboree.com/en/1940s/boogie-woogie/) · [Lurklurk, a dancer's history page](https://www.lurklurk.org/lindyhop/history.html) · [taz on Lena Rudeck's book](https://taz.de/Buch-ueber-westalliierte-Soldatenclubs/!5947669) · [Boogie Club Berlin](http://web.archive.org/web/20130120063016/http://www.boogie-club-berlin.de:80/alles.htm)</small>
 
 ## In the tag
 

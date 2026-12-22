@@ -7,6 +7,7 @@ A partner dance from California with roots in Lindy Hop. The follower moves back
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
+- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England") · [Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York") · [Discofox evenings](https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen "Source: Open Dance, university of Kaiserslautern") · [Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
 - <span>Family</span> <span markdown="span">[West Coast Swing](../../model/vocabulary/dances/west-coast-swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`West Coast Swing`</span>
 

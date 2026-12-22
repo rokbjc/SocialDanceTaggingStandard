@@ -40,6 +40,26 @@ A fast partner dance. Partners stay in one place and kick, stomp and step togeth
 
 </div>
 
+## How it came about
+
+St. Louis, Missouri
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") **?**<br>Some accounts lead back to the Charleston.</span>
+- **Add** <span><span class="sdts-recipe__outside">Hop Toddle</span> <span class="sdts-recipe__when">1920s</span><br>It seems to be the city's own Charleston for couples, and dancers show it in contests.</span>
+- **Add** <span><span class="sdts-recipe__outside">Black dancers of St. Louis</span><br>Most of the early white dancers say that Black dancers danced it well before they did.</span>
+- **Mix** <span><span class="sdts-recipe__when">about 1935</span><br>It seems to take shape around this time. Dancers mix it with Lindy Hop.</span>
+- **Result** <span><span class="sdts-recipe__result">St. Louis Shag</span><br>A fast dance with stomps and kicks that starts side by side. In St. Louis it is simply the Shag.</span>
+
+</div>
+
+**Did you know?** In 1926 Los Angeles goes wild for a dance called the St. Louis Hop. A dance teacher from St. Louis goes to look, and finds the Flea Hop she knows from home.
+
+**Not settled:** Which dance it grew from. St. Louis Magazine names Lindy Hop and not the Charleston.
+
+<small>Sources: [Christian Frommelt, dance researcher](https://stlouisshag.com/history/) · [Frommelt on the Hop Toddle](https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/) · [Shag.lt](https://shag.lt/st-louis-shag/) · [St. Louis Magazine](https://www.stlmag.com/Swing-Out/)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -68,26 +88,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Benny Goodman: Benny&#x27;s Bugle**<br>A small swing band plays short phrases that repeat. The couple can keep one kick pattern for a phrase and change it with the next.<br>[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-St. Louis, Missouri
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") **?**<br>Some accounts lead back to the Charleston.</span>
-- **Add** <span><span class="sdts-recipe__outside">Hop Toddle</span> <span class="sdts-recipe__when">1920s</span><br>It seems to be the city's own Charleston for couples, and dancers show it in contests.</span>
-- **Add** <span><span class="sdts-recipe__outside">Black dancers of St. Louis</span><br>Most of the early white dancers say that Black dancers danced it well before they did.</span>
-- **Mix** <span><span class="sdts-recipe__when">about 1935</span><br>It seems to take shape around this time. Dancers mix it with Lindy Hop.</span>
-- **Result** <span><span class="sdts-recipe__result">St. Louis Shag</span><br>A fast dance with stomps and kicks that starts side by side. In St. Louis it is simply the Shag.</span>
-
-</div>
-
-**Did you know?** In 1926 Los Angeles goes wild for a dance called the St. Louis Hop. A dance teacher from St. Louis goes to look, and finds the Flea Hop she knows from home.
-
-**Not settled:** Which dance it grew from. St. Louis Magazine names Lindy Hop and not the Charleston.
-
-<small>Sources: [Christian Frommelt, dance researcher](https://stlouisshag.com/history/) · [Frommelt on the Hop Toddle](https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/) · [Shag.lt](https://shag.lt/st-louis-shag/) · [St. Louis Magazine](https://www.stlmag.com/Swing-Out/)</small>
 
 ## In the tag
 

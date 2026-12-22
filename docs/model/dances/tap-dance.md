@@ -40,6 +40,26 @@ The dancer makes music with metal plates under the shoes: the feet play like a d
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">West African step dances</span> <span class="sdts-recipe__outside">Irish jig</span> <span class="sdts-recipe__when">1600s and 1700s</span><br>Enslaved West Africans, and people from Britain and Ireland, bring their step dances to America. There the dances slowly mix.</span>
+- **Add** <span><span class="sdts-recipe__outside">Clog dance</span> <span class="sdts-recipe__when">1840s</span><br>It comes from Lancashire in England, with wooden soles.</span>
+- **Add** <span>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") <span class="sdts-recipe__when">about 1900</span><br>Its off-beat rhythms reach the stage and change the dance a lot.</span>
+- **Add** <span><span class="sdts-recipe__outside">Metal plates</span> <span class="sdts-recipe__when">early 1900s</span><br>Dancers put them on their shoes, and the steps ring out.</span>
+- **Result** <span><span class="sdts-recipe__result">Tap Dance</span><br>A dance that you hear as well as see. It grows up side by side with jazz.</span>
+
+</div>
+
+**Did you know?** The clog dancer Jennie Worrell hid two bullets in each hollow heel. They made her sound faster than she was.
+
+**Not settled:** When the dances mixed. Hill says the 1600s and 1700s, Sadler's Wells says the early 1800s.
+
+<small>Sources: [Constance Valis Hill, dance historian](https://www.folkstreams.net/contexts/tap-dance-in-america-a-short-history-by-constance-valis-hill) · [Sadler's Wells](https://www.sadlerswells.com/discover-dance/more-about-dance/tap/)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -67,26 +87,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Bill Robinson: Doin&#x27; the New Low Down**<br>The band keeps a steady pulse like a clock, and the dancer's feet play quicker rhythms on top of it. You hear the taps themselves, so a learner can follow them like a drum part.<br>[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-United States
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span><span class="sdts-recipe__outside">West African step dances</span> <span class="sdts-recipe__outside">Irish jig</span> <span class="sdts-recipe__when">1600s and 1700s</span><br>Enslaved West Africans, and people from Britain and Ireland, bring their step dances to America. There the dances slowly mix.</span>
-- **Add** <span><span class="sdts-recipe__outside">Clog dance</span> <span class="sdts-recipe__when">1840s</span><br>It comes from Lancashire in England, with wooden soles.</span>
-- **Add** <span>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") <span class="sdts-recipe__when">about 1900</span><br>Its off-beat rhythms reach the stage and change the dance a lot.</span>
-- **Add** <span><span class="sdts-recipe__outside">Metal plates</span> <span class="sdts-recipe__when">early 1900s</span><br>Dancers put them on their shoes, and the steps ring out.</span>
-- **Result** <span><span class="sdts-recipe__result">Tap Dance</span><br>A dance that you hear as well as see. It grows up side by side with jazz.</span>
-
-</div>
-
-**Did you know?** The clog dancer Jennie Worrell hid two bullets in each hollow heel. They made her sound faster than she was.
-
-**Not settled:** When the dances mixed. Hill says the 1600s and 1700s, Sadler's Wells says the early 1800s.
-
-<small>Sources: [Constance Valis Hill, dance historian](https://www.folkstreams.net/contexts/tap-dance-in-america-a-short-history-by-constance-valis-hill) · [Sadler's Wells](https://www.sadlerswells.com/discover-dance/more-about-dance/tap/)</small>
 
 ## In the tag
 

@@ -10,6 +10,7 @@ A partner dance from the discos of Europe in the 1970s, still danced at parties 
 - <span>Tempo</span> <span markdown="span">**110–130** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.")</span>
 - <span>Rhythm</span> <span markdown="span">[Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</span>
+- <span>Danced at</span> <span markdown="span">[Discofox evenings](https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen "Source: Open Dance, university of Kaiserslautern")</span>
 - <span>Family</span> <span markdown="span">[Disco](../../model/vocabulary/dances/disco/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Discofox`</span>
 

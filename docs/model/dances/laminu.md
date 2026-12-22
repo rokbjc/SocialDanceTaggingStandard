@@ -40,6 +40,24 @@ A slow partner dance in a close hold. Partners take large steps and travel and t
 
 </div>
 
+## How it came about
+
+Long Beach, California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")<br>Young people in Long Beach dance it too.</span>
+- **Add** <span><span class="sdts-recipe__outside">Slow songs</span> <span class="sdts-recipe__when">probably the 1940s</span><br>Some of them like slow music best, and their dancing changes to fit it.</span>
+- **Result** <span><span class="sdts-recipe__result">Laminu</span><br>A slow, close dance. It takes larger steps than Balboa and covers more of the floor.</span>
+
+</div>
+
+**Did you know?** One of the old dancers said the name comes from a college club called Lambda Nu, after two Greek letters. A teacher looked for the club and found no trace of it.
+
+**Not settled:** Whether it is a kind of Slow Balboa. Some people count it as one, others keep the two apart.
+
+<small>Sources: [The Lindy Circle](https://www.lindycircle.com/history/laminu/) · [Interview with Mickey Fortanasce, teacher](https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/dean-raftery)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -68,24 +86,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Artie Shaw and His Orchestra: Star Dust**<br>The band swings softly at about 85 beats a minute, so the couple has time for a full step on each beat. The long melody of the clarinet and the trumpet lets the partners stretch a turn across a phrase and stay close.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-Long Beach, California
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span>[Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.")<br>Young people in Long Beach dance it too.</span>
-- **Add** <span><span class="sdts-recipe__outside">Slow songs</span> <span class="sdts-recipe__when">probably the 1940s</span><br>Some of them like slow music best, and their dancing changes to fit it.</span>
-- **Result** <span><span class="sdts-recipe__result">Laminu</span><br>A slow, close dance. It takes larger steps than Balboa and covers more of the floor.</span>
-
-</div>
-
-**Did you know?** One of the old dancers said the name comes from a college club called Lambda Nu, after two Greek letters. A teacher looked for the club and found no trace of it.
-
-**Not settled:** Whether it is a kind of Slow Balboa. Some people count it as one, others keep the two apart.
-
-<small>Sources: [The Lindy Circle](https://www.lindycircle.com/history/laminu/) · [Interview with Mickey Fortanasce, teacher](https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/dean-raftery)</small>
 
 ## In the tag
 

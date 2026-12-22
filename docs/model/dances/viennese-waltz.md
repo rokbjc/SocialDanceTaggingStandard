@@ -9,6 +9,7 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
 
 - <span>Tempo</span> <span markdown="span">**174–180** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Viennese Waltz`</span>
 

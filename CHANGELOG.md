@@ -17,6 +17,7 @@ All notable changes are documented here. Format follows
   `Dance.TempoWide`. Balboa: 150–240 BPM.
 - The pages of the swing dances and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
   years and sources (`data/origins.yaml`).
+- The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 
 ### Fixed
 - Laminu, Slow Balboa, Country Two-Step and Country Waltz have their core rhythmic feels. The list of feels no longer says

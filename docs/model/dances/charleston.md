@@ -8,6 +8,7 @@ Feet twist in and out, and legs kick forward and back. People dance it alone, wi
 - <span>Tempo</span> <span markdown="span">**140–220** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")</span>
 - <span>Rhythm</span> <span markdown="span">[Stride](../../model/feels/stride.md "A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 (&#x27;oom-pah-oom-pah&#x27;), rooted in the Harlem stride tradition.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
+- <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Charleston`</span>
 
@@ -40,6 +41,25 @@ Feet twist in and out, and legs kick forward and back. People dance it alone, wi
 
 </div>
 
+## How it came about
+
+South Carolina and New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Ring shout</span> <span class="sdts-recipe__outside">Cotillion</span> **?**<br>Nobody can say who made it or where. Historians and a pianist who played for the dancers name these.</span>
+- **Add** <span><span class="sdts-recipe__outside">The move to New York</span> <span class="sdts-recipe__when">1910s</span><br>Black people from South Carolina move to New York and bring their steps. James P. Johnson plays the piano for them.</span>
+- **Add** <span><span class="sdts-recipe__outside">A Broadway show</span> <span class="sdts-recipe__when">1923</span><br>Runnin' Wild has a Charleston number with a song by Johnson. Soon people dance it far and wide.</span>
+- **Result** <span><span class="sdts-recipe__result">Charleston</span><br>The dance craze of the 1920s, danced alone or with a partner.</span>
+
+</div>
+
+**Did you know?** Johnson said that at first it was just an ordinary cotillion step, and it had no name.
+
+**Not settled:** Who or what it is named after. Many say the city. The pianist Willie Smith recalled that some people named it after Russell Brown, a dancer from that city whose nickname was Charleston.
+
+<small>Sources: [Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/tracing-roots-charleston-dance) · [Lincoln Center](https://lincolncenter.org/article/the-makings-of-a-broadway-hit-the-charleston-james-p-johnson-and-san-juan-hill) · [Sound American](https://soundamerican.org/issues/alien/james-p-johnson-carolina-shout-charleston) · [Stanford University, social dance](https://socialdance.stanford.edu/Syllabi/jazz_age.htm)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.
@@ -68,25 +88,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Golden Gate Orchestra: Charleston**<br>Two strong beats in each bar carry the swinging kicks, forward and back. The band opens with the uneven Charleston rhythm, and later its short stops leave space for a kick or a pose.<br>[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-South Carolina and New York
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span><span class="sdts-recipe__outside">Ring shout</span> <span class="sdts-recipe__outside">Cotillion</span> **?**<br>Nobody can say who made it or where. Historians and a pianist who played for the dancers name these.</span>
-- **Add** <span><span class="sdts-recipe__outside">The move to New York</span> <span class="sdts-recipe__when">1910s</span><br>Black people from South Carolina move to New York and bring their steps. James P. Johnson plays the piano for them.</span>
-- **Add** <span><span class="sdts-recipe__outside">A Broadway show</span> <span class="sdts-recipe__when">1923</span><br>Runnin' Wild has a Charleston number with a song by Johnson. Soon people dance it far and wide.</span>
-- **Result** <span><span class="sdts-recipe__result">Charleston</span><br>The dance craze of the 1920s, danced alone or with a partner.</span>
-
-</div>
-
-**Did you know?** Johnson said that at first it was just an ordinary cotillion step, and it had no name.
-
-**Not settled:** Who or what it is named after. Many say the city. The pianist Willie Smith recalled that some people named it after Russell Brown, a dancer from that city whose nickname was Charleston.
-
-<small>Sources: [Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/tracing-roots-charleston-dance) · [Lincoln Center](https://lincolncenter.org/article/the-makings-of-a-broadway-hit-the-charleston-james-p-johnson-and-san-juan-hill) · [Sound American](https://soundamerican.org/issues/alien/james-p-johnson-carolina-shout-charleston) · [Stanford University, social dance](https://socialdance.stanford.edu/Syllabi/jazz_age.htm)</small>
 
 ## In the tag
 

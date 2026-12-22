@@ -40,6 +40,26 @@ Jazz dancing without a partner, also called vernacular or authentic jazz. Dancer
 
 </div>
 
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">West African dance</span> <span class="sdts-recipe__outside">European dance</span><br>Enslaved Africans keep parts of their own dancing. On the plantations it mixes with European dance.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Black dancers answer the new music with footwork of their own, alone or with a partner.</span>
+- **Add** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-recipe__when">1920s</span><br>You can dance it without holding anyone. The jazz steps of the 1930s work the same way.</span>
+- **Mix** <span><span class="sdts-recipe__when">1980s</span><br>New dancers learn from the old Savoy dancers. Frankie Manning gives them the Shim Sham, an old tap routine, without the taps.</span>
+- **Result** <span><span class="sdts-recipe__result">Solo Jazz</span><br>Jazz dancing without a partner, improvised or in a known routine.</span>
+
+</div>
+
+**Did you know?** The Shim Sham was first called the Goofus, because people danced it in a goofy way.
+
+**Not settled:** Who first called the old jazz dances authentic. A teacher names the dancer Pepsi Bethel. The historian Harri Heinilä finds the word in 1959, with the writer Marshall Stearns, and with Bethel only in the 1970s.
+
+<small>Sources: [LibreTexts, dance textbook](https://human.libretexts.org/Bookshelves/Dance/Dance_Studies%3A_Choreographing_Dance_and_Life_%28Worth%29/05%3A_American_Jazz_Dance/5.02%3A_A_Brief_History_of_Jazz_Dance) · [National Jazz Archive, part 1](https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1) · [National Jazz Archive, part 2](https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2) · [Heinilä on the 1980s](https://authenticjazzdance.wordpress.com/wp-content/uploads/2024/05/who-started-the-revival-of-interest-in-the-lindy-hop-in-the-1980s.pdf) · [Cape Town Swing](https://capetownswing.co.za/2023/06/the-shim-sham-a-brief-history-of-a-swing-dance-institution/) · [Dance Spirit](https://dancespirit.com/the_shim_sham_a_tap_tradition/) · [Harri Heinilä, historian, doctoral thesis](https://helda.helsinki.fi/handle/10138/159332)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -67,26 +87,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Jimmie Lunceford: &#x27;Tain&#x27;t What You Do**<br>The swing is lively but not rushed, so a dancer without a partner can finish every kick, slide and stamp. Swing dancers often use this recording for the Shim Sham, a group routine.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-United States
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span><span class="sdts-recipe__outside">West African dance</span> <span class="sdts-recipe__outside">European dance</span><br>Enslaved Africans keep parts of their own dancing. On the plantations it mixes with European dance.</span>
-- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Black dancers answer the new music with footwork of their own, alone or with a partner.</span>
-- **Add** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-recipe__when">1920s</span><br>You can dance it without holding anyone. The jazz steps of the 1930s work the same way.</span>
-- **Mix** <span><span class="sdts-recipe__when">1980s</span><br>New dancers learn from the old Savoy dancers. Frankie Manning gives them the Shim Sham, an old tap routine, without the taps.</span>
-- **Result** <span><span class="sdts-recipe__result">Solo Jazz</span><br>Jazz dancing without a partner, improvised or in a known routine.</span>
-
-</div>
-
-**Did you know?** The Shim Sham was first called the Goofus, because people danced it in a goofy way.
-
-**Not settled:** Who first called the old jazz dances authentic. A teacher names the dancer Pepsi Bethel. The historian Harri Heinilä finds the word in 1959, with the writer Marshall Stearns, and with Bethel only in the 1970s.
-
-<small>Sources: [LibreTexts, dance textbook](https://human.libretexts.org/Bookshelves/Dance/Dance_Studies%3A_Choreographing_Dance_and_Life_%28Worth%29/05%3A_American_Jazz_Dance/5.02%3A_A_Brief_History_of_Jazz_Dance) · [National Jazz Archive, part 1](https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1) · [National Jazz Archive, part 2](https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2) · [Heinilä on the 1980s](https://authenticjazzdance.wordpress.com/wp-content/uploads/2024/05/who-started-the-revival-of-interest-in-the-lindy-hop-in-the-1980s.pdf) · [Cape Town Swing](https://capetownswing.co.za/2023/06/the-shim-sham-a-brief-history-of-a-swing-dance-institution/) · [Dance Spirit](https://dancespirit.com/the_shim_sham_a_tap_tradition/) · [Harri Heinilä, historian, doctoral thesis](https://helda.helsinki.fi/handle/10138/159332)</small>
 
 ## In the tag
 

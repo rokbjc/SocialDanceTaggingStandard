@@ -40,6 +40,23 @@ A free solo dance to electronic music with swing samples. Dancers mix Charleston
 
 </div>
 
+## How it came about
+
+Europe
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.")<br>Dances of the old swing and jazz years. Electro swing moves remind people of them.</span>
+- **Add** <span>[Electro Swing (music)](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).") <span class="sdts-recipe__when">2000s</span><br>New music that mixes old swing with electronic beats. London gets a club night for it in 2009.</span>
+- **Add** <span><span class="sdts-recipe__outside">Melbourne Shuffle</span> <span class="sdts-recipe__when">2010s</span><br>The German dancer Sven Otten mixes it with the Charleston, and millions watch his videos.</span>
+- **Result** <span><span class="sdts-recipe__result">Electro Swing</span><br>A dance without fixed rules or a partner. Dancers share their videos online.</span>
+
+</div>
+
+**Did you know?** Otten learned to dance from online videos and filmed himself in his room.
+
+<small>Sources: [Tanzschule Diel](https://tanzschule-diel.de/tanz-abc/) · [Monumental Movement](https://monumental-movement.jp/en/column-electro-swing/) · [Interview with Nick Hollywood, club founder](https://electroswingthing.com/10-questions-to-nick-hollywood/) · [Interview with the dancer Smilin](https://electroswingthing.com/10-questions-to-smilin/) · [Agency page of Sven Otten](https://www.martapr.com/svenotten) · [Electro Swing Thing on Otten](https://electroswingthing.com/sven-otten/) · [Wikipedia](https://en.wikipedia.org/wiki/Sven_Otten)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -71,23 +88,6 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Caravan Palace: Lone Digger**<br>An even, hard beat on all four counts suits the fast sliding and running steps that this dance takes from club dancing. It is quicker than Booty Swing and leaves less time for kicks.<br>[Electro Swing](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-Europe
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.")<br>Dances of the old swing and jazz years. Electro swing moves remind people of them.</span>
-- **Add** <span>[Electro Swing (music)](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).") <span class="sdts-recipe__when">2000s</span><br>New music that mixes old swing with electronic beats. London gets a club night for it in 2009.</span>
-- **Add** <span><span class="sdts-recipe__outside">Melbourne Shuffle</span> <span class="sdts-recipe__when">2010s</span><br>The German dancer Sven Otten mixes it with the Charleston, and millions watch his videos.</span>
-- **Result** <span><span class="sdts-recipe__result">Electro Swing</span><br>A dance without fixed rules or a partner. Dancers share their videos online.</span>
-
-</div>
-
-**Did you know?** Otten learned to dance from online videos and filmed himself in his room.
-
-<small>Sources: [Tanzschule Diel](https://tanzschule-diel.de/tanz-abc/) · [Monumental Movement](https://monumental-movement.jp/en/column-electro-swing/) · [Interview with Nick Hollywood, club founder](https://electroswingthing.com/10-questions-to-nick-hollywood/) · [Interview with the dancer Smilin](https://electroswingthing.com/10-questions-to-smilin/) · [Agency page of Sven Otten](https://www.martapr.com/svenotten) · [Electro Swing Thing on Otten](https://electroswingthing.com/sven-otten/) · [Wikipedia](https://en.wikipedia.org/wiki/Sven_Otten)</small>
 
 ## In the tag
 

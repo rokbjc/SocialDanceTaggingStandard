@@ -9,6 +9,7 @@ The slow ballroom waltz, also called the English waltz. Couples travel around th
 
 - <span>Tempo</span> <span markdown="span">**84–90** beats per minute</span>
 - <span>Rhythm</span> <span markdown="span">[Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.")</span>
+- <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Slow Waltz`</span>
 
