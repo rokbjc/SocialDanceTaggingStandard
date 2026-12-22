@@ -282,7 +282,7 @@ Anthemic, polished album-oriented rock built for big venues with big hooks and s
 
 family: [latin](#fam-latin) · era: 1960– · dance: [high](#ax-dance_relevance-high) · bpm: 108–152
 
-Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as "música de amargue" before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
+Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called "música de amargue", before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
 
 **Distinguishing trait**, 
 
@@ -524,13 +524,13 @@ A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, An
 
 family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance-high) · bpm: 100–130
 
-The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav' and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
+The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav', with the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
-| **Kizomba** | it is lambada-derived with a syncopated, count-and-a body-wave groove and floating melodic phrasing, where Kizomba is Angolan semba-derived with a grounded, steady African pulse. |
+| **Kizomba** | it has a syncopated, count-and-a body-wave groove and floating melodic phrasing, where Kizomba is Angolan semba-derived with a grounded, steady African pulse. |
 
 **How it came about:** French Caribbean, Paris and Brazil
 
@@ -602,7 +602,7 @@ An intimate vocal-jazz performance style for small supper clubs before a seated 
 
 family: [latin](#fam-latin) · era: 1953– · dance: [high](#ax-dance_relevance-high) · bpm: 100–135
 
-A Cuban dance-music genre created by violinist Enrique Jorrín around 1953 as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its onomatopoeic name comes from the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
+A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its name is often said to copy the sound of the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
 
 **Distinguishing trait**, 
 
@@ -1217,7 +1217,7 @@ The 1920s evolution of New Orleans Jazz led by Louis Armstrong's Hot Five/Seven,
 
 family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
-Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.
+Electronic dance music born in Chicago in the late 1970s and 1980s, built on a four-on-the-floor kick around 120-130 BPM with looped samples and synth basslines.
 
 **Distinguishing trait:** a repetitive four-on-the-floor loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).
 
@@ -1362,7 +1362,7 @@ A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments,
 
 family: [blues](#fam-blues) · era: 1940–1955 · dance: [high](#ax-dance_relevance-high) · bpm: 130–200
 
-An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock'n'roll.
+An energetic, rowdy 1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock'n'roll.
 
 **Distinguishing trait:** a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus as the climax over the 12-bar form.
 
@@ -1536,7 +1536,7 @@ Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo
 
 family: [latin](#fam-latin) · era: 1850– · dance: [high](#ax-dance_relevance-high) · bpm: 120–170
 
-The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, originally accordion-led (perico ripiao) and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
+The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
 
 **Distinguishing trait**, 
 
@@ -2084,13 +2084,31 @@ Mellow, melodic rock with smooth production, gentle vocals and subdued instrumen
 
 family: [latin](#fam-latin) · era: 1900– · dance: [high](#ax-dance_relevance-high) · bpm: 140–180
 
-The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is the trunk from which mambo, cha-cha-chá, and salsa all grew, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
+The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is a main root of mambo and salsa, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
 
 **Distinguishing trait**, 
 
 | vs | how it differs |
 |---|---|
 | **Salsa** | son is the slower, sparser, tres-led acoustic root, where salsa is its faster, brighter, horn-section-driven New York codification of the same clave-and-montuno lineage. |
+
+**How it came about:** Eastern Cuba, then Havana
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Spanish country song and guitar</span> <span class="sdts-recipe__outside">African call-and-answer singing and percussion</span> <span class="sdts-recipe__when">late 1800s</span><br>In the hills of eastern Cuba the two traditions grow into a simple country music.</span>
+- **Mix** <span><span class="sdts-recipe__when">1909</span><br>A new army sends soldiers far from home. It seems that men from the east bring son to Havana this way.</span>
+- **Add** <span>[Rumba (Cuban)](../../model/vocabulary/genre.md#rumba-cuban "Secular Afro-Cuban folkloric music from the dockside solares of Havana and Matanzas, built entirely on layered congas/cajón, claves, palitos and call-and-response vocals with no melodic instruments.") <span class="sdts-recipe__when">around 1910</span><br>In Havana son meets the rumba and likely takes over its clave, a repeating beat tapped on two sticks.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>Bands of six players become the usual son band, and radio helps the music grow.</span>
+- **Result** <span><span class="sdts-recipe__result">Son Cubano</span><br>A lead singer and a choir answer each other, over guitar, percussion and the tres, a Cuban kind of guitar.</span>
+
+</div>
+
+**Did you know?** People long believed that son was born in the 1500s. In 1971 the researcher Alberto Muguercia showed that this was wrong.
+
+**Not settled:** Where it took shape. Many name the eastern hills, while some researchers say that kinds of son were all over the island. Peter Manuel suggests that much of its shape comes from the contradanza, a dance music in Havana.
+
+<small>Sources: [Cristóbal Díaz Ayala's record history, Florida International University](https://latinpop.fiu.edu/VIII%20El%20son.pdf) · [Music in Global America, online course book](https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.3) · [Wikipedia](https://en.wikipedia.org/wiki/Son_cubano) · [UNESCO](https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299)</small>
 
 <sub>Aliases: Cuban Son · Son Montuno</sub>
 

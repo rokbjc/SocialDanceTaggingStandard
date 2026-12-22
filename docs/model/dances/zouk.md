@@ -8,7 +8,7 @@ A partner dance with waves that run through the body. The follower's upper body 
 <div class="sdts-facts" markdown="1">
 
 - <span>Tempo</span> <span markdown="span">**70–100** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")</span>
+- <span>Music</span> <span markdown="span">[Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27;, with the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")</span>
 - <span>Rhythm</span> <span markdown="span">[Zouk-Lambada](../../model/feels/zouk-lambada.md "A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement.")</span>
 - <span>Danced at</span> <span markdown="span">[Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
@@ -80,7 +80,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 ## Which music
 
-Typical genres: [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")
+Typical genres: [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27;, with the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")
 
 ## In the tag
 

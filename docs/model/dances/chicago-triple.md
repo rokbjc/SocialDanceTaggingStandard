@@ -45,7 +45,7 @@ Chicago
 
 <div class="sdts-recipe" markdown="1">
 
-- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
+- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
 - **Add** <span>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")<br>The dance is made in Chicago for the more electric blues of the city, which has a shuffle beat.</span>
 - **Result** <span><span class="sdts-recipe__result">Chicago Triple</span><br>A dance built on a basic step in three quick parts, which dancers leave and come back to.</span>
 

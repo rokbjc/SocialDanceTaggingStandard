@@ -44,7 +44,7 @@ United States
 
 <div class="sdts-recipe" markdown="1">
 
-- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
+- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
 - **Result** <span><span class="sdts-recipe__result">Texas Shuffle</span><br>A dance with sliding, shuffling feet. Partners pull apart and press together to make turns. It goes with West Coast blues, which Texas musicians play in California.</span>
 
 </div>

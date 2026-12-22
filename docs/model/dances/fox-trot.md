@@ -53,7 +53,7 @@ United States
 
 <div class="sdts-recipe" markdown="1">
 
-- **Start with** <span>[One-Step](../../model/dances/one-step.md "A walking couple dance of the 1910s, danced in a close hold to ragtime, with one step to each beat and no set pattern; the dance the Castles popularised before the social Fox Trot displaced it.") <span class="sdts-recipe__outside">Ragtime two-step</span> **?**<br>Walking dances to ragtime. It most likely began as a change to the One-Step.</span>
+- **Start with** <span>[One-Step](../../model/dances/one-step.md "A walking couple dance of the 1910s, danced in a close hold to ragtime, with one step to each beat and no set pattern; the dance the Castles popularised.") <span class="sdts-recipe__outside">Ragtime two-step</span> **?**<br>Walking dances to ragtime. It most likely began as a change to the One-Step.</span>
 - **Add** <span><span class="sdts-recipe__outside">African American dancers</span> <span class="sdts-recipe__when">before 1914</span><br>The dancer Vernon Castle sees it in a club for Black people, says a story written down in 1919. A headline of 1914 has the Castles call it a Black step.</span>
 - **Add** <span><span class="sdts-recipe__outside">The Memphis Blues</span><br>The Castles' band leader, James Reese Europe, plays this tune slowly. The Castles make up a dance to it, as its composer W.C. Handy tells the story.</span>
 - **Mix** <span><span class="sdts-recipe__when">July 1914</span><br>A New York paper says that the stage dancers Billy Kent and Jeanette Warner have made up the Fox Trot.</span>

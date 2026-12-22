@@ -44,7 +44,7 @@ Foothills of the Appalachian Mountains
 
 <div class="sdts-recipe" markdown="1">
 
-- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived from the 2000s within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
+- **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
 - **Add** <span>[Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") <span class="sdts-recipe__when">1920s</span><br>Dance teachers say that the dance comes from the foothills of the Appalachians, alongside the music.</span>
 - **Result** <span><span class="sdts-recipe__result">Piedmont Triple</span><br>A relaxed but fast, shuffling step in three quick parts. It goes with the finger-picked guitar blues of the Piedmont, the land between the Atlantic coast and the Appalachian Mountains.</span>
 
