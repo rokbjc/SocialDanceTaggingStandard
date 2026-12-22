@@ -819,7 +819,7 @@ public sealed class SocialDanceVocabulary
 
     /// <summary>
     /// All dance terms contributed by the named packs, deduped by id and in pack/catalog order:
-    /// e.g. <c>EnabledDances("swing", "blues")</c> for a swing+blues library.
+    /// e.g. <c>EnabledDances(PackIds.Swing, PackIds.Blues)</c> for a swing+blues library.
     /// </summary>
     public IReadOnlyList<VocabularyTerm> EnabledDances(params PackId[] packNames)
     {

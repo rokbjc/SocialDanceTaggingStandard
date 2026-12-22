@@ -73,7 +73,7 @@ if (report.HasUnresolvedConflicts) { /* park in a human queue */ }
 
 // The sync seam is value-agnostic. Either canonicalize the imported dances yourself (here) or pass
 // TaxonomyValueTranslator to resolve 'LH' <-> 'Lindy Hop' inside sync (scenario 10):
-var dances = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
+var dances = SocialDanceVocabulary.LoadDefault().Dances(PackIds.Swing, PackIds.Blues);
 // "LH; Bal"  ->  "Lindy Hop; Balboa"
 mirror.Flush();   // persists the TXXX:SDTS_MM5_SYNC baseline + saves the file
 ```
@@ -128,8 +128,8 @@ pool in the 60–100 BPM band and sequences the social as opener → peak → co
 
 ```csharp
 var vocab    = SocialDanceVocabulary.LoadDefault();
-var danceDim = vocab.Dances("swing", "blues");
-var feelDim  = vocab.Dimension("rhythmic_feel")!;
+var danceDim = vocab.Dances(PackIds.Swing, PackIds.Blues);
+var feelDim  = vocab.Dimension(DimensionIds.RhythmicFeel)!;
 var slowDrag = feelDim.Resolve("Slow Drag");
 
 using var file = SdtsFile.OpenId3(path);
@@ -263,9 +263,9 @@ FieldValidationResult r = FieldValidator.Validate("400", bpm);   // r.IsValid ==
 FieldValidator.Validate("Lindy Hop; Blues:traditional", dances); // -> bad_grade
 
 // Pass 2: vocabulary/alias (FieldValidator does NOT check membership for open enums)
-var dim = SocialDanceVocabulary.LoadDefault().Dances("swing", "blues");
-dim.Resolve("LH")?.Canonical;        // "Lindy Hop"  (code or alias -> canonical)
-dim.Resolve("Lindyhop");             // null         (no fuzzy match -> needs_manual_fix)
+var dim = SocialDanceVocabulary.LoadDefault().Dances(PackIds.Swing, PackIds.Blues);
+var known   = dim.Resolve("LH")?.Canonical;  // "Lindy Hop"  (code or alias -> canonical)
+var unknown = dim.Resolve("Lindyhop");       // null         (no fuzzy match -> needs_manual_fix)
 ```
 
 **Why two passes.** `FieldValidator` is per-value **shape** only; it intentionally skips membership
@@ -402,7 +402,7 @@ pipeline. Scenarios 1–9 are tasks; this is the composition view.
 var vocab = SocialDanceVocabulary.LoadDefault();
 var extra = new[] { new FieldMirror(new FieldId("fs_energy"), new TagKey("FS_ENERGY"), new TagKey("Songs-DB_Custom2")) };
 using var mm = MediaMonkeyMirror.Open(path, MirrorSyncOptions.Default,
-    translator: new TaxonomyValueTranslator(vocab, "; ", "swing", "blues"),
+    translator: new TaxonomyValueTranslator(vocab, "; ", PackIds.Swing, PackIds.Blues),
     additionalFields: extra);
 mm.Sync();    // now 'LH; Bal' in the MM Occasion column imports as 'Lindy Hop; Balboa'
 mm.Flush();
@@ -442,7 +442,7 @@ dimensions like genre/mood live in `data/vocabulary/core/<dim>.yaml` instead.)
 python scripts/gen_vocab_docs.py    # compile the C# baseline + regenerate docs/model/vocabulary/ (browser lists it)
 python scripts/validate_data.py     # data validity + cross-checks: CI gate
 cd dotnet && dotnet test            # the drift gate confirms the compiled baseline matches the YAML
-# LoadDefault().Dances("swing","blues").Resolve("Collegiate Shag") now resolves
+# LoadDefault().Dances(PackIds.Swing, PackIds.Blues).Resolve("Collegiate Shag") now resolves
 ```
 
 **What validates / generates.** `gen_vocab_docs.py` compiles the term into `BaselineVocabulary.g.cs` + the
@@ -473,9 +473,9 @@ overlay never mutates the baseline: `With()` returns a NEW vocabulary; a `"dance
 // Fluent builder (runtime):
 var vocab = SocialDanceVocabulary.LoadDefault()
     .Customize()
-        .AddAlias("dances", "Lindy Hop", "#LH")  // a personal code; the baseline has only the bare LH
-        .AddAlias("genre", "Swing", "My Swing")  // house shorthand
-        .AddTerm("genre", new VocabularyTerm("balkan-brass", "Balkan Brass",
+        .AddAlias(SocialDanceVocabulary.DancesDimension, "Lindy Hop", "#LH")  // a personal code; the baseline has only the bare LH
+        .AddAlias(DimensionIds.Genre, "Swing", "My Swing")  // house shorthand
+        .AddTerm(DimensionIds.Genre, new VocabularyTerm("balkan-brass", "Balkan Brass",
                  new[] { "Brass BG" }, false, new Dictionary<string, object?>()))
     .Build();                                    // -> a NEW vocabulary; baseline untouched
 

@@ -120,15 +120,17 @@ tag bindings stay dependency-light:
 using SocialDanceTaggingStandard.Taxonomy;
 
 var vocab = SocialDanceVocabulary.LoadDefault();
-vocab.Dimension("genre").Resolve("Swing");          // canonical/alias lookup
-vocab.Packs["swing"].Dances.Resolve("LH");          // → "Lindy Hop" (bare display code)
-vocab.EnabledDances("swing", "blues");              // merged dance set for a swing+blues library
-vocab.IsValid("mood", "Happy");                     // membership check (alias-aware)
-vocab.Normalize("genre", new[]{"Swing","Big Band"}); // dedup + parent/child hierarchy resolution
+vocab.Dimension(DimensionIds.Genre)?.Resolve("Swing");   // canonical/alias lookup
+vocab.Packs[PackIds.Swing].Dances.Resolve("LH");         // → "Lindy Hop" (bare display code)
+vocab.EnabledDances(PackIds.Swing, PackIds.Blues);   // merged dance set for a swing+blues library
+vocab.IsValid(DimensionIds.Mood, "Happy");            // membership check (alias-aware)
+vocab.Normalize(DimensionIds.Genre, new[]{"Swing","Big Band"}); // dedup + parent/child hierarchy resolution
 
-var lindy = vocab.Packs["swing"].Dances.Resolve("Lindy Hop");
-lindy.Display.Code;   // "LH"    lindy.Display.Emoji;  // "🤸"
-lindy.Display.Icon;   // "mdi:dance-ballroom" (Iconify, any set)   lindy.Display.Color;  // "#E0A030"
+var display = vocab.Packs[PackIds.Swing].Dances.Resolve("Lindy Hop")?.Display;
+var code  = display?.Code;    // "LH"
+var emoji = display?.Emoji;   // "🤸"
+var icon  = display?.Icon;    // "game-icons:high-kick" (Iconify, any set)
+var color = display?.Color;   // "#E6433B"
 ```
 
 **Rich descriptions are canonical.** Each term's `description` is the authoritative prose for that value:
@@ -153,9 +155,9 @@ var vocab = SocialDanceVocabulary.LoadDefault(new FileInfo("my.sdvo.yaml"));
 ```csharp
 var vocab = SocialDanceVocabulary.LoadDefault()
     .Customize()
-        .AddAlias("genre", "Swing", "My Swing")
-        .AddAlias("dances", "Lindy Hop", "#LH")   // your own shorthand, on a pack dance term
-        .AddTerm("genre", myTerm)
+        .AddAlias(DimensionIds.Genre, "Swing", "My Swing")
+        .AddAlias(SocialDanceVocabulary.DancesDimension, "Lindy Hop", "#LH")   // your own shorthand, on a pack dance term
+        .AddTerm(DimensionIds.Genre, myTerm)
     .Build();
 ```
 
