@@ -14,7 +14,7 @@ All notable changes are documented here. Format follows
   first rule is for Balboa.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
-- The pages of Balboa and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
+- The pages of the swing dances and Kizomba and the genres Kizomba and Swing tell how they came about: a short recipe with
   years and sources (`data/origins.yaml`).
 
 ### Fixed

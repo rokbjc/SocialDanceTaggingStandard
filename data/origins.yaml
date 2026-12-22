@@ -39,8 +39,8 @@
     source: [sherman, circle]
   unsettled:
     text: >-
-      When it began. Some of the old dancers believed that it was there in the 1920s, but nobody has shown a paper or a
-      film from that time. The researcher Lewis Orchard finds that it came up with swing music in the early 1930s.
+      When it began. Some of the old dancers believed that it was there in the 1920s, but we found no paper or film from
+      that time. The researcher Lewis Orchard finds that it came up with swing music in the early 1930s.
       Wikipedia gives 1932 as the first record, without saying which one.
     source: [swungover, wikipedia]
   sources:
@@ -578,4 +578,190 @@
     wikipedia:
       title: Wikipedia
       url: https://en.wikipedia.org/wiki/Sven_Otten
+      read: '2026-12-22'
+
+- dance: Lindy Hop
+  place: Harlem, New York
+  start:
+    what:
+      - dance: Charleston
+      - outside: Breakaway
+        kind: dance
+    when: 1920s
+    text: The Charleston gives the footwork. In the breakaway, partners let go of the close hold and improvise.
+    source: [wikipedia, thesis]
+  then:
+    - add:
+        outside: A dance marathon
+        kind: other
+      when: '1928'
+      text: >-
+        George Snowden and Mattie Purnell dance in it for days. Snowden later says that the new dance starts there, with a
+        fling outward and a few steps alone.
+      source: [thesis]
+    - add:
+        genre: Swing
+      when: 1930s
+      text: The new swing music is smoother, and so the dance flows more.
+      source: [thesis, archive1]
+    - when: 1930s
+      text: At the Savoy Ballroom, Frankie Manning and other young dancers let their partners fly through the air.
+      source: [nea, archive2]
+  result:
+    text: A dance in which partners swing apart and come together again.
+    source: [thesis]
+  fact:
+    text: Snowden once said that it all began with a mistake. His partner lost her grip, and he covered it up.
+    source: [thesis]
+  unsettled:
+    text: >-
+      Where it began and who named it. Snowden also said that he danced the marathon with steps from the Savoy, so the
+      dance may be older. A popular story says he named it there after the pilot Charles Lindbergh. Papers of that
+      summer write Lindbergh Hop, and Lindy Hop is first found in September 1928. Nobody knows who chose the name.
+    source: [thesis, archive2, congress]
+  sources:
+    thesis:
+      title: Harri Heinilä, historian, doctoral thesis
+      url: https://helda.helsinki.fi/handle/10138/159332
+      read: '2026-12-22'
+    archive1:
+      title: National Jazz Archive, part 1
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1
+      read: '2026-12-22'
+    archive2:
+      title: National Jazz Archive, part 2
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+      read: '2026-12-22'
+    nea:
+      title: National Endowment for the Arts
+      url: https://arts.gov/honors/heritage/frankie-manning
+      read: '2026-12-22'
+    congress:
+      title: Library of Congress
+      url: https://www.loc.gov/loc/lcib/9513/afc.html
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/History_of_Lindy_Hop
+      read: '2026-12-22'
+
+- dance: Charleston
+  place: South Carolina and New York
+  start:
+    maybe: true
+    what:
+      - outside: Ring shout
+        kind: dance
+      - outside: Cotillion
+        kind: dance
+    text: Nobody can say who made it or where. Historians and a pianist who played for the dancers name these.
+    source: [lincoln, library]
+  then:
+    - add:
+        outside: The move to New York
+        kind: other
+      when: 1910s
+      text: >-
+        Black people from South Carolina move to New York and bring their steps. James P. Johnson plays the piano for
+        them.
+      source: [soundamerican, lincoln, library]
+    - add:
+        outside: A Broadway show
+        kind: other
+      when: '1923'
+      text: Runnin' Wild has a Charleston number with a song by Johnson. Soon people dance it far and wide.
+      source: [library, lincoln, stanford]
+  result:
+    text: The dance craze of the 1920s, danced alone or with a partner.
+    source: [stanford]
+  fact:
+    text: Johnson said that at first it was just an ordinary cotillion step, and it had no name.
+    source: [soundamerican, lincoln]
+  unsettled:
+    text: >-
+      Who or what it is named after. Many say the city. The pianist Willie Smith recalled that some people named it after
+      Russell Brown, a dancer from that city whose nickname was Charleston.
+    source: [library, lincoln]
+  sources:
+    library:
+      title: Charleston County Public Library
+      url: https://www.ccpl.org/charleston-time-machine/tracing-roots-charleston-dance
+      read: '2026-12-22'
+    lincoln:
+      title: Lincoln Center
+      url: https://lincolncenter.org/article/the-makings-of-a-broadway-hit-the-charleston-james-p-johnson-and-san-juan-hill
+      read: '2026-12-22'
+    soundamerican:
+      title: Sound American
+      url: https://soundamerican.org/issues/alien/james-p-johnson-carolina-shout-charleston
+      read: '2026-12-22'
+    stanford:
+      title: Stanford University, social dance
+      url: https://socialdance.stanford.edu/Syllabi/jazz_age.htm
+      read: '2026-12-22'
+
+- dance: Solo Jazz
+  place: United States
+  start:
+    what:
+      - outside: West African dance
+        kind: dance
+      - outside: European dance
+        kind: dance
+    text: Enslaved Africans keep parts of their own dancing. On the plantations it mixes with European dance.
+    source: [textbook]
+  then:
+    - add:
+        genre: Jazz
+      text: Black dancers answer the new music with footwork of their own, alone or with a partner.
+      source: [archive1]
+    - add:
+        dance: Charleston
+      when: 1920s
+      text: You can dance it without holding anyone. The jazz steps of the 1930s work the same way.
+      source: [archive2]
+    - when: 1980s
+      text: >-
+        New dancers learn from the old Savoy dancers. Frankie Manning gives them the Shim Sham, an old tap routine,
+        without the taps.
+      source: [revival, capetown]
+  result:
+    text: Jazz dancing without a partner, improvised or in a known routine.
+    source: [archive1, archive2]
+  fact:
+    text: The Shim Sham was first called the Goofus, because people danced it in a goofy way.
+    source: [spirit]
+  unsettled:
+    text: >-
+      Who first called the old jazz dances authentic. A teacher names the dancer Pepsi Bethel. The historian Harri
+      Heinilä finds the word in 1959, with the writer Marshall Stearns, and with Bethel only in the 1970s.
+    source: [archive1, thesis]
+  sources:
+    textbook:
+      title: LibreTexts, dance textbook
+      url: https://human.libretexts.org/Bookshelves/Dance/Dance_Studies%3A_Choreographing_Dance_and_Life_%28Worth%29/05%3A_American_Jazz_Dance/5.02%3A_A_Brief_History_of_Jazz_Dance
+      read: '2026-12-22'
+    archive1:
+      title: National Jazz Archive, part 1
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1
+      read: '2026-12-22'
+    archive2:
+      title: National Jazz Archive, part 2
+      url: https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2
+      read: '2026-12-22'
+    revival:
+      title: Heinilä on the 1980s
+      url: https://authenticjazzdance.wordpress.com/wp-content/uploads/2024/05/who-started-the-revival-of-interest-in-the-lindy-hop-in-the-1980s.pdf
+      read: '2026-12-22'
+    capetown:
+      title: Cape Town Swing
+      url: https://capetownswing.co.za/2023/06/the-shim-sham-a-brief-history-of-a-swing-dance-institution/
+      read: '2026-12-22'
+    spirit:
+      title: Dance Spirit
+      url: https://dancespirit.com/the_shim_sham_a_tap_tradition/
+      read: '2026-12-22'
+    thesis:
+      title: Harri Heinilä, historian, doctoral thesis
+      url: https://helda.helsinki.fi/handle/10138/159332
       read: '2026-12-22'

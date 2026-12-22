@@ -1,6 +1,6 @@
 # Lindy Hop
 
-A partner dance from Harlem's Savoy Ballroom. Partners swing away from each other and back, and each of them improvises to the band. Wikipedia: [Lindy Hop](https://en.wikipedia.org/wiki/Lindy_Hop).
+A lively partner dance to swing music. Partners swing away from each other and back, and each of them improvises to the band. Wikipedia: [Lindy Hop](https://en.wikipedia.org/wiki/Lindy_Hop).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -50,7 +50,7 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 <div class="sdts-tempo" markdown="1">
 
-- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem&#x27;s Savoy Ballroom in the late 1920s-30s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
+- [Lindy Hop](../../model/dances/lindy-hop.md "The core swing partner dance, born in Harlem in the late 1920s, built on the 8-count swingout with a knee-driven bounce and heavy improvisation.") <span class="sdts-tempo__track"><span class="sdts-tempo__band sdts-tempo__this" style="left:28.6%;width:28.6%"></span></span> <span>120–200</span>
 - [Balboa](../../model/dances/balboa.md "A close-embrace swing dance from Southern California for fast tempos, where the feet stay minimal and shuffling while the rhythm is expressed through the body.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:42.9%;width:21.4%"></span></span> <span>160–220</span>
 - [Collegiate Shag](../../model/dances/collegiate-shag.md "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
 - [St. Louis Shag](../../model/dances/st-louis-shag.md "A stationary, very fast 8-count partner dance from St. Louis, danced side-by-side with strong stomping footwork.") <span class="sdts-tempo__track"><span class="sdts-tempo__band" style="left:50.0%;width:14.3%"></span></span> <span>180–220</span>
@@ -80,6 +80,26 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Count Basie: Jumpin&#x27; at the Woodside**<br>This is the fast end of Lindy Hop, so partners make their steps smaller and stay light on their feet. Many change to Charleston kicks, which fit the quick, driving beat.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
+
+## How it came about
+
+Harlem, New York
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-recipe__outside">Breakaway</span> <span class="sdts-recipe__when">1920s</span><br>The Charleston gives the footwork. In the breakaway, partners let go of the close hold and improvise.</span>
+- **Add** <span><span class="sdts-recipe__outside">A dance marathon</span> <span class="sdts-recipe__when">1928</span><br>George Snowden and Mattie Purnell dance in it for days. Snowden later says that the new dance starts there, with a fling outward and a few steps alone.</span>
+- **Add** <span>[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") <span class="sdts-recipe__when">1930s</span><br>The new swing music is smoother, and so the dance flows more.</span>
+- **Mix** <span><span class="sdts-recipe__when">1930s</span><br>At the Savoy Ballroom, Frankie Manning and other young dancers let their partners fly through the air.</span>
+- **Result** <span><span class="sdts-recipe__result">Lindy Hop</span><br>A dance in which partners swing apart and come together again.</span>
+
+</div>
+
+**Did you know?** Snowden once said that it all began with a mistake. His partner lost her grip, and he covered it up.
+
+**Not settled:** Where it began and who named it. Snowden also said that he danced the marathon with steps from the Savoy, so the dance may be older. A popular story says he named it there after the pilot Charles Lindbergh. Papers of that summer write Lindbergh Hop, and Lindy Hop is first found in September 1928. Nobody knows who chose the name.
+
+<small>Sources: [Harri Heinilä, historian, doctoral thesis](https://helda.helsinki.fi/handle/10138/159332) · [National Jazz Archive, part 1](https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1) · [National Jazz Archive, part 2](https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2) · [National Endowment for the Arts](https://arts.gov/honors/heritage/frankie-manning) · [Library of Congress](https://www.loc.gov/loc/lcib/9513/afc.html) · [Wikipedia](https://en.wikipedia.org/wiki/History_of_Lindy_Hop)</small>
 
 ## In the tag
 
