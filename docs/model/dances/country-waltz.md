@@ -9,6 +9,7 @@ The waltz of the country dance hall. Couples glide around the floor in boots, on
 
 - <span>Tempo</span> <span markdown="span">**85–100** beats per minute</span>
 - <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Bluegrass](../../model/vocabulary/genre.md#bluegrass "Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony vocals (Bill Monroe).") · [Old Time](../../model/vocabulary/genre.md#old-time "Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive tunes for square dances.")</span>
+- <span>Rhythm</span> <span markdown="span">[Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Waltz`</span>
 

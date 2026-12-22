@@ -593,9 +593,9 @@ def mood_grid(values: list) -> list[str]:
     return out
 
 
-SCENE_ORDER = ["swing", "blues", "tango", "ballroom", "street-latin"]
+SCENE_ORDER = ["swing", "blues", "tango", "ballroom", "street-latin", "country"]
 SCENE_TITLE = {"swing": "Swing", "blues": "Blues", "tango": "Tango (Argentine)",
-               "ballroom": "Ballroom (International)", "street-latin": "Street Latin"}
+               "ballroom": "Ballroom (International)", "street-latin": "Street Latin", "country": "Country"}
 _FEEL_SCENES: dict | None = None
 
 
@@ -634,7 +634,7 @@ def feel_by_scene(values: list) -> list[str]:
     extra = [v for v in values if v["id"] not in fs or not fs[v["id"]].get("scenes")]
     if extra:
         out += ["## Cross-genre & listening (no anchoring dance)", "",
-                "Feels with no social dance in the current packs, a flavour or listening groove, not a floor feel.", ""]
+                "No dance in the current packs has one of these feels as its core.", ""]
         for v in extra:
             out += [f'<a id="feel-{v["id"]}"></a>', ""] + value_entry(v, "rhythmic_feel")
     return out
