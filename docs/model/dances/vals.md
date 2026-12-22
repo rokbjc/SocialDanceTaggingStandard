@@ -40,6 +40,25 @@ The waltz of the tango family, danced to tango orchestras that play in three. Pa
 
 </div>
 
+## How it came about
+
+Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European waltz</span> <span class="sdts-recipe__when">early 1800s</span><br>People dance the waltz from Europe, most of all the richer ones.</span>
+- **Add** <span>[Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-recipe__when">early 1900s</span><br>The city's young street men dance everything in the tango way, even the waltz.</span>
+- **Add** <span>[Vals (music)](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")<br>Tango musicians write and play waltzes too. One local kind is made for dancing.</span>
+- **Result** <span><span class="sdts-recipe__result">Vals</span><br>A waltz danced with the steps of tango. The dancers turn more and pause less.</span>
+
+</div>
+
+**Did you know?** In Europe the waltz once shocked people because partners held each other. In 1825 it was still called indecent.
+
+**Not settled:** When tango steps in the waltz became a habit. A tango school calls it fairly new. But a newspaper from the early 1900s already tells of street dancers who do it.
+
+<small>Sources: [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/) · [Roberto Grassi, Todotango](https://www.todotango.com/historias/cronica/404/El-baile-popular-o-simplemente-la-milonga/) · [Silvina Argüello, doctoral thesis](https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf) · [Los Angeles Tango Academy](https://www.latangoacademy.com/blog/the-three-faces-of-tango) · [Entender el mundo, quoting historians and old newspapers](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [Marcelo Solís, tango teacher](https://escuelatangoba.com/marcelosolis/history-of-tango-part-3/)</small>
+
 ## How to choose a song
 
 - **Tempo helps.** 180 to 240 beats a minute.

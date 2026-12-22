@@ -1303,6 +1303,24 @@ The fast, playful member of the Rioplatense tango family, built on the syncopate
 |---|---|
 | **Tango** | it rides the habanera double-time 2/4 cell with a light, bouncing swing rather than the grounded marcato 4/4 walking pulse. |
 
+**How it came about:** Argentina and Uruguay
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Guajira</span> <span class="sdts-recipe__outside">Candombe</span> **?** <span class="sdts-recipe__when">1800s</span><br>A song of the countryside, sung to the guitar. Singers make up verses in it and try to outdo each other.</span>
+- **Add** <span><span class="sdts-recipe__outside">Habanera</span> <span class="sdts-recipe__when">1880s</span><br>In town it lives next to the habanera and becomes music to dance to.</span>
+- **Mix** <span><span class="sdts-recipe__when">1884</span><br>The singer Gabino Ezeiza brings the milonga into a singing duel, as his rival later tells.</span>
+- **Add** <span><span class="sdts-recipe__outside">Sebastián Piana and Homero Manzi</span> <span class="sdts-recipe__when">1931</span><br>Their "Milonga sentimental" is the first city milonga that becomes widely known. It keeps the simple beat but has a clear tune, like a tango to be sung.</span>
+- **Result** <span><span class="sdts-recipe__result">Milonga</span><br>A country song that also becomes music of the city, sung and danced.</span>
+
+</div>
+
+**Did you know?** Manzi told Piana that he knew nothing about milongas. Piana wrote the music of "Milonga sentimental" in half an hour.
+
+**Not settled:** What it grew from. Some trace it to the guajira, a song form from Spain and Cuba. The singer Gabino Ezeiza is reported to have called it a child of candombe.
+
+<small>Sources: [Wikipedia in Spanish](https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29) · [Entender el mundo, quoting the historian José Gobello](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [Sebastián Piana, composer, in his last interview](https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/) · [Horacio Ferrer, Todotango](https://www.todotango.com/english/artists/biography/1075/Sebastian-Piana/)</small>
+
 <sub>Aliases: Milonga Porteña · Milonga Ciudadana · Milonga Argentina</sub>
 
 </details>
@@ -1972,6 +1990,24 @@ Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dra
 
 **Distinguishing trait:** built for the tango embrace with its characteristic marcato pulse and bandoneon lead, a specific dance form within the broader South America regional marker.
 
+**How it came about:** Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Habanera</span> [Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).") **?** <span class="sdts-recipe__when">late 1800s</span><br>Researchers mostly name these two as the closest ancestors.</span>
+- **Add** <span><span class="sdts-recipe__outside">Music of European newcomers</span><br>Spanish and Italian immigrants add their music, from dance tunes to opera and Italian songs.</span>
+- **Add** <span><span class="sdts-recipe__outside">The bandoneon</span> <span class="sdts-recipe__when">1910s</span><br>Tango bands on records play with this German squeezebox.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>The habanera beat fades. Songs with words appear, and the arrangements grow richer.</span>
+- **Result** <span><span class="sdts-recipe__result">Tango</span><br>The music of the tango, which also brings singing, poetry and dance.</span>
+
+</div>
+
+**Did you know?** Street barrel organs carried tango from one neighbourhood to the next.
+
+**Not settled:** How African it is, and where its name comes from. Some hear the rhythm of candombe in it, while others find only European roots in the music. The word may be African, Spanish or Portuguese.
+
+<small>Sources: [UNESCO](https://ich.unesco.org/en/decisions/4.COM/13.01) · [Antonio Rodríguez Villar, Todotango](https://www.todotango.com/english/history/chronicle/9/Tango-and-our-native-music) · [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/) · [Entender el mundo, quoting historians and old newspapers](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [George Mason University, Hearing the Americas](https://hearingtheamericas.org/s/the-americas/page/tango.html)</small>
+
 **Typical feels:** [Tango Marcato](rhythmic_feel/index.md#tango-marcato) · [Habanera](rhythmic_feel/index.md#habanera)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [AABB](song_form.md#aabb)
@@ -2052,6 +2088,24 @@ The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by th
 | vs | how it differs |
 |---|---|
 | **Tango** | it is in 3/4 felt one-per-bar with a rotary, sweeping flow, where tango is a marcato 4/4 with sharp staccato accents and walked steps. |
+
+**How it came about:** Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">European waltz</span> <span class="sdts-recipe__when">early 1800s</span><br>It comes as music without words, played for dancing in the homes of the better-off.</span>
+- **Add** <span><span class="sdts-recipe__outside">Travelling singers with guitars</span><br>Common people take up the waltz beat. This local waltz is called vals criollo.</span>
+- **Add** <span><span class="sdts-recipe__outside">European immigrants</span><br>Newcomers from Europe help to polish it.</span>
+- **Add** <span>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") <span class="sdts-recipe__when">1910s</span><br>Tango musicians take waltzes into their bands, write new ones and record them.</span>
+- **Result** <span><span class="sdts-recipe__result">Vals</span><br>The local waltz as tango bands play it, sometimes called tango waltz.</span>
+
+</div>
+
+**Did you know?** Rosita Melo wrote the well known waltz "Desde el alma" at the age of 14.
+
+**Not settled:** Which European waltz it grew from. Some think that poor immigrants brought simple village waltzes that shaped it. The researcher Silvina Argüello found no good record of those, and found the marks of the ballroom waltz.
+
+<small>Sources: [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/) · [Silvina Argüello, doctoral thesis](https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf) · [Roberto Selles, Todotango](https://www.todotango.com/english/history/chronicle/183/Desde-el-alma-Desde-el-alma-a-romantic-criollo-waltz/)</small>
 
 <sub>Aliases: Tango Vals · Tango Waltz · Vals Criollo · Vals Cruzado</sub>
 

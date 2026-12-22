@@ -1123,3 +1123,427 @@
       title: The 1937 Flood, a band newsletter
       url: https://1937flood.substack.com/p/buddy-boldens-blues
       read: '2026-12-22'
+
+- dance: Tango (Argentino)
+  place: Buenos Aires and Montevideo
+  start:
+    maybe: true
+    what:
+      - dance: Polka
+      - outside: Mazurka
+        kind: dance
+      - outside: Habanera
+        kind: dance
+    when: by the 1880s
+    text: In these dances the partners hold each other.
+    source: [gobello, blaya]
+  then:
+    - add:
+        outside: Candombe
+        kind: dance
+      text: >-
+        Young men from the edge of town, the compadritos, copy the bends and breaks of Black dancers.
+        They use them while holding a partner.
+      source: [gobello, mason, natgeo]
+    - add:
+        dance: Milonga
+      text: This dance comes just before tango. For a time people mix up the two names.
+      source: [mason, gobello]
+    - add:
+        outside: Dance halls called academias
+        kind: other
+      when: 1880s
+      text: Women are hired to dance with the guests. Tango grows there next to many other dances.
+      source: [blaya, gobello]
+    - when: early 1910s
+      text: Tango becomes a craze in Paris and New York.
+      source: [mason, natgeo]
+    - when: 1920s
+      text: A calmer ballroom style takes over. It softens the boldest moves and keeps the walk and the embrace.
+      source: [gobello, natgeo]
+  result:
+    text: A couple dance that grows up among the poor of two port cities.
+    source: [unesco, blaya]
+  fact:
+    text: >-
+      In the early days there were few women in town. People could often be seen dancing in the street, men with men.
+    source: [blaya]
+  unsettled:
+    text: >-
+      What it grew from. Historians name different dances and give Black dancers a larger or smaller part. A popular
+      story puts its birth in brothels, and the writer Ricardo García Blaya calls that wrong.
+    source: [gobello, blaya, mason]
+  sources:
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/decisions/4.COM/13.01
+      read: '2026-12-22'
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting the historian José Gobello
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    mason:
+      title: George Mason University, Hearing the Americas
+      url: https://hearingtheamericas.org/s/the-americas/page/tango.html
+      read: '2026-12-22'
+    natgeo:
+      title: National Geographic
+      url: https://www.nationalgeographic.com/premium/article/tango-birth-origins-dance-ballroom-buenos-aires-argentina
+      read: '2026-12-22'
+
+- dance: Vals
+  place: Buenos Aires and Montevideo
+  start:
+    what:
+      - outside: European waltz
+        kind: dance
+    when: early 1800s
+    text: People dance the waltz from Europe, most of all the richer ones.
+    source: [blaya, arguello]
+  then:
+    - add:
+        dance: Tango (Argentino)
+      when: early 1900s
+      text: The city's young street men dance everything in the tango way, even the waltz.
+      source: [gobello, solis]
+    - add:
+        genre: Vals
+      text: Tango musicians write and play waltzes too. One local kind is made for dancing.
+      source: [blaya, grassi]
+  result:
+    text: A waltz danced with the steps of tango. The dancers turn more and pause less.
+    source: [grassi, academy]
+  fact:
+    text: >-
+      In Europe the waltz once shocked people because partners held each other. In 1825 it was still called indecent.
+    source: [academy]
+  unsettled:
+    text: >-
+      When tango steps in the waltz became a habit. A tango school calls it fairly new. But a newspaper from the early
+      1900s already tells of street dancers who do it.
+    source: [academy, gobello]
+  sources:
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/
+      read: '2026-12-22'
+    grassi:
+      title: Roberto Grassi, Todotango
+      url: https://www.todotango.com/historias/cronica/404/El-baile-popular-o-simplemente-la-milonga/
+      read: '2026-12-22'
+    arguello:
+      title: Silvina Argüello, doctoral thesis
+      url: https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf
+      read: '2026-12-22'
+    academy:
+      title: Los Angeles Tango Academy
+      url: https://www.latangoacademy.com/blog/the-three-faces-of-tango
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting historians and old newspapers
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    solis:
+      title: Marcelo Solís, tango teacher
+      url: https://escuelatangoba.com/marcelosolis/history-of-tango-part-3/
+      read: '2026-12-22'
+
+- dance: Milonga
+  place: Buenos Aires
+  start:
+    maybe: true
+    what:
+      - outside: Candombe
+        kind: dance
+    when: by 1883
+    text: >-
+      The writer Ventura Lynch says that the city's young street men made it up to mock the dances of Black people.
+      An old Black woman later tells a magazine that they copied it from her people.
+    source: [otero, gobello]
+  then:
+    - add:
+        genre: Milonga
+      text: Singers from the countryside bring their milonga songs to town. Young men make up dances to them.
+      source: [gobello, piana]
+    - add:
+        outside: Habanera
+        kind: dance
+      text: The dancers bring in the moves they use in the habanera, the polka and the mazurka.
+      source: [gobello, mason]
+    - text: At first the dancers stand apart. Later they hold each other, and often two men dance together.
+      source: [otero]
+    - when: 1930s
+      text: New milonga songs from the city reach the ballrooms.
+      source: [piana]
+  result:
+    text: A dance that comes before tango and feeds it. Today many tango steps are used in it too.
+    source: [mason, gobello, academy]
+  fact:
+    text: The word milonga comes from Kimbundu, a language of Angola. It means "word" or "words".
+    source: [gobello, wikipedia]
+  unsettled:
+    text: >-
+      What it grew from. Lynch calls it a mockery of Black dances. A university project calls it a new way to
+      dance to the habanera.
+    source: [otero, mason]
+  sources:
+    otero:
+      title: Isaac Otero, Crónicas de la Emigración
+      url: https://www.cronicasdelaemigracion.com/opinion/isaac-otero/iniciales-testimonios-milonga-tango/20180430115754086082.html
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting the historian José Gobello
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    piana:
+      title: Sebastián Piana, composer, in his last interview
+      url: https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/
+      read: '2026-12-22'
+    mason:
+      title: George Mason University, Hearing the Americas
+      url: https://hearingtheamericas.org/s/the-americas/page/tango.html
+      read: '2026-12-22'
+    academy:
+      title: Los Angeles Tango Academy
+      url: https://www.latangoacademy.com/blog/the-three-faces-of-tango
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia in Spanish
+      url: https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29
+      read: '2026-12-22'
+
+- dance: Canyengue
+  place: Buenos Aires
+  start:
+    what:
+      - dance: Tango (Argentino)
+    when: around 1900
+    text: An early way to dance tango among the poor at the edge of town.
+    source: [denniston, palermo]
+  then:
+    - when: by the 1920s
+      text: Calmer styles take over, and the old way fades.
+      source: [denniston, palermo]
+    - add:
+        outside: One dancer's childhood memory
+        kind: other
+      when: early 1990s
+      text: Rodolfo Cieri remembers steps that his father showed him at seven. He shows them with his wife María.
+      source: [denniston]
+    - add:
+        outside: Two teachers
+        kind: other
+      when: 1990s
+      text: Marta Antón and Luis Grondona spread the style, and young dancers take to it.
+      source: [denniston, anton, grondona]
+  result:
+    text: A very close dance with bent knees and short steps, an old style made anew.
+    source: [palermo, denniston]
+  fact:
+    text: Canyengue also names a way to play the double bass, by hitting the strings with the hand or the bow.
+    source: [thompson]
+  unsettled:
+    text: >-
+      How close today's dance is to the old one. Christine Denniston writes that one man's memories cannot bring back a
+      whole style. A writer on Todotango tells another story: the dancer José Méndez created canyengue out of the
+      showier tango from the edge of town.
+    source: [denniston, grassi]
+  sources:
+    denniston:
+      title: Christine Denniston, writer on tango
+      url: https://www.history-of-tango.com/canyengue.html
+      read: '2026-12-22'
+    palermo:
+      title: Palermo Online
+      url: https://palermonline.com.ar/wordpress/el-estilo-canyengue-en-el-tango/
+      read: '2026-12-22'
+    anton:
+      title: Gustavo Benzecry Sabá on Marta Antón, Todotango
+      url: https://www.todotango.com/english/artists/biography/1865/Marta-Anton/
+      read: '2026-12-22'
+    grondona:
+      title: Gustavo Benzecry Sabá on Luis Grondona, Todotango
+      url: https://www.todotango.com/english/artists/biography/1798/Luis-Grondona/
+      read: '2026-12-22'
+    grassi:
+      title: Roberto Grassi, Todotango
+      url: https://www.todotango.com/historias/cronica/404/El-baile-popular-o-simplemente-la-milonga/
+      read: '2026-12-22'
+    thompson:
+      title: Néstor Pinsón, Todotango
+      url: https://www.todotango.com/english/artists/biography/974/Leopoldo-Thompson/
+      read: '2026-12-22'
+
+- genre: Tango
+  place: Buenos Aires and Montevideo
+  start:
+    maybe: true
+    what:
+      - outside: Habanera
+        kind: genre
+      - genre: Milonga
+    when: late 1800s
+    text: Researchers mostly name these two as the closest ancestors.
+    source: [villar, mason]
+  then:
+    - add:
+        outside: Music of European newcomers
+        kind: other
+      text: Spanish and Italian immigrants add their music, from dance tunes to opera and Italian songs.
+      source: [blaya, villar]
+    - add:
+        outside: The bandoneon
+        kind: other
+      when: 1910s
+      text: Tango bands on records play with this German squeezebox.
+      source: [mason, gobello]
+    - when: 1920s
+      text: The habanera beat fades. Songs with words appear, and the arrangements grow richer.
+      source: [mason]
+  result:
+    text: The music of the tango, which also brings singing, poetry and dance.
+    source: [unesco]
+  fact:
+    text: Street barrel organs carried tango from one neighbourhood to the next.
+    source: [blaya]
+  unsettled:
+    text: >-
+      How African it is, and where its name comes from. Some hear the rhythm of candombe in it, while others find only
+      European roots in the music. The word may be African, Spanish or Portuguese.
+    source: [villar, mason]
+  sources:
+    unesco:
+      title: UNESCO
+      url: https://ich.unesco.org/en/decisions/4.COM/13.01
+      read: '2026-12-22'
+    villar:
+      title: Antonio Rodríguez Villar, Todotango
+      url: https://www.todotango.com/english/history/chronicle/9/Tango-and-our-native-music
+      read: '2026-12-22'
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting historians and old newspapers
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    mason:
+      title: George Mason University, Hearing the Americas
+      url: https://hearingtheamericas.org/s/the-americas/page/tango.html
+      read: '2026-12-22'
+
+- genre: Vals
+  place: Buenos Aires and Montevideo
+  start:
+    what:
+      - outside: European waltz
+        kind: genre
+    when: early 1800s
+    text: It comes as music without words, played for dancing in the homes of the better-off.
+    source: [arguello]
+  then:
+    - add:
+        outside: Travelling singers with guitars
+        kind: other
+      text: Common people take up the waltz beat. This local waltz is called vals criollo.
+      source: [blaya]
+    - add:
+        outside: European immigrants
+        kind: other
+      text: Newcomers from Europe help to polish it.
+      source: [blaya]
+    - add:
+        genre: Tango
+      when: 1910s
+      text: Tango musicians take waltzes into their bands, write new ones and record them.
+      source: [blaya, arguello]
+  result:
+    text: The local waltz as tango bands play it, sometimes called tango waltz.
+    source: [blaya]
+  fact:
+    text: Rosita Melo wrote the well known waltz "Desde el alma" at the age of 14.
+    source: [selles]
+  unsettled:
+    text: >-
+      Which European waltz it grew from. Some think that poor immigrants brought simple village waltzes that shaped it.
+      The researcher Silvina Argüello found no good record of those, and found the marks of the ballroom waltz.
+    source: [arguello]
+  sources:
+    blaya:
+      title: Ricardo García Blaya, Todotango
+      url: https://www.todotango.com/english/history/chronicle/268/The-vals-criollo/
+      read: '2026-12-22'
+    arguello:
+      title: Silvina Argüello, doctoral thesis
+      url: https://sitio.ffyh.unc.edu.ar/musicaspopulares/wp-content/blogs.dir/223/files/sites/37/2026/03/Tesis_de_doctorado_Silvina_Arguello.pdf
+      read: '2026-12-22'
+    selles:
+      title: Roberto Selles, Todotango
+      url: https://www.todotango.com/english/history/chronicle/183/Desde-el-alma-Desde-el-alma-a-romantic-criollo-waltz/
+      read: '2026-12-22'
+
+- genre: Milonga
+  place: Argentina and Uruguay
+  start:
+    maybe: true
+    what:
+      - outside: Guajira
+        kind: genre
+      - outside: Candombe
+        kind: genre
+    when: 1800s
+    text: A song of the countryside, sung to the guitar. Singers make up verses in it and try to outdo each other.
+    source: [wikipedia, piana]
+  then:
+    - add:
+        outside: Habanera
+        kind: genre
+      when: 1880s
+      text: In town it lives next to the habanera and becomes music to dance to.
+      source: [gobello]
+    - when: '1884'
+      text: The singer Gabino Ezeiza brings the milonga into a singing duel, as his rival later tells.
+      source: [wikipedia]
+    - add:
+        outside: Sebastián Piana and Homero Manzi
+        kind: other
+      when: '1931'
+      text: >-
+        Their "Milonga sentimental" is the first city milonga that becomes widely known. It keeps the simple beat but
+        has a clear tune, like a tango to be sung.
+      source: [piana, ferrer, wikipedia]
+  result:
+    text: A country song that also becomes music of the city, sung and danced.
+    source: [piana, gobello]
+  fact:
+    text: >-
+      Manzi told Piana that he knew nothing about milongas. Piana wrote the music of "Milonga sentimental" in half an
+      hour.
+    source: [piana]
+  unsettled:
+    text: >-
+      What it grew from. Some trace it to the guajira, a song form from Spain and Cuba. The singer Gabino Ezeiza is
+      reported to have called it a child of candombe.
+    source: [wikipedia, gobello]
+  sources:
+    wikipedia:
+      title: Wikipedia in Spanish
+      url: https://es.wikipedia.org/wiki/Milonga_%28m%C3%BAsica%29
+      read: '2026-12-22'
+    gobello:
+      title: Entender el mundo, quoting the historian José Gobello
+      url: https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/
+      read: '2026-12-22'
+    piana:
+      title: Sebastián Piana, composer, in his last interview
+      url: https://www.todotango.com/english/history/chronicle/83/Piana-The-last-interview-/
+      read: '2026-12-22'
+    ferrer:
+      title: Horacio Ferrer, Todotango
+      url: https://www.todotango.com/english/artists/biography/1075/Sebastian-Piana/
+      read: '2026-12-22'

@@ -1,6 +1,6 @@
 # Tango (Argentino)
 
-A social dance from Buenos Aires and Montevideo. Partners walk around the floor in a close embrace and improvise every step. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
+Partners walk around the floor in a close embrace. They improvise every step. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)
 
@@ -42,6 +42,28 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
     Most tangos close with two chords that dancers call "chan chan". Each orchestra plays them in its own way.
 
 </div>
+
+## How it came about
+
+Buenos Aires and Montevideo
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Polka](../../model/dances/polka.md "A lively couple dance in 2/4 that spread from Bohemia across Europe and the Americas in the nineteenth century, built on a hop-step-close pattern turned around the floor.") <span class="sdts-recipe__outside">Mazurka</span> <span class="sdts-recipe__outside">Habanera</span> **?** <span class="sdts-recipe__when">by the 1880s</span><br>In these dances the partners hold each other.</span>
+- **Add** <span><span class="sdts-recipe__outside">Candombe</span><br>Young men from the edge of town, the compadritos, copy the bends and breaks of Black dancers. They use them while holding a partner.</span>
+- **Add** <span>[Milonga](../../model/dances/milonga.md "The brisk tango-family dance to milonga music, rooted in the habanera-based milonga rhythm of the Río de la Plata: small, rhythmic, continuous steps with few pauses, often doubled into traspié (double-time) steps.")<br>This dance comes just before tango. For a time people mix up the two names.</span>
+- **Add** <span><span class="sdts-recipe__outside">Dance halls called academias</span> <span class="sdts-recipe__when">1880s</span><br>Women are hired to dance with the guests. Tango grows there next to many other dances.</span>
+- **Mix** <span><span class="sdts-recipe__when">early 1910s</span><br>Tango becomes a craze in Paris and New York.</span>
+- **Mix** <span><span class="sdts-recipe__when">1920s</span><br>A calmer ballroom style takes over. It softens the boldest moves and keeps the walk and the embrace.</span>
+- **Result** <span><span class="sdts-recipe__result">Tango (Argentino)</span><br>A couple dance that grows up among the poor of two port cities.</span>
+
+</div>
+
+**Did you know?** In the early days there were few women in town. People could often be seen dancing in the street, men with men.
+
+**Not settled:** What it grew from. Historians name different dances and give Black dancers a larger or smaller part. A popular story puts its birth in brothels, and the writer Ricardo García Blaya calls that wrong.
+
+<small>Sources: [UNESCO](https://ich.unesco.org/en/decisions/4.COM/13.01) · [Ricardo García Blaya, Todotango](https://www.todotango.com/english/history/chronicle/103/Reflections-about-the-origins-of-tango/) · [Entender el mundo, quoting the historian José Gobello](https://entenderelmundo.com/2022/01/21/el-origen-del-tango-segun-los-documentos-historicos/) · [George Mason University, Hearing the Americas](https://hearingtheamericas.org/s/the-americas/page/tango.html) · [National Geographic](https://www.nationalgeographic.com/premium/article/tango-birth-origins-dance-ballroom-buenos-aires-argentina)</small>
 
 ## How fast
 
