@@ -1,6 +1,6 @@
 # Blues
 
-A family of African American dances that grew up with blues music in juke joints, at house parties and in ballrooms. Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -44,6 +44,27 @@ A family of African American dances that grew up with blues music in juke joints
     Voice, guitar and harmonica slide into a note. Dancers can stretch a movement with it.
 
 </div>
+
+## How it came about
+
+United States
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">African dance traditions</span><br>Enslaved Africans bring their dances to America. Traits of them live on in blues music and dancing.</span>
+- **Add** <span><span class="sdts-recipe__outside">Juke joints</span> <span class="sdts-recipe__when">after slavery ends</span><br>In the South, people dance in small shacks that sell drinks and have one or two local musicians.</span>
+- **Add** <span>[Blues (music)](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>The writer Zora Neale Hurston says that blues music was born in such places, and many dances too.</span>
+- **Add** <span><span class="sdts-recipe__outside">City house parties and ballrooms</span> <span class="sdts-recipe__when">1920s</span><br>Many Black people move north. They dance at parties in small flats, and to blues and jazz in ballrooms.</span>
+- **Mix** <span><span class="sdts-recipe__when">late 1900s</span><br>Lindy Hop dancers start to dance to blues late at night, and blues dance scenes of their own follow.</span>
+- **Result** <span><span class="sdts-recipe__result">Blues</span><br>A family of many dances to blues music, made up freely as people dance.</span>
+
+</div>
+
+**Did you know?** The name "blues dance" is new. Older dancers often just danced and did not sort their moves into kinds.
+
+**Not settled:** What the old dances looked like. Little was written down or filmed, and one name could cover many ways of dancing.
+
+<small>Sources: [Spurlock Museum, history of blues dance](https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html) · [Spurlock Museum, blues dancing exhibit](https://web.archive.org/web/20211127174233/https://www.spurlock.illinois.edu/exhibits/online/blues/) · [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Zora Neale Hurston, writer and folklorist](https://americainclass.org/wp-content/uploads/2012/07/NegroExpression.pdf) · [Wikipedia](https://en.wikipedia.org/wiki/Blues_dance) · [Vicci Moore, blues dance teacher](https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/)</small>
 
 ## How fast
 

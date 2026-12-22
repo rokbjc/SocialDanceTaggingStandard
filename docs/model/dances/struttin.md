@@ -1,6 +1,6 @@
 # Struttin'
 
-A blues dance from the small bars of Beale Street in Memphis, danced there from the 1930s to the 1950s. Partners lean towards each other in a close hold, step on every beat, and each plays with their own footwork. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
+Partners lean towards each other in a close hold, step on every beat, and each plays with their own footwork. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
@@ -37,6 +37,22 @@ A blues dance from the small bars of Beale Street in Memphis, danced there from 
     The same few notes come back again and again. Dancers can stay with one footwork idea for a while and change it when the figure changes.
 
 </div>
+
+## How it came about
+
+Memphis, Tennessee
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Beale Street bars</span><br>Dance teachers say that it comes from the clubs of Memphis and was danced in small bars on Beale Street.</span>
+- **Add** <span>[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") <span class="sdts-recipe__when">1930s or 1940s to 1950s</span><br>People dance it to fast blues. A museum names the blues of the Mississippi Delta.</span>
+- **Result** <span><span class="sdts-recipe__result">Struttin&#x27;</span><br>The partners lean towards each other, and each has room for their own fancy footwork.</span>
+
+</div>
+
+**Not settled:** When it started. A museum says the 1940s, and a blues dance teacher says the 1930s. We found no record from that time.
+
+<small>Sources: [Spurlock Museum, blues dance styles](https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html) · [Vicci Moore, blues dance teacher](https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/) · [Ace Dances, dance teachers](https://www.acedances.com/blues-dances.html)</small>
 
 ## Which music
 

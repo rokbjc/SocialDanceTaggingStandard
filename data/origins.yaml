@@ -765,3 +765,361 @@
       title: Harri Heinilä, historian, doctoral thesis
       url: https://helda.helsinki.fi/handle/10138/159332
       read: '2026-12-22'
+
+- dance: Blues
+  place: United States
+  start:
+    what:
+      - outside: African dance traditions
+        kind: dance
+    text: Enslaved Africans bring their dances to America. Traits of them live on in blues music and dancing.
+    source: [history, wikipedia]
+  then:
+    - add:
+        outside: Juke joints
+        kind: other
+      when: after slavery ends
+      text: In the South, people dance in small shacks that sell drinks and have one or two local musicians.
+      source: [history]
+    - add:
+        genre: Blues
+      text: The writer Zora Neale Hurston says that blues music was born in such places, and many dances too.
+      source: [hurston]
+    - add:
+        outside: City house parties and ballrooms
+        kind: other
+      when: 1920s
+      text: Many Black people move north. They dance at parties in small flats, and to blues and jazz in ballrooms.
+      source: [history, styles]
+    - when: late 1900s
+      text: Lindy Hop dancers start to dance to blues late at night, and blues dance scenes of their own follow.
+      source: [history]
+  result:
+    text: A family of many dances to blues music, made up freely as people dance.
+    source: [exhibit, styles]
+  fact:
+    text: The name "blues dance" is new. Older dancers often just danced and did not sort their moves into kinds.
+    source: [exhibit, styles]
+  unsettled:
+    text: >-
+      What the old dances looked like. Little was written down or filmed, and one name could cover many ways of
+      dancing.
+    source: [styles, room]
+  sources:
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    exhibit:
+      title: Spurlock Museum, blues dancing exhibit
+      url: https://web.archive.org/web/20211127174233/https://www.spurlock.illinois.edu/exhibits/online/blues/
+      read: '2026-12-22'
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    hurston:
+      title: Zora Neale Hurston, writer and folklorist
+      url: https://americainclass.org/wp-content/uploads/2012/07/NegroExpression.pdf
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Blues_dance
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+
+- dance: Slow Drag
+  place: American South
+  start:
+    when: 1890s to 1900s
+    text: >-
+      People dance it all over Louisiana. The musician Charlie Love remembers couples who hang on to each other and move
+      back and forth in one spot all night.
+    source: [landscape]
+  then:
+    - add:
+        genre: Ragtime
+      text: Love plays a "more raggy" music for the less fashionable people in town. It is one of their favorite dances.
+      source: [landscape, wikipedia]
+    - add:
+        genre: Blues
+      text: In the juke joints, small bars of the South, people dance it to slow blues.
+      source: [landscape, wikipedia]
+    - when: '1929'
+      text: The Broadway play Harlem puts it on stage, and white critics are shocked.
+      source: [wikipedia]
+  result:
+    text: A very close and slow couple dance, with dragging feet and moving hips.
+    source: [landscape, wikipedia]
+  fact:
+    text: The composer Scott Joplin wrote down how to do a slow drag for the last number of his opera Treemonisha.
+    source: [landscape]
+  unsettled:
+    text: >-
+      What exactly the name means. Some danced it on one spot and others moved across the floor. A dance historian
+      says that many ways of dancing shared one name.
+    source: [landscape]
+  sources:
+    landscape:
+      title: Julie Brown, blues dance teacher
+      url: https://bluesjazzbookclub.com/2018/09/01/a-landscape-of-slow-drag/
+      read: '2026-12-22'
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/Slow_drag_%28dance%29
+      read: '2026-12-22'
+
+- dance: Struttin'
+  place: Memphis, Tennessee
+  start:
+    what:
+      - outside: Beale Street bars
+        kind: other
+    text: Dance teachers say that it comes from the clubs of Memphis and was danced in small bars on Beale Street.
+    source: [room, ace]
+  then:
+    - add:
+        genre: Delta Blues
+      when: 1930s or 1940s to 1950s
+      text: People dance it to fast blues. A museum names the blues of the Mississippi Delta.
+      source: [styles, room]
+  result:
+    text: The partners lean towards each other, and each has room for their own fancy footwork.
+    source: [styles, room]
+  unsettled:
+    text: >-
+      When it started. A museum says the 1940s, and a blues dance teacher says the 1930s. We found no record from
+      that time.
+    source: [styles, room]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+    ace:
+      title: Ace Dances, dance teachers
+      url: https://www.acedances.com/blues-dances.html
+      read: '2026-12-22'
+
+- dance: Savoy Walk
+  place: Harlem, New York
+  start:
+    what:
+      - outside: The Walk
+        kind: dance
+    text: Couples at the Savoy Ballroom dance the Walk. It is related to two other walking dances, Fox Trot and Peabody.
+    source: [stone, powers]
+  then:
+    - add:
+        genre: Blues
+      text: Dancers do it to the slower blues that the bands play between fast numbers.
+      source: [stone, ace]
+    - add:
+        outside: Fred Astaire and Ginger Rogers
+        kind: other
+      text: The dancing of these two film stars, a favorite in Harlem theaters, inspires it.
+      source: [stone]
+    - add:
+        dance: Lindy Hop
+      text: Dancers bring the Lindy Hop ear for music and love of tricks.
+      source: [stone]
+  result:
+    text: Slow and quick walking steps, broken up by turns and lifts that follow the melody.
+    source: [stone, styles]
+  fact:
+    text: Couples usually danced the Walk around the edge of the room, while others did the Lindy Hop in the middle.
+    source: [powers]
+  unsettled:
+    text: >-
+      What the name covers. The historian Damon Stone keeps it for the walk to blues and calls the one to swing music
+      Swing Walk. The teacher Richard Powers uses it for a fast walk much like the Fox Trot, and says that people at the
+      Savoy often just called it the Walk.
+    source: [powers, stone]
+  sources:
+    stone:
+      title: Damon Stone, blues dance historian
+      url: https://bluesjazzbookclub.com/2017/12/27/a-brief-introduction-to-savoy-walk/
+      read: '2026-12-22'
+    powers:
+      title: Richard Powers, taught by Norma Miller of the Savoy
+      url: http://socialdance.stanford.edu/syllabi/The_Walk_Catalina_2013.pdf
+      read: '2026-12-22'
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    ace:
+      title: Ace Dances, dance teachers
+      url: https://www.acedances.com/blues-dances.html
+      read: '2026-12-22'
+
+- dance: Texas Shuffle
+  place: United States
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  result:
+    text: >-
+      A dance with sliding, shuffling feet. Partners pull apart and press together to make turns. It goes with West
+      Coast blues, which Texas musicians play in California.
+    source: [styles, room]
+  unsettled:
+    text: >-
+      The name points to Texas, but the museum ties the dance to blues played in California. We found no source that
+      says where or when the dance began, or who named it.
+    source: [styles, room]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+
+- dance: Chicago Triple
+  place: Chicago
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  then:
+    - add:
+        genre: Chicago Blues
+      text: The dance is made in Chicago for the more electric blues of the city, which has a shuffle beat.
+      source: [styles]
+  result:
+    text: A dance built on a basic step in three quick parts, which dancers leave and come back to.
+    source: [styles, room]
+  unsettled:
+    text: >-
+      Who made the dance, and in which year. We found no source that says it. A blog says in passing that a
+      Chicago triple-step was becoming a blues dance in the 1960s.
+    source: [club]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    room:
+      title: Vicci Moore, blues dance teacher
+      url: https://thebluesroom.com/idiom-dances-a-family-of-blues-dances/
+      read: '2026-12-22'
+    club:
+      title: Blues and Jazz Dance Book Club, a blog
+      url: https://bluesjazzbookclub.com/2019/12/15/what-we-know-about-boogaloo-the-dance-of-the-1960s/
+      read: '2026-12-22'
+
+- dance: Piedmont Triple
+  place: Foothills of the Appalachian Mountains
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  then:
+    - add:
+        genre: Piedmont Blues
+      when: 1920s
+      text: Dance teachers say that the dance comes from the foothills of the Appalachians, alongside the music.
+      source: [ace]
+  result:
+    text: >-
+      A relaxed but fast, shuffling step in three quick parts. It goes with the finger-picked guitar blues of the
+      Piedmont, the land between the Atlantic coast and the Appalachian Mountains.
+    source: [styles]
+  unsettled:
+    text: >-
+      How old the dance is. The teachers say the 1920s, but a museum gives that date only for the music. We found no
+      record of the dance from that time.
+    source: [ace, styles]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    ace:
+      title: Ace Dances, dance teachers
+      url: https://www.acedances.com/blues-dances.html
+      read: '2026-12-22'
+
+- dance: Funky Butt
+  place: United States
+  start:
+    what:
+      - dance: Blues
+    text: >-
+      Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.
+    source: [styles, history]
+  then:
+    - when: late 1800s
+      text: Books and songs already mention the Funky Butt.
+      source: [styles]
+    - add:
+        outside: A tune called Funky Butt
+        kind: other
+      when: around 1900
+      text: >-
+        In New Orleans, the horn player Buddy Bolden is known for this tune. One scholar says that it may have
+        inspired the dance.
+      source: [reader, congress]
+  result:
+    text: Dancers step to the side and rock the hips back, balancing against the weight of the partner.
+    source: [styles]
+  fact:
+    text: >-
+      The singer Coot Grant remembered watching it as a child, through a peephole, in her father's rough bar in
+      Birmingham, Alabama.
+    source: [reader]
+  unsettled:
+    text: >-
+      Where it began, and which came first, the dance or the tune. The name is also linked to the smell of a hall
+      full of sweaty people.
+    source: [reader, flood]
+  sources:
+    styles:
+      title: Spurlock Museum, blues dance styles
+      url: https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+      read: '2026-12-22'
+    history:
+      title: Spurlock Museum, history of blues dance
+      url: https://web.archive.org/web/20250620075237/https://www.spurlock.illinois.edu/exhibits/online/blues/history.html
+      read: '2026-12-22'
+    reader:
+      title: Anthony Bolden, scholar, in The Common Reader
+      url: https://commonreader.wustl.edu/blue-funk/
+      read: '2026-12-22'
+    congress:
+      title: Library of Congress blog
+      url: https://blogs.loc.gov/now-see-hear/2014/11/the-elusive-buddy-bolden/
+      read: '2026-12-22'
+    flood:
+      title: The 1937 Flood, a band newsletter
+      url: https://1937flood.substack.com/p/buddy-boldens-blues
+      read: '2026-12-22'
