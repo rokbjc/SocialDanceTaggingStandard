@@ -42,6 +42,26 @@ A close partner dance to slow music. Partners walk in an embrace, and the lead c
 
 </div>
 
+## How it came about
+
+Angola
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span><span class="sdts-recipe__outside">Semba</span> <span class="sdts-recipe__when">from the 1950s</span><br>An older Angolan partner dance. It gives the steps.</span>
+- **Add** <span>[Kizomba (music)](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") <span class="sdts-recipe__when">1980s</span><br>New music from Luanda. It is slower than the music for semba.</span>
+- **Mix** <span><span class="sdts-recipe__when">1990s</span><br>The new music becomes popular. Dancers fit their semba steps to its slower beat.</span>
+- **Mix** <span>Teachers in Lisbon set the steps, so that other people can learn them too.</span>
+- **Result** <span><span class="sdts-recipe__result">Kizomba</span><br>Semba steps on a slower beat, with some movements of its own.</span>
+
+</div>
+
+**Did you know?** The word kizomba means "party" in Kimbundu, one of the languages of Angola.
+
+**Not settled:** Whether it is a dance of its own. Many Angolans see it as semba danced to slower music.
+
+<small>Sources: [José N'dongala, Kizomba teachers course](http://kizombalove.com/wp-content/uploads/2016/02/Kizombalove-Syllabus.pdf) · [Diário de Notícias](https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html) · [Euronews](https://www.euronews.com/2019/05/29/explore-angola-kizomba-music-helps-renew-angola-s-cultural-identity)</small>
+
 ## How fast
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
@@ -73,26 +93,6 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Irmãos Verdades: Yolanda**<br>Partners need a smooth, regular pulse to move as one, because kizomba is led with the chest and not with the arms. Here they can use simple walking steps and small hip movements.<br>[Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") · [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-Angola
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span><span class="sdts-recipe__outside">Semba</span> <span class="sdts-recipe__when">from the 1950s</span><br>An older Angolan partner dance. It gives the steps.</span>
-- **Add** <span>[Kizomba (music)](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") <span class="sdts-recipe__when">1980s</span><br>New music from Luanda. It is slower than the music for semba.</span>
-- **Mix** <span><span class="sdts-recipe__when">1990s</span><br>The new music becomes popular. Dancers fit their semba steps to its slower beat.</span>
-- **Mix** <span>Teachers in Lisbon set the steps, so that other people can learn them too.</span>
-- **Result** <span><span class="sdts-recipe__result">Kizomba</span><br>Semba steps on a slower beat, with some movements of its own.</span>
-
-</div>
-
-**Did you know?** The word kizomba means "party" in Kimbundu, one of the languages of Angola.
-
-**Not settled:** Whether it is a dance of its own. Many Angolans see it as semba danced to slower music.
-
-<small>Sources: [José N'dongala, Kizomba teachers course](http://kizombalove.com/wp-content/uploads/2016/02/Kizombalove-Syllabus.pdf) · [Diário de Notícias](https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html) · [Euronews](https://www.euronews.com/2019/05/29/explore-angola-kizomba-music-helps-renew-angola-s-cultural-identity)</small>
 
 ## In the tag
 

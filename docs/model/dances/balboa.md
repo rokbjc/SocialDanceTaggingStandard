@@ -37,6 +37,25 @@ A close partner dance for fast swing music. Partners stand chest to chest, keep 
 
 </div>
 
+## How it came about
+
+Newport Beach, California
+
+<div class="sdts-recipe" markdown="1">
+
+- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.") [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") [Collegiate Shag](../../model/dances/collegiate-shag.md "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-recipe__outside">Rhumba</span> **?**<br>Nobody knows for certain which older dance it grew from. Dancers and historians name these.</span>
+- **Add** <span><span class="sdts-recipe__outside">Crowded dance floors</span> <span class="sdts-recipe__when">1920s</span><br>There is little room, so the steps become small.</span>
+- **Add** <span><span class="sdts-recipe__outside">Dance hall rules</span><br>Some halls do not let partners break away from each other, so the hold stays closed.</span>
+- **Result** <span><span class="sdts-recipe__result">Balboa</span><br>A close dance with small steps, named after the Balboa Peninsula.</span>
+
+</div>
+
+**Did you know?** The Rendezvous Ballroom on the peninsula had room for 1,500 dancing couples.
+
+**Not settled:** When it began. Most of these sources say the 1920s, Wikipedia says the early 1930s.
+
+<small>Sources: [Sherman Library](https://thesherman.org/?p=35232) · [Library of Dance](https://www.libraryofdance.org/dances/balboa) · [The Lindy Circle](https://www.lindycircle.com/history/balboa/) · [Wikipedia](https://en.wikipedia.org/wiki/Balboa_%28dance%29)</small>
+
 ## How to choose a song
 
 - **Tempo decides.** 160 to 220 beats a minute is comfortable. The dance also works from 150 to 240. The fastest songs are for experienced dancers.
@@ -65,25 +84,6 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Edgar Hayes: Swingin&#x27; in the Promised Land**<br>The beat is too quick for big steps, so partners stay in a close hold and shuffle their feet near the floor. Balboa dancers know this recording well and also use it in competitions.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
-
-## How it came about
-
-Newport Beach, California
-
-<div class="sdts-recipe" markdown="1">
-
-- **Start with** <span>[Fox Trot](../../model/dances/fox-trot.md "The American social couple dance of mixed slow and quick walking steps in 4/4, danced since 1914 and still taught and danced at social evenings; the ancestor of the International Standard Slow Foxtrot.") [Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") [Collegiate Shag](../../model/dances/collegiate-shag.md "An energetic, athletic swing dance for fast tempos, popular with 1930s university students, built on a hop-step-step pattern.") <span class="sdts-recipe__outside">Rhumba</span> **?**<br>Nobody knows for certain which older dance it grew from. Dancers and historians name these.</span>
-- **Add** <span><span class="sdts-recipe__outside">Crowded dance floors</span> <span class="sdts-recipe__when">1920s</span><br>There is little room, so the steps become small.</span>
-- **Add** <span><span class="sdts-recipe__outside">Dance hall rules</span><br>Some halls do not let partners break away from each other, so the hold stays closed.</span>
-- **Result** <span><span class="sdts-recipe__result">Balboa</span><br>A close dance with small steps, named after the Balboa Peninsula.</span>
-
-</div>
-
-**Did you know?** The Rendezvous Ballroom on the peninsula had room for 1,500 dancing couples.
-
-**Not settled:** When it began. Most of these sources say the 1920s, Wikipedia says the early 1930s.
-
-<small>Sources: [Sherman Library](https://thesherman.org/?p=35232) · [Library of Dance](https://www.libraryofdance.org/dances/balboa) · [The Lindy Circle](https://www.lindycircle.com/history/balboa/) · [Wikipedia](https://en.wikipedia.org/wiki/Balboa_%28dance%29)</small>
 
 ## In the tag
 
