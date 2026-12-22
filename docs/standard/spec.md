@@ -339,7 +339,7 @@ The face shows the mood of the music, not its quality: a sad face is a dark reco
   count carried in `POPM` (not an SDTS field shape), `rating` is deliberately **not** in
   `data/field-constraints.yaml` or the validation vectors: the POPM-byte ↔ half-star mapping is its contract.
   In MP4 the same rating is the `rate` atom, and in Vorbis comments the `RATING` field: an integer 0-100 as text,
-  10 per half-star (3.5 stars = `70`); the ratings of other POPM owners follow the rule **Ratings in Vorbis comments
+  10 per half-star (4 stars = `80`); the ratings of other POPM owners follow the rule **Ratings in Vorbis comments
   and MP4** in [Conformance](#conformance). The POPM byte of each half-star step, from 0 to 5 stars, is 0, 13, 1, 54,
   64, 118, 128, 186, 192, 242, 255; a reader takes the nearest step. Its stars are the DJ's own judgement of
   whether a track is worth playing, including how strongly it pulls dancers onto the floor; the standard
