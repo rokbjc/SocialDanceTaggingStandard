@@ -1,6 +1,6 @@
 # Dances and music
 
-Every [dance](vocabulary/dances.md) and every [rhythmic feel](vocabulary/rhythmic_feel.md) has a page that explains it
+Every [dance](vocabulary/dances/index.md) and every [rhythmic feel](vocabulary/rhythmic_feel/index.md) has a page that explains it
 through its music. This page shows the questions that the standard answers about a track. The **values** come from the [vocabulary](vocabulary/README.md); *how*
 they are stored in a file is a separate concern (see [usage scenarios](../standard/usage-scenarios.md)).
 

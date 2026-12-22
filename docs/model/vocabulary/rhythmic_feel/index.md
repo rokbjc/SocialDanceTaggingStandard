@@ -2,7 +2,7 @@
 
 The **rhythmic feel** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
 
-A track stores them in the field [Rhythmic Feel](../../standard/fields/sdts/rhythmic_feel.md).
+A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/rhythmic_feel.md).
 
 Axes, **pulse** ([2](#ax-pulse-2), [3](#ax-pulse-3), [4](#ax-pulse-4), [mixed](#ax-pulse-mixed)); **subdivision** ([straight](#ax-subdivision-straight), [triplet](#ax-subdivision-triplet), [bass-feel](#ax-subdivision-bass-feel), [mixed](#ax-subdivision-mixed)); **accent** ([on-beat](#ax-accent-on-beat), [off-beat](#ax-accent-off-beat), [backbeat](#ax-accent-backbeat), [clave](#ax-accent-clave), [none](#ax-accent-none)); **cluster** (swing, bass-line, shuffle, compound-triplet, straight, waltz, latin, brazilian, march, tango).
 
@@ -26,7 +26,7 @@ Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick
 |---|---|
 | **Shuffle** | it is straight (not triplet) and defined by its 2-and-4 snare accent rather than an internal subdivision. |
 
-🔊 [Hear and see Backbeat](../feels/backbeat.md)
+🔊 [Hear and see Backbeat](../../feels/backbeat.md)
 
 <sub>Aliases: 2-and-4 · Snare Backbeat</sub>
 
@@ -42,7 +42,7 @@ The piano left hand (or bass) drives eight notes per bar ('8 to the bar') as a r
 
 **Distinguishing trait:** the rolling low line carries the feel rather than the drums of Shuffle, and it has eight notes per bar rather than the four of Walking 4.
 
-🔊 [Hear and see Boogie Shuffle](../feels/boogie-shuffle.md)
+🔊 [Hear and see Boogie Shuffle](../../feels/boogie-shuffle.md)
 
 <sub>Aliases: Boogie · Boogie 8-to-bar · 8-to-the-bar · 8 to the Bar · Boogie Slow · Rockabilly Piano</sub>
 
@@ -58,7 +58,7 @@ The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a trip
 
 **Distinguishing trait:** lighter and less accented than Shuffle (jazz context vs. blues), and unlike Straight 4 the 8ths are uneven.
 
-🔊 [Hear and see Jazz Swing 8ths](../feels/jazz-swing-8ths.md)
+🔊 [Hear and see Jazz Swing 8ths](../../feels/jazz-swing-8ths.md)
 
 <sub>Aliases: Swing 8ths · Swing · Jazz Swing · Swung 8ths · Swinging</sub>
 
@@ -79,7 +79,7 @@ An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light 
 | **plain Shuffle** | it is the faster, horn-driven variant |
 | **Boogie Shuffle** | it rides a walking bass and horn hooks rather than a boogie-woogie bass pattern. |
 
-🔊 [Hear and see Jump Shuffle](../feels/jump-shuffle.md)
+🔊 [Hear and see Jump Shuffle](../../feels/jump-shuffle.md)
 
 <sub>Aliases: Jump-Blues Shuffle</sub>
 
@@ -99,7 +99,7 @@ A pre-swing 'oom-pah' feel that stresses beats 1 and 3 in 4/4, with the bass on 
 |---|---|
 | **Jazz Swing 8ths** | it is bouncier, more duple and less legato (1927 Armstrong Hot Five vs 1937 Goodman big band). |
 
-🔊 [Hear and see Two-Beat](../feels/two-beat.md)
+🔊 [Hear and see Two-Beat](../../feels/two-beat.md)
 
 <sub>Aliases: Two Beat · 2-Beat · 2 Beat · Cut Time · Cut-Time · Alla Breve · Early Swing · Ragtime Two-Beat · Ragtime syncopation</sub>
 
@@ -119,7 +119,7 @@ A 4-beat bass feel where the bass line plays a melodic note on every beat (four 
 |---|---|
 | **Two-Beat** | the bass walks all four beats instead of hitting only 1 and 3; it is orthogonal to swing subdivision and usually layered with Jazz Swing 8ths. |
 
-🔊 [Hear and see Walking 4](../feels/walking-4.md)
+🔊 [Hear and see Walking 4](../../feels/walking-4.md)
 
 <sub>Aliases: Walking · Walking Bass · Four-on-the-floor (jazz)</sub>
 
@@ -139,7 +139,7 @@ The gypsy-jazz 'la pompe' rhythm-guitar technique: two or more rhythm guitars st
 |---|---|
 | **Jazz Swing 8ths** | it is a specific rhythm-guitar technique (rather than the melodic swing of soloists) and carries a subtle swing bias absent from a perfectly even Straight 4. |
 
-🔊 [Hear and see Manouche Swing](../feels/manouche-swing.md)
+🔊 [Hear and see Manouche Swing](../../feels/manouche-swing.md)
 
 <sub>Aliases: La Pompe · Pompé · Gypsy Swing · Django Swing</sub>
 
@@ -160,7 +160,7 @@ A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, t
 | **Backbeat** | it carries a shuffle bias and a slap-bass attack rather than straight 8ths |
 | **Boogie Shuffle** | it is guitar-and-slap-bass rather than boogie-piano driven. |
 
-🔊 [Hear and see Rockabilly](../feels/rockabilly.md)
+🔊 [Hear and see Rockabilly](../../feels/rockabilly.md)
 
 <a id="feel-straight-4"></a>
 
@@ -178,7 +178,7 @@ Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually wit
 |---|---|
 | **Jazz Swing 8ths** | the 8ths are all equal length (a metronomic 'da-da-da-da' rather than the swung 'ne-ke-den'). |
 
-🔊 [Hear and see Straight 4](../feels/straight-4.md)
+🔊 [Hear and see Straight 4](../../feels/straight-4.md)
 
 <sub>Aliases: Straight 4/4 · Four-on-the-floor · Electronic 4-on-the-floor</sub>
 
@@ -198,7 +198,7 @@ A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 wit
 |---|---|
 | **Walking 4** | the left hand alternates bass and chord rather than walking a bass note on every beat. |
 
-🔊 [Hear and see Stride](../feels/stride.md)
+🔊 [Hear and see Stride](../../feels/stride.md)
 
 <sub>Aliases: Stride Piano</sub>
 
@@ -219,7 +219,7 @@ A fast swung-triplet feel with off-beat accents and a light ride-cymbal pulse, t
 | **Jazz Swing 8ths** | it runs faster and more virtuosic with sharper off-beat phrasing |
 | **Hard Bop Swing** | it is lighter and less blues/gospel-inflected. |
 
-🔊 [Hear and see Bebop](../feels/bebop.md)
+🔊 [Hear and see Bebop](../../feels/bebop.md)
 
 <sub>Aliases: Be-Bop</sub>
 
@@ -239,7 +239,7 @@ A swung-triplet feel with off-beat accents carrying a heavier blues-and-gospel g
 |---|---|
 | **Bebop** | it is more grounded with a stronger blues/gospel pocket rather than fast, light bebop phrasing. |
 
-🔊 [Hear and see Hard Bop Swing](../feels/hard-bop-swing.md)
+🔊 [Hear and see Hard Bop Swing](../../feels/hard-bop-swing.md)
 
 <sub>Aliases: Hard Bop</sub>
 
@@ -257,7 +257,7 @@ The unmarked mid-tempo triplet shuffle with a backbeat that underpins most twelv
 
 **Distinguishing trait:** vs the parent Shuffle it is explicitly blues-scoped rather than the jump/Chicago archetype, and vs the regional variants (Chicago, Delta, Piedmont, NOLA, Swamp) it carries no specific scene, so use it when no regional flavor is identified.
 
-🔊 [Hear and see Blues Shuffle](../feels/blues-shuffle.md)
+🔊 [Hear and see Blues Shuffle](../../feels/blues-shuffle.md)
 
 <a id="feel-chicago-shuffle"></a>
 
@@ -276,7 +276,7 @@ A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the
 | **generic Shuffle** | it is the amplified, full-band Chicago variant |
 | **Jump Shuffle** | it sits slower and is guitar/harmonica-led rather than horn-driven. |
 
-🔊 [Hear and see Chicago Shuffle](../feels/chicago-shuffle.md)
+🔊 [Hear and see Chicago Shuffle](../../feels/chicago-shuffle.md)
 
 <a id="feel-compound-triplet"></a>
 
@@ -290,7 +290,7 @@ A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 
 
 **Distinguishing trait:** smooth and rolling rather than Shuffle's hard bounce, because all three notes of each beat are played; the snare may still mark 2 and 4.
 
-🔊 [Hear and see Compound Triplet](../feels/compound-triplet.md)
+🔊 [Hear and see Compound Triplet](../../feels/compound-triplet.md)
 
 <sub>Aliases: 12/8 · Slow 12/8 · Rolling Triplet · 12-8 · 12-8 Feel</sub>
 
@@ -306,7 +306,7 @@ A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accent
 
 **Distinguishing trait:** shares Shuffle's triplet subdivision but is set apart primarily by its much slower tempo and gentler, non-bouncy intensity.
 
-🔊 [Hear and see Slow Drag](../feels/slow-drag.md)
+🔊 [Hear and see Slow Drag](../../feels/slow-drag.md)
 
 <sub>Aliases: Slow Blues Shuffle · Slow Blues</sub>
 
@@ -327,7 +327,7 @@ A shuffle with a mixed straight/triplet feel and a firm backbeat, blending a sou
 | **Blues Shuffle** | it carries a smoother soul phrasing and its subdivision is mixed rather than strictly triplet |
 | **R** | &B Shuffle it leans warmer and more polished. |
 
-🔊 [Hear and see Soul Shuffle](../feels/soul-shuffle.md)
+🔊 [Hear and see Soul Shuffle](../../feels/soul-shuffle.md)
 
 - **Jazz Swing 8ths** `SW8`, also danced here; see [Swing](#feel-jazz-swing-8ths).
 
@@ -348,7 +348,7 @@ A New Orleans shuffle with a backbeat and 8ths between straight and triplet, car
 | **Chicago Shuffle** | it swings looser and more rolling |
 | **Second Line** | it is a band shuffle rather than the brass-band parade beat. |
 
-🔊 [Hear and see NOLA Shuffle](../feels/nola-shuffle.md)
+🔊 [Hear and see NOLA Shuffle](../../feels/nola-shuffle.md)
 
 <sub>Aliases: New Orleans Shuffle</sub>
 
@@ -369,7 +369,7 @@ A triplet shuffle with a strong backbeat in the classic rhythm-and-blues mold, v
 | **Jump Shuffle** | it is slower and less frantic |
 | **Soul Shuffle** | it stays strictly triplet rather than mixed. |
 
-🔊 [Hear and see R&B Shuffle](../feels/r-b-shuffle.md)
+🔊 [Hear and see R&B Shuffle](../../feels/r-b-shuffle.md)
 
 <sub>Aliases: Rhythm & Blues Shuffle</sub>
 
@@ -385,7 +385,7 @@ A modern revival of the soul shuffle with a mixed straight/triplet feel and back
 
 **Distinguishing trait:** musically near-identical to Soul Shuffle but flagged as a contemporary throwback recording rather than a period-original.
 
-🔊 [Hear and see Retro Soul Shuffle](../feels/retro-soul-shuffle.md)
+🔊 [Hear and see Retro Soul Shuffle](../../feels/retro-soul-shuffle.md)
 
 <a id="feel-delta-shuffle"></a>
 
@@ -403,7 +403,7 @@ A triplet shuffle in the Mississippi Delta acoustic-blues tradition, raw and oft
 |---|---|
 | **Piedmont Shuffle** | it is darker and heavier, with one droning bass note instead of an alternating bass, and rougher than the band-tight Chicago Shuffle. |
 
-🔊 [Hear and see Delta Shuffle](../feels/delta-shuffle.md)
+🔊 [Hear and see Delta Shuffle](../../feels/delta-shuffle.md)
 
 <a id="feel-nola-rhumba"></a>
 
@@ -422,7 +422,7 @@ A New Orleans groove with a mixed feel built over a clave/habanera-derived accen
 | **Latin Clave** | it is a New Orleans piano-blues feel using the clave as a flavor rather than a true Afro-Cuban band pattern |
 | **NOLA Shuffle** | it rides a Latin accent instead of a straight shuffle. |
 
-🔊 [Hear and see NOLA Rhumba](../feels/nola-rhumba.md)
+🔊 [Hear and see NOLA Rhumba](../../feels/nola-rhumba.md)
 
 <sub>Aliases: Rhumba Boogie · New Orleans Rhumba</sub>
 
@@ -442,7 +442,7 @@ A triplet shuffle tied to the East Coast Piedmont blues tradition, built around 
 |---|---|
 | **Delta Shuffle** | it is brighter and more syncopated with a ragtime bounce rather than a heavy, dragging groove. |
 
-🔊 [Hear and see Piedmont Shuffle](../feels/piedmont-shuffle.md)
+🔊 [Hear and see Piedmont Shuffle](../../feels/piedmont-shuffle.md)
 
 <a id="feel-rock-shuffle"></a>
 
@@ -461,7 +461,7 @@ An uptempo triplet shuffle with a heavy backbeat driven by electric guitar and a
 | **Blues Shuffle** | it is harder and more amplified with a rock attack |
 | **Jump Shuffle** | it is guitar-driven rather than horn-driven. |
 
-🔊 [Hear and see Rock Shuffle](../feels/rock-shuffle.md)
+🔊 [Hear and see Rock Shuffle](../../feels/rock-shuffle.md)
 
 <a id="feel-swamp-shuffle"></a>
 
@@ -480,7 +480,7 @@ A slow, greasy triplet shuffle with a backbeat from the Louisiana swamp-blues tr
 | **Blues Shuffle** | it sits slower and dirtier with a dragging swamp feel |
 | **NOLA Shuffle** | it is rural and minimal rather than parade-influenced. |
 
-🔊 [Hear and see Swamp Shuffle](../feels/swamp-shuffle.md)
+🔊 [Hear and see Swamp Shuffle](../../feels/swamp-shuffle.md)
 
 ## Tango (Argentine)
 
@@ -500,7 +500,7 @@ A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 
 |---|---|
 | **Latin Clave** | it is a per-bar bass pattern rather than clave's 5-note cross-bar accent pattern. |
 
-🔊 [Hear and see Habanera](../feels/habanera.md)
+🔊 [Hear and see Habanera](../../feels/habanera.md)
 
 <sub>Aliases: Tango Habanera</sub>
 
@@ -516,7 +516,7 @@ The playful milonga whose dancers add traspié (contratiempo double-steps) over 
 
 **Distinguishing trait:** it shares its bass figure with Habanera; use it for a track whose breaks and off-beats invite the double steps.
 
-🔊 [Hear and see Milonga con Traspié](../feels/milonga-con-traspie.md)
+🔊 [Hear and see Milonga con Traspié](../../feels/milonga-con-traspie.md)
 
 <sub>Aliases: Traspié · Contratiempo Milonga</sub>
 
@@ -536,7 +536,7 @@ The driving 4/4 pulse marking every beat ('marcato in 4') with more weight on 1 
 |---|---|
 | **Straight 4** | it is bandoneon-led with a heavy, grounded on-beat marking. |
 
-🔊 [Hear and see Tango Marcato](../feels/tango-marcato.md)
+🔊 [Hear and see Tango Marcato](../../feels/tango-marcato.md)
 
 <sub>Aliases: Marcato · Marcato in 4</sub>
 
@@ -556,7 +556,7 @@ A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 
 |---|---|
 | **Waltz** | it is faster and more circular, with one long bass note on beat 1 and light chords on 2 and 3 rather than a square ONE-two-three. |
 
-🔊 [Hear and see Tango Vals](../feels/tango-vals.md)
+🔊 [Hear and see Tango Vals](../../feels/tango-vals.md)
 
 <sub>Aliases: Vals Cruzado</sub>
 
@@ -576,7 +576,7 @@ The sharp syncopated tango accent displacing weight onto the off-beat over a 2-f
 |---|---|
 | **Tango Marcato** | it crisply hits the '1-and' off-beat rather than every even beat. |
 
-🔊 [Hear and see Tango Síncopa](../feels/tango-sincopa.md)
+🔊 [Hear and see Tango Síncopa](../../feels/tango-sincopa.md)
 
 <sub>Aliases: Síncopa</sub>
 
@@ -601,7 +601,7 @@ A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after b
 | **Compound Triplet** | its beats divide into two even halves rather than a 12/8 roll |
 | **Latin Clave** | it is slow and lyrical. |
 
-🔊 [Hear and see Bolero-Rumba](../feels/bolero-rumba.md)
+🔊 [Hear and see Bolero-Rumba](../../feels/bolero-rumba.md)
 
 <sub>Aliases: Bolero Feel</sub>
 
@@ -621,7 +621,7 @@ A Spanish 2/4 military-march feel (the 'España cañí' cadence) for the ballroo
 |---|---|
 | **Two-Beat** | it carries a flamenco-tinged Spanish march phrasing built around dramatic accents and halts. |
 
-🔊 [Hear and see Paso Doble March](../feels/paso-doble-march.md)
+🔊 [Hear and see Paso Doble March](../../feels/paso-doble-march.md)
 
 <a id="feel-viennese-waltz"></a>
 
@@ -639,7 +639,7 @@ A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse
 |---|---|
 | **Waltz** | the felt unit is the whole bar, not the individual beat, you swing once per measure, not three times. |
 
-🔊 [Hear and see Viennese Waltz](../feels/viennese-waltz.md)
+🔊 [Hear and see Viennese Waltz](../../feels/viennese-waltz.md)
 
 <sub>Aliases: Quick Waltz Feel</sub>
 
@@ -655,7 +655,7 @@ A 3-beats-per-bar pulse ('ONE-two-three') with a strong downbeat, drawn from Eur
 
 **Distinguishing trait:** its unmistakable triple meter (not 4 or 2 beats) makes it rarely confused with any other feel.
 
-🔊 [Hear and see Waltz](../feels/waltz.md)
+🔊 [Hear and see Waltz](../../feels/waltz.md)
 
 <sub>Aliases: 3/4 · Slow Waltz</sub>
 
@@ -696,7 +696,7 @@ A Brazilian feel derived from samba crossed with cool jazz: a syncopated guitar 
 | **Latin Clave** | the last stroke of the two-bar pattern comes half a beat later |
 | **Straight 4** | it has an identifying bossa guitar comp. |
 
-🔊 [Hear and see Bossa Nova](../feels/bossa-nova.md)
+🔊 [Hear and see Bossa Nova](../../feels/bossa-nova.md)
 
 <sub>Aliases: Bossa · Brazilian</sub>
 
@@ -718,7 +718,7 @@ A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with 
 |---|---|
 | **Bolero-Rumba** | it is guitar-driven and faster, with an even scrape on every half beat. |
 
-🔊 [Hear and see Bachata (Derecho)](../feels/bachata-derecho.md)
+🔊 [Hear and see Bachata (Derecho)](../../feels/bachata-derecho.md)
 
 <sub>Aliases: Bachata Feel</sub>
 
@@ -738,7 +738,7 @@ A square Cuban 4/4 carried by the güiro and a small bell, under the dancers' tr
 |---|---|
 | **Latin Clave** | it is squarer and more on-beat, defined by the güiro and the 4-&-1 cha-cha-cha triple rather than the son tumbao. |
 
-🔊 [Hear and see Cha-Cha-Chá](../feels/cha-cha-cha.md)
+🔊 [Hear and see Cha-Cha-Chá](../../feels/cha-cha-cha.md)
 
 <sub>Aliases: Cha Cha Feel</sub>
 
@@ -758,7 +758,7 @@ A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, ground
 |---|---|
 | **Zouk-Lambada** | it is more grounded with a steady pulse on every beat rather than lambada syncopation. |
 
-🔊 [Hear and see Kizomba](../feels/kizomba.md)
+🔊 [Hear and see Kizomba](../../feels/kizomba.md)
 
 <sub>Aliases: Kizomba Feel</sub>
 
@@ -778,7 +778,7 @@ An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) t
 |---|---|
 | **Habanera** | it is a two-bar accent pattern rather than a per-bar bass figure, and it is Cuban 4/4 rather than Brazilian (Bossa Nova). |
 
-🔊 [Hear and see Latin Clave](../feels/latin-clave.md)
+🔊 [Hear and see Latin Clave](../../feels/latin-clave.md)
 
 <sub>Aliases: Clave · Son Clave · Rumba Clave · Latin · Mambo</sub>
 
@@ -798,7 +798,7 @@ A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even,
 |---|---|
 | **Two-Beat** | its tambora/güira instrumentation and clave-free straight march set it apart from the jazz oom-pah. |
 
-🔊 [Hear and see Merengue](../feels/merengue.md)
+🔊 [Hear and see Merengue](../../feels/merengue.md)
 
 <sub>Aliases: Merengue Feel</sub>
 
@@ -818,7 +818,7 @@ A Brazilian 2/4 surdo-and-tamborim battery with a strong 'two' and busy 16th-not
 |---|---|
 | **Bossa Nova** | it is a full high-energy percussion battery rather than bossa's whispered guitar comp. |
 
-🔊 [Hear and see Samba (Batucada)](../feels/samba-batucada.md)
+🔊 [Hear and see Samba (Batucada)](../../feels/samba-batucada.md)
 
 <sub>Aliases: Samba Feel · Batucada</sub>
 
@@ -838,7 +838,7 @@ A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar
 |---|---|
 | **Kizomba** | it is lambada-derived with long count-and-a syncopation rather than a grounded steady pulse. |
 
-🔊 [Hear and see Zouk-Lambada](../feels/zouk-lambada.md)
+🔊 [Hear and see Zouk-Lambada](../../feels/zouk-lambada.md)
 
 <sub>Aliases: Brazilian Zouk Feel</sub>
 
@@ -864,7 +864,7 @@ A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 
 |---|---|
 | **Western Swing Shuffle** | it does not swing. |
 
-🔊 [Hear and see Two-step](../feels/two-step.md)
+🔊 [Hear and see Two-step](../../feels/two-step.md)
 
 <sub>Aliases: Country Two-Step · Two Step</sub>
 
@@ -887,7 +887,7 @@ An uptempo triplet shuffle with a backbeat from the western-swing tradition, swu
 | **Jump Shuffle** | it carries country/western instrumentation rather than horns |
 | **Two-step** | it is a swung shuffle rather than straight 8ths. |
 
-🔊 [Hear and see Western Swing Shuffle](../feels/western-swing-shuffle.md)
+🔊 [Hear and see Western Swing Shuffle](../../feels/western-swing-shuffle.md)
 
 <sub>Aliases: Western Shuffle</sub>
 
@@ -907,7 +907,7 @@ Triplet 8ths played long-short with a strong accent on beats 2 and 4, producing 
 
 **Distinguishing trait:** heavier and more accented than Jazz Swing 8ths, and carried by the drums rather than by the rolling eight-note bass line of Boogie Shuffle.
 
-🔊 [Hear and see Shuffle](../feels/shuffle.md)
+🔊 [Hear and see Shuffle](../../feels/shuffle.md)
 
 <sub>Aliases: Bouncy Shuffle</sub>
 
@@ -927,7 +927,7 @@ The specific New Orleans brass-band parade/procession drum feel: kick on 1 and 3
 |---|---|
 | **Two-Beat** | it is the genre-specific NO variant identified by sousaphone/tuba bass, brass-band instrumentation and the syncopated snare. |
 
-🔊 [Hear and see Second Line](../feels/second-line.md)
+🔊 [Hear and see Second Line](../../feels/second-line.md)
 
 <sub>Aliases: NOLA Second Line · Second-Line</sub>
 

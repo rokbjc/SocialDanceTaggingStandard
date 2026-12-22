@@ -30,7 +30,7 @@ except ImportError:
 from _binding_picture import binding_picture
 from _field_dimensions import backing_dimension
 from _scale_picture import scale_picture, scale_position, scale_values
-from _vocabulary import link, value_groups, value_page
+from _vocabulary import dimension_file, link, value_groups, value_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FIELDS_YAML = ROOT / "data" / "fields.yaml"
@@ -128,7 +128,7 @@ def value_list(fid: str) -> list[str]:
         return []
     out = ["## Values", "",
            f"{sum(len(values) for _, values in groups)} values. Select one to read what it means, or open "
-           f"[all of them on one page]({model}vocabulary/{dimension}.md).", ""]
+           f"[all of them on one page]({model}vocabulary/{dimension_file(dimension)}).", ""]
     for label, values in groups:
         names = " · ".join(link(cell(v["canonical"]), model + value_page(dimension, v),
                                 first_sentence(v.get("description") or v.get("character"))) for v in values)

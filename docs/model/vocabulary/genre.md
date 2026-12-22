@@ -223,7 +223,7 @@ The Great American Songbook, the canon of classic American popular songs from th
 
 **Distinguishing trait:** as a tag it marks these songs regardless of performer or arrangement, typically in 32-bar AABA form with sophisticated lyrics and jazz harmony.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac) · [AABA with Verse](song_form.md#aaba-with-verse)
 
@@ -303,7 +303,7 @@ A raw, unpolished solo piano style from rough Southern bars ('barrelhouses') tha
 
 **Distinguishing trait:** a loose, 'free-form' repeating bass (vs. boogie woogie's strict 'eight-to-the-bar' ostinato; vs. the elegant virtuosity of stride and the precise composition of ragtime).
 
-**Typical feels:** [Boogie Shuffle](rhythmic_feel.md#boogie-shuffle) · [Slow Drag](rhythmic_feel.md#slow-drag) · [Stride](rhythmic_feel.md#stride)
+**Typical feels:** [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Stride](rhythmic_feel/index.md#stride)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues)
 
@@ -320,7 +320,7 @@ A regional genre from the Carolinas, a curated selection of danceable, feel-good
 
 **Distinguishing trait:** it is a curation of existing music (not a production genre), strongly mid-tempo and vocal-led to keep a steady shag groove rather than instrumental virtuosity.
 
-**Typical feels:** [Soul Shuffle](rhythmic_feel.md#soul-shuffle) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -337,7 +337,7 @@ An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), 
 
 **Distinguishing trait:** a unison head, long open-ended solos and trading fours with no composed shout chorus; it turned jazz from dance music into listening art.
 
-**Typical feels:** [Bebop](rhythmic_feel.md#bebop) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Bebop](rhythmic_feel/index.md#bebop) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [Rhythm Changes](song_form.md#rhythm-changes) · [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -354,7 +354,7 @@ The large ensemble format (12-25 players) organized into sax, trumpet, trombone 
 
 **Distinguishing trait:** a 'wall of sound' with sectional riffs where the shout chorus and ride-out are the most explicit and dynamically distinct of any swing genre; it's a format, not a genre.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -371,7 +371,7 @@ Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony
 
 **Distinguishing trait:** virtuosic acoustic string-band playing and breakneck breakdowns within the Country family, more driving and improvisatory than mainstream country.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Waltz](rhythmic_feel.md#waltz)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Waltz](rhythmic_feel/index.md#waltz)
 
 **Typical song forms:** [Bar Form](song_form.md#bar-form) · [AABB](song_form.md#aabb)
 
@@ -386,7 +386,7 @@ The foundational African-American form born in the US South from work songs and 
 
 **Distinguishing trait:** cyclic repetition of 12-bar choruses with AAB lyric phrasing and call-and-response between voice and instrument, rather than a dramatic arc.
 
-**Typical feels:** [Blues Shuffle](rhythmic_feel.md#blues-shuffle) · [Slow Drag](rhythmic_feel.md#slow-drag) · [Compound Triplet](rhythmic_feel.md#compound-triplet)
+**Typical feels:** [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues) · [Blues with Verse](song_form.md#blues-with-verse)
 
@@ -431,7 +431,7 @@ A driving piano style with a repeating 'eight-to-the-bar' ostinato bass in the l
 
 **Distinguishing trait:** the left hand flows continuously like a motor (vs. stride's leaping bass-chord 'oom-pah'), creating a hypnotic, danceable groove.
 
-**Typical feels:** [Boogie Shuffle](rhythmic_feel.md#boogie-shuffle)
+**Typical feels:** [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues)
 
@@ -448,7 +448,7 @@ A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, An
 
 **Distinguishing trait:** a specific gentle, syncopated 'whispering' guitar pattern and hushed intimate vocals (NOT the faster, more aggressive samba), with consistently low dynamics.
 
-**Typical feels:** [Bossa Nova](rhythmic_feel.md#bossa-nova)
+**Typical feels:** [Bossa Nova](rhythmic_feel/index.md#bossa-nova)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac)
 
@@ -482,7 +482,7 @@ British dance orchestras of the 1920s-40s, the UK equivalent of American swing b
 
 **Distinguishing trait:** more 'sweet', melodic and elegant with less improvisation than American swing, centered on a single vocal refrain chorus.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac) · [AABA with Verse](song_form.md#aaba-with-verse)
 
@@ -510,7 +510,7 @@ An intimate vocal-jazz performance style for small supper clubs before a seated 
 
 **Distinguishing trait:** it is primarily listening music focused on lyric interpretation and audience patter, keeping the narrative verse, not dance music (vs. dance-friendly vocal jazz).
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Waltz](rhythmic_feel.md#waltz)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Waltz](rhythmic_feel/index.md#waltz)
 
 **Typical song forms:** [AABA with Verse](song_form.md#aaba-with-verse) · [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac)
 
@@ -542,7 +542,7 @@ French chanson, lyric-driven French-language song where the words and the singer
 
 **Distinguishing trait:** a regional marker centered on French lyrical interpretation rather than a fixed musical form; not a social-dance floor genre.
 
-**Typical feels:** [Waltz](rhythmic_feel.md#waltz) · [Two-Beat](rhythmic_feel.md#two-beat)
+**Typical feels:** [Waltz](rhythmic_feel/index.md#waltz) · [Two-Beat](rhythmic_feel/index.md#two-beat)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [Bar Form](song_form.md#bar-form) · [ABAC](song_form.md#abac)
 
@@ -559,7 +559,7 @@ The electrified evolution of Delta Blues, brought north during the Great Migrati
 
 **Distinguishing trait:** a steady, danceable shuffle groove held by a full band with amplified harmonica and electric guitar (vs. the irregular solo Delta Blues).
 
-**Typical feels:** [Chicago Shuffle](rhythmic_feel.md#chicago-shuffle) · [Slow Drag](rhythmic_feel.md#slow-drag) · [Compound Triplet](rhythmic_feel.md#compound-triplet)
+**Typical feels:** [Chicago Shuffle](rhythmic_feel/index.md#chicago-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues)
 
@@ -600,7 +600,7 @@ Stage blues from 1920s African-American vaudeville shows, powerhouse female voca
 
 **Distinguishing trait:** a theatrical 'shouting' vocal over a New Orleans-style band, the first commercially successful blues, opening with a Tin Pan Alley verse before the 12-bar choruses.
 
-**Typical feels:** [Slow Drag](rhythmic_feel.md#slow-drag) · [Two-Beat](rhythmic_feel.md#two-beat) · [Compound Triplet](rhythmic_feel.md#compound-triplet)
+**Typical feels:** [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
 **Typical song forms:** [Blues with Verse](song_form.md#blues-with-verse) · [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues)
 
@@ -641,7 +641,7 @@ Post-1970 modern mainstream jazz, the umbrella for jazz after the bebop/cool/har
 
 **Distinguishing trait:** complex harmonies and longer (5-10 min) pieces absorbing world, classical and folk influences (vs. rock-influenced Jazz Fusion and the specific earlier eras).
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Straight 4](rhythmic_feel.md#straight-4) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Straight 4](rhythmic_feel/index.md#straight-4) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [Irregular](song_form.md#irregular)
 
@@ -656,7 +656,7 @@ A restrained 1950s reaction to bebop's intensity, softer sound, relaxed rhythm, 
 
 **Distinguishing trait:** contrapuntal arrangements with unusual instrumental colors (tuba, French horn) and classical influence, the 'less is more' antithesis of bebop.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4) · [Straight 4](rhythmic_feel.md#straight-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4) · [Straight 4](rhythmic_feel/index.md#straight-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -673,7 +673,7 @@ American folk music with European roots (Irish/Scottish/English ballads) and Afr
 
 **Distinguishing trait:** nasal vocals, yodeling, harmony singing and fiddle breakdowns over storytelling lyrics; for swing it matters as the source of Western Swing and Rockabilly.
 
-**Typical feels:** [Two-step](rhythmic_feel.md#two-step) · [Two-Beat](rhythmic_feel.md#two-beat) · [Waltz](rhythmic_feel.md#waltz) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Two-step](rhythmic_feel/index.md#two-step) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Waltz](rhythmic_feel/index.md#waltz) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [Bar Form](song_form.md#bar-form) · [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -690,7 +690,7 @@ Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 So
 
 **Distinguishing trait:** a general label for early rural acoustic blues, wider than its regional sub-styles like Delta Blues or Piedmont Blues.
 
-**Typical feels:** [Delta Shuffle](rhythmic_feel.md#delta-shuffle) · [Piedmont Shuffle](rhythmic_feel.md#piedmont-shuffle) · [Slow Drag](rhythmic_feel.md#slow-drag)
+**Typical feels:** [Delta Shuffle](rhythmic_feel/index.md#delta-shuffle) · [Piedmont Shuffle](rhythmic_feel/index.md#piedmont-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag)
 
 **Typical song forms:** [8-bar Blues](song_form.md#8-bar-blues) · [12-bar Blues](song_form.md#12-bar-blues) · [Irregular](song_form.md#irregular)
 
@@ -729,7 +729,7 @@ The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar 
 
 **Distinguishing trait:** irregular, 'human' bar counts (13 or 11.5 bars instead of 12) and a moaning slide guitar that answers the voice (vs. the band-driven, predictable Chicago Blues).
 
-**Typical feels:** [Delta Shuffle](rhythmic_feel.md#delta-shuffle) · [Slow Drag](rhythmic_feel.md#slow-drag) · [Blues Shuffle](rhythmic_feel.md#blues-shuffle)
+**Typical feels:** [Delta Shuffle](rhythmic_feel/index.md#delta-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues) · [Irregular](song_form.md#irregular)
 
@@ -746,7 +746,7 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
 **Distinguishing trait:** an insistent four-on-the-floor pulse with off-beat hi-hats built for continuous dancing (vs. the backbeat-driven Soul and Funk it grew from).
 
-**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4)
+**Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4)
 
 </details>
 
@@ -759,7 +759,7 @@ The Chicago evolution of New Orleans Jazz, often played by white musicians, with
 
 **Distinguishing trait:** more organized than New Orleans Jazz, with clearer separate solos, trading, frequent breaks, less blues feeling and more 'entertainment' energy.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Ragtime](song_form.md#ragtime)
 
@@ -776,7 +776,7 @@ A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment a
 
 **Distinguishing trait:** the vocal harmonies (including a bass voice that mimics drums) carry the song over '50s changes' (I-vi-IV-V), with a falsetto lead and tag ending.
 
-**Typical feels:** [Compound Triplet](rhythmic_feel.md#compound-triplet) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -793,7 +793,7 @@ The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little 
 
 **Distinguishing trait:** boogie-woogie piano patterns transferred to guitar over a strong backbeat and 12-bar blues form, still retaining the shuffle feel it came from.
 
-**Typical feels:** [Backbeat](rhythmic_feel.md#backbeat) · [Boogie Shuffle](rhythmic_feel.md#boogie-shuffle) · [Shuffle](rhythmic_feel.md#shuffle)
+**Typical feels:** [Backbeat](rhythmic_feel/index.md#backbeat) · [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle) · [Shuffle](rhythmic_feel/index.md#shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
 
@@ -823,7 +823,7 @@ Electronic music that samples or imitates 1920s-40s swing/jazz over a modern hou
 
 **Distinguishing trait:** it is electronic production sampling swing built around a build-and-drop loop (vs. Neo-Swing, which is real instruments actually playing swing); controversial in the swing scene.
 
-**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [Irregular](song_form.md#irregular)
 
@@ -862,7 +862,7 @@ Acoustic, vocal, narrative-driven music rooted in each nation's traditional musi
 
 **Distinguishing trait:** acoustic guitar-led, often political/narrative singing (vs. commercial Nashville-derived Country); not a social-dance floor genre.
 
-**Typical feels:** [Waltz](rhythmic_feel.md#waltz) · [Two-Beat](rhythmic_feel.md#two-beat)
+**Typical feels:** [Waltz](rhythmic_feel/index.md#waltz) · [Two-Beat](rhythmic_feel/index.md#two-beat)
 
 **Typical song forms:** [Bar Form](song_form.md#bar-form) · [AB](song_form.md#ab)
 
@@ -923,7 +923,7 @@ Sacred music of African-American churches blending African rhythmic patterns wit
 
 **Distinguishing trait:** melismatic 'shout' vocals over a repeating vamp that builds to an ecstatic peak, rather than instrumental solos.
 
-**Typical feels:** [Compound Triplet](rhythmic_feel.md#compound-triplet) · [Backbeat](rhythmic_feel.md#backbeat) · [Shuffle](rhythmic_feel.md#shuffle)
+**Typical feels:** [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Backbeat](rhythmic_feel/index.md#backbeat) · [Shuffle](rhythmic_feel/index.md#shuffle)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [Bar Form](song_form.md#bar-form) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -940,7 +940,7 @@ A uniquely European acoustic style created by Django Reinhardt in 1930s France, 
 
 **Distinguishing trait:** the dry, percussive 'la pompe' rhythm guitar and a string-only lineup (no drums, no horns), with virtuosic lead guitar and violin.
 
-**Typical feels:** [Manouche Swing](rhythmic_feel.md#manouche-swing) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Manouche Swing](rhythmic_feel/index.md#manouche-swing) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [16-bar Minor Blues](song_form.md#16-bar-minor-blues) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -957,7 +957,7 @@ A late-1950s East Coast reaction to 'too cool' jazz, a return to blues and gospe
 
 **Distinguishing trait:** more emotional, groovy and funky than pure bebop ('bebop with soul'), with more blues forms, gospel harmonies and catchier themes.
 
-**Typical feels:** [Hard Bop Swing](rhythmic_feel.md#hard-bop-swing) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Hard Bop Swing](rhythmic_feel/index.md#hard-bop-swing) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -1009,7 +1009,7 @@ The 1920s evolution of New Orleans Jazz led by Louis Armstrong's Hot Five/Seven,
 
 **Distinguishing trait:** a featured soloist (Armstrong's trumpet) carries a whole chorus, with stop-time breaks and scat singing, before the collective ride-out.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Ragtime](song_form.md#ragtime)
 
@@ -1026,7 +1026,7 @@ Electronic dance music born in 1980s Chicago, built on a four-on-the-floor kick 
 
 **Distinguishing trait:** a repetitive four-on-the-floor loop structure with build-and-drop arrangement (vs. the live, orchestral Disco it descends from).
 
-**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4)
+**Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4)
 
 </details>
 
@@ -1081,7 +1081,7 @@ family: [jazz](#fam-jazz) · era: 1910– · dance: [high](#ax-dance_relevance-h
 
 Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation. Distinguishing trait (as the catalog's general label): the broad jazz tradition encompassing all its sub-styles.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [ABAC](song_form.md#abac)
 
@@ -1096,7 +1096,7 @@ A crossover classification for tunes that are simultaneously jazz and blues, the
 
 **Distinguishing trait:** it works on both the swing and blues dance floors, sitting in the space between pure jazz (too much blues form/feel) and pure blues (too much jazz harmony).
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4) · [Bebop](rhythmic_feel.md#bebop)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4) · [Bebop](rhythmic_feel/index.md#bebop)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes) · [AABA](song_form.md#aaba)
 
@@ -1111,7 +1111,7 @@ The 1970s merging of jazz with rock, funk and electronics (Miles Davis 'Bitches 
 
 **Distinguishing trait:** electrification (Fender Rhodes, synths, electric guitar/bass) with straight-eighth rock/funk rhythms and longer, groove-based rather than chord-based improvisations.
 
-**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [Irregular](song_form.md#irregular)
 
@@ -1128,7 +1128,7 @@ A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments,
 
 **Distinguishing trait:** rustic, playful party feel with solos taken on those improvised instruments, often with 'hokum' (sly/sexual) lyrics.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Shuffle](rhythmic_feel.md#shuffle) · [Piedmont Shuffle](rhythmic_feel.md#piedmont-shuffle)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Shuffle](rhythmic_feel/index.md#shuffle) · [Piedmont Shuffle](rhythmic_feel/index.md#piedmont-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [8-bar Blues](song_form.md#8-bar-blues) · [Ragtime](song_form.md#ragtime)
 
@@ -1143,7 +1143,7 @@ An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking
 
 **Distinguishing trait:** a big-band arc compressed into a combo, with a honking sax solo and riff-driven shout chorus as the climax over the 12-bar form.
 
-**Typical feels:** [Jump Shuffle](rhythmic_feel.md#jump-shuffle) · [Shuffle](rhythmic_feel.md#shuffle) · [Boogie Shuffle](rhythmic_feel.md#boogie-shuffle)
+**Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Shuffle](rhythmic_feel/index.md#shuffle) · [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba) · [8-bar Blues](song_form.md#8-bar-blues)
 
@@ -1160,7 +1160,7 @@ A regional 1930s jazz style from Kansas City's 24-hour jam-session culture, more
 
 **Distinguishing trait:** riff-based 'head arrangements' (by ear, not written) with a loose, laid-back groove, dominant saxophones, and antiphonal shout riffs (vs. the composed shout chorus of NY swing).
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -1205,7 +1205,7 @@ A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha
 
 **Distinguishing trait:** a wide regional/stylistic umbrella usually paired with a more specific genre, broader than its sub-forms like Salsa or Latin Jazz.
 
-**Typical feels:** [Latin Clave](rhythmic_feel.md#latin-clave) · [Bossa Nova](rhythmic_feel.md#bossa-nova)
+**Typical feels:** [Latin Clave](rhythmic_feel/index.md#latin-clave) · [Bossa Nova](rhythmic_feel/index.md#bossa-nova)
 
 **Typical song forms:** [Irregular](song_form.md#irregular)
 
@@ -1222,7 +1222,7 @@ The fusion of Afro-Cuban rhythms (clave, son, rumba) with jazz harmony and impro
 
 **Distinguishing trait:** everything is locked to the asymmetric clave pattern over a montuno piano vamp and tumbao bass, climaxing in a mambo/coro call-and-response (vs. swing's 4-beat walking bass).
 
-**Typical feels:** [Latin Clave](rhythmic_feel.md#latin-clave) · [Bossa Nova](rhythmic_feel.md#bossa-nova)
+**Typical feels:** [Latin Clave](rhythmic_feel/index.md#latin-clave) · [Bossa Nova](rhythmic_feel/index.md#bossa-nova)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -1316,7 +1316,7 @@ A 1960s approach improvising over scales (modes) instead of complex chord progre
 
 **Distinguishing trait:** long stretches on a single chord/mode give a spacious, meditative, 'floating' feel and more rhythmic freedom, with horizontal scalar melodic lines.
 
-**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [Irregular](song_form.md#irregular)
 
@@ -1331,7 +1331,7 @@ Contemporary (2000+) bands playing vintage-accurate swing built for Lindy Hop da
 
 **Distinguishing trait:** small combos with traditional arrangements and a deliberate vintage/analog recording sound (it sounds like 1938 recorded in 2018), vs. the rock-infused Neo-Swing.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4) · [Jump Shuffle](rhythmic_feel.md#jump-shuffle)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4) · [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -1348,7 +1348,7 @@ A 1990s-2000s retro swing revival started by ex-punk musicians in LA (Royal Crow
 
 **Distinguishing trait:** vintage swing form charged with punk/rock energy and electric guitar (vs. the vintage-accurate Modern Swing Revival, which aims to sound like a 1938 recording).
 
-**Typical feels:** [Jump Shuffle](rhythmic_feel.md#jump-shuffle) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -1365,7 +1365,7 @@ The birthplace of jazz, collective improvisation of cornet, clarinet and trombon
 
 **Distinguishing trait:** three-voice polyphony where the whole front line improvises at once toward an ensemble ride-out, rather than individual solos.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Second Line](rhythmic_feel.md#second-line) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Second Line](rhythmic_feel/index.md#second-line) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [Ragtime](song_form.md#ragtime) · [AABA](song_form.md#aaba)
 
@@ -1393,7 +1393,7 @@ Contemporary (2000+) bands, mostly American and often from the New Orleans Frenc
 
 **Distinguishing trait:** defined by being modern bands playing the traditional two-beat NOLA style (vs. 1920s-40s originals and the 1950s British Trad revival).
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Second Line](rhythmic_feel.md#second-line) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Second Line](rhythmic_feel/index.md#second-line) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
 
@@ -1410,7 +1410,7 @@ Up-tempo, obscure 1960s American soul records prized by Northern England dance c
 
 **Distinguishing trait:** a curated dance-floor selection of fast, four-on-the-floor soul 45s (defined by the scene's taste, not a production style), highly danceable.
 
-**Typical feels:** [Backbeat](rhythmic_feel.md#backbeat) · [Soul Shuffle](rhythmic_feel.md#soul-shuffle)
+**Typical feels:** [Backbeat](rhythmic_feel/index.md#backbeat) · [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle)
 
 **Typical song forms:** [AABA](song_form.md#aaba)
 
@@ -1438,7 +1438,7 @@ Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing re
 
 **Distinguishing trait:** a steady, ensemble-driven groove for dancing (no bluegrass-style solo breaks), an older Country-family style.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Waltz](rhythmic_feel.md#waltz)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Waltz](rhythmic_feel/index.md#waltz)
 
 **Typical song forms:** [AABB](song_form.md#aabb) · [Bar Form](song_form.md#bar-form)
 
@@ -1483,7 +1483,7 @@ An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an
 
 **Distinguishing trait:** more melodic, 'raggy', and rhythmically steady than the raw, dark Delta Blues, reflecting its ragtime heritage.
 
-**Typical feels:** [Piedmont Shuffle](rhythmic_feel.md#piedmont-shuffle) · [Slow Drag](rhythmic_feel.md#slow-drag)
+**Typical feels:** [Piedmont Shuffle](rhythmic_feel/index.md#piedmont-shuffle) · [Slow Drag](rhythmic_feel/index.md#slow-drag)
 
 **Typical song forms:** [8-bar Blues](song_form.md#8-bar-blues) · [12-bar Blues](song_form.md#12-bar-blues) · [Ragtime](song_form.md#ragtime)
 
@@ -1524,7 +1524,7 @@ Ambitious, concert-oriented jazz that pushes big-band writing toward extended, c
 
 **Distinguishing trait:** a label for forward-looking, harmonically dense arranged jazz built for listening rather than dancing (vs. dance-floor swing).
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Straight 4](rhythmic_feel.md#straight-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Straight 4](rhythmic_feel/index.md#straight-4)
 
 **Typical song forms:** [Irregular](song_form.md#irregular) · [AABA](song_form.md#aaba)
 
@@ -1567,7 +1567,7 @@ Composed piano music with a syncopated right-hand melody over a steady march-lik
 
 **Distinguishing trait:** everything is written down with no improvisation, in a multi-strain AABBACCDD form (vs. the improvised swing of stride and jazz).
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Stride](rhythmic_feel.md#stride)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Stride](rhythmic_feel/index.md#stride)
 
 **Typical song forms:** [Ragtime](song_form.md#ragtime) · [AABB](song_form.md#aabb)
 
@@ -1606,7 +1606,7 @@ Modern soul that revives the warm, analog vintage soul sound, plus the neo-soul 
 
 **Distinguishing trait:** contemporary artists deliberately recreating classic 1960s-70s Soul production rather than original-era recordings.
 
-**Typical feels:** [Retro Soul Shuffle](rhythmic_feel.md#retro-soul-shuffle) · [Backbeat](rhythmic_feel.md#backbeat) · [Soul Shuffle](rhythmic_feel.md#soul-shuffle)
+**Typical feels:** [Retro Soul Shuffle](rhythmic_feel/index.md#retro-soul-shuffle) · [Backbeat](rhythmic_feel/index.md#backbeat) · [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -1623,7 +1623,7 @@ An umbrella term coined by Billboard in 1949 (replacing 'race music') for Africa
 
 **Distinguishing trait:** the bridge between jump blues and early rock'n'roll, essentially the same music that got a new name after 1949.
 
-**Typical feels:** [R&B Shuffle](rhythmic_feel.md#r-b-shuffle) · [Jump Shuffle](rhythmic_feel.md#jump-shuffle) · [Backbeat](rhythmic_feel.md#backbeat) · [Compound Triplet](rhythmic_feel.md#compound-triplet)
+**Typical feels:** [R&B Shuffle](rhythmic_feel/index.md#r-b-shuffle) · [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Backbeat](rhythmic_feel/index.md#backbeat) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
 
@@ -1651,7 +1651,7 @@ A mid-1950s Memphis fusion of country and R&B, mostly young white Southerners (E
 
 **Distinguishing trait:** driving uptempo energy with percussive slap bass, slapback echo and 'hiccup' vocals in a minimal trio lineup (the raw core of early rock'n'roll).
 
-**Typical feels:** [Rockabilly](rhythmic_feel.md#rockabilly) · [Backbeat](rhythmic_feel.md#backbeat) · [Boogie Shuffle](rhythmic_feel.md#boogie-shuffle)
+**Typical feels:** [Rockabilly](rhythmic_feel/index.md#rockabilly) · [Backbeat](rhythmic_feel/index.md#backbeat) · [Boogie Shuffle](rhythmic_feel/index.md#boogie-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
 
@@ -1685,7 +1685,7 @@ Energetic Afro-Cuban dance music built on the clave, montuno piano and a full ho
 
 **Distinguishing trait:** a clave-locked, horn-driven dance form within the Latin family, faster and brighter than its son and mambo roots.
 
-**Typical feels:** [Latin Clave](rhythmic_feel.md#latin-clave)
+**Typical feels:** [Latin Clave](rhythmic_feel/index.md#latin-clave)
 
 **Typical song forms:** [Irregular](song_form.md#irregular)
 
@@ -1741,7 +1741,7 @@ Polished, radio-friendly instrumental jazz-pop with soft melodies and electric p
 
 **Distinguishing trait:** gentle, hook-led background listening music with minimal real improvisation (vs. the substance of Contemporary or Cool Jazz); out of dance scope.
 
-**Typical feels:** [Straight 4](rhythmic_feel.md#straight-4) · [Backbeat](rhythmic_feel.md#backbeat) · [Soul Shuffle](rhythmic_feel.md#soul-shuffle)
+**Typical feels:** [Straight 4](rhythmic_feel/index.md#straight-4) · [Backbeat](rhythmic_feel/index.md#backbeat) · [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle)
 
 </details>
 
@@ -1782,7 +1782,7 @@ Mainstream soul music, gospel-derived secular vocal expressiveness with a tight 
 
 **Distinguishing trait:** melismatic, emotional gospel-rooted vocals over a verse-chorus form that resolves into a vamp with ad-lib and fade-out (vs. rhythm-focused Funk).
 
-**Typical feels:** [Backbeat](rhythmic_feel.md#backbeat) · [Soul Shuffle](rhythmic_feel.md#soul-shuffle) · [Compound Triplet](rhythmic_feel.md#compound-triplet)
+**Typical feels:** [Backbeat](rhythmic_feel/index.md#backbeat) · [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -1797,7 +1797,7 @@ A fusion of blues with gospel/soul vocals, more polished and melodic than raw Ch
 
 **Distinguishing trait:** gospel vocal technique and horn-section polish, often climaxing in a vocal vamp build rather than an instrumental shout.
 
-**Typical feels:** [Soul Shuffle](rhythmic_feel.md#soul-shuffle) · [Compound Triplet](rhythmic_feel.md#compound-triplet) · [Blues Shuffle](rhythmic_feel.md#blues-shuffle)
+**Typical feels:** [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
 
@@ -1814,7 +1814,7 @@ Funky, groove-based jazz rooted in blues, gospel and R&B, with the Hammond B-3 o
 
 **Distinguishing trait:** emphasis on groove and feel over intellectual complexity, the most danceable post-swing jazz, attempting to bring jazz back to the dance floor that bebop abandoned.
 
-**Typical feels:** [Hard Bop Swing](rhythmic_feel.md#hard-bop-swing) · [Shuffle](rhythmic_feel.md#shuffle) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Hard Bop Swing](rhythmic_feel/index.md#hard-bop-swing) · [Shuffle](rhythmic_feel/index.md#shuffle) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues) · [AABA](song_form.md#aaba)
 
@@ -1842,7 +1842,7 @@ Emotional, gospel-infused soul from Southern studios, Stax (Memphis), FAME (Musc
 
 **Distinguishing trait:** rawer, more blues-rooted and 'earthy' than Northern Motown pop-soul, with an organic 'live' studio feel, horn riffs, and a long 'preaching' vamp build.
 
-**Typical feels:** [Soul Shuffle](rhythmic_feel.md#soul-shuffle) · [Compound Triplet](rhythmic_feel.md#compound-triplet) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Soul Shuffle](rhythmic_feel/index.md#soul-shuffle) · [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -1859,7 +1859,7 @@ Older African-American religious folk songs that predate and feed into gospel, c
 
 **Distinguishing trait:** traditional, often a-cappella communal sacred song (vs. the band-backed, performed style of its parent Gospel).
 
-**Typical feels:** [Compound Triplet](rhythmic_feel.md#compound-triplet) · [Waltz](rhythmic_feel.md#waltz) · [Backbeat](rhythmic_feel.md#backbeat)
+**Typical feels:** [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Waltz](rhythmic_feel/index.md#waltz) · [Backbeat](rhythmic_feel/index.md#backbeat)
 
 **Typical song forms:** [Bar Form](song_form.md#bar-form) · [AABA](song_form.md#aaba) · [AB](song_form.md#ab)
 
@@ -1876,7 +1876,7 @@ A Harlem evolution of ragtime where the left hand 'strides' between bass note an
 
 **Distinguishing trait:** it added improvisation, faster tempos, and swing feel to ragtime's structure, these were among the first true jazz improvisers (vs. fully-composed ragtime).
 
-**Typical feels:** [Stride](rhythmic_feel.md#stride) · [Two-Beat](rhythmic_feel.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Stride](rhythmic_feel/index.md#stride) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [Ragtime](song_form.md#ragtime) · [AABA](song_form.md#aaba) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -1893,7 +1893,7 @@ Early acoustic ensembles of fiddle, banjo and guitar playing old-time American d
 
 **Distinguishing trait:** a string-only acoustic format within the Country family, predating and feeding into Bluegrass and Old Time.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Two-step](rhythmic_feel.md#two-step) · [Waltz](rhythmic_feel.md#waltz)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Two-step](rhythmic_feel/index.md#two-step) · [Waltz](rhythmic_feel/index.md#waltz)
 
 **Typical song forms:** [AABB](song_form.md#aabb) · [Ragtime](song_form.md#ragtime) · [Bar Form](song_form.md#bar-form)
 
@@ -1910,7 +1910,7 @@ A romantic, smooth branch of 1920s-40s dance-band music (Guy Lombardo) set again
 
 **Distinguishing trait:** legato, polished, dance-friendly playing with little improvisation, more violins and crooner vocals, built for hotel ballrooms (vs. the punchy, solo-driven hot swing).
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Two-Beat](rhythmic_feel.md#two-beat) · [Waltz](rhythmic_feel.md#waltz)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Waltz](rhythmic_feel/index.md#waltz)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac)
 
@@ -1942,7 +1942,7 @@ The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing
 
 <small>Sources: [Carnegie Hall](https://timeline.carnegiehall.org/genres/swing-bands) · [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/arts-culture/fletcher-henderson-1897-1952/)</small>
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [Rhythm Changes](song_form.md#rhythm-changes)
 
@@ -1972,7 +1972,7 @@ Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dra
 
 **Distinguishing trait:** built for the tango embrace with its characteristic marcato pulse and bandoneon lead, a specific dance form within the broader South America regional marker.
 
-**Typical feels:** [Tango Marcato](rhythmic_feel.md#tango-marcato) · [Habanera](rhythmic_feel.md#habanera)
+**Typical feels:** [Tango Marcato](rhythmic_feel/index.md#tango-marcato) · [Habanera](rhythmic_feel/index.md#habanera)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [AABB](song_form.md#aabb)
 
@@ -1989,7 +1989,7 @@ German dance orchestras of the 1920s-40s, the German equivalent of swing big ban
 
 **Distinguishing trait:** more 'straight' and orderly than American swing (German precision), and notably played under Nazi-era pressure where jazz was banned as 'degenerate music'.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Two-Beat](rhythmic_feel.md#two-beat) · [Waltz](rhythmic_feel.md#waltz)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Two-Beat](rhythmic_feel/index.md#two-beat) · [Waltz](rhythmic_feel/index.md#waltz)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac)
 
@@ -2017,7 +2017,7 @@ A slow, dramatic ballad of unrequited or lost love, a mood/performance category 
 
 **Distinguishing trait:** the singer 'burns' with emotion over minimal accompaniment, with the climax in a final vocal swell rather than any ensemble section.
 
-**Typical feels:** [Compound Triplet](rhythmic_feel.md#compound-triplet) · [Slow Drag](rhythmic_feel.md#slow-drag)
+**Typical feels:** [Compound Triplet](rhythmic_feel/index.md#compound-triplet) · [Slow Drag](rhythmic_feel/index.md#slow-drag)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac) · [AABA with Verse](song_form.md#aaba-with-verse)
 
@@ -2032,7 +2032,7 @@ The British revival of New Orleans and Dixieland jazz that peaked in the late 19
 
 **Distinguishing trait:** a 'cleaned-up', smoother, more dance-friendly and arranged version of early collective-improvisation jazz, less raw than the 1920s originals.
 
-**Typical feels:** [Two-Beat](rhythmic_feel.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Two-Beat](rhythmic_feel/index.md#two-beat) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -2066,7 +2066,7 @@ Vocal interpretation of the Great American Songbook, the voice as an instrument 
 
 **Distinguishing trait:** a sung 32-bar AABA chorus, with improvisation pared to a half-chorus scat or instrumental solo, and the narrative verse often dropped.
 
-**Typical feels:** [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel.md#walking-4)
+**Typical feels:** [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths) · [Walking 4](rhythmic_feel/index.md#walking-4)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [ABAC](song_form.md#abac) · [Double 16](song_form.md#double-16)
 
@@ -2083,7 +2083,7 @@ Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicia
 
 **Distinguishing trait:** an uptown, swinging band sound with horns and piano (vs. the rawer, harmonica-and-slide sound of Chicago Blues).
 
-**Typical feels:** [Jump Shuffle](rhythmic_feel.md#jump-shuffle) · [Blues Shuffle](rhythmic_feel.md#blues-shuffle)
+**Typical feels:** [Jump Shuffle](rhythmic_feel/index.md#jump-shuffle) · [Blues Shuffle](rhythmic_feel/index.md#blues-shuffle)
 
 **Typical song forms:** [12-bar Blues](song_form.md#12-bar-blues)
 
@@ -2098,7 +2098,7 @@ A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob
 
 **Distinguishing trait:** jazz solos rotate across country instruments (fiddle, steel, piano) rather than horns, with the whining steel guitar and twin-fiddle harmonies as its signature sound.
 
-**Typical feels:** [Western Swing Shuffle](rhythmic_feel.md#western-swing-shuffle) · [Two-step](rhythmic_feel.md#two-step) · [Jazz Swing 8ths](rhythmic_feel.md#jazz-swing-8ths)
+**Typical feels:** [Western Swing Shuffle](rhythmic_feel/index.md#western-swing-shuffle) · [Two-step](rhythmic_feel/index.md#two-step) · [Jazz Swing 8ths](rhythmic_feel/index.md#jazz-swing-8ths)
 
 **Typical song forms:** [AABA](song_form.md#aaba) · [12-bar Blues](song_form.md#12-bar-blues) · [AABB](song_form.md#aabb)
 
