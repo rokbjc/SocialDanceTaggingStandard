@@ -9,8 +9,6 @@
 # - more than one rhythm is normal: west-coast-swing, line-dance (each choreography has its own)
 # - the sources name genre, tempo or steps, but no rhythm that most of the music has: carolina-shag, triple-two-step,
 #   country-cha-cha, country-swing, nightclub-two-step, struttin, savoy-walk, texas-shuffle, piedmont-triple, funky-butt
-# - chicago-triple: chicago-shuffle is likely, but the one page that says so could not be opened:
-#   https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
 #
 feels:
   jazz-swing-8ths:
@@ -122,6 +120,9 @@ feels:
       blues: 1
     anchors:
     - blues-dancing
+    # Spurlock Museum, University of Illinois (archived copy):
+    # https://web.archive.org/web/20260311072439/https://www.spurlock.illinois.edu/exhibits/online/blues/styles.html
+    - chicago-triple
   soul-shuffle:
     scenes:
       blues: 1
