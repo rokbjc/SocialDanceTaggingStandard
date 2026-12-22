@@ -167,6 +167,7 @@ values:
     so it is not used here.'
   meter: 4/4
   typical_genres:
+  - Son Cubano
   - Latin
   description: 'The traditional social dance to Cuban son, the Afro-Cuban genre that is the root of
     salsa: an understated partner dance with grounded contratiempo footwork (steps timed off the strong

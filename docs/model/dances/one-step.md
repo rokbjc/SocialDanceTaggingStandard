@@ -7,9 +7,6 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**115–130** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")</span>
-- <span>Rhythm</span> <span markdown="span">[Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
 - <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`One-Step`</span>
 
@@ -46,13 +43,11 @@ A walking dance of the 1910s for couples, danced to ragtime. There is one step f
 
 </div>
 
-## How fast
+## How to choose a song
 
-115–130 beats per minute on a social floor.
-
-## Which music
-
-Typical genres: [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")
+- **Tempo decides.** 115 to 130 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.").
+- **Genre must fit too.** [Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.") or [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).").
 
 A recording that shows what dancers look for:
 

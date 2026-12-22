@@ -7,8 +7,6 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**75–90** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Soft Rock](../../model/vocabulary/genre.md#soft-rock "Mellow, melodic rock with smooth production, gentle vocals and subdued instrumentation.")</span>
 - <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Nightclub Two-Step`</span>
@@ -22,7 +20,7 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 
 -   **A slow ballad beat**
 
-    Songs of about 75 to 90 beats a minute leave time for a long side step and an easy rock.
+    Such songs leave time for a long side step and an easy rock.
 
 -   **A soft backbeat**
 
@@ -34,7 +32,11 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 75 to 90 beats a minute.
+- **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre must fit too.** [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s."), [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") or [Soft Rock](../../model/vocabulary/genre.md#soft-rock "Mellow, melodic rock with smooth production, gentle vocals and subdued instrumentation.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -49,10 +51,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.") · [Soft Rock](../../model/vocabulary/genre.md#soft-rock "Mellow, melodic rock with smooth production, gentle vocals and subdued instrumentation.")
 
 ## In the tag
 

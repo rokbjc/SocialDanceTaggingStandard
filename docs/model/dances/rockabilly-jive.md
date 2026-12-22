@@ -5,9 +5,6 @@ The main partner dance of the rockabilly and rock'n'roll scene; many dancers the
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**140–185** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.")</span>
-- <span>Rhythm</span> <span markdown="span">[Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).") · [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).")</span>
 - <span>Danced at</span> <span markdown="span">[Rockabilly weekends](https://www.vintageinn.ca/?p=5716 "Source: Viva Las Vegas, told by a dancer")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Rockabilly Jive`</span>
@@ -64,7 +61,11 @@ United States and Britain
 
 <small>Sources: [Who Do You Think You Are? magazine](https://www.whodoyouthinkyouaremagazine.com/feature/dance-halls) · [Co-op Jive](https://coopjive.co.uk/history/) · [John Sweeney, jive teacher](https://modernjive.com/history/history2.html) · [Comets](https://comets.fi/en/rockabilly-dance/) · [Elephant and Castle, local history](https://elephantandcastle.org.uk/a-brief-history/teddy-boys/)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 140 to 185 beats a minute. This is an estimate.
+- **Rhythm decides when the genre is not clear.** [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel."), [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).") or [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).").
+- **Genre must fit too.** [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;."), [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form."), [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") or [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Jive (Intl), the numbers are those in ballroom competitions.
 
@@ -78,10 +79,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.")
 
 Recordings that show what dancers look for:
 

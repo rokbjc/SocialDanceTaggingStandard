@@ -5,7 +5,6 @@ A relaxed blues dance from the hills of the American Southeast, danced to acoust
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Music</span> <span markdown="span">[Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Piedmont Triple`</span>
 
@@ -38,9 +37,11 @@ A relaxed blues dance from the hills of the American Southeast, danced to acoust
 
 </div>
 
-## Which music
+## How to choose a song
 
-Typical genres: [Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).")
+- **Tempo is open.** This standard has no tempo for this dance yet.
+- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **Genre decides.** [Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).").
 
 A recording that shows what dancers look for:
 

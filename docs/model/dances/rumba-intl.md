@@ -7,8 +7,6 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**100–108** beats per minute</span>
-- <span>Rhythm</span> <span markdown="span">[Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.")</span>
 - <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Rumba (Intl)`, short for International</span>
@@ -42,7 +40,11 @@ A slow Latin dance with roots in the Cuban bolero-son. Partners stay almost in o
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 100 to 108 beats a minute.
+- **Rhythm must fit too.** [Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.").
+- **Genre is open.** This standard names no genre for this dance yet.
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Bachata and Son Cubano, the numbers are those on a social floor.
 
@@ -57,8 +59,6 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
 
 A recording that shows what dancers look for:
 

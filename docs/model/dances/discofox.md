@@ -7,9 +7,6 @@ A partner dance from the discos of Europe in the 1970s, still danced at parties 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**110–130** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.")</span>
-- <span>Rhythm</span> <span markdown="span">[Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</span>
 - <span>Danced at</span> <span markdown="span">[Discofox evenings](https://zsgw.rptu.de/en/unisport/sportprogramm/sportprogramm-kl/sportangebot-a-z-kl/tanzen "Source: Open Dance, university of Kaiserslautern")</span>
 - <span>Family</span> <span markdown="span">[Disco](../../model/vocabulary/dances/disco/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Discofox`</span>
@@ -43,7 +40,11 @@ A partner dance from the discos of Europe in the 1970s, still danced at parties 
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 110 to 130 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music."). Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre must fit too.** [Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production."), [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") or [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Slow Foxtrot, the numbers are those in ballroom competitions.
 
@@ -58,10 +59,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [Pop](../../model/vocabulary/genre.md#pop "Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.")
 
 Recordings that show what dancers look for:
 

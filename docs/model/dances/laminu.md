@@ -5,9 +5,6 @@ A slow partner dance in a close hold. Partners take large steps and travel and t
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**70–95** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")</span>
-- <span>Rhythm</span> <span markdown="span">[Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Laminu`</span>
 
@@ -24,7 +21,7 @@ A slow partner dance in a close hold. Partners take large steps and travel and t
 
 -   **A slow, unhurried beat**
 
-    Most music for this dance runs at about 70 to 95 beats a minute. The couple has time for a full step on each beat and lets the body move with it.
+    The couple has time for a full step on each beat and lets the body move with it.
 
 -   **A soft swing in the rhythm section**
 
@@ -58,7 +55,11 @@ Long Beach, California
 
 <small>Sources: [The Lindy Circle](https://www.lindycircle.com/history/laminu/) · [Interview with Mickey Fortanasce, teacher](https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/) · [California Swing Dance Hall of Fame](https://csdhof.com/hof-inductees/dean-raftery)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 70 to 95 beats a minute.
+- **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes."), [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") or [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -73,10 +74,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).")
 
 A recording that shows what dancers look for:
 

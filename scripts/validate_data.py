@@ -340,8 +340,9 @@ def selection_rule_errors(terms: list[tuple[str, str, dict]], rules: dict, feel_
                 errors.append(f"{where} rules out '{name}', which is not a rhythmic_feel canonical")
             elif dance_id in (feel_scenes.get(feels[name], {}).get("anchors") or []):
                 errors.append(f"{where} rules out '{name}', a core rhythm of the dance in feel_scenes.yaml")
-        if "rules_out" in rule and "rhythmic_feel" in read:
-            errors.append(f"{where} has rhythmic_feel in rules_out and also in decides or helps")
+        firsts = {step["first_of"][0] if isinstance(step, dict) else step for step in rule["decides"]}
+        if "rules_out" in rule and "rhythmic_feel" in firsts:
+            errors.append(f"{where} rules out rhythms, although its rhythmic_feel already excludes every other rhythm")
     return errors
 
 

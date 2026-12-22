@@ -7,9 +7,6 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**160–190** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [String Band](../../model/vocabulary/genre.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.")</span>
-- <span>Rhythm</span> <span markdown="span">[Two-step](../../model/feels/two-step.md "A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.") · [Western Swing Shuffle](../../model/feels/western-swing-shuffle.md "An uptempo triplet shuffle with a backbeat from the western-swing tradition, swung jazz feel played on fiddle and steel guitar with a country accent (Bob Wills and the Texas Playboys).")</span>
 - <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Two-Step`</span>
@@ -27,7 +24,7 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 
 -   **A brisk, even tempo**
 
-    Most two-step songs run at 160 to 190 beats a minute. The couple covers a lot of floor, so they need room to travel.
+    The couple covers a lot of floor, so they need room to travel.
 
 -   **Fiddle and steel guitar**
 
@@ -39,7 +36,11 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 160 to 190 beats a minute.
+- **Rhythm must fit too.** [Two-step](../../model/feels/two-step.md "A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.") or [Western Swing Shuffle](../../model/feels/western-swing-shuffle.md "An uptempo triplet shuffle with a backbeat from the western-swing tradition, swung jazz feel played on fiddle and steel guitar with a country accent (Bob Wills and the Texas Playboys)."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s."), [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") or [String Band](../../model/vocabulary/genre.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.
 
@@ -54,10 +55,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [String Band](../../model/vocabulary/genre.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.")
 
 A recording that shows what dancers look for:
 

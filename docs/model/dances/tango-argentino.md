@@ -7,9 +7,6 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**110–140** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")</span>
-- <span>Rhythm</span> <span markdown="span">[Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.") · [Tango Síncopa](../../model/feels/tango-sincopa.md "The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D&#x27;Arienzo, Biagi).")</span>
 - <span>Danced at</span> <span markdown="span">[Milongas (tango evenings)](https://book-tejas-music.readthedocs.io/en/latest/deejays/play-for-milongas.html "Source: Playing Music for Milongas") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
 - <span>Family</span> <span markdown="span">[Tango (Argentine)](../../model/vocabulary/dances/tango/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Tango (Argentino)`</span>
@@ -43,7 +40,11 @@ A social dance from Buenos Aires and Montevideo. Partners walk around the floor 
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo helps.** 110 to 140 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.") or [Tango Síncopa](../../model/feels/tango-sincopa.md "The sharp syncopated tango accent displacing weight onto the off-beat over a 2-felt marcato frame (D&#x27;Arienzo, Biagi)."). Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre decides.** [Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Tango (Intl), the numbers are those in ballroom competitions.
 
@@ -58,10 +59,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).")
 
 Recordings that show what dancers look for:
 

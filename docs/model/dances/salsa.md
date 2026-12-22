@@ -7,9 +7,6 @@ A partner dance that grew up in the Latin clubs of New York in the 1960s and 197
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**160–220** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")</span>
-- <span>Rhythm</span> <span markdown="span">[Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</span>
 - <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Mixed socials](https://www.steppingoutstudios.com/social-events1 "Source: Friday Night Fever, New York")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Salsa`</span>
@@ -43,7 +40,11 @@ A partner dance that grew up in the Latin clubs of New York in the 1960s and 197
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 160 to 220 beats a minute.
+- **Rhythm must fit too.** [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -57,10 +58,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 Recordings that show what dancers look for:
 

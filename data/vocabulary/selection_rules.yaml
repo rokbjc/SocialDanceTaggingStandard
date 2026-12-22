@@ -15,16 +15,132 @@
 # `rules_out`: a song with one of these values does not fit. A source for the values stands beside them.
 # Tempo alone never makes a song fit: the rhythm or the genre must also say yes, even where it stands only in `helps`.
 # A rule never writes or removes a dance.
+#
+# How a rule is chosen:
+# - `rhythmic_feel` before `genre` when the core rhythms belong to one kind of music (Jazz Swing 8ths, Bachata).
+# - `genre` before `rhythmic_feel` when many kinds of music share a core rhythm (Straight 4, Two-Beat, Backbeat).
+# - Both, without `first_of`, when the genre is broad and the rhythm is shared (polka, country-waltz).
+# - A field without data for the dance is left out, so a dance without a core rhythm goes by its genre.
+# No rule: line-dance, because each choreography has its own song, rhythm and tempo; and the group values.
 rules:
+  # swing
+  lindy-hop:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
   balboa:
     decides: [bpm, first_of: [rhythmic_feel, genre]]
     helps: [genre]
+  laminu:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  slow-balboa:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  collegiate-shag:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  st-louis-shag:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  boogie-woogie-dance:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+  rockabilly-jive:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+  solo-jazz:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  charleston:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+  tap-dance:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+  electro-swing-dance:
+    decides: [bpm, genre]
+    helps: [rhythmic_feel]
+  # blues
+  blues-dancing:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  slow-drag:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  struttin:
+    decides: [genre]
+  savoy-walk:
+    decides: [genre]
+  texas-shuffle:
+    decides: [genre]
+  chicago-triple:
+    decides: [first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  piedmont-triple:
+    decides: [genre]
+  funky-butt:
+    decides: [genre]
+  # tango
+  tango-argentino:
+    decides: [first_of: [genre, rhythmic_feel]]
+    helps: [bpm]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
   milonga:
     decides: [first_of: [genre, rhythmic_feel]]
     helps: [bpm]
   vals:
     decides: [first_of: [genre, rhythmic_feel]]
     helps: [bpm]
+  canyengue:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  # ballroom
+  waltz-slow:
+    decides: [bpm, rhythmic_feel]
+  tango-international:
+    decides: [bpm, rhythmic_feel]
+  waltz-viennese:
+    decides: [bpm, rhythmic_feel]
+  foxtrot-slow:
+    decides: [bpm, rhythmic_feel]
+  quickstep:
+    decides: [bpm, rhythmic_feel]
+  cha-cha-ballroom:
+    decides: [bpm, rhythmic_feel]
+  samba-ballroom:
+    decides: [bpm, rhythmic_feel]
+  rumba-ballroom:
+    decides: [bpm, rhythmic_feel]
+  paso-doble:
+    decides: [bpm, rhythmic_feel]
+  jive-ballroom:
+    decides: [bpm, rhythmic_feel]
+  # street-latin
+  salsa:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  bachata:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  merengue:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  kizomba:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  zouk:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  son-cubano:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  mambo:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  cha-cha:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
+  # west-coast-swing
   west-coast-swing:
     decides: [bpm]
     helps: [genre]
@@ -38,8 +154,53 @@ rules:
       # Skippy Blair, for competitions:
       # https://www.worldsdc.com/wp-content/uploads/2022/03/Competition-Music.pdf
       - Cha-Cha-Chá
-  slow-drag:
+  # carolina-shag
+  carolina-shag:
+    decides: [bpm, genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  # disco
+  hustle:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  discofox:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  # early
+  one-step:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+  polka:
+    decides: [bpm, rhythmic_feel, genre]
+  fox-trot:
+    decides: [bpm, first_of: [genre, rhythmic_feel]]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  # country
+  country-two-step:
     decides: [bpm, first_of: [rhythmic_feel, genre]]
     helps: [genre]
-  funky-butt:
-    decides: [genre]
+  triple-two-step:
+    decides: [bpm, genre]
+  country-waltz:
+    decides: [bpm, rhythmic_feel, genre]
+  country-cha-cha:
+    decides: [bpm, genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  country-swing:
+    decides: [bpm, genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]
+  nightclub-two-step:
+    decides: [bpm, genre]
+    rules_out:
+      # Three beats in a bar; the `meter` of the dance is 4/4 or 2/4.
+      rhythmic_feel: [Waltz, Viennese Waltz, Tango Vals]

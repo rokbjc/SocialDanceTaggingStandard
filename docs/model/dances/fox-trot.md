@@ -7,9 +7,6 @@ The American social dance of 1914 that mixes slow and quick walking steps, still
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**120–185** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.")</span>
-- <span>Rhythm</span> <span markdown="span">[Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
 - <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Early Social Dances](../../model/vocabulary/dances/early/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Fox Trot`</span>
@@ -47,13 +44,11 @@ The American social dance of 1914 that mixes slow and quick walking steps, still
 
 </div>
 
-## How fast
+## How to choose a song
 
-120–185 beats per minute on a social floor.
-
-## Which music
-
-Typical genres: [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.")
+- **Tempo decides.** 120 to 185 beats a minute.
+- **Rhythm decides when the genre is not clear.** [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz."). Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre must fit too.** [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917)."), [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") or [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.").
 
 A recording that shows what dancers look for:
 

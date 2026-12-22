@@ -7,8 +7,6 @@ The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**120–128** beats per minute</span>
-- <span>Rhythm</span> <span markdown="span">[Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</span>
 - <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Cha-Cha (Intl)`, short for International</span>
@@ -38,11 +36,15 @@ The competition form of the Cuban cha-cha-chá, also danced at ballroom evenings
 
 -   **The same speed in every song**
 
-    Competition music stays between 120 and 128 beats a minute. Couples can use the steps they practised without a change of speed.
+    Competition music keeps to a narrow range of speed. Couples can use the steps they practised without a change of speed.
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 120 to 128 beats a minute.
+- **Rhythm must fit too.** [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.").
+- **Genre is open.** This standard names no genre for this dance yet.
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Cha-Cha-Cha and Hustle, the numbers are those on a social floor.
 
@@ -57,8 +59,6 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
 
 Recordings that show what dancers look for:
 

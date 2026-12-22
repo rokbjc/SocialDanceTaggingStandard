@@ -7,9 +7,6 @@ A close partner dance to slow music. Partners walk in an embrace, and the lead c
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**80–100** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.")</span>
-- <span>Rhythm</span> <span markdown="span">[Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</span>
 - <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Kizomba`</span>
@@ -63,7 +60,11 @@ Angola
 
 <small>Sources: [José N'dongala, Kizomba teachers course](http://kizombalove.com/wp-content/uploads/2016/02/Kizombalove-Syllabus.pdf) · [Diário de Notícias](https://www.dn.pt/arquivo/diario-de-noticias/kizomba-das-festas-de-quintal-para-as-discotecas-da-moda-5352955.html) · [Euronews](https://www.euronews.com/2019/05/29/explore-angola-kizomba-music-helps-renew-angola-s-cultural-identity)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 80 to 100 beats a minute.
+- **Rhythm must fit too.** [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -77,10 +78,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.")
 
 Recordings that show what dancers look for:
 

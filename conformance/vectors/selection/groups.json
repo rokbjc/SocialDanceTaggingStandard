@@ -260,6 +260,174 @@
       "dance": "funky-butt",
       "tags": {"genre":["Big Band"]},
       "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "rhythm and tempo, no genre in the rule",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"rhythmic_feel":"Waltz"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a genre that the rule does not name changes nothing",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"rhythmic_feel":"Waltz","genre":["Country"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the rhythm decides and is missing",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"genre":["Country"]},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the rhythm without a tempo",
+      "dance": "waltz-slow",
+      "tags": {"rhythmic_feel":"Waltz"},
+      "expect": {"group":"check","tempo":null,"helps":[]}
+    },
+    {
+      "name": "another rhythm at the right tempo",
+      "dance": "waltz-slow",
+      "tags": {"bpm":87,"rhythmic_feel":"Backbeat"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "tempo and genre, no rhythm",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Hot Jazz"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a shared rhythm with a related genre",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Jazz"],"rhythmic_feel":"Two-Beat"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a shared rhythm with an unrelated genre",
+      "dance": "charleston",
+      "tags": {"bpm":180,"genre":["Pop"],"rhythmic_feel":"Two-Beat"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "tempo, rhythm and genre all decide",
+      "dance": "polka",
+      "tags": {"bpm":115,"rhythmic_feel":"Two-Beat","genre":["Folk"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "one of three deciding fields is missing",
+      "dance": "polka",
+      "tags": {"bpm":115,"genre":["Folk"]},
+      "expect": {"group":"check","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre fits, the rhythm does not",
+      "dance": "polka",
+      "tags": {"bpm":115,"rhythmic_feel":"Waltz","genre":["Folk"]},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a broad genre in the tempo band",
+      "dance": "nightclub-two-step",
+      "tags": {"bpm":82,"genre":["Soft Rock"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "three beats in a bar",
+      "dance": "nightclub-two-step",
+      "tags": {"bpm":88,"genre":["Country"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "the genre decides and is missing",
+      "dance": "nightclub-two-step",
+      "tags": {"bpm":82},
+      "expect": {"group":"too_few_tags","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a helping rhythm",
+      "dance": "electro-swing-dance",
+      "tags": {"bpm":125,"genre":["Electro Swing"],"rhythmic_feel":"Straight 4"},
+      "expect": {"group":"fits","tempo":"comfort","helps":["rhythmic_feel"]}
+    },
+    {
+      "name": "a helping rhythm cannot replace the genre",
+      "dance": "electro-swing-dance",
+      "tags": {"bpm":125,"rhythmic_feel":"Straight 4"},
+      "expect": {"group":"check","tempo":"comfort","helps":["rhythmic_feel"]}
+    },
+    {
+      "name": "another genre with the helping rhythm",
+      "dance": "electro-swing-dance",
+      "tags": {"bpm":125,"genre":["Tango"],"rhythmic_feel":"Straight 4"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":["rhythmic_feel"]}
+    },
+    {
+      "name": "rhythm without a tempo in the rule",
+      "dance": "chicago-triple",
+      "tags": {"rhythmic_feel":"Chicago Shuffle"},
+      "expect": {"group":"fits","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the genre stands in for the rhythm",
+      "dance": "chicago-triple",
+      "tags": {"genre":["Chicago Blues"]},
+      "expect": {"group":"fits","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "another rhythm of the same genre",
+      "dance": "chicago-triple",
+      "tags": {"rhythmic_feel":"Compound Triplet","genre":["Chicago Blues"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":["genre"]}
+    },
+    {
+      "name": "tempo and genre of two dances, this one",
+      "dance": "triple-two-step",
+      "tags": {"bpm":160,"genre":["Country"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a tempo below the band",
+      "dance": "triple-two-step",
+      "tags": {"bpm":100,"genre":["Country"]},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the genre fits and the rhythm is not ruled out",
+      "dance": "discofox",
+      "tags": {"bpm":120,"genre":["Pop"],"rhythmic_feel":"Backbeat"},
+      "expect": {"group":"fits","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a ruled-out rhythm outweighs a genre that decides first",
+      "dance": "discofox",
+      "tags": {"bpm":120,"genre":["Pop"],"rhythmic_feel":"Waltz"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
+    },
+    {
+      "name": "a tango",
+      "dance": "tango-argentino",
+      "tags": {"bpm":125,"genre":["Tango"],"rhythmic_feel":"Tango Marcato"},
+      "expect": {"group":"fits","tempo":"comfort","helps":["bpm"]}
+    },
+    {
+      "name": "a tango waltz tagged with the genre Tango",
+      "dance": "tango-argentino",
+      "tags": {"bpm":200,"genre":["Tango"],"rhythmic_feel":"Tango Vals"},
+      "expect": {"group":"does_not_fit","tempo":null,"helps":[]}
+    },
+    {
+      "name": "the genre with the name of the dance, no rhythm",
+      "dance": "son-cubano",
+      "tags": {"bpm":170,"genre":["Son Cubano"]},
+      "expect": {"group":"fits","tempo":"comfort","helps":["genre"]}
+    },
+    {
+      "name": "a polka is not tap music",
+      "dance": "tap-dance",
+      "tags": {"bpm":115,"genre":["Folk"],"rhythmic_feel":"Two-Beat"},
+      "expect": {"group":"does_not_fit","tempo":"comfort","helps":[]}
     }
   ]
 }

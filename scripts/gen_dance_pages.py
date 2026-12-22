@@ -31,12 +31,15 @@ TEMPO_MARK = 50
 PAGE_KEYS = {"dance", "intro", "beside", "videos", "listen"}
 VIDEO_KEYS = {"id", "spare", "start", "title", "year", "caption"}
 # (field, its role in the selection rule) -> how the line of the page starts.
+# A field that decides beside an earlier one reads as MUST_FIT.
+MUST_FIT = {"rhythmic_feel": "Rhythm must fit too.", "genre": "Genre must fit too."}
 IMPORTANCE = {("bpm", "decides"): "Tempo decides.", ("bpm", "helps"): "Tempo helps.", ("bpm", "open"): "Tempo is open.",
-              ("rhythmic_feel", "first"): "Rhythm must fit too.",
+              ("rhythmic_feel", "decides"): "Rhythm decides.", ("rhythmic_feel", "first"): "Rhythm decides.",
+              ("rhythmic_feel", "helps"): "Rhythm helps.",
               ("rhythmic_feel", "next"): "Rhythm decides when the genre is not clear.",
-              ("rhythmic_feel", "free"): "Rhythm is mostly free.", ("rhythmic_feel", "open"): "Rhythm is open.",
+              ("rhythmic_feel", "free"): "No single rhythm decides.", ("rhythmic_feel", "open"): "Rhythm is open.",
               ("genre", "decides"): "Genre decides.", ("genre", "first"): "Genre decides.",
-              ("genre", "helps"): "Genre helps."}
+              ("genre", "helps"): "Genre helps.", ("genre", "open"): "Genre is open."}
 YOUTUBE_LINK = re.compile(r"https://www\.youtube\.com/watch\?v=([\w-]{11})")
 
 
@@ -227,6 +230,14 @@ def role(field: str, rule: dict) -> str:
     return "free" if field in rule.get("rules_out", {}) else "open"
 
 
+def importance(field: str, rule: dict) -> str:
+    first = rule["decides"][0]
+    leads = field == first or isinstance(first, dict) and field in first["first_of"]
+    if role(field, rule) in ("decides", "first") and not leads:
+        return MUST_FIT[field]
+    return IMPORTANCE[field, role(field, rule)]
+
+
 def listed(field: str, values: list[str], joint: str = "or") -> str:
     *others, last = [value_link(field, value, DOCS_ROOT) for value in values]
     return f"{', '.join(others)} {joint} {last}." if others else f"{last}."
@@ -246,27 +257,36 @@ def tempo_in_words(dance: dict) -> str:
 
 
 def rhythm_in_words(dance: dict, rule: dict) -> str:
+    ruled_out = rule.get("rules_out", {}).get("rhythmic_feel")
+    leave_out = f"Leave out {listed('rhythmic_feel', ruled_out, 'and')}" if ruled_out else ""
     match role("rhythmic_feel", rule):
         case "free":
-            return f"Leave out {listed('rhythmic_feel', rule['rules_out']['rhythmic_feel'], 'and')}"
+            return leave_out
         case "open":
             return "This standard names no rhythm for this dance yet."
         case "first":
             return f"{listed('rhythmic_feel', core_feels(dance))} If the rhythm is not tagged, look at the genre."
         case _:
-            return listed("rhythmic_feel", core_feels(dance))
+            return f"{listed('rhythmic_feel', core_feels(dance))} {leave_out}".rstrip()
+
+
+def genre_in_words(dance: dict) -> str:
+    if not dance.get("typical_genres"):
+        return "This standard names no genre for this dance yet."
+    return listed("genre", dance["typical_genres"])
 
 
 def how_to_choose(dance: dict, rule: dict, compared: list[dict], example: dict | None) -> list[str]:
     """The selection rule in words, then the tempo chart and the recordings."""
     if unworded := [f for f in ("bpm", "rhythmic_feel", "genre") if (f, role(f, rule)) not in IMPORTANCE]:
         sys.exit(f"selection_rules.yaml: {dance['canonical']} gives {', '.join(unworded)} a role that has no page text")
-    known = {"bpm": "tempo_min" in dance, "rhythmic_feel": bool(core_feels(dance))}
+    known = {"bpm": "tempo_min" in dance, "rhythmic_feel": bool(core_feels(dance)),
+             "genre": bool(dance.get("typical_genres"))}
     if unused := [f for f, present in known.items() if present and role(f, rule) == "open"]:
         sys.exit(f"selection_rules.yaml: {dance['canonical']} has data for {', '.join(unused)}, but its rule leaves it out")
     details = {"bpm": tempo_in_words(dance), "rhythmic_feel": rhythm_in_words(dance, rule),
-               "genre": listed("genre", dance["typical_genres"])}
-    lines = [f"- **{IMPORTANCE[field, role(field, rule)]}** {detail}" for field, detail in details.items()]
+               "genre": genre_in_words(dance)}
+    lines = [f"- **{importance(field, rule)}** {detail}" for field, detail in details.items()]
     return ["## How to choose a song", "", *lines, "",
             *(tempo_comparison(dance, compared) if compared else []), *recordings(example)]
 

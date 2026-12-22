@@ -5,7 +5,6 @@ A blues dance from the small bars of Beale Street in Memphis, danced there from 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Music</span> <span markdown="span">[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Struttin'`</span>
 
@@ -38,9 +37,11 @@ A blues dance from the small bars of Beale Street in Memphis, danced there from 
 
 </div>
 
-## Which music
+## How to choose a song
 
-Typical genres: [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
+- **Tempo is open.** This standard has no tempo for this dance yet.
+- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **Genre decides.** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.").
 
 Recordings that show what dancers look for:
 

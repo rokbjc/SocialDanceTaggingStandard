@@ -38,17 +38,30 @@ public sealed class SelectionRuleConformanceTests
     }
 
     [Fact]
-    public void EveryRule_HasAFittingAndAnUnfittingCase()
+    public void EveryShapeOfRule_HasAFittingAndAnUnfittingCase()
     {
         var pinned = ReadCases()
-            .Select(c => (c.GetProperty("dance").GetString()!, c.GetProperty("expect").GetProperty("group").GetString()!))
+            .Select(c => (Evaluator.Shape(c.GetProperty("dance").GetString()!), c.GetProperty("expect").GetProperty("group").GetString()!))
             .ToHashSet();
 
         var missing = Evaluator.Dances
-            .SelectMany(dance => new[] { (dance, "fits"), (dance, "does_not_fit") })
+            .Select(Evaluator.Shape)
+            .Distinct()
+            .SelectMany(shape => new[] { (shape, "fits"), (shape, "does_not_fit") })
             .Where(needed => !pinned.Contains(needed));
 
         Assert.Empty(missing);
+    }
+
+    [Fact]
+    public void ExampleRecordings_AreNotExcludedFromTheirOwnDance()
+    {
+        var excluded = Evaluator.ExampleRecordings(new FileInfo(ConformancePaths.Resolve("data/example-tracks.yaml")))
+            .Where(example => Evaluator.Dances.Contains(example.DanceId))
+            .Where(example => Evaluator.Evaluate(example.DanceId, example.Song).Group == "does_not_fit")
+            .Select(example => $"{example.DanceId}: {example.Song.Feel}, {string.Join("; ", example.Song.Genres)}");
+
+        Assert.Empty(excluded);
     }
 
     private static List<JsonElement> ReadCases()

@@ -7,8 +7,6 @@ The fastest of the ballroom Latin dances. It came from the American jitterbug, w
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**168–184** beats per minute</span>
-- <span>Rhythm</span> <span markdown="span">[Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Jive (Intl)`, short for International</span>
 
@@ -41,7 +39,11 @@ The fastest of the ballroom Latin dances. It came from the American jitterbug, w
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 168 to 184 beats a minute.
+- **Rhythm must fit too.** [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.") or [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).").
+- **Genre is open.** This standard names no genre for this dance yet.
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Rockabilly Jive and Boogie Woogie and Lindy Hop, the numbers are those on a social floor.
 
@@ -55,8 +57,6 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
 
 A recording that shows what dancers look for:
 

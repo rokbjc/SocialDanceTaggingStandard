@@ -5,7 +5,6 @@ A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Music</span> <span markdown="span">[Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels, a precursor to boogie woogie.")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Savoy Walk`</span>
 
@@ -38,9 +37,11 @@ A slow dance to blues from Harlem's Savoy Ballroom. The couple walks through the
 
 </div>
 
-## Which music
+## How to choose a song
 
-Typical genres: [Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels, a precursor to boogie woogie.")
+- **Tempo is open.** This standard has no tempo for this dance yet.
+- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **Genre decides.** [Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel."), [Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") or [Barrelhouse Piano](../../model/vocabulary/genre.md#barrelhouse-piano "A raw, unpolished solo piano style from rough Southern bars (&#x27;barrelhouses&#x27;) that sold whiskey from barrels, a precursor to boogie woogie.").
 
 A recording that shows what dancers look for:
 

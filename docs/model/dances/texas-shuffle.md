@@ -5,7 +5,6 @@ A blues dance that began in California, where musicians from Texas had moved in 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Music</span> <span markdown="span">[West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B.")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Texas Shuffle`</span>
 
@@ -38,9 +37,11 @@ A blues dance that began in California, where musicians from Texas had moved in 
 
 </div>
 
-## Which music
+## How to choose a song
 
-Typical genres: [West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B.")
+- **Tempo is open.** This standard has no tempo for this dance yet.
+- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **Genre decides.** [West Coast Blues](../../model/vocabulary/genre.md#west-coast-blues "Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&amp;B.").
 
 A recording that shows what dancers look for:
 

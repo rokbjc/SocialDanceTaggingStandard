@@ -10,8 +10,8 @@ All notable changes are documented here. Format follows
 - Every scale has pictograms (`pictogram` in `data/fields.yaml`, spec: Pictograms): a lightning bolt for `energy`, a
   pair of footprints for `danceability`, one face from sad to glad for `valence`. The drawings of all values are in
   `docs/images/scales/`.
-- `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. The
-  first rules are for Balboa, Milonga, Vals, West Coast Swing, Slow Drag and Funky Butt. The spec
+- `data/vocabulary/selection_rules.yaml`: which tags say that a song suits a dance, and how much each one counts. Every
+  dance has a rule except Line Dance, whose songs follow the choreography. The spec
   defines the groups that follow from a rule (spec: Selection rules); `conformance/vectors/selection/groups.json` pins them.
 - The optional wide tempo band of a dance, `tempo_wide_min`/`tempo_wide_max` (spec: Tempo bands), in .NET
   `Dance.TempoWide`. Balboa: 150–240 BPM.
@@ -20,6 +20,7 @@ All notable changes are documented here. Format follows
 - The page of a dance names the kinds of event where people dance it, each with a source (`data/dance-evenings.yaml`).
 
 ### Fixed
+- The dance Son Cubano lists the genre Son Cubano among its typical genres.
 - Laminu, Slow Balboa, Country Two-Step, Country Waltz and Chicago Triple have their core rhythmic feels. The list of feels no longer says
   that no dance uses `Two-step` and `Western Swing Shuffle`.
 - The description of Country Cha-Cha no longer claims a straight backbeat, for which no source was found.

@@ -7,9 +7,6 @@ The waltz of the country dance hall. Couples glide around the floor in boots, on
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**85–100** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Bluegrass](../../model/vocabulary/genre.md#bluegrass "Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony vocals (Bill Monroe).") · [Old Time](../../model/vocabulary/genre.md#old-time "Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive tunes for square dances.")</span>
-- <span>Rhythm</span> <span markdown="span">[Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.")</span>
 - <span>Danced at</span> <span markdown="span">[Country dance nights](https://www.ffxnow.com/?p=367280 "Source: Country Dancing Thursdays, Colvin Run")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Country Waltz`</span>
@@ -35,7 +32,11 @@ The waltz of the country dance hall. Couples glide around the floor in boots, on
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 85 to 100 beats a minute. This is an estimate.
+- **Rhythm must fit too.** [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.").
+- **Genre must fit too.** [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s."), [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation."), [Bluegrass](../../model/vocabulary/genre.md#bluegrass "Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony vocals (Bill Monroe).") or [Old Time](../../model/vocabulary/genre.md#old-time "Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive tunes for square dances.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Slow Waltz and Viennese Waltz, the numbers are those in ballroom competitions.
 
@@ -49,10 +50,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Bluegrass](../../model/vocabulary/genre.md#bluegrass "Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony vocals (Bill Monroe).") · [Old Time](../../model/vocabulary/genre.md#old-time "Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive tunes for square dances.")
 
 ## In the tag
 

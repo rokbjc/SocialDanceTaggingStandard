@@ -7,8 +7,6 @@ A two-step for slower country songs. Where the ordinary two-step takes two slow 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**150–170** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.")</span>
 - <span>Family</span> <span markdown="span">[Country Western](../../model/vocabulary/dances/country/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Triple Two-Step`</span>
 
@@ -33,7 +31,11 @@ A two-step for slower country songs. Where the ordinary two-step takes two slow 
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 150 to 170 beats a minute. This is an estimate.
+- **Rhythm is open.** This standard names no rhythm for this dance yet.
+- **Genre must fit too.** [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -47,10 +49,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.")
 
 ## In the tag
 

@@ -5,9 +5,6 @@ A free solo dance to electronic music with swing samples. Dancers mix Charleston
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**110–140** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Electro Swing](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).")</span>
-- <span>Rhythm</span> <span markdown="span">[Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Electro Swing`</span>
 
@@ -57,7 +54,11 @@ Europe
 
 <small>Sources: [Tanzschule Diel](https://tanzschule-diel.de/tanz-abc/) · [Monumental Movement](https://monumental-movement.jp/en/column-electro-swing/) · [Interview with Nick Hollywood, club founder](https://electroswingthing.com/10-questions-to-nick-hollywood/) · [Interview with the dancer Smilin](https://electroswingthing.com/10-questions-to-smilin/) · [Agency page of Sven Otten](https://www.martapr.com/svenotten) · [Electro Swing Thing on Otten](https://electroswingthing.com/sven-otten/) · [Wikipedia](https://en.wikipedia.org/wiki/Sven_Otten)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 110 to 140 beats a minute. This is an estimate.
+- **Rhythm helps.** [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.").
+- **Genre must fit too.** [Electro Swing](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -71,10 +72,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Electro Swing](../../model/vocabulary/genre.md#electro-swing "Electronic music that samples or imitates 1920s-40s swing/jazz over a modern house/electro beat (Parov Stelar, Caravan Palace).")
 
 Recordings that show what dancers look for:
 

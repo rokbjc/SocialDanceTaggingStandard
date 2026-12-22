@@ -7,9 +7,6 @@ A partner dance from the Dominican Republic, created in the 1960s to guitar musi
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**110–160** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")</span>
-- <span>Rhythm</span> <span markdown="span">[Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4.")</span>
 - <span>Danced at</span> <span markdown="span">[Latin parties](https://www.salsavida.com/?p=40004 "Source: Latino Party, Dakar Latino Club") · [Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance") · [Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Bachata`</span>
@@ -43,7 +40,11 @@ A partner dance from the Dominican Republic, created in the 1960s to guitar musi
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 110 to 160 beats a minute.
+- **Rhythm must fit too.** [Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") or [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -57,10 +58,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long stigmatized as &quot;música de amargue&quot; before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 Recordings that show what dancers look for:
 

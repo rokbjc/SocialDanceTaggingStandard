@@ -5,8 +5,6 @@ A lively blues dance made in Chicago for the electric bands of the city. Its bas
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Music</span> <span markdown="span">[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")</span>
-- <span>Rhythm</span> <span markdown="span">[Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter).")</span>
 - <span>Family</span> <span markdown="span">[Blues](../../model/vocabulary/dances/blues/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Chicago Triple`</span>
 
@@ -39,9 +37,11 @@ A lively blues dance made in Chicago for the electric bands of the city. Its bas
 
 </div>
 
-## Which music
+## How to choose a song
 
-Typical genres: [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")
+- **Tempo is open.** This standard has no tempo for this dance yet.
+- **Rhythm decides.** [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter)."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.").
 
 A recording that shows what dancers look for:
 

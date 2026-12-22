@@ -7,8 +7,6 @@ A smooth partner dance from the beaches of North and South Carolina in the 1940s
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**110–130** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Beach Music](../../model/vocabulary/genre.md#beach-music "A regional genre from the Carolinas, a curated selection of danceable, feel-good R&amp;B, doo-wop and soul chosen for the Carolina Shag.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Doo-wop](../../model/vocabulary/genre.md#doo-wop "A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment and nonsense syllables (&#x27;doo-wop&#x27;, &#x27;sha-la-la&#x27;), born from street-corner singing.") · [Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).")</span>
 - <span>Family</span> <span markdown="span">[Carolina Shag](../../model/vocabulary/dances/carolina-shag/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Carolina Shag`</span>
 
@@ -29,7 +27,7 @@ A smooth partner dance from the beaches of North and South Carolina in the 1940s
 
 -   **Medium speed**
 
-    Most songs run at about 110 to 130 beats a minute. That leaves time for neat and detailed footwork.
+    It leaves time for neat and detailed footwork.
 
 -   **Voices in harmony**
 
@@ -41,7 +39,11 @@ A smooth partner dance from the beaches of North and South Carolina in the 1940s
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 110 to 130 beats a minute.
+- **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
+- **Genre must fit too.** [Beach Music](../../model/vocabulary/genre.md#beach-music "A regional genre from the Carolinas, a curated selection of danceable, feel-good R&amp;B, doo-wop and soul chosen for the Carolina Shag."), [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments."), [Doo-wop](../../model/vocabulary/genre.md#doo-wop "A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment and nonsense syllables (&#x27;doo-wop&#x27;, &#x27;sha-la-la&#x27;), born from street-corner singing.") or [Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -55,10 +57,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Beach Music](../../model/vocabulary/genre.md#beach-music "A regional genre from the Carolinas, a curated selection of danceable, feel-good R&amp;B, doo-wop and soul chosen for the Carolina Shag.") · [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Doo-wop](../../model/vocabulary/genre.md#doo-wop "A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment and nonsense syllables (&#x27;doo-wop&#x27;, &#x27;sha-la-la&#x27;), born from street-corner singing.") · [Soul](../../model/vocabulary/genre.md#soul "Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).")
 
 Recordings that show what dancers look for:
 

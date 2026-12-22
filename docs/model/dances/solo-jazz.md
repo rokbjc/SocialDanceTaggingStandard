@@ -5,9 +5,6 @@ Jazz dancing without a partner, also called vernacular or authentic jazz. Dancer
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**120–200** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.")</span>
-- <span>Rhythm</span> <span markdown="span">[Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") · [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats.")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Solo Jazz`</span>
 
@@ -60,7 +57,11 @@ United States
 
 <small>Sources: [LibreTexts, dance textbook](https://human.libretexts.org/Bookshelves/Dance/Dance_Studies%3A_Choreographing_Dance_and_Life_%28Worth%29/05%3A_American_Jazz_Dance/5.02%3A_A_Brief_History_of_Jazz_Dance) · [National Jazz Archive, part 1](https://nationaljazzarchive.org.uk/posts/articles/2021/08/the-history-of-authentic-jazz-dance-part-1) · [National Jazz Archive, part 2](https://nationaljazzarchive.org.uk/posts/articles/2021/09/the-history-of-authentic-jazz-dance-part-2) · [Heinilä on the 1980s](https://authenticjazzdance.wordpress.com/wp-content/uploads/2024/05/who-started-the-revival-of-interest-in-the-lindy-hop-in-the-1980s.pdf) · [Cape Town Swing](https://capetownswing.co.za/2023/06/the-shim-sham-a-brief-history-of-a-swing-dance-institution/) · [Dance Spirit](https://dancespirit.com/the_shim_sham_a_tap_tradition/) · [Harri Heinilä, historian, doctoral thesis](https://helda.helsinki.fi/handle/10138/159332)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 120 to 200 beats a minute. This is an estimate.
+- **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") or [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") or [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -74,10 +75,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.")
 
 A recording that shows what dancers look for:
 

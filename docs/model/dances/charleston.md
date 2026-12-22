@@ -5,9 +5,6 @@ Feet twist in and out, and legs kick forward and back. People dance it alone, wi
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**140–220** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")</span>
-- <span>Rhythm</span> <span markdown="span">[Stride](../../model/feels/stride.md "A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 (&#x27;oom-pah-oom-pah&#x27;), rooted in the Harlem stride tradition.") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</span>
 - <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Charleston`</span>
@@ -60,7 +57,11 @@ South Carolina and New York
 
 <small>Sources: [Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/tracing-roots-charleston-dance) · [Lincoln Center](https://lincolncenter.org/article/the-makings-of-a-broadway-hit-the-charleston-james-p-johnson-and-san-juan-hill) · [Sound American](https://soundamerican.org/issues/alien/james-p-johnson-carolina-shout-charleston) · [Stanford University, social dance](https://socialdance.stanford.edu/Syllabi/jazz_age.htm)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 140 to 220 beats a minute. This is an estimate.
+- **Rhythm decides when the genre is not clear.** [Stride](../../model/feels/stride.md "A solo-piano left-hand feel that alternates a low bass note on beats 1 and 3 with a mid-range chord on beats 2 and 4 (&#x27;oom-pah-oom-pah&#x27;), rooted in the Harlem stride tradition.") or [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.").
+- **Genre must fit too.** [Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing."), [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") or [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Quickstep, the numbers are those in ballroom competitions.
 
@@ -75,10 +76,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Hot Jazz](../../model/vocabulary/genre.md#hot-jazz "The 1920s evolution of New Orleans Jazz led by Louis Armstrong&#x27;s Hot Five/Seven, marking the historic shift from collective improvisation to individual soloing.") · [Stride Piano](../../model/vocabulary/genre.md#stride-piano "A Harlem evolution of ragtime where the left hand &#x27;strides&#x27; between bass note and chord while the right hand improvises virtuosic melodies.") · [Dixieland](../../model/vocabulary/genre.md#dixieland "The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, &#x27;tight&#x27; sound (the ODJB cut the first jazz record, 1917).")
 
 A recording that shows what dancers look for:
 

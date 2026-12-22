@@ -5,9 +5,6 @@ A lively partner dance. Partners face each other, mostly move along a line, and 
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**120–180** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")</span>
-- <span>Rhythm</span> <span markdown="span">[Boogie Shuffle](../../model/feels/boogie-shuffle.md "The piano left hand (or bass) drives eight notes per bar (&#x27;8 to the bar&#x27;) as a rolling motor, the signature of boogie-woogie; the notes are usually swung, sometimes nearly even.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).") · [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).")</span>
 - <span>Danced at</span> <span markdown="span">[Swing weekends](https://www.areyoudancing.com/dance-event/680680 "Source: Jump Jive &amp; Boogie Weekend, England") · [Rockabilly weekends](https://www.vintageinn.ca/?p=5716 "Source: Viva Las Vegas, told by a dancer")</span>
 - <span>Family</span> <span markdown="span">[Swing](../../model/vocabulary/dances/swing/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Boogie Woogie`</span>
@@ -60,7 +57,11 @@ Europe
 
 <small>Sources: [Dutch Boogie Association](https://dutchboogieassociation.nl/en/about-boogie-woogie/) · [Summer Jamboree festival](https://www.summerjamboree.com/en/1940s/boogie-woogie/) · [Lurklurk, a dancer's history page](https://www.lurklurk.org/lindyhop/history.html) · [taz on Lena Rudeck's book](https://taz.de/Buch-ueber-westalliierte-Soldatenclubs/!5947669) · [Boogie Club Berlin](http://web.archive.org/web/20130120063016/http://www.boogie-club-berlin.de:80/alles.htm)</small>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** About 120 to 180 beats a minute. This is an estimate.
+- **Rhythm decides when the genre is not clear.** [Boogie Shuffle](../../model/feels/boogie-shuffle.md "The piano left hand (or bass) drives eight notes per bar (&#x27;8 to the bar&#x27;) as a rolling motor, the signature of boogie-woogie; the notes are usually swung, sometimes nearly even."), [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel."), [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).") or [Rockabilly](../../model/feels/rockabilly.md "A triplet-leaning shuffle with a slapping upright bass and a driving backbeat, the 1950s country-meets-rock-and-roll feel of early Sun Records (Carl Perkins, early Elvis).").
+- **Genre must fit too.** [Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form."), [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll."), [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") or [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Jive (Intl), the numbers are those in ballroom competitions.
 
@@ -74,10 +75,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Boogie Woogie](../../model/vocabulary/genre.md#boogie-woogie "A driving piano style with a repeating &#x27;eight-to-the-bar&#x27; ostinato bass in the left hand and improvised blues riffs in the right, built on the 12-bar form.") · [Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy late-1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")
 
 A recording that shows what dancers look for:
 

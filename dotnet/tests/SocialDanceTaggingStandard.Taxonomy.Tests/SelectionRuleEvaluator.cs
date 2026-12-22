@@ -32,9 +32,9 @@ internal sealed class SelectionRuleEvaluator
         _dances = _vocabulary.Dances([.. _vocabulary.Packs.Keys]);
         _feels = _vocabulary.Dimension(DimensionIds.RhythmicFeel)!;
         _genres = _vocabulary.Dimension(DimensionIds.Genre)!;
-        _rules = Map(Read(vocabulary, "selection_rules.yaml")["rules"])
+        _rules = Map(Read(new FileInfo(Path.Join(vocabulary.FullName, "selection_rules.yaml")))["rules"])
             .ToDictionary(rule => rule.Key, rule => ReadRule(Map(rule.Value)));
-        _coreFeelsByDance = Map(Read(vocabulary, "feel_scenes.yaml")["feels"])
+        _coreFeelsByDance = Map(Read(new FileInfo(Path.Join(vocabulary.FullName, "feel_scenes.yaml")))["feels"])
             .SelectMany(feel => List(Map(feel.Value).GetValueOrDefault("anchors")).Select(dance => (Dance: (string)dance, Feel: feel.Key)))
             .ToLookup(anchor => anchor.Dance, anchor => anchor.Feel);
     }
@@ -42,6 +42,19 @@ internal sealed class SelectionRuleEvaluator
     private enum Answer { No, Unknown, Yes }
 
     public IReadOnlyCollection<string> Dances => _rules.Keys;
+
+    /// <summary>The fields of a rule and their order, without the values; rules of one shape are evaluated alike.</summary>
+    public string Shape(string danceId)
+    {
+        var rule = _rules[danceId];
+        var decides = string.Join(" + ", rule.Decides.Select(fields => string.Join(" else ", fields)));
+        return $"{decides} | {string.Join(" + ", rule.Helps)} | {(rule.RuledOutFeels.Count > 0 ? "rules out" : "")}";
+    }
+
+    public IReadOnlyList<(string DanceId, TaggedSong Song)> ExampleRecordings(FileInfo examples)
+        => [.. List(Read(examples)["typical"]).Select(Map).SelectMany(entry => List(entry["tracks"]).Select(Map).Select(track => (
+            _dances.Resolve((string)entry["dance"])!.Id,
+            new TaggedSong([], null, (string)track["rhythmic_feel"], [(string)track["genre"]], BpmConfirmed: false))))];
 
     public SelectionResult Evaluate(string danceId, TaggedSong song)
     {
@@ -135,9 +148,9 @@ internal sealed class SelectionRuleEvaluator
         Names(rule.GetValueOrDefault("helps")),
         Terms(_feels, Names(Map(rule.GetValueOrDefault("rules_out")).GetValueOrDefault(Feel))));
 
-    private static Dictionary<string, object> Read(DirectoryInfo vocabulary, string name)
+    private static Dictionary<string, object> Read(FileInfo file)
     {
-        using var reader = new FileInfo(Path.Join(vocabulary.FullName, name)).OpenText();
+        using var reader = file.OpenText();
         return Map(new DeserializerBuilder().Build().Deserialize<object>(reader));
     }
 

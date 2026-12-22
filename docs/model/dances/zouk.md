@@ -7,9 +7,6 @@ A partner dance from Brazil that grew out of the lambada in the early 1990s, whe
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**70–100** beats per minute</span>
-- <span>Music</span> <span markdown="span">[Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")</span>
-- <span>Rhythm</span> <span markdown="span">[Zouk-Lambada](../../model/feels/zouk-lambada.md "A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement.")</span>
 - <span>Danced at</span> <span markdown="span">[Zouk nights](https://happeningnext.com/event/adam-zouk-night-eid3a0dpnvw62 "Source: Adam Zouk Night, Amsterdam, a room for each dance")</span>
 - <span>Family</span> <span markdown="span">[Street Latin](../../model/vocabulary/dances/street-latin/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Zouk`</span>
@@ -43,7 +40,11 @@ A partner dance from Brazil that grew out of the lambada in the early 1990s, whe
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 70 to 100 beats a minute.
+- **Rhythm must fit too.** [Zouk-Lambada](../../model/feels/zouk-lambada.md "A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement."). If the rhythm is not tagged, look at the genre.
+- **Genre helps.** [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -57,10 +58,6 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
-
-Typical genres: [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27; and Cape-Verdean coladeira and reshaped through Brazilian lambada into the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.")
 
 ## In the tag
 

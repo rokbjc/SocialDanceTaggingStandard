@@ -7,8 +7,6 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
 <div class="sdts-videos" markdown="1">
 <div class="sdts-facts" markdown="1">
 
-- <span>Tempo</span> <span markdown="span">**174–180** beats per minute</span>
-- <span>Rhythm</span> <span markdown="span">[Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.")</span>
 - <span>Danced at</span> <span markdown="span">[Ballroom socials](https://glenechopark.org/node/9322 "Source: Social dance, Glen Echo Park")</span>
 - <span>Family</span> <span markdown="span">[Ballroom (International)](../../model/vocabulary/dances/ballroom/index.md)</span>
 - <span>In the tag</span> <span markdown="span">`Viennese Waltz`</span>
@@ -26,7 +24,7 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
 
 -   **Twice the speed of a slow waltz**
 
-    About 180 beats go by in a minute. The couple has no time to stop between one turn and the next.
+    The couple has no time to stop between one turn and the next.
 
 -   **A quiet opening**
 
@@ -38,7 +36,11 @@ The fast waltz, known from the balls of Vienna. Couples turn almost without a br
 
 </div>
 
-## How fast
+## How to choose a song
+
+- **Tempo decides.** 174 to 180 beats a minute.
+- **Rhythm must fit too.** [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.").
+- **Genre is open.** This standard names no genre for this dance yet.
 
 Beats per minute in ballroom competitions, beside dances that share music or dancers with it. For Vals, the numbers are those on a social floor.
 
@@ -52,8 +54,6 @@ Beats per minute in ballroom competitions, beside dances that share music or dan
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
-
-## Which music
 
 A recording that shows what dancers look for:
 
