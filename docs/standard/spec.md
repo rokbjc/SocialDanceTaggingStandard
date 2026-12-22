@@ -296,7 +296,7 @@ enough that two taggings of one track land on the same value, and the half step 
 | Fields | `energy`, `danceability` | `valence` |
 | Stored | integer 1 to 10 | integer 1 to 9 |
 | Anchors (defined steps) | 2, 4, 6, 8, 10 | 1, 3, 5, 7, 9 |
-| Shown as | steps = value / 2 (½ to 5) | position = (value - 5) / 2 (-2 to +2) |
+| Shown as | steps = value / 2 (up to 5) | position = (value - 5) / 2 (-2 to +2) |
 
 - **Anchors.** A field defines its five anchors (`scale`, shown on the field's page and in
   `FieldMetadata.Scale`). An anchor says what a dancer does or feels at that step and names something a DJ can
@@ -309,8 +309,8 @@ enough that two taggings of one track land on the same value, and the half step 
   its 0 means "unrated", which a reader treats as absent, and it has no `scale_kind`.
 - **Kinds.** A unipolar scale says how much of something a track has, so its drawings fill up from
   the left. A bipolar scale has no
-  better end: a low `valence` is a dark record, not a bad one, which is why it has a true neutral middle and its
-  drawings fill from the middle to either side.
+  better end: a low `valence` is a dark record, not a bad one, which is why it has a true neutral middle and it is
+  shown as one face with a number and not as an amount.
 - **A new scale field** gives `scale_kind`, `pictogram`, the range of its kind in `data/field-constraints.yaml` and five
   anchors; `scripts/validate_data.py` checks all of them.
 - **Applies only to numeric judgements.** Categorical ordinals stay enums (e.g. `tempo_stability`, and the inline
@@ -318,17 +318,17 @@ enough that two taggings of one track land on the same value, and the half step 
 
 ### Pictograms
 
-Each scale has its own drawing, so a reader sees at once which field a number belongs to. Five drawings stand in a row;
-a half step fills half a drawing. In plain text the emoji stands for the drawing.
+Each scale has its own drawing, so a reader sees at once which field a number belongs to. In plain text the emoji
+stands for the drawing. A value between two steps fills half a drawing, or bends the mouth halfway.
 
 | Field | Drawing | Emoji | Example |
 |---|---|---|---|
-| `energy` | lightning bolt | ⚡ | ![3.5 of 5](../images/scales/energy-7.svg) `7` is 3½ of 5 |
-| `danceability` | pair of footprints, a half step is one of them | 👣 | ![4 of 5](../images/scales/danceability-8.svg) `8` is 4 of 5 |
-| `valence`, neutral | dot in the middle | | ![0, neutral](../images/scales/valence-5.svg) `5` is 0 |
-| `valence`, dark | moon, filled from the middle to the left | 🌙 | ![-1.5](../images/scales/valence-2.svg) `2` is -1½ |
-| `valence`, bright | sun, filled from the middle to the right | ☀️ | ![+1.5](../images/scales/valence-8.svg) `8` is +1½ |
-| `rating` | star | ★ | ★★★★☆ is 4 of 5 |
+| `energy` | five lightning bolts | ⚡ | ![4 of 5](../images/scales/energy-8.svg) `8` |
+| `danceability` | five pairs of footprints | 👣 | ![3 of 5](../images/scales/danceability-6.svg) `6` |
+| `valence` | one face, from sad to glad, with its position | 🙁 🙂 | ![](../images/scales/valence-7.svg) +1 `7` |
+| `rating` | five stars | ★ | ★★★★☆ |
+
+The face shows the mood of the music, not its quality: a sad face is a dark record, not a bad one.
 
 ### Scale fields
 
@@ -346,7 +346,7 @@ a half step fills half a drawing. In plain text the emoji stands for the drawing
   defines no anchors for them.
 - **`energy`, `valence` and `danceability`** are plain integers in `TXXX:SDTS_*`. Do **not** copy POPM's 0-255
   byte: that is a POPM serialization quirk (lossy, app-specific thresholds, over-granular). The free TXXX field
-  stores the plain number (e.g. `7`), and the conformance vectors validate it as an integer in range.
+  stores the plain number (e.g. `8`), and the conformance vectors validate it as an integer in range.
 - **`danceability`** rates only how clearly and predictably the music shows a dancer the beat and the phrase:
   4 steps means a beginner is never caught out, 5 steps that a class can drill a figure. It does not rate floor
   pull: groove research finds the strongest urge to move at moderate syncopation, which makes a track less

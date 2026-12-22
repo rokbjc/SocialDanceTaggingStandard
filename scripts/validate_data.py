@@ -20,7 +20,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 import yaml
-from _scale_picture import DRAWINGS
+from _scale_picture import DRAWINGS, FACES, pictogram_fits
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -356,7 +356,6 @@ def grouping_errors(manifest: dict) -> list[str]:
 
 # The stored range of each scale kind (spec: Scales); the five anchors are every second value ending at the top.
 SCALE_RANGES = {"unipolar": (1, 10), "bipolar": (1, 9)}
-SCALE_PICTOGRAMS = {"unipolar": 1, "bipolar": 2}
 
 
 def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
@@ -379,9 +378,9 @@ def scale_errors(fields: list[dict], constraints: dict[str, dict]) -> list[str]:
         top = SCALE_RANGES[kind][1]
         expected = list(range(top - 8, top + 1, 2))
         pictogram = field.get("pictogram") or []
-        if len(pictogram) != SCALE_PICTOGRAMS[kind] or not set(pictogram) <= DRAWINGS.keys():
-            errors.append(f"fields.yaml: '{field['id']}' is a {kind} scale, so pictogram must be {SCALE_PICTOGRAMS[kind]} "
-                          f"of {', '.join(DRAWINGS)}, not {pictogram}")
+        if not pictogram_fits(kind, pictogram):
+            allowed = " and ".join(FACES) if kind == "bipolar" else f"one of {', '.join(DRAWINGS)}"
+            errors.append(f"fields.yaml: '{field['id']}' is a {kind} scale, so pictogram must be {allowed}, not {pictogram}")
         described = [step.get("value") for step in field["scale"]]
         if described != expected:
             errors.append(f"fields.yaml: '{field['id']}' scale describes {described}, expected the anchors {expected}")

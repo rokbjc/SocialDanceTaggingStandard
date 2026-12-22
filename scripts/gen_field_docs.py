@@ -182,22 +182,20 @@ def invalid_block(items: list) -> list:
 
 
 def scale_image(f: dict, value: int, docs_root: str) -> str:
-    """The value of a scale field as its pictograms."""
+    """The value of a scale field as its pictogram; one face needs its number beside it."""
     kind = f["scale_kind"]
     if value not in scale_values(kind):
         raise ValueError(f"field '{f['id']}': {value} is not on the {kind} scale")
-    return f"![{scale_position(kind, value)}]({docs_root}images/scales/{f['id']}-{value}.svg)"
+    position, file = scale_position(kind, value), f"{docs_root}images/scales/{f['id']}-{value}.svg"
+    return f"![{position}]({file})" if kind == "unipolar" else f"![]({file}) {position}"
 
 
 def scale_steps(f: dict) -> list[str]:
-    """Every value of a scale field with its pictograms: the anchors with their meaning, the half steps between them."""
-    meaning = {step["value"]: step["description"].strip() for step in f["scale"]}
-    first = min(meaning)
-    rows = [f"- {scale_image(f, value, '../../../')} "
-            f"<span>{meaning.get(value, 'Between the two.' if value > first else 'Less than the first step.')}</span> "
-            f"<span>write `{value}`</span>" for value in scale_values(f["scale_kind"])]
-    return ['<div class="sdts-scale" markdown="1">', "", *rows, "", "</div>", "",
-            "[How scales work](../../spec.md#scales)."]
+    """The five anchors of a scale field with their pictograms and meaning."""
+    rows = [f"- <span markdown=\"span\">{scale_image(f, step['value'], '../../../')}</span> "
+            f"<span>{step['description'].strip()}</span> <span>write `{step['value']}`</span>" for step in f["scale"]]
+    return [f'<div class="sdts-scale sdts-scale--{f["scale_kind"]}" markdown="1">', "", *rows, "", "</div>", "",
+            "<small>Values in between are allowed: [how scales work](../../spec.md#scales).</small>"]
 
 
 def field_doc(f: dict, by_id: dict, invalid: dict) -> str:

@@ -43,7 +43,7 @@ public static class FieldIds
     public static readonly FieldId ConfirmationGates = new("confirmation_gates");
     /// <summary>The <c>sdts_version</c> field, SDTS schema version. The SDTS schema version the file was last written / normalized under.</summary>
     public static readonly FieldId SdtsVersion = new("sdts_version");
-    /// <summary>The <c>energy</c> field, Energy. A standalone five-step rating (1 to 5 stars in half steps) of how hard the record is played, independent of both BPM and the mood's valence.</summary>
+    /// <summary>The <c>energy</c> field, Energy. A standalone five-step rating of how hard the record is played, independent of both BPM and the mood's valence.</summary>
     public static readonly FieldId Energy = new("energy");
     /// <summary>The <c>valence</c> field, Valence. A standalone dark-to-bright scale with a neutral middle, the valence half of the energy × valence pair, carried as its own field exactly as energy is.</summary>
     public static readonly FieldId Valence = new("valence");
@@ -67,7 +67,7 @@ public static class FieldIds
     public static readonly FieldId FadeOutDuration = new("fade_out_duration");
     /// <summary>The <c>routine</c> field, Routine. Names the choreographed routines that are danced to this exact recording, and how well it fits each.</summary>
     public static readonly FieldId Routine = new("routine");
-    /// <summary>The <c>danceability</c> field, Danceability. A five-step score (1 to 5 stars in half steps) of how clearly and predictably the music shows a dancer the beat and the phrase, answering "is this a listening track, and can a beginner or a class dance it without being caught out?".</summary>
+    /// <summary>The <c>danceability</c> field, Danceability. A five-step score of how clearly and predictably the music shows a dancer the beat and the phrase, answering "is this a listening track, and can a beginner or a class dance it without being caught out?".</summary>
     public static readonly FieldId Danceability = new("danceability");
     /// <summary>The <c>lyric_language</c> field, Lyric Language. The language(s) of the sung or spoken words, the lyric language a DJ screens for crowd comprehension and sing-along sets.</summary>
     public static readonly FieldId LyricLanguage = new("lyric_language");

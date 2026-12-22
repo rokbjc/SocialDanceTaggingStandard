@@ -132,7 +132,7 @@
           "maxItems": 2,
           "uniqueItems": true,
           "items": { "type": "string", "minLength": 1 },
-          "description": "The emoji of a scale field: one for a unipolar scale, the low and the high pole for a bipolar one. scripts/_scale_picture.py holds the drawing of each."
+          "description": "The emoji of a scale field: one for a unipolar scale, the faces of the low and the high pole for a bipolar one. scripts/_scale_picture.py holds the drawing of each."
         },
         "scale_note": { "type": "string", "minLength": 1, "description": "What to rate on the scale, and where the choice stays a judgement." },
         "scale": {
