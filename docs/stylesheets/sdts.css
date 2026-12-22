@@ -311,7 +311,12 @@
     display: none;
   }
 
-  .md-typeset table:has(.sdts-range) :is(th, td) {
+  /* The dance tables keep the name, the tempo and the genres; the page of a dance has its other names. */
+  .md-typeset table:has([id^="dance-"]) :is(th, td):is(:nth-child(2), :nth-child(3), :nth-child(4)) {
+    display: none;
+  }
+
+  .md-typeset table:is(:has(.sdts-range), :has([id^="dance-"])) :is(th, td) {
     min-width: 0;
     padding-inline: 0.4rem;
   }

@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 import yaml
-from _vocabulary import is_current_dance, load, page_pack
+from _vocabulary import is_current_dance, load, pack_file, page_pack
 from _vocabulary import slug as term_slug
 from gen_field_docs import ROOT
 from gen_start_page import EXAMPLES, value_link
@@ -88,7 +88,7 @@ def facts(dance: dict, pack: str) -> list[str]:
     if feels := core_feels(dance):
         rows.append(("Rhythm", " · ".join(value_link("rhythmic_feel", feel, DOCS_ROOT) for feel in feels)))
     family = load(f"packs/{shown}/pack.yaml")["display_name"]
-    rows += [("Family", f"[{family}]({DOCS_ROOT}model/vocabulary/dances/{shown}.md)"),
+    rows += [("Family", f"[{family}]({DOCS_ROOT}model/vocabulary/{pack_file(shown)})"),
              ("In the tag", f"`{dance['canonical']}`" + (", short for International" if dance["canonical"].endswith("(Intl)") else ""))]
     return ['<div class="sdts-facts" markdown="1">', "",
             *(f"- <span>{name}</span> <span markdown=\"span\">{value}</span>" for name, value in rows), "", "</div>"]
@@ -98,7 +98,7 @@ def introduction(dance: dict, entry: dict, pack: str) -> list[str]:
     out = [f"{entry['intro']} Wikipedia: {wikipedia_link(dance['canonical'])}.", ""]
     if load(f"packs/{pack}/pack.yaml").get("validation") == REVIEW_PENDING:
         out += ["⚠ No expert has confirmed the tags of this dance yet. "
-                f"[What this means]({DOCS_ROOT}model/vocabulary/dances/{page_pack(pack)}.md#{REVIEW_PENDING})", ""]
+                f"[What this means]({DOCS_ROOT}model/vocabulary/{pack_file(page_pack(pack))}#{REVIEW_PENDING})", ""]
     return out
 
 
@@ -172,7 +172,7 @@ def in_the_tag(dance: dict, pack: str) -> list[str]:
     return ["## In the tag", "",
             f"Write `{name}` in the field [Dance]({DOCS_ROOT}standard/fields/sdts/dance.md). "
             + (f"Programs also understand {also}. " if also else "")
-            + f"See it in the [list of dances]({DOCS_ROOT}model/vocabulary/dances/{page_pack(pack)}.md#dance-{term_slug(name)}).", ""]
+            + f"See it in the [list of dances]({DOCS_ROOT}model/vocabulary/{pack_file(page_pack(pack))}#dance-{term_slug(name)}).", ""]
 
 
 def dance_page(dance: dict, pack: str, entry: dict, example: dict | None, dances: dict[str, dict]) -> str:

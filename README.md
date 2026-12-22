@@ -142,7 +142,7 @@ Two doors: full index in [`docs/README.md`](docs/README.md).
 
 **Dances and music** (DJs, dancers, domain experts):
 - [Dances and music](docs/model/index.md): the questions the standard answers about a track, and the way to every dance and rhythm.
-- [Vocabulary](docs/model/vocabulary/README.md): every value, from [dances](docs/model/vocabulary/dances.md) and [rhythmic feels](docs/model/vocabulary/rhythmic_feel.md) to moods and genres.
+- [Vocabulary](docs/model/vocabulary/README.md): every value, from [dances](docs/model/vocabulary/dances/index.md) and [rhythmic feels](docs/model/vocabulary/rhythmic_feel/index.md) to moods and genres.
 - [Field reference](docs/standard/fields/README.md): one page per field, with its values.
 
 **Build with it** (developers):

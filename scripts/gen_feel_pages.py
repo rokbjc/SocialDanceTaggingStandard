@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 import yaml
-from _vocabulary import is_current_dance, link, load, slug, value_page
+from _vocabulary import dimension_file, is_current_dance, link, load, slug, value_page
 from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK, player
 from gen_field_docs import ROOT, first_sentence
 
@@ -146,7 +146,7 @@ def in_the_tag(feel: dict) -> list[str]:
             f"Write `{feel['canonical']}` in the field [Rhythmic Feel]({DOCS_ROOT}standard/fields/sdts/rhythmic_feel.md). "
             + (f"Programs also understand {also}. " if also else "")
             + "Read its full definition and its properties in the "
-            f"[list of feels]({DOCS_ROOT}model/vocabulary/rhythmic_feel.md#{slug(feel['canonical'])}).", ""]
+            f"[list of feels]({DOCS_ROOT}model/vocabulary/{dimension_file('rhythmic_feel')}#{slug(feel['canonical'])}).", ""]
 
 
 def feel_page(entry: dict, feel: dict, feels: dict[str, dict]) -> str:

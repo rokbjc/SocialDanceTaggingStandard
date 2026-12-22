@@ -16,7 +16,7 @@ from urllib.parse import urlsplit
 import yaml
 from _field_dimensions import backing_dimension
 from _track_picture import record_picture, track_picture
-from _vocabulary import is_current_dance, link, load, page_pack, value_page
+from _vocabulary import is_current_dance, link, load, pack_file, page_pack, value_page
 from _vocabulary import slug as term_slug
 from gen_field_docs import FIELDS_YAML, QGROUP_OF, QUESTION_GROUPS, ROOT, first_sentence, folder_for, scale_image
 from gen_field_docs import slug as group_slug
@@ -93,7 +93,7 @@ def terms(dimension: str) -> dict[str, tuple[str, str]]:
         for v in load(f"packs/{pack}/dances.yaml")["values"]:
             tempo = f"{v['tempo_min']} to {v['tempo_max']} BPM" if v.get("tempo_min") and v.get("tempo_max") else ""
             page = value_page(dimension, v) if is_current_dance(v) else (
-                f"vocabulary/dances/{page_pack(pack)}.md#dance-{term_slug(v['canonical'])}")
+                f"vocabulary/{pack_file(page_pack(pack))}#dance-{term_slug(v['canonical'])}")
             found[v["canonical"]] = (page, v.get("description") or f"A dance. {tempo}".strip())
     return found
 
@@ -175,7 +175,7 @@ def dances_by_pack() -> dict[str, list[str]]:
 
 def dance_families() -> str:
     """Every dance under the name of its family."""
-    rows = [f"- [{load(f'packs/{pack}/pack.yaml')['display_name']}](model/vocabulary/dances/{pack}.md) "
+    rows = [f"- [{load(f'packs/{pack}/pack.yaml')['display_name']}](model/vocabulary/{pack_file(pack)}) "
             f'<span markdown="span">{" · ".join(value_link("dance", name) for name in names)}</span>'
             for pack, names in dances_by_pack().items()]
     return "\n".join(["Select a dance to see it and hear its music.", "",

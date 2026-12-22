@@ -34,7 +34,7 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
-from _vocabulary import VOCAB, guest_packs, is_current_dance, load, page_pack, slug, value_page
+from _vocabulary import VOCAB, dimension_file, guest_packs, is_current_dance, load, pack_file, page_pack, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -137,12 +137,12 @@ def code(v: dict) -> str:
     return f"`{c}`" if c else ""
 
 
-def written_in(dim: str, up: str = "../../") -> list[str]:
+def written_in(dim: str) -> list[str]:
     """The sentence that leads from the values of a dimension to the field that stores them, if one does."""
     field = backing_field(dim)
     if field is None:
         return []
-    return [f"A track stores them in the field [{humanize(field)}]({up}standard/fields/{folder_for(field)}/{field}.md).", ""]
+    return [f"A track stores them in the field [{humanize(field)}](../../standard/fields/{folder_for(field)}/{field}.md).", ""]
 
 
 def layout_for(dim: str, doc: dict) -> str:
@@ -321,7 +321,7 @@ def entry_body(v: dict, dim: str) -> list[str]:
         references = v.get(key) or []
         if references:
             out += [f"**{label}:** "
-                    + " · ".join(f"[{cell(x)}]({target}.md#{slug(x)})" for x in references), ""]
+                    + " · ".join(f"[{cell(x)}]({dimension_file(target)}#{slug(x)})" for x in references), ""]
 
     if dim == "rhythmic_feel":
         out += [f"🔊 [Hear and see {cell(v['canonical'])}](../{value_page(dim, v)})", ""]
@@ -361,8 +361,8 @@ def grouped(values: list, key: str, order: list) -> list:
 
 
 # ── Dances: per-pack pages under a "Dances" section (presentation grouping; SDTS docs authority) ──
-# The dance dimension is emitted as one landing page (dances.md, the section index) plus one page per
-# pack (dances/<pack>.md), so the left nav and each page's TOC surface the pack→family hierarchy instead
+# The dance dimension is emitted as one landing page (dances/index.md, the section index) plus one page per
+# pack (dances/<pack>/index.md), so the left nav and each page's TOC surface the pack→family hierarchy instead
 # of one 100+-line flat dump. Pure presentation: family membership and pack assignment are catalog-owned
 # (data/vocabulary/packs/**) and untouched: this only decides how families are SHOWN within a pack.
 #
@@ -416,7 +416,7 @@ def deprecation_notes(vals: list) -> list[str]:
 
 def dance_name(v: dict) -> str:
     name = cell(v["canonical"])
-    return f"[{name}](../../dances/{slug(v['canonical'])}.md)" if is_current_dance(v) else name
+    return f"[{name}](../dances/{slug(v['canonical'])}.md)" if is_current_dance(v) else name
 
 
 def cross_pack_parent_names(pack_name: str) -> dict:
@@ -462,7 +462,7 @@ def dance_table(vals: list, parent_names: dict) -> list[str]:
 
 
 def dance_pack_page(pack_name: str) -> str:
-    """One page per dance pack (dances/<pack>.md): families as H2 sections so the nav + per-page TOC
+    """One page per dance pack (dances/<pack>/index.md): families as H2 sections so the nav + per-page TOC
     show the pack→family hierarchy. Presentation grouping per PACK_PRESENTATION (fold / secondary)."""
     meta = load(f"packs/{pack_name}/pack.yaml")
     doc = load(f"packs/{pack_name}/dances.yaml")
@@ -485,7 +485,7 @@ def dance_pack_page(pack_name: str) -> str:
     out = [f"# {title} dances", ""]
     if meta.get("description"):
         out += [cell(meta["description"]), ""]
-    out += written_in("dances", up="../../../")
+    out += written_in("dances")
     if meta.get("validation") == REVIEW_PENDING:
         out += review_banner("the dances in this pack are")
 
@@ -517,9 +517,8 @@ def dance_pack_page(pack_name: str) -> str:
 
 
 def dances_index_page(manifest: dict) -> str:
-    """The Dances landing page (dances.md), the "Dances" nav section index. Explains the pack/family
-    model and the tempo/genre patterns, then links out to one page per pack. (Kept at dances.md so the
-    inbound links from README, docs/README and the generated field docs still resolve.)"""
+    """The Dances landing page (dances/index.md), the "Dances" nav section index. Explains the pack/family
+    model and the tempo/genre patterns, then links out to one page per pack."""
     packs = manifest.get("packs", [])
     out = ["# Dances",
            "",
@@ -544,9 +543,9 @@ def dances_index_page(manifest: dict) -> str:
         desc = cell(meta.get("description")) or ""
         page = page_pack(pack_name)
         anchor = "" if page == pack_name else f"#{slug(GUESTS_TITLE)}"
-        line = f"- **[{title}](dances/{page}.md{anchor})**"
+        line = f"- **[{title}]({pack_file(page)}{anchor})**"
         if meta.get("validation") == REVIEW_PENDING:
-            line += f" [⚠](dances/{page}.md#{slug(REVIEW_PENDING)} \"Expert review pending\")"
+            line += f" [⚠]({pack_file(page)}#{slug(REVIEW_PENDING)} \"Expert review pending\")"
         out.append(f"{line}, {desc}" if desc else line)
     deferred = manifest.get("deferred_dance_families", [])
     if deferred:
@@ -840,10 +839,10 @@ def index_page(manifest: dict) -> str:
            f"The normative value sets a track is tagged with (baseline `{version}`). "
            "This is a generated, browsable view of the hand-maintained value sets in `data/vocabulary/`.",
            "",
-           "- **[Dances](dances.md)**, the dance packs (" + ", ".join(humanize(p) for p in packs)
+           "- **[Dances](dances/index.md)**, the dance packs (" + ", ".join(humanize(p) for p in packs)
            + "): each dance with its tempo band, aliases, and typical genres.",
            "- **Musical dimensions**, the shared music vocabulary, one page per dimension:",
-           "  " + " · ".join(f"[{humanize(d)}]({d}.md)" for d in dims),
+           "  " + " · ".join(f"[{humanize(d)}]({dimension_file(d)})" for d in dims),
            "",
            "Deferred dance families (not yet built): "
            + ", ".join(humanize(f) for f in manifest.get("deferred_dance_families", [])) + ".",
@@ -1636,19 +1635,26 @@ def emit_catalog_attribute_drift(dims: list, packs: list) -> None:
     write_cs(tax / "CatalogAttributeDrift.g.cs", "".join(body))
 
 
+def write_page(name: str, page: str) -> None:
+    """Writes a page of the vocabulary browser. The page is written for the top folder, so in a deeper one its links go up."""
+    path = OUT / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    up = "../" * name.count("/")
+    page = re.sub(r'(\]\(|(?:href|src)=")(?![a-z]+:|#|/)', lambda link: link[1] + up, page)
+    path.write_text(page, encoding="utf-8", newline="\n")
+
+
 def main() -> None:
     manifest = load("manifest.yaml")
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "README.md").write_text(index_page(manifest), encoding="utf-8", newline="\n")
-    # Dances: a landing page (dances.md, the "Dances" nav section index) + one page per pack under dances/.
-    (OUT / "dances.md").write_text(dances_index_page(manifest), encoding="utf-8", newline="\n")
-    (OUT / "dances").mkdir(exist_ok=True)
+    write_page("README.md", index_page(manifest))
+    write_page(dimension_file("dances"), dances_index_page(manifest))
     for pack_name in (name for name in manifest.get("packs", []) if page_pack(name) == name):
-        (OUT / "dances" / f"{pack_name}.md").write_text(dance_pack_page(pack_name), encoding="utf-8", newline="\n")
+        write_page(pack_file(pack_name), dance_pack_page(pack_name))
     for dim in listed_dimensions(manifest):
-        (OUT / f"{dim}.md").write_text(dimension_page(dim, load(f"core/{dim}.yaml")), encoding="utf-8", newline="\n")
+        write_page(dimension_file(dim), dimension_page(dim, load(f"core/{dim}.yaml")))
     nd, npk, nc = emit_vocab_ids(manifest)
     print(f"Wrote typed vocab ids: DimensionIds ({nd}), PackIds ({npk}), term catalogs ({nc} terms)")
     nb = emit_baseline_vocabulary(manifest)

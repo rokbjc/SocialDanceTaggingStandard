@@ -69,3 +69,13 @@ def value_page(dimension: str, value: dict) -> str:
     if dimension == "rhythmic_feel":
         return f"feels/{slug(value['canonical'])}.md"
     return f"vocabulary/{dimension}.md#{slug(value['canonical'])}"
+
+
+def dimension_file(dimension: str) -> str:
+    """The page of a dimension under vocabulary/. A menu section opens its page only when the file is an index."""
+    return f"{dimension}/index.md" if dimension in ("dances", "rhythmic_feel") else f"{dimension}.md"
+
+
+def pack_file(pack: str) -> str:
+    """The page of a dance pack under vocabulary/."""
+    return f"dances/{pack}/index.md"
