@@ -23,14 +23,14 @@
     - add:
         outside: Crowded dance floors
         kind: other
-      when: 1920s
+      when: 1920s or early 1930s
       text: There is little room, so the steps become small.
-      source: [sherman, library, circle]
+      source: [sherman, library, circle, swungover]
     - add:
         outside: Dance hall rules
         kind: other
-      text: Some halls do not let partners break away from each other, so the hold stays closed.
-      source: [library, circle]
+      text: Old dancers say that some halls did not let partners break away from each other. So the hold stays closed.
+      source: [library, swungover]
   result:
     text: A close dance with small steps, named after the Balboa Peninsula.
     source: [library, circle]
@@ -38,8 +38,11 @@
     text: The Rendezvous Ballroom on the peninsula had room for 1,500 dancing couples.
     source: [sherman, circle]
   unsettled:
-    text: When it began. Most of these sources say the 1920s, Wikipedia says the early 1930s.
-    source: [sherman, library, circle, wikipedia]
+    text: >-
+      When it began. Some of the old dancers believed that it was there in the 1920s, but nobody has shown a paper or a
+      film from that time. The researcher Lewis Orchard finds that it came up with swing music in the early 1930s.
+      Wikipedia gives 1932 as the first record, without saying which one.
+    source: [swungover, wikipedia]
   sources:
     sherman:
       title: Sherman Library
@@ -52,6 +55,10 @@
     circle:
       title: The Lindy Circle
       url: https://www.lindycircle.com/history/balboa/
+      read: '2026-12-22'
+    swungover:
+      title: Bobby White, dance historian
+      url: https://swungover.wordpress.com/2019/01/17/swing-history-101-socal-swings-1935-1939-ish/
       read: '2026-12-22'
     wikipedia:
       title: Wikipedia
@@ -161,4 +168,246 @@
     georgia:
       title: New Georgia Encyclopedia
       url: https://www.georgiaencyclopedia.org/articles/arts-culture/fletcher-henderson-1897-1952/
+      read: '2026-12-22'
+
+- dance: Collegiate Shag
+  place: United States
+  start:
+    maybe: true
+    what:
+      - outside: Flea Hop
+        kind: dance
+      - outside: Turkey Trot
+        kind: dance
+    text: Little was written down, so nobody knows for certain. Dance historians name these two.
+    source: [loggins, frommelt]
+  then:
+    - add:
+        outside: African American dancers
+        kind: other
+      when: 1920s
+      text: Some accounts say the dance starts among them.
+      source: [martin, library]
+    - add:
+        outside: College students
+        kind: other
+      text: They dance it in their own way, and people call that way collegiate.
+      source: [loggins]
+    - when: 1930s
+      text: The whole country dances it, under many names.
+      source: [library, martin]
+  result:
+    text: A lively partner dance with quick little hops and kicks.
+    source: [martin, loggins]
+  fact:
+    text: A dance book from 1935 lists the same quick hop as Florida Hop and Dime Jig.
+    source: [martin]
+  unsettled:
+    text: >-
+      Whether one man invented it. Lewis Phillip Hall said he made up a dance called the Shag in 1927, but that may
+      have been a different dance.
+    source: [loggins, martin]
+  sources:
+    loggins:
+      title: Peter Loggins, dance historian
+      url: https://shag.lt/the-collegiate-shag-history/
+      read: '2026-12-22'
+    martin:
+      title: Ryan Martin, shag dancer
+      url: https://livecollegiateshag.wixsite.com/dance/collegiate-shag-history
+      read: '2026-12-22'
+    library:
+      title: Library of Dance
+      url: https://www.libraryofdance.org/dances/collegiate-shag/brk/
+      read: '2026-12-22'
+    frommelt:
+      title: Christian Frommelt, dance researcher
+      url: https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/
+      read: '2026-12-22'
+
+- dance: St. Louis Shag
+  place: St. Louis, Missouri
+  start:
+    maybe: true
+    what:
+      - dance: Charleston
+    text: Some accounts lead back to the Charleston.
+    source: [history, hop, shaglt]
+  then:
+    - add:
+        outside: Hop Toddle
+        kind: dance
+      when: 1920s
+      text: It seems to be the city's own Charleston for couples, and dancers show it in contests.
+      source: [hop]
+    - add:
+        outside: Black dancers of St. Louis
+        kind: other
+      text: Most of the early white dancers say that Black dancers danced it well before they did.
+      source: [shaglt]
+    - when: about 1935
+      text: It seems to take shape around this time. Dancers mix it with Lindy Hop.
+      source: [history, shaglt]
+  result:
+    text: A fast dance with stomps and kicks that starts side by side. In St. Louis it is simply the Shag.
+    source: [history, hop, shaglt]
+  fact:
+    text: >-
+      In 1926 Los Angeles goes wild for a dance called the St. Louis Hop. A dance teacher from St. Louis goes to look,
+      and finds the Flea Hop she knows from home.
+    source: [hop]
+  unsettled:
+    text: Which dance it grew from. St. Louis Magazine names Lindy Hop and not the Charleston.
+    source: [history, shaglt, magazine]
+  sources:
+    history:
+      title: Christian Frommelt, dance researcher
+      url: https://stlouisshag.com/history/
+      read: '2026-12-22'
+    hop:
+      title: Frommelt on the Hop Toddle
+      url: https://stlouisshag.com/2022/05/19/before-shag-they-danced-finale-hop-flea-hop-and-the-st-louis-hop-toddle/
+      read: '2026-12-22'
+    shaglt:
+      title: Shag.lt
+      url: https://shag.lt/st-louis-shag/
+      read: '2026-12-22'
+    magazine:
+      title: St. Louis Magazine
+      url: https://www.stlmag.com/Swing-Out/
+      read: '2026-12-22'
+
+- dance: Tap Dance
+  place: United States
+  start:
+    what:
+      - outside: West African step dances
+        kind: dance
+      - outside: Irish jig
+        kind: dance
+    when: 1600s and 1700s
+    text: >-
+      Enslaved West Africans, and people from Britain and Ireland, bring their step dances to America. There the dances
+      slowly mix.
+    source: [hill]
+  then:
+    - add:
+        outside: Clog dance
+        kind: dance
+      when: 1840s
+      text: It comes from Lancashire in England, with wooden soles.
+      source: [hill]
+    - add:
+        genre: Ragtime
+      when: about 1900
+      text: Its off-beat rhythms reach the stage and change the dance a lot.
+      source: [hill]
+    - add:
+        outside: Metal plates
+        kind: other
+      when: early 1900s
+      text: Dancers put them on their shoes, and the steps ring out.
+      source: [hill]
+  result:
+    text: A dance that you hear as well as see. It grows up side by side with jazz.
+    source: [hill]
+  fact:
+    text: The clog dancer Jennie Worrell hid two bullets in each hollow heel. They made her sound faster than she was.
+    source: [hill]
+  unsettled:
+    text: When the dances mixed. Hill says the 1600s and 1700s, Sadler's Wells says the early 1800s.
+    source: [hill, wells]
+  sources:
+    hill:
+      title: Constance Valis Hill, dance historian
+      url: https://www.folkstreams.net/contexts/tap-dance-in-america-a-short-history-by-constance-valis-hill
+      read: '2026-12-22'
+    wells:
+      title: Sadler's Wells
+      url: https://www.sadlerswells.com/discover-dance/more-about-dance/tap/
+      read: '2026-12-22'
+
+- dance: Laminu
+  place: Long Beach, California
+  start:
+    what:
+      - dance: Balboa
+    text: Young people in Long Beach dance it too.
+    source: [circle]
+  then:
+    - add:
+        outside: Slow songs
+        kind: other
+      when: probably the 1940s
+      text: Some of them like slow music best, and their dancing changes to fit it.
+      source: [circle]
+  result:
+    text: A slow, close dance. It takes larger steps than Balboa and covers more of the floor.
+    source: [circle]
+  fact:
+    text: >-
+      One of the old dancers said the name comes from a college club called Lambda Nu, after two Greek letters. A
+      teacher looked for the club and found no trace of it.
+    source: [circle]
+  unsettled:
+    text: Whether it is a kind of Slow Balboa. Some people count it as one, others keep the two apart.
+    source: [fortanasce, circle, hall]
+  sources:
+    circle:
+      title: The Lindy Circle
+      url: https://www.lindycircle.com/history/laminu/
+      read: '2026-12-22'
+    fortanasce:
+      title: Interview with Mickey Fortanasce, teacher
+      url: https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/
+      read: '2026-12-22'
+    hall:
+      title: California Swing Dance Hall of Fame
+      url: https://csdhof.com/hof-inductees/dean-raftery
+      read: '2026-12-22'
+
+- dance: Slow Balboa
+  place: Southern California
+  start:
+    what:
+      - dance: Balboa
+    text: Balboa dancers like to dance to slow songs too.
+    source: [circle]
+  then:
+    - add:
+        outside: Dean Raftery's own way
+        kind: other
+      text: Raftery, one of the old Balboa dancers, dances to slow music with his wife Nancy. He calls it Slow Bal.
+      source: [fortanasce, blog]
+    - when: 2000s
+      text: He teaches it, and younger dancers fall for it and add steps of their own.
+      source: [blog, hall]
+  result:
+    text: A slow, smooth Balboa with triple steps.
+    source: [fortanasce, blog]
+  unsettled:
+    text: >-
+      How old it is. A dance school says it goes back to the 1940s. A pupil of Raftery says that people today learn it
+      the way Raftery and his wife danced it around 1990, and that Raftery danced it before then too.
+    source: [slowfeet, blog, fortanasce]
+  sources:
+    circle:
+      title: The Lindy Circle
+      url: https://www.lindycircle.com/history/balboa/
+      read: '2026-12-22'
+    fortanasce:
+      title: Interview with Mickey Fortanasce, teacher
+      url: https://slowfeetstudio.nl/2021/10/06/interview-with-mickey-fortanasce-about-the-history-of-slow-bal/
+      read: '2026-12-22'
+    blog:
+      title: Fortanasce on Slow Balboa
+      url: https://www.kellyandmickey.com/post/so-what-is-slow-balboa
+      read: '2026-12-22'
+    hall:
+      title: California Swing Dance Hall of Fame
+      url: https://csdhof.com/hof-inductees/dean-raftery
+      read: '2026-12-22'
+    slowfeet:
+      title: Slowfeet Studio
+      url: https://slowfeetstudio.nl/about-slow-bal-2/
       read: '2026-12-22'
