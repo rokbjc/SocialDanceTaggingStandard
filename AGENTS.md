@@ -116,7 +116,6 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
 
 ## Deviations from common defaults
 
-- The packages target `net8.0`: they are public libraries and `net8.0` reaches the most consumers.
-  `LangVersion` stays `14.0`.
+- `LangVersion` stays `14.0`: the repository builds with the .NET 10 SDK, and C# 15 needs the .NET 11 SDK.
 - The tests use plain xUnit `Assert` and no assertion library, to keep the repository free of an extra test
   dependency.

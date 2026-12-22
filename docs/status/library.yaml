@@ -391,12 +391,12 @@
 
 - id: LIB-N-02
   kind: requirement
-  title: Packages target net8.0, depend only on TagLibSharp and YamlDotNet, and core pulls in neither
+  title: Packages target net10.0, depend only on TagLibSharp and YamlDotNet, and core pulls in neither
   status: met
   evidence: >-
-    dotnet/src/*/*.csproj all set net8.0; dotnet/src/SocialDanceTaggingStandard/SocialDanceTaggingStandard.csproj has no PackageReference; the packed
-    SocialDanceTaggingStandard 0.1.0 nuspec lists no dependency, Id3, Mp4, Vorbis and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
-    YamlDotNet 18.0.0. The Release build succeeded.
+    dotnet/src/*/*.csproj all set net10.0; dotnet/src/SocialDanceTaggingStandard/SocialDanceTaggingStandard.csproj has no PackageReference; the packed
+    SocialDanceTaggingStandard 0.5.0-beta.1 nuspec lists no dependency, Id3, Mp4, Vorbis and MediaMonkey list TagLibSharp 2.3.0, Taxonomy lists
+    YamlDotNet 18.1.0. The Release build succeeded.
   source: requirements/library.md
 
 - id: LIB-N-03

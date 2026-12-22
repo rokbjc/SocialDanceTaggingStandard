@@ -6,6 +6,10 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Changed
+- **Breaking:** the packages target `net10.0` in place of `net8.0`, because .NET 8 left support on 2026-11-10. An
+  application on .NET 8 or .NET 9 stays on `0.5.0-beta.1`.
+
 ## [0.5.0-beta.1] - 2026-12-19
 
 ### Changed

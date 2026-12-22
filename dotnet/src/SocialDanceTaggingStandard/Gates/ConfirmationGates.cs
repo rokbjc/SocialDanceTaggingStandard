@@ -23,7 +23,7 @@ namespace SocialDanceTaggingStandard.Gates;
 public sealed record ConfirmationGates
 {
     /// <summary>Empty: nothing confirmed.</summary>
-    public static ConfirmationGates Empty { get; } = new(ImmutableDictionary<FieldId, GateEntry>.Empty, []);
+    public static ConfirmationGates Empty { get; } = new([], []);
 
     private readonly ImmutableDictionary<FieldId, GateEntry> _entries;
 

@@ -18,7 +18,7 @@ Full documentation: **https://rokbjc.github.io/SocialDanceTaggingStandard/**
 | `SocialDanceTaggingStandard.Files` | Opens any of these files by its extension: `SdtsFile.Open`, `SdtsFile.Edit`, `AudioFileFormats` (`Load` reports a missing, damaged or too slow file as a result, `OpenTagsOnly` skips the audio); `SdtsAudioDigest` hashes the audio without tags. |
 | `SocialDanceTaggingStandard.MediaMonkey` | MediaMonkey 5 bridge: import / export / 3-way sync vs MediaMonkey's own columns, in MP3, MP4, Ogg and FLAC files. |
 
-All target `net8.0`.
+All target `net10.0`.
 
 ## Quick start
 

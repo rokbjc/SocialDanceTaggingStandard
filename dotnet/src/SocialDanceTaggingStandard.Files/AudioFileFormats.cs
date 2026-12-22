@@ -216,7 +216,7 @@ public sealed class AudioFileFormats
     /// the task of <see cref="TryAbandon"/>.</summary>
     private sealed class ParseAttempt(Func<ISdtsContainer> open)
     {
-        private readonly object _gate = new();
+        private readonly Lock _gate = new();
         private readonly TaskCompletionSource<Exception?> _abandoned = new(TaskCreationOptions.RunContinuationsAsynchronously);
 
         // guarded by _gate
