@@ -1,0 +1,38 @@
+# One recording per song form, with the moments where its parts start, for the map under the description of the form.
+# Informative. Rules: scripts/_form_maps.py.
+#
+# marks: in seconds from the start of the video. A mark without `part` starts a chorus; a mark with `part` starts
+# something that is not the form (a verse, a break, a key change, an ending). Time before the first mark is the intro.
+# end: where the last part ends; without it, the end of the video.
+# A map without marks is not shown. Add ?mark to the address of the page to take the marks by ear.
+maps:
+- form: blues12-bar
+  youtube: rJoTiZ0tHYc
+  label: 'Big Joe Turner: Shake, Rattle and Roll (1954)'
+  marks: []
+- form: aaba32-bar
+  youtube: r2G1fKYFgVU
+  label: 'Duke Ellington: Take the "A" Train (1941)'
+  # From the sections and the tempo of this track in data/example-tracks.yaml: 169 beats a minute, four beats a bar.
+  marks:
+  - {at: 5.7}
+  - {at: 51.1}
+  - {at: 96.6, part: Key change}
+  - {at: 102.2}
+  - {at: 147.7, part: Ending}
+  end: 170.4
+- form: abac32-bar
+  youtube: HANRIs5x8nU
+  label: 'Billie Holiday with Teddy Wilson: Pennies from Heaven (1936), take 1'
+  marks: []
+- form: blues8-bar
+  youtube: IIHFPJAvi7I
+  label: 'Mike Sanchez and his band with Imelda May: Easy Easy (2012)'
+  marks:
+  - {at: 5.15}
+  - {at: 34.65}
+  - {at: 63.95}
+  - {at: 93.55}
+  - {at: 122.65}
+  - {at: 151.35}
+  end: 191

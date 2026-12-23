@@ -49,6 +49,8 @@ bars: 12 · pattern: A4+A4+B4 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-ti
 
 A 12-bar blues chorus built on a I-IV-V progression, split into three 4-bar phrases following an A-A'-B (statement, varied repeat, answer) pattern that repeats throughout the song. By far the most common form in blues, jump blues, boogie woogie and R&B; distinguished from other blues forms purely by its 12-bar length (vs 8, 16 or 24).
 
+<div class="sdts-map" data-map="{&quot;form&quot;: &quot;blues12-bar&quot;, &quot;youtube&quot;: &quot;rJoTiZ0tHYc&quot;, &quot;label&quot;: &quot;Big Joe Turner: Shake, Rattle and Roll (1954)&quot;, &quot;sections&quot;: [[&quot;A&quot;, 4], [&quot;A&quot;, 4], [&quot;B&quot;, 4]], &quot;marks&quot;: [], &quot;end&quot;: null}" hidden></div>
+
 <sub>Aliases: Blues12 · 12 Bar Blues · Blues 12 · Twelve-bar Blues</sub>
 
 </details>
@@ -101,6 +103,8 @@ bars: 8 · pattern: I-V-IV-I · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tie
 
 A compressed 8-bar blues that keeps the I-IV-V harmonic basis of 12-bar blues in just 8 bars, common in early country/Delta blues. Distinguished from 12-bar Blues purely by its shorter 8-bar chorus that comes back around noticeably faster.
 
+<div class="sdts-map" data-map="{&quot;form&quot;: &quot;blues8-bar&quot;, &quot;youtube&quot;: &quot;IIHFPJAvi7I&quot;, &quot;label&quot;: &quot;Mike Sanchez and his band with Imelda May: Easy Easy (2012)&quot;, &quot;sections&quot;: [], &quot;marks&quot;: [{&quot;at&quot;: 5.15}, {&quot;at&quot;: 34.65}, {&quot;at&quot;: 63.95}, {&quot;at&quot;: 93.55}, {&quot;at&quot;: 122.65}, {&quot;at&quot;: 151.35}], &quot;end&quot;: 191}" hidden></div>
+
 <sub>Aliases: Blues8 · 8 Bar Blues · Blues 8</sub>
 
 </details>
@@ -113,6 +117,8 @@ A compressed 8-bar blues that keeps the I-IV-V harmonic basis of 12-bar blues in
 bars: 32 · pattern: A8+A8+B8+A8 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
 The classic Tin Pan Alley / Great American Songbook form: 32 bars in four 8-bar sections (A-A-B-A), where the B 'bridge' contrasts harmonically and melodically and the final A recapitulates the opening. The defining trait is that the fourth section returns to the first; if it does not, it is ABAC instead.
+
+<div class="sdts-map" data-map="{&quot;form&quot;: &quot;aaba32-bar&quot;, &quot;youtube&quot;: &quot;r2G1fKYFgVU&quot;, &quot;label&quot;: &quot;Duke Ellington: Take the \&quot;A\&quot; Train (1941)&quot;, &quot;sections&quot;: [[&quot;A&quot;, 8], [&quot;A&quot;, 8], [&quot;B&quot;, 8], [&quot;A&quot;, 8]], &quot;marks&quot;: [{&quot;at&quot;: 5.7}, {&quot;at&quot;: 51.1}, {&quot;at&quot;: 96.6, &quot;part&quot;: &quot;Key change&quot;}, {&quot;at&quot;: 102.2}, {&quot;at&quot;: 147.7, &quot;part&quot;: &quot;Ending&quot;}], &quot;end&quot;: 170.4}" hidden></div>
 
 <sub>Aliases: 32-bar AABA · 32 Bar AABA · Standard AABA</sub>
 
@@ -165,6 +171,8 @@ A short 16-bar form of two contrasting 8-bar sections (A8+B8) with no recapitula
 bars: 32 · pattern: A8+B8+A8+C8 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
 A 32-bar form in four 8-bar sections (A-B-A-C) where, unlike AABA, the final section (C) introduces new material rather than recapitulating the opening A. The primary distinguishing cue: after the second A, the melody does NOT return but resolves with something new. It is common among standards written for Hollywood films.
+
+<div class="sdts-map" data-map="{&quot;form&quot;: &quot;abac32-bar&quot;, &quot;youtube&quot;: &quot;HANRIs5x8nU&quot;, &quot;label&quot;: &quot;Billie Holiday with Teddy Wilson: Pennies from Heaven (1936), take 1&quot;, &quot;sections&quot;: [[&quot;A&quot;, 8], [&quot;B&quot;, 8], [&quot;A&quot;, 8], [&quot;C&quot;, 8]], &quot;marks&quot;: [], &quot;end&quot;: null}" hidden></div>
 
 <sub>Aliases: 32-bar ABAC · 32 Bar ABAC</sub>
 

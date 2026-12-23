@@ -6,6 +6,10 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Song form maps (documentation)
+
+- Under the description of a song form, a recording with the map of its parts and a marker that follows the video. Two forms have a map so far (`data/form-maps.yaml`).
+
 ### Added
 - The page "Social dancing and contests" compares the partner, the dancing, the music and the tempo of both, with links to the
   rules. Every dance with a source has a part "In contests" (`data/dance-contests.yaml`).

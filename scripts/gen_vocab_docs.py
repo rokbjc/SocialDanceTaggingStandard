@@ -32,6 +32,7 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
+from _form_maps import form_map_section
 from _line_ups import video_section
 from _origins import TITLE as ORIGIN_TITLE
 from _origins import origin_section
@@ -310,6 +311,9 @@ def entry_body(v: dict, dim: str) -> list[str]:
 
     if dim == "instrumentation":
         out += video_section(v["canonical"])
+
+    if dim == "song_form":
+        out += form_map_section(v["id"])
 
     if v.get("aliases"):
         out += [f"<sub>Aliases: {' · '.join(cell(a) for a in v['aliases'])}</sub>", ""]

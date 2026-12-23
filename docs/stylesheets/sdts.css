@@ -1378,3 +1378,85 @@
     white-space: normal;
   }
 }
+
+/* The map of a recording under its song form (docs/javascripts/sdts-map.js). */
+.sdts-map__video iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+.md-typeset ol.sdts-map__rows {
+  margin-left: 0;
+  list-style: none;
+}
+.md-typeset ol.sdts-map__rows li.sdts-map__row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.2rem;
+}
+.sdts-map__name {
+  flex: 0 0 3.6rem;
+  font-size: 0.7rem;
+}
+.sdts-map__cells {
+  display: flex;
+  flex: 1;
+  gap: 0.1rem;
+}
+.sdts-map__cell {
+  --sdts-done: 0%;
+  flex-basis: 0;
+  padding: 0.25rem 0;
+  border: 0.05rem solid var(--md-default-fg-color--lighter);
+  border-radius: 0.1rem;
+  background: transparent;
+  color: var(--md-default-fg-color);
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+.sdts-map__cell[data-letter="B"] {
+  background: var(--md-default-fg-color--lightest);
+}
+.sdts-map__cell--on {
+  border-color: var(--md-accent-fg-color);
+  background: linear-gradient(to right, var(--md-accent-fg-color--transparent) var(--sdts-done), transparent var(--sdts-done)) !important;
+  box-shadow: 0 0 0 0.05rem var(--md-accent-fg-color);
+}
+.md-typeset .sdts-map__tools .md-button {
+  margin: 0 0.3rem 0.3rem 0;
+}
+.sdts-map__out {
+  width: 100%;
+  font-family: var(--md-code-font-family);
+  font-size: 0.7rem;
+}
+.sdts-map [hidden] {
+  display: none !important;
+}
+.sdts-map__video iframe {
+  display: block;
+}
+.md-typeset .sdts-map__video + ol.sdts-map__rows {
+  margin-top: 0.3rem;
+}
+.md-typeset .sdts-map__cells {
+  flex-basis: 0;
+  min-width: 2.2rem;
+}
+.sdts-map__row > span:last-child:not(.sdts-map__cells) {
+  flex-basis: 0;
+}
+.sdts-map__cell--time {
+  padding-left: 0.3rem;
+  text-align: left;
+}
+.md-typeset .sdts-map {
+  margin-top: 1rem;
+  border-top: 0.1rem solid var(--md-accent-fg-color);
+}
+.md-typeset .sdts-map__head {
+  font-size: 0.85rem;
+}
