@@ -2,7 +2,8 @@
 // the picture and the sound both come from it, so they cannot differ. Without this script the page shows an image.
 (function () {
   var LOOKAHEAD = 0.15, TIMER_MS = 25, FADE = 0.02;
-  var audio = null, noise = null, output = null, playing = null;
+  var STRUM = 0.007;   // seconds from one string to the next
+  var audio = null, noise = null, output = null, playing = null, strings = {};
 
   function context() {
     if (audio) return audio;
@@ -35,7 +36,8 @@
     click: [0.35, 0.05, ['square', 1000, 970, 0.05], null],
     clickFirst: [0.45, 0.05, ['square', 1500, 1450, 0.05], null],
   };
-  var PITCHED = { bass: ['triangle', 0.6], piano: ['triangle', 0.3], guitar: ['sawtooth', 0.14] };
+  var PITCHED = { bass: ['triangle', 0.6], piano: ['triangle', 0.3] };
+  var GUITAR_PEAK = 0.5;
 
   function envelope(peak, at, seconds) {
     var gain = audio.createGain();
@@ -55,12 +57,61 @@
     oscillator.stop(at + seconds);
   }
 
+  function frequency(note) {
+    return 440 * Math.pow(2, (note - 69) / 12);
+  }
+
+  // Karplus-Strong: a burst of noise runs around a loop as long as one swing of the string and loses its high tones first.
+  function pluckedString(note) {
+    if (strings[note]) return strings[note];
+    var period = audio.sampleRate / frequency(note), loop = Math.floor(period - 0.5), part = period - 0.5 - loop;
+    var buffer = audio.createBuffer(1, Math.ceil(audio.sampleRate * 1.3), audio.sampleRate), data = buffer.getChannelData(0);
+    var pick = Math.round(loop * 0.15), burst = [], mean = 0, peak = 0, i;
+    for (i = 0; i < loop + 2; i++) burst[i] = Math.random() * 2 - 1;
+    for (i = 0; i < loop + 2; i++) {
+      data[i] = burst[i] - burst[(i + pick) % (loop + 2)];
+      mean += data[i] / (loop + 2);
+    }
+    for (i = 0; i < loop + 2; i++) data[i] -= mean;
+    for (; i < data.length; i++) {
+      var here = data[i - loop] + part * (data[i - loop - 1] - data[i - loop]);
+      var before = data[i - loop - 1] + part * (data[i - loop - 2] - data[i - loop - 1]);
+      data[i] = 0.4975 * (here + before);
+    }
+    for (i = 0; i < data.length; i++) peak = Math.max(peak, Math.abs(data[i]));
+    for (i = 0; i < data.length; i++) data[i] /= peak;
+    return strings[note] = buffer;
+  }
+
+  function filter(type, hz, gain) {
+    var made = audio.createBiquadFilter();
+    made.type = type;
+    made.frequency.value = hz;
+    made.gain.value = gain;
+    return made;
+  }
+
+  function strum(notes, at, strength, length) {
+    notes.forEach(function (note, i) {
+      var start = at + i * STRUM, source = audio.createBufferSource();
+      source.buffer = pluckedString(note);
+      // The two peaks stand for the wooden body: its air and the hard middle tones of a loud acoustic guitar.
+      source.connect(filter('highpass', 90, 0)).connect(filter('peaking', 210, 4)).connect(filter('peaking', 1100, 5))
+        .connect(envelope(GUITAR_PEAK * strength / Math.sqrt(notes.length), start, length));
+      source.start(start);
+      source.stop(start + length);
+    });
+  }
+
   function sound(voice, at, loud, notes, seconds) {
-    var strength = loud ? 1 : 0.45;
+    var strength = loud ? 1 : 0.45, length = Math.max(0.12, Math.min(seconds * 0.95, 1.2));
+    if (voice === 'guitar') {
+      strum(notes, at, strength, length);
+      return;
+    }
     if (PITCHED[voice]) {
-      var length = Math.max(0.12, Math.min(seconds * 0.95, 1.2));
       notes.forEach(function (note) {
-        var hz = 440 * Math.pow(2, (note - 69) / 12);
+        var hz = frequency(note);
         var out = envelope(PITCHED[voice][1] * strength / Math.sqrt(notes.length), at, length);
         tone(PITCHED[voice][0], hz, hz * 0.995, length, at, out);
       });
@@ -69,11 +120,9 @@
     var drum = DRUMS[voice], gain = envelope(drum[0] * strength, at, drum[1]);
     if (drum[2]) tone(drum[2][0], drum[2][1], drum[2][2], drum[2][3], at, gain);
     if (drum[3]) {
-      var source = audio.createBufferSource(), filter = audio.createBiquadFilter();
+      var source = audio.createBufferSource();
       source.buffer = noise;
-      filter.type = drum[3][0];
-      filter.frequency.value = drum[3][1];
-      source.connect(filter).connect(gain);
+      source.connect(filter(drum[3][0], drum[3][1], 0)).connect(gain);
       source.start(at);
       source.stop(at + drum[1]);
     }

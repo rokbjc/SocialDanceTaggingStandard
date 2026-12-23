@@ -332,7 +332,7 @@
   - {feel: "Jazz Swing 8ths", how: "a cymbal leads the swing, here the guitars do it"}
   - {feel: "Two-Beat", how: "the bass and the chord take turns, here the guitars play on every beat"}
   lanes:
-  - {name: "Rhythm guitar", role: "the pump, strongest on 2 and 4", voice: guitar, key: true, hits: "x-. X.x x-. X.x", notes: [[57, 60, 66], [57, 60, 64, 66], [57, 60, 64, 66], [57, 60, 66], [57, 60, 64, 66], [57, 60, 64, 66]], words: ["boom", "CHICK", "up"]}
+  - {name: "Rhythm guitar", role: "the pump, strongest on 2 and 4", voice: guitar, key: true, hits: "x-. X.x x-. X.x", notes: [[45, 54, 60], [45, 54, 60, 64], [64, 60, 54], [45, 54, 60], [45, 54, 60, 64], [64, 60, 54]], words: ["boom", "CHICK", "up"]}
   - {name: "Double bass", role: "a deep note on 1 and 3", voice: bass, key: false, hits: "X-- ... X-- ...", notes: [45, 40]}
   record: "A small group without drums or violin. One guitar plays the tune, so listen behind it to the other guitar and its dry chord on every beat."
 
