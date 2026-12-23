@@ -1,0 +1,8 @@
+{#- The partial of the theme with the line about counting visits (docs/visits.md) above it. -#}
+<div class="md-copyright">
+  {% if config.extra.visits.website_id %}
+  <div>We count visits without cookies. <a href="{{ 'visits/' | url }}">What we count</a></div>
+  {% endif %}
+  Made with
+  <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">Material for MkDocs</a>
+</div>

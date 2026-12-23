@@ -11,6 +11,7 @@ All notable changes are documented here. Format follows
   rules. Every dance with a source has a part "In contests" (`data/dance-contests.yaml`).
 - A graph on the page of every dance and rhythmic feel, and in the description of every genre, song form, ensemble and
   instrument, shows the connected tags, why they are connected and which one came from the other.
+- The site can count visits with Umami, without cookies. The page "What we count" says what is kept and has a button to opt out.
 
 ### Changed
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre

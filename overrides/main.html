@@ -1,5 +1,12 @@
 {% extends "base.html" %}
 
+{% block extrahead %}
+  {{ super() }}
+  {% if config.extra.visits.website_id %}
+    <script defer src="{{ config.extra.visits.script }}" data-website-id="{{ config.extra.visits.website_id }}" data-domains="{{ config.extra.visits.domain }}" data-do-not-track="true" data-exclude-search="true"></script>
+  {% endif %}
+{% endblock %}
+
 {% block announce %}
   <strong>Do you dance, teach or DJ?</strong>
   Help us correct this page, no programming needed.

@@ -24,7 +24,9 @@ theme:
       toggle: { icon: material/weather-sunny, name: Light }
 
 # A group with one dance opens that dance in the menu; its own page is linked from the dance and the list of dances.
+# The footer links the page about counting visits.
 not_in_nav: |
+  /visits.md
   /model/vocabulary/dances/west-coast-swing/index.md
   /model/vocabulary/dances/carolina-shag/index.md
 
@@ -42,6 +44,11 @@ plugins:
 # The bar at the top of every page links here; {page} becomes the title of the page.
 extra:
   comment_form: https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page={page}
+  # Counting visits with Umami. Without a website id the site neither counts nor shows the line about it in the footer.
+  visits:
+    script: https://umm.rokstep.eu/script.js
+    website_id: ""
+    domain: rokbjc.github.io
 
 nav:
   - Home: README.md
@@ -296,6 +303,7 @@ extra_javascript:
   - javascripts/sdts-graph.js
   - javascripts/sdts-player.js
   - javascripts/sdts-rhythm.js
+  - javascripts/sdts-visits.js
 
 extra_css:
   - stylesheets/sdts.css

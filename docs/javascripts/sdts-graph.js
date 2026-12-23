@@ -14,6 +14,11 @@
   const UNLIKE_HELP = ' The sign ≠ marks a similar rhythm that is not the same.';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Umami is absent when the reader or an ad blocker turned it off.
+  function report(event, from, to) {
+    if (window.umami) window.umami.track(event, { from: from.id, to: to.id });
+  }
+
   let request = null;
   function relations() {
     request = request || fetch(new URL('sdts-relations.json', SCRIPT), { signal: AbortSignal.timeout(20000) }).then(function (answer) {
@@ -89,7 +94,12 @@
         el.classList.add('sdts-graph__unlike');
         el.prepend('≠ ');
       }
-      if (isLink) el.href = tag.url; else el.type = 'button';
+      if (isLink) {
+        el.href = tag.url;
+        el.onclick = function () { report('graph: open page', own, tag); };
+      } else {
+        el.type = 'button';
+      }
       el.title = tag.name;
       if (!why && tag.facts) element(el, 'small', '', tag.facts);
       if (isLink) element(el, 'small', 'sdts-graph__open', 'Open page →');
@@ -112,7 +122,12 @@
         const wasMoved = item.moved, onlyExplain = isFirstTouch;
         item.moved = isFirstTouch = false;
         if (wasMoved) return;
-        if (onlyExplain) focus(item); else show(item.tag);
+        if (onlyExplain) {
+          focus(item);
+          return;
+        }
+        report('graph: move', items[0].tag, item.tag);
+        show(item.tag);
       };
       el.onpointerdown = function (e) {
         const dx = item.x - e.clientX, dy = item.y - e.clientY, startX = e.clientX, startY = e.clientY;
