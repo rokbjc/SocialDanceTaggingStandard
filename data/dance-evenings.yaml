@@ -206,6 +206,25 @@ dances:
       sources:
         - https://edinbop.co.uk/
         - https://www.meetup.com/de-DE/GetHepSwing/events/229404789
+  "East Coast Swing":
+    - at: "Ballroom socials"
+      where: "North America"
+      search: "ballroom social dance east coast swing"
+      sources:
+        - https://www.thecrystalwisconsin.com/events/east-coast-swing-lesson-social-ballroom-dance-at-the-crystal-2
+        - https://strictlyballroom.net/
+    - at: "Swing socials"
+      where: "North America"
+      search: "east coast swing social dance party"
+      sources:
+        - https://www.fatcatballroom.com/phoenix-dance-studio-adult-classes/triple-step-tuesdays
+        - https://austindancesocials.com/swing
+    - at: "Dancesport competitions"
+      where: "North America"
+      search: "american rhythm east coast swing competition"
+      sources:
+        - https://www.salsavida.com/dancepedia/east-coast-swing/
+        - https://en.wikipedia.org/wiki/East_Coast_Swing
   "Boogie Woogie":
     - at: "Dance nights"
       where: "Europe"
@@ -1479,6 +1498,7 @@ sources:
   https://artsci.washington.edu/news/2023-06/love-hustle: {title: "Love of Hustle, University of Washington College of Arts & Sciences", read: 2026-12-23}
   https://atomicballroom.com/lessons/dance-styles/paso-doble: {title: "Atomic Ballroom: Paso Doble", read: 2026-12-23}
   https://atomicballroom.com/shagsummercamp/: {title: "Shag Summer Camp (Atomic Ballroom)", read: 2026-12-23}
+  https://austindancesocials.com/swing: {title: "Austin Dance Socials: swing", read: 2026-12-23}
   https://baloosband.com/blog/pasodobles-famosos-historia: {title: "Baloo's Band, Pasodobles famosos", read: 2026-12-23}
   https://bcn.shag.cat/: {title: "Barcelona Shag Festival", read: 2026-12-23}
   https://bcn.shag.cat/booklet_bsf26/: {title: "Festival booklet (Barcelona Shag Festival)", read: 2026-12-23}
@@ -1540,6 +1560,7 @@ sources:
   https://en.wikipedia.org/wiki/Boogie-woogie_(dance): {title: "Boogie-woogie (dance), Wikipedia", read: 2026-12-23}
   https://en.wikipedia.org/wiki/Brazilian_Zouk: {title: "Brazilian Zouk (Wikipedia)", read: 2026-12-23}
   https://en.wikipedia.org/wiki/Charleston_(dance): {title: "Charleston (dance) (Wikipedia)", read: 2026-12-23}
+  https://en.wikipedia.org/wiki/East_Coast_Swing: {title: "Wikipedia: East Coast Swing", read: 2026-12-23}
   https://en.wikipedia.org/wiki/Foxtrot: {title: "Wikipedia: Foxtrot", read: 2026-12-23}
   https://en.wikipedia.org/wiki/Kizomba: {title: "Kizomba (Wikipedia)", read: 2026-12-23}
   https://en.wikipedia.org/wiki/LaTasha_Barnes: {title: "LaTasha Barnes, Wikipedia", read: 2026-12-23}
@@ -1623,6 +1644,7 @@ sources:
   https://steelcityblues.com/wp-content/uploads/2020/03/Printable-SCB2020-Class-Schedule.pdf: {title: "Steel City Blues 2020 class schedule", read: 2026-12-23}
   https://stompede.com/2007/StompedeProgram2007draft-web.pdf: {title: "Sundance Stompede 2007 programme, San Francisco", read: 2026-12-23}
   https://stompede.com/dancinginsf.html: {title: "Sundance Stompede: dancing in San Francisco", read: 2026-12-23}
+  https://strictlyballroom.net/: {title: "Strictly Ballroom (Fredericksburg, Virginia)", read: 2026-12-23}
   https://swc-esslingen.de/events/breitensport-freies-tanzen/: {title: "Schwarz-Weiß-Club Esslingen, Breitensport Freies Tanzen", read: 2026-12-23}
   https://swedishswing.se/1392-2/: {title: "Moonglow (Swedish Swing Society)", read: 2026-12-23}
   https://swingpatrol.com/sydney/?p=3188: {title: "Swing Patrol Sydney workshop", read: 2026-12-23}
@@ -1699,6 +1721,7 @@ sources:
   https://www.eventbrite.com/cc/funky-mambo-salsa-events-112929: {title: "Funky Mambo (Eventbrite)", read: 2026-12-23}
   https://www.eventbrite.com/e/omnizouk-oaklands-weekly-social-practica-for-brazilian-zouk-tickets-1621300817389: {title: "OmniZouk: Oakland's Weekly Social & Practica for Brazilian Zouk", read: 2026-12-23}
   https://www.exploredance.com/article.htm?id=2774: {title: "International Hustle and Salsa Festival 2009, ExploreDance", read: 2026-12-23}
+  https://www.fatcatballroom.com/phoenix-dance-studio-adult-classes/triple-step-tuesdays: {title: "Fatcat Ballroom (Phoenix): Triple Step Tuesdays", read: 2026-12-23}
   https://www.fox-hohensyburg.de/das-fox: {title: "FOX Hohensyburg, Dortmund", read: 2026-12-23}
   https://www.fredastaire.com/warren-nj/?p=7304: {title: "Fred Astaire Dance Studios: Country Western Two-Step", read: 2026-12-23}
   https://www.gmblues.org/the-blues-house-party-sept-deep-dish-dive/: {title: "The Blues House Party, Green Mountain Blues", read: 2026-12-23}
@@ -1756,6 +1779,7 @@ sources:
   https://www.salsavida.com/?p=96413: {title: "Brazilian Zouk (Salsa Vida)", read: 2026-12-23}
   https://www.salsavida.com/articles/latin-dances/: {title: "Latin Dances (Salsa Vida)", read: 2026-12-23}
   https://www.salsavida.com/bachata-dance/: {title: "Bachata Dance (Salsa Vida)", read: 2026-12-23}
+  https://www.salsavida.com/dancepedia/east-coast-swing/: {title: "Salsa Vida: East Coast Swing", read: 2026-12-23}
   https://www.salsavida.com/dancepedia/kizomba-dance/: {title: "Kizomba Dance (Salsa Vida)", read: 2026-12-23}
   https://www.salsavida.com/dancepedia/mambo/: {title: "Mambo (Salsa Vida)", read: 2026-12-23}
   https://www.salsavida.com/dancepedia/viennese-waltz/: {title: "SalsaVida: Viennese Waltz", read: 2026-12-23}
@@ -1794,6 +1818,7 @@ sources:
   https://www.taunus-nachrichten.de/oberursel/nachrichten/oberursel/winterball-tanzvergnuegen-mitternacht-id157108.html: {title: "Taunus-Nachrichten, Winterball Oberursel (Celebration)", read: 2026-12-23}
   https://www.terminusbluesdance.com/lesson-series: {title: "Lesson Series, Terminus Blues Dance", read: 2026-12-23}
   https://www.thebostoncalendar.com/events/west-coast-swing-beginner-series: {title: "West Coast Swing Beginner Series, The Boston Calendar", read: 2026-12-23}
+  https://www.thecrystalwisconsin.com/events/east-coast-swing-lesson-social-ballroom-dance-at-the-crystal-2: {title: "The Crystal Ballroom (Wisconsin): East Coast Swing lesson and social", read: 2026-12-23}
   https://www.thenewfederalist.eu/united-in-swing-a-growing-european-passion: {title: "United in swing: a growing European passion (The New Federalist)", read: 2026-12-23}
   https://www.theredwoodtheatre.com/event-details/do-something-rockabilly: {title: "Do Something Rockabilly, Redwood Theatre Toronto", read: 2026-12-23}
   https://www.thetraveler.org/texas-tiny-praha-readies-for-its-august-czech-homecoming/: {title: "Texas' tiny Praha readies for its August Czech homecoming, The Traveler", read: 2026-12-23}

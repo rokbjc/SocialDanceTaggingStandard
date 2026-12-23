@@ -178,6 +178,9 @@ values:
     color: '#8FBF3F'
 - id: east-coast-swing
   canonical: East Coast Swing
+  aliases:
+  - Eastern Swing
+  - Triple Swing
   tradition: swing-vernacular
   family: swing-partner
   parent: swing
@@ -186,16 +189,21 @@ values:
   tempo_note: 'Social sources: triple swing 116-164 and fast East Coast Swing 160-200 (Stanford DJ tips); 120-250 (Princeton
     swing club). A teacher gives triple step 100-150 and single step 140-190 (dancetime.com). Contests use 136-144.
     Band 120-200.'
+  # https://en.wikipedia.org/wiki/East_Coast_Swing
+  # https://www.fredastaire.com/morrisville/blog/what-is-east-coast-swing-and-is-it-easy-to-learn/
+  meter: 4/4
   typical_genres:
   - Swing
   - Big Band
   - Jump Blues
-  deprecated: true
-  replaced_by: boogie-woogie-dance
+  - Early Rock 'n' Roll
+  - Rockabilly
   description: A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools
     in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern. Distinguished
     by being more upright, structured and predictable with far less improvisation and bounce than its
     Lindy Hop parent.
+  disambiguation: The American social and ballroom swing. NOT West Coast Swing (slotted), NOT Country Swing (the form of the
+    country dance halls) and NOT Boogie Woogie, the European dance, although some regions use that name for this dance.
   display:
     code: ECS
     emoji: 🔄

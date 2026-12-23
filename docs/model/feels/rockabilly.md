@@ -29,7 +29,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Usual tempo:** 120–200 beats per minute
 
-**Dances:** [Boogie Woogie](../../model/dances/boogie-woogie.md "An energetic partner dance set to boogie woogie, rock&#x27;n&#x27;roll and rockabilly, with a strong European competitive scene (WRRC).") · [Rockabilly Jive](../../model/dances/rockabilly-jive.md "The social jive of the rockabilly and rock&#x27;n&#x27;roll scene, danced to medium and fast records of the 1950s and to the bands that revive them.")
+**Dances:** [East Coast Swing](../../model/dances/east-coast-swing.md "A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern.") · [Boogie Woogie](../../model/dances/boogie-woogie.md "An energetic partner dance set to boogie woogie, rock&#x27;n&#x27;roll and rockabilly, with a strong European competitive scene (WRRC).") · [Rockabilly Jive](../../model/dances/rockabilly-jive.md "The social jive of the rockabilly and rock&#x27;n&#x27;roll scene, danced to medium and fast records of the 1950s and to the bands that revive them.")
 
 **Genres:** [Rockabilly](../../model/vocabulary/genre.md#rockabilly "A mid-1950s Memphis fusion of country and R&amp;B, mostly young white Southerners (Elvis at Sun Records); the name combines &#x27;rock&#x27; + &#x27;hillbilly&#x27;.")
 

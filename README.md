@@ -27,7 +27,7 @@ standard answer:
 
 | | |
 |---|---|
-| ✅ **Fits** | Lindy Hop, Balboa, Solo Jazz, Tap Dance, Fox Trot |
+| ✅ **Fits** | Lindy Hop, Balboa, East Coast Swing, Solo Jazz, Tap Dance, Fox Trot |
 | 🤔 **Listen first** | Laminu, Slow Balboa |
 | ❌ **Does not fit** | Tango, Salsa, Viennese Waltz and many more |
 

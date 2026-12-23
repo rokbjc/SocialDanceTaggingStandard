@@ -34,7 +34,7 @@ stable | drift | rubato | accelerando | tempo-change (closed enum). stable = tig
 
 </details>
 
-**Related:** [BPM (raw)](../id3/bpm.md) · [Song Form](song_form.md)
+**Related:** [BPM](../id3/bpm.md) · [Song Form](song_form.md)
 
 ---
 _Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTaggingStandard/blob/HEAD/data/fields.yaml) by `scripts/gen_field_docs.py`: do not hand-edit; edit the registry and re-run._

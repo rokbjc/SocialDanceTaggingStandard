@@ -39,7 +39,7 @@ Dallas and Fort Worth, Texas
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span>[Country Two-Step](../../model/dances/country-two-step.md "The national dance of the Texas dance hall: a couple travels counterclockwise in closed hold with quick, quick, slow, slow steps, the leader walking forward, with turns and wraps worked into the travel.") **?**<br>It can be seen as a two-step in which each slow step becomes three small ones. But one account says that the cowboy two-step with triple steps is the older one.</span>
-- **Add** <span><span class="sdts-recipe__outside">East Coast Swing</span><br>The steps follow nearly the same rhythm as in this dance, and some moves are borrowed from swing. People often call it "swing on the move".</span>
+- **Add** <span>[East Coast Swing](../../model/dances/east-coast-swing.md "A simplified, codified version of Lindy Hop standardized by Arthur Murray dance schools in the 1940s for mass teaching, using a 6-count rock-step/triple-step/triple-step pattern.")<br>The steps follow nearly the same rhythm as in this dance, and some moves are borrowed from swing. People often call it "swing on the move".</span>
 - **Mix** <span><span class="sdts-recipe__when">from the 1970s</span><br>A dance shop page says that the dance is mainly developed around Dallas and Fort Worth and changes a lot from the 1970s on.</span>
 - **Mix** <span><span class="sdts-recipe__when">after 1989</span><br>More people dance it, and a country dance council adds it to its competitions.</span>
 - **Result** <span><span class="sdts-recipe__result">Triple Two-Step</span><br>A dance around the floor. Twice the couple takes three small steps, then two walking steps follow.</span>

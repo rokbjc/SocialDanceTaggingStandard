@@ -412,6 +412,53 @@
       url: https://slowfeetstudio.nl/about-slow-bal-2/
       read: '2026-12-22'
 
+- dance: East Coast Swing
+  place: United States
+  start:
+    what:
+      - dance: Lindy Hop
+    text: The dance studios find it too hard for beginners, but many people want to learn swing.
+    source: [wikipedia]
+  then:
+    - add:
+        outside: Dance studios
+        kind: other
+      when: 1940s
+      text: Arthur Murray's studios and others teach a simpler form with a basic step of six beats.
+      source: [wikipedia, coquitlam]
+    - when: '1951'
+      text: Arthur Murray's teachers bring the list of steps into the form that is largely in use today.
+      source: [coquitlam]
+    - add:
+        genre: Early Rock 'n' Roll
+      when: late 1950s
+      text: The dance fits the new music well.
+      source: [coquitlam]
+  result:
+    text: A social dance, and a contest dance in American ballroom dancing.
+    source: [salsavida, wikipedia]
+  fact:
+    text: Arthur Murray's studios first called it Eastern Swing. The name of today spread between 1975 and 1980.
+    source: [wikipedia]
+  unsettled:
+    text: >-
+      What it is called and when exactly it began. A Canadian dance school says that some regions call it Jive, Jitterbug
+      or Boogie Woogie. Another page finds no single inventor and no exact date.
+    source: [coquitlam, salsavida]
+  sources:
+    wikipedia:
+      title: Wikipedia
+      url: https://en.wikipedia.org/wiki/East_Coast_Swing
+      read: '2026-12-23'
+    coquitlam:
+      title: Dance Classes For Adults Coquitlam, a dance school
+      url: https://dancecoquitlam.ca/shortdances/swing-east-coast-swing/
+      read: '2026-12-23'
+    salsavida:
+      title: Salsa Vida
+      url: https://www.salsavida.com/dancepedia/east-coast-swing/
+      read: '2026-12-23'
+
 - dance: Boogie Woogie
   place: Europe
   start:
@@ -3370,8 +3417,7 @@
     source: [store, faq]
   then:
     - add:
-        outside: East Coast Swing
-        kind: dance
+        dance: East Coast Swing
       text: >-
         The steps follow nearly the same rhythm as in this dance, and some moves are borrowed from swing. People often
         call it "swing on the move".
@@ -3530,8 +3576,7 @@
         such as the Hustle as a model.
       source: [stephanie, outlaw, heikkila]
     - add:
-        outside: East Coast Swing
-        kind: dance
+        dance: East Coast Swing
       when: '1989'
       text: A new country dance council takes this ballroom kind of swing into its competitions.
       source: [council]

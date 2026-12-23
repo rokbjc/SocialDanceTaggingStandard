@@ -97,6 +97,16 @@ typical:
      genre: "Swing", rhythmic_feel: "Jazz Swing 8ths",
      why: "A small swing band plays short phrases that repeat. The couple can keep one kick pattern for a phrase and change it with the next.",
      links: ["https://www.youtube.com/watch?v=jyPkmEqg0oA"]}
+- dance: "East Coast Swing"
+  tracks:
+  - {artist: "Glenn Miller", title: "In the Mood",
+     genre: "Big Band", rhythmic_feel: "Jazz Swing 8ths",
+     why: "A big band with a steady beat that is easy to follow. The song is quick for triple steps, so dancers can take one step in place of each triple.",
+     links: ["https://www.youtube.com/watch?v=pmIMMzle4RU"]}
+  - {artist: "Bill Haley & His Comets", title: "Rock Around the Clock",
+     genre: "Early Rock 'n' Roll", rhythmic_feel: "Jazz Swing 8ths",
+     why: "Early rock and roll suits this dance as well as swing does. The song is a little faster than In the Mood, a good one for single steps.",
+     links: ["https://www.youtube.com/watch?v=-Hlbn3O7Rpo"]}
 - dance: "Boogie Woogie"
   tracks:
   - {artist: "Louis Jordan", title: "Caldonia",

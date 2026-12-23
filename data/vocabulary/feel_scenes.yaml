@@ -22,6 +22,8 @@ feels:
     - collegiate-shag
     - st-louis-shag
     - solo-jazz
+    # Danced to swing music, big band included: https://en.wikipedia.org/wiki/East_Coast_Swing
+    - east-coast-swing
     - tap-dance
     - foxtrot-slow
     - quickstep
@@ -34,6 +36,8 @@ feels:
       swing: 1
       ballroom: 2
     anchors:
+    # Danced to swing, boogie-woogie and rockabilly music: https://en.wikipedia.org/wiki/East_Coast_Swing
+    - east-coast-swing
     - lindy-hop
     - balboa
     - collegiate-shag
@@ -61,11 +65,15 @@ feels:
     scenes:
       swing: 1
     anchors:
+    # Danced to swing, boogie-woogie and rockabilly music: https://en.wikipedia.org/wiki/East_Coast_Swing
+    - east-coast-swing
     - boogie-woogie-dance
   rockabilly:
     scenes:
       swing: 2
     anchors:
+    # Danced to swing, boogie-woogie and rockabilly music: https://en.wikipedia.org/wiki/East_Coast_Swing
+    - east-coast-swing
     - rockabilly-jive
     - boogie-woogie-dance
   manouche-swing:
