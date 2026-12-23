@@ -260,7 +260,7 @@
       what.setAttribute('aria-label', 'Choose what you hear');
       add(what, 'span', 'sdts-rhythm__caption', 'Hear');
       onlyFeel = choice(what, 'radio', 'the feel', true, 'sdts-rhythm-' + index);
-      choice(what, 'radio', 'full band', false, 'sdts-rhythm-' + index);
+      choice(what, 'radio', 'with backing', false, 'sdts-rhythm-' + index);
       what.onchange = function () { root.classList.toggle('sdts-rhythm--feel', onlyFeel.checked); };
       root.classList.add('sdts-rhythm--feel');
     }
