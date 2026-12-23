@@ -1077,8 +1077,14 @@
   display: none;
 }
 
-.sdts-game--waiting[open] {
-  height: auto;
+/* The window keeps its height, so the next button stands where Start and Stop stood and the thumb need not travel. */
+.sdts-game--waiting > .sdts-game__aside {
+  order: 1;
+  margin-top: auto;
+}
+
+.sdts-game--waiting > .md-button {
+  order: 2;
 }
 
 .sdts-game--waiting .sdts-game__message {
