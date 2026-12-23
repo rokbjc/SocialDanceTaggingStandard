@@ -15,8 +15,9 @@ All notable changes are documented here. Format follows
   It also counts moves in a graph, played rhythms and clicks on a video.
 - Every line-up has videos near its beginnings and of our time, with the reason why each one stands for it
   (`data/line-up-pages.yaml`).
-- "Try it yourself" on the page of every rhythmic feel opens a game: the reader catches the falling strokes of two instruments,
-  with two fingers on a phone or the keys D and K, and earns points, stars and a trophy for a learned rhythm. When it is too fast, the page slows down and practises one hand, the
+- "Try it yourself" on the page of every rhythmic feel opens a game: the reader catches the falling strokes of two instruments
+  on a track with lines for the beats,
+  with two fingers on a phone or the keys D and K, picks a level (Easy, Normal or Hot tempo) and earns points, stars and a trophy for a learned rhythm. When it is too fast, the page slows down and practises one hand, the
   other and then both. The site counts the rounds, their success and the time until the rhythm is learned.
 - The footer of every page shows the version of the standard and the day of the last update of the site.
 

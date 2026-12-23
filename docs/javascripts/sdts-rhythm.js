@@ -310,7 +310,8 @@
       var pace = function () { return 60 / (game ? game.tempo : tempo.value) / rhythm.stepsPerBeat; };
       if (game) game.begin(next + game.lead * pace(), pace());
       function heardLanes() {
-        return rhythm.lanes.filter(function (lane) { return (lane.key || !onlyFeel.checked) && !(game && game.lanes.includes(lane)); });
+        // A game has the whole band behind the reader, whatever "Choose what you hear" says.
+        return rhythm.lanes.filter(function (lane) { return game ? !game.lanes.includes(lane) : lane.key || !onlyFeel.checked; });
       }
       me.timer = setInterval(function () {
         if (step < end && next < audio.currentTime) {   // A throttled background tab must not play the missed steps at once.
@@ -327,7 +328,8 @@
               });
             });
           }
-          if ((metronome.checked || game && (step < 0 || !lanes.length)) && step % rhythm.stepsPerBeat === 0) {
+          var isClicked = game ? step < 0 || !lanes.length : metronome.checked;   // a game clicks to count in, or when alone
+          if (isClicked && step % rhythm.stepsPerBeat === 0) {
             sound(step % (rhythm.beatsPerBar * rhythm.stepsPerBeat) ? 'click' : 'clickFirst', next, true, [], 0);
           }
           queue.push([next, step < 0 ? step : place, stepSeconds]);
@@ -379,7 +381,6 @@
     window.sdtsGame({
       root: root,
       rhythm: rhythm,
-      tempo: function () { return Number(tempo.value); },
       begin: begin,
       start: start,
       stop: stop,
