@@ -165,9 +165,9 @@
       return { lane: lane, fall: fall, said: said, pad: pad, name: add(pad, 'span') };
     });
     add(field, 'div', 'sdts-game__listen', '👂 Listen');   // covers the pads while the page shows how it goes
-    var onward = button(field, 'sdts-game__onward');   // lies over the track when a round or a level is over
     var go = button(dialog, 'md-button md-button--primary');
     keyed(go, '▶ Start', 'Space');
+    var aside = button(dialog, 'sdts-game__aside');   // the other choice on the screen after a round or a level
 
     // One finger cannot follow every rhythm at the tempo of a song.
     function playable(pair) {
@@ -269,13 +269,14 @@
       return dialog.classList.contains('sdts-game--help');
     }
 
+    // The screen after a round or a level: the result, one large button and one small one.
     function invite(text) {
-      keyed(onward, '▶ ' + text, 'Space');
+      keyed(go, '▶ ' + text, 'Space');
+      aside.textContent = lesson ? 'Stop' : 'Choose level or instruments';
       dialog.classList.add('sdts-game--waiting');
     }
 
     function calm() {
-      onward.textContent = '';
       dialog.classList.remove('sdts-game--waiting');
     }
 
@@ -432,12 +433,20 @@
       };
     }
 
+    // The result in short lines: what matters first and large, what comes next last and marked.
+    function show(big, small, next) {
+      message.textContent = '';
+      if (big) add(message, 'span', 'sdts-game__big', big + ' ');
+      small.filter(Boolean).forEach(function (text) { add(message, 'span', 'sdts-game__line', text + ' '); });
+      if (next) add(message, 'span', 'sdts-game__next', next);
+    }
+
     function report(played) {
       var mean = played.offsets.reduce(function (sum, one) { return sum + one; }, 0) / (played.offsets.length || 1);
-      var text = 'You caught ' + played.hits + ' of ' + played.all + (played.extra ? ', with ' + played.extra + ' extra' : '') + '. ';
+      var text = played.hits + ' of ' + played.all + ' caught';
+      if (played.extra) text += ' · ' + played.extra + ' extra';
       if (Math.abs(mean) > ON_TIME / 2) {
-        text += 'You are mostly ' + Math.round(Math.abs(mean) * 1000) + ' ms ' + (mean < 0 ? 'early' : 'late')
-          + (mean > ON_TIME ? '; wireless headphones can cause that' : '') + '. ';
+        text += ' · ' + Math.round(Math.abs(mean) * 1000) + ' ms ' + (mean < 0 ? 'early' : 'late') + (mean > ON_TIME ? ' (headphones?)' : '');
       }
       return text;
     }
@@ -465,16 +474,15 @@
     function waitForReader(pause) {
       waiting = pause;
       phase('waiting');
-      keyed(go, '▶ Continue', 'Space');
       invite('Continue');
       go.focus();
     }
 
-    function nextStep(pause, text) {
+    function nextStep(pause, big, detail) {
       lesson.guide++;
       lesson.hands = GUIDE[lesson.guide].hands;
       showPath();
-      message.textContent = text + 'Next: ' + instruction();
+      show(big, [detail], 'Next: ' + instruction());
       waitForReader(pause);
     }
 
@@ -484,7 +492,7 @@
       round = null;
       if (played.isDemo) {
         dialog.classList.remove('sdts-game--listening');
-        nextStep(pause, '');
+        nextStep(pause, '', '');
         return;
       }
       if (!played.taps) {
@@ -494,7 +502,7 @@
         return;
       }
       if (visit) visit.rounds++;
-      var percent = Math.round(share * 100) + '%. ';
+      var percent = Math.round(share * 100) + '%';
       var step = GUIDE[lesson.guide], both = lesson.hands.length === 2;
       var learned = passed && both && lesson.tempo >= lesson.goal;
       var counts = isStandard();
@@ -505,7 +513,7 @@
         input: lesson.input, offset_ms: Math.round(1000 * played.offsets.reduce(function (sum, one) { return sum + one; }, 0) / (played.offsets.length || 1)),
       }));
       if (step && !both) {   // One hand in the guide: go on whatever the result, nothing is counted.
-        nextStep(pause, percent + report(played));
+        nextStep(pause, percent, report(played));
         return;
       }
       done.rounds++;
@@ -524,22 +532,21 @@
           level: lesson.level, tempo: lesson.goal, rounds: done.rounds, seconds: seconds,
           time: seconds < 60 ? 'under 1 min' : seconds < 180 ? '1 to 3 min' : seconds < 600 ? '3 to 10 min' : 'over 10 min',
         });
-        message.textContent = '🏆 ' + (counts ? starsHere() + ' ' : '') + percent + report(played) + 'You have it: ' + rhythm.name + ' at '
-          + lesson.goal + ' BPM, ' + (done.rounds === 1 ? 'in the first round.' : 'after ' + done.rounds + ' rounds.');
+        var won = ['🏆 ' + (counts ? starsHere() + ' ' : '') + percent, [report(played), 'You have it: ' + rhythm.name + ' at ' + lesson.goal
+          + ' BPM, ' + (done.rounds === 1 ? 'in the first round.' : 'after ' + done.rounds + ' rounds.')]];
         var open = levels(), next = open[open.findIndex(function (one) { return one.id === lesson.level; }) + 1];
         if (next) {
           chosen = next.id;
-          message.textContent += ' Next level: ' + next.name + '.';
         }
+        show(won[0], won[1], next ? 'Next level: ' + next.name + '.' : '');
         player.release();
         endLesson();
-        if (next) keyed(go, '▶ ' + next.name + ' level', 'Space');
         invite(next ? next.name + ' level' : 'Play again');
         done = { rounds: 0, seconds: 0 };
         return;
       }
       plan(passed);
-      message.textContent = percent + report(played) + (passed ? 'Good. ' : 'Let us practise. ') + 'Next: ' + task();
+      show(percent, [report(played), passed ? 'Good.' : 'Let us practise.'], 'Next: ' + task());
       waitForReader(pause);
     }
 
@@ -590,7 +597,7 @@
 
     // Space starts from anywhere in the window, but still presses the buttons that do something else.
     function isStartKey(event) {
-      var own = [close, ask, forget, understood, skip].concat(selects, Array.from(levelBox.children));
+      var own = [close, ask, forget, understood, skip, aside].concat(selects, Array.from(levelBox.children));
       return event.code === 'Space' && !own.includes(event.target);
     }
 
@@ -659,8 +666,9 @@
       return !!round && round.isDemo;
     }
 
-    onward.onclick = function () {
-      go.onclick();
+    aside.onclick = function () {
+      if (lesson) player.stop();
+      else showSetup();
       go.focus();
     };
 
