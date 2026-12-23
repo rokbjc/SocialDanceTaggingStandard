@@ -13,12 +13,19 @@ import yaml
 
 VOCAB = pathlib.Path(__file__).resolve().parent.parent / "data" / "vocabulary"
 GENRE_PAGES = VOCAB.parent / "genre-pages.yaml"
+LINE_UP_PAGES = VOCAB.parent / "line-up-pages.yaml"
 
 
 class GenrePage(NamedTuple):
     page: str
     title: str
     families: list[str]
+
+
+class LineUpPage(NamedTuple):
+    page: str
+    title: str
+    line_ups: list[str]
 
 
 def load(rel: str) -> dict:
@@ -56,19 +63,34 @@ def value_groups(dimension: str) -> list[tuple[str, list[dict]]]:
     return [(label, values) for label, values in groups if values]
 
 
+def _require_each_once(listed: list[str], expected: set[str], file: str) -> None:
+    twice = {name for name in listed if listed.count(name) > 1}
+    if wrong := twice | (set(listed) ^ expected):
+        sys.exit(f"{file}: unknown, missing or repeated: {', '.join(sorted(wrong))}")
+
+
 @functools.cache
 def genre_pages() -> list[GenrePage]:
     pages = [GenrePage(**entry) for entry in yaml.safe_load(GENRE_PAGES.read_text(encoding="utf-8"))]
-    listed = [family for page in pages for family in page.families]
-    used = {genre["family"] for genre in load("core/genre.yaml")["values"]}
-    if len(listed) != len(set(listed)) or set(listed) != used:
-        twice = {family for family in listed if listed.count(family) > 1}
-        sys.exit(f"{GENRE_PAGES.name}: unknown, missing or repeated: {', '.join(sorted(twice | (set(listed) ^ used)))}")
+    _require_each_once([family for page in pages for family in page.families],
+                       {genre["family"] for genre in load("core/genre.yaml")["values"]}, GENRE_PAGES.name)
     return pages
 
 
 def genre_page(genre: dict) -> GenrePage:
     return next(page for page in genre_pages() if genre["family"] in page.families)
+
+
+@functools.cache
+def line_up_pages() -> list[LineUpPage]:
+    pages = [LineUpPage(**entry) for entry in yaml.safe_load(LINE_UP_PAGES.read_text(encoding="utf-8"))["pages"]]
+    _require_each_once([line_up for page in pages for line_up in page.line_ups],
+                       {v["canonical"] for v in load("core/instrumentation.yaml")["values"]}, LINE_UP_PAGES.name)
+    return pages
+
+
+def line_up_page(line_up: dict) -> LineUpPage:
+    return next(page for page in line_up_pages() if line_up["canonical"] in page.line_ups)
 
 
 def value_page(dimension: str, value: dict) -> str:
@@ -79,12 +101,15 @@ def value_page(dimension: str, value: dict) -> str:
         return f"feels/{slug(value['canonical'])}.md"
     if dimension == "genre":
         return f"vocabulary/genre/{genre_page(value).page}.md#{slug(value['canonical'])}"
+    if dimension == "instrumentation":
+        return f"vocabulary/instrumentation/{line_up_page(value).page}.md#{slug(value['canonical'])}"
     return f"vocabulary/{dimension}.md#{slug(value['canonical'])}"
 
 
 def dimension_file(dimension: str) -> str:
     """The page of a dimension under vocabulary/. A menu section opens its page only when the file is an index."""
-    return f"{dimension}/index.md" if dimension in ("dances", "genre", "rhythmic_feel") else f"{dimension}.md"
+    with_index = ("dances", "genre", "instrumentation", "rhythmic_feel")
+    return f"{dimension}/index.md" if dimension in with_index else f"{dimension}.md"
 
 
 def pack_file(pack: str) -> str:

@@ -27,7 +27,7 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all eight generators and commit their
 output. `.github/workflows/ci.yml` regenerates and fails on `git diff`. Never hand-edit generated output:
-`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, `docs/javascripts/sdts-relations.json`,
+`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, `docs/audio/instruments/`, `docs/javascripts/sdts-relations.json`,
 the marked parts of `docs/README.md`,
 `conformance/vectors/validation/`,
 `schemas/sdvo.schema.json`, `dotnet/src/*/Generated/`.
@@ -43,6 +43,8 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `data/fields.yaml` | field registry: schema, bindings, field `status`, spec `version` |
 | `data/vocabulary/` | hand-maintained values: `core/` = music dimensions, `packs/<name>/` = dances of one family, `manifest.yaml` = index. Rules: `data/vocabulary/README.md` |
 | `data/genre-pages.yaml` | which families of genres share a page of the documentation; presentation only |
+| `docs/audio/instruments/` | the sounds of the rhythm player and their `index.json`, made by hand with `node scripts/rhythm-sounds.mts` (Node 24, ffmpeg, network) from CC0 recordings; not part of CI |
+| `data/line-up-pages.yaml` | which line-ups share a page of the documentation, and the videos of each with the reason for the choice; informative. Rules: the head of the file, `scripts/_line_ups.py` |
 | `data/dance-evenings.yaml` | at which kinds of event a dance is danced, with a source for each; informative. Rules: the head of the file |
 | `data/dance-contests.yaml` | how contests in a dance differ from a social evening, with a source for each; informative. Rules: the head of the file, `scripts/_contests.py` |
 | `data/origins.yaml` | how a dance or a genre came about, with sources; informative. Rules: the head of the file, `schemas/origins.schema.json`, `scripts/_origins.py` |

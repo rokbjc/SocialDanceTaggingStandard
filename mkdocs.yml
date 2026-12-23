@@ -30,6 +30,9 @@ not_in_nav: |
   /model/vocabulary/dances/west-coast-swing/index.md
   /model/vocabulary/dances/carolina-shag/index.md
 
+hooks:
+  - scripts/site_version.py
+
 # A page that was published and then renamed keeps its old address: old file -> new file.
 plugins:
   - search
@@ -204,7 +207,13 @@ nav:
       - Mood: model/vocabulary/mood.md
       - Song form: model/vocabulary/song_form.md
       - Instruments: model/vocabulary/instrument.md
-      - Line-ups: model/vocabulary/instrumentation.md
+      - Line-ups:
+          - model/vocabulary/instrumentation/index.md
+          - Solo & duo: model/vocabulary/instrumentation/solo-duo.md
+          - Jazz & swing: model/vocabulary/instrumentation/jazz-swing.md
+          - Blues, R&B & soul: model/vocabulary/instrumentation/blues-soul.md
+          - Country & rock: model/vocabulary/instrumentation/country-rock.md
+          - Voices, strings & electronic: model/vocabulary/instrumentation/voices-strings-electronic.md
       - How much is sung: model/vocabulary/vocality.md
       - Who sings: model/vocabulary/lead_vocal.md
       - Theme: model/vocabulary/theme.md

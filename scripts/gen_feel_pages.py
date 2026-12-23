@@ -16,8 +16,9 @@ from pathlib import Path
 
 import yaml
 from _relations import graph
+from _video import player
 from _vocabulary import dimension_file, is_current_dance, link, load, slug, value_page
-from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK, player
+from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK
 from gen_field_docs import ROOT, first_sentence
 
 OUT = ROOT / "docs" / "model" / "feels"
@@ -26,9 +27,10 @@ FEEL_PAGES = ROOT / "data" / "feel-pages.yaml"
 PAGE_KEYS = {"feel", "bpm", "beats_per_bar", "bars", "steps_per_beat", "about", "listen", "length", "unlike", "lanes",
              "record"}
 LANE_KEYS = {"name", "role", "voice", "key", "hits"}
-PITCHED_VOICES = {"bass", "piano", "guitar"}
-VOICES = PITCHED_VOICES | {"kick", "snare", "brush", "rim", "hat", "openhat", "ride", "shaker", "guiro", "cowbell",
-                           "clave", "woodblock", "clap", "tambourine", "bongo", "conga", "surdo", "tambora"}
+SOUNDS = json.loads((ROOT / "docs" / "audio" / "instruments" / "index.json").read_text(encoding="utf-8"))
+STRING_VOICES = {"guitar", "electricguitar", "banjo"}  # docs/javascripts/sdts-rhythm.js computes them
+PITCHED_VOICES = STRING_VOICES | {voice for voice, takes in SOUNDS.items() if "note" in takes[0]}
+VOICES = STRING_VOICES | SOUNDS.keys()
 STROKE = re.compile("[Xx]-*")
 
 NAME_WIDTH, GRID_WIDTH, LANE_HEIGHT, LANE_GAP, HEAD = 190, 560, 34, 6, 26

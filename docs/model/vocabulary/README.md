@@ -4,7 +4,7 @@ The normative value sets a track is tagged with (baseline `0.2.0-draft`). This i
 
 - **[Dances](dances/index.md)**, the dance packs (Swing, Blues, Tango, Ballroom, Street Latin, West Coast Swing, Carolina Shag, Disco, Country, Early): each dance with its tempo band, aliases, and typical genres.
 - **Music**, the values that describe a track itself:
-  [Genre](genre/index.md) · [Mood](mood.md) · [Rhythmic Feel](rhythmic_feel/index.md) · [Vocality](vocality.md) · [Lead Vocal](lead_vocal.md) · [Instrumentation](instrumentation.md) · [Instrument](instrument.md) · [Recording Context](recording_context.md) · [Recording Quality Era](recording_quality_era.md) · [Theme](theme.md) · [Song Form](song_form.md) · [Credit Role](credit_role.md)
+  [Genre](genre/index.md) · [Mood](mood.md) · [Rhythmic Feel](rhythmic_feel/index.md) · [Vocality](vocality.md) · [Lead Vocal](lead_vocal.md) · [Instrumentation](instrumentation/index.md) · [Instrument](instrument.md) · [Recording Context](recording_context.md) · [Recording Quality Era](recording_quality_era.md) · [Theme](theme.md) · [Song Form](song_form.md) · [Credit Role](credit_role.md)
 
 Deferred dance families (not yet built): Niche.
 

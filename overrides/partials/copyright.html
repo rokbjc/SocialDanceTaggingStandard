@@ -1,5 +1,6 @@
-{#- The partial of the theme with the line about counting visits (docs/visits.md) above it. -#}
+{#- The partial of the theme with the version (scripts/site_version.py) and the line about counting visits (docs/visits.md) above it. -#}
 <div class="md-copyright">
+  <div><a href="{{ 'standard/versioning/' | url }}">Standard {{ config.extra.standard_version }}</a> · Site updated {{ build_date_utc.day }} {{ build_date_utc.strftime('%B %Y') }}</div>
   {% if config.extra.visits.website_id %}
   <div>We count visits to see how this site is used, without cookies and never for advertising. <a href="{{ 'visits/' | url }}">What we count</a></div>
   {% endif %}

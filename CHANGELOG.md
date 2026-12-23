@@ -13,11 +13,18 @@ All notable changes are documented here. Format follows
   instrument, shows the connected tags, why they are connected and which one came from the other.
 - The site can count visits with Umami, without cookies. The page "What we count" says what is kept and has a button to opt out.
   It also counts moves in a graph, played rhythms and clicks on a video.
+- Every line-up has videos near its beginnings and of our time, with the reason why each one stands for it
+  (`data/line-up-pages.yaml`).
+- The footer of every page shows the version of the standard and the day of the last update of the site.
 
 ### Changed
+- The line-ups have five pages, one for each group, and an index by name and by size.
 - The menu has the parts Dances, Music and Fields, and every kind of music value stands directly under Music.
 - The genres have ten pages, one for each group, and an index by name and by dance (`data/genre-pages.yaml`). Old links to a
   genre still work.
+- The rhythm player plays recordings of real instruments from public-domain libraries (CC0, listed in
+  `scripts/rhythm-sounds.mts`). Guitars and banjo are computed as plucked strings, and Manouche Swing uses the low chord of
+  la pompe.
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
   page does. The descriptions are closed until the reader selects a name.
 - The page of a dance without a video asks dancers to suggest one, and "Help us get it right" says what a good video shows.

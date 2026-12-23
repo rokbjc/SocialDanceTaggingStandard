@@ -716,6 +716,7 @@
 }
 
 .sdts-graph__centre {
+  z-index: 1;
   max-width: 11rem;
   padding: 0.35rem 0.9rem;
   border-radius: 1.4rem;
@@ -765,6 +766,7 @@
 }
 
 .sdts-graph__relation {
+  z-index: 2;
   position: absolute;
   top: 0;
   left: 0;

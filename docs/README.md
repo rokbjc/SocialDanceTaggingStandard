@@ -85,7 +85,7 @@ An ordinary tag only says: Jazz
 
 **[Sound & ensemble](standard/fields/README.md#sound-and-ensemble)**
 
-- [Instrumentation](standard/fields/sdts/instrumentation.md "Balance big-band &#x27;meat&#x27; against small-combo texture and alternate ensemble size for variety.") <b>[Big Band](model/vocabulary/instrumentation.md#big-band "A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other, the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson&#x27;s arranging template.")</b>
+- [Instrumentation](standard/fields/sdts/instrumentation.md "Balance big-band &#x27;meat&#x27; against small-combo texture and alternate ensemble size for variety.") <b>[Big Band](model/vocabulary/instrumentation/jazz-swing.md#big-band "A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other, the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson&#x27;s arranging template.")</b>
 
 **[Recording character](standard/fields/README.md#recording-character)**
 
