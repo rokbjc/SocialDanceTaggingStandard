@@ -1003,6 +1003,56 @@
   display: flex;
 }
 
+.md-typeset .sdts-game__onward {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  color: #f2f3fa;
+  background: rgb(22 26 48 / 65%);
+  border: 0;
+  border-radius: 0.5rem;
+}
+
+.sdts-game--waiting .sdts-game__onward {
+  display: flex;
+}
+
+/* The words and the key sit in one pill that beats, so that the eye finds it. */
+.sdts-game__onward::before {
+  position: absolute;
+  content: "";
+  width: 14rem;
+  max-width: 90%;
+  height: 3.2rem;
+  border: 0.15rem solid #ff9d4d;
+  border-radius: 2rem;
+  animation: sdts-beckon 1s ease-in-out infinite;
+}
+
+.sdts-game__onward {
+  font-weight: 700;
+}
+
+.md-typeset .sdts-game__onward .sdts-key {
+  margin-left: 0.5rem;
+}
+
+@keyframes sdts-beckon {
+  50% {
+    opacity: 0.35;
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sdts-game__onward::before {
+    animation: none;
+  }
+}
+
 @media (hover: none) {
   .sdts-game__pad kbd {
     display: none;

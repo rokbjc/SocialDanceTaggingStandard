@@ -164,6 +164,7 @@
       return { lane: lane, fall: fall, said: said, pad: pad, name: add(pad, 'span') };
     });
     add(field, 'div', 'sdts-game__listen', '👂 Listen');   // covers the pads while the page shows how it goes
+    var onward = button(field, 'sdts-game__onward');   // lies over the track when a round or a level is over
     var go = button(dialog, 'md-button md-button--primary');
     keyed(go, '▶ Start', 'Space');
 
@@ -230,6 +231,7 @@
     }
 
     function showSetup() {
+      calm();
       mine.forEach(function (lane, i) {
         selects[i].value = rhythm.lanes.indexOf(lane);
         lanes[i].name.textContent = lane.name;
@@ -264,6 +266,16 @@
 
     function isHelp() {
       return dialog.classList.contains('sdts-game--help');
+    }
+
+    function invite(text) {
+      keyed(onward, '▶ ' + text, 'Space');
+      dialog.classList.add('sdts-game--waiting');
+    }
+
+    function calm() {
+      onward.textContent = '';
+      dialog.classList.remove('sdts-game--waiting');
     }
 
     function track(event, data) {
@@ -419,6 +431,7 @@
     function waitForReader(pause) {
       waiting = pause;
       keyed(go, '▶ Continue', 'Space');
+      invite('Continue');
       go.focus();
     }
 
@@ -442,6 +455,7 @@
       if (!played.taps) {
         player.stop();
         message.textContent = 'You did not tap. Press Space when you are ready.';
+        invite('Try again');
         return;
       }
       var percent = Math.round(share * 100) + '%. ';
@@ -482,6 +496,7 @@
         player.release();
         endLesson();
         if (next) keyed(go, '▶ ' + next.name + ' level', 'Space');
+        invite(next ? next.name + ' level' : 'Play again');
         done = { rounds: 0, seconds: 0 };
         return;
       }
@@ -491,6 +506,7 @@
     }
 
     function playRound() {
+      calm();
       player.begin(go, endLesson, function (me) {
         var step = GUIDE[lesson.guide], isDemo = !!step && !step.hands.length;
         lesson.score = lesson.combo = 0;   // Points are for one round, so that practising does not add them up.
@@ -597,6 +613,11 @@
     function isListening() {
       return !!round && round.isDemo;
     }
+
+    onward.onclick = function () {
+      go.onclick();
+      go.focus();
+    };
 
     go.onclick = function () {
       if (lesson && isListening()) {
