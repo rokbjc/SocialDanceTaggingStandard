@@ -73,6 +73,26 @@
   display: none;
 }
 
+/* The parts of the menu (Dances, Music, ...) stand out from the pages below them. A phone shows the menu one level at a time. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__list > .md-nav__item--section {
+    margin-top: 1rem;
+    padding-top: 0.6rem;
+    border-top: 0.05rem solid var(--md-default-fg-color--lighter);
+  }
+
+  .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link,
+  .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__container > .md-nav__link {
+    margin-top: 0;
+    color: var(--md-default-fg-color);
+    font-size: 0.9rem;
+  }
+
+  .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__container > a.md-nav__link:is(:hover, :focus) {
+    color: var(--md-accent-fg-color);
+  }
+}
+
 /* A tempo range: the text, and a bar from --from to --to on the scale of the column. */
 .sdts-range {
   display: inline-block;
