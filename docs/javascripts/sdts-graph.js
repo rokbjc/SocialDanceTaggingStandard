@@ -11,6 +11,7 @@
     'core rhythm': 5, origin: 4, group: 4, 'typical music': 3, 'typical rhythm': 3, 'typical form': 3, 'typical line-up': 3, 'not the same': 2, tempo: 1,
   };
   const HELP = 'Point at a tag to see how it is connected. Select it to move there. An arrow goes from a source to what came of it.';
+  const UNLIKE_HELP = ' The sign ≠ marks a similar rhythm that is not the same.';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   let request = null;
@@ -38,6 +39,10 @@
     if (text) made.textContent = text;
     parent.append(made);
     return made;
+  }
+
+  function isUnlike(why) {
+    return why.every(function (w) { return w.kind === 'not the same'; });
   }
 
   function neighbours(tag) {
@@ -78,10 +83,16 @@
     let items = [], lines = [], labels = [], relation = null, shown = null, frame = 0, isVisible = false;
 
     function addItem(tag, why, side, index, count, old) {
-      const el = element(box, 'button', 'sdts-graph__tag sdts-graph--' + tag.dimension + (why ? '' : ' sdts-graph__centre'), tag.name);
-      el.type = 'button';
+      const isLink = !why && tag !== own;
+      const el = element(box, isLink ? 'a' : 'button', 'sdts-graph__tag sdts-graph--' + tag.dimension + (why ? '' : ' sdts-graph__centre'), tag.name);
+      if (why && isUnlike(why)) {
+        el.classList.add('sdts-graph__unlike');
+        el.prepend('≠ ');
+      }
+      if (isLink) el.href = tag.url; else el.type = 'button';
       el.title = tag.name;
       if (!why && tag.facts) element(el, 'small', '', tag.facts);
+      if (isLink) element(el, 'small', 'sdts-graph__open', 'Open page →');
       const from = old.get(tag) || { x: box.clientWidth / 2, y: box.clientHeight / 2 };
       const item = { tag: tag, why: why, side: side, index: index, count: count, el: el, x: from.x, y: from.y, vx: 0, vy: 0, phase: index + count };
       items.push(item);
@@ -126,7 +137,7 @@
     function addLine(svg, a, b, why, isSide) {
       const path = svg.appendChild(document.createElementNS(SVG, 'path'));
       const origin = why.find(function (w) { return w.from; });
-      path.setAttribute('class', 'sdts-graph--' + b.tag.dimension + (isSide ? ' sdts-graph__side' : ''));
+      path.setAttribute('class', 'sdts-graph--' + b.tag.dimension + (isSide ? ' sdts-graph__side' : '') + (isUnlike(why) ? ' sdts-graph__unlike' : ''));
       // The arrow points at the end of the line, so a line starts at the source.
       const isTurned = origin && origin.from === b.tag;
       lines.push({ a: isTurned ? b : a, b: isTurned ? a : b, path: path, isSide: isSide, hasArrow: Boolean(origin) });
@@ -186,9 +197,9 @@
           i.ty = low + row * 44;
         } else if (isNarrow) {
           // A phone has no room beside the centre, so the tags stand above and below it.
-          const above = Math.ceil(i.count / 2), isAbove = i.index < above;
+          const above = Math.ceil(i.count / 2), isAbove = i.index < above, gap = Math.max(54, items[0].h / 2 + 22);
           i.tx = w / 2 + sign * edge;
-          i.ty = isAbove ? middle - 54 - (above - 1 - i.index) * 40 : middle + 54 + (i.index - above) * 40;
+          i.ty = isAbove ? middle - gap - (above - 1 - i.index) * 40 : middle + gap + (i.index - above) * 40;
         } else {
           // The closest tags stand in the inner column; the outer one is half a row lower, so lines pass between the tags.
           const inner = i.count > 3 ? Math.ceil(i.count / 2) : i.count, isInner = i.index < inner;
@@ -276,13 +287,12 @@
       const tag = items[0].tag;
       if (tag !== own) {
         const row = element(hint, 'div', '');
-        element(row, 'a', '', 'Read about ' + tag.name).href = tag.url;
-        row.append(' · ');
         const back = element(row, 'button', 'sdts-graph__back', 'Back to ' + own.name);
         back.type = 'button';
         back.onclick = function () { show(own); };
       }
-      element(hint, 'div', '', HELP);
+      const hasUnlike = items.some(function (i) { return i.why && isUnlike(i.why); });
+      element(hint, 'div', '', HELP + (hasUnlike ? UNLIKE_HELP : ''));
     }
 
     show(own);

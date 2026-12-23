@@ -685,6 +685,16 @@
   outline-offset: 1px;
 }
 
+.sdts-graph__box path.sdts-graph__unlike {
+  stroke-dasharray: 5 5;
+}
+
+.sdts-graph__unlike {
+  border: 1.5px dashed var(--c);
+  background: var(--md-code-bg-color);
+  color: var(--c);
+}
+
 .sdts-graph__centre {
   max-width: 11rem;
   padding: 0.35rem 0.9rem;
@@ -701,6 +711,16 @@
   font-size: 0.6rem;
   font-weight: 400;
   text-overflow: ellipsis;
+}
+
+.sdts-graph a.sdts-graph__centre {
+  color: var(--sdts-on);
+  cursor: pointer;
+}
+
+.sdts-graph__centre .sdts-graph__open {
+  font-weight: 700;
+  text-decoration: underline;
 }
 
 .sdts-graph__dim {
