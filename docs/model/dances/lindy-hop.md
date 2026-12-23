@@ -99,6 +99,25 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Draw** | drawn by lot | a social dance contest | the event | 150–210 |
+| **Strictly** | your own | spontaneous; prepared sequences are not forbidden | the event | 170–230 |
+| **NORMAlizer** | your own | aerials and acrobatics are welcome | the event | 220–260 |
+| **Classic** | your own | a routine without aerials | the couple |  |
+
+For comparison, the music of a social evening is mostly at 120–200 BPM.
+
+- In Strictly the judges may use any criteria they want, so there is no list of points to dance for.
+
+**Rules of one event:** [International Lindy Hop Championships](https://ilhc.com/competitions/)
+
+**No rules, a description:** [J. S. Almonte: Speaking Strictly Lindy Hop](https://www.jsalmonteproductions.com/wanderingandpondering/2026/6/23/speaking-strictly-lindy-hop)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Lindy Hop` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Lindy`. See it in the [list of dances](../../model/vocabulary/dances/swing/index.md#dance-lindy-hop).

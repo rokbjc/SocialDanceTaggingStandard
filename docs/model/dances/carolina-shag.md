@@ -91,6 +91,21 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Strictly Shag** | your own | social shag, no lifts | the rules do not say |  |
+| **Classic and Showcase** | your own | a routine; only Showcase has lifts | the couple |  |
+
+For comparison, the music of a social evening is mostly at 110–130 BPM.
+
+**Rules of a federation:** [NASDE, rules for Classic and Showcase](https://nasde.net/nasde-rules/)
+
+**Rules of one event:** [The Open Swing Dance Championships 2025](https://theopenswing.com/wp-content/uploads/2025/08/The-Open-Rules-V8-07.31.2025.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Carolina Shag` in the field [Dance](../../standard/fields/sdts/dance.md). See it in the [list of dances](../../model/vocabulary/dances/carolina-shag/index.md#dance-carolina-shag).

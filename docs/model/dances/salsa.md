@@ -92,6 +92,24 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Just Dance** | as a couple | lead and follow, no lifts or tricks | the event |  |
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it salsa | the couple |  |
+| **Salsa couples** | your own | rounds of a minute and a half | the organiser; in the final it may be the couple | 200–208 |
+
+For comparison, the music of a social evening is mostly at 160–220 BPM.
+
+- At Euroson Latino the professionals also dance to a live orchestra and hear the song for the first time on stage.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/) · [Euroson Latino 2026](https://eurosonlatino.com.mx/en/reglas)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Salsa` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Salsa (LA)` or `Salsa (Cuban)` or `Salsa On1` or `Salsa On2`. See it in the [list of dances](../../model/vocabulary/dances/street-latin/index.md#dance-salsa).

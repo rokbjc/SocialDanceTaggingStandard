@@ -99,6 +99,21 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Mix &amp; Match** | changes during the first round | judged one by one at first | the event, many tempos and styles |  |
+| **Strictly** | your own | all couples together, then battles | the event, many tempos and styles |  |
+
+For comparison, the music of a social evening is mostly at 60–120 BPM.
+
+- Blues Muse asks its judges to look first for the look of blues, such as an athletic posture, grounded movement and a pulse, then for partnership and for an answer to the music.
+
+**Rules of one event:** [Blues Fever](https://www.bluesfever.eu/competitions/) · [Blues Muse](https://www.bluesmuse.dance/competitions)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Blues` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Blues Dancing`. See it in the [list of dances](../../model/vocabulary/dances/blues/index.md#dance-blues).

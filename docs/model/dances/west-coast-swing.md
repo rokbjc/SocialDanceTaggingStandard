@@ -93,6 +93,27 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Jack &amp; Jill** | drawn by lot | social skills, lead and follow; lifts only for Champions | the DJ |  |
+| **Strictly Swing** | your own | the social side of the dance, no lifts | the DJ, at random and not announced |  |
+| **Classic** | your own | a routine, one foot always on the floor | the couple |  |
+| **Showcase** | your own | a routine with at least three lifts | the couple |  |
+| **Couples, slow dance** | your own | every couple dances a slow and a fast dance | the organiser | 88–100 |
+| **Couples, fast dance** | your own | every couple dances a slow and a fast dance | the organiser | 104–124 |
+
+For comparison, the music of a social evening is mostly at 80–130 BPM.
+
+- In a Jack &amp; Jill final the event may offer a choice of music, for example slow blues or fast contemporary.
+
+**Rules of a federation:** [NASDE, rules for Classic and Showcase](https://nasde.net/nasde-rules/) · [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf) · [World Swing Dance Council, rules for registered events 2026](https://www.worldsdc.com/wp-content/uploads/2026/03/Revised-WSDC-Registry-Event-Rules-Updated-Jan172026-V2026.1B.pdf)
+
+**Rules of one event:** [The Open Swing Dance Championships 2025](https://theopenswing.com/wp-content/uploads/2025/08/The-Open-Rules-V8-07.31.2025.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `West Coast Swing` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Westie`. See it in the [list of dances](../../model/vocabulary/dances/west-coast-swing/index.md#dance-west-coast-swing).

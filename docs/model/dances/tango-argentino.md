@@ -99,6 +99,21 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Tango de Pista** | your own | improvised, in the embrace, with the line of dance; no jumps | the organiser, three pieces |  |
+| **Tango Escenario** | your own | a stage routine; the embrace may open | the couple, up to four minutes |  |
+
+For comparison, the music of a social evening is mostly at 110–140 BPM.
+
+- The rules of Tango de Pista call it a social dance and ask the couples to move as on a social floor.
+
+**Rules of one event:** [Tango Buenos Aires World Dance Championship 2026](https://tangoba.org/wp-content/uploads/2026/07/TANGO-BUENOS-AIRES-WORLD-DANCE-CHAMPIONSHIP-2026-RULES-AND-REGULATIONS.docx-1.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Tango (Argentino)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Argentine Tango` or `Tango de Salón` or `Tango Salón` or `Tango`. See it in the [list of dances](../../model/vocabulary/dances/tango/index.md#dance-tango-argentino).

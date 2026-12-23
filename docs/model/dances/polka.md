@@ -83,6 +83,18 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic, country** | your own | no lifts, no jumps | the DJ, not announced | 106–120 |
+
+For comparison, the music of a social evening is mostly at 105–125 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Polka` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Country Polka` or `Western Polka`. See it in the [list of dances](../../model/vocabulary/dances/early/index.md#dance-polka).

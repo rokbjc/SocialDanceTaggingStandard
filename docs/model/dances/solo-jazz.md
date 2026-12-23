@@ -86,6 +86,18 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Jazz** | none | solo | the event | 170–230 |
+
+For comparison, the music of a social evening is mostly at 120–200 BPM, by our own estimate.
+
+**Rules of one event:** [International Lindy Hop Championships](https://ilhc.com/competitions/)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Solo Jazz` in the field [Dance](../../standard/fields/sdts/dance.md). See it in the [list of dances](../../model/vocabulary/dances/swing/index.md#dance-solo-jazz).

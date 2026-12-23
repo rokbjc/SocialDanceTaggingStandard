@@ -86,6 +86,18 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced | 168–192 |
+
+For comparison, the music of a social evening is mostly at 160–190 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Country Two-Step` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Texas Two-Step` or `Texas Two Step` or `Two-Step` or `Two Step` or `Progressive Two-Step` or `Country Western Two-Step`. See it in the [list of dances](../../model/vocabulary/dances/country/index.md#dance-country-two-step).

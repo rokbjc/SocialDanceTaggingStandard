@@ -96,6 +96,18 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it cha-cha | the couple |  |
+
+For comparison, the music of a social evening is mostly at 110–130 BPM.
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Cha-Cha-Cha` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Cha Cha` or `Cha-Cha` or `ChaChaCha` or `Cha-Cha-Chá` or `Chachachá` or `Cuban Cha-Cha-Chá` or `Latin Cha Cha`. See it in the [list of dances](../../model/vocabulary/dances/street-latin/index.md#dance-cha-cha-cha).

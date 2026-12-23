@@ -90,6 +90,18 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine in the style of the dance | the organiser | 200–208 |
+
+For comparison, the music of a social evening is mostly at 180–220 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Quickstep` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Quick Step`. See it in the [list of dances](../../model/vocabulary/dances/ballroom/index.md#dance-quickstep).

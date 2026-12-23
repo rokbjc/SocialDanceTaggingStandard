@@ -6,6 +6,10 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- The page "Social dancing and contests" compares the partner, the dancing, the music and the tempo of both, with links to the
+  rules. Every dance with a source has a part "In contests" (`data/dance-contests.yaml`).
+
 ### Changed
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
   page does. The descriptions are closed until the reader selects a name.

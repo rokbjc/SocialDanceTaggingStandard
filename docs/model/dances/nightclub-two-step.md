@@ -71,6 +71,20 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced |  |
+
+For comparison, the music of a social evening is mostly at 75–90 BPM.
+
+- The rules give 54 to 60 BPM, which seems to be counted in another way than the social tempo, so the two cannot be compared.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Nightclub Two-Step` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Nightclub Two Step` or `Night Club Two-Step` or `NC2S` or `California Two-Step` or `Disco Two-Step` or `Club Two-Step` or `Nightclub`. See it in the [list of dances](../../model/vocabulary/dances/country/index.md#dance-nightclub-two-step).

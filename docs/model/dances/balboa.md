@@ -86,6 +86,24 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Mixed Couples** | drawn by lot for each round | judged as a couple in the final | the DJ |  |
+| **Classic** | your own | partnering and musicality, and the energy of Bal-Swing | the event; the Open final has a live band |  |
+| **Pure Balboa Classic** | your own | closed position | the DJ |  |
+| **Invitational Mixed Couples** | drawn by lot | one couple at a time | drawn from songs that the dancers sent in | 190–250 |
+
+For comparison, the music of a social evening is mostly at 160–220 BPM.
+
+- The dancers of the Invitational may also send in a slow song, which the event counts at 80 to 100 BPM.
+- In Pure Balboa the judges use their own criteria.
+
+**Rules of one event:** [California Balboa Classic](https://calbalclassic.com/2025-competitions/)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Balboa` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `BLB`. See it in the [list of dances](../../model/vocabulary/dances/swing/index.md#dance-balboa).

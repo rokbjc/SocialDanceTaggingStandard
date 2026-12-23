@@ -352,7 +352,7 @@
   }
 
   /* The genre tables keep the name, the era, the tempo and how much the genre is danced. */
-  .md-typeset table:has(.sdts-range) :is(th, td):is(:nth-child(2), :nth-child(5)) {
+  .md-typeset:has(> #descriptions) table:has(.sdts-range) :is(th, td):is(:nth-child(2), :nth-child(5)) {
     display: none;
   }
 

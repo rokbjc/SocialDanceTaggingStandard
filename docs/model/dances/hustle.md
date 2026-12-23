@@ -96,6 +96,18 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Jack &amp; Jill** | by lot, a new one every 90 seconds | improvised | the event, at random | 105–125 |
+
+For comparison, the music of a social evening is mostly at 100–130 BPM.
+
+**Rules of one event:** [Share the Vibe, Hustle Prague](https://www.sharethevibe.cz/jack-and-jill)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Hustle` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `New York Hustle` or `Latin Hustle` or `3-Count Hustle`. See it in the [list of dances](../../model/vocabulary/dances/disco/index.md#dance-hustle).

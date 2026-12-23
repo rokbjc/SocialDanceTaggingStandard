@@ -14,7 +14,7 @@ python scripts/validate_data.py                  # data/ against schemas/ + voca
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/ + docs/images/scales/ + docs/images/one-field.svg
 python scripts/gen_vocab_docs.py                 # data/vocabulary/ + origins.yaml -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
 python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
-python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + dance-evenings.yaml + origins.yaml + example tracks + vocabulary -> docs/model/dances/
+python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + dance-evenings.yaml + dance-contests.yaml + origins.yaml + example tracks + vocabulary -> docs/model/dances/ + docs/model/social-and-contests.md (marked parts)
 python scripts/gen_feel_pages.py                # data/feel-pages.yaml + vocabulary -> docs/model/feels/ + docs/images/feels/
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
@@ -42,6 +42,7 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `data/fields.yaml` | field registry: schema, bindings, field `status`, spec `version` |
 | `data/vocabulary/` | hand-maintained values: `core/` = music dimensions, `packs/<name>/` = dances of one family, `manifest.yaml` = index. Rules: `data/vocabulary/README.md` |
 | `data/dance-evenings.yaml` | at which kinds of event a dance is danced, with a source for each; informative. Rules: the head of the file |
+| `data/dance-contests.yaml` | how contests in a dance differ from a social evening, with a source for each; informative. Rules: the head of the file, `scripts/_contests.py` |
 | `data/origins.yaml` | how a dance or a genre came about, with sources; informative. Rules: the head of the file, `schemas/origins.schema.json`, `scripts/_origins.py` |
 | `docs/standard/spec.md` | the spec; normative rules are in §Conformance |
 | `requirements/` | `standard.md` (STD-*), `library.md` (LIB-* and the public-release checklist) |

@@ -79,6 +79,18 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced | 102–116 |
+
+For comparison, the music of a social evening is mostly at 100–115 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Country Cha-Cha` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Country Cha Cha` or `Western Cha-Cha` or `Western Cha Cha` or `C&W Cha-Cha`. See it in the [list of dances](../../model/vocabulary/dances/country/index.md#dance-country-cha-cha).

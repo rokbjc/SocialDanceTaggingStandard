@@ -581,25 +581,21 @@ DESCRIPTIONS = "Descriptions"
 BPM_SCALE = (40, 320)
 
 
-def tempo_bar(v: dict) -> str:
+def tempo_bar(low: int, high: int, where: str) -> str:
     """The BPM range as text, with the bar positions for the site's style sheet."""
-    text = col_cell(v, "bpm_range")
-    if not text:
-        return ""
-    low, high = v["bpm_range"]
     scale_low, scale_high = BPM_SCALE
     if not scale_low <= low <= high <= scale_high:
-        sys.exit(f"genre {v['id']}: bpm_range {low}-{high} is outside the scale {scale_low}-{scale_high}")
+        sys.exit(f"{where}: the tempo {low}-{high} is outside the scale {scale_low}-{scale_high}")
 
     def percent(bpm: int) -> int:
         return round(100 * (bpm - scale_low) / (scale_high - scale_low))
 
-    return f'<span class="sdts-range" style="--from:{percent(low)}%;--to:{percent(high)}%">{text}</span>'
+    return f'<span class="sdts-range" style="--from:{percent(low)}%;--to:{percent(high)}%">{low}–{high}</span>'
 
 
 def overview_cell(v: dict, dim: str, key: str) -> str:
     if key == "bpm_range":
-        return tempo_bar(v)
+        return tempo_bar(*v[key], f"{dim} {v['id']}") if v.get(key) else ""
     if key == "page":
         return f"[🔊 Listen](../{value_page(dim, v)})"
     return col_cell(v, key)

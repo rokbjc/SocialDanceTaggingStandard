@@ -87,6 +87,16 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine in the style of the dance | the organiser | 112–120 |
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Slow Foxtrot` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Foxtrot (International)` or `Slow Fox`. See it in the [list of dances](../../model/vocabulary/dances/ballroom/index.md#dance-slow-foxtrot).

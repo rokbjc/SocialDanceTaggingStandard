@@ -91,6 +91,18 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Merengue couples** | your own | rounds of a minute and a half | the organiser; in the final it may be the couple | 120–136 |
+
+For comparison, the music of a social evening is mostly at 120–160 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Merengue` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Merengue (social)`. See it in the [list of dances](../../model/vocabulary/dances/street-latin/index.md#dance-merengue).

@@ -73,6 +73,18 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced | 84–90 |
+
+For comparison, the music of a social evening is mostly at 85–100 BPM, by our own estimate.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Country Waltz` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Western Waltz` or `Country Western Waltz` or `C&W Waltz` or `Cowboy Waltz`. See it in the [list of dances](../../model/vocabulary/dances/country/index.md#dance-country-waltz).

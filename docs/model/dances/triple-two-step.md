@@ -71,6 +71,20 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced |  |
+
+For comparison, the music of a social evening is mostly at 150–170 BPM, by our own estimate.
+
+- The rules give 76 to 84 BPM. That seems to count every second beat, so it would be 152 to 168 in full count.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Triple Two-Step` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Triple Two` or `Double Two-Step` or `Triple 2-Step`. See it in the [list of dances](../../model/vocabulary/dances/country/index.md#dance-triple-two-step).

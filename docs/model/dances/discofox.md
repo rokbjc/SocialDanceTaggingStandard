@@ -98,6 +98,20 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Fast dance** | your own | technique and improvisation | the organiser | 120–140 |
+| **Slow dance** | your own | technique and improvisation | the organiser | 80–96 |
+| **Show, final** | your own | a show | it may be the couple |  |
+
+For comparison, the music of a social evening is mostly at 110–130 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Discofox` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Disco Fox` or `Disco-Fox`. See it in the [list of dances](../../model/vocabulary/dances/disco/index.md#dance-discofox).

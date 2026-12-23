@@ -85,6 +85,21 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Fast round, main class** | your own | technique, figures and a spontaneous answer to the music | a list that the federation approved | 200–204 |
+| **Slow round** | your own | technique, figures and a spontaneous answer to the music | a list that the federation approved | 108–120 |
+
+For comparison, the music of a social evening is mostly at 120–180 BPM, by our own estimate.
+
+- The federation counts bars per minute: its 50 is 200 beats per minute.
+
+**Rules of a federation:** [World Rock'n'Roll Confederation, Boogie Woogie regulation](https://www.wrrc.org/documents/bw/TR_0007_12_BW_Regulation.pdf) · [World Rock'n'Roll Confederation, music guidelines](https://www.wrrc.org/documents/general/TR_0010_10_Music_Guidelines_for_BW_&_RR_competitions.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Boogie Woogie` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Boogie` or `Boogie Woogie Dance`. See it in the [list of dances](../../model/vocabulary/dances/swing/index.md#dance-boogie-woogie).

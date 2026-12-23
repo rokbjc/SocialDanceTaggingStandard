@@ -79,6 +79,18 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it zouk | the couple |  |
+
+For comparison, the music of a social evening is mostly at 70–100 BPM.
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Zouk` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Brazilian Zouk` or `Lambada-Zouk`. See it in the [list of dances](../../model/vocabulary/dances/street-latin/index.md#dance-zouk).

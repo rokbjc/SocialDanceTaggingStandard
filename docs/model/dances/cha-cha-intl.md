@@ -91,6 +91,18 @@ Recordings that show what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 120–128 |
+
+For comparison, the music of a social evening is mostly at 112–128 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Cha-Cha (Intl)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Cha-Cha-Cha (Ballroom)` or `International Cha-Cha-Cha` or `International Cha Cha` or `Ballroom Cha-Cha-Cha` or `Ballroom Cha Cha`. See it in the [list of dances](../../model/vocabulary/dances/ballroom/index.md#dance-cha-cha-intl).

@@ -88,6 +88,18 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Tango Salon, Vals** | your own | improvised, with the line of dance | the great tango orchestras | 186–216 |
+
+For comparison, the music of a social evening is mostly at 180–240 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Vals` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Tango Waltz` or `Vals Cruzado`. See it in the [list of dances](../../model/vocabulary/dances/tango/index.md#dance-vals).

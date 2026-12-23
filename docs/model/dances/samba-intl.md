@@ -87,6 +87,18 @@ A recording that shows what dancers look for:
 </figure>
 </div>
 
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 100–104 |
+
+- The band of the standard, 96 to 104 BPM, is wider than these rules.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
+
 ## In the tag
 
 Write `Samba (Intl)` in the field [Dance](../../standard/fields/sdts/dance.md). Programs also understand `Samba (Ballroom)` or `International Samba` or `Ballroom Samba`. See it in the [list of dances](../../model/vocabulary/dances/ballroom/index.md#dance-samba-intl).
