@@ -1,7 +1,8 @@
 # What we count
 
-We want to know which pages help people, so we count visits with [Umami](https://github.com/umami-software/umami), an
-open-source tool on our own server. The connection to it goes through Cloudflare.
+We count visits only to see how this site is used and which pages help people. We do it with
+[Umami](https://github.com/umami-software/umami), an open-source tool on our own server. The connection to it goes through
+Cloudflare.
 
 ## We keep
 
@@ -10,13 +11,15 @@ open-source tool on our own server. The connection to it goes through Cloudflare
 - your browser, system, type of device, screen size and language
 - which tag you move to, or open, in a graph
 
-Our server uses your IP address to tell one visit from another, but does not keep it in the statistics.
+To tell one visitor from another, our server makes a mark from your IP address and your browser. The mark changes every month.
+The IP address itself is not in the statistics.
 
 ## We do not
 
-- set cookies
+- use cookies, for statistics or for anything else
 - keep the words you search for on this site
-- show advertising, or give the statistics to anyone
+- record your screen, your mouse or what you type
+- show advertising, use the statistics for it, or give them to anyone
 
 ## You do not want to be counted?
 

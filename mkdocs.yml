@@ -47,7 +47,7 @@ extra:
   # Counting visits with Umami. Without a website id the site neither counts nor shows the line about it in the footer.
   visits:
     script: https://umm.rokstep.eu/script.js
-    website_id: ""
+    website_id: 31ad6b6a-5665-4405-bd8c-2febf6d11b2e
     domain: rokbjc.github.io
 
 nav:
