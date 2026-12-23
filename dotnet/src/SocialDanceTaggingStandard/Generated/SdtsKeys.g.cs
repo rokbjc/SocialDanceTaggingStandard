@@ -62,8 +62,14 @@ public static class SdtsKeys
     public static readonly TagKey Danceability = new("SDTS_DANCEABILITY");
     /// <summary><c>SDTS_RECORDING_ORIGIN</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingOrigin"/> field (Recording Origin).</summary>
     public static readonly TagKey RecordingOrigin = new("SDTS_RECORDING_ORIGIN");
+    /// <summary><c>SDTS_AI_INVOLVEMENT</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.AiInvolvement"/> field (AI Involvement).</summary>
+    public static readonly TagKey AiInvolvement = new("SDTS_AI_INVOLVEMENT");
+    /// <summary><c>SDTS_RELATION_TO_ORIGINAL</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.RelationToOriginal"/> field (Relation to Original).</summary>
+    public static readonly TagKey RelationToOriginal = new("SDTS_RELATION_TO_ORIGINAL");
     /// <summary><c>SDTS_ORIGINAL_TITLE</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalTitle"/> field (Original Title).</summary>
     public static readonly TagKey OriginalTitle = new("SDTS_ORIGINAL_TITLE");
+    /// <summary><c>SDTS_MATRIX_NUMBER</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.MatrixNumber"/> field (Matrix and Take).</summary>
+    public static readonly TagKey MatrixNumber = new("SDTS_MATRIX_NUMBER");
     /// <summary><c>SDTS_ARTIST_COUNTRY</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.ArtistCountry"/> field (Artist Country).</summary>
     public static readonly TagKey ArtistCountry = new("SDTS_ARTIST_COUNTRY");
     /// <summary><c>SDTS_REGIONS</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Regions"/> field (Regions).</summary>

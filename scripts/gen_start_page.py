@@ -50,7 +50,8 @@ OVERVIEW_ORDER = (
     "theme routine "
     "song_form intro_duration ending_type playback_start playback_stop fade_out_duration outro_duration "
     "fade_in_duration regions "
-    "artist_country lyric_language recording_origin recording_quality_era recording_context original_title "
+    "artist_country lyric_language recording_origin recording_quality_era recording_context "
+    "relation_to_original original_title matrix_number ai_involvement "
     "rating confirmation_gates sdts_version").split()
 
 

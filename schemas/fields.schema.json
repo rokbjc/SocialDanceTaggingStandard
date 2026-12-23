@@ -34,7 +34,7 @@
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
         "display_name": { "type": "string", "minLength": 1 },
-        "frame": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{3}$" },
+        "frame": { "type": "string", "pattern": "^([A-Z][A-Z0-9]{3}|TXXX:(?!SDTS_).+)$", "description": "The ID3 frame, or TXXX: and the description of a user text frame that other programs already use." },
         "vorbis": { "type": "string", "minLength": 1 },
         "mp4": { "type": "string", "minLength": 4 },
         "read_aliases": {

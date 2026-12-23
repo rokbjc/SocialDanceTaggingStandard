@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.3.0-draft",
+  "suite_version": "0.4.0-draft",
   "doc": "../../../docs/standard/spec.md",
   "description": "Which group a song belongs to for one dance, by data/vocabulary/selection_rules.yaml (spec: Selection rules). 'dance' is the id of the dance that is looked for; 'tags' holds the fields of the song by field id, 'confirmed_gates' the fields a person confirmed. 'group' is the result; 'tempo' the band of the dance that holds the BPM (comfort, wide or null); 'helps' the fields of 'helps' that say yes. The data in data/vocabulary/ decides the answers, so a changed band, genre list or anchor may change a case.",
   "cases": [

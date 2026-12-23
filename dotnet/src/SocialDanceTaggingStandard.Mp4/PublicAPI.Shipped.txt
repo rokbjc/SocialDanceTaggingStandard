@@ -109,6 +109,7 @@ static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Label -> SocialDanceTagg
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.LyricLanguage -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Lyricist -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.Mood -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
+static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.MusicbrainzWorkId -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalAlbum -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalAlbumReadAliases -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Mp4.Mp4FreeformName>!
 static readonly SocialDanceTaggingStandard.Mp4.Mp4Atoms.OriginalArtist -> SocialDanceTaggingStandard.Mp4.Mp4FreeformName

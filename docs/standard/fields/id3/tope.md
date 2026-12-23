@@ -2,7 +2,7 @@
 
 `ID3 standard frame` · Standard music frames · origin: **ID3 standard**
 
-> Fill on a Cover (a distinct interpretation) or a Tribute (an imitation aiming to sound like the original).
+> Fill on a cover, also when it imitates the original.
 
 | | |
 |---|---|
@@ -10,14 +10,14 @@
 | **Concept** | Original Artist |
 | **Origin** | ID3 standard (pass-through; SDTS does not redefine it) |
 
-The ORIGINAL performer(s) of the work, used when this recording is a cover or a tribute. Pairs with the Cover/Tribute object-state: TPE1 = this version's performer, TOPE = who originally did it.
+The ORIGINAL performer(s) of the work, used when this recording is a cover. Pairs with `relation_to_original` = cover: TPE1 = this version's performer, TOPE = who originally did it.
 
-**When to use.** Fill on a Cover (a distinct interpretation) or a Tribute (an imitation aiming to sound like the original). Leave EMPTY on an original-era recording: don't mirror TPE1. It is the original PERFORMER, not the composer (TCOM).
+**When to use.** Fill on a cover, also when it imitates the original. Leave EMPTY on the original and on a re-recording by the same performer: don't mirror TPE1. It is the original PERFORMER, not the composer (TCOM).
 
 **Examples (valid).** `Louis Prima` · `Benny Goodman Orchestra`
 
 **Invalid (don't do this).**
-- mirroring TPE1 on an original-era recording: leave TOPE empty unless it's a cover/tribute
+- mirroring TPE1 on the original recording of the work: leave TOPE empty unless it's a cover
 - the composer: TOPE is the original PERFORMER (composer is TCOM)
 
 ---

@@ -66,8 +66,14 @@ public partial class SdtsRecord
     public int? Danceability { get => GetInt(SdtsKeys.Danceability); set => SetInt(SdtsKeys.Danceability, value); }
     /// <summary>Recording Origin, single-value SDTS_* string field.</summary>
     public string? RecordingOrigin { get => GetScalar(SdtsKeys.RecordingOrigin); set => SetScalar(SdtsKeys.RecordingOrigin, value); }
+    /// <summary>AI Involvement, single-value SDTS_* string field.</summary>
+    public string? AiInvolvement { get => GetScalar(SdtsKeys.AiInvolvement); set => SetScalar(SdtsKeys.AiInvolvement, value); }
+    /// <summary>Relation to Original, single-value SDTS_* string field.</summary>
+    public string? RelationToOriginal { get => GetScalar(SdtsKeys.RelationToOriginal); set => SetScalar(SdtsKeys.RelationToOriginal, value); }
     /// <summary>Original Title, single-value SDTS_* string field.</summary>
     public string? OriginalTitle { get => GetScalar(SdtsKeys.OriginalTitle); set => SetScalar(SdtsKeys.OriginalTitle, value); }
+    /// <summary>Matrix and Take, single-value SDTS_* string field.</summary>
+    public string? MatrixNumber { get => GetScalar(SdtsKeys.MatrixNumber); set => SetScalar(SdtsKeys.MatrixNumber, value); }
     /// <summary>Artist Country, multi-value SDTS_* field ("; "-joined).</summary>
     public IReadOnlyList<string> ArtistCountries { get => GetMulti(SdtsKeys.ArtistCountry); set => SetDistinct(SdtsKeys.ArtistCountry, value); }
 
@@ -101,7 +107,10 @@ public partial class SdtsRecord
         [FieldIds.Routine] = SdtsKeys.Routine,
         [FieldIds.Danceability] = SdtsKeys.Danceability,
         [FieldIds.RecordingOrigin] = SdtsKeys.RecordingOrigin,
+        [FieldIds.AiInvolvement] = SdtsKeys.AiInvolvement,
+        [FieldIds.RelationToOriginal] = SdtsKeys.RelationToOriginal,
         [FieldIds.OriginalTitle] = SdtsKeys.OriginalTitle,
+        [FieldIds.MatrixNumber] = SdtsKeys.MatrixNumber,
         [FieldIds.ArtistCountry] = SdtsKeys.ArtistCountry,
         [FieldIds.Regions] = SdtsKeys.Regions,
         }.ToFrozenDictionary();

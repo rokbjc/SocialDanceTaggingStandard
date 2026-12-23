@@ -42,6 +42,8 @@ public static class Mp4Atoms
     public static readonly Mp4FreeformName Label = new("LABEL");
     /// <summary><c>----:com.apple.iTunes:ISRC</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.Isrc"/> field.</summary>
     public static readonly Mp4FreeformName Isrc = new("ISRC");
+    /// <summary><c>----:com.apple.iTunes:MusicBrainz Work Id</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.MusicbrainzWorkId"/> field.</summary>
+    public static readonly Mp4FreeformName MusicbrainzWorkId = new("MusicBrainz Work Id");
     /// <summary><c>----:com.apple.iTunes:ORIGINAL ARTIST</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalArtist"/> field.</summary>
     public static readonly Mp4FreeformName OriginalArtist = new("ORIGINAL ARTIST");
     /// <summary><c>----:com.apple.iTunes:ORIGINAL ALBUM</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalAlbum"/> field.</summary>

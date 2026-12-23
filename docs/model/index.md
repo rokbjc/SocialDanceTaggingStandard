@@ -41,3 +41,5 @@ flowchart LR
 - **[Vocabulary](vocabulary/README.md)**: every dance with its tempo band, the mood grid, the genres.
 - **[Field reference](../standard/fields/README.md)**: one page per field (meaning, values, examples).
 - **[Usage scenarios](../standard/usage-scenarios.md)**: for developers, how the tags are stored, synced, and validated.
+
+From the writer to the first record, the covers and the CD, and which tags follow it: [A song through time](song-through-time.md).

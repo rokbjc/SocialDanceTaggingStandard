@@ -220,6 +220,8 @@ def emit_id3_frames(fields, std_frames, std_fields) -> int:
     # The ID3 home of every standard-library field (data/fields.yaml `standard_fields`), e.g. TKEY and TDRC.
     std_field_by_frame: dict[str, dict] = {}
     for sf in std_fields:
+        if sf["frame"].startswith(USER_TEXT_PREFIX):
+            continue  # a user text frame has no frame id of its own
         tok = str(sf.get("frame", "")).split()
         if tok:
             std_field_by_frame.setdefault(tok[0], sf)
@@ -328,6 +330,9 @@ def emit_sdts_keys(fields: list[dict]) -> int:
     return len(rows)
 
 
+USER_TEXT_FRAME = "TXXX"
+USER_TEXT_PREFIX = f"{USER_TEXT_FRAME}:"
+
 FORMATS = (("Id3v2", "id3"), ("Mp4", "mp4"), ("VorbisComment", "vorbis"))
 
 
@@ -336,6 +341,8 @@ def _native_source(fmt: str, home: str, popm_owner: str) -> str:
     if fmt == "Id3v2":
         if home == "POPM":
             return f"SourceKey.Id3Frame({cs_string(home)}, DefaultRatingOwner)"
+        if home.startswith(USER_TEXT_PREFIX):
+            return f"SourceKey.Id3Frame({cs_string(USER_TEXT_FRAME)}, {cs_string(home[len(USER_TEXT_PREFIX):])})"
         return f"SourceKey.Id3Frame({cs_string(home)})"
     if fmt == "Mp4":
         if home.startswith(MP4_FREEFORM_PREFIX):

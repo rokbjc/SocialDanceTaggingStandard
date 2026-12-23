@@ -4,7 +4,7 @@ title: "Social-Dance Tagging Standard"
 abstract: >-
   A format-neutral taxonomy and per-track tag fields for social/partner-dance DJ libraries,
   with an ID3v2.4 binding, conformance vectors and a .NET reference implementation.
-version: 0.3.0-draft
+version: 0.4.0-draft
 authors:
   - name: "rokbjc"
 license:

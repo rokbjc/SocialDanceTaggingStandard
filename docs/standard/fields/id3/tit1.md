@@ -12,7 +12,7 @@
 
 Reused for the legacy `workflow_tags` bag, multi-value markers across analytic / personal / recording-meta / classifier-meta / object-state.
 
-**When to use.** Frozen pass-through only. NOT a portable SDTS field: being decomposed (Medley→song_form, Cover/Tribute→recording_origin, recording-meta→quality flags; Canonical/Duplicate + personal/triage markers stay non-portable), pending vocabulary-maintainer ratification.
+**When to use.** Frozen pass-through only. NOT a portable SDTS field: being decomposed (Medley→song_form, Canonical/Cover/Tribute→relation_to_original, recording-meta→quality flags; Duplicate + personal/triage markers stay non-portable), pending vocabulary-maintainer ratification.
 
 **Examples (valid).** `Canonical` · `Cover` · `Medley`
 

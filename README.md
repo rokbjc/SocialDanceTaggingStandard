@@ -85,7 +85,7 @@ foreach (var dance in selector.Dances)
 ## Tell us how you tag
 
 > [!NOTE]
-> SDTS is an **early draft** (spec `0.3.0-draft`). Tags and values can still change before the first stable release, so this
+> SDTS is an **early draft** (spec `0.4.0-draft`). Tags and values can still change before the first stable release, so this
 > is the best time to say what is missing.
 
 Do you DJ or teach? Tell us which tags you use and what you cannot say yet in

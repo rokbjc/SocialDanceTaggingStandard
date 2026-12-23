@@ -199,6 +199,8 @@ SocialDanceTaggingStandard.Containers.SdtsFile.Save() -> void
 SocialDanceTaggingStandard.Containers.SdtsFile.SdtsFile(SocialDanceTaggingStandard.Containers.ISdtsContainer! container) -> void
 SocialDanceTaggingStandard.Containers.SdtsKeys
 SocialDanceTaggingStandard.Containers.SdtsRecord
+SocialDanceTaggingStandard.Containers.SdtsRecord.AiInvolvement.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.AiInvolvement.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.ArtistCountries.get -> System.Collections.Generic.IReadOnlyList<string!>!
 SocialDanceTaggingStandard.Containers.SdtsRecord.ArtistCountries.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.Danceability.get -> int?
@@ -230,6 +232,8 @@ SocialDanceTaggingStandard.Containers.SdtsRecord.IntroDuration.get -> System.Tim
 SocialDanceTaggingStandard.Containers.SdtsRecord.IntroDuration.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.LeadVocal.get -> string?
 SocialDanceTaggingStandard.Containers.SdtsRecord.LeadVocal.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.MatrixNumber.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.MatrixNumber.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.Meter.get -> SocialDanceTaggingStandard.Meter?
 SocialDanceTaggingStandard.Containers.SdtsRecord.Meter.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.OriginalTitle.get -> string?
@@ -248,6 +252,8 @@ SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingQualityEra.get -> stri
 SocialDanceTaggingStandard.Containers.SdtsRecord.RecordingQualityEra.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.Regions.get -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Containers.Region>!
 SocialDanceTaggingStandard.Containers.SdtsRecord.Regions.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.RelationToOriginal.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.RelationToOriginal.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.RhythmicFeel.get -> string?
 SocialDanceTaggingStandard.Containers.SdtsRecord.RhythmicFeel.set -> void
 SocialDanceTaggingStandard.Containers.SdtsRecord.Routines.get -> System.Collections.Generic.IReadOnlyList<string!>!
@@ -649,7 +655,7 @@ SocialDanceTaggingStandard.Validation.ValueListConstraints.ValueListConstraints(
 SocialDanceTaggingStandard.Validation.ValueListConstraints.ValueListConstraints(SocialDanceTaggingStandard.Validation.ValueListConstraints! original) -> void
 abstract SocialDanceTaggingStandard.Validation.FieldConstraints.<Clone>$() -> SocialDanceTaggingStandard.Validation.FieldConstraints!
 const SocialDanceTaggingStandard.Gates.GateContentCrc.HexLength = 4 -> int
-const SocialDanceTaggingStandard.SdtsStandard.Version = "0.3.0-draft" -> string!
+const SocialDanceTaggingStandard.SdtsStandard.Version = "0.4.0-draft" -> string!
 override SocialDanceTaggingStandard.Containers.ContainerCapabilities.Equals(object? obj) -> bool
 override SocialDanceTaggingStandard.Containers.ContainerCapabilities.GetHashCode() -> int
 override SocialDanceTaggingStandard.Containers.ContainerCapabilities.ToString() -> string!
@@ -860,6 +866,7 @@ static SocialDanceTaggingStandard.Validation.ValidationReport.operator ==(Social
 static SocialDanceTaggingStandard.Validation.ValueListConstraints.operator !=(SocialDanceTaggingStandard.Validation.ValueListConstraints? left, SocialDanceTaggingStandard.Validation.ValueListConstraints? right) -> bool
 static SocialDanceTaggingStandard.Validation.ValueListConstraints.operator ==(SocialDanceTaggingStandard.Validation.ValueListConstraints? left, SocialDanceTaggingStandard.Validation.ValueListConstraints? right) -> bool
 static readonly SocialDanceTaggingStandard.Containers.PopmOwner.Default -> SocialDanceTaggingStandard.Containers.PopmOwner
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.AiInvolvement -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.ArtistCountry -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.ConfirmationGates -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Dance -> SocialDanceTaggingStandard.TagKey
@@ -872,6 +879,7 @@ static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.InstrumentLed -> 
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Instrumentation -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.IntroDuration -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.LeadVocal -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.MatrixNumber -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Meter -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.OriginalTitle -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.OutroDuration -> SocialDanceTaggingStandard.TagKey
@@ -881,6 +889,7 @@ static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RecordingContext 
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RecordingOrigin -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RecordingQualityEra -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Regions -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RelationToOriginal -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RhythmicFeel -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Routine -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.SdtsVersion -> SocialDanceTaggingStandard.TagKey
@@ -890,6 +899,7 @@ static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Theme -> SocialDa
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Valence -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.Vocality -> SocialDanceTaggingStandard.TagKey
 static readonly SocialDanceTaggingStandard.FieldCatalog.All -> System.Collections.Frozen.FrozenDictionary<SocialDanceTaggingStandard.FieldId, SocialDanceTaggingStandard.FieldMetadata!>!
+static readonly SocialDanceTaggingStandard.FieldIds.AiInvolvement -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Album -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.AlbumArtist -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Artist -> SocialDanceTaggingStandard.FieldId
@@ -915,8 +925,10 @@ static readonly SocialDanceTaggingStandard.FieldIds.Label -> SocialDanceTaggingS
 static readonly SocialDanceTaggingStandard.FieldIds.LeadVocal -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.LyricLanguage -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Lyricist -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.MatrixNumber -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Meter -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Mood -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.MusicbrainzWorkId -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.OriginalAlbum -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.OriginalArtist -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.OriginalReleaseDate -> SocialDanceTaggingStandard.FieldId
@@ -929,6 +941,7 @@ static readonly SocialDanceTaggingStandard.FieldIds.RecordingContext -> SocialDa
 static readonly SocialDanceTaggingStandard.FieldIds.RecordingOrigin -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.RecordingQualityEra -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Regions -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.RelationToOriginal -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.RhythmicFeel -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.Routine -> SocialDanceTaggingStandard.FieldId
 static readonly SocialDanceTaggingStandard.FieldIds.SdtsVersion -> SocialDanceTaggingStandard.FieldId

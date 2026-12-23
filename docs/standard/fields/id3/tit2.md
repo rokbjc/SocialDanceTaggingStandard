@@ -10,7 +10,7 @@
 | **Concept** | Title |
 | **Origin** | ID3 standard (pass-through; SDTS does not redefine it) |
 
-The title of THIS recording, written as-is. For a cover or medley it is this version's own title. ID3 has no original-title frame; the work this recording performs is named by the SDTS `original_title` field, alongside TOPE (original performer), TOAL (original album) and TDOR (original date).
+The title of THIS recording, written as-is. For a cover or medley it is this version's own title. ID3 has no original-title frame; the work this recording performs is named by the SDTS `original_title` field, alongside TOPE (original performer) and TOAL (original album).
 
 **When to use.** Always; every track has a title. Keep the artist out of it (use TPE1) and don't bake '(Live)'/'(Cover)' decorations in: those are recording_context / object-state.
 

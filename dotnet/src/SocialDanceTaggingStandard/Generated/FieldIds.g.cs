@@ -71,10 +71,16 @@ public static class FieldIds
     public static readonly FieldId Danceability = new("danceability");
     /// <summary>The <c>lyric_language</c> field, Lyric Language. The language(s) of the sung or spoken words, the lyric language a DJ screens for crowd comprehension and sing-along sets.</summary>
     public static readonly FieldId LyricLanguage = new("lyric_language");
-    /// <summary>The <c>recording_origin</c> field, Recording Origin. Where a recording sits on the authenticity/provenance axis relative to the music's own era, an original-era cut, a modern band playing the idiom period-correctly, or a re-release of an original.</summary>
+    /// <summary>The <c>recording_origin</c> field, Recording Origin. Whether a recording comes from the music's own era or from a modern band that plays the idiom period-correctly.</summary>
     public static readonly FieldId RecordingOrigin = new("recording_origin");
+    /// <summary>The <c>ai_involvement</c> field, AI Involvement. Whether generative AI made the recording or a part of it.</summary>
+    public static readonly FieldId AiInvolvement = new("ai_involvement");
+    /// <summary>The <c>relation_to_original</c> field, Relation to Original. How this performance relates to the first recording of the work: it is that recording, the same performer recorded the work again, or another performer covers it.</summary>
+    public static readonly FieldId RelationToOriginal = new("relation_to_original");
     /// <summary>The <c>original_title</c> field, Original Title. The title of the WORK this recording performs, when it differs from this recording's own title (TIT2).</summary>
     public static readonly FieldId OriginalTitle = new("original_title");
+    /// <summary>The <c>matrix_number</c> field, Matrix and Take. The matrix number of a 78 rpm side, with the take.</summary>
+    public static readonly FieldId MatrixNumber = new("matrix_number");
     /// <summary>The <c>artist_country</c> field, Artist Country. The country or countries the performers of this recording come from (FR for Django Reinhardt, US for Count Basie), so a DJ can build country-themed sets.</summary>
     public static readonly FieldId ArtistCountry = new("artist_country");
     /// <summary>The <c>regions</c> field, Regions. Manually-marked typed regions on a track, leading/trailing silence, spoken/speech passages, and music-boundary marks, persisted durably in-tag so they survive across sessions and machines.</summary>
@@ -102,13 +108,15 @@ public static class FieldIds
     public static readonly FieldId Label = new("label");
     /// <summary>The <c>isrc</c> standard-library field, ISRC. The International Standard Recording Code of this recording, standard library metadata (ID3 TSRC).</summary>
     public static readonly FieldId Isrc = new("isrc");
+    /// <summary>The <c>musicbrainz_work_id</c> standard-library field, MusicBrainz Work ID. The MusicBrainz identifier of the work this recording performs, under the name that Picard uses.</summary>
+    public static readonly FieldId MusicbrainzWorkId = new("musicbrainz_work_id");
     /// <summary>The <c>source_link</c> standard-library field, Source Link. The web page this recording's audio was obtained from, as one absolute https URL, standard library metadata (ID3 WOAS).</summary>
     public static readonly FieldId SourceLink = new("source_link");
-    /// <summary>The <c>original_artist</c> standard-library field, Original Artist. The original performer(s) of the work when this recording is a cover or a tribute, standard library metadata (ID3 TOPE).</summary>
+    /// <summary>The <c>original_artist</c> standard-library field, Original Artist. The original performer(s) of the work when this recording is a cover, standard library metadata (ID3 TOPE).</summary>
     public static readonly FieldId OriginalArtist = new("original_artist");
     /// <summary>The <c>original_album</c> standard-library field, Original Album. The album, show or film the work originally appeared on, when this release differs, standard library metadata (ID3 TOAL).</summary>
     public static readonly FieldId OriginalAlbum = new("original_album");
-    /// <summary>The <c>original_release_date</c> standard-library field, Original Release Date. The original release date of the work, distinct from the date of this release, standard library metadata (ID3 TDOR).</summary>
+    /// <summary>The <c>original_release_date</c> standard-library field, Original Release Date. The date on which this recording was first released, distinct from the date of this release, standard library metadata (ID3 TDOR).</summary>
     public static readonly FieldId OriginalReleaseDate = new("original_release_date");
 
     /// <summary>Every <see cref="FieldId"/> keyed by its raw <c>Value</c> (ordinal): the canonical
@@ -146,7 +154,10 @@ public static class FieldIds
         Danceability,
         LyricLanguage,
         RecordingOrigin,
+        AiInvolvement,
+        RelationToOriginal,
         OriginalTitle,
+        MatrixNumber,
         ArtistCountry,
         Regions,
         Title,
@@ -160,6 +171,7 @@ public static class FieldIds
         Lyricist,
         Label,
         Isrc,
+        MusicbrainzWorkId,
         SourceLink,
         OriginalArtist,
         OriginalAlbum,

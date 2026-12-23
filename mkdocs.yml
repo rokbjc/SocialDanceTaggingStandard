@@ -74,7 +74,10 @@ nav:
               - Recording Context: standard/fields/sdts/recording_context.md
               - Recording Quality Era: standard/fields/sdts/recording_quality_era.md
               - Recording Origin: standard/fields/sdts/recording_origin.md
+              - Relation to Original: standard/fields/sdts/relation_to_original.md
               - Original Title: standard/fields/sdts/original_title.md
+              - Matrix and Take: standard/fields/sdts/matrix_number.md
+              - AI Involvement: standard/fields/sdts/ai_involvement.md
               - Lyric Language: standard/fields/id3/lyric_language.md
               - Artist Country: standard/fields/sdts/artist_country.md
           - Structure & cueing:
@@ -109,6 +112,7 @@ nav:
               - Musician Credits List: standard/fields/id3/tmcl.md
       - Vocabulary: model/vocabulary/README.md
       - Typical tracks: model/typical-tracks.md
+      - A song through time: model/song-through-time.md
       - Dances:
           - model/vocabulary/dances/index.md
           - Swing:
