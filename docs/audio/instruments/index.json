@@ -1,0 +1,523 @@
+{
+ "kick": [
+  {
+   "file": "kick-loud.mp3",
+   "level": 0.342,
+   "loud": true
+  },
+  {
+   "file": "kick-soft.mp3",
+   "level": 0.39,
+   "loud": false
+  }
+ ],
+ "snare": [
+  {
+   "file": "snare-loud.mp3",
+   "level": 0.27,
+   "loud": true
+  },
+  {
+   "file": "snare-soft.mp3",
+   "level": 0.301,
+   "loud": false
+  }
+ ],
+ "rim": [
+  {
+   "file": "rim-loud.mp3",
+   "level": 0.162,
+   "loud": true
+  },
+  {
+   "file": "rim-soft.mp3",
+   "level": 0.212,
+   "loud": false
+  }
+ ],
+ "hat": [
+  {
+   "file": "hat-loud.mp3",
+   "level": 0.204,
+   "loud": true
+  },
+  {
+   "file": "hat-soft.mp3",
+   "level": 0.196,
+   "loud": false
+  }
+ ],
+ "foothat": [
+  {
+   "file": "foothat-loud.mp3",
+   "level": 0.305,
+   "loud": true
+  },
+  {
+   "file": "foothat-soft.mp3",
+   "level": 0.264,
+   "loud": false
+  }
+ ],
+ "openhat": [
+  {
+   "file": "openhat-loud.mp3",
+   "level": 0.232,
+   "loud": true
+  },
+  {
+   "file": "openhat-soft.mp3",
+   "level": 0.194,
+   "loud": false
+  }
+ ],
+ "ride": [
+  {
+   "file": "ride-loud.mp3",
+   "level": 0.145,
+   "loud": true
+  },
+  {
+   "file": "ride-soft.mp3",
+   "level": 0.242,
+   "loud": false
+  }
+ ],
+ "tambora": [
+  {
+   "file": "tambora-loud.mp3",
+   "level": 0.371,
+   "loud": true
+  },
+  {
+   "file": "tambora-soft.mp3",
+   "level": 0.417,
+   "loud": false
+  }
+ ],
+ "brush": [
+  {
+   "file": "brush-loud.mp3",
+   "level": 0.257,
+   "loud": true
+  },
+  {
+   "file": "brush-soft.mp3",
+   "level": 0.192,
+   "loud": false
+  }
+ ],
+ "clap": [
+  {
+   "file": "clap-loud.mp3",
+   "level": 0.296,
+   "loud": true
+  },
+  {
+   "file": "clap-soft.mp3",
+   "level": 0.235,
+   "loud": false
+  }
+ ],
+ "tambourine": [
+  {
+   "file": "tambourine-loud.mp3",
+   "level": 0.237,
+   "loud": true
+  },
+  {
+   "file": "tambourine-soft.mp3",
+   "level": 0.305,
+   "loud": false
+  }
+ ],
+ "tambourinesnare": [
+  {
+   "file": "tambourinesnare-loud.mp3",
+   "level": 0.241,
+   "loud": true
+  },
+  {
+   "file": "tambourinesnare-soft.mp3",
+   "level": 0.283,
+   "loud": false
+  }
+ ],
+ "shaker": [
+  {
+   "file": "shaker-loud.mp3",
+   "level": 0.241,
+   "loud": true
+  },
+  {
+   "file": "shaker-soft.mp3",
+   "level": 0.193,
+   "loud": false
+  }
+ ],
+ "guiro": [
+  {
+   "file": "guiro-loud.mp3",
+   "level": 0.126,
+   "loud": true
+  },
+  {
+   "file": "guiro-soft.mp3",
+   "level": 0.199,
+   "loud": false
+  }
+ ],
+ "washboard": [
+  {
+   "file": "washboard-loud.mp3",
+   "level": 0.164,
+   "loud": true
+  },
+  {
+   "file": "washboard-soft.mp3",
+   "level": 0.078,
+   "loud": false
+  }
+ ],
+ "guira": [
+  {
+   "file": "guira-loud.mp3",
+   "level": 0.278,
+   "loud": true
+  },
+  {
+   "file": "guira-soft.mp3",
+   "level": 0.215,
+   "loud": false
+  }
+ ],
+ "cowbell": [
+  {
+   "file": "cowbell-loud.mp3",
+   "level": 0.327,
+   "loud": true
+  },
+  {
+   "file": "cowbell-soft.mp3",
+   "level": 0.401,
+   "loud": false
+  }
+ ],
+ "clave": [
+  {
+   "file": "clave-loud.mp3",
+   "level": 0.171,
+   "loud": true
+  },
+  {
+   "file": "clave-soft.mp3",
+   "level": 0.235,
+   "loud": false
+  }
+ ],
+ "woodblock": [
+  {
+   "file": "woodblock-loud.mp3",
+   "level": 0.155,
+   "loud": true
+  },
+  {
+   "file": "woodblock-soft.mp3",
+   "level": 0.243,
+   "loud": false
+  }
+ ],
+ "bongo": [
+  {
+   "file": "bongo-loud.mp3",
+   "level": 0.284,
+   "loud": true
+  },
+  {
+   "file": "bongo-soft.mp3",
+   "level": 0.23,
+   "loud": false
+  }
+ ],
+ "tamborim": [
+  {
+   "file": "tamborim-loud.mp3",
+   "level": 0.215,
+   "loud": true
+  },
+  {
+   "file": "tamborim-soft.mp3",
+   "level": 0.197,
+   "loud": false
+  }
+ ],
+ "lowbongo": [
+  {
+   "file": "lowbongo-loud.mp3",
+   "level": 0.267,
+   "loud": true
+  },
+  {
+   "file": "lowbongo-soft.mp3",
+   "level": 0.358,
+   "loud": false
+  }
+ ],
+ "conga": [
+  {
+   "file": "conga-loud.mp3",
+   "level": 0.386,
+   "loud": true
+  },
+  {
+   "file": "conga-soft.mp3",
+   "level": 0.333,
+   "loud": false
+  }
+ ],
+ "lowconga": [
+  {
+   "file": "lowconga-loud.mp3",
+   "level": 0.427,
+   "loud": true
+  },
+  {
+   "file": "lowconga-soft.mp3",
+   "level": 0.43,
+   "loud": false
+  }
+ ],
+ "surdo": [
+  {
+   "file": "surdo-loud.mp3",
+   "level": 0.375,
+   "loud": true
+  },
+  {
+   "file": "surdo-soft.mp3",
+   "level": 0.304,
+   "loud": false
+  }
+ ],
+ "slap": [
+  {
+   "file": "slap-loud.mp3",
+   "level": 0.439,
+   "loud": true
+  },
+  {
+   "file": "slap-soft.mp3",
+   "level": 0.376,
+   "loud": false
+  }
+ ],
+ "bass": [
+  {
+   "file": "bass-36.mp3",
+   "level": 0.481,
+   "note": 35.86
+  },
+  {
+   "file": "bass-39.mp3",
+   "level": 0.359,
+   "note": 39.12
+  },
+  {
+   "file": "bass-42.mp3",
+   "level": 0.293,
+   "note": 42.06
+  },
+  {
+   "file": "bass-45.mp3",
+   "level": 0.503,
+   "note": 44.4
+  },
+  {
+   "file": "bass-48.mp3",
+   "level": 0.244,
+   "note": 48.1
+  },
+  {
+   "file": "bass-51.mp3",
+   "level": 0.367,
+   "note": 50.94
+  },
+  {
+   "file": "bass-54.mp3",
+   "level": 0.341,
+   "note": 54.1
+  },
+  {
+   "file": "bass-57.mp3",
+   "level": 0.352,
+   "note": 56.86
+  }
+ ],
+ "bassguitar": [
+  {
+   "file": "bassguitar-39.mp3",
+   "level": 0.226,
+   "note": 39.02
+  },
+  {
+   "file": "bassguitar-42.mp3",
+   "level": 0.211,
+   "note": 41.98
+  },
+  {
+   "file": "bassguitar-45.mp3",
+   "level": 0.203,
+   "note": 45.1
+  },
+  {
+   "file": "bassguitar-48.mp3",
+   "level": 0.237,
+   "note": 48.18
+  },
+  {
+   "file": "bassguitar-51.mp3",
+   "level": 0.261,
+   "note": 51.12
+  },
+  {
+   "file": "bassguitar-54.mp3",
+   "level": 0.24,
+   "note": 53.94
+  },
+  {
+   "file": "bassguitar-57.mp3",
+   "level": 0.267,
+   "note": 57
+  }
+ ],
+ "tuba": [
+  {
+   "file": "tuba-39.mp3",
+   "level": 0.352,
+   "note": 38.94
+  },
+  {
+   "file": "tuba-41.mp3",
+   "level": 0.323,
+   "note": 40.9
+  },
+  {
+   "file": "tuba-46.mp3",
+   "level": 0.437,
+   "note": 45.98
+  }
+ ],
+ "piano": [
+  {
+   "file": "piano-31.mp3",
+   "level": 0.433,
+   "note": 30.98
+  },
+  {
+   "file": "piano-37.mp3",
+   "level": 0.36,
+   "note": 36.94
+  },
+  {
+   "file": "piano-41.mp3",
+   "level": 0.281,
+   "note": 41.06
+  },
+  {
+   "file": "piano-45.mp3",
+   "level": 0.384,
+   "note": 44.96
+  },
+  {
+   "file": "piano-49.mp3",
+   "level": 0.42,
+   "note": 49.02
+  },
+  {
+   "file": "piano-53.mp3",
+   "level": 0.367,
+   "note": 53.04
+  },
+  {
+   "file": "piano-57.mp3",
+   "level": 0.256,
+   "note": 57.04
+  },
+  {
+   "file": "piano-61.mp3",
+   "level": 0.339,
+   "note": 61.04
+  },
+  {
+   "file": "piano-65.mp3",
+   "level": 0.384,
+   "note": 65.04
+  },
+  {
+   "file": "piano-69.mp3",
+   "level": 0.38,
+   "note": 69.06
+  },
+  {
+   "file": "piano-73.mp3",
+   "level": 0.359,
+   "note": 73.06
+  },
+  {
+   "file": "piano-77.mp3",
+   "level": 0.269,
+   "note": 77.06
+  },
+  {
+   "file": "piano-81.mp3",
+   "level": 0.273,
+   "note": 81.08
+  }
+ ],
+ "horns": [
+  {
+   "file": "horns-60.mp3",
+   "level": 0.195,
+   "note": 60.1
+  },
+  {
+   "file": "horns-63.mp3",
+   "level": 0.285,
+   "note": 63
+  },
+  {
+   "file": "horns-70.mp3",
+   "level": 0.28,
+   "note": 70
+  }
+ ],
+ "violins": [
+  {
+   "file": "violins-59.mp3",
+   "level": 0.396,
+   "note": 58.88
+  },
+  {
+   "file": "violins-62.mp3",
+   "level": 0.33,
+   "note": 61.92
+  },
+  {
+   "file": "violins-66.mp3",
+   "level": 0.395,
+   "note": 65.96
+  }
+ ],
+ "bandoneon": [
+  {
+   "file": "bandoneon-67.mp3",
+   "level": 0.328,
+   "note": 67.02
+  },
+  {
+   "file": "bandoneon-72.mp3",
+   "level": 0.341,
+   "note": 72.02
+  }
+ ]
+}

@@ -21,7 +21,9 @@ All notable changes are documented here. Format follows
 - The menu has the parts Dances, Music and Fields, and every kind of music value stands directly under Music.
 - The genres have ten pages, one for each group, and an index by name and by dance (`data/genre-pages.yaml`). Old links to a
   genre still work.
-- The guitar in the rhythm player sounds like plucked strings, and Manouche Swing uses the low chord of la pompe.
+- The rhythm player plays recordings of real instruments from public-domain libraries (CC0, listed in
+  `scripts/rhythm-sounds.mts`). Guitars and banjo are computed as plucked strings, and Manouche Swing uses the low chord of
+  la pompe.
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
   page does. The descriptions are closed until the reader selects a name.
 - The page of a dance without a video asks dancers to suggest one, and "Help us get it right" says what a good video shows.

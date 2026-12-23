@@ -18,7 +18,7 @@
   - {feel: "Straight 4", how: "the notes between the beats are even"}
   lanes:
   - {name: "Ride cymbal", role: "the swinging pattern that leads the band", voice: ride, key: true, hits: "X-- X-x X-- X-x", words: ["ding", "ding", "a"]}
-  - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: hat, key: true, hits: "... x-- ... x--", words: ["chick"]}
+  - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: foothat, key: true, hits: "... x-- ... x--", words: ["chick"]}
   - {name: "Double bass", role: "walks evenly, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 48]}
   - {name: "Bass drum", role: "a soft pulse, almost only felt", voice: kick, key: false, hits: "x-- x-- x-- x--"}
   record: "A Lindy Hop favourite. Listen to the cymbal and to the even double bass under it."
@@ -149,7 +149,7 @@
   - {name: "Snare drum", role: "the loud clap on 2 and 4", voice: snare, key: true, hits: ".. X. .. X.", words: ["CLAP"]}
   - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: true, hits: "X. .. X. ..", words: ["boom"]}
   - {name: "Hi-hat", role: "even notes, two in each beat", voice: hat, key: false, hits: "xx xx xx xx"}
-  - {name: "Bass", role: "a simple line, different in every song", voice: bass, key: false, hits: "X- .x X- x-", notes: [40, 40, 43, 45]}
+  - {name: "Bass", role: "a simple line, different in every song", voice: bassguitar, key: false, hits: "X- .x X- x-", notes: [40, 40, 43, 45]}
   record: "After the short opening by the horns, wait for the snare on 2 and 4. It comes a tiny bit late, and this makes the beat feel heavy and relaxed."
 
 - feel: "Straight 4"
@@ -167,7 +167,7 @@
   - {name: "Bass drum", role: "the same stroke on every beat", voice: kick, key: true, hits: "X. X. X. X.", words: ["boom"]}
   - {name: "Hi-hat", role: "even notes, open and louder between the beats", voice: openhat, key: true, hits: "xX xX xX xX", words: ["t", "tss"]}
   - {name: "Snare drum", role: "marks 2 and 4", voice: snare, key: false, hits: ".. X. .. X."}
-  - {name: "Bass guitar", role: "jumps between low and high", voice: bass, key: false, hits: "XX XX XX XX", notes: [40, 52, 40, 52, 45, 57, 45, 57]}
+  - {name: "Bass guitar", role: "jumps between low and high", voice: bassguitar, key: false, hits: "XX XX XX XX", notes: [40, 52, 40, 52, 45, 57, 45, 57]}
   record: "Put a step on every stroke of the bass drum, four in each bar. The notes between your steps stay even, so nothing in the beat swings."
 
 - feel: "Waltz"
@@ -202,8 +202,8 @@
   - {feel: "Stride", how: "one piano plays both the low notes and the chords"}
   - {feel: "Two-step", how: "a similar bass, but in country music with a steady snare drum"}
   lanes:
-  - {name: "Tuba or double bass", role: "the low note on 1 and 3", voice: bass, key: true, hits: "X. .. X. ..", notes: [48, 43], words: ["oom"]}
-  - {name: "Banjo", role: "the short answer on 2 and 4", voice: guitar, key: true, hits: ".. X. .. X.", notes: [[60, 64, 67], [60, 64, 67]], words: ["pah"]}
+  - {name: "Tuba or double bass", role: "the low note on 1 and 3", voice: tuba, key: true, hits: "X. .. X. ..", notes: [48, 43], words: ["oom"]}
+  - {name: "Banjo", role: "the short answer on 2 and 4", voice: banjo, key: true, hits: ".. X. .. X.", notes: [[60, 64, 67], [60, 64, 67]], words: ["pah"]}
   - {name: "Bass drum", role: "plays together with the bass", voice: kick, key: false, hits: "X. .. X. .."}
   - {name: "Woodblock", role: "a dry click together with the banjo", voice: woodblock, key: false, hits: ".. x. .. x."}
   record: "A polka shows the pattern very plainly. Listen under the tune: the bass plays the low note and a short chord answers it."
@@ -258,7 +258,7 @@
   lanes:
   - {name: "Rim of the snare", role: "five light clicks over two bars", voice: rim, key: true, hits: "X..X ..X. ..X. .X..", words: ["1", "2", "3", "1", "2"]}
   - {name: "Guitar, fingers", role: "soft chords, here together with the clicks", voice: guitar, key: true, hits: "x--x --x- ..x- -x--", notes: [[60, 64, 67], [60, 64, 67], [60, 64, 67], [60, 64, 67], [60, 64, 67]]}
-  - {name: "Guitar, thumb, or bass", role: "calm low notes on 1 and 3", voice: bass, key: false, hits: "X--- x--- X--- x---", notes: [45, 40, 45, 40]}
+  - {name: "Guitar, thumb, or bass", role: "calm low notes on 1 and 3", voice: guitar, key: false, hits: "X--- x--- X--- x---", notes: [45, 40, 45, 40]}
   - {name: "Shaker or hi-hat", role: "even and quiet, two in each beat", voice: shaker, key: false, hits: "xxxx xxxx xxxx xxxx"}
   record: "A lively bossa nova that works on a dance floor. Listen to the guitar behind the voice: its short chords dodge the beat while the bass stays calm."
 
@@ -278,7 +278,7 @@
   - {name: "Bass drum", role: "the march on 1 and 3, with a last push on the final 4", voice: kick, key: true, hits: "X. .. X. .. X. .. X. X.", words: ["boom"]}
   - {name: "Cymbal", role: "a light stroke on 2 and 4", voice: ride, key: false, hits: ".. x. .. x. .. x. .. x."}
   - {name: "Tambourine", role: "one stroke on every beat", voice: tambourine, key: false, hits: "x. x. x. x. x. x. x. x."}
-  - {name: "Sousaphone", role: "the bass of the street band", voice: bass, key: false, hits: "X- -X -- X. X- -X -- X.", notes: [41, 45, 48, 41, 45, 48]}
+  - {name: "Sousaphone", role: "the bass of the street band", voice: tuba, key: false, hits: "X- -X -- X. X- -X -- X.", notes: [41, 45, 48, 41, 45, 48]}
   record: "A carnival song with the parade beat in the drums, under piano and voice. Walk on the steady beat and listen to the drum strokes that fall between your steps."
 
 - feel: "Two-step"
@@ -315,7 +315,7 @@
   lanes:
   - {name: "Ride cymbal", role: "the fast swinging pattern", voice: ride, key: true, hits: "X.. X.x X.. X.x", words: ["ding", "ding", "a"]}
   - {name: "Snare drum and claps", role: "a hard hit on 2 and 4", voice: clap, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
-  - {name: "Horns", role: "a short call, different in every song", voice: piano, key: true, hits: "X.X ... ..X X..", notes: [[59, 62, 67], [59, 62, 67], [60, 64, 69], [59, 62, 67]]}
+  - {name: "Horns", role: "a short call, different in every song", voice: horns, key: true, hits: "X.X ... ..X X..", notes: [[59, 62, 67], [59, 62, 67], [60, 64, 69], [59, 62, 67]]}
   - {name: "Double bass", role: "walks, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [43, 47, 50, 52]}
   - {name: "Bass drum", role: "a light even pulse", voice: kick, key: false, hits: "x.. x.. x.. x.."}
   record: "Clap along with the band on 2 and 4. The bass walks under the claps and the piano adds the long and short."
@@ -349,7 +349,7 @@
   - {feel: "Jump Shuffle", how: "faster, with horns in front"}
   lanes:
   - {name: "Snare drum", role: "the long and short, harder on 2 and 4", voice: snare, key: true, hits: "x.x X.x x.x X.x", words: ["da", "da", "DA", "da"]}
-  - {name: "Electric guitar", role: "two low notes on each beat, together with the snare", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47], [40, 47], [40, 49], [40, 49], [40, 47], [40, 47], [40, 49], [40, 49]]}
+  - {name: "Electric guitar", role: "two low notes on each beat, together with the snare", voice: electricguitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47], [40, 47], [40, 49], [40, 49], [40, 47], [40, 47], [40, 49], [40, 49]]}
   - {name: "Hi-hat", role: "steady, one stroke on each beat", voice: hat, key: false, hits: "x.. x.. x.. x.."}
   - {name: "Bass", role: "walks, one note on each beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [40, 44, 47, 49]}
   - {name: "Bass drum", role: "a firm step on 1 and 3", voice: kick, key: false, hits: "X.. ... X.. ..."}
@@ -367,7 +367,7 @@
   - {feel: "Chicago Shuffle", how: "tighter, with the same long and short on every beat"}
   - {feel: "Second Line", how: "the parade beat itself, led by the marching drums"}
   lanes:
-  - {name: "Bass and piano, left hand", role: "two low notes on 1 and two on 3", voice: bass, key: true, hits: "X-x ... X-x ...", notes: [43, 43, 38, 38], words: ["boom", "boom"]}
+  - {name: "Bass and piano, left hand", role: "two low notes on 1 and two on 3", voice: piano, key: true, hits: "X-x ... X-x ...", notes: [43, 43, 38, 38], words: ["boom", "boom"]}
   - {name: "Snare drum", role: "hits 2 and 4, with soft rolling strokes between", voice: snare, key: true, hits: "..x X.x ..x X.x", words: ["a", "CLAP", "a"]}
   - {name: "Bass drum", role: "a parade step, with a push on 4", voice: kick, key: false, hits: "X.. ... x.. X.."}
   - {name: "Piano, right hand", role: "light chords that roll along", voice: piano, key: false, hits: "x.x x.x x.x x.x", notes: [[59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67], [59, 62, 67]]}
@@ -387,9 +387,9 @@
   - {feel: "Backbeat", how: "also firm on 2 and 4, but without the bounce between the beats"}
   lanes:
   - {name: "Hi-hat", role: "a light long and short, the beat is louder", voice: hat, key: true, hits: "X.x X.x X.x X.x X.x X.x X.x X.x", words: ["long", "short"]}
-  - {name: "Tambourine and snare drum", role: "2 and 4, firm but not hard", voice: tambourine, key: true, hits: "... X.. ... X.. ... X.. ... X..", words: ["2", "4"]}
+  - {name: "Tambourine and snare drum", role: "2 and 4, firm but not hard", voice: tambourinesnare, key: true, hits: "... X.. ... X.. ... X.. ... X..", words: ["2", "4"]}
   - {name: "Bass drum", role: "on 1 and 2, with a push at the end", voice: kick, key: false, hits: "X.. X.. ... ... X.. X.. ... ..x"}
-  - {name: "Bass guitar", role: "a singing line that moves around the beat", voice: bass, key: false, hits: "X-- --x X-- X-x X-- --x X-- X--", notes: [43, 43, 47, 50, 52, 48, 48, 50, 47]}
+  - {name: "Bass guitar", role: "a singing line that moves around the beat", voice: bassguitar, key: false, hits: "X-- --x X-- X-x X-- --x X-- X--", notes: [43, 43, 47, 50, 52, 48, 48, 50, 47]}
   record: "An easy shuffle at a comfortable tempo. Clap on 2 and 4, then notice the short notes that bounce between your claps."
 
 - feel: "Retro Soul Shuffle"
@@ -405,9 +405,9 @@
   - {feel: "Backbeat", how: "also firm on 2 and 4, but without the bounce between the beats"}
   lanes:
   - {name: "Hi-hat", role: "a light long and short", voice: hat, key: true, hits: "X.x X.x X.x X.x", words: ["long", "short"]}
-  - {name: "Tambourine and snare drum", role: "2 and 4", voice: tambourine, key: true, hits: "... X.. ... X..", words: ["2", "4"]}
+  - {name: "Tambourine and snare drum", role: "2 and 4", voice: tambourinesnare, key: true, hits: "... X.. ... X..", words: ["2", "4"]}
   - {name: "Bass drum", role: "a stamp on every beat", voice: kick, key: true, hits: "X.. X.. X.. X.."}
-  - {name: "Bass guitar", role: "a simple line that pushes into the beat", voice: bass, key: false, hits: "X-- X-x X-- X-x", notes: [43, 43, 47, 50, 50, 47]}
+  - {name: "Bass guitar", role: "a simple line that pushes into the beat", voice: bassguitar, key: false, hits: "X-- X-x X-- X-x", notes: [43, 43, 47, 50, 50, 47]}
   record: "A modern band with the sound of a 1960s soul record. The opening is a drum roll and marching steps. When the band comes in, stamp on every beat and listen for the short notes in between."
 
 - feel: "Rock Shuffle"
@@ -423,11 +423,11 @@
   - {feel: "Jump Shuffle", how: "faster, with horns and a walking bass"}
   - {feel: "Backbeat", how: "the same heavy 2 and 4, but with even notes between"}
   lanes:
-  - {name: "Electric guitar", role: "heavy chords in long and short", voice: guitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52]], words: ["long", "short"]}
+  - {name: "Electric guitar", role: "heavy chords in long and short", voice: electricguitar, key: true, hits: "X-x X-x X-x X-x", notes: [[40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52], [40, 47, 52]], words: ["long", "short"]}
   - {name: "Snare drum", role: "a very hard hit on 2 and 4", voice: snare, key: true, hits: "... X.. ... X..", words: ["CLAP"]}
   - {name: "Bass drum", role: "1 and 3, with a push before each", voice: kick, key: true, hits: "X.. ..x X.. ..x"}
   - {name: "Hi-hat", role: "follows the guitar", voice: hat, key: false, hits: "X.x X.x X.x X.x"}
-  - {name: "Bass guitar", role: "one low note, again and again", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [40, 40, 40, 40]}
+  - {name: "Bass guitar", role: "one low note, again and again", voice: bassguitar, key: false, hits: "X-- X-- X-- X--", notes: [40, 40, 40, 40]}
   record: "Once the full band is in, the drums play a clean, steady shuffle. Listen to the long and short between the beats on 2 and 4."
 
 - feel: "R&B Shuffle"
@@ -484,7 +484,7 @@
   lanes:
   - {name: "Guitar, thumb", role: "low and high bass notes take turns", voice: guitar, key: true, hits: "X-- x-- X-- x--", notes: [40, 52, 47, 52], words: ["boom", "chick"]}
   - {name: "Guitar, fingers", role: "the tune, mostly between the beats", voice: guitar, key: true, hits: "X.x ..X ..X X..", notes: [64, 67, 68, 64, 59]}
-  - {name: "Washboard", role: "scrapes the long and short", voice: guiro, key: false, hits: "x.. X.x x.. X.x"}
+  - {name: "Washboard", role: "scrapes the long and short", voice: washboard, key: false, hits: "x.. X.x x.. X.x"}
   record: "Follow the guitar under the harmonica and the voice. The thumb keeps the steady low and high beat, and the fingers add the light long and short bounce."
 
 - feel: "Delta Shuffle"
@@ -538,7 +538,7 @@
   lanes:
   - {name: "Maracas", role: "the lazy long and short", voice: shaker, key: true, hits: "X.x X.x X.x X.x", words: ["long", "short"]}
   - {name: "Snare drum", role: "a dry snap on 2 and 4", voice: rim, key: true, hits: "... X.. ... X..", words: ["SNAP"]}
-  - {name: "Electric guitar", role: "one chord that shakes and rings", voice: guitar, key: false, hits: "X-- --- ..x x--", notes: [[52, 59, 64], [55, 59, 64], [52, 59, 64]]}
+  - {name: "Electric guitar", role: "one chord that shakes and rings", voice: electricguitar, key: false, hits: "X-- --- ..x x--", notes: [[52, 59, 64], [55, 59, 64], [52, 59, 64]]}
   - {name: "Bass", role: "few notes, close to the bass drum", voice: bass, key: false, hits: "X-- ..x X-- ...", notes: [40, 47, 40]}
   - {name: "Bass drum", role: "soft on 1 and 3, with a small push before 3", voice: kick, key: false, hits: "x.. ..x x.. ..."}
   record: "A dance hit with a lazy, loping beat. Listen to the small percussion and the snapping snare, and to how much space the shaking guitar leaves between its notes."
@@ -579,7 +579,7 @@
   - {name: "Bass drum", role: "surprise accents between the beats", voice: kick, key: true, hits: "... ... ... ..X ... ... ..X ...", words: ["BOMB"]}
   - {name: "Snare drum", role: "short comments from the left hand", voice: snare, key: true, hits: "... ..x ... ... ..x ... ... ..."}
   - {name: "Double bass", role: "walks quickly on every beat", voice: bass, key: false, hits: "X-- X-- X-- X-- X-- X-- X-- X--", notes: [43, 47, 50, 52, 48, 47, 45, 42]}
-  - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: hat, key: false, hits: "... x.. ... x.. ... x.. ... x.."}
+  - {name: "Hi-hat (foot)", role: "a light click on 2 and 4", voice: foothat, key: false, hits: "... x.. ... x.. ... x.. ... x.."}
   record: "Tap your foot to the even bass, then listen to the saxophone. Its quick lines often start and stop between your taps. Good for fast feet."
 
 - feel: "Hard Bop Swing"
@@ -595,7 +595,7 @@
   - {feel: "Shuffle", how: "the heavy long and short leads, here it stays quiet under the cymbal"}
   lanes:
   - {name: "Ride cymbal", role: "the swinging pattern that leads the band", voice: ride, key: true, hits: "X-- X-x X-- X-x", words: ["ding", "ding", "a"]}
-  - {name: "Hi-hat (foot)", role: "a firm click on 2 and 4", voice: hat, key: true, hits: "... X.. ... X..", words: ["CHICK"]}
+  - {name: "Hi-hat (foot)", role: "a firm click on 2 and 4", voice: foothat, key: true, hits: "... X.. ... X..", words: ["CHICK"]}
   - {name: "Snare drum", role: "a quiet shuffle, louder on 2 and 4", voice: snare, key: true, hits: "x.x X.x x.x X.x"}
   - {name: "Double bass", role: "walks on every beat", voice: bass, key: false, hits: "X-- X-- X-- X--", notes: [41, 44, 46, 47]}
   - {name: "Piano", role: "a short gospel chord", voice: piano, key: false, hits: "... ..X --. ...", notes: [[56, 60, 63, 65]]}
@@ -613,7 +613,7 @@
   - {feel: "Backbeat", how: "the notes between the beats are even, and no bass slaps"}
   - {feel: "Boogie Shuffle", how: "a rolling piano or bass line carries it"}
   lanes:
-  - {name: "Double bass, slap", role: "the strings click on the wood", voice: woodblock, key: true, hits: "..x X.x ..x X.x", words: ["a", "SLAP", "a"]}
+  - {name: "Double bass, slap", role: "the strings click on the wood", voice: slap, key: true, hits: "..x X.x ..x X.x", words: ["a", "SLAP", "a"]}
   - {name: "Snare drum", role: "hard on 2 and 4", voice: snare, key: true, hits: "... X.. ... X..", words: ["CRACK"]}
   - {name: "Double bass, notes", role: "low notes on 1 and 3", voice: bass, key: false, hits: "X-- ... X-- ...", notes: [40, 47]}
   - {name: "Guitar", role: "strums the long and short", voice: guitar, key: false, hits: "x.x x.x x.x x.x", notes: [[52, 59], [52, 59], [52, 61], [52, 61], [52, 59], [52, 59], [52, 61], [52, 61]]}
@@ -632,10 +632,10 @@
   - {feel: "Cha-Cha-Chá", how: "squarer, with a long scrape on 1 and 3 in place of the even scraping"}
   lanes:
   - {name: "Bongo, small drum", role: "fills the half beats, strong on 1 and 3", voice: bongo, key: true, hits: "Xx xx Xx .x"}
-  - {name: "Bongo, large drum", role: "the low note on 4", voice: conga, key: true, hits: ".. .. .. X.", words: ["tap"]}
-  - {name: "Güira (metal scraper)", role: "even scraping, no accents", voice: guiro, key: true, hits: "xx xx xx xx"}
+  - {name: "Bongo, large drum", role: "the low note on 4", voice: lowbongo, key: true, hits: ".. .. .. X.", words: ["tap"]}
+  - {name: "Güira (metal scraper)", role: "even scraping, no accents", voice: guira, key: true, hits: "xx xx xx xx"}
   - {name: "Rhythm guitar", role: "low notes on 1, 3 and 4, chords between them", voice: guitar, key: true, hits: "Xx xx Xx Xx", notes: [45, [57, 60, 64], [57, 60, 64], [57, 60, 64], 52, [57, 60, 64], 45, [57, 60, 64]]}
-  - {name: "Bass guitar", role: "follows the low guitar notes", voice: bass, key: false, hits: "X- -x X- X-", notes: [45, 45, 40, 45]}
+  - {name: "Bass guitar", role: "follows the low guitar notes", voice: bassguitar, key: false, hits: "X- -x X- X-", notes: [45, 45, 40, 45]}
   record: "Wait for the first verse, after about 18 seconds: the bongo and the scraper fill every half beat, with the lowest drum note on 4. In the chorus they change to single strokes on the beat."
 
 - feel: "Bolero-Rumba"
@@ -652,7 +652,7 @@
   - {feel: "Compound Triplet", how: "each beat is split into three, here into two"}
   lanes:
   - {name: "Conga, higher drum", role: "soft and even, up to the low notes", voice: conga, key: true, hits: "xx xx x. x."}
-  - {name: "Conga, lower drum", role: "open notes just after 3 and just after 4", voice: tambora, key: true, hits: ".. .. .X .X", words: ["doom"]}
+  - {name: "Conga, lower drum", role: "open notes just after 3 and just after 4", voice: lowconga, key: true, hits: ".. .. .X .X", words: ["doom"]}
   - {name: "Double bass", role: "one long note, then two short ones", voice: bass, key: true, hits: "X- -- X- X-", notes: [45, 52, 45], words: ["looong", "short", "short"]}
   - {name: "Bongo", role: "soft steady strokes, the low drum on 4", voice: bongo, key: false, hits: "xx xx xx Xx"}
   - {name: "Maracas", role: "a soft even rustle", voice: shaker, key: false, hits: "xx xx xx xx"}
@@ -689,7 +689,7 @@
   lanes:
   - {name: "Bass drum", role: "a soft step on every beat", voice: kick, key: true, hits: "X... X... X... X...", words: ["step"]}
   - {name: "Snare rim", role: "light clicks between the beats", voice: rim, key: true, hits: "...x ..x. ...x ..x.", words: ["tak"]}
-  - {name: "Bass", role: "deep and long, lowest on 1", voice: bass, key: false, hits: "X--- ---- x--- --x-", notes: [38, 45, 45]}
+  - {name: "Bass", role: "deep and long, lowest on 1", voice: bassguitar, key: false, hits: "X--- ---- x--- --x-", notes: [38, 45, 45]}
   - {name: "Hi-hat", role: "a quiet, even tick", voice: hat, key: false, hits: "x.x. x.x. x.x. x.x."}
   record: "Walk one step on each low beat. When the walk feels steady, move your attention to the light clicks that fall between your steps."
 
@@ -705,11 +705,11 @@
   - {feel: "Two-Beat", how: "jazz, with the bass on one beat and the chord on the other"}
   - {feel: "Paso Doble March", how: "a Spanish march, without the scraper and the rolling drum"}
   lanes:
-  - {name: "Güira (metal scraper)", role: "a gallop, strongest on the beat", voice: guiro, key: true, hits: "X.xx X.xx X.xx X.xx", words: ["ONE", "and", "a", "TWO", "and", "a"]}
+  - {name: "Güira (metal scraper)", role: "a gallop, strongest on the beat", voice: guira, key: true, hits: "X.xx X.xx X.xx X.xx", words: ["ONE", "and", "a", "TWO", "and", "a"]}
   - {name: "Tambora, drum skin", role: "a quick roll that lands on the first beat", voice: tambora, key: true, hits: "X... .... .... .XXX", words: ["DUM", "da", "da", "da"]}
   - {name: "Tambora, wooden rim", role: "dry strokes between the rolls", voice: rim, key: false, hits: "...x x.xx x.xx x..."}
   - {name: "Bass drum", role: "the march, one stroke on each beat", voice: kick, key: false, hits: "X... X... X... X..."}
-  - {name: "Bass guitar", role: "simple notes on the beat", voice: bass, key: false, hits: "X--- X--- X--- X---", notes: [48, 43, 43, 48]}
+  - {name: "Bass guitar", role: "simple notes on the beat", voice: bassguitar, key: false, hits: "X--- X--- X--- X---", notes: [48, 43, 43, 48]}
   record: "March from foot to foot, one step on each beat, and listen for the metal scraper between your steps, under the voices and the horns."
 
 - feel: "Milonga con Traspié"
@@ -743,8 +743,8 @@
   lanes:
   - {name: "Bass drum and cymbals", role: "marching feet, strong on 1", voice: kick, key: true, hits: "X... x... X... x...", words: ["ONE", "two"]}
   - {name: "Snare drum", role: "crisp march strokes and a short roll, one typical version", voice: snare, key: true, hits: "X.xx x.x. X.xx xxxx"}
-  - {name: "Tuba", role: "low notes on both beats", voice: bass, key: false, hits: "X-.. x-.. X-.. x-..", notes: [40, 47, 40, 47]}
-  - {name: "Horns", role: "short chords between the beats", voice: piano, key: false, hits: "..x. ..x. ..x. ..x.", notes: [[59, 64, 68], [59, 64, 68], [59, 64, 68], [59, 64, 68]]}
+  - {name: "Tuba", role: "low notes on both beats", voice: tuba, key: false, hits: "X-.. x-.. X-.. x-..", notes: [40, 47, 40, 47]}
+  - {name: "Horns", role: "short chords between the beats", voice: horns, key: false, hits: "..x. ..x. ..x. ..x.", notes: [[59, 64, 68], [59, 64, 68], [59, 64, 68], [59, 64, 68]]}
   record: "The party side of the paso doble, for couples at a Spanish festival. Listen to the plain march under the voice and put one step on every beat."
 
 - feel: "Samba (Batucada)"
@@ -760,7 +760,7 @@
   - {feel: "Merengue", how: "also two quick beats, but square and without the heavy beat 2"}
   lanes:
   - {name: "Surdo (big drum)", role: "two beats, the second one heavy", voice: surdo, key: true, hits: "x... X... x... X...", words: ["tum", "TUM"]}
-  - {name: "Tamborim (small high drum)", role: "dances around the beat", voice: bongo, key: true, hits: "X.X. XX.X .X.X .XX.", words: ["te", "te", "te", "le", "te", "te", "te", "te", "le"]}
+  - {name: "Tamborim (small high drum)", role: "dances around the beat", voice: tamborim, key: true, hits: "X.X. XX.X .X.X .XX.", words: ["te", "te", "te", "le", "te", "te", "te", "te", "le"]}
   - {name: "Shaker (ganzá)", role: "never stops, four in each beat", voice: shaker, key: false, hits: "Xxxx Xxxx Xxxx Xxxx"}
   record: "A carnival hit for a whole crowd to sing and dance, with players from a carnival group in Rio. Listen to the low drum for the two beats, and to the small drums and hand drums that fill the space between."
 
@@ -778,7 +778,7 @@
   lanes:
   - {name: "Double bass", role: "short notes on all four beats", voice: bass, key: true, hits: "X. x. X. x.", notes: [45, 45, 40, 40], words: ["STEP", "and"]}
   - {name: "Piano", role: "dry chords together with the bass", voice: piano, key: true, hits: "X. x. X. x.", notes: [[45, 57, 60, 64], [57, 60, 64], [40, 56, 59, 64], [56, 59, 64]]}
-  - {name: "Bandoneons", role: "can join the beat or play the melody", voice: piano, key: false, hits: "X. x. X. x.", notes: [[69, 72], [69, 72], [68, 71], [68, 71]]}
+  - {name: "Bandoneons", role: "can join the beat or play the melody", voice: bandoneon, key: false, hits: "X. x. X. x.", notes: [[69, 72], [69, 72], [68, 71], [68, 71]]}
   record: "The even beat runs through the whole song, without the breaks that most tangos have. Follow the short, dry strokes under the melody and walk on them."
 
 - feel: "Tango Síncopa"
@@ -812,7 +812,7 @@
   lanes:
   - {name: "Double bass", role: "one long note on beat 1", voice: bass, key: true, hits: "X- -- --", notes: [45], words: ["STEP"]}
   - {name: "Piano", role: "short, light chords on 2 and 3", voice: piano, key: true, hits: ".. x. x.", notes: [[57, 60, 64], [57, 60, 64]], words: ["2", "3"]}
-  - {name: "Bandoneons", role: "fast notes that can run over the beat", voice: piano, key: false, hits: "xx xx xx", notes: [69, 71, 72, 71, 69, 68]}
+  - {name: "Bandoneons", role: "fast notes that can run over the beat", voice: bandoneon, key: false, hits: "xx xx xx", notes: [69, 71, 72, 71, 69, 68]}
   record: "Step only on the first beat of each bar until it feels easy. Then add one quick step on beat 2 or 3."
 
 - feel: "Viennese Waltz"
@@ -828,7 +828,7 @@
   - {feel: "Tango Vals", how: "the same three beats with tango instruments and tango steps"}
   lanes:
   - {name: "Double bass", role: "the strong ONE that drives the turn", voice: bass, key: true, hits: "X- .. ..", notes: [43], words: ["OOM"]}
-  - {name: "Violins and horns", role: "two light chords, in Vienna the first often comes a little early", voice: piano, key: true, hits: ".. x. x.", notes: [[59, 62, 67], [59, 62, 67]], words: ["pah", "pah"]}
+  - {name: "Violins and horns", role: "two light chords, in Vienna the first often comes a little early", voice: violins, key: true, hits: ".. x. x.", notes: [[59, 62, 67], [59, 62, 67]], words: ["pah", "pah"]}
   - {name: "Snare drum", role: "can double the light beats", voice: brush, key: false, hits: ".. x. x."}
   record: "A dance version at 58 bars a minute, a tempo used in competitions. Listen to the low note that starts every bar."
 
@@ -847,5 +847,5 @@
   - {name: "Bass drum", role: "the boom, on 1 and 3", voice: kick, key: true, hits: "X... .... X... ....", words: ["boom"]}
   - {name: "Snare rim", role: "two clicks after each boom", voice: rim, key: true, hits: "...X ..X. ...X ..X.", words: ["chick"]}
   - {name: "Shaker", role: "a light, uneven rustle that fills the gaps", voice: shaker, key: false, hits: "x.xx .xx. x.xx .xx."}
-  - {name: "Bass", role: "long notes with the boom", voice: bass, key: false, hits: "X--- --x- X--- --x-", notes: [45, 45, 41, 43]}
+  - {name: "Bass", role: "long notes with the boom", voice: bassguitar, key: false, hits: "X--- --x- X--- --x-", notes: [45, 45, 41, 43]}
   record: "Faster than most zouk. Look past the famous melody to the drums and say boom, chick, chick with them."

@@ -3,41 +3,28 @@
 (function () {
   var LOOKAHEAD = 0.15, TIMER_MS = 25, FADE = 0.02;
   var STRUM = 0.007;   // seconds from one string to the next
-  var audio = null, noise = null, output = null, playing = null, strings = {};
+  var SOUNDS = new URL('../audio/instruments/', document.currentScript.src);
+  var audio = null, output = null, playing = null, strings = {}, listing = null, takes = null, recordings = {};
 
   function context() {
-    if (audio) return audio;
-    audio = new AudioContext();
-    noise = audio.createBuffer(1, audio.sampleRate / 2, audio.sampleRate);
-    noise.getChannelData(0).forEach(function (_, i, data) { data[i] = Math.random() * 2 - 1; });
+    audio = audio || new AudioContext();
     return audio;
   }
 
-  // voice: [peak, seconds, [tone type, from Hz, to Hz, seconds] or null, [filter, Hz] of the noise or null]
-  var DRUMS = {
-    kick: [0.9, 0.22, ['sine', 130, 45, 0.22], null],
-    snare: [0.5, 0.17, ['triangle', 210, 150, 0.1], ['highpass', 1400]],
-    brush: [0.3, 0.14, null, ['bandpass', 3500]],
-    rim: [0.4, 0.05, ['square', 900, 700, 0.03], ['highpass', 3000]],
-    hat: [0.3, 0.05, null, ['highpass', 7500]],
-    openhat: [0.28, 0.25, null, ['highpass', 7000]],
-    ride: [0.25, 0.35, null, ['bandpass', 6500]],
-    shaker: [0.25, 0.07, null, ['bandpass', 5500]],
-    guiro: [0.3, 0.16, ['sawtooth', 90, 130, 0.14], ['bandpass', 4000]],
-    cowbell: [0.3, 0.18, ['square', 560, 555, 0.16], null],
-    clave: [0.5, 0.09, ['sine', 2400, 2350, 0.09], null],
-    woodblock: [0.5, 0.08, ['sine', 1100, 1000, 0.08], null],
-    clap: [0.45, 0.12, null, ['bandpass', 1600]],
-    tambourine: [0.3, 0.14, null, ['highpass', 8500]],
-    bongo: [0.45, 0.12, ['sine', 520, 460, 0.12], null],
-    conga: [0.45, 0.2, ['sine', 330, 290, 0.2], null],
-    surdo: [0.9, 0.4, ['sine', 85, 60, 0.4], null],
-    tambora: [0.7, 0.25, ['sine', 150, 95, 0.25], ['lowpass', 900]],
-    click: [0.35, 0.05, ['square', 1000, 970, 0.05], null],
-    clickFirst: [0.45, 0.05, ['square', 1500, 1450, 0.05], null],
+  // How loud each instrument is in a band; the recordings themselves differ (scripts/rhythm-sounds.mts measures them).
+  var BAND = {
+    kick: 0.3, snare: 0.2, rim: 0.14, hat: 0.07, foothat: 0.08, openhat: 0.08, ride: 0.07, brush: 0.12, clap: 0.2,
+    tambourine: 0.08, tambourinesnare: 0.18, shaker: 0.05, guiro: 0.08, washboard: 0.07, guira: 0.07, cowbell: 0.09,
+    clave: 0.12, woodblock: 0.1, bongo: 0.15, lowbongo: 0.18, tamborim: 0.13, conga: 0.18, lowconga: 0.2, tambora: 0.25,
+    surdo: 0.3, slap: 0.15, bass: 0.26, bassguitar: 0.24, tuba: 0.24, piano: 0.17, horns: 0.15, violins: 0.12, bandoneon: 0.12,
   };
-  var PITCHED = { bass: ['triangle', 0.6], piano: ['triangle', 0.3] };
-  var GUITAR_PEAK = 0.5;
+  var CLICKS = { click: [0.35, 1000], clickFirst: [0.45, 1500] };
+  // voice: [lowest Hz, highest Hz, longest seconds, the tones that its body makes louder: [Hz, dB]]
+  var STRINGS = {
+    guitar: [90, 16000, 1.2, [[210, 4], [1100, 5]]],
+    electricguitar: [80, 3800, 1.2, [[400, 3], [2200, 4]]],
+    banjo: [250, 16000, 0.35, [[700, 6], [2800, 6]]],
+  };
 
   function envelope(peak, at, seconds) {
     var gain = audio.createGain();
@@ -47,14 +34,52 @@
     return gain;
   }
 
-  function tone(type, from, to, seconds, at, out) {
-    var oscillator = audio.createOscillator();
-    oscillator.type = type;
-    oscillator.frequency.setValueAtTime(from, at);
-    oscillator.frequency.exponentialRampToValueAtTime(to, at + seconds);
-    oscillator.connect(out);
-    oscillator.start(at);
-    oscillator.stop(at + seconds);
+  function answered(answer) {
+    if (!answer.ok) throw new Error(answer.url + ': HTTP ' + answer.status);
+    return answer;
+  }
+
+  function take(voice, loud, note) {
+    return takes[voice].filter(function (one) { return one.loud === undefined || one.loud === loud; })
+      .reduce(function (best, one) { return Math.abs(one.note - note) < Math.abs(best.note - note) ? one : best; });
+  }
+
+  // An MP3 starts with a short silence, which would play every stroke late.
+  function attack(buffer) {
+    var data = buffer.getChannelData(0), first = data.findIndex(function (value) { return Math.abs(value) > 0.03; });
+    return Math.max(0, first / buffer.sampleRate - 0.002);
+  }
+
+  function record(file) {
+    recordings[file] = recordings[file] || fetch(new URL(file, SOUNDS), { signal: AbortSignal.timeout(20000) })
+      .then(function (answer) { return answered(answer).arrayBuffer(); })
+      .then(function (bytes) { return audio.decodeAudioData(bytes); })
+      .then(function (buffer) { return recordings[file] = { buffer: buffer, from: attack(buffer) }; })
+      .catch(function (error) {
+        delete recordings[file];   // The next click tries again.
+        throw error;
+      });
+    return recordings[file];
+  }
+
+  function load(rhythm) {
+    listing = listing || fetch(new URL('index.json', SOUNDS), { signal: AbortSignal.timeout(20000) })
+      .then(function (answer) { return answered(answer).json(); })
+      .then(function (found) { takes = found; })
+      .catch(function (error) {
+        listing = null;
+        throw error;
+      });
+    return listing.then(function () {
+      var files = new Set();
+      rhythm.lanes.forEach(function (lane) {
+        if (STRINGS[lane.voice]) return;
+        lane.strokes.forEach(function (stroke) {
+          (stroke.notes.length ? stroke.notes : [0]).forEach(function (note) { files.add(take(lane.voice, stroke.loud, note).file); });
+        });
+      });
+      return Promise.all(Array.from(files, record));
+    });
   }
 
   function frequency(note) {
@@ -91,49 +116,71 @@
     return made;
   }
 
-  function strum(notes, at, strength, length) {
+  function strum(voice, notes, at, strength, seconds) {
+    var string = STRINGS[voice], length = Math.min(seconds, string[2]);
     notes.forEach(function (note, i) {
       var start = at + i * STRUM, source = audio.createBufferSource();
       source.buffer = pluckedString(note);
-      // The two peaks stand for the wooden body: its air and the hard middle tones of a loud acoustic guitar.
-      source.connect(filter('highpass', 90, 0)).connect(filter('peaking', 210, 4)).connect(filter('peaking', 1100, 5))
-        .connect(envelope(GUITAR_PEAK * strength / Math.sqrt(notes.length), start, length));
+      string[3].reduce(function (from, body) { return from.connect(filter('peaking', body[0], body[1])); },
+        source.connect(filter('highpass', string[0], 0)).connect(filter('lowpass', string[1], 0)))
+        .connect(envelope(0.5 * strength / Math.sqrt(notes.length), start, length));
       source.start(start);
       source.stop(start + length);
     });
   }
 
+  function click(voice, at) {
+    var tone = audio.createOscillator();
+    tone.type = 'square';
+    tone.frequency.value = CLICKS[voice][1];
+    tone.connect(envelope(CLICKS[voice][0], at, 0.05));
+    tone.start(at);
+    tone.stop(at + 0.05);
+  }
+
+  function playTake(one, peak, at, rate, seconds) {
+    var source = audio.createBufferSource(), gain = audio.createGain(), found = recordings[one.file];
+    source.buffer = found.buffer;
+    source.playbackRate.value = rate;
+    gain.gain.setValueAtTime(peak, at);
+    source.connect(gain).connect(output);
+    source.start(at, found.from);
+    if (seconds) {   // The player lets go of the note.
+      gain.gain.setValueAtTime(peak, at + seconds);
+      gain.gain.linearRampToValueAtTime(0, at + seconds + 0.06);
+      source.stop(at + seconds + 0.06);
+    }
+  }
+
   function sound(voice, at, loud, notes, seconds) {
     var strength = loud ? 1 : 0.45, length = Math.max(0.12, Math.min(seconds * 0.95, 1.2));
-    if (voice === 'guitar') {
-      strum(notes, at, strength, length);
+    if (CLICKS[voice]) {
+      click(voice, at);
       return;
     }
-    if (PITCHED[voice]) {
-      notes.forEach(function (note) {
-        var hz = frequency(note);
-        var out = envelope(PITCHED[voice][1] * strength / Math.sqrt(notes.length), at, length);
-        tone(PITCHED[voice][0], hz, hz * 0.995, length, at, out);
-      });
+    if (STRINGS[voice]) {
+      strum(voice, notes, at, strength, length);
       return;
     }
-    var drum = DRUMS[voice], gain = envelope(drum[0] * strength, at, drum[1]);
-    if (drum[2]) tone(drum[2][0], drum[2][1], drum[2][2], drum[2][3], at, gain);
-    if (drum[3]) {
-      var source = audio.createBufferSource();
-      source.buffer = noise;
-      source.connect(filter(drum[3][0], drum[3][1], 0)).connect(gain);
-      source.start(at);
-      source.stop(at + drum[1]);
+    if (!notes.length) {
+      var hit = take(voice, loud, 0);
+      playTake(hit, BAND[voice] / hit.level * strength, at, 1, 0);
+      return;
     }
+    notes.forEach(function (note) {
+      var one = take(voice, loud, note);
+      playTake(one, BAND[voice] / one.level * strength / Math.sqrt(notes.length), at, Math.pow(2, (note - one.note) / 12), length);
+    });
   }
 
   function stop() {
     if (!playing) return;
+    playing.clear();
+    var isLoading = !playing.timer;
     clearInterval(playing.timer);
     cancelAnimationFrame(playing.frame);
-    playing.clear();
     playing = null;
+    if (isLoading) return;
     var stopped = output;
     stopped.gain.setValueAtTime(1, audio.currentTime);
     stopped.gain.linearRampToValueAtTime(0, audio.currentTime + FADE);
@@ -239,13 +286,12 @@
       head.style.left = percent(position);
     }
 
-    function start() {
-      stop();
-      context().resume();
+    function start(me) {
+      var limiter = audio.createDynamicsCompressor(), volume = audio.createGain();
+      volume.gain.value = 0.85;   // The limiter lets short peaks through; this keeps them below full scale.
       output = audio.createGain();
-      output.connect(audio.destination);
+      output.connect(limiter).connect(volume).connect(audio.destination);
       var step = 0, next = audio.currentTime + 0.08, queue = [], current = null;
-      var me = playing = { clear: clear };
       me.timer = setInterval(function () {
         if (next < audio.currentTime) next = audio.currentTime;   // A throttled background tab must not play the missed steps at once.
         while (next < audio.currentTime + LOOKAHEAD) {
@@ -257,7 +303,7 @@
             });
           });
           if (metronome.checked && step % rhythm.stepsPerBeat === 0) {
-            sound(step % (rhythm.beatsPerBar * rhythm.stepsPerBeat) ? 'click' : 'clickFirst', next, true);
+            sound(step % (rhythm.beatsPerBar * rhythm.stepsPerBeat) ? 'click' : 'clickFirst', next, true, [], 0);
           }
           queue.push([next, step, stepSeconds]);
           step = (step + 1) % steps;
@@ -278,7 +324,18 @@
         stop();
         return;
       }
-      start();
+      stop();
+      context().resume();
+      var me = playing = { clear: clear };
+      play.textContent = 'Loading…';
+      load(rhythm).then(function () {
+        if (playing === me) start(me);
+      }, function (error) {
+        console.error('The sounds of the rhythm did not load.', error);
+        if (playing !== me) return;
+        stop();
+        play.textContent = 'No sound. Try again';
+      });
       if (window.sdtsCount) window.sdtsCount('rhythm: play', { rhythm: rhythm.name });
     };
     clear();

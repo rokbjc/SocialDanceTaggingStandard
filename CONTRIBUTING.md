@@ -25,6 +25,7 @@ This repo holds three kinds of thing, with **different contribution rules**:
 | `data/origins.yaml` | `docs/model/dances/**`, `docs/model/vocabulary/genre/**`, `docs/javascripts/sdts-relations.json` | `python scripts/gen_dance_pages.py`, `gen_vocab_docs.py` |
 | `data/dance-pages.yaml`, `data/dance-links.yaml`, `data/example-tracks.yaml` | `docs/model/dances/**`, `docs/model/typical-tracks.md`, `docs/javascripts/sdts-relations.json`, the marked parts of `docs/README.md` | `python scripts/gen_start_page.py`, `gen_dance_pages.py`, `gen_vocab_docs.py` |
 | `data/feel-pages.yaml` | `docs/model/feels/**`, `docs/images/feels/**`, `docs/javascripts/sdts-relations.json` | `python scripts/gen_feel_pages.py`, `gen_vocab_docs.py` |
+| the list in `scripts/rhythm-sounds.mts` | `docs/audio/instruments/**` | `node scripts/rhythm-sounds.mts` (Node 24, ffmpeg) |
 | `docs/standard/spec.md`, `docs/sync/**`, `README.md` |: (edit directly) | - |
 
 Every generated file carries an `AUTO-GENERATED: DO NOT EDIT` header. If you see one, find its source above.
