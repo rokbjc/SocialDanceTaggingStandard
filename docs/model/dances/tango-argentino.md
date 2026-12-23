@@ -1,5 +1,7 @@
 # Tango (Argentino)
 
+<div class="sdts-graph" data-tag="dances:tango-argentino"></div>
+
 Partners walk around the floor in a close embrace. They improvise every step. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)
@@ -98,6 +100,21 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Osvaldo Pugliese: La Yumba**<br>Heavy beats ask for a strong walk, pressed into the floor. At the end of some phrases the music holds back, so the couple waits in the embrace and then moves on with new energy.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Tango de Pista** | your own | improvised, in the embrace, with the line of dance; no jumps | the organiser, three pieces |  |
+| **Tango Escenario** | your own | a stage routine; the embrace may open | the couple, up to four minutes |  |
+
+For comparison, the music of a social evening is mostly at 110–140 BPM.
+
+- The rules of Tango de Pista call it a social dance and ask the couples to move as on a social floor.
+
+**Rules of one event:** [Tango Buenos Aires World Dance Championship 2026](https://tangoba.org/wp-content/uploads/2026/07/TANGO-BUENOS-AIRES-WORLD-DANCE-CHAMPIONSHIP-2026-RULES-AND-REGULATIONS.docx-1.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

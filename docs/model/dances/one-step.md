@@ -1,5 +1,7 @@
 # One-Step
 
+<div class="sdts-graph" data-tag="dances:one-step"></div>
+
 A walking dance for couples. There is one step for every beat, and no fixed order of figures. Wikipedia: [One-Step](https://en.wikipedia.org/wiki/One-Step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)

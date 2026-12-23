@@ -1,5 +1,7 @@
 # Blues
 
+<div class="sdts-graph" data-tag="dances:blues-dancing"></div>
+
 Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">
@@ -98,6 +100,21 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Muddy Waters: I&#x27;m Ready**<br>At a walking speed, about twice as fast as the other two songs, dancers can step on every beat. Now and then the band stops between the sung lines, a moment to hold still together.<br>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter).")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Mix &amp; Match** | changes during the first round | judged one by one at first | the event, many tempos and styles |  |
+| **Strictly** | your own | all couples together, then battles | the event, many tempos and styles |  |
+
+For comparison, the music of a social evening is mostly at 60–120 BPM.
+
+- Blues Muse asks its judges to look first for the look of blues, such as an athletic posture, grounded movement and a pulse, then for partnership and for an answer to the music.
+
+**Rules of one event:** [Blues Fever](https://www.bluesfever.eu/competitions/) · [Blues Muse](https://www.bluesmuse.dance/competitions)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

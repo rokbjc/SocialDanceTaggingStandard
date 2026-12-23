@@ -1,5 +1,7 @@
 # Two-Beat
 
+<div class="sdts-graph" data-tag="rhythmic_feel:two-beat"></div>
+
 A bouncing oom-pah from the time before swing. The bass plays on 1 and 3, and the banjo or another chord instrument answers on 2 and 4.
 
 ## Hear and see the rhythm

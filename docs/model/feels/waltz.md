@@ -1,5 +1,7 @@
 # Waltz
 
+<div class="sdts-graph" data-tag="rhythmic_feel:waltz"></div>
+
 Music in threes: one strong beat and two light ones. The bass plays on 1, and the chords answer on 2 and 3.
 
 ## Hear and see the rhythm

@@ -1,5 +1,7 @@
 # Manouche Swing
 
+<div class="sdts-graph" data-tag="rhythmic_feel:manouche-swing"></div>
+
 Acoustic guitars take the place of the drums. They strum short, dry chords on all four beats, with more weight on 2 and 4, a way of playing called la pompe, the pump.
 
 ## Hear and see the rhythm

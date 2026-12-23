@@ -27,6 +27,17 @@ not need to know how this site is made.** Write what you know in plain words; we
 
 The form is on GitHub and needs a free GitHub account. Your comment and the answers to it are public.
 
+## A video for a dance
+
+Some dances have no video yet, because we want one that a dancer of that scene has confirmed. A good video:
+
+- shows the dance named on the page, so that a visitor recognises it at once
+- shows one to four couples, with their feet in view
+- shows social dancing, not a contest, a show or a choreography
+- is on YouTube and may be embedded in other sites
+
+A lesson is fine when it shows the dance to music.
+
 ## What happens then
 
 We read each comment. Before a description, a tempo or a track changes, we look for a second source: another scene, a

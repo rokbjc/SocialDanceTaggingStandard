@@ -1,74 +1,99 @@
 # Instrumentation
 
-The **instrumentation** vocabulary: each value's canonical name (what is stored), the aliases that resolve to it, and the axes that make it queryable.
+26 kinds of ensemble, from one player to a large band. Select a name to read its description.
 
 A track stores them in the field [Instrumentation](../../standard/fields/sdts/instrumentation.md).
 
-Axes, **size** ([solo](#ax-size-solo), [duo](#ax-size-duo), [trio](#ax-size-trio), [small](#ax-size-small), [medium](#ax-size-medium), [large](#ax-size-large)).
-
-Grouped by **size**.
-
 ## Solo ensembles
 
-<a id="solo-piano"></a>
-
-### 🎹 Solo Piano `SoP`
-
-size: [solo](#ax-size-solo)
-
-A single pianist covering every role from one instrument: the left hand is the rhythm section (bass plus chords), the right hand carries melody and improvisation, spanning composed ragtime, improvised stride, and driving boogie-woogie. Distinguished by the left-hand style (ragtime oom-pah march, stride's wide bass-to-chord leaps, boogie's relentless eight-to-the-bar ostinato).
-
-<sub>Aliases: Piano Solo</sub>
-
-<a id="solo-blues-performer"></a>
-
-### 🎸 Solo Blues Performer `SoB`
-
-size: [solo](#ax-size-solo)
-
-One person with a guitar and voice (often open-tuning slide/bottleneck plus a moaning, growling vocal), the most intimate form of blues, with no band and no production. Distinguished by its non-metronomic, breathing 'human' rhythm and slide guitar that imitates the voice; unlike Vocal + Piano, the single performer plays and sings simultaneously rather than being two musicians.
-
-<sub>Aliases: Solo Blues · Solo Blues Singer · Solo Blues Guitar</sub>
-
-<a id="solo"></a>
-
-### 👤 Solo `SOL`
-
-size: [solo](#ax-size-solo)
-
-A single performer of any kind, the generic catch-all when one musician carries the whole track but the instrument is unspecified or not piano/guitar.
-
-**Distinguishing trait:** use this only when the more specific Solo Piano or Solo Blues Performer does not apply; it asserts ensemble size of one without naming the instrument.
-
-<sub>Aliases: Solo Performer</sub>
+| Instrumentation | Code | Also called |
+|---|---|---|
+| [Solo Piano](#solo-piano) | `SoP` | `Piano Solo` |
+| [Solo Blues Performer](#solo-blues-performer) | `SoB` | `Solo Blues` · `Solo Blues Singer` · `Solo Blues Guitar` |
+| [Solo](#solo) | `SOL` | `Solo Performer` |
 
 ## Duo ensembles
 
-<a id="vocal-piano"></a>
+| Instrumentation | Code | Also called |
+|---|---|---|
+| [Vocal + Piano](#vocal-piano) | `VoP` | `Vocal and Piano` · `Voice and Piano` · `Vocal Piano Duo` |
+| [Duo](#duo) | `Duo` | `Duet Ensemble` |
+| [Blues Duo](#blues-duo) | `BlD` | `Blues Duet` |
 
-### 🎤 Vocal + Piano `VoP`
+## Trio ensembles
 
-size: [duo](#ax-size-duo)
+| Instrumentation | Code | Also called |
+|---|---|---|
+| [Jazz Trio](#jazz-trio) | `JzT` | `Piano Trio` · `Trio` |
+| [Rockabilly Trio](#rockabilly-trio) | `RbT` |  |
 
-One singer plus one pianist, the smallest ensemble that still gives the vocal full harmonic and rhythmic support, with the piano covering bass, chords, fills, and solos so the singer has expressive freedom. Distinguished by maximum intimacy and a sparse palette where every word and keystroke is audible; unlike Solo Blues Performer it is two distinct musicians, and unlike Jazz Trio it has no bass or drums.
+## Small ensembles
 
-<sub>Aliases: Vocal and Piano · Voice and Piano · Vocal Piano Duo</sub>
+| Instrumentation | Code | Also called |
+|---|---|---|
+| [Jazz Combo](#jazz-combo) | `JzC` | `Jazz Group` · `Small Jazz Combo` · `Jazz Quartet` · `Jazz Quintet` · `Jazz Sextet` · `Modern Swing Combo` · `Small Swing Combo` |
+| [Blues Band](#blues-band) | `BlB` | `Electric Blues Band` · `Chicago Blues Band` |
+| [Manouche](#manouche) | `Man` | `Manouche Ensemble` · `Gypsy Jazz Ensemble` · `Manouche Group` · `Gypsy Jazz` |
+| [String Band](#string-band) | `StB` | `Country String Band` · `Hillbilly Band` |
+| [New Orleans Small Group](#new-orleans-small-group) | `NOG` | `NOLA Small Group` · `New Orleans Combo` · `NOLA Combo` · `Rhythm Kings` |
+| [Rockabilly Combo](#rockabilly-combo) | `RbC` |  |
+| [Jump Blues Combo](#jump-blues-combo) | `JBC` |  |
+| [R&B Combo](#r-b-combo) | `RnB` | `R&B Combo with Piano` |
+| [Soul Combo](#soul-combo) | `SoC` | `Retro Soul Combo` · `Motown Combo` |
+| [Rock Combo](#rock-combo) | `RkC` |  |
+| [Vocal Acapella](#vocal-acapella) | `Aca` | `Vocal Acapella Group` · `Vocal Quartet` · `Acapella` · `Vocal Ensemble (Acapella)` |
+| [Electronic Swing](#electronic-swing) | `ElS` | `Electronic with Swing Samples` · `Electroswing Production` · `Swing Samples` |
 
-<a id="duo"></a>
+## Medium ensembles
 
-### 👥 Duo `Duo`
+| Instrumentation | Code | Also called |
+|---|---|---|
+| [New Orleans Brass Band](#new-orleans-brass-band) | `NOB` | `NOLA Brass Band` · `Brass Band` |
+| [Dixieland](#dixieland) | `Dix` | `Dixieland Ensemble` · `Dixieland Band` · `Dixieland Combo` |
+| [Soul Blues Band](#soul-blues-band) | `SBB` | `Soul Blues Combo` · `R&B Band` |
+| [Western Swing Band](#western-swing-band) | `WSB` |  |
 
-size: [duo](#ax-size-duo)
+## Large ensembles
 
-Any two-musician pairing, the generic two-piece when the specific instrument combination is unspecified or does not fit Vocal + Piano or Blues Duo.
+| Instrumentation | Code | Also called |
+|---|---|---|
+| [Big Band](#big-band) | `BB` | `Big Band Ensemble` · `Swing Big Band` · `Modern Big Band` · `Big Band Revival` · `Latin Jazz Big Band` |
+| [Orchestra](#orchestra) | `Orc` | `String Orchestra` · `Symphony Orchestra` |
 
-**Distinguishing trait:** use this only when the more specific duo values do not apply; it asserts an ensemble of two without naming the instruments or idiom.
+## Descriptions
 
-<sub>Aliases: Duet Ensemble</sub>
+Select a name to open it.
 
-<a id="blues-duo"></a>
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="big-band">🎺 Big Band</h3></summary>
 
-### 🎶 Blues Duo `BlD`
+<div class="sdts-graph" data-tag="instrumentation:big-band-ensemble"></div>
+
+size: [large](#ax-size-large)
+
+A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other, the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson's arranging template. Distinguished by a 'wall of sound' and huge dynamic range (whisper to full-ensemble shout chorus) that no smaller group can reproduce.
+
+<sub>Aliases: Big Band Ensemble · Swing Big Band · Modern Big Band · Big Band Revival · Latin Jazz Big Band</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="blues-band">⚡ Blues Band</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:blues-band"></div>
+
+size: [small](#ax-size-small)
+
+Electric guitar plus amplified harmonica plus rhythm section, the Chicago Blues sound born when Delta players electrified to cut through loud urban bars. Distinguished by a steady, danceable shuffle groove (drums and bass keep the tempo in the pocket) that retains blues rawness, a compromise between authenticity and danceability that solo Delta blues lacks.
+
+<sub>Aliases: Electric Blues Band · Chicago Blues Band</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="blues-duo">🎶 Blues Duo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:blues-duo"></div>
 
 size: [duo](#ax-size-duo)
 
@@ -78,159 +103,12 @@ Two musicians playing blues, typically a guitarist and a second guitar, harmonic
 
 <sub>Aliases: Blues Duet</sub>
 
-## Trio ensembles
+</details>
 
-<a id="jazz-trio"></a>
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="dixieland">🎺 Dixieland</h3></summary>
 
-### 🎼 Jazz Trio `JzT`
-
-size: [trio](#ax-size-trio)
-
-Piano plus double bass plus drums, the most intimate jazz ensemble that still carries a rhythm section, serving either as backing for a vocalist or as a standalone group. Distinguished by the 'air' and space that a big band cannot offer, supporting a soloist or singer without competing with the voice.
-
-<sub>Aliases: Piano Trio · Trio</sub>
-
-<a id="rockabilly-trio"></a>
-
-### 🤠 Rockabilly Trio `RbT`
-
-size: [trio](#ax-size-trio)
-
-Guitar plus slap bass plus drums (often drumless), the minimal lineup that defined the Sun Records rockabilly sound, raw and garage-like with slapback echo making a small group sound big. Distinguished by the slap bass that is simultaneously bass and percussion, and frequently absent or minimal drums.
-
-## Small ensembles
-
-<a id="jazz-combo"></a>
-
-### 🎷 Jazz Combo `JzC`
-
-size: [small](#ax-size-small)
-
-A small jazz group from trio to octet, most commonly a quintet (trumpet, sax, piano, bass, drums), using the same lineup across hot jazz, bebop, and hard bop where the difference is playing style rather than instrumentation. Distinguished by improvisational freedom and intimate interplay, more open and unpredictable than scored big band arrangements.
-
-<sub>Aliases: Jazz Group · Small Jazz Combo · Jazz Quartet · Jazz Quintet · Jazz Sextet · Modern Swing Combo · Small Swing Combo</sub>
-
-<a id="blues-band"></a>
-
-### ⚡ Blues Band `BlB`
-
-size: [small](#ax-size-small)
-
-Electric guitar plus amplified harmonica plus rhythm section, the Chicago Blues sound born when Delta players electrified to cut through loud urban bars. Distinguished by a steady, danceable shuffle groove (drums and bass keep the tempo in the pocket) that retains blues rawness, a compromise between authenticity and danceability that solo Delta blues lacks.
-
-<sub>Aliases: Electric Blues Band · Chicago Blues Band</sub>
-
-<a id="manouche"></a>
-
-### 🌹 Manouche `Man`
-
-size: [small](#ax-size-small)
-
-Acoustic guitars plus violin plus double bass with no drums and no horns, the all-string Hot Club format Django Reinhardt created, where rhythm comes entirely from 'la pompe' rhythm guitar and walking bass. Distinguished by being a unique all-acoustic lineup found in no other jazz genre, with the percussive 'la pompe' standing in for drums.
-
-<sub>Aliases: Manouche Ensemble · Gypsy Jazz Ensemble · Manouche Group · Gypsy Jazz</sub>
-
-<a id="string-band"></a>
-
-### 🪕 String Band `StB`
-
-size: [small](#ax-size-small)
-
-Fiddle plus guitar plus banjo plus double bass, the original all-acoustic country lineup from rural American home music-making, rooted in Irish/Scottish (fiddle) and African (banjo) traditions. Distinguished by a warm, organic, homemade folk sound where fiddle and banjo create the recognizable country character.
-
-<sub>Aliases: Country String Band · Hillbilly Band</sub>
-
-<a id="new-orleans-small-group"></a>
-
-### 🎺 New Orleans Small Group `NOG`
-
-size: [small](#ax-size-small)
-
-A small hot-jazz combo (front-line trumpet, clarinet, trombone over a rhythm section) playing the New Orleans/Dixieland repertoire in a club setting rather than the street, the seated, recording-band equivalent of the brass band (New Orleans Rhythm Kings, early Armstrong sides).
-
-**Distinguishing trait:** smaller and tighter than the marching New Orleans Brass Band, with a fixed seated rhythm section rather than portable tuba-and-banjo, while keeping the same collective front-line improvisation.
-
-<sub>Aliases: NOLA Small Group · New Orleans Combo · NOLA Combo · Rhythm Kings</sub>
-
-<a id="rockabilly-combo"></a>
-
-### 🕺 Rockabilly Combo `RbC`
-
-size: [small](#ax-size-small)
-
-A 4-6 piece rockabilly band that expands the classic trio with extra instruments such as a separate lead guitar, sax, piano, and a full drum kit. Distinguished from the Rockabilly Trio by being more layered and fuller rather than the raw, minimal three-piece Sun Records sound.
-
-<a id="jump-blues-combo"></a>
-
-### 💥 Jump Blues Combo `JBC`
-
-size: [small](#ax-size-small)
-
-A 5-7 piece sax-led R&B/jump format of the 1940s-50s (Louis Jordan's Tympany Five archetype) with tight rhythm, lead sax, vocal, and horn riffs, bridging big band swing and early R&B/rock'n'roll. Distinguished by sax-led dominance in the jump-blues idiom; unlike the later R&B Combo it sits in the 1940s-55 era with heavier sax focus.
-
-<a id="r-b-combo"></a>
-
-### 🎵 R&B Combo `RnB`
-
-size: [small](#ax-size-small)
-
-A 4-6 piece pre-soul R&B band of the 1950s-65 era with a mixed lead instrument (guitar, piano, or sax) and vocal-led repertoire, bridging the sax-led Jump Blues Combo and the horn-driven Soul Combo. Distinguished by its mixed lead and R&B repertoire of that era; unlike Soul Combo it predates the horn-section-dominant gospel-vocal soul sound.
-
-<sub>Aliases: R&B Combo with Piano</sub>
-
-<a id="soul-combo"></a>
-
-### ❤️ Soul Combo `SoC`
-
-size: [small](#ax-size-small)
-
-A 4-7 piece soul band of the 1965-and-later era (Stax/Atlantic/Motown lineage) with a tight rhythm section, horn section, and gospel-derived expressive vocal. Distinguished from the R&B Combo by a more prominent horn section and gospel-rooted vocal expressiveness.
-
-<sub>Aliases: Retro Soul Combo · Motown Combo</sub>
-
-<a id="rock-combo"></a>
-
-### 🤘 Rock Combo `RkC`
-
-size: [small](#ax-size-small)
-
-The post-1965 standard rock band format invented in the Beatles era: lead vocal plus two guitars plus bass plus drums. Distinguished from the Rockabilly Combo by being modern (post-1965) without slap bass and twang guitar; rarely used in a swing context.
-
-<a id="vocal-acapella"></a>
-
-### 🎙️ Vocal Acapella `Aca`
-
-size: [small](#ax-size-small)
-
-A vocal-only ensemble of 3-6 voices with no instrumental accompaniment (occasionally percussion or hand-claps), where the voices are the entire instrumentation in lead-plus-harmony arrangements. Distinguished from a combo-with-vocals by having only voices, and from Vocal + Piano by being three or more voices with no piano.
-
-<sub>Aliases: Vocal Acapella Group · Vocal Quartet · Acapella · Vocal Ensemble (Acapella)</sub>
-
-<a id="electronic-swing"></a>
-
-### 🎛️ Electronic Swing `ElS`
-
-size: [small](#ax-size-small)
-
-A DAW-produced format (one or two producers) combining programmed beats, synthesized bass, and sampled vintage big band brass and vocals, not an acoustic ensemble but a production. Distinguished from every acoustic instrumentation category by being studio production-based rather than a live ensemble.
-
-<sub>Aliases: Electronic with Swing Samples · Electroswing Production · Swing Samples</sub>
-
-## Medium ensembles
-
-<a id="new-orleans-brass-band"></a>
-
-### 🎺 New Orleans Brass Band `NOB`
-
-size: [medium](#ax-size-medium)
-
-A street wind ensemble, the roots of jazz, where three front-line horns (cornet/trumpet, clarinet, trombone) collectively improvise over a portable rhythm section of tuba, banjo, and marching drums. Distinguished by three-voice collective polyphony ('organized chaos') in which no one solos in the modern sense, and a recognizable syncopated second-line rhythm.
-
-<sub>Aliases: NOLA Brass Band · Brass Band</sub>
-
-<a id="dixieland"></a>
-
-### 🎺 Dixieland `Dix`
+<div class="sdts-graph" data-tag="instrumentation:dixieland-ensemble"></div>
 
 size: [medium](#ax-size-medium)
 
@@ -240,39 +118,116 @@ A traditional-jazz band built on collective front-line polyphony (cornet/trumpet
 
 <sub>Aliases: Dixieland Ensemble · Dixieland Band · Dixieland Combo</sub>
 
-<a id="soul-blues-band"></a>
+</details>
 
-### 🔥 Soul Blues Band `SBB`
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="duo">👥 Duo</h3></summary>
+
+size: [duo](#ax-size-duo)
+
+Any two-musician pairing, the generic two-piece when the specific instrument combination is unspecified or does not fit Vocal + Piano or Blues Duo.
+
+**Distinguishing trait:** use this only when the more specific duo values do not apply; it asserts an ensemble of two without naming the instruments or idiom.
+
+<sub>Aliases: Duet Ensemble</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="electronic-swing">🎛️ Electronic Swing</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:electronic-swing"></div>
+
+size: [small](#ax-size-small)
+
+A DAW-produced format (one or two producers) combining programmed beats, synthesized bass, and sampled vintage big band brass and vocals, not an acoustic ensemble but a production. Distinguished from every acoustic instrumentation category by being studio production-based rather than a live ensemble.
+
+<sub>Aliases: Electronic with Swing Samples · Electroswing Production · Swing Samples</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="jazz-combo">🎷 Jazz Combo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:jazz-combo"></div>
+
+size: [small](#ax-size-small)
+
+A small jazz group from trio to octet, most commonly a quintet (trumpet, sax, piano, bass, drums), using the same lineup across hot jazz, bebop, and hard bop where the difference is playing style rather than instrumentation. Distinguished by improvisational freedom and intimate interplay, more open and unpredictable than scored big band arrangements.
+
+<sub>Aliases: Jazz Group · Small Jazz Combo · Jazz Quartet · Jazz Quintet · Jazz Sextet · Modern Swing Combo · Small Swing Combo</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="jazz-trio">🎼 Jazz Trio</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:jazz-trio"></div>
+
+size: [trio](#ax-size-trio)
+
+Piano plus double bass plus drums, the most intimate jazz ensemble that still carries a rhythm section, serving either as backing for a vocalist or as a standalone group. Distinguished by the 'air' and space that a big band cannot offer, supporting a soloist or singer without competing with the voice.
+
+<sub>Aliases: Piano Trio · Trio</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="jump-blues-combo">💥 Jump Blues Combo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:jump-blues-combo"></div>
+
+size: [small](#ax-size-small)
+
+A 5-7 piece sax-led R&B/jump format of the 1940s-50s (Louis Jordan's Tympany Five archetype) with tight rhythm, lead sax, vocal, and horn riffs, bridging big band swing and early R&B/rock'n'roll. Distinguished by sax-led dominance in the jump-blues idiom; unlike the later R&B Combo it sits in the 1940s-55 era with heavier sax focus.
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="manouche">🌹 Manouche</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:manouche-ensemble"></div>
+
+size: [small](#ax-size-small)
+
+Acoustic guitars plus violin plus double bass with no drums and no horns, the all-string Hot Club format Django Reinhardt created, where rhythm comes entirely from 'la pompe' rhythm guitar and walking bass. Distinguished by being a unique all-acoustic lineup found in no other jazz genre, with the percussive 'la pompe' standing in for drums.
+
+<sub>Aliases: Manouche Ensemble · Gypsy Jazz Ensemble · Manouche Group · Gypsy Jazz</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="new-orleans-brass-band">🎺 New Orleans Brass Band</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:new-orleans-brass-band"></div>
 
 size: [medium](#ax-size-medium)
 
-Front-and-center vocal plus horn section plus rhythm section, a more produced sound than the Blues Band, pairing a gospel-trained voice with a polished rhythmic engine and 'glamorous' horns (Memphis Stax/Hi style). Distinguished by the vocal as protagonist (not the guitar) and the polish of horns and organ, making it the most accessible blues for a wide audience.
+A street wind ensemble, the roots of jazz, where three front-line horns (cornet/trumpet, clarinet, trombone) collectively improvise over a portable rhythm section of tuba, banjo, and marching drums. Distinguished by three-voice collective polyphony ('organized chaos') in which no one solos in the modern sense, and a recognizable syncopated second-line rhythm.
 
-<sub>Aliases: Soul Blues Combo · R&B Band</sub>
+<sub>Aliases: NOLA Brass Band · Brass Band</sub>
 
-<a id="western-swing-band"></a>
+</details>
 
-### 🐎 Western Swing Band `WSB`
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="new-orleans-small-group">🎺 New Orleans Small Group</h3></summary>
 
-size: [medium](#ax-size-medium)
+<div class="sdts-graph" data-tag="instrumentation:new-orleans-small-group"></div>
 
-Country instruments (fiddle, steel guitar) playing swing jazz, a unique fusion found in no other genre, with the lineup expanding from 5 to 18+ players and jazz elements (sax, trumpet) added on top. Distinguished by jazz sophistication and improvisation in a country form, with steel guitar tone and fiddle jazz solos that no jazz big band has, setting it apart from pure country.
+size: [small](#ax-size-small)
 
-## Large ensembles
+A small hot-jazz combo (front-line trumpet, clarinet, trombone over a rhythm section) playing the New Orleans/Dixieland repertoire in a club setting rather than the street, the seated, recording-band equivalent of the brass band (New Orleans Rhythm Kings, early Armstrong sides).
 
-<a id="big-band"></a>
+**Distinguishing trait:** smaller and tighter than the marching New Orleans Brass Band, with a fixed seated rhythm section rather than portable tuba-and-banjo, while keeping the same collective front-line improvisation.
 
-### 🎺 Big Band `BB`
+<sub>Aliases: NOLA Small Group · New Orleans Combo · NOLA Combo · Rhythm Kings</sub>
 
-size: [large](#ax-size-large)
+</details>
 
-A large ensemble organized into sections (saxes, trumpets, trombones, rhythm) that trade and answer each other, the sound that defined the swing era and created the music for Lindy Hop, built on Fletcher Henderson's arranging template. Distinguished by a 'wall of sound' and huge dynamic range (whisper to full-ensemble shout chorus) that no smaller group can reproduce.
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="orchestra">🎻 Orchestra</h3></summary>
 
-<sub>Aliases: Big Band Ensemble · Swing Big Band · Modern Big Band · Big Band Revival · Latin Jazz Big Band</sub>
-
-<a id="orchestra"></a>
-
-### 🎻 Orchestra `Orc`
+<div class="sdts-graph" data-tag="instrumentation:orchestra"></div>
 
 size: [large](#ax-size-large)
 
@@ -281,6 +236,169 @@ A large ensemble built around a string section, often with woodwinds, brass, and
 **Distinguishing trait:** led by bowed strings rather than the sax/trumpet/trombone sections that define a Big Band, producing a sweeping, smooth backdrop rather than a swinging, sectional shout.
 
 <sub>Aliases: String Orchestra · Symphony Orchestra</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="r-b-combo">🎵 R&amp;B Combo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:rb-combo"></div>
+
+size: [small](#ax-size-small)
+
+A 4-6 piece pre-soul R&B band of the 1950s-65 era with a mixed lead instrument (guitar, piano, or sax) and vocal-led repertoire, bridging the sax-led Jump Blues Combo and the horn-driven Soul Combo. Distinguished by its mixed lead and R&B repertoire of that era; unlike Soul Combo it predates the horn-section-dominant gospel-vocal soul sound.
+
+<sub>Aliases: R&B Combo with Piano</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="rock-combo">🤘 Rock Combo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:rock-combo"></div>
+
+size: [small](#ax-size-small)
+
+The post-1965 standard rock band format invented in the Beatles era: lead vocal plus two guitars plus bass plus drums. Distinguished from the Rockabilly Combo by being modern (post-1965) without slap bass and twang guitar; rarely used in a swing context.
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="rockabilly-combo">🕺 Rockabilly Combo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:rockabilly-combo"></div>
+
+size: [small](#ax-size-small)
+
+A 4-6 piece rockabilly band that expands the classic trio with extra instruments such as a separate lead guitar, sax, piano, and a full drum kit. Distinguished from the Rockabilly Trio by being more layered and fuller rather than the raw, minimal three-piece Sun Records sound.
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="rockabilly-trio">🤠 Rockabilly Trio</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:rockabilly-trio"></div>
+
+size: [trio](#ax-size-trio)
+
+Guitar plus slap bass plus drums (often drumless), the minimal lineup that defined the Sun Records rockabilly sound, raw and garage-like with slapback echo making a small group sound big. Distinguished by the slap bass that is simultaneously bass and percussion, and frequently absent or minimal drums.
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="solo">👤 Solo</h3></summary>
+
+size: [solo](#ax-size-solo)
+
+A single performer of any kind, the generic catch-all when one musician carries the whole track but the instrument is unspecified or not piano/guitar.
+
+**Distinguishing trait:** use this only when the more specific Solo Piano or Solo Blues Performer does not apply; it asserts ensemble size of one without naming the instrument.
+
+<sub>Aliases: Solo Performer</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="solo-blues-performer">🎸 Solo Blues Performer</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:solo-blues-performer"></div>
+
+size: [solo](#ax-size-solo)
+
+One person with a guitar and voice (often open-tuning slide/bottleneck plus a moaning, growling vocal), the most intimate form of blues, with no band and no production. Distinguished by its non-metronomic, breathing 'human' rhythm and slide guitar that imitates the voice; unlike Vocal + Piano, the single performer plays and sings simultaneously rather than being two musicians.
+
+<sub>Aliases: Solo Blues · Solo Blues Singer · Solo Blues Guitar</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="solo-piano">🎹 Solo Piano</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:solo-piano"></div>
+
+size: [solo](#ax-size-solo)
+
+A single pianist covering every role from one instrument: the left hand is the rhythm section (bass plus chords), the right hand carries melody and improvisation, spanning composed ragtime, improvised stride, and driving boogie-woogie. Distinguished by the left-hand style (ragtime oom-pah march, stride's wide bass-to-chord leaps, boogie's relentless eight-to-the-bar ostinato).
+
+<sub>Aliases: Piano Solo</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="soul-blues-band">🔥 Soul Blues Band</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:soul-blues-band"></div>
+
+size: [medium](#ax-size-medium)
+
+Front-and-center vocal plus horn section plus rhythm section, a more produced sound than the Blues Band, pairing a gospel-trained voice with a polished rhythmic engine and 'glamorous' horns (Memphis Stax/Hi style). Distinguished by the vocal as protagonist (not the guitar) and the polish of horns and organ, making it the most accessible blues for a wide audience.
+
+<sub>Aliases: Soul Blues Combo · R&B Band</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="soul-combo">❤️ Soul Combo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:soul-combo"></div>
+
+size: [small](#ax-size-small)
+
+A 4-7 piece soul band of the 1965-and-later era (Stax/Atlantic/Motown lineage) with a tight rhythm section, horn section, and gospel-derived expressive vocal. Distinguished from the R&B Combo by a more prominent horn section and gospel-rooted vocal expressiveness.
+
+<sub>Aliases: Retro Soul Combo · Motown Combo</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="string-band">🪕 String Band</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:string-band"></div>
+
+size: [small](#ax-size-small)
+
+Fiddle plus guitar plus banjo plus double bass, the original all-acoustic country lineup from rural American home music-making, rooted in Irish/Scottish (fiddle) and African (banjo) traditions. Distinguished by a warm, organic, homemade folk sound where fiddle and banjo create the recognizable country character.
+
+<sub>Aliases: Country String Band · Hillbilly Band</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="vocal-piano">🎤 Vocal + Piano</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:vocal-piano"></div>
+
+size: [duo](#ax-size-duo)
+
+One singer plus one pianist, the smallest ensemble that still gives the vocal full harmonic and rhythmic support, with the piano covering bass, chords, fills, and solos so the singer has expressive freedom. Distinguished by maximum intimacy and a sparse palette where every word and keystroke is audible; unlike Solo Blues Performer it is two distinct musicians, and unlike Jazz Trio it has no bass or drums.
+
+<sub>Aliases: Vocal and Piano · Voice and Piano · Vocal Piano Duo</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="vocal-acapella">🎙️ Vocal Acapella</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:vocal-acapella-group"></div>
+
+size: [small](#ax-size-small)
+
+A vocal-only ensemble of 3-6 voices with no instrumental accompaniment (occasionally percussion or hand-claps), where the voices are the entire instrumentation in lead-plus-harmony arrangements. Distinguished from a combo-with-vocals by having only voices, and from Vocal + Piano by being three or more voices with no piano.
+
+<sub>Aliases: Vocal Acapella Group · Vocal Quartet · Acapella · Vocal Ensemble (Acapella)</sub>
+
+</details>
+
+<details class="sdts-term" markdown="1">
+<summary markdown="0"><h3 id="western-swing-band">🐎 Western Swing Band</h3></summary>
+
+<div class="sdts-graph" data-tag="instrumentation:western-swing-band"></div>
+
+size: [medium](#ax-size-medium)
+
+Country instruments (fiddle, steel guitar) playing swing jazz, a unique fusion found in no other genre, with the lineup expanding from 5 to 18+ players and jazz elements (sax, trumpet) added on top. Distinguished by jazz sophistication and improvisation in a country form, with steel guitar tone and fiddle jazz solos that no jazz big band has, setting it apart from pure country.
+
+</details>
 
 ## Axis reference
 

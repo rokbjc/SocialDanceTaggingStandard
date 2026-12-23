@@ -1,5 +1,7 @@
 # Kizomba
 
+<div class="sdts-graph" data-tag="rhythmic_feel:kizomba"></div>
+
 A slow, smooth rhythm from Angola. A soft bass drum on every beat gives the walk, and light clicks between the beats give the sway.
 
 ## Hear and see the rhythm

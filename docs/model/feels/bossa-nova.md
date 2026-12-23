@@ -1,5 +1,7 @@
 # Bossa Nova
 
+<div class="sdts-graph" data-tag="rhythmic_feel:bossa-nova"></div>
+
 A soft, flowing feel from Brazil that grew out of samba. The bass is calm and even, and quiet guitar chords fall around it in an uneven pattern.
 
 ## Hear and see the rhythm

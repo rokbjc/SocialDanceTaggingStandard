@@ -1,5 +1,7 @@
 # Tap Dance
 
+<div class="sdts-graph" data-tag="dances:tap-dance"></div>
+
 The dancer makes music with metal plates under the shoes: the feet play like a drum. Many dancers improvise, as jazz musicians do. Wikipedia: [Tap dance](https://en.wikipedia.org/wiki/Tap_dance).
 
 <div class="sdts-videos" markdown="1">

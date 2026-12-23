@@ -1,5 +1,7 @@
 # Country Cha-Cha
 
+<div class="sdts-graph" data-tag="dances:country-cha-cha"></div>
+
 A slow, playful cha-cha danced to country songs. Couples take a small triple step, cha-cha-cha, in every bar and add turns. Wikipedia: [Country–western dance](https://en.wikipedia.org/wiki/Country%E2%80%93western_dance).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ A slow, playful cha-cha danced to country songs. Couples take a small triple ste
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Country+Cha-Cha%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -76,6 +80,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Brooks &amp; Dunn: Neon Moon**<br>An even ballad beat at about 102 beats a minute leaves time for two slow steps and the quick triple of the cha-cha. The eighth notes are straight, not swung, so the three quick steps stay even.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced | 102–116 |
+
+For comparison, the music of a social evening is mostly at 100–115 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

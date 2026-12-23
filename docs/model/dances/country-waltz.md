@@ -1,5 +1,7 @@
 # Country Waltz
 
+<div class="sdts-graph" data-tag="dances:country-waltz"></div>
+
 The waltz of the country dance hall. Couples glide around the floor in boots, one step on each beat of three, and turn under joined hands without the high rise and fall of the ballroom. Wikipedia: [Country–western dance](https://en.wikipedia.org/wiki/Country%E2%80%93western_dance).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ The waltz of the country dance hall. Couples glide around the floor in boots, on
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Country+Waltz%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -70,6 +74,18 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced | 84–90 |
+
+For comparison, the music of a social evening is mostly at 85–100 BPM, by our own estimate.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

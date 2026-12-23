@@ -1,5 +1,7 @@
 # Rumba (Intl)
 
+<div class="sdts-graph" data-tag="dances:rumba-ballroom"></div>
+
 A slow and romantic dance. Partners stay almost in one place, and the hips move as the weight settles after each step. Wikipedia: [Ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -87,6 +89,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Doris Day: Perhaps, Perhaps, Perhaps**<br>The slow, gentle Cuban rhythm leaves time to straighten the knee and let the hip follow before the next step. With an easy beat at competition tempo, it works for beginners and for serious practice.<br>[Adult Standards](../../model/vocabulary/genre.md#adult-standards "The Great American Songbook, the canon of classic American popular songs from the 1920s-60s that became enduring jazz standards (Porter, Gershwin, Berlin).") · [Bolero-Rumba](../../model/feels/bolero-rumba.md "A slow, romantic Cuban 4/4 on a gentle conga pattern with low notes just after beats 3 and 4, the ballad feel the ballroom Rumba is danced to.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 100–108 |
+
+For comparison, the music of a social evening is mostly at 96–112 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

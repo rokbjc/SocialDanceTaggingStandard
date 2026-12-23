@@ -12,9 +12,9 @@ cd dotnet && dotnet test SocialDanceTaggingStandard.slnx
 dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes
 python scripts/validate_data.py                  # data/ against schemas/ + vocabulary cross-checks
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/ + docs/images/scales/ + docs/images/one-field.svg
-python scripts/gen_vocab_docs.py                 # data/vocabulary/ + origins.yaml -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
+python scripts/gen_vocab_docs.py                 # data/vocabulary/ + origins.yaml + dance-pages.yaml + feel-pages.yaml -> docs/model/vocabulary/ + docs/javascripts/sdts-relations.json + BaselineVocabulary.g.cs
 python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
-python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + dance-evenings.yaml + origins.yaml + example tracks + vocabulary -> docs/model/dances/
+python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + dance-evenings.yaml + dance-contests.yaml + origins.yaml + example tracks + vocabulary -> docs/model/dances/ + docs/model/social-and-contests.md (marked parts)
 python scripts/gen_feel_pages.py                # data/feel-pages.yaml + vocabulary -> docs/model/feels/ + docs/images/feels/
 python scripts/gen_conformance_vectors.py        # data/field-constraints.yaml -> conformance/vectors/validation/
 python scripts/gen_ids.py                        # data/fields.yaml -> dotnet/src/*/Generated/*.g.cs
@@ -27,7 +27,8 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all eight generators and commit their
 output. `.github/workflows/ci.yml` regenerates and fails on `git diff`. Never hand-edit generated output:
-`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, the marked parts of `docs/README.md`,
+`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, `docs/javascripts/sdts-relations.json`,
+the marked parts of `docs/README.md`,
 `conformance/vectors/validation/`,
 `schemas/sdvo.schema.json`, `dotnet/src/*/Generated/`.
 
@@ -42,6 +43,7 @@ A value with a YAML source is generated, never hand-written: extend `scripts/gen
 | `data/fields.yaml` | field registry: schema, bindings, field `status`, spec `version` |
 | `data/vocabulary/` | hand-maintained values: `core/` = music dimensions, `packs/<name>/` = dances of one family, `manifest.yaml` = index. Rules: `data/vocabulary/README.md` |
 | `data/dance-evenings.yaml` | at which kinds of event a dance is danced, with a source for each; informative. Rules: the head of the file |
+| `data/dance-contests.yaml` | how contests in a dance differ from a social evening, with a source for each; informative. Rules: the head of the file, `scripts/_contests.py` |
 | `data/origins.yaml` | how a dance or a genre came about, with sources; informative. Rules: the head of the file, `schemas/origins.schema.json`, `scripts/_origins.py` |
 | `docs/standard/spec.md` | the spec; normative rules are in §Conformance |
 | `requirements/` | `standard.md` (STD-*), `library.md` (LIB-* and the public-release checklist) |
@@ -107,8 +109,10 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
   `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` (LIB-F-10).
 - A change of the public API is recorded in the project's `PublicAPI.Unshipped.txt` (a removed member as
   `*REMOVED*<line>`); a release moves the lines to `PublicAPI.Shipped.txt`.
-- A breaking API change in the `dotnet/src` projects breaks downstream consumers that build them from
-  source. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
+- A path that the code opens, reads or writes is a `FileInfo` or `DirectoryInfo` in the public API, not a `string`. A path
+  pattern that is only parsed (`PathIngest`, `PathParser`) stays a `string`: `FileInfo` would resolve it against the
+  current directory.
+- Consumers use the published packages, so a breaking API change reaches them with the next release. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
   `-p:SdtsArtifactsPath=<dir>` (`dotnet/Directory.Build.props`).
 - The root `.editorconfig` is the shared editor configuration; `dotnet/.editorconfig` adds analyzer
   severities for `dotnet/`.

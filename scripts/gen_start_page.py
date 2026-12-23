@@ -239,11 +239,11 @@ def banner(track: dict) -> str:
     return banner_picture(track, cards, footer)
 
 
-def replace_part(text: str, name: str, content: str) -> str:
+def replace_part(text: str, name: str, content: str, page: object) -> str:
     pattern = re.compile(rf"(<!-- {name}:begin[^>]*-->\n).*?(<!-- {name}:end -->)", re.S)
     replaced, count = pattern.subn(lambda m: f"{m[1]}\n{content}\n\n{m[2]}", text)
     if count != 1:
-        sys.exit(f"{START_PAGE}: expected one pair of {name} markers, found {count}")
+        sys.exit(f"{page}: expected one pair of {name} markers, found {count}")
     return replaced
 
 
@@ -255,7 +255,7 @@ def main() -> None:
                           ("tag-overview", tag_overview()),
                           ("featured-track", featured_track(examples["featured"])),
                           ("typical-tracks", dance_table(start_page_examples))):
-        text = replace_part(text, name, content)
+        text = replace_part(text, name, content, START_PAGE)
     START_PAGE.write_text(text, encoding="utf-8", newline="\n")
     TRACKS_PAGE.write_text(typical_tracks_page(examples["typical"]), encoding="utf-8", newline="\n")
     featured = examples["featured"]

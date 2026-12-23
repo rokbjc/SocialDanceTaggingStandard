@@ -1,5 +1,7 @@
 # Polka
 
+<div class="sdts-graph" data-tag="dances:polka"></div>
+
 A quick couple dance. The steps have a small hop in them, and couples turn as they travel around the floor. Wikipedia: [Polka](https://en.wikipedia.org/wiki/Polka).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)
@@ -82,6 +84,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Will Glahé: Beer Barrel Polka**<br>A steady one-two marks the floor for the hop-step-close, so the couple can keep turning around the room. The quick beat leaves little time on each foot, and the steps stay short and springy.<br>[Folk](../../model/vocabulary/genre.md#folk "Acoustic, vocal, narrative-driven music rooted in each nation&#x27;s traditional music, plus the 1950s-60s revival (Dylan, Baez, Seeger).") · [Two-Beat](../../model/feels/two-beat.md "A pre-swing &#x27;oom-pah&#x27; feel that stresses beats 1 and 3 in 4/4, with the bass on the roots and banjo/guitar on the afterbeats, characteristic of Dixieland, ragtime and New Orleans hot jazz.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic, country** | your own | no lifts, no jumps | the DJ, not announced | 106–120 |
+
+For comparison, the music of a social evening is mostly at 105–125 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

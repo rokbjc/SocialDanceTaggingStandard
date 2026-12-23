@@ -1,5 +1,7 @@
 # Rockabilly
 
+<div class="sdts-graph" data-tag="rhythmic_feel:rockabilly"></div>
+
 Country music meets rhythm and blues: a quick shuffle with a hard accent on 2 and 4. The strings of the double bass slap against the wood and click like a drum.
 
 ## Hear and see the rhythm

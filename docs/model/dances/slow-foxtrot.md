@@ -1,5 +1,7 @@
 # Slow Foxtrot
 
+<div class="sdts-graph" data-tag="dances:foxtrot-slow"></div>
+
 A smooth, slow ballroom dance. Couples glide around the floor in long steps, and one movement runs into the next. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -86,6 +88,16 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Frank Sinatra: Fly Me to the Moon**<br>Soft swing notes, long then short, connect the beats and help dancers glide from one long step into the next. The beat is easy to hear at any level, at the fast end of slow foxtrot.<br>[Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine in the style of the dance | the organiser | 112–120 |
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

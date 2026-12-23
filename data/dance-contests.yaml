@@ -1,0 +1,257 @@
+# How contests in a dance differ from an ordinary social evening: the part "In contests" of a dance page and the tables of
+# docs/model/social-and-contests.md. Informative, no rule of the standard uses it. scripts/_contests.py checks the file.
+#
+# sources: every rulebook or page, by a short key. A source counts only when somebody opened it and read it.
+#   scope: federation = rules for all contests of one organisation, event = rules of one event, guide = no rules, a description.
+# dances: only dances with a source stand here.
+#   contests: one entry per kind of contest. partner, dancing, music: a few words each; music says who picks it.
+#   tempo: [lowest, highest] in BPM over all rounds, only when the source gives it.
+#   notes: one sentence each.
+# The social tempo is not repeated here: it comes from data/vocabulary/.
+
+sources:
+  ilhc:
+    title: "International Lindy Hop Championships"
+    url: https://ilhc.com/competitions/
+    read: 2026-12-23
+    scope: event
+  strictly:
+    title: "J. S. Almonte: Speaking Strictly Lindy Hop"
+    url: https://www.jsalmonteproductions.com/wanderingandpondering/2026/6/23/speaking-strictly-lindy-hop
+    read: 2026-12-23
+    scope: guide
+  calbal:
+    title: "California Balboa Classic"
+    url: https://calbalclassic.com/2025-competitions/
+    read: 2026-12-23
+    scope: event
+  bluesfever:
+    title: "Blues Fever"
+    url: https://www.bluesfever.eu/competitions/
+    read: 2026-12-23
+    scope: event
+  bluesmuse:
+    title: "Blues Muse"
+    url: https://www.bluesmuse.dance/competitions
+    read: 2026-12-23
+    scope: event
+  open:
+    title: "The Open Swing Dance Championships 2025"
+    url: https://theopenswing.com/wp-content/uploads/2025/08/The-Open-Rules-V8-07.31.2025.pdf
+    read: 2026-12-23
+    scope: event
+  nasde:
+    title: "NASDE, rules for Classic and Showcase"
+    url: https://nasde.net/nasde-rules/
+    read: 2026-12-23
+    scope: federation
+  wsdc:
+    title: "World Swing Dance Council, rules for registered events 2026"
+    url: https://www.worldsdc.com/wp-content/uploads/2026/03/Revised-WSDC-Registry-Event-Rules-Updated-Jan172026-V2026.1B.pdf
+    read: 2026-12-23
+    scope: federation
+  wrrc:
+    title: "World Rock'n'Roll Confederation, Boogie Woogie regulation"
+    url: https://www.wrrc.org/documents/bw/TR_0007_12_BW_Regulation.pdf
+    read: 2026-12-23
+    scope: federation
+  wrrc-music:
+    title: "World Rock'n'Roll Confederation, music guidelines"
+    url: https://www.wrrc.org/documents/general/TR_0010_10_Music_Guidelines_for_BW_&_RR_competitions.pdf
+    read: 2026-12-23
+    scope: federation
+  mundial:
+    title: "Tango Buenos Aires World Dance Championship 2026"
+    url: https://tangoba.org/wp-content/uploads/2026/07/TANGO-BUENOS-AIRES-WORLD-DANCE-CHAMPIONSHIP-2026-RULES-AND-REGULATIONS.docx-1.pdf
+    read: 2026-12-23
+    scope: event
+  ido:
+    title: "International Dance Organization, rules 2026"
+    url: https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf
+    read: 2026-12-23
+    scope: federation
+  wdsf:
+    title: "World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)"
+    url: https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf
+    read: 2026-12-23
+    scope: federation
+  dancesport:
+    title: "Wikipedia: Dancesport"
+    url: https://en.wikipedia.org/wiki/Dancesport
+    read: 2026-12-23
+    scope: guide
+  salsasummit:
+    title: "World Salsa Summit"
+    url: https://worldsalsasummit.com/rules/
+    read: 2026-12-23
+    scope: event
+  euroson:
+    title: "Euroson Latino 2026"
+    url: https://eurosonlatino.com.mx/en/reglas
+    read: 2026-12-23
+    scope: event
+  hustleprague:
+    title: "Share the Vibe, Hustle Prague"
+    url: https://www.sharethevibe.cz/jack-and-jill
+    read: 2026-12-23
+    scope: event
+  ucwdc:
+    title: "United Country Western Dance Council, rules for couples 2023 to 2025"
+    url: https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf
+    read: 2026-12-23
+    scope: federation
+
+dances:
+  "Lindy Hop":
+    contests:
+      - {name: "Draw", partner: "drawn by lot", dancing: "a social dance contest", music: "the event", tempo: [150, 210], source: ilhc}
+      - {name: "Strictly", partner: "your own", dancing: "spontaneous; prepared sequences are not forbidden", music: "the event", tempo: [170, 230], source: ilhc}
+      - {name: "NORMAlizer", partner: "your own", dancing: "aerials and acrobatics are welcome", music: "the event", tempo: [220, 260], source: ilhc}
+      - {name: "Classic", partner: "your own", dancing: "a routine without aerials", music: "the couple", source: ilhc}
+    notes:
+      - {text: "In Strictly the judges may use any criteria they want, so there is no list of points to dance for.", source: strictly}
+  "Solo Jazz":
+    contests:
+      - {name: "Jazz", partner: "none", dancing: "solo", music: "the event", tempo: [170, 230], source: ilhc}
+  "Balboa":
+    contests:
+      - {name: "Mixed Couples", partner: "drawn by lot for each round", dancing: "judged as a couple in the final", music: "the DJ", source: calbal}
+      - {name: "Classic", partner: "your own", dancing: "partnering and musicality, and the energy of Bal-Swing", music: "the event; the Open final has a live band", source: calbal}
+      - {name: "Pure Balboa Classic", partner: "your own", dancing: "closed position", music: "the DJ", source: calbal}
+      - {name: "Invitational Mixed Couples", partner: "drawn by lot", dancing: "one couple at a time", music: "drawn from songs that the dancers sent in", tempo: [190, 250], source: calbal}
+    notes:
+      - {text: "The dancers of the Invitational may also send in a slow song, which the event counts at 80 to 100 BPM.", source: calbal}
+      - {text: "In Pure Balboa the judges use their own criteria.", source: calbal}
+  "Blues":
+    contests:
+      - {name: "Mix & Match", partner: "changes during the first round", dancing: "judged one by one at first", music: "the event, many tempos and styles", source: bluesfever}
+      - {name: "Strictly", partner: "your own", dancing: "all couples together, then battles", music: "the event, many tempos and styles", source: bluesfever}
+    notes:
+      - {text: "Blues Muse asks its judges to look first for the look of blues, such as an athletic posture, grounded movement and a pulse, then for partnership and for an answer to the music.", source: bluesmuse}
+  "West Coast Swing":
+    contests:
+      - {name: "Jack & Jill", partner: "drawn by lot", dancing: "social skills, lead and follow; lifts only for Champions", music: "the DJ", source: open}
+      - {name: "Strictly Swing", partner: "your own", dancing: "the social side of the dance, no lifts", music: "the DJ, at random and not announced", source: open}
+      - {name: "Classic", partner: "your own", dancing: "a routine, one foot always on the floor", music: "the couple", source: nasde}
+      - {name: "Showcase", partner: "your own", dancing: "a routine with at least three lifts", music: "the couple", source: nasde}
+      - {name: "Couples, slow dance", partner: "your own", dancing: "every couple dances a slow and a fast dance", music: "the organiser", tempo: [88, 100], source: ido}
+      - {name: "Couples, fast dance", partner: "your own", dancing: "every couple dances a slow and a fast dance", music: "the organiser", tempo: [104, 124], source: ido}
+    notes:
+      - {text: "In a Jack & Jill final the event may offer a choice of music, for example slow blues or fast contemporary.", source: wsdc}
+  "Carolina Shag":
+    contests:
+      - {name: "Strictly Shag", partner: "your own", dancing: "social shag, no lifts", music: "the rules do not say", source: open}
+      - {name: "Classic and Showcase", partner: "your own", dancing: "a routine; only Showcase has lifts", music: "the couple", source: nasde}
+  "Boogie Woogie":
+    contests:
+      - {name: "Fast round, main class", partner: "your own", dancing: "technique, figures and a spontaneous answer to the music", music: "a list that the federation approved", tempo: [200, 204], source: wrrc}
+      - {name: "Slow round", partner: "your own", dancing: "technique, figures and a spontaneous answer to the music", music: "a list that the federation approved", tempo: [108, 120], source: wrrc}
+    notes:
+      - {text: "The federation counts bars per minute: its 50 is 200 beats per minute.", source: wrrc-music}
+  "Tango (Argentino)":
+    contests:
+      - {name: "Tango de Pista", partner: "your own", dancing: "improvised, in the embrace, with the line of dance; no jumps", music: "the organiser, three pieces", source: mundial}
+      - {name: "Tango Escenario", partner: "your own", dancing: "a stage routine; the embrace may open", music: "the couple, up to four minutes", source: mundial}
+    notes:
+      - {text: "The rules of Tango de Pista call it a social dance and ask the couples to move as on a social floor.", source: mundial}
+  "Vals":
+    contests:
+      - {name: "Tango Salon, Vals", partner: "your own", dancing: "improvised, with the line of dance", music: "the great tango orchestras", tempo: [186, 216], source: ido}
+  "Milonga":
+    contests:
+      - {name: "Tango Salon, Milonga", partner: "your own", dancing: "improvised, with the line of dance", music: "the great tango orchestras", tempo: [76, 116], source: ido}
+  "Salsa":
+    contests:
+      - {name: "Just Dance", partner: "as a couple", dancing: "lead and follow, no lifts or tricks", music: "the event", source: salsasummit}
+      - {name: "Cabaret Showcase", partner: "your own", dancing: "a routine with lifts; at least half of it salsa", music: "the couple", source: salsasummit}
+      - {name: "Salsa couples", partner: "your own", dancing: "rounds of a minute and a half", music: "the organiser; in the final it may be the couple", tempo: [200, 208], source: ido}
+    notes:
+      - {text: "At Euroson Latino the professionals also dance to a live orchestra and hear the song for the first time on stage.", source: euroson}
+  "Bachata":
+    contests:
+      - {name: "Just Dance", partner: "as a couple", dancing: "lead and follow, no lifts or tricks", music: "the event", source: salsasummit}
+      - {name: "Cabaret Showcase", partner: "your own", dancing: "a routine with lifts; at least half of it bachata", music: "the couple", source: salsasummit}
+      - {name: "Bachata couples", partner: "your own", dancing: "rounds of a minute and a half", music: "the organiser; in the final it may be the couple", tempo: [112, 128], source: ido}
+  "Merengue":
+    contests:
+      - {name: "Merengue couples", partner: "your own", dancing: "rounds of a minute and a half", music: "the organiser; in the final it may be the couple", tempo: [120, 136], source: ido}
+  "Cha-Cha-Cha":
+    contests:
+      - {name: "Cabaret Showcase", partner: "your own", dancing: "a routine with lifts; at least half of it cha-cha", music: "the couple", source: salsasummit}
+  "Kizomba":
+    contests:
+      - {name: "Cabaret Showcase", partner: "your own", dancing: "a routine with lifts; at least half of it kizomba", music: "the couple", source: salsasummit}
+  "Zouk":
+    contests:
+      - {name: "Cabaret Showcase", partner: "your own", dancing: "a routine with lifts; at least half of it zouk", music: "the couple", source: salsasummit}
+  "Hustle":
+    contests:
+      - {name: "Jack & Jill", partner: "by lot, a new one every 90 seconds", dancing: "improvised", music: "the event, at random", tempo: [105, 125], source: hustleprague}
+  "Discofox":
+    contests:
+      - {name: "Fast dance", partner: "your own", dancing: "technique and improvisation", music: "the organiser", tempo: [120, 140], source: ido}
+      - {name: "Slow dance", partner: "your own", dancing: "technique and improvisation", music: "the organiser", tempo: [80, 96], source: ido}
+      - {name: "Show, final", partner: "your own", dancing: "a show", music: "it may be the couple", source: ido}
+  "Slow Waltz":
+    contests:
+      - {name: "Standard", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [84, 90], source: wdsf}
+  "Tango (Intl)":
+    contests:
+      - {name: "Standard", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [124, 132], source: wdsf}
+    notes:
+      - {text: "The band of the standard, 120 to 132 BPM, is wider than these rules.", source: wdsf}
+  "Viennese Waltz":
+    contests:
+      - {name: "Standard", partner: "your own", dancing: "a routine of a few permitted figures", music: "the organiser", tempo: [174, 180], source: wdsf}
+    notes:
+      - {text: "It is the only dance of the ten whose figures are fixed by the rules.", source: dancesport}
+  "Slow Foxtrot":
+    contests:
+      - {name: "Standard", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [112, 120], source: wdsf}
+  "Quickstep":
+    contests:
+      - {name: "Standard", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [200, 208], source: wdsf}
+  "Samba (Intl)":
+    contests:
+      - {name: "Latin", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [100, 104], source: wdsf}
+    notes:
+      - {text: "The band of the standard, 96 to 104 BPM, is wider than these rules.", source: wdsf}
+  "Cha-Cha (Intl)":
+    contests:
+      - {name: "Latin", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [120, 128], source: wdsf}
+  "Rumba (Intl)":
+    contests:
+      - {name: "Latin", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [100, 108], source: wdsf}
+  "Paso Doble":
+    contests:
+      - {name: "Latin", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [120, 124], source: wdsf}
+  "Jive (Intl)":
+    contests:
+      - {name: "Latin", partner: "your own", dancing: "a routine in the style of the dance", music: "the organiser", tempo: [168, 176], source: wdsf}
+    notes:
+      - {text: "The band of the standard, 168 to 184 BPM, is wider than these rules.", source: wdsf}
+  "Country Two-Step":
+    contests:
+      - {name: "Classic", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", tempo: [168, 192], source: ucwdc}
+  "Triple Two-Step":
+    contests:
+      - {name: "Classic", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", source: ucwdc}
+    notes:
+      - {text: "The rules give 76 to 84 BPM. That seems to count every second beat, so it would be 152 to 168 in full count.", source: ucwdc}
+  "Country Waltz":
+    contests:
+      - {name: "Classic", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", tempo: [84, 90], source: ucwdc}
+  "Country Cha-Cha":
+    contests:
+      - {name: "Classic", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", tempo: [102, 116], source: ucwdc}
+  "Country Swing":
+    contests:
+      - {name: "Classic, East Coast Swing", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", tempo: [126, 144], source: ucwdc}
+  "Nightclub Two-Step":
+    contests:
+      - {name: "Classic", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", source: ucwdc}
+    notes:
+      - {text: "The rules give 54 to 60 BPM, which seems to be counted in another way than the social tempo, so the two cannot be compared.", source: ucwdc}
+  "Polka":
+    contests:
+      - {name: "Classic, country", partner: "your own", dancing: "no lifts, no jumps", music: "the DJ, not announced", tempo: [106, 120], source: ucwdc}

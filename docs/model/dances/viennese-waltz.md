@@ -1,5 +1,7 @@
 # Viennese Waltz
 
+<div class="sdts-graph" data-tag="dances:waltz-viennese"></div>
+
 A fast waltz for couples. They turn almost without a break while they travel around the room. Wikipedia: [Viennese waltz](https://en.wikipedia.org/wiki/Viennese_waltz).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ A fast waltz for couples. They turn almost without a break while they travel aro
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Viennese+Waltz%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -83,6 +87,22 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Alfred Hause: The Blue Danube**<br>A strong first beat in each fast bar gives the push for the next half turn around the floor. The tempo fits competition, but the music also has short pauses, so beginners may find it difficult.<br>[Easy Listening](../../model/vocabulary/genre.md#easy-listening "Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini), polished arrangements for background listening.") · [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine of a few permitted figures | the organiser | 174–180 |
+
+For comparison, the music of a social evening is mostly at 150–190 BPM.
+
+- It is the only dance of the ten whose figures are fixed by the rules.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+**No rules, a description:** [Wikipedia: Dancesport](https://en.wikipedia.org/wiki/Dancesport)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

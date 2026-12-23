@@ -1,5 +1,7 @@
 # Habanera
 
+<div class="sdts-graph" data-tag="rhythmic_feel:habanera"></div>
+
 A short bass figure from 19th century Cuba that repeats in every bar. Today dancers know it best from milonga, the quick sister of tango.
 
 ## Hear and see the rhythm

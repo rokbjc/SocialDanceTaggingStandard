@@ -1,5 +1,7 @@
 # Line Dance
 
+<div class="sdts-graph" data-tag="dances:line-dance"></div>
+
 A dance in rows, without a partner. Everybody does the same short sequence of steps together and repeats it to the end of the song, often turning to face a new wall each time. Each line dance has its own name and is made for one song. Wikipedia: [Line dance](https://en.wikipedia.org/wiki/Line_dance).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -14,6 +16,8 @@ A dance in rows, without a partner. Everybody does the same short sequence of st
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Line+Dance%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 

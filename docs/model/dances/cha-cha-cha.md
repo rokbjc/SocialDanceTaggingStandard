@@ -1,5 +1,7 @@
 # Cha-Cha-Cha
 
+<div class="sdts-graph" data-tag="dances:cha-cha"></div>
+
 Partners take two slower steps and three quick ones in every four beats, with turns and solo steps. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
@@ -95,6 +97,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Enrique Jorrín: La Engañadora**<br>Jorrín wrote this song for dancers who found the mambo rhythm too difficult. Its simpler beat makes the two slower steps and the three quick ones easier to place.<br>[Cha-Cha-Chá](../../model/vocabulary/genre.md#cha-cha-cha "A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales).") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it cha-cha | the couple |  |
+
+For comparison, the music of a social evening is mostly at 110–130 BPM.
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

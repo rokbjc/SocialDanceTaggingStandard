@@ -1,5 +1,7 @@
 # St. Louis Shag
 
+<div class="sdts-graph" data-tag="dances:st-louis-shag"></div>
+
 A fast partner dance. Partners stay in one place and kick, stomp and step together, often side by side. Wikipedia: [St. Louis shag](https://en.wikipedia.org/wiki/St._Louis_shag).
 
 <div class="sdts-videos" markdown="1">

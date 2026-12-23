@@ -1,5 +1,7 @@
 # Hustle
 
+<div class="sdts-graph" data-tag="dances:hustle"></div>
+
 A partner dance to disco music. Partners keep changing places, fast and smooth, and the follower spins a lot. Wikipedia: [Hustle (dance)](https://en.wikipedia.org/wiki/Hustle_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)
@@ -95,6 +97,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Thelma Houston: Don&#x27;t Leave Me This Way**<br>With a drum on all four beats and the fastest tempo of these three recordings, this one pushes the couple forward. Turns become quick, and the steps must stay small.<br>[Disco](../../model/vocabulary/genre.md#disco "1970s dance-floor genre with a steady four-on-the-floor kick, lush strings, syncopated bass and orchestral pop production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Jack &amp; Jill** | by lot, a new one every 90 seconds | improvised | the event, at random | 105–125 |
+
+For comparison, the music of a social evening is mostly at 100–130 BPM.
+
+**Rules of one event:** [Share the Vibe, Hustle Prague](https://www.sharethevibe.cz/jack-and-jill)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

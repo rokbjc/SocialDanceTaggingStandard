@@ -1,5 +1,7 @@
 # Chicago Triple
 
+<div class="sdts-graph" data-tag="dances:chicago-triple"></div>
+
 A lively blues dance for electric bands. Its base is a triple step, three steps in two beats, and dancers leave it and come back to it as the music asks. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

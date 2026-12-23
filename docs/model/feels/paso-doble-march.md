@@ -1,5 +1,7 @@
 # Paso Doble March
 
+<div class="sdts-graph" data-tag="rhythmic_feel:paso-doble-march"></div>
+
 A proud Spanish march in two beats, known from the bullring and from village festivals. The first beat of each bar is strong, and the music likes to stop for a pose.
 
 ## Hear and see the rhythm

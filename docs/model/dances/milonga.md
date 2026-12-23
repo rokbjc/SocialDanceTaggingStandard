@@ -1,5 +1,7 @@
 # Milonga
 
+<div class="sdts-graph" data-tag="dances:milonga"></div>
+
 The quick and playful dance of the tango family, also the name of a tango dance evening. Partners take small steps in a close embrace and seldom pause. Wikipedia: [Milonga (dance)](https://en.wikipedia.org/wiki/Milonga_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)
@@ -92,6 +94,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Juan D&#x27;Arienzo: La puñalada**<br>Sharp accents over a driving beat make the steps short, light and playful, with hardly a moment to rest. Play it when the floor wants the fast side of milonga.<br>[Milonga](../../model/vocabulary/genre.md#milonga "The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo).") · [Habanera](../../model/feels/habanera.md "A 19th-century Cuban bass figure (dotted-8th + 16th + 8th + 8th) repeating in a 2-beat frame, the &#x27;Spanish tinge&#x27; that fed early New Orleans jazz, blues and Argentine tango.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Tango Salon, Milonga** | your own | improvised, with the line of dance | the great tango orchestras | 76–116 |
+
+For comparison, the music of a social evening is mostly at 75–120 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

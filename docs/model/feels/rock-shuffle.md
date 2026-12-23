@@ -1,5 +1,7 @@
 # Rock Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:rock-shuffle"></div>
+
 The shuffle of a rock band: the same long and short, but louder and heavier. Electric guitar and bass drum push it together.
 
 ## Hear and see the rhythm

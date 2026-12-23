@@ -1,5 +1,7 @@
 # Jazz Swing 8ths
 
+<div class="sdts-graph" data-tag="rhythmic_feel:jazz-swing-8ths"></div>
+
 The basic feel of the swing era: a light, bouncing long and short over four even beats.
 
 ## Hear and see the rhythm

@@ -1,5 +1,7 @@
 # Cha-Cha (Intl)
 
+<div class="sdts-graph" data-tag="dances:cha-cha-ballroom"></div>
+
 A lively competition dance, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip movement and three quick steps at the end of each bar. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -90,6 +92,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Santana: Oye Como Va**<br>Under the rock sound, the beat is still cha-cha-chá: even and square, with the three quick steps ending on beat one. The heavier drive suits stronger, sharper steps than Puente's version.<br>[Rock](../../model/vocabulary/genre.md#rock "Post-1985 modern rock as an umbrella, distinct from Classic Rock (1965-85) and Early Rock&#x27;n&#x27;Roll (1954-65) in a three-tier era system.") · [Cha-Cha-Chá](../../model/feels/cha-cha-cha.md "A square Cuban 4/4 carried by the güiro and a small bell, under the dancers&#x27; triple step on 4-and-1.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 120–128 |
+
+For comparison, the music of a social evening is mostly at 112–128 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

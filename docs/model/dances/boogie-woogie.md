@@ -1,5 +1,7 @@
 # Boogie Woogie
 
+<div class="sdts-graph" data-tag="dances:boogie-woogie-dance"></div>
+
 A lively partner dance. Partners face each other, mostly move along a line, and improvise quick footwork to boogie woogie, rock'n'roll and rhythm and blues. Wikipedia: [Boogie-woogie (dance)](https://en.wikipedia.org/wiki/Boogie-woogie_%28dance%29).
 
 <div class="sdts-videos" markdown="1">
@@ -84,6 +86,21 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Louis Jordan: Caldonia**<br>The fast long-short beat drives the dancers' bounce and quick kicks. Several times the band stops for a shout, so couples can freeze and start again together when the beat returns.<br>[Jump Blues](../../model/vocabulary/genre.md#jump-blues "An energetic, rowdy 1940s combo style, small band, strong backbeat, honking saxes, blues shouting, often humorous lyrics; the bridge between Swing and rock&#x27;n&#x27;roll.") · [Jump Shuffle](../../model/feels/jump-shuffle.md "An uptempo, driving shuffle with punchy horn riffs and a backbeat that is light in early jump blues (Louis Jordan) and hard in early R&amp;B (Wynonie Harris, Big Joe Turner).")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Fast round, main class** | your own | technique, figures and a spontaneous answer to the music | a list that the federation approved | 200–204 |
+| **Slow round** | your own | technique, figures and a spontaneous answer to the music | a list that the federation approved | 108–120 |
+
+For comparison, the music of a social evening is mostly at 120–180 BPM, by our own estimate.
+
+- The federation counts bars per minute: its 50 is 200 beats per minute.
+
+**Rules of a federation:** [World Rock'n'Roll Confederation, Boogie Woogie regulation](https://www.wrrc.org/documents/bw/TR_0007_12_BW_Regulation.pdf) · [World Rock'n'Roll Confederation, music guidelines](https://www.wrrc.org/documents/general/TR_0010_10_Music_Guidelines_for_BW_&_RR_competitions.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

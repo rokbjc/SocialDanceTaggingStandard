@@ -1,5 +1,7 @@
 # Laminu
 
+<div class="sdts-graph" data-tag="dances:laminu"></div>
+
 A slow partner dance in a close hold. Partners take large steps and travel and turn around the floor to slow swing songs. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
 <div class="sdts-videos" markdown="1">

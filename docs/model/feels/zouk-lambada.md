@@ -1,5 +1,7 @@
 # Zouk-Lambada
 
+<div class="sdts-graph" data-tag="rhythmic_feel:zouk-lambada"></div>
+
 The flowing beat of Brazilian zouk and, played faster, of lambada. One low stroke is followed by two clicks between the beats. Dancers usually fit one slow step and two quick ones to it.
 
 ## Hear and see the rhythm

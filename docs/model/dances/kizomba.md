@@ -1,5 +1,7 @@
 # Kizomba
 
+<div class="sdts-graph" data-tag="dances:kizomba"></div>
+
 A close partner dance to slow music. Partners walk in an embrace, and the lead comes from the upper body. Wikipedia: [Kizomba](https://en.wikipedia.org/wiki/Kizomba).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
@@ -91,6 +93,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Irmãos Verdades: Yolanda**<br>Partners need a smooth, regular pulse to move as one, because kizomba is led with the chest and not with the arms. Here they can use simple walking steps and small hip movements.<br>[Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") · [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it kizomba | the couple |  |
+
+For comparison, the music of a social evening is mostly at 80–100 BPM.
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 import yaml
+from _relations import graph
 from _vocabulary import dimension_file, is_current_dance, link, load, slug, value_page
 from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK, player
 from gen_field_docs import ROOT, first_sentence
@@ -207,7 +208,7 @@ def feel_page(entry: dict, feel: dict, feels: dict[str, dict]) -> str:
         unlike.append(f"- {link(other['feel'], slug(other['feel']) + '.md', first_sentence(target['description']))}: "
                       f"{other['how']}")
     return "\n".join([
-        f"# {entry['feel']}", "", entry["about"], "",
+        f"# {entry['feel']}", "", *graph("rhythmic_feel", feel), entry["about"], "",
         *hear_it(entry, feel),
         *on_record(entry, feel),
         "## Not the same as", "", *unlike, "",

@@ -1,5 +1,7 @@
 # Texas Shuffle
 
+<div class="sdts-graph" data-tag="dances:texas-shuffle"></div>
+
 A blues dance with sliding feet. The couple moves back and forth along one line, and partners stretch away from each other and come back. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

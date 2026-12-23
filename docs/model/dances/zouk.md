@@ -1,5 +1,7 @@
 # Zouk
 
+<div class="sdts-graph" data-tag="dances:zouk"></div>
+
 A partner dance with waves that run through the body. The follower's upper body and head can move in wide circles. Wikipedia: [Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
@@ -78,6 +80,18 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it zouk | the couple |  |
+
+For comparison, the music of a social evening is mostly at 70–100 BPM.
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

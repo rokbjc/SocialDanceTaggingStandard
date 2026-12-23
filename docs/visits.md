@@ -1,0 +1,29 @@
+# What we count
+
+We count visits only to see how this site is used and which pages help people. We do it with
+[Umami](https://github.com/umami-software/umami), an open-source tool on our own server. The connection to it goes through
+Cloudflare.
+
+## We keep
+
+- the page, the time and the page you came from
+- your country, region and city, worked out from your IP address
+- your browser, system, type of device, screen size and language
+- which tag you move to, or open, in a graph
+
+To tell one visitor from another, our server makes a mark from your IP address and your browser. The mark changes every month.
+The IP address itself is not in the statistics.
+
+## We do not
+
+- use cookies, for statistics or for anything else
+- keep the words you search for on this site
+- record your screen, your mouse or what you type
+- show advertising, use the statistics for it, or give them to anyone
+
+## You do not want to be counted?
+
+<button type="button" class="md-button" id="sdts-visits-switch" hidden>Do not count me</button>
+<span id="sdts-visits-state" role="status"></span>
+
+The button keeps your choice in this browser only. We also do not count a browser that sends "Do Not Track".

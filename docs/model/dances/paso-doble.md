@@ -1,5 +1,7 @@
 # Paso Doble
 
+<div class="sdts-graph" data-tag="dances:paso-doble"></div>
+
 A dance to Spanish march music that plays with the theatre of the bullfight. The leader acts the bullfighter, the follower usually his cape, and both hold themselves tall and proud. Wikipedia: [Pasodoble](https://en.wikipedia.org/wiki/Pasodoble).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -87,6 +89,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Real Orquesta Sinfónica de Sevilla: España cañí**<br>This two-beat march drives proud, straight walks, and its strong accents show when to stamp or hold a pose. Competition dancers usually fit their steps to the phrases and accents of this tune.<br>[Paso Doble](../../model/vocabulary/genre.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).") · [Paso Doble March](../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 120–124 |
+
+For comparison, the music of a social evening is mostly at 112–124 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

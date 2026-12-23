@@ -1,5 +1,7 @@
 # Solo Jazz
 
+<div class="sdts-graph" data-tag="dances:solo-jazz"></div>
+
 Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise alone or in a circle of friends, or dance a known routine together, such as the Shim Sham. Wikipedia: [Jazz dance](https://en.wikipedia.org/wiki/Jazz_dance).
 
 <div class="sdts-videos" markdown="1">
@@ -85,6 +87,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Jimmie Lunceford: &#x27;Tain&#x27;t What You Do**<br>The swing is lively but not rushed, so a dancer without a partner can finish every kick, slide and stamp. Swing dancers often use this recording for the Shim Sham, a group routine.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Jazz** | none | solo | the event | 170–230 |
+
+For comparison, the music of a social evening is mostly at 120–200 BPM, by our own estimate.
+
+**Rules of one event:** [International Lindy Hop Championships](https://ilhc.com/competitions/)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

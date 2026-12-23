@@ -1,5 +1,7 @@
 # Jive (Intl)
 
+<div class="sdts-graph" data-tag="dances:jive-ballroom"></div>
+
 The fastest of the ballroom Latin dances. Dancers stay on the spot with springy knees, kicks and flicks. Wikipedia: [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -87,6 +89,20 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Elvis Presley: Jailhouse Rock**<br>Hard drum accents on beats two and four give the sharp bounce for jive kicks and flicks. The band also stops for short breaks, and the speed is just below competition tempo, which helps in practice.<br>[Early Rock 'n' Roll](../../model/vocabulary/genre.md#early-rock-n-roll "The 1950s fusion of R&amp;B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 168–176 |
+
+For comparison, the music of a social evening is mostly at 152–184 BPM.
+
+- The band of the standard, 168 to 184 BPM, is wider than these rules.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

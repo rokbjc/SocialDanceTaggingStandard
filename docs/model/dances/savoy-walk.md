@@ -1,5 +1,7 @@
 # Savoy Walk
 
+<div class="sdts-graph" data-tag="dances:savoy-walk"></div>
+
 A slow dance to blues. The couple walks in a mix of slow and quick steps, then breaks the walk with turns and lifts. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

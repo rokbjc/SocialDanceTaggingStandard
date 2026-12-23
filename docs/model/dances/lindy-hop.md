@@ -1,5 +1,7 @@
 # Lindy Hop
 
+<div class="sdts-graph" data-tag="dances:lindy-hop"></div>
+
 A lively partner dance to swing music. Partners swing away from each other and back, and each of them improvises to the band. Wikipedia: [Lindy Hop](https://en.wikipedia.org/wiki/Lindy_Hop).
 
 <div class="sdts-videos" markdown="1">
@@ -98,6 +100,25 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Count Basie: Jumpin&#x27; at the Woodside**<br>This is the fast end of Lindy Hop, so partners make their steps smaller and stay light on their feet. Many change to Charleston kicks, which fit the quick, driving beat.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Draw** | drawn by lot | a social dance contest | the event | 150–210 |
+| **Strictly** | your own | spontaneous; prepared sequences are not forbidden | the event | 170–230 |
+| **NORMAlizer** | your own | aerials and acrobatics are welcome | the event | 220–260 |
+| **Classic** | your own | a routine without aerials | the couple |  |
+
+For comparison, the music of a social evening is mostly at 120–200 BPM.
+
+- In Strictly the judges may use any criteria they want, so there is no list of points to dance for.
+
+**Rules of one event:** [International Lindy Hop Championships](https://ilhc.com/competitions/)
+
+**No rules, a description:** [J. S. Almonte: Speaking Strictly Lindy Hop](https://www.jsalmonteproductions.com/wanderingandpondering/2026/6/23/speaking-strictly-lindy-hop)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

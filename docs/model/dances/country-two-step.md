@@ -1,5 +1,7 @@
 # Country Two-Step
 
+<div class="sdts-graph" data-tag="dances:country-two-step"></div>
+
 The best-known dance of the country dance hall. Couples walk counterclockwise around the floor in a close hold, with two quick steps and two slow ones, and turn under joined hands as they travel. Wikipedia: [Country-western two-step](https://en.wikipedia.org/wiki/Country-western_two-step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ The best-known dance of the country dance hall. Couples walk counterclockwise ar
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Country+Two-Step%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -83,6 +87,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**George Strait: The Fireman**<br>The bass marks every other beat and the snare the beats between, at about 167 beats a minute. The quick-quick-slow-slow of the dance sits on this even beat, and couples travel steadily around the floor.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Two-step](../../model/feels/two-step.md "A country/western feel with the bass on beats 1 and 3, guitar or snare on 2 and 4, and straight 8ths, often a light train beat on the snare.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced | 168–192 |
+
+For comparison, the music of a social evening is mostly at 160–190 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

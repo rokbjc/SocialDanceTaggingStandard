@@ -1,5 +1,7 @@
 # Tango (Intl)
 
+<div class="sdts-graph" data-tag="dances:tango-international"></div>
+
 Couples move in a close hold with sharp steps and sudden stops, and they do not rise and sink. Wikipedia: [Ballroom tango](https://en.wikipedia.org/wiki/Ballroom_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -91,6 +93,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Alfred Hause: Jalousie**<br>Under a melody that changes from stormy to song-like, all four beats stay marked. Dancers keep the sharp steps and quick head turns, but can make the first part harder and the second calmer.<br>[Tango](../../model/vocabulary/genre.md#tango "Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dramatic rubato and sharp staccato accents (Carlos Gardel, Astor Piazzolla).") · [Tango Marcato](../../model/feels/tango-marcato.md "The driving 4/4 pulse marking every beat (&#x27;marcato in 4&#x27;) with more weight on 1 and 3, the rhythmic backbone of D&#x27;Arienzo-style Golden-Age tango.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine in the style of the dance | the organiser | 124–132 |
+
+- The band of the standard, 120 to 132 BPM, is wider than these rules.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

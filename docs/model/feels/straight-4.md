@@ -1,5 +1,7 @@
 # Straight 4
 
+<div class="sdts-graph" data-tag="rhythmic_feel:straight-4"></div>
+
 Every beat is split into two equal halves, so nothing swings. In disco and electronic dance music the bass drum also plays on all four beats.
 
 ## Hear and see the rhythm

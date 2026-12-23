@@ -1,5 +1,7 @@
 # Salsa
 
+<div class="sdts-graph" data-tag="dances:salsa"></div>
+
 A partner dance to salsa music. Partners take three steps in every four beats, turn a lot and sometimes let go to dance alone. Wikipedia: [Salsa (dance)](https://en.wikipedia.org/wiki/Salsa_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
@@ -91,6 +93,24 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Celia Cruz: La vida es un carnaval**<br>At this speed the three steps and the short pause follow each other quickly, so dancers keep their steps small and turn without stopping. It is faster than "Llorarás", but still comfortable for social dancing.<br>[Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Just Dance** | as a couple | lead and follow, no lifts or tricks | the event |  |
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it salsa | the couple |  |
+| **Salsa couples** | your own | rounds of a minute and a half | the organiser; in the final it may be the couple | 200–208 |
+
+For comparison, the music of a social evening is mostly at 160–220 BPM.
+
+- At Euroson Latino the professionals also dance to a live orchestra and hear the song for the first time on stage.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/) · [Euroson Latino 2026](https://eurosonlatino.com.mx/en/reglas)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

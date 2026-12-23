@@ -1,5 +1,7 @@
 # Tango Marcato
 
+<div class="sdts-graph" data-tag="rhythmic_feel:tango-marcato"></div>
+
 The walking beat of tango. The orchestra marks all four beats with short, dry strokes, a little stronger on 1 and 3.
 
 ## Hear and see the rhythm

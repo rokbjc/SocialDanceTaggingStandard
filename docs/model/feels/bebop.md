@@ -1,5 +1,7 @@
 # Bebop
 
+<div class="sdts-graph" data-tag="rhythmic_feel:bebop"></div>
+
 Fast, light swing for a small band. The cymbal keeps the time, and the bass drum and snare drum throw in surprise accents.
 
 ## Hear and see the rhythm

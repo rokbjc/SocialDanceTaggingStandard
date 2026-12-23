@@ -1,5 +1,7 @@
 # Quickstep
 
+<div class="sdts-graph" data-tag="dances:quickstep"></div>
+
 A fast, light ballroom dance. Couples run, hop and skip across the floor in ballroom hold. Wikipedia: [Quickstep](https://en.wikipedia.org/wiki/Quickstep).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -89,6 +91,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Nat King Cole: Let&#x27;s Face the Music and Dance**<br>Fast, light swing keeps the couple bouncing through runs, hops and quick side steps at competition speed. Pauses in the music make it a better choice for experienced dancers than for a first quickstep.<br>[Vocal Jazz](../../model/vocabulary/genre.md#vocal-jazz "Vocal interpretation of the Great American Songbook, the voice as an instrument where phrasing, timing and personal expression matter more than raw power (Ella, Sinatra, Billie Holiday).") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine in the style of the dance | the organiser | 200–208 |
+
+For comparison, the music of a social evening is mostly at 180–220 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

@@ -1,5 +1,7 @@
 # Slow Balboa
 
+<div class="sdts-graph" data-tag="dances:slow-balboa"></div>
+
 A slow partner dance, chest to chest. Partners have time for extra small steps and long, smooth turns, so the couple seems to glide across the floor. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
 <div class="sdts-videos" markdown="1">

@@ -1,5 +1,7 @@
 # Carolina Shag
 
+<div class="sdts-graph" data-tag="dances:carolina-shag"></div>
+
 A smooth partner dance done to beach music. Partners move forward and back along a line, keep the upper body quiet and show their skill in the feet. Wikipedia: [Carolina shag](https://en.wikipedia.org/wiki/Carolina_shag).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/carolina-shag/index.md#expert-review-pending)
@@ -90,6 +92,21 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Chairmen of the Board: Carolina Girls**<br>Firm second and fourth beats mark the time for smooth footwork close to the floor. The tempo is near the fast end for shag, so the triple steps stay short.<br>[Beach Music](../../model/vocabulary/genre.md#beach-music "A regional genre from the Carolinas, a curated selection of danceable, feel-good R&amp;B, doo-wop and soul chosen for the Carolina Shag.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Strictly Shag** | your own | social shag, no lifts | the rules do not say |  |
+| **Classic and Showcase** | your own | a routine; only Showcase has lifts | the couple |  |
+
+For comparison, the music of a social evening is mostly at 110–130 BPM.
+
+**Rules of a federation:** [NASDE, rules for Classic and Showcase](https://nasde.net/nasde-rules/)
+
+**Rules of one event:** [The Open Swing Dance Championships 2025](https://theopenswing.com/wp-content/uploads/2025/08/The-Open-Rules-V8-07.31.2025.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

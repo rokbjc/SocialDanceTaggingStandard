@@ -1,5 +1,7 @@
 # Discofox
 
+<div class="sdts-graph" data-tag="dances:discofox"></div>
+
 A partner dance for parties and weddings. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)
@@ -97,6 +99,20 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Helene Fischer: Atemlos durch die Nacht**<br>A German Schlager song with a rhythm that follows this dance. It is near the fast end, so the turns are quick and the steps small.<br>[Dance Pop](../../model/vocabulary/genre.md#dance-pop "Up-tempo pop engineered for the dance floor with a strong beat, hooks and club production.") · [Straight 4](../../model/feels/straight-4.md "Even, non-swung 8th notes over a 4-beat pulse, with no triplet feel, usually with the bass drum on every beat; typical of disco and electronic music.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Fast dance** | your own | technique and improvisation | the organiser | 120–140 |
+| **Slow dance** | your own | technique and improvisation | the organiser | 80–96 |
+| **Show, final** | your own | a show | it may be the couple |  |
+
+For comparison, the music of a social evening is mostly at 110–130 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

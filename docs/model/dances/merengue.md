@@ -1,5 +1,7 @@
 # Merengue
 
+<div class="sdts-graph" data-tag="dances:merengue"></div>
+
 Partners hold each other, step on every beat and turn slowly. Their bending knees make the hips swing from side to side. Wikipedia: [Merengue (dance)](https://en.wikipedia.org/wiki/Merengue_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
@@ -90,6 +92,18 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Juan Luis Guerra: La bilirrubina**<br>Couples can keep marching from foot to foot, because the two-beat pulse drives forward without a break in the step. It is a little faster than "Suavemente", so shorter steps feel easier.<br>[Merengue](../../model/vocabulary/genre.md#merengue "The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue.") · [Merengue](../../model/feels/merengue.md "A fast Dominican 2/4 march built on the tambora drum and güira scrape, an even, driving two-step with a drum roll into the next bar.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Merengue couples** | your own | rounds of a minute and a half | the organiser; in the final it may be the couple | 120–136 |
+
+For comparison, the music of a social evening is mostly at 120–160 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

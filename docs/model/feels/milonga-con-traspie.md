@@ -1,5 +1,7 @@
 # Milonga con Traspié
 
+<div class="sdts-graph" data-tag="rhythmic_feel:milonga-traspie"></div>
+
 The playful way to hear a milonga. The bass plays the habanera, and its notes between the beats invite traspié, a quick extra step between two normal ones.
 
 ## Hear and see the rhythm

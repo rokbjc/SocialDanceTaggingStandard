@@ -1,5 +1,7 @@
 # West Coast Swing
 
+<div class="sdts-graph" data-tag="dances:west-coast-swing"></div>
+
 A partner dance with a stretchy, elastic connection. The follower moves back and forth along a line called the slot, and people dance it to many kinds of music. Wikipedia: [West Coast Swing](https://en.wikipedia.org/wiki/West_Coast_Swing).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/west-coast-swing/index.md#expert-review-pending)
@@ -92,6 +94,27 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Miguel: Adorn**<br>Between these slow, even beats, partners can lengthen each step and feel the pull between their hands. It is slower than the Tracy Chapman song, and a dance company recommends it for practising this connection.<br>[Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Jack &amp; Jill** | drawn by lot | social skills, lead and follow; lifts only for Champions | the DJ |  |
+| **Strictly Swing** | your own | the social side of the dance, no lifts | the DJ, at random and not announced |  |
+| **Classic** | your own | a routine, one foot always on the floor | the couple |  |
+| **Showcase** | your own | a routine with at least three lifts | the couple |  |
+| **Couples, slow dance** | your own | every couple dances a slow and a fast dance | the organiser | 88–100 |
+| **Couples, fast dance** | your own | every couple dances a slow and a fast dance | the organiser | 104–124 |
+
+For comparison, the music of a social evening is mostly at 80–130 BPM.
+
+- In a Jack &amp; Jill final the event may offer a choice of music, for example slow blues or fast contemporary.
+
+**Rules of a federation:** [NASDE, rules for Classic and Showcase](https://nasde.net/nasde-rules/) · [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf) · [World Swing Dance Council, rules for registered events 2026](https://www.worldsdc.com/wp-content/uploads/2026/03/Revised-WSDC-Registry-Event-Rules-Updated-Jan172026-V2026.1B.pdf)
+
+**Rules of one event:** [The Open Swing Dance Championships 2025](https://theopenswing.com/wp-content/uploads/2025/08/The-Open-Rules-V8-07.31.2025.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

@@ -1,5 +1,7 @@
 # Samba (Intl)
 
+<div class="sdts-graph" data-tag="dances:samba-ballroom"></div>
+
 Couples travel around the floor, and a soft bend and stretch of the knees gives the dance its bounce. Wikipedia: [Samba (ballroom dance)](https://en.wikipedia.org/wiki/Samba_%28ballroom_dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ Couples travel around the floor, and a soft bend and stretch of the knees gives 
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Samba+%28Intl%29%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -84,6 +88,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Sérgio Mendes: Mas Que Nada**<br>This is the 2006 version with The Black Eyed Peas. Its steady 100 beats a minute is the speed of competition samba, with time to finish each bounce and rolling step.<br>[Samba (Music)](../../model/vocabulary/genre.md#samba-music "Brazil&#x27;s signature Afro-Brazilian dance music, born in early-20th-century Rio de Janeiro and inseparable from Carnival, built on a fast 2/4 pulse driven by a surdo-and-tamborim percussion battery with a strong &quot;two&quot; and busy sixteenth-note syncopation.") · [Samba (Batucada)](../../model/feels/samba-batucada.md "A Brazilian 2/4 surdo-and-tamborim battery with a strong &#x27;two&#x27; and busy 16th-note off-beats, the engine of street and ballroom samba.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Latin** | your own | a routine in the style of the dance | the organiser | 100–104 |
+
+- The band of the standard, 96 to 104 BPM, is wider than these rules.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

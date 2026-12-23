@@ -1,5 +1,7 @@
 # Slow Drag
 
+<div class="sdts-graph" data-tag="rhythmic_feel:slow-drag"></div>
+
 A very slow long and short, played softly and a little late. It leaves a lot of room between the beats for close, quiet blues dancing.
 
 ## Hear and see the rhythm

@@ -1,5 +1,7 @@
 # Swamp Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:swamp-shuffle"></div>
+
 A slow, lazy shuffle from the swamp blues of Louisiana. Few instruments play, there is a lot of space, and nobody hurries.
 
 ## Hear and see the rhythm

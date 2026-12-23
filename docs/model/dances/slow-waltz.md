@@ -1,5 +1,7 @@
 # Slow Waltz
 
+<div class="sdts-graph" data-tag="dances:waltz-slow"></div>
+
 The slow ballroom waltz. Couples travel around the floor in long turns, and they rise and sink with the music. Wikipedia: [International standard waltz](https://en.wikipedia.org/wiki/International_standard_waltz).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
@@ -87,6 +89,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Anne Murray: Could I Have This Dance**<br>Count three even beats with a strong first one: the couple lowers into it, then rises through the bar. At about 87 beats a minute, each long step has time to close.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Standard** | your own | a routine in the style of the dance | the organiser | 84–90 |
+
+For comparison, the music of a social evening is mostly at 84–93 BPM.
+
+**Rules of a federation:** [World DanceSport Federation, competition rules 2026 (copy on the site of a dance school)](https://www.lildanceschool.ro/wp-content/uploads/2026/06/WDSF-Competition-Rules-2026.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

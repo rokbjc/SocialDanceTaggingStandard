@@ -1,5 +1,7 @@
 # Cha-Cha-Chá
 
+<div class="sdts-graph" data-tag="rhythmic_feel:cha-cha-cha"></div>
+
 A square, medium fast Cuban rhythm that puts weight on every beat. It leaves room for two slow steps and three quick ones.
 
 ## Hear and see the rhythm

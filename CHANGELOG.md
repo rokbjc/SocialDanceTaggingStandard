@@ -6,6 +6,18 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- The page "Social dancing and contests" compares the partner, the dancing, the music and the tempo of both, with links to the
+  rules. Every dance with a source has a part "In contests" (`data/dance-contests.yaml`).
+- A graph on the page of every dance and rhythmic feel, and in the description of every genre, song form, ensemble and
+  instrument, shows the connected tags, why they are connected and which one came from the other.
+- The site can count visits with Umami, without cookies. The page "What we count" says what is kept and has a button to opt out.
+
+### Changed
+- The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
+  page does. The descriptions are closed until the reader selects a name.
+- The page of a dance without a video asks dancers to suggest one, and "Help us get it right" says what a good video shows.
+
 ## [0.6.0-beta.1] - 2026-12-23
 
 ### Added

@@ -201,10 +201,12 @@ Genres that belong to no dance scene, ordered by family.
 
 ## Descriptions
 
-Select a genre to open it.
+Select a name to open it.
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="adult-contemporary">💕 Adult Contemporary</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:adult-contemporary"></div>
 
 family: [pop](#fam-pop) · dance: [low](#ax-dance_relevance-low)
 
@@ -216,6 +218,8 @@ Smooth, melodic mainstream pop aimed at adult listeners, soft ballads and mid-te
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="adult-standards">📖 Adult Standards</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:adult-standards"></div>
 
 family: [pop](#fam-pop) · era: 1940– · dance: [medium](#ax-dance_relevance-medium) · bpm: 60–180
 
@@ -233,6 +237,8 @@ The Great American Songbook, the canon of classic American popular songs from th
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="afrobeat">🥁 Afrobeat</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:afrobeat"></div>
 
 family: [world](#fam-world) · dance: [high](#ax-dance_relevance-high)
 
@@ -256,6 +262,8 @@ Post-1980s guitar rock positioned outside mainstream commercial rock, spanning g
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="alternative-rock">🎸 Alternative Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:alternative-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Guitar rock from the alternative/college-rock lineage, mainstream-adjacent but outside classic-rock conventions.
@@ -266,6 +274,8 @@ Guitar rock from the alternative/college-rock lineage, mainstream-adjacent but o
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="arena-rock">🏟️ Arena Rock</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:arena-rock"></div>
 
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
@@ -280,11 +290,13 @@ Anthemic, polished album-oriented rock built for big venues with big hooks and s
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bachata">🎸 Bachata</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:bachata"></div>
+
 family: [latin](#fam-latin) · era: 1960– · dance: [high](#ax-dance_relevance-high) · bpm: 108–152
 
 Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called "música de amargue", before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -315,6 +327,8 @@ Dominican guitar-based dance music descended from bolero and son, defined by a l
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="barrelhouse-piano">🛢️ Barrelhouse Piano</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:barrelhouse-piano"></div>
+
 family: [blues](#fam-blues) · era: 1900–1935 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–180
 
 A raw, unpolished solo piano style from rough Southern bars ('barrelhouses') that sold whiskey from barrels, a precursor to boogie woogie.
@@ -331,6 +345,8 @@ A raw, unpolished solo piano style from rough Southern bars ('barrelhouses') tha
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="beach-music">🏖️ Beach Music</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:beach-music"></div>
 
 family: [rnb](#fam-rnb) · era: 1945– · dance: [low](#ax-dance_relevance-low) · bpm: 100–130
 
@@ -349,6 +365,8 @@ A regional genre from the Carolinas, a curated selection of danceable, feel-good
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bebop">💨 Bebop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:bebop"></div>
+
 family: [jazz](#fam-jazz) · era: 1944–1955 · dance: [low](#ax-dance_relevance-low) · bpm: 180–320
 
 An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), very fast tempos, complex harmony and virtuosic improvisation, a reaction against commercial swing.
@@ -365,6 +383,8 @@ An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="big-band">🎻 Big Band</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:big-band"></div>
 
 family: [swing](#fam-swing) · era: 1930–1945 · dance: [high](#ax-dance_relevance-high) · bpm: 100–280
 
@@ -396,6 +416,8 @@ The large ensemble format (12-25 players) organized into sax, trumpet, trombone 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bluegrass">🪕 Bluegrass</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:bluegrass"></div>
+
 family: [country](#fam-country) · dance: [low](#ax-dance_relevance-low)
 
 Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony vocals (Bill Monroe).
@@ -410,6 +432,8 @@ Fast acoustic American roots music with banjo, fiddle, mandolin and high-harmony
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="blues">😢 Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:blues"></div>
 
 family: [blues](#fam-blues) · era: 1900– · dance: [high](#ax-dance_relevance-high) · bpm: 50–130
 
@@ -443,6 +467,8 @@ The foundational African-American form born in the US South from work songs and 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="blues-rock">🎸 Blues Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:blues-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Rock built on amplified 12-bar blues forms and bluesy guitar soloing (Cream, early Led Zeppelin).
@@ -454,11 +480,13 @@ Rock built on amplified 12-bar blues forms and bluesy guitar soloing (Cream, ear
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bolero">❤️ Bolero</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:bolero"></div>
+
 family: [latin](#fam-latin) · era: 1885– · dance: [high](#ax-dance_relevance-high) · bpm: 80–130
 
 A slow, romantic Latin-American ballad born in late-19th-century Santiago de Cuba and spread across the Hispanic world by the guitar trios romanticos and orchestral crooners. Set in 4/4 over a syncopated cinquillo-derived pulse, it foregrounds a lush, sentimental melody and lyrics of love and longing, sung over guitars or a string-and-rhythm orchestra at a languid tempo. As a slow Cuban partner-dance music it underlies the bolero social dance and the codified International and American ballroom Rumba.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -470,6 +498,8 @@ A slow, romantic Latin-American ballad born in late-19th-century Santiago de Cub
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="boogie-woogie">🔥 Boogie Woogie</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:boogie-woogie"></div>
 
 family: [blues](#fam-blues) · era: 1925– · dance: [high](#ax-dance_relevance-high) · bpm: 100–200
 
@@ -505,6 +535,8 @@ A driving piano style with a repeating 'eight-to-the-bar' ostinato bass in the l
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bossa-nova">🏖️ Bossa Nova</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:bossa-nova"></div>
+
 family: [latin](#fam-latin) · era: 1958– · dance: [medium](#ax-dance_relevance-medium) · bpm: 100–160
 
 A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, Antonio Carlos Jobim; 'new trend' in Portuguese).
@@ -522,11 +554,13 @@ A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, An
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="brazilian-zouk">💞 Brazilian Zouk</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:zouk"></div>
+
 family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance-high) · bpm: 80–100
 
 The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav', with the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -557,6 +591,8 @@ The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineag
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="british-dance-band">🇬🇧 British Dance Band</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:british-dance-band"></div>
+
 family: [swing](#fam-swing) · era: 1925–1945 · dance: [high](#ax-dance_relevance-high) · bpm: 110–200
 
 British dance orchestras of the 1920s-40s, the UK equivalent of American swing big bands but more polished and restrained, distributed via BBC radio and London hotels (Ambrose, Ray Noble).
@@ -574,6 +610,8 @@ British dance orchestras of the 1920s-40s, the UK equivalent of American swing b
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="britpop">🇬🇧 Britpop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:britpop"></div>
+
 family: [pop](#fam-pop) · dance: [low](#ax-dance_relevance-low)
 
 1990s British guitar pop celebrating UK identity and classic-pop melody (Oasis, Blur, Pulp).
@@ -584,6 +622,8 @@ family: [pop](#fam-pop) · dance: [low](#ax-dance_relevance-low)
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="cabaret">🍸 Cabaret</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:cabaret"></div>
 
 family: [jazz](#fam-jazz) · era: 1900– · dance: [low](#ax-dance_relevance-low) · bpm: 60–160
 
@@ -600,11 +640,13 @@ An intimate vocal-jazz performance style for small supper clubs before a seated 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="cha-cha-cha">💃 Cha-Cha-Chá</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:cha-cha-cha"></div>
+
 family: [latin](#fam-latin) · era: 1953– · dance: [high](#ax-dance_relevance-high) · bpm: 100–135
 
 A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its name is often said to copy the sound of the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -634,6 +676,8 @@ A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="chanson">🇫🇷 Chanson</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:chanson"></div>
+
 family: [regional](#fam-regional) · dance: [low](#ax-dance_relevance-low)
 
 French chanson, lyric-driven French-language song where the words and the singer's delivery carry the piece (Edith Piaf, Jacques Brel).
@@ -650,6 +694,8 @@ French chanson, lyric-driven French-language song where the words and the singer
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="chicago-blues">🏙️ Chicago Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:chicago-blues"></div>
 
 family: [blues](#fam-blues) · era: 1945– · dance: [high](#ax-dance_relevance-high) · bpm: 60–130
 
@@ -694,6 +740,8 @@ Songs written and produced for young children, simple melodies, sing-along struc
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="classic-rock">🎸 Classic Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:classic-rock"></div>
+
 family: [rock](#fam-rock) · era: 1965–1985 · dance: [low](#ax-dance_relevance-low) · bpm: 80–180
 
 1965-1985 era rock, the pivotal period when rock became album-based, mature and guitar-driven with longer compositions and concept albums (Beatles late, Stones, Zeppelin).
@@ -704,6 +752,8 @@ family: [rock](#fam-rock) · era: 1965–1985 · dance: [low](#ax-dance_relevanc
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="classic-vaudeville-blues">🎤 Classic Vaudeville Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:classic-vaudeville-blues"></div>
 
 family: [blues](#fam-blues) · era: 1920–1935 · dance: [high](#ax-dance_relevance-high) · bpm: 60–130
 
@@ -750,6 +800,8 @@ Western art music in the orchestral and chamber tradition, from Baroque through 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="comedy">😂 Comedy</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:comedy"></div>
+
 family: [novelty](#fam-novelty) · dance: [low](#ax-dance_relevance-low)
 
 Recorded comedy and humorous spoken/musical performance whose purpose is to be funny.
@@ -760,6 +812,8 @@ Recorded comedy and humorous spoken/musical performance whose purpose is to be f
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="contemporary-jazz">🎷 Contemporary Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:contemporary-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1970– · dance: [low](#ax-dance_relevance-low) · bpm: 60–180
 
@@ -775,6 +829,8 @@ Post-1970 modern mainstream jazz, the umbrella for jazz after the bebop/cool/har
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="cool-jazz">🆒 Cool Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:cool-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1948–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–160
 
@@ -793,6 +849,8 @@ A restrained 1950s reaction to bebop's intensity, softer sound, relaxed rhythm, 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="country">🤠 Country</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:country"></div>
+
 family: [country](#fam-country) · era: 1925– · dance: [low](#ax-dance_relevance-low) · bpm: 80–180
 
 American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called 'hillbilly' in the 1920s.
@@ -810,6 +868,8 @@ American folk music with European roots (Irish/Scottish/English ballads) and Afr
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="country-blues">🪕 Country Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:country-blues"></div>
+
 family: [blues](#fam-blues) · era: 1900–1940 · dance: [low](#ax-dance_relevance-low)
 
 Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.
@@ -825,6 +885,8 @@ Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 So
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="dance">💃 Dance</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:dance"></div>
+
 family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
 A broad umbrella for modern electronic-leaning dance-floor music aimed at sustained movement.
@@ -837,6 +899,8 @@ A broad umbrella for modern electronic-leaning dance-floor music aimed at sustai
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="dance-pop">💃 Dance Pop</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:dance-pop"></div>
 
 family: [pop](#fam-pop) · dance: [high](#ax-dance_relevance-high)
 
@@ -862,6 +926,8 @@ Up-tempo pop engineered for the dance floor with a strong beat, hooks and club p
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="delta-blues">🌊 Delta Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:delta-blues"></div>
+
 family: [blues](#fam-blues) · era: 1920–1950 · dance: [medium](#ax-dance_relevance-medium) · bpm: 50–100
 
 The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.
@@ -878,6 +944,8 @@ The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="disco">🪩 Disco</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:disco"></div>
 
 family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
@@ -908,6 +976,8 @@ family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="dixieland">🎺 Dixieland</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:dixieland"></div>
+
 family: [jazz](#fam-jazz) · era: 1917– · dance: [medium](#ax-dance_relevance-medium) · bpm: 120–240
 
 The Chicago evolution of New Orleans Jazz, often played by white musicians, with faster tempos and a more polished, 'tight' sound (the ODJB cut the first jazz record, 1917).
@@ -924,6 +994,8 @@ The Chicago evolution of New Orleans Jazz, often played by white musicians, with
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="doo-wop">🎤 Doo-wop</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:doo-wop"></div>
 
 family: [rnb](#fam-rnb) · era: 1953–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 60–130
 
@@ -942,6 +1014,8 @@ A 1950s vocal-group style, 4-5 part harmony singing with minimal accompaniment a
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="early-rock-n-roll">🎸 Early Rock &#x27;n&#x27; Roll</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:early-rock-n-roll"></div>
+
 family: [rock](#fam-rock) · era: 1954–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 110–180
 
 The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little Richard, Jerry Lee Lewis), relevant to swing in its pre-1960 form.
@@ -959,6 +1033,8 @@ The 1950s fusion of R&B, boogie woogie, country and gospel (Chuck Berry, Little 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="easy-listening">☕ Easy Listening</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:easy-listening"></div>
+
 family: [pop](#fam-pop) · era: 1950–1980 · dance: [low](#ax-dance_relevance-low) · bpm: 60–130
 
 Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Mancini), polished arrangements for background listening.
@@ -971,6 +1047,8 @@ Instrumental orchestral pop of the 1950s-80s (Mantovani, Percy Faith, Henry Manc
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="electro-swing">🎛️ Electro Swing</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:electro-swing"></div>
 
 family: [electro](#fam-electro) · era: 2005– · dance: [medium](#ax-dance_relevance-medium) · bpm: 110–140
 
@@ -989,6 +1067,8 @@ Electronic music that samples or imitates 1920s-40s swing/jazz over a modern hou
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="electronic">🎛️ Electronic</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:electronic"></div>
+
 family: [electronic](#fam-electronic) · era: 1980– · dance: [low](#ax-dance_relevance-low) · bpm: 60–200
 
 An umbrella for post-1980 electronic music, DAW-produced, synth-driven, programmed beats spanning house, techno, trance and more.
@@ -1000,6 +1080,8 @@ An umbrella for post-1980 electronic music, DAW-produced, synth-driven, programm
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="experimental">🧪 Experimental</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:experimental"></div>
+
 family: [misc](#fam-misc) · dance: [low](#ax-dance_relevance-low)
 
 Music that deliberately breaks with conventional structure, harmony or instrumentation to explore new sound.
@@ -1010,6 +1092,8 @@ Music that deliberately breaks with conventional structure, harmony or instrumen
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="folk">🪕 Folk</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:folk"></div>
 
 family: [folk](#fam-folk) · era: 1900– · dance: [low](#ax-dance_relevance-low) · bpm: 60–160
 
@@ -1026,6 +1110,8 @@ Acoustic, vocal, narrative-driven music rooted in each nation's traditional musi
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="folk-rock">🎸 Folk Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:folk-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Rock that fuses acoustic folk songwriting and harmonies with an electric rock band (The Byrds, Dylan electric).
@@ -1037,6 +1123,8 @@ Rock that fuses acoustic folk songwriting and harmonies with an electric rock ba
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="free-jazz">🌪️ Free Jazz</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:free-jazz"></div>
+
 family: [jazz](#fam-jazz) · era: 1959– · dance: [none](#ax-dance_relevance-none)
 
 A radical 1960s abolition of rules, no fixed tempo, harmony, melody or structure (Ornette Coleman's 'Free Jazz', 1961).
@@ -1047,6 +1135,8 @@ A radical 1960s abolition of rules, no fixed tempo, harmony, melody or structure
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="funk">🕺 Funk</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:funk"></div>
 
 family: [r-and-b](#fam-r-and-b) · dance: [high](#ax-dance_relevance-high)
 
@@ -1074,6 +1164,8 @@ Rhythm-first dance music stripping soul down to a syncopated groove with a heavy
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="garage-rock">🎸 Garage Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:garage-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Raw, simple, energetic 1960s amateur rock'n'roll with a crude, untrained sound.
@@ -1084,6 +1176,8 @@ Raw, simple, energetic 1960s amateur rock'n'roll with a crude, untrained sound.
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="gospel">🙏 Gospel</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:gospel"></div>
 
 family: [gospel](#fam-gospel) · era: 1900– · dance: [low](#ax-dance_relevance-low)
 
@@ -1101,6 +1195,8 @@ Sacred music of African-American churches blending African rhythmic patterns wit
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="gypsy-jazz">🪕 Gypsy Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:gypsy-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1934– · dance: [high](#ax-dance_relevance-high) · bpm: 100–280
 
@@ -1134,6 +1230,8 @@ A uniquely European acoustic style created by Django Reinhardt in 1930s France, 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="hard-bop">🎷 Hard Bop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:hard-bop"></div>
+
 family: [jazz](#fam-jazz) · era: 1953–1965 · dance: [low](#ax-dance_relevance-low) · bpm: 120–240
 
 A late-1950s East Coast reaction to 'too cool' jazz, a return to blues and gospel roots while keeping bebop's complexity (Art Blakey's Jazz Messengers).
@@ -1149,6 +1247,8 @@ A late-1950s East Coast reaction to 'too cool' jazz, a return to blues and gospe
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="hard-rock">🎸 Hard Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:hard-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Heavy, guitar-forward rock with loud distorted riffs and powerful vocals, short of metal's extremity.
@@ -1159,6 +1259,8 @@ Heavy, guitar-forward rock with loud distorted riffs and powerful vocals, short 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="hip-hop">🧢 Hip Hop</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:hip-hop"></div>
 
 family: [urban](#fam-urban) · dance: [medium](#ax-dance_relevance-medium)
 
@@ -1185,6 +1287,8 @@ Seasonal songs tied to Christmas and other holidays, regardless of underlying mu
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="hot-jazz">🔥 Hot Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:hot-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1923–1935 · dance: [high](#ax-dance_relevance-high) · bpm: 120–250
 
@@ -1214,6 +1318,8 @@ The 1920s evolution of New Orleans Jazz led by Louis Armstrong's Hot Five/Seven,
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="house">🏠 House</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:house"></div>
 
 family: [dance](#fam-dance) · dance: [high](#ax-dance_relevance-high)
 
@@ -1255,6 +1361,8 @@ Guitar-based rock from independent labels with a deliberately non-mainstream, lo
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="indie-pop">⭐ Indie Pop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:indie-pop"></div>
+
 family: [pop](#fam-pop) · dance: [low](#ax-dance_relevance-low)
 
 Melodic pop from independent labels with a jangly, lightweight, non-mainstream aesthetic.
@@ -1265,6 +1373,8 @@ Melodic pop from independent labels with a jangly, lightweight, non-mainstream a
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="indie-rock">🎸 Indie Rock</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:indie-rock"></div>
 
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
@@ -1277,6 +1387,8 @@ Guitar rock from independent labels and scenes with a non-mainstream aesthetic.
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="industrial">⚙️ Industrial</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:industrial"></div>
+
 family: [electronic](#fam-electronic) · dance: [low](#ax-dance_relevance-low)
 
 Harsh, mechanical electronic music built on abrasive synths, distorted noise and pounding rhythms.
@@ -1287,6 +1399,8 @@ Harsh, mechanical electronic music built on abrasive synths, distorted noise and
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="jazz">🎷 Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1910– · dance: [high](#ax-dance_relevance-high)
 
@@ -1300,6 +1414,8 @@ Improvised African-American music born in New Orleans in the early 20th century 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="jazz-blues">🎺 Jazz Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:jazz-blues"></div>
 
 family: [blues](#fam-blues) · era: 1925– · dance: [high](#ax-dance_relevance-high) · bpm: 60–200
 
@@ -1328,6 +1444,8 @@ A crossover classification for tunes that are simultaneously jazz and blues, the
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="jazz-fusion">⚗️ Jazz Fusion</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:jazz-fusion"></div>
+
 family: [jazz](#fam-jazz) · era: 1968– · dance: [low](#ax-dance_relevance-low) · bpm: 80–160
 
 The 1970s merging of jazz with rock, funk and electronics (Miles Davis 'Bitches Brew'), the most commercially successful jazz since the swing era.
@@ -1345,6 +1463,8 @@ The 1970s merging of jazz with rock, funk and electronics (Miles Davis 'Bitches 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="jug-band">🫙 Jug Band</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:jug-band"></div>
+
 family: [blues](#fam-blues) · era: 1920–1935 · dance: [medium](#ax-dance_relevance-medium) · bpm: 100–180
 
 A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments, ceramic jug as bass, washboard, kazoo, harmonica, banjo.
@@ -1359,6 +1479,8 @@ A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments,
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="jump-blues">⚡ Jump Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:jump-blues"></div>
 
 family: [blues](#fam-blues) · era: 1940–1955 · dance: [high](#ax-dance_relevance-high) · bpm: 130–200
 
@@ -1392,6 +1514,8 @@ An energetic, rowdy 1940s combo style, small band, strong backbeat, honking saxe
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="kansas-city-jazz">🌾 Kansas City Jazz</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:kansas-city-jazz"></div>
+
 family: [swing](#fam-swing) · era: 1928–1945 · dance: [high](#ax-dance_relevance-high) · bpm: 120–220
 
 A regional 1930s jazz style from Kansas City's 24-hour jam-session culture, more blues-based and relaxed than New York swing.
@@ -1424,11 +1548,13 @@ A regional 1930s jazz style from Kansas City's 24-hour jam-session culture, more
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="kizomba">🫂 Kizomba</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:kizomba"></div>
+
 family: [world](#fam-world) · era: 1984– · dance: [high](#ax-dance_relevance-high) · bpm: 80–110
 
 An Angolan popular genre with smooth electronic production, sung mostly in Portuguese. It rides a slow, grounded 4/4 around 80-110 BPM with a soft, romantic groove built for the close-embrace partner dance of the same name. Its steady, unhurried pulse and warm synth-and-bass texture make it a central pillar of the street-latin social floor.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1452,6 +1578,8 @@ An Angolan popular genre with smooth electronic production, sung mostly in Portu
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="latin">🪘 Latin</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:latin"></div>
+
 family: [regional](#fam-regional) · dance: [medium](#ax-dance_relevance-medium)
 
 A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.
@@ -1468,6 +1596,8 @@ A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="latin-jazz">🪘 Latin Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:latin-jazz"></div>
 
 family: [latin](#fam-latin) · era: 1947– · dance: [medium](#ax-dance_relevance-medium) · bpm: 100–220
 
@@ -1499,11 +1629,13 @@ Music with a deliberately low-fidelity, relaxed aesthetic, soft beats, vinyl cra
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="mambo">🎺 Mambo</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:mambo"></div>
+
 family: [latin](#fam-latin) · era: 1940– · dance: [high](#ax-dance_relevance-high) · bpm: 160–200
 
 Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente). It locks a horn-section riff and montuno piano vamp over the clave and a tumbao bass, with punchy syncopated brass accents and call-and-response between sections driving the floor. As the dance that established the "on 2" break-step timing, it is the direct forerunner of New York salsa and a foundational genre of the mambo/salsa floor.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1534,11 +1666,13 @@ Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="merengue">🥁 Merengue</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:merengue"></div>
+
 family: [latin](#fam-latin) · era: 1850– · dance: [high](#ax-dance_relevance-high) · bpm: 120–170
 
 The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1567,6 +1701,8 @@ The national dance music of the Dominican Republic, a fast, driving 2/4 march bu
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="metal">🤘 Metal</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:metal"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Loud, heavy guitar rock with distorted riffs, aggressive vocals and powerful drums.
@@ -1580,11 +1716,13 @@ Loud, heavy guitar rock with distorted riffs, aggressive vocals and powerful dru
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="milonga">🪗 Milonga</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:milonga"></div>
+
 family: [regional](#fam-regional) · era: 1930– · dance: [high](#ax-dance_relevance-high) · bpm: 75–120
 
 The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound with its tango sibling. Note: "milonga" also names the tango social event itself; here it denotes the music/dance genre.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1615,6 +1753,8 @@ The fast, playful member of the Rioplatense tango family, built on the syncopate
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="modal-jazz">🌀 Modal Jazz</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:modal-jazz"></div>
+
 family: [jazz](#fam-jazz) · era: 1958– · dance: [low](#ax-dance_relevance-low) · bpm: 80–180
 
 A 1960s approach improvising over scales (modes) instead of complex chord progressions (Miles Davis 'Kind of Blue', the best-selling jazz album ever).
@@ -1629,6 +1769,8 @@ A 1960s approach improvising over scales (modes) instead of complex chord progre
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="modern-swing-revival">💃 Modern Swing Revival</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:modern-swing-revival"></div>
 
 family: [swing](#fam-swing) · era: 2005– · dance: [high](#ax-dance_relevance-high) · bpm: 100–220
 
@@ -1647,6 +1789,8 @@ Contemporary (2000+) bands playing vintage-accurate swing built for Lindy Hop da
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="neo-swing">🕺 Neo-Swing</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:neo-swing"></div>
+
 family: [swing](#fam-swing) · era: 1990–2005 · dance: [medium](#ax-dance_relevance-medium) · bpm: 130–220
 
 A 1990s-2000s retro swing revival started by ex-punk musicians in LA (Royal Crown Revue, Big Bad Voodoo Daddy), peaking in 1998.
@@ -1663,6 +1807,8 @@ A 1990s-2000s retro swing revival started by ex-punk musicians in LA (Royal Crow
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="new-orleans-jazz">⚜️ New Orleans Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:new-orleans-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1910–1935 · dance: [high](#ax-dance_relevance-high) · bpm: 100–220
 
@@ -1681,6 +1827,8 @@ The birthplace of jazz, collective improvisation of cornet, clarinet and trombon
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="new-wave">🌊 New Wave</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:new-wave"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Late-1970s-80s pop-leaning offshoot of rock blending punk energy with synthesizers and danceable hooks.
@@ -1691,6 +1839,8 @@ Late-1970s-80s pop-leaning offshoot of rock blending punk energy with synthesize
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="nola-jazz-revival">♻️ NOLA Jazz Revival</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:nola-jazz-revival"></div>
 
 family: [jazz](#fam-jazz) · era: 2000– · dance: [high](#ax-dance_relevance-high) · bpm: 80–250
 
@@ -1708,6 +1858,8 @@ Contemporary (2000+) bands, mostly American and often from the New Orleans Frenc
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="northern-soul">💙 Northern Soul</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:northern-soul"></div>
 
 family: [r-and-b](#fam-r-and-b) · dance: [high](#ax-dance_relevance-high)
 
@@ -1737,6 +1889,8 @@ Comic or gimmick songs built around a humorous hook, sound effect or fad rather 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="old-time">🪕 Old Time</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:old-time"></div>
+
 family: [country](#fam-country) · dance: [low](#ax-dance_relevance-low)
 
 Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing repetitive tunes for square dances.
@@ -1754,6 +1908,8 @@ Pre-bluegrass American rural dance music, fiddle and clawhammer banjo playing re
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="parody">🃏 Parody</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:parody"></div>
+
 family: [novelty](#fam-novelty) · dance: [low](#ax-dance_relevance-low)
 
 Comic songs that imitate a known original with altered, humorous lyrics (Weird Al style).
@@ -1765,11 +1921,13 @@ Comic songs that imitate a known original with altered, humorous lyrics (Weird A
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="paso-doble">🐂 Paso Doble</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:paso-doble"></div>
+
 family: [regional](#fam-regional) · era: 1920– · dance: [high](#ax-dance_relevance-high) · bpm: 112–138
 
 A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador's cape-and-charge in the arena (the near-universal competition tune is "España Cañí"). Built on a steady on-beat march cadence with flamenco-tinged melodies, brass fanfares, and theatrical accents and halts that cue the dancers' poses.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1781,6 +1939,8 @@ A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="piedmont-blues">🪕 Piedmont Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:piedmont-blues"></div>
 
 family: [blues](#fam-blues) · era: 1925–1950 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–140
 
@@ -1799,6 +1959,8 @@ An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="pop">⭐ Pop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:pop"></div>
+
 family: [pop](#fam-pop) · era: 1965– · dance: [low](#ax-dance_relevance-low) · bpm: 80–180
 
 Post-1965 mainstream popular music with broad commercial appeal and vocal-led, hook-driven songwriting.
@@ -1809,6 +1971,8 @@ Post-1965 mainstream popular music with broad commercial appeal and vocal-led, h
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="pop-rock">🎸 Pop Rock</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:pop-rock"></div>
 
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
@@ -1822,6 +1986,8 @@ Rock with a strong pop sensibility, guitar-driven but built around catchy, radio
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="progressive-jazz">🎷 Progressive Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:progressive-jazz"></div>
 
 family: [jazz](#fam-jazz) · dance: [low](#ax-dance_relevance-low)
 
@@ -1840,6 +2006,8 @@ Ambitious, concert-oriented jazz that pushes big-band writing toward extended, c
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="psychedelic-rock">🌈 Psychedelic Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:psychedelic-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 1960s-70s rock evoking psychedelic experience through extended jams, studio effects, modal drones and exotic textures.
@@ -1853,6 +2021,8 @@ family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="punk">🧷 Punk</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:punk"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Fast, raw, stripped-down rock with aggressive vocals and a do-it-yourself ethos (and its post-punk evolution).
@@ -1865,6 +2035,8 @@ Fast, raw, stripped-down rock with aggressive vocals and a do-it-yourself ethos 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="ragtime">🎹 Ragtime</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:ragtime"></div>
 
 family: [ragtime](#fam-ragtime) · era: 1895–1920 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–140
 
@@ -1883,6 +2055,8 @@ Composed piano music with a syncopated right-hand melody over a steady march-lik
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rap">🎤 Rap</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:rap"></div>
+
 family: [urban](#fam-urban) · dance: [medium](#ax-dance_relevance-medium)
 
 Rhythmic spoken/chanted vocal delivery over a beat, the vocal element of hip-hop culture.
@@ -1894,6 +2068,8 @@ Rhythmic spoken/chanted vocal delivery over a beat, the vocal element of hip-hop
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="reggae">🌴 Reggae</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:reggae"></div>
+
 family: [world](#fam-world) · dance: [medium](#ax-dance_relevance-medium)
 
 Jamaican music defined by the offbeat 'skank' guitar/keyboard chop and a heavy, prominent bassline (Bob Marley).
@@ -1904,6 +2080,8 @@ Jamaican music defined by the offbeat 'skank' guitar/keyboard chop and a heavy, 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="retro-soul">❤️ Retro Soul</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:retro-soul"></div>
 
 family: [r-and-b](#fam-r-and-b) · dance: [medium](#ax-dance_relevance-medium)
 
@@ -1922,6 +2100,8 @@ Modern soul that revives the warm, analog vintage soul sound, plus the neo-soul 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rhythm-blues">🎶 Rhythm &amp; Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:rhythm-and-blues"></div>
+
 family: [rnb](#fam-rnb) · era: 1947–1965 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–160
 
 An umbrella term coined by Billboard in 1949 (replacing 'race music') for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.
@@ -1939,6 +2119,8 @@ An umbrella term coined by Billboard in 1949 (replacing 'race music') for Africa
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rock">🤘 Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:rock"></div>
+
 family: [rock](#fam-rock) · era: 1965– · dance: [low](#ax-dance_relevance-low) · bpm: 100–200
 
 Post-1985 modern rock as an umbrella, distinct from Classic Rock (1965-85) and Early Rock'n'Roll (1954-65) in a three-tier era system.
@@ -1949,6 +2131,8 @@ Post-1985 modern rock as an umbrella, distinct from Classic Rock (1965-85) and E
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rockabilly">🎸 Rockabilly</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:rockabilly"></div>
 
 family: [rock](#fam-rock) · era: 1954–1958 · dance: [medium](#ax-dance_relevance-medium) · bpm: 130–200
 
@@ -1967,11 +2151,13 @@ A mid-1950s Memphis fusion of country and R&B, mostly young white Southerners (E
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rumba-cuban">🪘 Rumba (Cuban)</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:rumba-cubana"></div>
+
 family: [latin](#fam-latin) · era: 1880– · dance: [medium](#ax-dance_relevance-medium) · bpm: 90–130
 
 Secular Afro-Cuban folkloric music from the dockside solares of Havana and Matanzas, built entirely on layered congas/cajón, claves, palitos and call-and-response vocals with no melodic instruments. Its three sub-forms drive distinct dances: the flirtatious couple guaguancó, the slow elder yambú, and the acrobatic solo male columbia. Danced socially in rumba gatherings and as the percussive root feeding casino/Afro-Cuban movement.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1983,6 +2169,8 @@ Secular Afro-Cuban folkloric music from the dockside solares of Havana and Matan
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="salsa">💃 Salsa</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:salsa"></div>
 
 family: [regional](#fam-regional) · dance: [high](#ax-dance_relevance-high)
 
@@ -2021,7 +2209,7 @@ family: [latin](#fam-latin) · era: 1916– · dance: [high](#ax-dance_relevance
 
 Brazil's signature Afro-Brazilian dance music, born in early-20th-century Rio de Janeiro and inseparable from Carnival, built on a fast 2/4 pulse driven by a surdo-and-tamborim percussion battery with a strong "two" and busy sixteenth-note syncopation. The buoyant, bouncing groove carries social samba no pé and partnered samba de gafieira on the street-latin floor and underpins the codified International Latin ballroom samba. Vocal and pandeiro-led variants (pagode, partido alto) and the percussion-only batucada all share its swinging, springy momentum.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -2033,6 +2221,8 @@ Brazil's signature Afro-Brazilian dance music, born in early-20th-century Rio de
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="ska">🎺 Ska</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:ska"></div>
 
 family: [world](#fam-world) · dance: [medium](#ax-dance_relevance-medium)
 
@@ -2058,6 +2248,8 @@ A regional context marker for songs by Slovenian artists or from Slovenia, not s
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="smooth-jazz">🛋️ Smooth Jazz</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:smooth-jazz"></div>
+
 family: [jazz](#fam-jazz) · dance: [low](#ax-dance_relevance-low)
 
 Polished, radio-friendly instrumental jazz-pop with soft melodies and electric production.
@@ -2071,6 +2263,8 @@ Polished, radio-friendly instrumental jazz-pop with soft melodies and electric p
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="soft-rock">🎸 Soft Rock</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:soft-rock"></div>
+
 family: [rock](#fam-rock) · dance: [low](#ax-dance_relevance-low)
 
 Mellow, melodic rock with smooth production, gentle vocals and subdued instrumentation.
@@ -2082,11 +2276,13 @@ Mellow, melodic rock with smooth production, gentle vocals and subdued instrumen
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="son-cubano">🪘 Son Cubano</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:son-cubano"></div>
+
 family: [latin](#fam-latin) · era: 1900– · dance: [high](#ax-dance_relevance-high) · bpm: 140–180
 
 The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is a main root of mambo and salsa, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -2117,6 +2313,8 @@ The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="soul">❤️ Soul</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:soul"></div>
+
 family: [soul](#fam-soul) · era: 1960– · dance: [medium](#ax-dance_relevance-medium) · bpm: 70–160
 
 Mainstream soul music, gospel-derived secular vocal expressiveness with a tight rhythm section and horn arrangements (Aretha, Marvin Gaye, Sam Cooke).
@@ -2131,6 +2329,8 @@ Mainstream soul music, gospel-derived secular vocal expressiveness with a tight 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="soul-blues">💔 Soul Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:soul-blues"></div>
 
 family: [blues](#fam-blues) · era: 1960– · dance: [high](#ax-dance_relevance-high) · bpm: 70–140
 
@@ -2162,6 +2362,8 @@ A fusion of blues with gospel/soul vocals, more polished and melodic than raw Ch
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="soul-jazz">🎵 Soul Jazz</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:soul-jazz"></div>
+
 family: [jazz](#fam-jazz) · era: 1955– · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–160
 
 Funky, groove-based jazz rooted in blues, gospel and R&B, with the Hammond B-3 organ as its signature sound (Jimmy Smith).
@@ -2177,6 +2379,8 @@ Funky, groove-based jazz rooted in blues, gospel and R&B, with the Hammond B-3 o
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="south-america">🌎 South America</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:south-america"></div>
+
 family: [regional](#fam-regional) · dance: [medium](#ax-dance_relevance-medium)
 
 A regional umbrella for South/Latin American music, Brazilian (bossa nova, samba), Cuban (son, salsa, mambo), Argentinian (tango) and more.
@@ -2189,6 +2393,8 @@ A regional umbrella for South/Latin American music, Brazilian (bossa nova, samba
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="southern-soul">🌶️ Southern Soul</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:southern-soul"></div>
 
 family: [soul](#fam-soul) · era: 1962–1975 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–130
 
@@ -2207,6 +2413,8 @@ Emotional, gospel-infused soul from Southern studios, Stax (Memphis), FAME (Musc
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="spiritual">✨ Spiritual</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:gospel-children"></div>
+
 family: [gospel](#fam-gospel) · dance: [low](#ax-dance_relevance-low)
 
 Older African-American religious folk songs that predate and feed into gospel, communal hymns from the slavery and post-emancipation eras.
@@ -2223,6 +2431,8 @@ Older African-American religious folk songs that predate and feed into gospel, c
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="stride-piano">🎹 Stride Piano</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:stride-piano"></div>
 
 family: [jazz](#fam-jazz) · era: 1920–1940 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–200
 
@@ -2241,6 +2451,8 @@ A Harlem evolution of ragtime where the left hand 'strides' between bass note an
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="string-band">🎻 String Band</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:string-band"></div>
+
 family: [country](#fam-country) · dance: [low](#ax-dance_relevance-low)
 
 Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.
@@ -2258,6 +2470,8 @@ Early acoustic ensembles of fiddle, banjo and guitar playing old-time American d
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="sweet-band">🍬 Sweet Band</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:sweet-band"></div>
+
 family: [swing](#fam-swing) · era: 1928–1948 · dance: [medium](#ax-dance_relevance-medium) · bpm: 80–180
 
 A romantic, smooth branch of 1920s-40s dance-band music (Guy Lombardo) set against the 'hot' swing of Goodman/Basie.
@@ -2274,6 +2488,8 @@ A romantic, smooth branch of 1920s-40s dance-band music (Guy Lombardo) set again
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="swing">🎶 Swing</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:swing"></div>
 
 family: [swing](#fam-swing) · era: 1930–1945 · dance: [high](#ax-dance_relevance-high) · bpm: 120–250
 
@@ -2307,6 +2523,8 @@ The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="synth-pop">🎹 Synth-Pop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:synth-pop"></div>
+
 family: [pop](#fam-pop) · dance: [medium](#ax-dance_relevance-medium)
 
 Pop built primarily on synthesizers and drum machines, emerging in the early 1980s (Depeche Mode, Human League).
@@ -2319,6 +2537,8 @@ Pop built primarily on synthesizers and drum machines, emerging in the early 198
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="tango">🌹 Tango</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:tango"></div>
 
 family: [regional](#fam-regional) · dance: [high](#ax-dance_relevance-high)
 
@@ -2355,6 +2575,8 @@ Argentine tango, passionate Rioplatense dance music marked by the bandoneon, dra
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="tanzorchester">🇩🇪 Tanzorchester</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:tanzorchester"></div>
+
 family: [swing](#fam-swing) · era: 1925–1955 · dance: [medium](#ax-dance_relevance-medium) · bpm: 100–200
 
 German dance orchestras of the 1920s-40s, the German equivalent of swing big bands, with a Central European sensibility and German-language vocals.
@@ -2372,6 +2594,8 @@ German dance orchestras of the 1920s-40s, the German equivalent of swing big ban
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="teen-pop">⭐ Teen Pop</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:teen-pop"></div>
+
 family: [pop](#fam-pop) · dance: [medium](#ax-dance_relevance-medium)
 
 Polished, youth-marketed pop with catchy hooks and upbeat production aimed at a teenage audience.
@@ -2382,6 +2606,8 @@ Polished, youth-marketed pop with catchy hooks and upbeat production aimed at a 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="torch-song">🕯️ Torch Song</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:torch-song"></div>
 
 family: [jazz](#fam-jazz) · era: 1925– · dance: [medium](#ax-dance_relevance-medium) · bpm: 50–100
 
@@ -2397,6 +2623,8 @@ A slow, dramatic ballad of unrequited or lost love, a mood/performance category 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="trad-jazz">🎺 Trad Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:trad-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1940– · dance: [high](#ax-dance_relevance-high) · bpm: 100–200
 
@@ -2415,11 +2643,13 @@ The British revival of New Orleans and Dixieland jazz that peaked in the late 19
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="vals">🎻 Vals</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:vals"></div>
+
 family: [regional](#fam-regional) · era: 1900– · dance: [high](#ax-dance_relevance-high) · bpm: 150–240
 
 The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1. It is one of the three core tanda types spun at every milonga, ranging from lyrical Fresedo/De Angelis valses to fast, driving D'Arienzo/Biagi readings. Dancers cross-step and turn on the accented beats, gliding around the bar rather than marking each beat.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -2449,6 +2679,8 @@ The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by th
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="vocal-jazz">🎙️ Vocal Jazz</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:vocal-jazz"></div>
 
 family: [jazz](#fam-jazz) · era: 1930– · dance: [high](#ax-dance_relevance-high) · bpm: 60–200
 
@@ -2483,6 +2715,8 @@ Vocal interpretation of the Great American Songbook, the voice as an instrument 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="west-coast-blues">🌴 West Coast Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:west-coast-blues"></div>
+
 family: [blues](#fam-blues) · era: 1940– · dance: [high](#ax-dance_relevance-high)
 
 Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicians who moved west (T-Bone Walker, Lowell Fulson, Charles Brown, Pee Wee Crayton, Amos Milburn): jazz- and jump-influenced and piano-heavy, with jazzy guitar solos and smooth vocals, often crossing into R&B.
@@ -2511,6 +2745,8 @@ Blues formed in 1940s Los Angeles and the Bay Area by Texas and Oklahoma musicia
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="western-swing">🤠 Western Swing</h3></summary>
 
+<div class="sdts-graph" data-tag="genre:western-swing"></div>
+
 family: [swing](#fam-swing) · era: 1930– · dance: [medium](#ax-dance_relevance-medium) · bpm: 120–200
 
 A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.
@@ -2527,6 +2763,8 @@ A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="world">🌍 World</h3></summary>
+
+<div class="sdts-graph" data-tag="genre:world"></div>
 
 family: [regional](#fam-regional) · dance: [low](#ax-dance_relevance-low)
 

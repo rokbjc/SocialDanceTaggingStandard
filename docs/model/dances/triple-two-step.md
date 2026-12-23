@@ -1,5 +1,7 @@
 # Triple Two-Step
 
+<div class="sdts-graph" data-tag="dances:triple-two-step"></div>
+
 A two-step for slower country songs. Where the ordinary two-step takes two slow walking steps, the couple fits a small triple step, so they keep moving when the beat is slower. Wikipedia: [Country-western two-step](https://en.wikipedia.org/wiki/Country-western_two-step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ A two-step for slower country songs. Where the ordinary two-step takes two slow 
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Triple+Two-Step%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -68,6 +72,20 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced |  |
+
+For comparison, the music of a social evening is mostly at 150–170 BPM, by our own estimate.
+
+- The rules give 76 to 84 BPM. That seems to count every second beat, so it would be 152 to 168 in full count.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

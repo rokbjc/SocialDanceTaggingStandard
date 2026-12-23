@@ -1,5 +1,7 @@
 # Vals
 
+<div class="sdts-graph" data-tag="dances:vals"></div>
+
 The waltz of the tango family, danced to tango orchestras that play in three. Partners keep the tango embrace and the tango walk, but they turn more and stop less. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)
@@ -87,6 +89,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Francisco Canaro: Desde el alma**<br>Every bar has three beats, and the strong first one carries the main step. Because this pulse keeps rolling forward, the tango walk loses its long pauses and curves into continuous turns.<br>[Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.") · [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Tango Salon, Vals** | your own | improvised, with the line of dance | the great tango orchestras | 186–216 |
+
+For comparison, the music of a social evening is mostly at 180–240 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

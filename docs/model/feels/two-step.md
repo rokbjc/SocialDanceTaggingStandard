@@ -1,5 +1,7 @@
 # Two-step
 
+<div class="sdts-graph" data-tag="rhythmic_feel:two-step"></div>
+
 The honky-tonk beat for travelling around the floor: boom, chick, boom, chick. The bass plays on 1 and 3, the guitar answers on 2 and 4, and the notes between are even, often as a busy rattle on the snare drum.
 
 ## Hear and see the rhythm

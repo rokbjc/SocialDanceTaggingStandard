@@ -1,5 +1,7 @@
 # Country Swing
 
+<div class="sdts-graph" data-tag="dances:country-swing"></div>
+
 Swing danced to country songs. Instead of travelling around the room, the couple stays in one spot, rocks back, steps in triples and spins through turns, wraps and dips. Wikipedia: [East Coast Swing](https://en.wikipedia.org/wiki/East_Coast_Swing).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ Swing danced to country songs. Instead of travelling around the room, the couple
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Country+Swing%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -78,6 +82,18 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Josh Turner: Why Don&#x27;t We Just Dance**<br>A steady middle tempo of about 121 beats a minute gives the couple time for the triple steps and rock steps of swing. The drums keep a clear two and four that partners can turn on.<br>[Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [Backbeat](../../model/feels/backbeat.md "Straight 8ths over 4 beats with the snare accenting beats 2 and 4 while the kick plays 1 and 3, the signature rock &amp; roll, R&amp;B and soul feel.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic, East Coast Swing** | your own | no lifts, no jumps | the DJ, not announced | 126–144 |
+
+For comparison, the music of a social evening is mostly at 115–150 BPM.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

@@ -1,5 +1,7 @@
 # Balboa
 
+<div class="sdts-graph" data-tag="dances:balboa"></div>
+
 A close partner dance for fast swing music. Partners stand chest to chest, keep their feet near the floor and take very small steps. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
 <div class="sdts-videos" markdown="1">
@@ -85,6 +87,24 @@ A recording that shows what dancers look for:
 <figcaption markdown="span">**Edgar Hayes: Swingin&#x27; in the Promised Land**<br>The beat is too quick for big steps, so partners stay in a close hold and shuffle their feet near the floor. Balboa dancers know this recording well and also use it in competitions.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Mixed Couples** | drawn by lot for each round | judged as a couple in the final | the DJ |  |
+| **Classic** | your own | partnering and musicality, and the energy of Bal-Swing | the event; the Open final has a live band |  |
+| **Pure Balboa Classic** | your own | closed position | the DJ |  |
+| **Invitational Mixed Couples** | drawn by lot | one couple at a time | drawn from songs that the dancers sent in | 190–250 |
+
+For comparison, the music of a social evening is mostly at 160–220 BPM.
+
+- The dancers of the Invitational may also send in a slow song, which the event counts at 80 to 100 BPM.
+- In Pure Balboa the judges use their own criteria.
+
+**Rules of one event:** [California Balboa Classic](https://calbalclassic.com/2025-competitions/)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

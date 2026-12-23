@@ -1,5 +1,7 @@
 # Bachata
 
+<div class="sdts-graph" data-tag="dances:bachata"></div>
+
 Partners take three steps to one side, mark the fourth beat with a tap or a hip movement, and go back. Wikipedia: [Bachata (dance)](https://en.wikipedia.org/wiki/Bachata_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)
@@ -89,6 +91,22 @@ Recordings that show what dancers look for:
 <figcaption markdown="span">**Romeo Santos: Propuesta indecente**<br>Slower than "Obsesión", this bachata gives more time for body waves and slow turns in close hold, with the tap still on four. The tango passages let couples change the character of their movement.<br>[Bachata](../../model/vocabulary/genre.md#bachata "Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called &quot;música de amargue&quot;, before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide.") · [Bachata (Derecho)](../../model/feels/bachata-derecho.md "A Dominican 4/4 led by the requinto guitar over a steady bongo and güira, with the lowest bongo note and the dancers&#x27; tap on beat 4.")</figcaption>
 </figure>
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Just Dance** | as a couple | lead and follow, no lifts or tricks | the event |  |
+| **Cabaret Showcase** | your own | a routine with lifts; at least half of it bachata | the couple |  |
+| **Bachata couples** | your own | rounds of a minute and a half | the organiser; in the final it may be the couple | 112–128 |
+
+For comparison, the music of a social evening is mostly at 110–160 BPM.
+
+**Rules of a federation:** [International Dance Organization, rules 2026](https://www.ido-dance.com/files/ido/downloads/2026/2026-IDO-Dance-Sports-Rules-and-Regulations.pdf)
+
+**Rules of one event:** [World Salsa Summit](https://worldsalsasummit.com/rules/)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 

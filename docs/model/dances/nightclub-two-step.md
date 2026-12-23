@@ -1,5 +1,7 @@
 # Nightclub Two-Step
 
+<div class="sdts-graph" data-tag="dances:nightclub-two-step"></div>
+
 A slow, smooth partner dance for love songs. The couple steps sideways, rocks on two quick steps, and flows through gentle turns, staying in one place on the floor. Wikipedia: [Nightclub two step](https://en.wikipedia.org/wiki/Nightclub_two_step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)
@@ -13,6 +15,8 @@ A slow, smooth partner dance for love songs. The couple steps sideways, rocks on
 
 </div>
 </div>
+
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Nightclub+Two-Step%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
 
 ## What to listen for
 
@@ -68,6 +72,20 @@ Beats per minute on a social floor, beside dances that share music or dancers wi
 <div class="sdts-tempo__axis" aria-hidden="true"><div><span style="left:3.6%">50</span><span style="left:21.4%">100</span><span style="left:39.3%">150</span><span style="left:57.1%">200</span><span style="left:75.0%">250</span><span style="left:92.9%">300</span></div></div>
 
 </div>
+
+## In contests
+
+| Contest | Partner | Dancing | Who picks the music | BPM |
+|---|---|---|---|---|
+| **Classic** | your own | no lifts, no jumps | the DJ, not announced |  |
+
+For comparison, the music of a social evening is mostly at 75–90 BPM.
+
+- The rules give 54 to 60 BPM, which seems to be counted in another way than the social tempo, so the two cannot be compared.
+
+**Rules of a federation:** [United Country Western Dance Council, rules for couples 2023 to 2025](https://www.ucwdc.org/wp-content/uploads/2023/01/UCWDC-Rules_Couples.pdf)
+
+More: [Social dancing and contests](../social-and-contests.md)
 
 ## In the tag
 
