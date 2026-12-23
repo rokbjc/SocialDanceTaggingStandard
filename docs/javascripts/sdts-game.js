@@ -1,4 +1,4 @@
-// "Try it yourself" on the pages of rhythmic feels: the reader catches the strokes of two instruments as they fall.
+// GrooveCatch on the pages of rhythmic feels: the reader catches the strokes of two instruments as they fall.
 // sdts-rhythm.js plays the sounds and hands each player of a page to window.sdtsGame.
 (function () {
   // One key and one pad for each hand. F would open the search of the theme.
@@ -104,9 +104,9 @@
     var chosen = 'easy', waiting = null;   // waiting: the pause between two rounds, until the reader goes on
 
     var dialog = add(player.root, 'dialog', 'sdts-game');
-    dialog.setAttribute('aria-label', 'Try it yourself: ' + rhythm.name);
+    dialog.setAttribute('aria-label', 'GrooveCatch: ' + rhythm.name);
     var head = add(dialog, 'div', 'sdts-game__head');
-    add(head, 'strong', '', 'Catch the ' + rhythm.name);
+    add(head, 'strong', '', 'GrooveCatch: ' + rhythm.name);
     var ask = button(head, 'sdts-game__ask', '?');
     ask.setAttribute('aria-label', 'How to play');
     var close = button(head, 'sdts-game__close', '✕');
@@ -324,7 +324,7 @@
       if (!visit) return;
       var ms = visit.ms, seconds = function (value) { return Math.round(value / 1000); };
       phase(visit.phase);
-      track('game: left', {
+      track('groovecatch: left', {
         how: how, at: visit.phase, level: visit.level, step: visit.step,
         open_seconds: seconds(ms.start + ms.playing + ms.waiting), start_seconds: seconds(ms.start),
         playing_seconds: seconds(ms.playing), waiting_seconds: seconds(ms.waiting),
@@ -498,7 +498,7 @@
       var step = GUIDE[lesson.guide], both = lesson.hands.length === 2;
       var learned = passed && both && lesson.tempo >= lesson.goal;
       var counts = isStandard();
-      track('game: round', Object.assign(passed ? { passed_rhythm: rhythm.name } : { failed_rhythm: rhythm.name }, {
+      track('groovecatch: round', Object.assign(passed ? { passed_rhythm: rhythm.name } : { failed_rhythm: rhythm.name }, {
         hands: both ? 'both' : HANDS[lesson.hands[0]].name.toLowerCase(), level: lesson.level, step: step ? step.id : 'practice',
         tempo: lesson.tempo, round: done.rounds + 1, hit_percent: Math.round(share * 10) * 10,
         caught: played.hits, missed: played.all - played.hits, extra: played.extra,
@@ -519,7 +519,7 @@
       });
       if (learned) {
         var seconds = Math.round(done.seconds + (performance.now() - lesson.began) / 1000);
-        track('game: learned', {
+        track('groovecatch: learned', {
           level: lesson.level, tempo: lesson.goal, rounds: done.rounds, seconds: seconds,
           time: seconds < 60 ? 'under 1 min' : seconds < 180 ? '1 to 3 min' : seconds < 600 ? '3 to 10 min' : 'over 10 min',
         });
@@ -688,11 +688,11 @@
       showPath();
       message.textContent = instruction();
       playRound();
-      track('game: start', {});
+      track('groovecatch: start', {});
     };
 
     skip.onclick = function () {
-      track('game: skip guide', {});
+      track('groovecatch: skip guide', {});
       write({ guided: true });
       player.stop();
       go.onclick();
@@ -715,7 +715,7 @@
     };
     close.onclick = function () { dialog.close(); };
     ask.onclick = function () {
-      if (!isHelp()) track('game: help', {});
+      if (!isHelp()) track('groovecatch: help', {});
       showHelp(!isHelp());
     };
     understood.onclick = function () {

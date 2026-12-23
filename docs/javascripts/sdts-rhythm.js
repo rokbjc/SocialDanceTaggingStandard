@@ -242,7 +242,7 @@
     var icon = document.createElement('span');
     icon.className = 'sdts-rhythm__metronome';
     metronome.after(icon);
-    var tryIt = add(controls, 'button', 'md-button', '🎯 Try it yourself ');
+    var tryIt = add(controls, 'button', 'md-button', '🎯 Play GrooveCatch ');
     add(tryIt, 'kbd', 'sdts-key', 'T');
     tryIt.type = 'button';
     tryIt.setAttribute('aria-haspopup', 'dialog');

@@ -15,7 +15,7 @@ All notable changes are documented here. Format follows
   It also counts moves in a graph, played rhythms and clicks on a video.
 - Every line-up has videos near its beginnings and of our time, with the reason why each one stands for it
   (`data/line-up-pages.yaml`).
-- "Try it yourself" on the page of every rhythmic feel opens a game: the reader catches the falling strokes of two instruments
+- GrooveCatch, a game on the page of every rhythmic feel: the reader catches the falling strokes of two instruments
   on a track with lines for the beats,
   with two fingers on a phone or the keys D and K, picks a level (Easy, Normal or Hot tempo, Easy first) and earns a star for every level passed with both hands. The first time, the game
   leads through listening, one hand, the other hand and both. No mouse is needed: T opens the game and Space confirms every

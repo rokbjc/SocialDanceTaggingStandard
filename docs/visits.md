@@ -11,7 +11,7 @@ Cloudflare.
 - your browser, system, type of device, screen size and language
 - which tag you move to, or open, in a graph
 - which rhythm you play, and which YouTube video you click
-- in "Try it yourself": the rhythm, the tempo, how many strokes you catch and miss, and how long you need to learn it
+- in the game GrooveCatch: the rhythm, the tempo, how many strokes you catch and miss, and how long you need to learn it
 - how long the game is open, how much of that you play or wait between rounds, and at which level and step you close it, and whether you open its help or skip the guide
 
 To tell one visitor from another, our server makes a mark from your IP address and your browser. The mark changes every month.

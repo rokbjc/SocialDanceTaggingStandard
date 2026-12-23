@@ -626,7 +626,7 @@
   filter: brightness(1.3);
 }
 
-/* "Try it yourself": the reader catches the strokes of two instruments (docs/javascripts/sdts-game.js). */
+/* GrooveCatch: the reader catches the strokes of two instruments (docs/javascripts/sdts-game.js). */
 .sdts-game {
   width: min(32rem, 100vw - 1rem);
   max-height: calc(100dvh - 1rem);
