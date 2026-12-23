@@ -23,7 +23,7 @@ The IP address itself is not in the statistics.
 - record your screen, your mouse or what you type
 - show advertising, use the statistics for it, or give them to anyone
 
-The game keeps your best results and the rhythms you learned in your browser. They are not sent to us, and "Forget my
+The game keeps your best results, the rhythms you learned and that you saw its help in your browser. They are not sent to us, and "Forget my
 results" in the game removes them.
 
 The videos come from YouTube. When you play one, YouTube has its own rules about your data.
