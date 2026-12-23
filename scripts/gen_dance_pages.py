@@ -18,6 +18,7 @@ from _contests import CONTEST_PAGE, check_dances, contest_section, rules_table, 
 from _origins import TITLE as ORIGIN_TITLE
 from _origins import origin_section
 from _relations import graph
+from _video import player
 from _vocabulary import is_current_dance, load, pack_file
 from _vocabulary import slug as term_slug
 from gen_field_docs import ROOT
@@ -49,12 +50,6 @@ YOUTUBE_LINK = re.compile(r"https://www\.youtube\.com/watch\?v=([\w-]{11})")
 def require(entry: dict, keys: set[str], where: str, source: Path = DANCE_PAGES) -> None:
     if missing := keys - entry.keys():
         sys.exit(f"{source.name}: {where} lacks {', '.join(sorted(missing))}")
-
-
-def player(video_id: str, title: str, start: int = 0) -> str:
-    return (f'<iframe src="https://www.youtube-nocookie.com/embed/{video_id}?start={start}" title="{title}" '
-            'loading="lazy" referrerpolicy="strict-origin-when-cross-origin" '
-            'allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>')
 
 
 def video_frame(video: dict, kind: str) -> list[str]:

@@ -16,8 +16,9 @@ from pathlib import Path
 
 import yaml
 from _relations import graph
+from _video import player
 from _vocabulary import dimension_file, is_current_dance, link, load, slug, value_page
-from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK, player
+from gen_dance_pages import DOCS_ROOT, YOUTUBE_LINK
 from gen_field_docs import ROOT, first_sentence
 
 OUT = ROOT / "docs" / "model" / "feels"

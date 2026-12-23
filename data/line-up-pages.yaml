@@ -1,0 +1,327 @@
+# The pages of the line-ups under docs/model/vocabulary/instrumentation/, in the order of the menu (mkdocs.yml), and the
+# videos of each line-up. Presentation only: a tag stores the line-up and never its page. Read by scripts/_vocabulary.py and
+# scripts/_line_ups.py; every value of data/vocabulary/core/instrumentation.yaml stands on exactly one page.
+#
+# `videos`: `then` is close to the time and the musicians that made the line-up known, `now` is a band of our time, `also`
+# shows another side of the line-up. A line-up has none, or at least `then` and `now`. `year` is the year of the performance.
+# `why` says why the video stands for this line-up: who plays and what to listen for. No praise, views or biography.
+# `source` supports the players and the year; without it they stand in the title or the description of the video.
+
+pages:
+- {page: solo-duo, title: "Solo & duo", line_ups: [Solo Piano, Solo Blues Performer, Solo, Vocal + Piano, Blues Duo, Duo]}
+- {page: jazz-swing, title: "Jazz & swing", line_ups: [Jazz Trio, Jazz Combo, Manouche, New Orleans Small Group, New Orleans Brass Band, Dixieland, Big Band]}
+- {page: blues-soul, title: "Blues, R&B & soul", line_ups: [Blues Band, Jump Blues Combo, R&B Combo, Soul Combo, Soul Blues Band]}
+- {page: country-rock, title: "Country & rock", line_ups: [String Band, Western Swing Band, Rockabilly Trio, Rockabilly Combo, Rock Combo]}
+- {page: voices-strings-electronic, title: "Voices, strings & electronic", line_ups: [Vocal Acapella, Orchestra, Electronic Swing]}
+
+videos:
+  Solo Piano:
+  - kind: then
+    id: wwhy5zxrAKI
+    title: "James P. Johnson: Carolina Shout"
+    year: 1921
+    why: "An early record of a jazz piano solo, played by the composer. The left hand jumps between low notes and chords and replaces a band; the right hand plays the tune."
+    source: {name: "Mosaic Records, James P. Johnson", url: "https://www.mosaicrecords.com/the-great-jazz-artists/james-p-johnson/"}
+  - kind: also
+    id: wDeeK7-GlYg
+    title: "Meade Lux Lewis: Honky Tonk Train Blues"
+    year: 1927
+    why: "The same line-up with another left hand: boogie-woogie repeats one rolling figure where stride jumps."
+    source: {name: "Wikipedia, Honky Tonk Train Blues", url: "https://en.wikipedia.org/wiki/Honky_Tonk_Train_Blues"}
+  - kind: now
+    id: NSqyFPTLe-A
+    title: "Stephanie Trick: Margie"
+    year: 2023
+    why: "One pianist of our time plays a song from 1920 in the old way. Watch the left hand do the work of a bass and a guitar."
+  Solo Blues Performer:
+  - kind: then
+    id: ZkjqEX_D9-Y
+    title: "Blind Lemon Jefferson: Long Lonesome Blues"
+    year: 1926
+    why: "From the first year of his records, by one of the most successful blues singers of the 1920s. One man sings, and his guitar answers between the lines."
+    source: {name: "Wikipedia, Blind Lemon Jefferson", url: "https://en.wikipedia.org/wiki/Blind_Lemon_Jefferson"}
+  - kind: now
+    id: qOn75kJiwvU
+    title: "Jerron Paxton: Lonesome Road Blues"
+    year: 2018
+    why: "One musician alone on a stage with a song of Sam Collins. Nobody else keeps the time, so the beat can stretch with the voice."
+  Vocal + Piano:
+  - kind: then
+    id: 4Ob_sW2_2Zw
+    title: "Bessie Smith: Down Hearted Blues"
+    year: 1923
+    why: "Her first single, with only Clarence Williams at the piano. The piano gives the bass, the chords and the answers to the voice."
+    source: {name: "Wikipedia, Downhearted Blues", url: "https://en.wikipedia.org/wiki/Downhearted_Blues"}
+  - kind: now
+    id: xUDZ-ZvnLqI
+    title: "Cécile McLorin Salvant and Sullivan Fortner: La Valse des Lilas"
+    year: 2019
+    why: "The same two parts in a jazz waltz, far from the blues. With no bass and no drums, both can change the tempo together."
+  Blues Duo:
+  - kind: then
+    id: WSlt8-fmvas
+    title: "Kansas Joe and Memphis Minnie: When the Levee Breaks"
+    year: 1929
+    why: "From their first session for Columbia. Two guitars share the work: his keeps the rhythm under his voice, hers plays the picked melody."
+    source: {name: "Wikipedia, When the Levee Breaks", url: "https://en.wikipedia.org/wiki/When_the_Levee_Breaks"}
+  - kind: now
+    id: MM-aAO6ZpkU
+    title: "Joe Filisko and Eric Noden: On the Move"
+    year: 2025
+    why: "The other common pair of the blues: a harmonica in place of the second guitar. Listen to it take turns with the guitar as a second voice."
+  Jazz Trio:
+  - kind: then
+    id: hpRPW0P3IaE
+    title: "Bud Powell Trio: I'll Remember April"
+    year: 1947
+    why: "A study of the piano trio names this session its modern model: Powell at the piano, Curly Russell on bass, Max Roach on drums. The piano leads, and the other two carry the time."
+    source: {name: "Susan Muscarella, The Twentieth Century Jazz Piano Trio", url: "https://dspace.uevora.pt/rdpc/bitstream/10174/18583/4/The%20Twentieth%20Century%20Jazz%20Piano%20Trio%20--%20the%20rise%20of%20an%20iconic%20jazz%20paradigm%20v5.pdf"}
+  - kind: now
+    id: l605-DMOhow
+    title: "Emmet Cohen Trio in Berlin"
+    year: 2024
+    why: "The same three instruments today: Emmet Cohen, Philip Norris and Kyle Poole. A whole concert shows how much three players can change the sound without a guest."
+  Jazz Combo:
+  - kind: then
+    id: zBs9gZQX7lQ
+    title: "Benny Goodman Quartet: I've Got a Heartful of Music"
+    year: 1937
+    why: "A small group from inside a famous big band: clarinet, vibraphone, piano and drums. It shows that a combo needs no fixed instruments; this one has no bass."
+  - kind: also
+    id: 4PiKHAEcEvM
+    title: "Charlie Parker and Dizzy Gillespie: Hot House"
+    year: 1952
+    why: "Saxophone and trumpet in front of piano, bass and drums: the most common combo. Both play the theme together, then each improvises alone."
+  - kind: now
+    id: YcuqaYVh5kQ
+    title: "Jonathan Stout and his Campus Five: Mill House Stomp"
+    year: 2017
+    why: "A combo of our time that plays swing: trumpet and tenor saxophone over guitar, piano, bass and drums. Compare it with the big band: one player for each part, no sections."
+  Manouche:
+  - kind: then
+    id: doVLqNn9j2I
+    title: "Quintette du Hot Club de France: J'attendrai"
+    year: 1939
+    why: "The group that made this line-up known, founded in 1934 by Django Reinhardt and Stéphane Grappelli. Only strings: the rhythm guitars do the work of the drums."
+    source: {name: "Wikipedia, Quintette du Hot Club de France", url: "https://en.wikipedia.org/wiki/Quintette_du_Hot_Club_de_France"}
+  - kind: now
+    id: 777wmbrCuvw
+    title: "Adrien Chevalier Quintet at the Charm City Django Jazz Fest"
+    year: 2023
+    why: "Violin, solo guitar, rhythm guitar and bass, still without drums. The accordion shows how far today's groups open the old line-up."
+  New Orleans Small Group:
+  - kind: then
+    id: Rm_UpMNOunA
+    title: "King Oliver's Creole Jazz Band: Dippermouth Blues"
+    year: 1923
+    why: "The records of this band brought the New Orleans way of playing to a larger audience. Two cornets, clarinet and trombone improvise at the same time over a seated rhythm section."
+    source: {name: "Wikipedia, King Oliver", url: "https://en.wikipedia.org/wiki/King_Oliver"}
+  - kind: now
+    id: _IwUIizeLk0
+    title: "Shotgun Jazz Band: Whenever You're Lonely, Telephone Me"
+    year: 2016
+    why: "A band from New Orleans in a radio studio, led by the singer and trumpet player Marla Dixon. The horns still play together more than one after another."
+  New Orleans Brass Band:
+  - kind: then
+    id: rqKrCCNlG3E
+    title: "Eureka Brass Band: Sing On"
+    year: 1951
+    why: "The tradition is older than any record of it. This band had played in the streets since 1920. Everybody can walk while playing: the low brass is the bass, and the drums are carried."
+    source: {name: "Wikipedia, Eureka Brass Band", url: "https://en.wikipedia.org/wiki/Eureka_Brass_Band"}
+  - kind: now
+    id: OEGFehVV8Lg
+    title: "Treme Brass Band in the French Quarter"
+    year: 2014
+    why: "The line-up in its own place, the streets of New Orleans. Listen to the drums and the low brass: they carry the walk without a piano or a double bass."
+  Dixieland:
+  - kind: then
+    id: RGj8ynHY9jI
+    title: "Original Dixieland Jass Band: Livery Stable Blues"
+    year: 1917
+    why: "Widely named as the first jazz record on sale, and the band gave the style its name. Cornet, clarinet and trombone play three melodies at once over piano and drums."
+    source: {name: "Wikipedia, Livery Stable Blues", url: "https://en.wikipedia.org/wiki/Livery_Stable_Blues"}
+  - kind: now
+    id: _ZdMxFiUf9Q
+    title: "Tuba Skinny: Jubilee Stomp"
+    year: 2018
+    why: "The same three horns in front: cornet, clarinet and trombone. Behind them tuba, banjo, guitars and washboard replace piano and drums, so the band can play in the street."
+  Big Band:
+  - kind: then
+    id: -E_rgCm5eeo
+    title: "Fletcher Henderson and his Orchestra: Sugar Foot Stomp"
+    year: 1925
+    why: "Don Redman arranged a tune of King Oliver's band for a larger one. Compare it with the New Orleans Small Group: groups of horns play written parts together, and a soloist stands out."
+    source: {name: "Wikipedia, Fletcher Henderson", url: "https://en.wikipedia.org/wiki/Fletcher_Henderson"}
+  - kind: now
+    id: YwKYPRUAuxE
+    title: "Gordon Goodwin's Big Phat Band: Sing Sang Sung"
+    year: 2022
+    why: "Eighteen players and a piece modelled on Benny Goodman's Sing, Sing, Sing. Trumpets, trombones and saxophones answer each other as whole sections."
+  Blues Band:
+  - kind: then
+    id: AFxrLOVwsEE
+    title: "Muddy Waters: Hoochie Coochie Man"
+    year: 1954
+    why: "His band of the early 1950s set the model: two electric guitars, harmonica, piano, bass and drums. The whole band plays one short figure and stops, and the voice fills the gap."
+    source: {name: "Wikipedia, Muddy Waters", url: "https://en.wikipedia.org/wiki/Muddy_Waters"}
+  - kind: now
+    id: hULABkRIS_E
+    title: "Nick Moss Band with Dennis Gruenling: All Night Boogie"
+    year: 2017
+    why: "The Chicago line-up today: guitar, amplified harmonica, keys, bass and drums. The harmonica has the place that a saxophone has in a jump blues combo."
+  Jump Blues Combo:
+  - kind: then
+    id: PR6pHtiNT_k
+    title: "Louis Jordan and his Tympany Five: Caldonia"
+    year: 1945
+    why: "The model of this line-up in the 1940s: saxophones, trumpet, piano, bass and drums. The leader sings and plays the saxophone, and the few horns sound like a big band."
+    source: {name: "Wikipedia, Tympany Five", url: "https://en.wikipedia.org/wiki/Tympany_Five"}
+  - kind: now
+    id: dvvD1pUTnUY
+    title: "The Jive Aces: Jump, Jive and Wail"
+    year: 2016
+    why: "Six players today with the same plan: a singer in front, a few horns with short riffs, and piano, bass and drums that push the dancers."
+    source: {name: "Wikipedia, The Jive Aces", url: "https://en.wikipedia.org/wiki/The_Jive_Aces"}
+  R&B Combo:
+  - kind: then
+    id: 1Pqs_WZdUdM
+    title: "Fats Domino: Ain't That a Shame"
+    year: 1956
+    why: "The piano player is the singer and the leader. Saxophones, guitar, bass and drums support him, and no horn takes the lead as in jump blues."
+    source: {name: "Wikipedia, Fats Domino", url: "https://en.wikipedia.org/wiki/Fats_Domino"}
+  - kind: now
+    id: IyMsYMSXO6o
+    title: "JD McPherson: North Side Gal"
+    year: 2012
+    why: "The same kind of band with a guitar player in front. On the stage of that time stood guitar, tenor saxophone, piano, upright bass and drums."
+    source: {name: "NPR, JD McPherson on Mountain Stage", url: "https://www.npr.org/2013/07/10/164600976/jd-mcpherson-on-mountain-stage"}
+  Soul Combo:
+  - kind: then
+    id: 6JElrEbAcwY
+    title: "Sam & Dave: Hold On, I'm Comin'"
+    year: 1966
+    why: "The house band of Stax plays: Booker T. & the M.G.'s with the Mar-Keys horns. The horns open the song with the riff, then two gospel voices answer each other."
+    source: {name: "Wikipedia, Hold On, I'm Comin'", url: "https://en.wikipedia.org/wiki/Hold_On,_I%27m_Comin%27_(song)"}
+  - kind: now
+    id: yuNv7_iIRRY
+    title: "Sharon Jones & The Dap-Kings: 100 Days, 100 Nights"
+    year: 2016
+    why: "A band of our time built on the same plan: guitar, bass and drums, a small horn section and one strong voice in front."
+    source: {name: "Wikipedia, Sharon Jones & the Dap-Kings", url: "https://en.wikipedia.org/wiki/Sharon_Jones_%26_the_Dap-Kings"}
+  Soul Blues Band:
+  - kind: then
+    id: mpYquuytWmg
+    title: "Bobby \"Blue\" Bland: Turn On Your Love Light"
+    year: 1961
+    why: "A blues singer with a gospel voice in front of trumpets, trombone and saxophones. Joe Scott's arrangement lets the horns push the song and leaves the guitar in the back."
+    source: {name: "Wikipedia, Turn On Your Love Light", url: "https://en.wikipedia.org/wiki/Turn_On_Your_Love_Light"}
+  - kind: now
+    id: qW43jyPuS5Y
+    title: "Don Bryant & The Bo-Keys: What Kind of Love"
+    year: 2019
+    why: "A singer from Memphis with a band that keeps the Memphis sound: horns and rhythm section behind one voice."
+    source: {name: "Wikipedia, The Bo-Keys", url: "https://en.wikipedia.org/wiki/The_Bo-Keys"}
+  String Band:
+  - kind: then
+    id: nO0iVErRJfY
+    title: "Gid Tanner and his Skillet Lickers: Pass Around the Bottle"
+    year: 1926
+    why: "From the first year of one of the early recorded string bands. Fiddles play the tune together, guitar and banjo keep the beat, and there are no drums."
+    source: {name: "Wikipedia, Skillet Lickers", url: "https://en.wikipedia.org/wiki/Skillet_Lickers"}
+  - kind: now
+    id: 1xOxHyTP91c
+    title: "Carolina Chocolate Drops: Cornbread and Butterbeans"
+    year: 2008
+    why: "Three musicians of our time play the old string-band music. Fewer players than in the 1920s, and still no drums: the strings make the rhythm."
+  Western Swing Band:
+  - kind: then
+    id: g2vWFYjji7w
+    title: "Milton Brown and his Musical Brownies: Black and White Rag"
+    year: 1935
+    why: "The first band of the style. It was a string band that improvised like a jazz band, and it added an electric steel guitar in late 1934."
+    source: {name: "Wikipedia, Milton Brown", url: "https://en.wikipedia.org/wiki/Milton_Brown"}
+  - kind: also
+    id: mINiDVfIut4
+    title: "Bob Wills and his Texas Playboys: Ida Red"
+    year: 1938
+    why: "The band that made the style popular was larger: it added drums and horns to fiddle and steel guitar. An old fiddle tune gets a beat for the dance hall."
+    source: {name: "Wikipedia, Bob Wills", url: "https://en.wikipedia.org/wiki/Bob_Wills"}
+  - kind: now
+    id: vifUaZQL8pc
+    title: "Asleep at the Wheel: Route 66"
+    year: 2013
+    why: "A western swing band from Texas in a radio studio. The song is no country song, which shows the idea of the line-up: country instruments that swing."
+  Rockabilly Trio:
+  - kind: then
+    id: DCP_g7X31nI
+    title: "Elvis Presley, Scotty Moore and Bill Black: That's All Right"
+    year: 1954
+    why: "The recording at Sun in July 1954: acoustic rhythm guitar, electric guitar and upright bass, no drums. The slap of the bass strings replaces them."
+    source: {name: "Wikipedia, That's All Right", url: "https://en.wikipedia.org/wiki/That%27s_All_Right"}
+  - kind: now
+    id: 5lObRp8BZAc
+    title: "Stray Cats in London: Rock This Town"
+    year: 2019
+    why: "Electric guitar, upright bass and a small set of drums. The drums and the volume are new; three players and the slapped bass stay."
+    source: {name: "Wikipedia, Stray Cats", url: "https://en.wikipedia.org/wiki/Stray_Cats"}
+  Rockabilly Combo:
+  - kind: then
+    id: FN3VLv3ZSF0
+    title: "Gene Vincent and his Blue Caps: Be-Bop-A-Lula"
+    year: 1956
+    why: "A singer with a full band behind him: lead guitar, rhythm guitar, bass and drums. The parts of the trio are now spread over more players."
+    source: {name: "Wikipedia, The Blue Caps", url: "https://en.wikipedia.org/wiki/The_Blue_Caps"}
+  - kind: now
+    id: HLzZUiwGi_k
+    title: "Imelda May: Johnny Got a Boom Boom"
+    year: 2014
+    why: "Her band of those years had guitar, bass, drums and trumpet. The trumpet is what the trio never has, and the bass still leads the song."
+    source: {name: "Buzz Magazine, Imelda May live", url: "https://www.buzzmag.co.uk/?p=15933"}
+  Rock Combo:
+  - kind: then
+    id: KzYWTIHqutA
+    title: "The Rolling Stones: (I Can't Get No) Satisfaction"
+    year: 1965
+    why: "The five parts of a rock band: singer, two guitars, bass and drums. A guitar riff leads the song, where an older band would use horns."
+    source: {name: "Wikipedia, The Rolling Stones", url: "https://en.wikipedia.org/wiki/The_Rolling_Stones"}
+  - kind: now
+    id: c-wwK5QVv1Y
+    title: "Arctic Monkeys: I Bet You Look Good on the Dancefloor"
+    year: 2013
+    why: "Almost fifty years later the plan is the same: guitars, bass, drums and voice. The guitars are louder and take the space of every other instrument."
+  Vocal Acapella:
+  - kind: then
+    id: 0dz_IsWKl6Y
+    title: "Golden Gate Jubilee Quartet: Golden Gate Gospel Train"
+    year: 1937
+    why: "Four voices from their first recording session, with no instruments. The singers imitate a train, so the voices are also the rhythm section."
+    source: {name: "Wikipedia, Golden Gate Quartet", url: "https://en.wikipedia.org/wiki/Golden_Gate_Quartet"}
+  - kind: now
+    id: tOcVrx-i-ws
+    title: "Take 6: Come On"
+    year: 2016
+    why: "Six voices instead of four, with richer jazz chords. One voice takes the part of the bass, the others are the band."
+  Orchestra:
+  - kind: then
+    id: OcpuoVrbYlE
+    title: "Billie Holiday with Ray Ellis and his Orchestra: I'm a Fool to Want You"
+    year: 1958
+    why: "A jazz singer who asked for this sound: strings carry her where a small band stood before. Compare it with the Big Band: long lines of strings instead of riffs."
+    source: {name: "Wikipedia, Lady in Satin", url: "https://en.wikipedia.org/wiki/Lady_in_Satin"}
+  - kind: now
+    id: kLxIyVfVAt8
+    title: "Laufey and the Iceland Symphony Orchestra: I Wish You Love"
+    year: 2022
+    why: "A whole symphony orchestra behind one singer. You can see the sections: many strings, then woodwinds and brass, led by a conductor."
+  Electronic Swing:
+  - kind: then
+    id: mINXDcOISww
+    title: "Doop: Doop"
+    year: 1994
+    why: "An early meeting of the two sounds: a Charleston for big band over a house beat. The horns were recorded and then mixed in a studio."
+    source: {name: "Wikipedia, Doop (song)", url: "https://en.wikipedia.org/wiki/Doop_(song)"}
+  - kind: now
+    id: k-zHx2fOy2w
+    title: "Tape Five: Geraldines Routine"
+    year: 2010
+    why: "A track from the years when electro swing had become a style of its own. The programmed beat stays even while the vintage sounds on top swing."

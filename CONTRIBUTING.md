@@ -19,6 +19,7 @@ This repo holds three kinds of thing, with **different contribution rules**:
 |---|---|---|
 | `data/fields.yaml`, `data/field-invalid-examples.yaml` | `docs/standard/fields/**` | `python scripts/gen_field_docs.py` |
 | `data/vocabulary/**` (see Track B) | `docs/model/**`, the value lists in `docs/standard/fields/**`, the marked parts of `docs/README.md`, the compiled C# baseline | `python scripts/gen_vocab_docs.py`, `gen_field_docs.py`, `gen_start_page.py`, `gen_dance_pages.py`, `gen_feel_pages.py` |
+| `data/genre-pages.yaml`, `data/line-up-pages.yaml` | `docs/model/vocabulary/genre/**`, `docs/model/vocabulary/instrumentation/**` and every link to them | all `scripts/gen_*` of the row above |
 | `data/dance-evenings.yaml` | `docs/model/dances/**` | `python scripts/gen_dance_pages.py` |
 | `data/dance-contests.yaml` | `docs/model/dances/**`, the marked parts of `docs/model/social-and-contests.md` | `python scripts/gen_dance_pages.py` |
 | `data/origins.yaml` | `docs/model/dances/**`, `docs/model/vocabulary/genre/**`, `docs/javascripts/sdts-relations.json` | `python scripts/gen_dance_pages.py`, `gen_vocab_docs.py` |

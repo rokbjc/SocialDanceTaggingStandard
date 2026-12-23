@@ -32,16 +32,19 @@ except ImportError:
 
 from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, xmldoc
 from _field_dimensions import backing_field
+from _line_ups import video_section
 from _origins import TITLE as ORIGIN_TITLE
 from _origins import origin_section
 from _relations import graph, write_relations
 from _vocabulary import (
     VOCAB,
     GenrePage,
+    LineUpPage,
     dimension_file,
     genre_page,
     genre_pages,
     is_current_dance,
+    line_up_pages,
     load,
     pack_file,
     slug,
@@ -304,6 +307,9 @@ def entry_body(v: dict, dim: str) -> list[str]:
 
     if dim == "rhythmic_feel":
         out += [f"🔊 [Hear and see {cell(v['canonical'])}](../{value_page(dim, v)})", ""]
+
+    if dim == "instrumentation":
+        out += video_section(v["canonical"])
 
     if v.get("aliases"):
         out += [f"<sub>Aliases: {' · '.join(cell(a) for a in v['aliases'])}</sub>", ""]
@@ -627,14 +633,14 @@ def overview_table(values: list[dict], dim: str, *, is_index: bool = False) -> l
     return [*out, ""]
 
 
-def overview_by_group(values: list[dict], dim: str) -> list[str]:
+def overview_by_group(values: list[dict], dim: str, *, is_index: bool = False) -> list[str]:
     axis, titles = OVERVIEW_GROUPS[dim]
     if unknown := {v.get(axis) for v in values} - titles.keys():
         sys.exit(f"{dim}: no title for the {axis} {', '.join(map(str, unknown))}")
     out: list[str] = []
     for key, title in titles.items():
         if members := [v for v in values if v[axis] == key]:
-            out += [f"## {title}", "", *overview_table(members, dim)]
+            out += [f"## {title}", "", *overview_table(members, dim, is_index=is_index)]
     return out
 
 
@@ -713,7 +719,6 @@ INTRO = {
     "mood": "{count} moods, placed by their energy (1 lowest, 10 highest) and valence (1 darkest, 5 neutral, 9 brightest). "
             "Select a name to read its description.",
     "song_form": "{count} song forms, the most common first. Select a name to read its description.",
-    "instrumentation": "{count} kinds of ensemble, from one player to a large band. Select a name to read its description.",
     "instrument": "{count} instruments and families of instruments. Select a name to read its description.",
 }
 
@@ -746,12 +751,12 @@ def axes_legend(axes: list[dict]) -> list[str]:
 TEMPO_BAR_NOTE = f"The bar under a tempo shows the range on a scale from {BPM_SCALE[0]} to {BPM_SCALE[1]} BPM."
 
 
-def genres_a_to_z(values: list[dict]) -> list[str]:
-    """Every genre by name. An old link to a genre on this page finds its new place here (docs/javascripts/sdts-details.js)."""
+def a_to_z(values: list[dict], dim: str) -> list[str]:
+    """Every value by name. An old link to a value on this page finds its new place here (docs/javascripts/sdts-details.js)."""
     ordered = sorted(values, key=lambda v: v["canonical"].casefold())
     out = ["## A to Z", "", '<div class="sdts-index" markdown="1">', ""]
     for letter, members in itertools.groupby(ordered, key=lambda v: v["canonical"][0].upper()):
-        names = " · ".join(f"[{cell(v['canonical'])}]({value_page('genre', v).removeprefix('vocabulary/')})" for v in members)
+        names = " · ".join(f"[{cell(v['canonical'])}]({value_page(dim, v).removeprefix('vocabulary/')})" for v in members)
         out += [f"**{letter}** {names}", ""]
     return [*out, "</div>", ""]
 
@@ -766,7 +771,7 @@ def genre_index_page(values: list[dict]) -> str:
         f"{len(values)} genres. Choose a group, find a name in the list, or look at what people play for a dance.", "",
         *written_in("genre"),
         "| Group | Genres |", "|---|---|", *groups, "",
-        *genres_a_to_z(values),
+        *a_to_z(values, "genre"),
         "## By dance", "", TEMPO_BAR_NOTE, "",
         *scene_links(present), *genre_by_scene(values), GEN_NOTE, ""])
 
@@ -779,6 +784,27 @@ def genre_group_page(page: GenrePage, values: list[dict]) -> str:
         f"{len(members)} genres, the ones danced most first. Select a name to read its description. {TEMPO_BAR_NOTE}", "",
         *review_note("genre"), *overview_table(members, "genre"), *descriptions(members, "genre"),
         *family_reference(members), *axis_reference("genre"), GEN_NOTE, ""])
+
+
+def line_up_index_page(values: list[dict]) -> str:
+    groups = [f"| [{page.title}](instrumentation/{page.page}.md) | {len(page.line_ups)} |" for page in line_up_pages()]
+    return "\n".join([
+        "# Line-ups", "",
+        f"{len(values)} kinds of ensemble, from one player to a large band. Choose a group to see and hear them, find a name in "
+        "the list, or compare them by size.", "",
+        *written_in("instrumentation"),
+        "| Group | Line-ups |", "|---|---|", *groups, "",
+        *a_to_z(values, "instrumentation"),
+        *overview_by_group(values, "instrumentation", is_index=True), GEN_NOTE, ""])
+
+
+def line_up_group_page(page: LineUpPage, values: list[dict]) -> str:
+    members = sorted((v for v in values if v["canonical"] in page.line_ups), key=lambda v: page.line_ups.index(v["canonical"]))
+    return "\n".join([
+        f"# {page.title}: line-ups", "",
+        f"{len(members)} line-ups. Select a name to read who plays and to watch it, near its beginnings and today.", "",
+        *overview_table(members, "instrumentation"), *descriptions(members, "instrumentation"),
+        *axis_reference("instrumentation"), GEN_NOTE, ""])
 
 
 def dimension_page(dim: str, doc: dict) -> str:
@@ -1664,6 +1690,10 @@ def main() -> None:
             write_page(dimension_file(dim), genre_index_page(doc["values"]))
             for page in genre_pages():
                 write_page(f"genre/{page.page}.md", genre_group_page(page, doc["values"]))
+        elif dim == "instrumentation":
+            write_page(dimension_file(dim), line_up_index_page(doc["values"]))
+            for page in line_up_pages():
+                write_page(f"instrumentation/{page.page}.md", line_up_group_page(page, doc["values"]))
         else:
             write_page(dimension_file(dim), dimension_page(dim, doc))
     nd, npk, nc = emit_vocab_ids(manifest)

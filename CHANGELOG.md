@@ -13,8 +13,11 @@ All notable changes are documented here. Format follows
   instrument, shows the connected tags, why they are connected and which one came from the other.
 - The site can count visits with Umami, without cookies. The page "What we count" says what is kept and has a button to opt out.
   It also counts moves in a graph, played rhythms and clicks on a video.
+- Every line-up has videos near its beginnings and of our time, with the reason why each one stands for it
+  (`data/line-up-pages.yaml`).
 
 ### Changed
+- The line-ups have five pages, one for each group, and an index by name and by size.
 - The menu has the parts Dances, Music and Fields, and every kind of music value stands directly under Music.
 - The genres have ten pages, one for each group, and an index by name and by dance (`data/genre-pages.yaml`). Old links to a
   genre still work.
