@@ -242,7 +242,8 @@
     var icon = document.createElement('span');
     icon.className = 'sdts-rhythm__metronome';
     metronome.after(icon);
-    var tryIt = add(controls, 'button', 'md-button', '🎯 Try it yourself');
+    var tryIt = add(controls, 'button', 'md-button', '🎯 Try it yourself ');
+    add(tryIt, 'kbd', 'sdts-key', 'T');
     tryIt.type = 'button';
     tryIt.setAttribute('aria-haspopup', 'dialog');
 
@@ -390,6 +391,7 @@
       hold: function (ended) {
         var rung = output;
         clearInterval(playing.timer);
+        cancelAnimationFrame(playing.frame);
         setTimeout(function () { rung.disconnect(); }, 1500);
         return playing = { clear: ended };
       },

@@ -3,8 +3,15 @@
 (function () {
   // One key and one pad for each hand. F would open the search of the theme.
   var HANDS = [{ name: 'Left', code: 'KeyD', key: 'D' }, { name: 'Right', code: 'KeyK', key: 'K' }];
-  var ROUND_BEATS = 16, FINGER_GAP = 0.15, WINDOW = 0.12, ON_TIME = 0.045, FALL = 2, PAUSE = 4;   // the last five in seconds
-  var STARS = [0.6, 0.8, 0.95], PASS = STARS[1];
+  var ROUND_BEATS = 16, FINGER_GAP = 0.15, WINDOW = 0.12, ON_TIME = 0.045, FALL = 2;   // the last four in seconds
+  var PASS = 0.8, GUIDE_BEATS = 8;
+  // The first time a rhythm is played, the game leads through these steps.
+  var GUIDE = [
+    { id: 'listen', name: 'Listen', hands: [], say: 'Watch and listen: a drop in the ring is a tap.' },
+    { id: 'left', name: 'Left', hands: [0], say: 'Tap with your left hand.' },
+    { id: 'right', name: 'Right', hands: [1], say: 'Now your right hand.' },
+    { id: 'both', name: 'Together', hands: [0, 1], say: 'Both hands together.' },
+  ];
   var STORE = 'sdts.game';
   // A level is a tempo: a share of the tempo of the song.
   var LEVELS = [{ id: 'easy', name: 'Easy', share: 0.7 }, { id: 'normal', name: 'Normal', share: 1 }, { id: 'hot', name: 'Hot', share: 1.2 }];
@@ -21,6 +28,12 @@
     var made = add(parent, 'button', className, text);
     made.type = 'button';
     return made;
+  }
+
+  // A button that names the key that presses it, drawn as that key.
+  function keyed(made, text, key) {
+    made.textContent = text + ' ';
+    add(made, 'kbd', 'sdts-key' + (key === 'Space' ? ' sdts-key--space' : ''), key);
   }
 
   // The best results stay in the browser. A browser that keeps nothing still plays.
@@ -42,8 +55,8 @@
     }
   }
 
-  function stars(count) {
-    return '★'.repeat(count) + '☆'.repeat(STARS.length - count);
+  function stars(count, most) {
+    return '★'.repeat(Math.min(count, most)) + '☆'.repeat(Math.max(most - count, 0));
   }
 
   // The shortest way from one stroke of the instrument to the next, in steps; the pattern repeats.
@@ -59,9 +72,10 @@
     var mine = rhythm.lanes.filter(function (lane) { return lane.key; })
       .concat(rhythm.lanes.filter(function (lane) { return !lane.key; })).slice(0, 2);
     mine.sort(function (a, b) { return rhythm.lanes.indexOf(a) - rhythm.lanes.indexOf(b); });
+    var standard = mine.slice();   // the two instruments that stars count for
     // done: rounds and seconds of the lessons on this page since the rhythm was last learned.
     var round = null, lesson = null, done = { rounds: 0, seconds: 0 };
-    var chosen = 'normal';
+    var chosen = 'easy', waiting = null;   // waiting: the pause between two rounds, until the reader goes on
 
     var dialog = add(player.root, 'dialog', 'sdts-game');
     dialog.setAttribute('aria-label', 'Try it yourself: ' + rhythm.name);
@@ -72,7 +86,7 @@
 
     var setup = add(dialog, 'div', 'sdts-game__setup');
     add(setup, 'p', '', 'Two instruments are yours, the page plays the rest. Catch each drop when it reaches the ring: tap its field, or press '
-      + 'D and K; Space starts. Too fast? The game slows down and practises one hand, then the other, then both.');
+      + 'D and K. No mouse needed: Space starts and goes on, the arrows pick the level, Esc closes. Too fast? The game slows down and practises one hand, then the other, then both.');
     var selects = HANDS.map(function (hand, i) {
       var select = add(add(setup, 'label', '', hand.name + ' hand '), 'select');
       rhythm.lanes.forEach(function (lane, at) { add(select, 'option', '', lane.name).value = at; });
@@ -92,6 +106,10 @@
     var best = add(setup, 'p', 'sdts-game__best');
     var forget = button(setup, 'sdts-game__forget', 'Forget my results');
 
+    var path = add(dialog, 'div', 'sdts-game__path');
+    var chips = GUIDE.map(function (step, i) { return add(path, 'span', 'sdts-game__step', (i + 1) + ' ' + step.name); });
+    var skip = button(path, 'sdts-game__skip');
+    keyed(skip, 'Skip to both hands', 'S');
     var score = add(dialog, 'div', 'sdts-game__score');
     var points = add(score, 'strong');
     var combo = add(score, 'span');
@@ -113,11 +131,13 @@
       pad.oncontextmenu = function (event) { event.preventDefault(); };   // A long touch would open the menu of the phone.
       return { lane: lane, fall: fall, said: said, pad: pad, name: add(pad, 'span') };
     });
-    var go = button(dialog, 'md-button md-button--primary', '▶ Start (Space)');
+    add(field, 'div', 'sdts-game__listen', '👂 Listen');   // covers the pads while the page shows how it goes
+    var go = button(dialog, 'md-button md-button--primary');
+    keyed(go, '▶ Start', 'Space');
 
     // One finger cannot follow every rhythm at the tempo of a song.
-    function playable() {
-      var gap = Math.min(smallestGap(mine[0], steps), smallestGap(mine[1], steps));
+    function playable(pair) {
+      var gap = Math.min(smallestGap(pair[0], steps), smallestGap(pair[1], steps));
       return Math.max(40, Math.floor(60 * gap / FINGER_GAP / rhythm.stepsPerBeat / 5) * 5);
     }
 
@@ -127,10 +147,10 @@
     }
 
     // The levels that two fingers can play with these instruments; a faster rhythm stops at what they can follow.
-    function levels() {
-      var normal = Math.min(rhythm.bpm, playable());
+    function levels(pair) {
+      var fastest = playable(pair || mine), normal = Math.min(rhythm.bpm, fastest);
       return LEVELS.map(function (level) {
-        var tempo = level.share === 1 ? normal : Math.min(playable(), byFive(normal * level.share));
+        var tempo = level.share === 1 ? normal : Math.min(fastest, byFive(normal * level.share));
         return { id: level.id, name: level.name, tempo: tempo };
       }).filter(function (level) {
         return level.id === 'normal' || (level.id === 'easy' ? level.tempo < normal : level.tempo > normal);
@@ -147,7 +167,7 @@
         var isChosen = one.id === level().id;
         var pick = button(levelBox, 'sdts-game__level' + (isChosen ? ' sdts-game__level--chosen' : ''));
         pick.setAttribute('aria-pressed', String(isChosen));
-        add(pick, 'strong', '', one.name + (learned.includes(one.id) ? ' 🏆' : ''));
+        add(pick, 'strong', '', one.name + (learned.includes(one.id) ? ' ★' : ''));
         add(pick, 'small', '', one.tempo + ' BPM');
         pick.onclick = function () {
           chosen = one.id;
@@ -155,8 +175,26 @@
           go.focus();   // The buttons of the levels are made anew, and Space must still reach the window.
         };
       });
-      levelNote.textContent = rhythm.bpm > playable()
+      levelNote.textContent = rhythm.bpm > playable(mine)
         ? 'The song goes at ' + rhythm.bpm + ' BPM, faster than one finger can follow with these two.' : '';
+    }
+
+    function record() {
+      return Object.assign({ score: 0, levels: [], learned: false, guided: false }, saved()[rhythm.name]);
+    }
+
+    function write(changes) {
+      var all = saved();
+      all[rhythm.name] = Object.assign(record(), changes);
+      save(all);
+    }
+
+    function isStandard() {
+      return standard.every(function (lane) { return mine.includes(lane); });
+    }
+
+    function starsHere() {
+      return stars(record().levels.length, levels(standard).length);   // stars are earned with the standard pair
     }
 
     function showSetup() {
@@ -164,12 +202,25 @@
         selects[i].value = rhythm.lanes.indexOf(lane);
         lanes[i].name.textContent = lane.name;
       });
-      var all = saved(), mineSaved = all[rhythm.name];
-      showLevels(mineSaved && mineSaved.levels || []);
-      var learned = Object.keys(all).filter(function (name) { return all[name].learned; }).length;
-      best.textContent = (mineSaved ? 'Your best here: ' + stars(mineSaved.stars) + ', ' + mineSaved.score + ' points'
-        + (mineSaved.learned ? ', learned 🏆' : '') + '. ' : '') + 'Rhythms you have learned: ' + learned + '.';
+      var all = saved(), here = record();
+      showLevels(here.levels);
+      var others = Object.keys(all).map(function (name) { return all[name]; });
+      var learned = others.filter(function (one) { return one.learned; }).length;
+      var total = others.reduce(function (sum, one) { return sum + (one.levels || []).length; }, 0);
+      best.textContent = 'This rhythm: ' + starsHere() + (here.score ? ', best round ' + here.score + ' points' : '') + '. '
+        + 'All rhythms: ' + learned + ' learned, ' + total + ' ★.'
+        + (isStandard() ? '' : ' Free practice: stars count with ' + standard[0].name + ' and ' + standard[1].name + '.');
       forget.hidden = !Object.keys(all).length;
+      if (!lesson) keyed(go, '▶ Start', 'Space');
+      showPath();
+    }
+
+    // The steps of the guide at the top of the window; hidden once the rhythm was played both handed.
+    function showPath() {
+      var step = lesson ? lesson.guide : record().guided ? GUIDE.length : 0;
+      path.hidden = step >= GUIDE.length;
+      chips.forEach(function (chip, i) { chip.classList.toggle('sdts-game__step--now', !!lesson && i === step); });
+      skip.hidden = !lesson || step >= GUIDE.length - 1;
     }
 
     function track(event, data) {
@@ -196,11 +247,14 @@
       showScore();
     }
 
-    function newRound(hands) {
+    // In a demonstration the drops of both hands fall and catch themselves.
+    function newRound(hands, isDemo, beatsInRound) {
+      var shown = isDemo ? [0, 1] : hands;
       var barsBefore = rhythm.beatsPerBar < 3 ? 2 : 1, due = [], offsets = [], extra = 0, taps = 0;
-      var strokes = Math.ceil(ROUND_BEATS / rhythm.beats) * steps, beats = [];
+      var strokes = Math.ceil(beatsInRound / rhythm.beats) * steps, beats = [];
       var lead = barsBefore * rhythm.beatsPerBar * rhythm.stepsPerBeat;
       return {
+        isDemo: isDemo,
         hands: hands,
         lanes: hands.map(function (hand) { return mine[hand]; }),
         tempo: lesson.tempo,
@@ -220,7 +274,7 @@
             });
           }
           for (var step = 0; step < strokes; step++) {
-            hands.forEach(function (hand) {
+            shown.forEach(function (hand) {
               var lane = mine[hand];
               lane.strokes.forEach(function (stroke) {
                 if (stroke.step !== step % steps) return;
@@ -247,6 +301,7 @@
           if (!nearest || at < due[0].at - due[0].reach) return;   // The count-in: the reader tries the sound.
           var late = at - nearest.at;
           if (nearest.done || Math.abs(late) > nearest.reach) {
+            if (at > due[due.length - 1].at) return;   // After the last stroke a hand may tap on; that is no mistake.
             extra++;
             miss(hand, 'Extra');
             return;
@@ -272,12 +327,17 @@
             var wait = one.at - heard;
             one.drop.hidden = wait > FALL || wait < -0.5;
             if (!one.drop.hidden) one.drop.style.top = 100 * (1 - wait / FALL) + '%';
+            if (isDemo && !one.done && wait <= 0) {
+              one.done = true;
+              one.drop.classList.add('sdts-game__drop--caught');
+              say(one.hand, '♪', true);
+            }
             if (one.done || -wait <= one.reach) return;
             one.done = true;
             one.drop.classList.add('sdts-game__drop--missed');
             miss(one.hand, 'Missed');
           });
-          if (isOver) endRound({ hits: offsets.length, all: due.length, extra: extra, taps: taps, offsets: offsets });
+          if (isOver) endRound({ isDemo: isDemo, hits: offsets.length, all: due.length, extra: extra, taps: taps, offsets: offsets });
           return isOver;
         },
       };
@@ -297,6 +357,12 @@
       return (lesson.hands.length === 2 ? 'Both hands' : HANDS[lesson.hands[0]].name + ' hand alone') + ' at ' + lesson.tempo + ' BPM.';
     }
 
+    function instruction() {
+      var step = GUIDE[lesson.guide];
+      if (!step) return task();
+      return step.say + (step.hands.length === 1 ? ' (' + mine[step.hands[0]].name + ')' : '') + ' ' + lesson.tempo + ' BPM.';
+    }
+
     // Both hands at the chosen tempo first. After a miss: slower, one hand, the other hand, both, and up to that tempo again.
     function plan(passed) {
       var both = lesson.hands.length === 2;
@@ -306,43 +372,65 @@
       else if (passed) lesson.hands = lesson.hands[0] === 0 ? [1] : [0, 1];
     }
 
-    function keep(won, learned) {
-      var all = saved(), before = all[rhythm.name] || { stars: 0, score: 0, learned: false };
-      var passedLevels = before.levels || [];
-      if (learned && !passedLevels.includes(lesson.level)) passedLevels = passedLevels.concat(lesson.level);
-      all[rhythm.name] = {
-        stars: Math.max(before.stars, won), score: Math.max(before.score, lesson.score), learned: before.learned || learned,
-        levels: passedLevels,
-      };
-      save(all);
+    // Nothing goes on by itself: the reader reads what comes next and confirms it.
+    function waitForReader(pause) {
+      waiting = pause;
+      keyed(go, '▶ Continue', 'Space');
+      go.focus();
+    }
+
+    function nextStep(pause, text) {
+      lesson.guide++;
+      lesson.hands = GUIDE[lesson.guide].hands;
+      showPath();
+      message.textContent = text + 'Next: ' + instruction();
+      waitForReader(pause);
     }
 
     function endRound(played) {
       var share = played.hits / (played.all + played.extra), passed = share >= PASS;
-      var won = STARS.filter(function (needed) { return share >= needed; }).length;
       var pause = player.hold(endLesson);
       round = null;
+      if (played.isDemo) {
+        dialog.classList.remove('sdts-game--listening');
+        nextStep(pause, '');
+        return;
+      }
       if (!played.taps) {
         player.stop();
-        message.textContent = 'You did not tap. Press Start when you are ready.';
+        message.textContent = 'You did not tap. Press Space when you are ready.';
+        return;
+      }
+      var percent = Math.round(share * 100) + '%. ';
+      var step = GUIDE[lesson.guide], both = lesson.hands.length === 2;
+      var learned = passed && both && lesson.tempo >= lesson.goal;
+      var counts = isStandard();
+      track('rhythm: tap round', {
+        hands: both ? 'both' : HANDS[lesson.hands[0]].name.toLowerCase(), level: lesson.level, step: step ? step.id : 'practice',
+        tempo: lesson.tempo, round: done.rounds + 1, hit_percent: Math.round(share * 10) * 10,
+      });
+      if (step && !both) {   // One hand in the guide: go on whatever the result, nothing is counted.
+        nextStep(pause, percent + report(played));
         return;
       }
       done.rounds++;
-      var both = lesson.hands.length === 2, learned = passed && both && lesson.tempo >= lesson.goal;
-      track('rhythm: tap round', {
-        hands: both ? 'both' : HANDS[lesson.hands[0]].name.toLowerCase(), level: lesson.level,
-        tempo: lesson.tempo, round: done.rounds, hit_percent: Math.round(share * 10) * 10, stars: won,
+      if (step) {
+        lesson.guide = GUIDE.length;
+        write({ guided: true });
+      }
+      var before = record();
+      write({
+        score: Math.max(before.score, lesson.score), learned: before.learned || learned && counts,
+        levels: learned && counts && !before.levels.includes(lesson.level) ? before.levels.concat(lesson.level) : before.levels,
       });
-      // Practising one hand or slowly earns no stars to keep.
-      keep(both && lesson.tempo >= lesson.goal ? won : 0, learned);
       if (learned) {
         var seconds = Math.round(done.seconds + (performance.now() - lesson.began) / 1000);
         track('rhythm: learned', {
           level: lesson.level, tempo: lesson.goal, rounds: done.rounds, seconds: seconds,
           time: seconds < 60 ? 'under 1 min' : seconds < 180 ? '1 to 3 min' : seconds < 600 ? '3 to 10 min' : 'over 10 min',
         });
-        message.textContent = '🏆 ' + stars(won) + ' ' + report(played) + 'You have it: ' + rhythm.name + ' at ' + lesson.goal + ' BPM, '
-          + (done.rounds === 1 ? 'in the first round.' : 'after ' + done.rounds + ' rounds.');
+        message.textContent = '🏆 ' + (counts ? starsHere() + ' ' : '') + percent + report(played) + 'You have it: ' + rhythm.name + ' at '
+          + lesson.goal + ' BPM, ' + (done.rounds === 1 ? 'in the first round.' : 'after ' + done.rounds + ' rounds.');
         var open = levels(), next = open[open.findIndex(function (one) { return one.id === lesson.level; }) + 1];
         if (next) {
           chosen = next.id;
@@ -350,34 +438,39 @@
         }
         player.release();
         endLesson();
+        if (next) keyed(go, '▶ ' + next.name + ' level', 'Space');
         done = { rounds: 0, seconds: 0 };
         return;
       }
       plan(passed);
-      message.textContent = stars(won) + ' ' + report(played) + (passed ? 'Good. ' : 'Let us practise. ') + 'Next: ' + task();
-      setTimeout(function () {
-        if (player.release(pause)) playRound();
-      }, PAUSE * 1000);
+      message.textContent = percent + report(played) + (passed ? 'Good. ' : 'Let us practise. ') + 'Next: ' + task();
+      waitForReader(pause);
     }
 
     function playRound() {
       player.begin(go, endLesson, function (me) {
-        round = newRound(lesson.hands);
+        var step = GUIDE[lesson.guide], isDemo = !!step && !step.hands.length;
+        lesson.score = lesson.combo = 0;   // Points are for one round, so that practising does not add them up.
+        showScore();
+        showPath();
+        dialog.classList.toggle('sdts-game--listening', isDemo);
+        round = newRound(lesson.hands, isDemo, step && step.hands.length < 2 ? GUIDE_BEATS : ROUND_BEATS);
         lanes.forEach(function (lane, hand) {
           say(hand, '', true);
-          lane.lane.classList.toggle('sdts-game__lane--rests', !lesson.hands.includes(hand));
+          lane.lane.classList.toggle('sdts-game__lane--rests', !isDemo && !lesson.hands.includes(hand));
         });
         player.start(me, round);
+        if (isDemo) keyed(go, '▶ Next', 'Space');
       });
     }
 
     function endLesson() {
       if (!lesson) return;
       done.seconds += (performance.now() - lesson.began) / 1000;
-      round = lesson = null;
-      dialog.classList.remove('sdts-game--playing');
+      round = lesson = waiting = null;
+      dialog.classList.remove('sdts-game--playing', 'sdts-game--listening');
       count.textContent = '';
-      go.textContent = '▶ Start (Space)';
+      keyed(go, '▶ Start', 'Space');
       showSetup();
     }
 
@@ -393,35 +486,94 @@
 
     // Space starts from anywhere in the window, but still presses the buttons that do something else.
     function isStartKey(event) {
-      var own = [close, forget].concat(selects, Array.from(levelBox.children));
+      var own = [close, forget, skip].concat(selects, Array.from(levelBox.children));
       return event.code === 'Space' && !own.includes(event.target);
     }
 
+    // Without a mouse: the arrows pick the level before a lesson, S skips the guide.
+    function steer(event) {
+      if (event.code === 'KeyS' && !skip.hidden) {
+        skip.onclick();
+        return true;
+      }
+      var way = { ArrowLeft: -1, ArrowRight: 1 }[event.code];
+      if (!way || lesson || selects.includes(event.target)) return false;
+      var open = levels(), next = open[open.findIndex(function (one) { return one.id === level().id; }) + way];
+      if (next) {
+        chosen = next.id;
+        showSetup();
+        go.focus();
+      }
+      return true;
+    }
+
     dialog.onkeydown = function (event) {
+      if (!event.ctrlKey && !event.altKey && !event.metaKey && steer(event)) {
+        event.preventDefault();
+        event.stopPropagation();
+        return;
+      }
       var hand = HANDS.findIndex(function (one) { return one.code === event.code; });
       if (event.ctrlKey || event.altKey || event.metaKey || (hand < 0 && !isStartKey(event))) return;
       event.preventDefault();
       event.stopPropagation();   // The theme listens for keys on the whole window.
       if (event.repeat) return;
       if (hand >= 0) tap(hand, event.timeStamp);
-      else if (!lesson) go.onclick();   // While playing, Space does nothing, so a slip does not stop the round.
+      else if (!lesson || waiting || isListening()) go.onclick();   // While tapping, Space does nothing: a slip must not stop the round.
     };
     dialog.onkeyup = function (event) {
       if (isStartKey(event)) event.preventDefault();   // A focused button would be pressed again.
     };
 
+    // Enough listening: on to the first step that the reader plays.
+    function skipDemo() {
+      player.release(player.hold(endLesson));
+      round = null;
+      lesson.guide++;
+      lesson.hands = GUIDE[lesson.guide].hands;
+      dialog.classList.remove('sdts-game--listening');
+      message.textContent = instruction();
+      playRound();
+    }
+
+    function isListening() {
+      return !!round && round.isDemo;
+    }
+
     go.onclick = function () {
+      if (lesson && isListening()) {
+        skipDemo();
+        return;
+      }
+      if (lesson && waiting) {
+        var pause = waiting;
+        waiting = null;
+        if (player.release(pause)) playRound();
+        return;
+      }
       if (lesson) {
         player.stop();
         return;
       }
       var picked = level();
-      lesson = { level: picked.id, goal: picked.tempo, tempo: picked.tempo, hands: [0, 1], score: 0, combo: 0, began: performance.now() };
+      var guide = record().guided ? GUIDE.length : 0;
+      lesson = {
+        level: picked.id, goal: picked.tempo, tempo: picked.tempo, guide: guide, hands: guide ? [0, 1] : GUIDE[0].hands,
+        score: 0, combo: 0, began: performance.now(),
+      };
       dialog.classList.add('sdts-game--playing');
       showScore();
-      message.textContent = task();
+      showPath();
+      message.textContent = instruction();
       playRound();
       track('rhythm: tap', {});
+    };
+
+    skip.onclick = function () {
+      write({ guided: true });
+      player.stop();
+      go.onclick();
+      go.focus();
     };
 
     forget.onclick = function () {
@@ -431,13 +583,21 @@
 
     opener.onclick = function () {
       player.stop();
-      chosen = 'normal';
+      chosen = 'easy';
       showSetup();
       points.textContent = combo.textContent = message.textContent = '';
       dialog.showModal();
       go.focus();   // The window would focus its close button, and Space would close it.
     };
     close.onclick = function () { dialog.close(); };
+    // T opens the game from the page, so that the whole game works without a mouse.
+    window.addEventListener('keydown', function (event) {
+      var tag = event.target && event.target.tagName;
+      if (event.defaultPrevented || event.code !== 'KeyT' || event.ctrlKey || event.altKey || event.metaKey || dialog.open) return;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || event.target && event.target.isContentEditable) return;
+      event.preventDefault();
+      opener.onclick();
+    });
     dialog.onclose = function () {
       if (lesson) player.stop();
     };

@@ -475,6 +475,33 @@
   min-width: 6.5rem;
 }
 
+.md-typeset .sdts-key {
+  display: inline-block;
+  min-width: 1.4rem;
+  margin-left: 0.3rem;
+  padding: 0 0.3rem;
+  color: inherit;
+  font-size: 0.6rem;
+  line-height: 1.6;
+  text-align: center;
+  vertical-align: middle;
+  background: none;
+  border: 0.05rem solid currentcolor;
+  border-bottom-width: 0.18rem;
+  border-radius: 0.25rem;
+  box-shadow: none;
+}
+
+.md-typeset .sdts-key--space {
+  min-width: 4.5rem;
+}
+
+@media (hover: none) {
+  .md-typeset .sdts-key {
+    display: none;
+  }
+}
+
 .sdts-rhythm__metronome {
   display: inline-block;
   width: 1rem;
@@ -690,6 +717,39 @@
   display: none;
 }
 
+.sdts-game__path {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.sdts-game__path[hidden],
+.sdts-game__skip[hidden] {
+  display: none;
+}
+
+.sdts-game__step {
+  padding: 0.1rem 0.5rem;
+  font-size: 0.65rem;
+  background: #252b4a;
+  border-radius: 1rem;
+}
+
+.sdts-game__step--now {
+  color: #161a30;
+  font-weight: 700;
+  background: #ff9d4d;
+}
+
+.md-typeset .sdts-game__skip {
+  margin-left: auto;
+  font-size: 0.65rem;
+  text-decoration: underline;
+  background: none;
+  border: 0;
+}
+
 .sdts-game__score {
   display: flex;
   justify-content: space-between;
@@ -851,6 +911,28 @@
 
 .sdts-game__pad--down {
   background: #ff9d4d;
+}
+
+.sdts-game__listen {
+  position: absolute;
+  z-index: 2;
+  display: none;
+  inset: auto 0 0;
+  align-items: center;
+  justify-content: center;
+  height: 4.2rem;
+  color: #161a30;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  cursor: not-allowed;
+  background: #ff9d4d;
+  border-radius: 0.5rem;
+}
+
+.sdts-game--listening .sdts-game__listen {
+  display: flex;
 }
 
 @media (hover: none) {

@@ -17,7 +17,9 @@ All notable changes are documented here. Format follows
   (`data/line-up-pages.yaml`).
 - "Try it yourself" on the page of every rhythmic feel opens a game: the reader catches the falling strokes of two instruments
   on a track with lines for the beats,
-  with two fingers on a phone or the keys D and K, picks a level (Easy, Normal or Hot tempo) and earns points, stars and a trophy for a learned rhythm. When it is too fast, the page slows down and practises one hand, the
+  with two fingers on a phone or the keys D and K, picks a level (Easy, Normal or Hot tempo, Easy first) and earns a star for every level passed with both hands. The first time, the game
+  leads through listening, one hand, the other hand and both. No mouse is needed: T opens the game and Space confirms every
+  next step. When it is too fast, the page slows down and practises one hand, the
   other and then both. The site counts the rounds, their success and the time until the rhythm is learned.
 - The footer of every page shows the version of the standard and the day of the last update of the site.
 
