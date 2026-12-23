@@ -601,7 +601,7 @@ building on SDTS, and they point at what is next:
 | Gap | Consequence | Where it bites |
 |-----|-------------|----------------|
 | MediaMonkey map = 7 fields | `bpm`/`genre`/`mood`/`rating` are in `TBPM`/`TCON`/`TMOO`/`POPM`; `WriteCanonical` throws for them | 1, 2, 3, 4 |
-| 10/36 fields are `proposed` | `meter`/`tempo_stability`/`ending_type` aren't written to disk yet | 6, 7, 8 |
+| 10/37 fields are `proposed` | `meter`/`tempo_stability`/`ending_type` aren't written to disk yet | 6, 7, 8 |
 | `FieldValidator` = per-value shape only | Catalog membership is the taxonomy package's job, not the validator's | 1, 5, 6 |
 | No gate enforcer | Honoring `confirmation_gates` (and the CRC) is consumer policy | 1, 8, 9 |
 

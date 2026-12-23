@@ -62,6 +62,8 @@ public static class SdtsKeys
     public static readonly TagKey Danceability = new("SDTS_DANCEABILITY");
     /// <summary><c>SDTS_RECORDING_ORIGIN</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingOrigin"/> field (Recording Origin).</summary>
     public static readonly TagKey RecordingOrigin = new("SDTS_RECORDING_ORIGIN");
+    /// <summary><c>SDTS_AI_INVOLVEMENT</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.AiInvolvement"/> field (AI Involvement).</summary>
+    public static readonly TagKey AiInvolvement = new("SDTS_AI_INVOLVEMENT");
     /// <summary><c>SDTS_RELATION_TO_ORIGINAL</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.RelationToOriginal"/> field (Relation to Original).</summary>
     public static readonly TagKey RelationToOriginal = new("SDTS_RELATION_TO_ORIGINAL");
     /// <summary><c>SDTS_ORIGINAL_TITLE</c>, the home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalTitle"/> field (Original Title).</summary>

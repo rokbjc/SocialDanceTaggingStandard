@@ -137,6 +137,11 @@ danceability:
   - "`danceable`: it's a number, not a word"
   - "a high number for a floor-filler full of breaks: danceability rates how predictable the beat and phrase are; floor pull is `rating`"
 # --- Proposed: content & provenance ---
+ai_involvement:
+  - "`none` or `human`: there is no such value; leave the field out when you have no information"
+  - "`ai-assisted` for an old record that AI cleaned of noise: processing does not count"
+  - "`ai-assisted` for a real band with an AI lead vocal: the lead vocal is a primary part, so `ai-generated`"
+  - "a value from a detector that nobody checked: a program may suggest, a person decides"
 relation_to_original:
   - "`tribute`: an imitation of the original is a `cover` too"
   - "`original` because the recording is old: a cover from 1936 is a `cover`"

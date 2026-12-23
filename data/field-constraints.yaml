@@ -47,6 +47,9 @@ ending_type:     { type: enum, cardinality: single,
 recording_origin: { type: enum, cardinality: single,
                     values: [period-original, faithful-revival],
                     bad_examples: [ { value: "original", error: not_in_enum }, { value: "reissue", error: not_in_enum } ] }
+ai_involvement:  { type: enum, cardinality: single,
+                   values: [ai-generated, ai-assisted],
+                   bad_examples: [ { value: "none", error: not_in_enum }, { value: "AI", error: not_in_enum } ] }
 relation_to_original: { type: enum, cardinality: single,
                         values: [original, re-recording, cover],
                         bad_examples: [ { value: "tribute", error: not_in_enum }, { value: "canonical", error: not_in_enum } ] }

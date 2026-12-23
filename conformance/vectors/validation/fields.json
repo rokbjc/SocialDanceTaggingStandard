@@ -479,6 +479,38 @@
         }
       ]
     },
+    "ai_involvement": {
+      "constraints": {
+        "type": "enum",
+        "cardinality": "single",
+        "values": [
+          "ai-generated",
+          "ai-assisted"
+        ]
+      },
+      "cases": [
+        {
+          "value": "ai-generated",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "ai-assisted",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "none",
+          "valid": false,
+          "error": "not_in_enum"
+        },
+        {
+          "value": "AI",
+          "valid": false,
+          "error": "not_in_enum"
+        }
+      ]
+    },
     "relation_to_original": {
       "constraints": {
         "type": "enum",

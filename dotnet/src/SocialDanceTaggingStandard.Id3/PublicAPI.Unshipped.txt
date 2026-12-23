@@ -1,3 +1,4 @@
 #nullable enable
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.MatrixNumber -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.RelationToOriginal -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
+static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.AiInvolvement -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription

@@ -8,6 +8,8 @@ All notable changes are documented here. Format follows
 
 ### Added
 - The field `relation_to_original` (`SDTS_RELATION_TO_ORIGINAL`): original, re-recording or cover.
+- The field `ai_involvement` (`SDTS_AI_INVOLVEMENT`): ai-generated or ai-assisted, with the meaning of the labels that the
+  music industry announced in July 2026. No value means no information.
 - The field `matrix_number` (`SDTS_MATRIX_NUMBER`): the matrix number of a 78 rpm side, with the take.
 - The standard-library field `musicbrainz_work_id`, under the names that Picard uses.
 - The page "A song through time" shows how these fields change when a song is covered, recorded again or released again.

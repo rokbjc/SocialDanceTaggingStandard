@@ -77,6 +77,7 @@ nav:
               - Relation to Original: standard/fields/sdts/relation_to_original.md
               - Original Title: standard/fields/sdts/original_title.md
               - Matrix and Take: standard/fields/sdts/matrix_number.md
+              - AI Involvement: standard/fields/sdts/ai_involvement.md
               - Lyric Language: standard/fields/id3/lyric_language.md
               - Artist Country: standard/fields/sdts/artist_country.md
           - Structure & cueing:

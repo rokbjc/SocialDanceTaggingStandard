@@ -73,6 +73,8 @@ public static class FieldIds
     public static readonly FieldId LyricLanguage = new("lyric_language");
     /// <summary>The <c>recording_origin</c> field, Recording Origin. Whether a recording comes from the music's own era or from a modern band that plays the idiom period-correctly.</summary>
     public static readonly FieldId RecordingOrigin = new("recording_origin");
+    /// <summary>The <c>ai_involvement</c> field, AI Involvement. Whether generative AI made the recording or a part of it.</summary>
+    public static readonly FieldId AiInvolvement = new("ai_involvement");
     /// <summary>The <c>relation_to_original</c> field, Relation to Original. How this performance relates to the first recording of the work: it is that recording, the same performer recorded the work again, or another performer covers it.</summary>
     public static readonly FieldId RelationToOriginal = new("relation_to_original");
     /// <summary>The <c>original_title</c> field, Original Title. The title of the WORK this recording performs, when it differs from this recording's own title (TIT2).</summary>
@@ -152,6 +154,7 @@ public static class FieldIds
         Danceability,
         LyricLanguage,
         RecordingOrigin,
+        AiInvolvement,
         RelationToOriginal,
         OriginalTitle,
         MatrixNumber,

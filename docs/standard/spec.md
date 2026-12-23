@@ -90,6 +90,9 @@ satisfies all of the following:
   the recording is released again. A writer that sets `cover` SHOULD also fill `TOPE`; with `original` and
   `re-recording`, `TOPE` SHOULD stay empty. A validator SHOULD report a file that differs as a warning, and MUST NOT
   reject it. A program MAY suggest a value, but SHOULD NOT write `original` until a person has confirmed it.
+- **AI involvement.** A reader MUST treat a file without `ai_involvement` as a file without information, and MUST NOT
+  present it as made without AI. A program that detects AI MAY suggest a value, but SHOULD NOT write it until a person has
+  confirmed it.
 - **MusicBrainz work.** The id of the work is stored under the names that Picard uses: ID3 `TXXX:MusicBrainz Work Id`, Vorbis
   `MUSICBRAINZ_WORKID`, MP4 `----:com.apple.iTunes:MusicBrainz Work Id`. Two files with the same id perform the same work.
   A reader MUST NOT conclude from two different ids that the works differ.

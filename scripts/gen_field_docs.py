@@ -64,7 +64,7 @@ QUESTION_GROUPS = [
     ("Sound & ensemble", ["genre", "vocality", "lead_vocal", "instrumentation", "instrument_led"]),
     ("Recording character",
      ["recording_context", "recording_quality_era", "recording_origin", "relation_to_original",
-      "original_title", "matrix_number", "lyric_language",
+      "original_title", "matrix_number", "ai_involvement", "lyric_language",
       "artist_country"]),
     ("Structure & cueing",
      ["song_form", "intro_duration", "outro_duration", "ending_type",
@@ -108,6 +108,7 @@ RELATED = {
     "recording_origin": ["relation_to_original", "recording_quality_era", "recording_context", "artist_country"],
     "relation_to_original": ["original_title", "recording_origin", "matrix_number"],
     "original_title": ["relation_to_original", "recording_origin"],
+    "ai_involvement": ["recording_origin", "recording_context"],
     "matrix_number": ["relation_to_original"],
     "artist_country": ["recording_origin"],
 }

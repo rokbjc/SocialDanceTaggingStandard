@@ -13,7 +13,7 @@
   title: Every field is defined in the registry with id, data_type, cardinality, value source and bindings
   status: proven
   evidence: >-
-    scripts/validate_data.py passed ("36 fields valid") against schemas/fields.schema.json. All 36 rows of
+    scripts/validate_data.py passed ("37 fields valid") against schemas/fields.schema.json. All 37 rows of
     data/fields.yaml carry id, data_type, cardinality, value_source, id3_proposed, vorbis and mp4. Each field
     has a generated page under docs/standard/fields/ (not a section inside spec.md, as the criterion words it).
   source: requirements/standard.md
@@ -314,6 +314,6 @@
   status: partial
   release: backlog
   evidence: >-
-    README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 10 of the 36 fields in
-    data/fields.yaml have status "proposed", 26 "active".
+    README.md §"Non-goals & roadmap" ("promoting `proposed` fields to `active`"). 10 of the 37 fields in
+    data/fields.yaml have status "proposed", 27 "active".
   source: README.md

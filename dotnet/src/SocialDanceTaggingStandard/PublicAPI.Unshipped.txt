@@ -10,3 +10,7 @@ static readonly SocialDanceTaggingStandard.FieldIds.MusicbrainzWorkId -> SocialD
 static readonly SocialDanceTaggingStandard.FieldIds.RelationToOriginal -> SocialDanceTaggingStandard.FieldId
 *REMOVED*const SocialDanceTaggingStandard.SdtsStandard.Version = "0.3.0-draft" -> string!
 const SocialDanceTaggingStandard.SdtsStandard.Version = "0.4.0-draft" -> string!
+SocialDanceTaggingStandard.Containers.SdtsRecord.AiInvolvement.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.AiInvolvement.set -> void
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.AiInvolvement -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.FieldIds.AiInvolvement -> SocialDanceTaggingStandard.FieldId

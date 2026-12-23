@@ -60,6 +60,7 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 | [Relation to Original](sdts/relation_to_original.md) `relation_to_original` | `TXXX:SDTS_RELATION_TO_ORIGINAL` | Find the original of a song, play a cover beside it, or avoid the same song twice in one night. |
 | [Original Title](sdts/original_title.md) `original_title` | `TXXX:SDTS_ORIGINAL_TITLE` | Group performances of one work, pull every version of 'Stormy Monday', or avoid programming the same work twice in a set. |
 | [Matrix and Take](sdts/matrix_number.md) `matrix_number` | `TXXX:SDTS_MATRIX_NUMBER` | Tell an alternate take from a second copy of the same recording. |
+| [AI Involvement](sdts/ai_involvement.md) `ai_involvement` | `TXXX:SDTS_AI_INVOLVEMENT` | Leave AI recordings out of a set, or find them for a second listen. |
 | [Lyric Language](id3/lyric_language.md) `lyric_language` | `TLAN` | Filter by sung language for language-specific rooms or sing-along sets. · _proposed_ |
 | [Artist Country](sdts/artist_country.md) `artist_country` | `TXXX:SDTS_ARTIST_COUNTRY` | Pull a country / region set, 'only French', 'US-only', for geographic theming. |
 
