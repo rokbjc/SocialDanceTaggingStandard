@@ -99,6 +99,7 @@
     var standard = mine.slice();   // the two instruments that stars count for
     // done: rounds and seconds of the lessons on this page since the rhythm was last learned.
     var round = null, lesson = null, done = { rounds: 0, seconds: 0 };
+    var visit = null;   // one stay in the window, counted when it ends
     var ate = false;   // the window used the last Space, so its release must not press the focused button
     var chosen = 'easy', waiting = null;   // waiting: the pause between two rounds, until the reader goes on
 
@@ -302,6 +303,36 @@
       showScore();
     }
 
+    // Where the time of a stay goes: the start screen, playing, or waiting between two rounds.
+    function openVisit() {
+      visit = {
+        at: performance.now(), phase: 'start', ms: { start: 0, playing: 0, waiting: 0 },
+        level: 'none', step: 'none', rounds: 0, caught: 0, missed: 0, extra: 0,
+      };
+    }
+
+    function phase(name) {
+      if (!visit) return;
+      var now = performance.now();
+      visit.ms[visit.phase] += now - visit.at;
+      visit.at = now;
+      visit.phase = name;
+    }
+
+    // Level, step and the phase at the end tell where the game loses its players.
+    function leave(how) {
+      if (!visit) return;
+      var ms = visit.ms, seconds = function (value) { return Math.round(value / 1000); };
+      phase(visit.phase);
+      track('game: left', {
+        how: how, at: visit.phase, level: visit.level, step: visit.step,
+        open_seconds: seconds(ms.start + ms.playing + ms.waiting), start_seconds: seconds(ms.start),
+        playing_seconds: seconds(ms.playing), waiting_seconds: seconds(ms.waiting),
+        rounds: visit.rounds, caught: visit.caught, missed: visit.missed, extra: visit.extra,
+      });
+      visit = null;
+    }
+
     // In a demonstration the drops of both hands fall and catch themselves.
     function newRound(hands, isDemo, beatsInRound) {
       var shown = isDemo ? [0, 1] : hands;
@@ -358,6 +389,7 @@
           if (nearest.done || Math.abs(late) > nearest.reach) {
             if (at > due[due.length - 1].at) return;   // After the last stroke a hand may tap on; that is no mistake.
             extra++;
+            if (visit) visit.extra++;
             miss(hand, 'Extra');
             return;
           }
@@ -365,6 +397,7 @@
           nearest.done = true;
           nearest.drop.classList.add('sdts-game__drop--caught');
           offsets.push(late);
+          if (visit) visit.caught++;
           lesson.combo++;
           lesson.score += (isOnTime ? 100 : 60) * factor();
           say(hand, isOnTime ? 'Perfect!' : late < 0 ? 'Early' : 'Late', true);
@@ -390,6 +423,7 @@
             if (one.done || -wait <= one.reach) return;
             one.done = true;
             one.drop.classList.add('sdts-game__drop--missed');
+            if (visit) visit.missed++;
             miss(one.hand, 'Missed');
           });
           if (isOver) endRound({ isDemo: isDemo, hits: offsets.length, all: due.length, extra: extra, taps: taps, offsets: offsets });
@@ -430,6 +464,7 @@
     // Nothing goes on by itself: the reader reads what comes next and confirms it.
     function waitForReader(pause) {
       waiting = pause;
+      phase('waiting');
       keyed(go, '▶ Continue', 'Space');
       invite('Continue');
       go.focus();
@@ -458,14 +493,16 @@
         invite('Try again');
         return;
       }
+      if (visit) visit.rounds++;
       var percent = Math.round(share * 100) + '%. ';
       var step = GUIDE[lesson.guide], both = lesson.hands.length === 2;
       var learned = passed && both && lesson.tempo >= lesson.goal;
       var counts = isStandard();
-      track('rhythm: tap round', {
+      track('game: round', Object.assign(passed ? { passed_rhythm: rhythm.name } : { failed_rhythm: rhythm.name }, {
         hands: both ? 'both' : HANDS[lesson.hands[0]].name.toLowerCase(), level: lesson.level, step: step ? step.id : 'practice',
         tempo: lesson.tempo, round: done.rounds + 1, hit_percent: Math.round(share * 10) * 10,
-      });
+        caught: played.hits, missed: played.all - played.hits, extra: played.extra,
+      }));
       if (step && !both) {   // One hand in the guide: go on whatever the result, nothing is counted.
         nextStep(pause, percent + report(played));
         return;
@@ -482,7 +519,7 @@
       });
       if (learned) {
         var seconds = Math.round(done.seconds + (performance.now() - lesson.began) / 1000);
-        track('rhythm: learned', {
+        track('game: learned', {
           level: lesson.level, tempo: lesson.goal, rounds: done.rounds, seconds: seconds,
           time: seconds < 60 ? 'under 1 min' : seconds < 180 ? '1 to 3 min' : seconds < 600 ? '3 to 10 min' : 'over 10 min',
         });
@@ -509,6 +546,11 @@
       calm();
       player.begin(go, endLesson, function (me) {
         var step = GUIDE[lesson.guide], isDemo = !!step && !step.hands.length;
+        phase('playing');
+        if (visit) {
+          visit.level = lesson.level;
+          visit.step = step ? step.id : 'practice';
+        }
         lesson.score = lesson.combo = 0;   // Points are for one round, so that practising does not add them up.
         showScore();
         showPath();
@@ -527,6 +569,7 @@
       if (!lesson) return;
       done.seconds += (performance.now() - lesson.began) / 1000;
       round = lesson = waiting = null;
+      phase('start');
       dialog.classList.remove('sdts-game--playing', 'sdts-game--listening');
       count.textContent = '';
       keyed(go, '▶ Start', 'Space');
@@ -575,7 +618,7 @@
         event.stopPropagation();
         if (event.repeat) return;
         if (isHelp()) understood.onclick();
-        else showHelp(true);
+        else ask.onclick();
         return;
       }
       if (isHelp()) return;   // Nothing else of the game reacts while the help covers it.
@@ -645,10 +688,11 @@
       showPath();
       message.textContent = instruction();
       playRound();
-      track('rhythm: tap', {});
+      track('game: start', {});
     };
 
     skip.onclick = function () {
+      track('game: skip guide', {});
       write({ guided: true });
       player.stop();
       go.onclick();
@@ -666,10 +710,14 @@
       showSetup();
       points.textContent = combo.textContent = message.textContent = '';
       dialog.showModal();
+      openVisit();
       showHelp(!wasHelped());   // focuses a button: the window would focus its close button, and Space would close it
     };
     close.onclick = function () { dialog.close(); };
-    ask.onclick = function () { showHelp(!isHelp()); };
+    ask.onclick = function () {
+      if (!isHelp()) track('game: help', {});
+      showHelp(!isHelp());
+    };
     understood.onclick = function () {
       setHelped();
       showHelp(false);
@@ -683,10 +731,16 @@
       opener.onclick();
     });
     dialog.onclose = function () {
+      leave('closed');   // before the lesson ends, so that the phase is the one the reader left
       if (lesson) player.stop();
     };
     window.addEventListener('visibilitychange', function () {
-      if (lesson && document.hidden) player.stop();
+      if (!document.hidden) {
+        if (dialog.open && !visit) openVisit();
+        return;
+      }
+      leave('left the page');
+      if (lesson) player.stop();
     });
   };
 })();
