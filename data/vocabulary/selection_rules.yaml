@@ -42,6 +42,9 @@ rules:
   st-louis-shag:
     decides: [bpm, first_of: [rhythmic_feel, genre]]
     helps: [genre]
+  east-coast-swing:
+    decides: [bpm, first_of: [rhythmic_feel, genre]]
+    helps: [genre]
   boogie-woogie-dance:
     decides: [bpm, first_of: [genre, rhythmic_feel]]
     rules_out:

@@ -6,7 +6,17 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Fixed
+- The documentation site knows its own address (`site_url`), so `sitemap.xml` lists the pages and each page names its
+  canonical address.
+
 ### Changed
+- East Coast Swing is a current dance again, with a page, a selection rule, sources and the aliases `Eastern Swing` and
+  `Triple Swing`. It was deprecated in favour of Boogie Woogie, which is a different, European dance.
+- The field `bpm` is named BPM, no longer BPM (raw), and its description states one rule: it is the beat that dancers
+  step to, so a detector value at half or double the beat is corrected. The old text called it the raw detector value and
+  also asked for the danced beat. When the dances of a track count its beat at different speeds, the value belongs to the
+  first dance.
 - The pictograms of `valence` are five faces from sad to glad with the one at the value coloured, in place of one face
   and a number, so the place on the scale shows. A value between two faces colours half of each.
 - "Danced at" on the page of a dance names all the usual kinds of event, the most usual first, for every dance. Each links

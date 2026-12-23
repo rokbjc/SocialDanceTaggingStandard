@@ -1,8 +1,8 @@
-# BPM (raw)
+# BPM
 
 **What it is for:** The primary set-building filter, find tracks inside the dance's tempo window.
 
-The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame. It is the literal pulse rate from the beat grid, NOT the tempo a dancer perceives: half/double-time tracks carry their raw value here (set it to the danced pulse if your detector mis-locks on a subdivision). Auto-derivable from the FS_BEATS cache; once a user confirms it the BPM confirmation gate (Custom10) protects it.
+The tempo of the track in beats per minute: the beat that dancers step to, written as an integer to the standard TBPM frame. A detector gives a first value, but it can lock on half or double the beat; then write the danced beat. Example: a detector reads 125 for a fast swing record that dancers count at 250, so the value is 250. When the dances of a track count its beat at different speeds, write the tempo of the first dance in `dance`. The value describes the recording, not a dancer who steps at half speed because the song is too fast. Once a user confirms it the BPM confirmation gate (Custom10) protects it.
 
 ## In the tag
 

@@ -20,7 +20,7 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 
 | Field | Tag | What it does |
 |---|---|---|
-| [BPM (raw)](id3/bpm.md) `bpm` | `TBPM` | The primary set-building filter, find tracks inside the dance's tempo window. |
+| [BPM](id3/bpm.md) `bpm` | `TBPM` | The primary set-building filter, find tracks inside the dance's tempo window. |
 | [Rhythmic Feel](sdts/rhythmic_feel.md) `rhythmic_feel` | `TXXX:SDTS_RHYTHMIC_FEEL` | Hold or deliberately switch the groove (shuffle vs straight vs slow-drag), the main blues flow lever beyond tempo. |
 | [Meter](sdts/meter.md) `meter` | `TXXX:SDTS_METER` | Gate 3/4 waltz-family material apart from 4/4. · _proposed_ |
 | [Tempo Stability](sdts/tempo_stability.md) `tempo_stability` | `TXXX:SDTS_TEMPO_STABILITY` | Avoid rubato / tempo-change tracks when you need a steady, beatmatchable floor. · _proposed_ |

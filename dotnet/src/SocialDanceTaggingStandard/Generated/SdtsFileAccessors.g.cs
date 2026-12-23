@@ -14,7 +14,7 @@ public partial class SdtsFile
     public IReadOnlyList<string> Genre { get => Container.Genres; set => Container.Genres = value; }
     /// <summary>Mood, delegates to the standard-frame container (<see cref="ISdtsContainer.Moods"/>).</summary>
     public IReadOnlyList<string> Mood { get => Container.Moods; set => Container.Moods = value; }
-    /// <summary>BPM (raw), delegates to the standard-frame container (<see cref="ISdtsContainer.Bpm"/>).</summary>
+    /// <summary>BPM, delegates to the standard-frame container (<see cref="ISdtsContainer.Bpm"/>).</summary>
     public int? Bpm { get => Container.Bpm; set => Container.Bpm = value; }
     /// <summary>Rating, delegates to the standard-frame container (<see cref="ISdtsContainer.Rating"/>).</summary>
     public int? Rating { get => Container.Rating; set => Container.Rating = value; }

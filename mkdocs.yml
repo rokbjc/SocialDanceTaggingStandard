@@ -1,5 +1,6 @@
 site_name: Social-Dance Tagging Standard (SDTS)
 site_description: A portable tag standard for social/partner-dance DJ music libraries.
+site_url: https://rokbjc.github.io/SocialDanceTaggingStandard/
 repo_url: https://github.com/rokbjc/SocialDanceTaggingStandard
 repo_name: rokbjc/SocialDanceTaggingStandard
 docs_dir: docs
@@ -118,6 +119,7 @@ nav:
               - Laminu: model/dances/laminu.md
               - Collegiate Shag: model/dances/collegiate-shag.md
               - St. Louis Shag: model/dances/st-louis-shag.md
+              - East Coast Swing: model/dances/east-coast-swing.md
               - Boogie Woogie: model/dances/boogie-woogie.md
               - Rockabilly Jive: model/dances/rockabilly-jive.md
               - Solo Jazz: model/dances/solo-jazz.md

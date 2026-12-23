@@ -35,7 +35,7 @@ public static class FieldIds
     public static readonly FieldId RecordingQualityEra = new("recording_quality_era");
     /// <summary>The <c>song_form</c> field, Song Form. The harmonic/structural form of a single chorus (12-bar blues, 32-bar AABA, multi-strain ragtime, etc.).</summary>
     public static readonly FieldId SongForm = new("song_form");
-    /// <summary>The <c>bpm</c> field, BPM (raw). The raw machine-measured beats-per-minute of the track, written as an integer to the standard TBPM frame.</summary>
+    /// <summary>The <c>bpm</c> field, BPM. The tempo of the track in beats per minute: the beat that dancers step to, written as an integer to the standard TBPM frame.</summary>
     public static readonly FieldId Bpm = new("bpm");
     /// <summary>The <c>rating</c> field, Rating. The DJ's quality/usability rating of the track on a 0-5 scale in half-star increments.</summary>
     public static readonly FieldId Rating = new("rating");

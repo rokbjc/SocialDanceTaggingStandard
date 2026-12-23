@@ -20,6 +20,7 @@ internal static class BaselineSelectionRules
         ["slow-balboa"] = new([[FieldIds.Bpm], [FieldIds.RhythmicFeel, FieldIds.Genre]], [FieldIds.Genre], ["jazz-swing-8ths"], []),
         ["collegiate-shag"] = new([[FieldIds.Bpm], [FieldIds.RhythmicFeel, FieldIds.Genre]], [FieldIds.Genre], ["jazz-swing-8ths", "walking-4"], []),
         ["st-louis-shag"] = new([[FieldIds.Bpm], [FieldIds.RhythmicFeel, FieldIds.Genre]], [FieldIds.Genre], ["jazz-swing-8ths", "walking-4"], []),
+        ["east-coast-swing"] = new([[FieldIds.Bpm], [FieldIds.RhythmicFeel, FieldIds.Genre]], [FieldIds.Genre], ["jazz-swing-8ths", "walking-4", "jump-shuffle", "boogie-shuffle", "rockabilly"], []),
         ["boogie-woogie-dance"] = new([[FieldIds.Bpm], [FieldIds.Genre, FieldIds.RhythmicFeel]], [], ["jump-shuffle", "backbeat", "boogie-shuffle", "rockabilly"], ["waltz", "viennese-waltz", "tango-vals"]),
         ["rockabilly-jive"] = new([[FieldIds.Bpm], [FieldIds.Genre, FieldIds.RhythmicFeel]], [], ["jump-shuffle", "backbeat", "rockabilly"], ["waltz", "viennese-waltz", "tango-vals"]),
         ["solo-jazz"] = new([[FieldIds.Bpm], [FieldIds.RhythmicFeel, FieldIds.Genre]], [FieldIds.Genre], ["jazz-swing-8ths", "walking-4"], []),

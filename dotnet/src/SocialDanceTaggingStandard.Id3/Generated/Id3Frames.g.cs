@@ -14,7 +14,7 @@ public static class Id3Frames
     public static readonly Id3FrameId TCON = new("TCON");
     /// <summary>ID3 standard frame <c>TMOO</c>, canonical home for the <see cref="SocialDanceTaggingStandard.FieldIds.Mood"/> field (Mood).</summary>
     public static readonly Id3FrameId TMOO = new("TMOO");
-    /// <summary>ID3 standard frame <c>TBPM</c>, canonical home for the <see cref="SocialDanceTaggingStandard.FieldIds.Bpm"/> field (BPM (raw)).</summary>
+    /// <summary>ID3 standard frame <c>TBPM</c>, canonical home for the <see cref="SocialDanceTaggingStandard.FieldIds.Bpm"/> field (BPM).</summary>
     public static readonly Id3FrameId TBPM = new("TBPM");
     /// <summary>ID3 standard frame <c>POPM</c>, canonical home for the <see cref="SocialDanceTaggingStandard.FieldIds.Rating"/> field (Rating).</summary>
     public static readonly Id3FrameId POPM = new("POPM");
