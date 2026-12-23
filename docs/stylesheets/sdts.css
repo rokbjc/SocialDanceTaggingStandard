@@ -454,25 +454,98 @@
   --sdts-line: var(--md-default-fg-color--light);
 }
 
-.sdts-rhythm__controls,
-.md-typeset .sdts-rhythm__what {
+.sdts-rhythm__controls {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  align-items: center;
+  flex-direction: column;
+  gap: 0.6rem;
   margin: 0 0 0.8rem;
-  padding: 0;
-  border: 0;
+  padding: 0.7rem;
+  background: var(--md-code-bg-color);
+  border-radius: 0.5rem;
 }
 
-.sdts-rhythm__what legend {
-  margin-bottom: 0.3rem;
-  padding: 0;
+.sdts-rhythm__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+/* A jump to the player must not end under the header of the page. */
+.sdts-rhythm {
+  scroll-margin-top: 5rem;
+}
+
+.md-typeset .sdts-rhythm__actions .md-button {
+  flex: 1 1 0;
+  max-width: 14rem;
+  padding: 0.4rem 0.3rem;
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+.sdts-rhythm__caption {
+  min-width: 2.5rem;
+  font-size: 0.7rem;
   font-weight: 700;
 }
 
-.sdts-rhythm__controls .md-button {
-  min-width: 6.5rem;
+.sdts-rhythm__tempo {
+  display: flex;
+  flex: 1 1 0;
+  gap: 0.4rem;
+  min-width: 0;
+  align-items: center;
+  max-width: 24rem;
+}
+
+.sdts-rhythm__tempo input {
+  flex: 1;
+  min-width: 0;
+}
+
+.sdts-rhythm__tempo output {
+  min-width: 3.3rem;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.sdts-rhythm__toggle,
+.sdts-rhythm__what label {
+  position: relative;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.7rem;
+  cursor: pointer;
+  border: 0.08rem solid var(--md-default-fg-color--lighter);
+  border-radius: 2rem;
+}
+
+.sdts-rhythm__toggle:has(:checked),
+.sdts-rhythm__what label:has(:checked) {
+  border-color: #ff9d4d;
+  background: rgb(255 157 77 / 18%);
+}
+
+.sdts-rhythm__toggle input,
+.sdts-rhythm__what input {
+  position: absolute;
+  opacity: 0;
+}
+
+.sdts-rhythm__toggle:has(:focus-visible),
+.sdts-rhythm__what label:has(:focus-visible) {
+  outline: 0.12rem solid var(--md-accent-fg-color);
+}
+
+.md-typeset .sdts-jump {
+  display: none;
+}
+
+@media (max-width: 44rem) {
+  .md-typeset .sdts-jump {
+    display: inline-block;
+    margin: 0 0 0.8rem;
+  }
 }
 
 .md-typeset .sdts-key {
@@ -506,21 +579,9 @@
   display: inline-block;
   width: 1rem;
   height: 1rem;
-  margin-left: 0.3rem;
   vertical-align: middle;
   background: currentcolor;
   mask: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="black" stroke-width="2" stroke-linejoin="round" d="M9 3h6l4 18H5zM6 16h12M12 16 18 6"/></svg>') center / contain no-repeat;
-}
-
-.sdts-rhythm__what label {
-  padding: 0.4rem 0.8rem;
-  cursor: pointer;
-  border: 0.1rem solid var(--md-default-fg-color--lighter);
-  border-radius: 0.3rem;
-}
-
-.sdts-rhythm__what label:has(:checked) {
-  border-color: #ff9d4d;
 }
 
 .sdts-rhythm input {

@@ -226,10 +226,18 @@
     var bars = [];
     root.textContent = '';
 
+    // Three rows: what to do, how fast, and what to hear.
     var controls = add(root, 'div', 'sdts-rhythm__controls');
-    var play = add(controls, 'button', 'md-button md-button--primary', '▶ Play');
+    var actions = add(controls, 'div', 'sdts-rhythm__row sdts-rhythm__actions');
+    var play = add(actions, 'button', 'md-button md-button--primary', '▶ Play');
     play.type = 'button';
-    var tempoLabel = add(controls, 'label', '', 'Tempo ');
+    var tryIt = add(actions, 'button', 'md-button', '🎯 GrooveCatch ');
+    add(tryIt, 'kbd', 'sdts-key', 'T');
+    tryIt.type = 'button';
+    tryIt.setAttribute('aria-haspopup', 'dialog');
+    var pace = add(controls, 'div', 'sdts-rhythm__row');
+    var tempoLabel = add(pace, 'label', 'sdts-rhythm__tempo');
+    add(tempoLabel, 'span', 'sdts-rhythm__caption', 'Tempo');
     var tempo = add(tempoLabel, 'input');
     tempo.type = 'range';
     tempo.min = 40;
@@ -237,22 +245,22 @@
     tempo.value = rhythm.bpm;
     var shown = add(tempoLabel, 'output', '', rhythm.bpm + ' BPM');
     tempo.oninput = function () { shown.textContent = tempo.value + ' BPM'; };
-    var metronome = choice(controls, 'checkbox', 'Metronome', false);
-    metronome.parentElement.title = 'A click on every beat, higher on the first beat of a bar.';
+    var metronome = choice(pace, 'checkbox', '', false);
+    metronome.setAttribute('aria-label', 'Metronome');
+    metronome.parentElement.className = 'sdts-rhythm__toggle';
+    metronome.parentElement.title = 'Metronome: a click on every beat, higher on the first beat of a bar.';
     var icon = document.createElement('span');
     icon.className = 'sdts-rhythm__metronome';
     metronome.after(icon);
-    var tryIt = add(controls, 'button', 'md-button', '🎯 Play GrooveCatch ');
-    add(tryIt, 'kbd', 'sdts-key', 'T');
-    tryIt.type = 'button';
-    tryIt.setAttribute('aria-haspopup', 'dialog');
 
     var onlyFeel = null;
     if (rhythm.lanes.some(function (lane) { return !lane.key; })) {
-      var what = add(root, 'fieldset', 'sdts-rhythm__what');
-      add(what, 'legend', '', 'Choose what you hear');
-      onlyFeel = choice(what, 'radio', 'only what makes it ' + rhythm.name, true, 'sdts-rhythm-' + index);
-      choice(what, 'radio', 'the rhythm as in a song', false, 'sdts-rhythm-' + index);
+      var what = add(controls, 'div', 'sdts-rhythm__row sdts-rhythm__what');
+      what.setAttribute('role', 'group');
+      what.setAttribute('aria-label', 'Choose what you hear');
+      add(what, 'span', 'sdts-rhythm__caption', 'Hear');
+      onlyFeel = choice(what, 'radio', 'the feel', true, 'sdts-rhythm-' + index);
+      choice(what, 'radio', 'full band', false, 'sdts-rhythm-' + index);
       what.onchange = function () { root.classList.toggle('sdts-rhythm--feel', onlyFeel.checked); };
       root.classList.add('sdts-rhythm--feel');
     }
@@ -405,7 +413,21 @@
     }, tryIt);
   }
 
+  // On a phone the player starts below the first screen: a button under the title says so and leads there.
+  function pointDown(player) {
+    var title = document.querySelector('.md-content__inner h1');
+    if (!title) return;
+    var cue = document.createElement('button');
+    cue.type = 'button';
+    cue.className = 'md-button sdts-jump';
+    cue.textContent = '▶ Listen and play ↓';
+    cue.onclick = function () { player.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+    title.after(cue);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('.sdts-rhythm').forEach(build);
+    var players = document.querySelectorAll('.sdts-rhythm');
+    players.forEach(build);
+    if (players.length === 1) pointDown(players[0]);
   });
 })();

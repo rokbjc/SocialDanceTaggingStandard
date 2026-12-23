@@ -334,6 +334,11 @@
         });
       });
     }, { rootMargin: '200px' });
-    document.querySelectorAll('.sdts-graph').forEach(function (root) { waiting.observe(root); });
+    document.querySelectorAll('.sdts-graph').forEach(function (root) {
+      // On a phone the graph fills the screen and hides that the page goes on: the description comes first.
+      const words = matchMedia('(max-width: 44rem)').matches && root.nextElementSibling;
+      if (words && words.tagName === 'P') words.after(root);
+      waiting.observe(root);
+    });
   });
 })();
