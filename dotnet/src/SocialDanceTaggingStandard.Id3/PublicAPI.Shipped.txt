@@ -493,6 +493,7 @@ static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TPUB -> SocialDanceTagg
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.TSRC -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Frames.WOAS -> SocialDanceTaggingStandard.Id3.Id3FrameId
 static readonly SocialDanceTaggingStandard.Id3.Id3Language.Unspecified -> SocialDanceTaggingStandard.Id3.Id3Language
+static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.AiInvolvement -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.ArtistCountry -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.ConfirmationGates -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Dance -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
@@ -505,6 +506,7 @@ static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.InstrumentLed -> Socia
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Instrumentation -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.IntroDuration -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.LeadVocal -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
+static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.MatrixNumber -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Meter -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.OriginalTitle -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.OutroDuration -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
@@ -514,6 +516,7 @@ static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.RecordingContext -> So
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.RecordingOrigin -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.RecordingQualityEra -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Regions -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
+static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.RelationToOriginal -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.RhythmicFeel -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.Routine -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription
 static readonly SocialDanceTaggingStandard.Id3.SdtsFrames.SdtsVersion -> SocialDanceTaggingStandard.Id3.Id3UserTextDescription

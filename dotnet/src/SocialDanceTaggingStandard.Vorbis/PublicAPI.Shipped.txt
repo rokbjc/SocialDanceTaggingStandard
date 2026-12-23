@@ -108,6 +108,7 @@ static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Label -> SocialDa
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.LyricLanguage -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Lyricist -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.Mood -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
+static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.MusicbrainzWorkId -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.OriginalAlbum -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.OriginalAlbumReadAliases -> System.Collections.Generic.IReadOnlyList<SocialDanceTaggingStandard.Vorbis.VorbisFieldName>!
 static readonly SocialDanceTaggingStandard.Vorbis.VorbisFields.OriginalArtist -> SocialDanceTaggingStandard.Vorbis.VorbisFieldName

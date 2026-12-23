@@ -6,6 +6,8 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.6.0-beta.1] - 2026-12-23
+
 ### Added
 - The field `relation_to_original` (`SDTS_RELATION_TO_ORIGINAL`): original, re-recording or cover.
 - The field `ai_involvement` (`SDTS_AI_INVOLVEMENT`): ai-generated or ai-assisted, with the meaning of the labels that the
