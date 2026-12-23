@@ -15,6 +15,7 @@ All notable changes are documented here. Format follows
   It also counts moves in a graph, played rhythms and clicks on a video.
 - Every line-up has videos near its beginnings and of our time, with the reason why each one stands for it
   (`data/line-up-pages.yaml`).
+- The footer of every page shows the version of the standard and the day of the last update of the site.
 
 ### Changed
 - The line-ups have five pages, one for each group, and an index by name and by size.

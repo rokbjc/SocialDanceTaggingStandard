@@ -30,6 +30,9 @@ not_in_nav: |
   /model/vocabulary/dances/west-coast-swing/index.md
   /model/vocabulary/dances/carolina-shag/index.md
 
+hooks:
+  - scripts/site_version.py
+
 # A page that was published and then renamed keeps its old address: old file -> new file.
 plugins:
   - search
