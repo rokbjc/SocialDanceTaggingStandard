@@ -137,7 +137,7 @@
   line-height: 1.3;
 }
 
-.md-main:has(.sdts-hero) img[src$="track.svg"] {
+.md-typeset img[src$="/track.svg"] {
   width: 100%;
   height: auto;
 }

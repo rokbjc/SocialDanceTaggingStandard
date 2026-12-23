@@ -13,6 +13,9 @@ All notable changes are documented here. Format follows
 ### Changed
 - East Coast Swing is a current dance again, with a page, a selection rule, sources and the aliases `Eastern Swing` and
   `Triple Swing`. It was deprecated in favour of Boogie Woogie, which is a different, European dance.
+- The drawing of a track with its choruses moved from the start page to the page of `song_form`, which says that the tag
+  holds only the form and not where its parts begin. A field may have such a picture (`illustration` in
+  `data/fields.yaml`).
 - The field `bpm` is named BPM, no longer BPM (raw), and its description states one rule: it is the beat that dancers
   step to, so a detector value at half or double the beat is corrected. The old text called it the raw detector value and
   also asked for the danced beat. When the dances of a track count its beat at different speeds, the value belongs to the

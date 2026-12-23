@@ -238,6 +238,9 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
     lines += [f["description"].strip(), "", *value_list(fid)]
     if f.get("scale"):
         lines += ["## How to rate it", "", f["scale_note"].strip(), "", *scale_steps(f), ""]
+    if picture := f.get("illustration"):
+        lines += [f"## {picture['heading']}", "", f"![{picture['alt']}](../../../images/{picture['image']})", "",
+                  picture["text"].strip(), ""]
     lines += [
         "## In the tag", "",
         '<div class="sdts-facts" markdown="1">', "",

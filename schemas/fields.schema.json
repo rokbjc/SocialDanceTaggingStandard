@@ -150,6 +150,18 @@
             }
           }
         },
+        "illustration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["heading", "image", "alt", "text"],
+          "description": "A picture that explains the field on its page, under a heading of its own.",
+          "properties": {
+            "heading": { "type": "string", "minLength": 1 },
+            "image": { "type": "string", "pattern": "^[a-z0-9-]+\\.svg$", "description": "A file in docs/images/." },
+            "alt": { "type": "string", "minLength": 1 },
+            "text": { "type": "string", "minLength": 1 }
+          }
+        },
         "id3_current": { "type": "string" },
         "id3_proposed": { "type": "string" },
         "vorbis": { "type": "string" },

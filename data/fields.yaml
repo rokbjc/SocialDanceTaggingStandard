@@ -315,6 +315,11 @@ fields:
     delimiter: "-"
     authority: "both"
     description: "The harmonic/structural form of a single chorus (12-bar blues, 32-bar AABA, multi-strain ragtime, etc.). This is the repeating chord-and-section template only: it does not capture where individual breaks or phrases land in this particular recording, nor any positional beat-by-beat annotation; those positional details are a separate, private concern."
+    illustration:
+      heading: "One track, drawn"
+      image: "track.svg"
+      alt: "The track as a line of bars: a piano intro, three choruses in the form AABA, the second and third with a trumpet solo, and a fading ending"
+      text: "This is Duke Ellington's *Take the \"A\" Train*. One pass through the form is a **chorus**. **AABA** is a chorus of 32 bars: the theme A twice, a bridge B, then A again. The chorus in which the band plays the theme is the **head**; in the next ones a soloist improvises over the same form. The tag holds only `AABA`: it does not say where a chorus, a part or a solo begins. The wave is a drawing, not a measurement."
     rationale: "Form is what an improvising/musical dancer hits: knowing a track is 12-bar blues vs 32-bar AABA tells the DJ where choruses and breaks land for jams and routines, and form predicts repetitiveness/length for the floor. It is the structural axis genre and BPM cannot express."
     type: "enum"
     dj_use: "Know the harmonic form (AABA / 12-bar) for routine matching and musicality cueing."
