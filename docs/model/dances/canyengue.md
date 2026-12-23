@@ -1,5 +1,7 @@
 # Canyengue
 
+<div class="sdts-graph" data-tag="dances:canyengue"></div>
+
 Partners hold each other cheek to cheek and bend their knees. They take short, rhythmic steps. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)

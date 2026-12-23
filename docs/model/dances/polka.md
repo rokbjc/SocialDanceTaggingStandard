@@ -1,5 +1,7 @@
 # Polka
 
+<div class="sdts-graph" data-tag="dances:polka"></div>
+
 A quick couple dance. The steps have a small hop in them, and couples turn as they travel around the floor. Wikipedia: [Polka](https://en.wikipedia.org/wiki/Polka).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)

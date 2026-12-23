@@ -1,5 +1,7 @@
 # Kizomba
 
+<div class="sdts-graph" data-tag="dances:kizomba"></div>
+
 A close partner dance to slow music. Partners walk in an embrace, and the lead comes from the upper body. Wikipedia: [Kizomba](https://en.wikipedia.org/wiki/Kizomba).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

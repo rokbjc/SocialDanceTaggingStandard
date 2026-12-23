@@ -43,6 +43,8 @@ Select a name to open it.
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="12-bar-blues">🎺 12-bar Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:blues12-bar"></div>
+
 bars: 12 · pattern: A4+A4+B4 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
 A 12-bar blues chorus built on a I-IV-V progression, split into three 4-bar phrases following an A-A'-B (statement, varied repeat, answer) pattern that repeats throughout the song. By far the most common form in blues, jump blues, boogie woogie and R&B; distinguished from other blues forms purely by its 12-bar length (vs 8, 16 or 24).
@@ -53,6 +55,8 @@ A 12-bar blues chorus built on a I-IV-V progression, split into three 4-bar phra
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="16-bar-blues">🎵 16-bar Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:blues16-bar"></div>
 
 bars: 16 · pattern: AAAB or extended 12-bar · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
@@ -65,6 +69,8 @@ An extended major-key blues of 16 bars, usually heard as a 12-bar progression wi
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="16-bar-minor-blues">🌑 16-bar Minor Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:blues16-minor"></div>
+
 bars: 16 · pattern: i-iv-V7 · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
 A 16-bar form in a minor key using an i-iv-V7 cycle, most iconic in gypsy jazz / manouche (Django Reinhardt's 'Minor Swing' is the prototype), often in four 4-bar sections. The minor key (i-iv-V7) is the key distinguisher from the major-key 16-bar Blues (I-IV-V).
@@ -75,6 +81,8 @@ A 16-bar form in a minor key using an i-iv-V7 cycle, most iconic in gypsy jazz /
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="24-bar-blues">📏 24-bar Blues</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:blues24-bar"></div>
 
 bars: 24 · pattern: extended 12-bar · meter: [4/4](#ax-meter-4-4) · tier: [3](#ax-tier-3)
 
@@ -87,6 +95,8 @@ A rare, largely theoretical extended blues of 24 bars, understood either as a do
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="8-bar-blues">🎸 8-bar Blues</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:blues8-bar"></div>
+
 bars: 8 · pattern: I-V-IV-I · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
 A compressed 8-bar blues that keeps the I-IV-V harmonic basis of 12-bar blues in just 8 bars, common in early country/Delta blues. Distinguished from 12-bar Blues purely by its shorter 8-bar chorus that comes back around noticeably faster.
@@ -97,6 +107,8 @@ A compressed 8-bar blues that keeps the I-IV-V harmonic basis of 12-bar blues in
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="aaba">🎼 AABA</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:aaba32-bar"></div>
 
 bars: 32 · pattern: A8+A8+B8+A8 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
@@ -109,6 +121,8 @@ The classic Tin Pan Alley / Great American Songbook form: 32 bars in four 8-bar 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="aaba-with-verse">🎤 AABA with Verse</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:aaba-with-verse"></div>
+
 bars: 48 · pattern: 16 verse + 32 AABA chorus · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
 An older Tin Pan Alley convention: a 16-bar narrative 'introductory verse' (often rubato, played only once) preceding a standard 32-bar AABA refrain, for roughly 48 bars total. Distinguished from plain AABA by that one-time sectional verse, not the repeating verse of modern pop, and not a mere band intro.
@@ -119,6 +133,8 @@ An older Tin Pan Alley convention: a 16-bar narrative 'introductory verse' (ofte
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="aabb">🥁 AABB</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:aabb32-bar"></div>
 
 bars: 32 · pattern: A8+A8+B8+B8 · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
@@ -131,6 +147,8 @@ A 32-bar double-strain form (A8+A8+B8+B8): two themes, each repeated, with no br
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="ab">🔁 AB</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:ab16-bar"></div>
+
 bars: 16 · pattern: A8+B8 · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
 A short 16-bar form of two contrasting 8-bar sections (A8+B8) with no recapitulation, common in folk, hymns and children's songs but rare in jazz. Critically, it must NOT be confused with 32-bar Double16: this is the short A8+B8 form, not the long A16+B16.
@@ -141,6 +159,8 @@ A short 16-bar form of two contrasting 8-bar sections (A8+B8) with no recapitula
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="abac">🎶 ABAC</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:abac32-bar"></div>
 
 bars: 32 · pattern: A8+B8+A8+C8 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
@@ -153,6 +173,8 @@ A 32-bar form in four 8-bar sections (A-B-A-C) where, unlike AABA, the final sec
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="abcd">🔤 ABCD</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:abcd32-bar"></div>
+
 bars: 32 · pattern: A8+B8+C8+D8 · meter: [4/4](#ax-meter-4-4) · tier: [3](#ax-tier-3)
 
 A through-composed 32-bar form of four distinct, non-repeating 8-bar sections (A-B-C-D), often modulating without returning to the home key. Distinguished from AABA/ABAC by the fact that all four sections sound different with no recapitulation; genuinely rare, as most apparent ABCD songs are really ABAC.
@@ -163,6 +185,8 @@ A through-composed 32-bar form of four distinct, non-repeating 8-bar sections (A
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bar-form">📜 Bar Form</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:bar-form"></div>
 
 pattern: Verse + Verse + Chorus (at the section level) · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
@@ -175,6 +199,8 @@ A section-level AAB structure (Stollen-Stollen-Abgesang): two similar verses fol
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="blues-with-verse">🗣️ Blues with Verse</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:blues-with-verse"></div>
+
 bars: 28 · pattern: 16 verse + 12 AAB blues chorus · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 
 A compound race-records form: a 16-bar introductory verse played once, followed by a repeating 12-bar AAB blues chorus (roughly 28 bars across the opening). It is the blues analogue of AABA-with-Verse, distinguished from plain 12-bar Blues by the one-time verse and from AABA-with-Verse by its 12-bar blues refrain.
@@ -185,6 +211,8 @@ A compound race-records form: a 16-bar introductory verse played once, followed 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="double-16">🪞 Double 16</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:double16-32-bar"></div>
 
 bars: 32 · pattern: A16+B16 · meter: [4/4](#ax-meter-4-4) · tier: [1](#ax-tier-1)
 
@@ -197,6 +225,8 @@ A 32-bar form built as two equal 16-bar sections (A16+B16) with no internal 8-ba
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="irregular">🌊 Irregular</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:irregular"></div>
+
 bars: 0 · pattern: varies · meter: varies · tier: [3](#ax-tier-3)
 
 A sentinel catch-all for songs that fit no standard pattern, odd chorus lengths (28, 36, 40 bars), through-composed structures, or odd meters like 5/4, 7/4 and 9/8 (e.g. 'Take Five', 'Blue Rondo a la Turk'). Use only after ruling out miscounting, extended variants of standard forms, compound forms and medleys; bars=0 means 'variable', not literally zero.
@@ -208,6 +238,8 @@ A sentinel catch-all for songs that fit no standard pattern, odd chorus lengths 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="ragtime">🎹 Ragtime</h3></summary>
 
+<div class="sdts-graph" data-tag="song_form:ragtime-multistrain"></div>
+
 bars: 64 · pattern: AABBACCDD or AABBCCDD · meter: [2/4](#ax-meter-2-4) · tier: [1](#ax-tier-1)
 
 A multi-strain march-derived form with several distinct 16-bar themes ('strains'), typically AABBACCDD or AABBCCDD, often with an intro and transition bridges and a 'trio' strain modulating to the subdominant. Distinguished from cyclic forms by the fact that the melody keeps moving to brand-new strains instead of returning (and from a medley, since it is one composition).
@@ -218,6 +250,8 @@ A multi-strain march-derived form with several distinct 16-bar themes ('strains'
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rhythm-changes">🌀 Rhythm Changes</h3></summary>
+
+<div class="sdts-graph" data-tag="song_form:rhythm-changes"></div>
 
 bars: 32 · pattern: AABA with Gershwin harmony · meter: [4/4](#ax-meter-4-4) · tier: [2](#ax-tier-2)
 

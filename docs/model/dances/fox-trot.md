@@ -1,5 +1,7 @@
 # Fox Trot
 
+<div class="sdts-graph" data-tag="dances:fox-trot"></div>
+
 A social dance that mixes slow and quick walking steps. Couples walk and turn in a close hold, in a relaxed way. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/early/index.md#expert-review-pending)

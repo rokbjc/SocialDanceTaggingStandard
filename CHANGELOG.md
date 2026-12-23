@@ -9,6 +9,8 @@ All notable changes are documented here. Format follows
 ### Added
 - The page "Social dancing and contests" compares the partner, the dancing, the music and the tempo of both, with links to the
   rules. Every dance with a source has a part "In contests" (`data/dance-contests.yaml`).
+- A graph on the page of every dance and rhythmic feel, and in the description of every genre, song form, ensemble and
+  instrument, shows the connected tags, why they are connected and which one came from the other.
 
 ### Changed
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre

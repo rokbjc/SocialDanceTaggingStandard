@@ -1,5 +1,7 @@
 # Delta Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:delta-shuffle"></div>
+
 A raw, heavy shuffle from the Mississippi Delta, often played by one person with a guitar. The low strings hammer a long and short beat, and high notes, often played with a slide, answer the voice.
 
 ## Hear and see the rhythm

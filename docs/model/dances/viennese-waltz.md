@@ -1,5 +1,7 @@
 # Viennese Waltz
 
+<div class="sdts-graph" data-tag="dances:waltz-viennese"></div>
+
 A fast waltz for couples. They turn almost without a break while they travel around the room. Wikipedia: [Viennese waltz](https://en.wikipedia.org/wiki/Viennese_waltz).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

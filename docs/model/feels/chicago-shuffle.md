@@ -1,5 +1,7 @@
 # Chicago Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:chicago-shuffle"></div>
+
 The tight shuffle of electric blues bands in Chicago. The whole band locks into the same long and short, with guitar and harmonica in front.
 
 ## Hear and see the rhythm

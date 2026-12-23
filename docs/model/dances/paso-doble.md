@@ -1,5 +1,7 @@
 # Paso Doble
 
+<div class="sdts-graph" data-tag="dances:paso-doble"></div>
+
 A dance to Spanish march music that plays with the theatre of the bullfight. The leader acts the bullfighter, the follower usually his cape, and both hold themselves tall and proud. Wikipedia: [Pasodoble](https://en.wikipedia.org/wiki/Pasodoble).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

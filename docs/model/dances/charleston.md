@@ -1,5 +1,7 @@
 # Charleston
 
+<div class="sdts-graph" data-tag="dances:charleston"></div>
+
 Feet twist in and out, and legs kick forward and back. People dance it alone, with a partner, or as part of Lindy Hop. Wikipedia: [Charleston (dance)](https://en.wikipedia.org/wiki/Charleston_%28dance%29).
 
 <div class="sdts-videos" markdown="1">

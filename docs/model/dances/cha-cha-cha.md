@@ -1,5 +1,7 @@
 # Cha-Cha-Cha
 
+<div class="sdts-graph" data-tag="dances:cha-cha"></div>
+
 Partners take two slower steps and three quick ones in every four beats, with turns and solo steps. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

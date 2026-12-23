@@ -1,5 +1,7 @@
 # Country Waltz
 
+<div class="sdts-graph" data-tag="dances:country-waltz"></div>
+
 The waltz of the country dance hall. Couples glide around the floor in boots, one step on each beat of three, and turn under joined hands without the high rise and fall of the ballroom. Wikipedia: [Country–western dance](https://en.wikipedia.org/wiki/Country%E2%80%93western_dance).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)

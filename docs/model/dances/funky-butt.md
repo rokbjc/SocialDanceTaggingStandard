@@ -1,5 +1,7 @@
 # Funky Butt
 
+<div class="sdts-graph" data-tag="dances:funky-butt"></div>
+
 The couple steps from side to side, two beats each way, and the hips swing back so that each partner balances the other. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

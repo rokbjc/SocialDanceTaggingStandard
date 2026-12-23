@@ -1,5 +1,7 @@
 # Boogie Woogie
 
+<div class="sdts-graph" data-tag="dances:boogie-woogie-dance"></div>
+
 A lively partner dance. Partners face each other, mostly move along a line, and improvise quick footwork to boogie woogie, rock'n'roll and rhythm and blues. Wikipedia: [Boogie-woogie (dance)](https://en.wikipedia.org/wiki/Boogie-woogie_%28dance%29).
 
 <div class="sdts-videos" markdown="1">

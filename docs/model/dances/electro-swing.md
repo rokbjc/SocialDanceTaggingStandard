@@ -1,5 +1,7 @@
 # Electro Swing
 
+<div class="sdts-graph" data-tag="dances:electro-swing-dance"></div>
+
 A free solo dance to electronic music with swing samples. Dancers mix Charleston kicks and jazz steps with shuffle and other street dance moves. There is no fixed basic step. Wikipedia: [Electro swing](https://en.wikipedia.org/wiki/Electro_swing).
 
 <div class="sdts-videos" markdown="1">

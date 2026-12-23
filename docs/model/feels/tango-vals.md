@@ -1,5 +1,7 @@
 # Tango Vals
 
+<div class="sdts-graph" data-tag="rhythmic_feel:tango-vals"></div>
+
 The waltz of the tango dancer. Three quick beats make one bar, and the strong first one carries the step, so the walk keeps turning without long stops.
 
 ## Hear and see the rhythm

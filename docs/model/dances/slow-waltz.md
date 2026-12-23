@@ -1,5 +1,7 @@
 # Slow Waltz
 
+<div class="sdts-graph" data-tag="dances:waltz-slow"></div>
+
 The slow ballroom waltz. Couples travel around the floor in long turns, and they rise and sink with the music. Wikipedia: [International standard waltz](https://en.wikipedia.org/wiki/International_standard_waltz).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

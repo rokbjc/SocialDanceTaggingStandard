@@ -1,5 +1,7 @@
 # Bolero-Rumba
 
+<div class="sdts-graph" data-tag="rhythmic_feel:bolero-rumba"></div>
+
 The slow, gentle rhythm of the Cuban love song. Ballroom rumba is danced to it.
 
 ## Hear and see the rhythm

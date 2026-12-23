@@ -1,5 +1,7 @@
 # Solo Jazz
 
+<div class="sdts-graph" data-tag="dances:solo-jazz"></div>
+
 Jazz dancing without a partner, also called vernacular or authentic jazz. Dancers improvise alone or in a circle of friends, or dance a known routine together, such as the Shim Sham. Wikipedia: [Jazz dance](https://en.wikipedia.org/wiki/Jazz_dance).
 
 <div class="sdts-videos" markdown="1">

@@ -1,5 +1,7 @@
 # Blues
 
+<div class="sdts-graph" data-tag="dances:blues-dancing"></div>
+
 Dancers keep their knees bent and their weight low. Partners often dance close, and there is no fixed pattern. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

@@ -1,5 +1,7 @@
 # Boogie Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:boogie-shuffle"></div>
+
 A low line rolls without a stop, eight notes in every bar. It is the motor of boogie-woogie, and players usually swing the notes a little or a lot.
 
 ## Hear and see the rhythm

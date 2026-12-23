@@ -1,5 +1,7 @@
 # Nightclub Two-Step
 
+<div class="sdts-graph" data-tag="dances:nightclub-two-step"></div>
+
 A slow, smooth partner dance for love songs. The couple steps sideways, rocks on two quick steps, and flows through gentle turns, staying in one place on the floor. Wikipedia: [Nightclub two step](https://en.wikipedia.org/wiki/Nightclub_two_step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)

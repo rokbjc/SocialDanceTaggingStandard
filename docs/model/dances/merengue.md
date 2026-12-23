@@ -1,5 +1,7 @@
 # Merengue
 
+<div class="sdts-graph" data-tag="dances:merengue"></div>
+
 Partners hold each other, step on every beat and turn slowly. Their bending knees make the hips swing from side to side. Wikipedia: [Merengue (dance)](https://en.wikipedia.org/wiki/Merengue_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

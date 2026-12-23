@@ -1,5 +1,7 @@
 # Salsa
 
+<div class="sdts-graph" data-tag="dances:salsa"></div>
+
 A partner dance to salsa music. Partners take three steps in every four beats, turn a lot and sometimes let go to dance alone. Wikipedia: [Salsa (dance)](https://en.wikipedia.org/wiki/Salsa_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

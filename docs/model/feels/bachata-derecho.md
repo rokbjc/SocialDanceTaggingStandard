@@ -1,5 +1,7 @@
 # Bachata (Derecho)
 
+<div class="sdts-graph" data-tag="rhythmic_feel:bachata-derecho"></div>
+
 The basic rhythm of bachata, mostly heard in the verses. Guitars, bongo and a metal scraper fill every half beat, and a low drum note marks beat 4.
 
 ## Hear and see the rhythm

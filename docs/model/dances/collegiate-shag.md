@@ -1,5 +1,7 @@
 # Collegiate Shag
 
+<div class="sdts-graph" data-tag="dances:collegiate-shag"></div>
+
 A lively partner dance. Partners stay close, hop from foot to foot and often hold their joined hands high. Wikipedia: [Collegiate shag](https://en.wikipedia.org/wiki/Collegiate_shag).
 
 <div class="sdts-videos" markdown="1">

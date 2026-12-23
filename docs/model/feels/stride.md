@@ -1,5 +1,7 @@
 # Stride
 
+<div class="sdts-graph" data-tag="rhythmic_feel:stride"></div>
+
 One piano does the work of a whole band. The left hand jumps between a low bass note on 1 and 3 and a chord higher up on 2 and 4.
 
 ## Hear and see the rhythm

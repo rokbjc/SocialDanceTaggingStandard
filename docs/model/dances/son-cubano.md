@@ -1,5 +1,7 @@
 # Son Cubano
 
+<div class="sdts-graph" data-tag="dances:son-cubano"></div>
+
 A calm partner dance to Cuban son. Partners dance close, turn little and step off the strong beat. Wikipedia: [Son cubano](https://en.wikipedia.org/wiki/Son_cubano).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

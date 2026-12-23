@@ -1,5 +1,7 @@
 # Quickstep
 
+<div class="sdts-graph" data-tag="dances:quickstep"></div>
+
 A fast, light ballroom dance. Couples run, hop and skip across the floor in ballroom hold. Wikipedia: [Quickstep](https://en.wikipedia.org/wiki/Quickstep).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

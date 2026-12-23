@@ -1,5 +1,7 @@
 # Jive (Intl)
 
+<div class="sdts-graph" data-tag="dances:jive-ballroom"></div>
+
 The fastest of the ballroom Latin dances. Dancers stay on the spot with springy knees, kicks and flicks. Wikipedia: [Jive (dance)](https://en.wikipedia.org/wiki/Jive_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

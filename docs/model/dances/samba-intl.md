@@ -1,5 +1,7 @@
 # Samba (Intl)
 
+<div class="sdts-graph" data-tag="dances:samba-ballroom"></div>
+
 Couples travel around the floor, and a soft bend and stretch of the knees gives the dance its bounce. Wikipedia: [Samba (ballroom dance)](https://en.wikipedia.org/wiki/Samba_%28ballroom_dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

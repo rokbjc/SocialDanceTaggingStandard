@@ -1,5 +1,7 @@
 # Milonga
 
+<div class="sdts-graph" data-tag="dances:milonga"></div>
+
 The quick and playful dance of the tango family, also the name of a tango dance evening. Partners take small steps in a close embrace and seldom pause. Wikipedia: [Milonga (dance)](https://en.wikipedia.org/wiki/Milonga_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)

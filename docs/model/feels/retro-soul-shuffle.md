@@ -1,5 +1,7 @@
 # Retro Soul Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:retro-soul-shuffle"></div>
+
 The 1960s soul shuffle, played again by modern bands that copy the old sound. The rhythm is nearly the same, and the date of the recording makes the difference.
 
 ## Hear and see the rhythm

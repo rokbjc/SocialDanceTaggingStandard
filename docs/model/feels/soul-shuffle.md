@@ -1,5 +1,7 @@
 # Soul Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:soul-shuffle"></div>
+
 The smooth, relaxed shuffle of 1960s soul. The long and short is light, and a tambourine keeps 2 and 4 clear.
 
 ## Hear and see the rhythm

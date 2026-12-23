@@ -293,6 +293,7 @@ markdown_extensions:
 
 extra_javascript:
   - javascripts/sdts-details.js
+  - javascripts/sdts-graph.js
   - javascripts/sdts-player.js
   - javascripts/sdts-rhythm.js
 

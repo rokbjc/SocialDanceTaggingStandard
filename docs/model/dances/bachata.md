@@ -1,5 +1,7 @@
 # Bachata
 
+<div class="sdts-graph" data-tag="dances:bachata"></div>
+
 Partners take three steps to one side, mark the fourth beat with a tap or a hip movement, and go back. Wikipedia: [Bachata (dance)](https://en.wikipedia.org/wiki/Bachata_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

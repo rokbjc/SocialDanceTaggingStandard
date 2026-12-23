@@ -1,5 +1,7 @@
 # Zouk
 
+<div class="sdts-graph" data-tag="dances:zouk"></div>
+
 A partner dance with waves that run through the body. The follower's upper body and head can move in wide circles. Wikipedia: [Brazilian Zouk](https://en.wikipedia.org/wiki/Brazilian_Zouk).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

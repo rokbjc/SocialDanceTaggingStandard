@@ -46,6 +46,8 @@ Select a name to open it.
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="accordion">🪗 Accordion</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:accordion"></div>
+
 tier: specific
 
 Accordion leads with a reedy, bellows-driven voice that can sustain and swell, prominent in zydeco, musette, and tango.
@@ -58,6 +60,8 @@ Accordion leads with a reedy, bellows-driven voice that can sustain and swell, p
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="banjo">🪕 Banjo</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:banjo"></div>
 
 tier: specific
 
@@ -72,6 +76,8 @@ Banjo leads with a bright, percussive, fast-decaying string tone central to earl
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="bass">🎸 Bass</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:bass"></div>
+
 tier: specific
 
 Bass takes the lead through walking features, solos, and prominent bass lines, on double bass or bass guitar.
@@ -84,6 +90,8 @@ Bass takes the lead through walking features, solos, and prominent bass lines, o
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="brass">🎺 Brass</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:brass"></div>
 
 tier: generic
 
@@ -98,6 +106,8 @@ Generic family covering trumpet- and trombone-led tracks, including brass-sectio
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="cello">🎻 Cello</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:cello"></div>
+
 tier: specific
 
 Cello adds a warm low-string voice, occasionally bowed or plucked as a solo colour but usually a section/credit instrument.
@@ -110,6 +120,8 @@ Cello adds a warm low-string voice, occasionally bowed or plucked as a solo colo
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="clarinet">🎶 Clarinet</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:clarinet"></div>
 
 tier: specific
 
@@ -124,6 +136,8 @@ Clarinet leads with a fluid, woody upper-register voice that soars over the band
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="drums">🥁 Drums</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:drums"></div>
+
 tier: specific
 
 Drums take the lead through extended kit features, solos, and tom-tom hooks rather than just keeping time.
@@ -136,6 +150,8 @@ Drums take the lead through extended kit features, solos, and tom-tom hooks rath
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="flute">🎶 Flute</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:flute"></div>
 
 tier: specific
 
@@ -150,6 +166,8 @@ Flute contributes a light, airy woodwind colour, most often a section or credit 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="guitar">🎸 Guitar</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:guitar"></div>
+
 tier: specific
 
 Guitar takes the lead line, from acoustic Gypsy-swing runs to amplified single-string solos.
@@ -162,6 +180,8 @@ Guitar takes the lead line, from acoustic Gypsy-swing runs to amplified single-s
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="harmonica">🎼 Harmonica</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:harmonica"></div>
 
 tier: specific
 
@@ -176,6 +196,8 @@ Harmonica (harp) leads with a reedy, vocal, bent-note voice, most at home in blu
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="novelty">✨ Novelty</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:novelty"></div>
+
 tier: generic
 
 Generic catch-all family for less-common lead instruments: harmonica, organ, vibraphone, accordion, and banjo.
@@ -189,6 +211,8 @@ Generic catch-all family for less-common lead instruments: harmonica, organ, vib
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="organ">🎵 Organ</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:organ"></div>
+
 tier: specific
 
 Organ leads with the sustained, drawbar-rich voice of the Hammond B-3, often grooving over its own bass pedals in soul-jazz and jump blues.
@@ -201,6 +225,8 @@ Organ leads with the sustained, drawbar-rich voice of the Hammond B-3, often gro
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="percussion">🥁 Percussion</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:percussion"></div>
 
 tier: specific
 
@@ -228,6 +254,8 @@ Piano carries the melody and harmonic drive of the track, from stride and boogie
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="reed">🎷 Reed</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:reed"></div>
+
 tier: generic
 
 Generic family covering clarinet- and saxophone-led tracks, including reed-section features.
@@ -240,6 +268,8 @@ Generic family covering clarinet- and saxophone-led tracks, including reed-secti
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="rhythm">🥁 Rhythm</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:rhythm"></div>
 
 tier: generic
 
@@ -254,6 +284,8 @@ Generic family covering drums- and bass-led tracks where the rhythm section is t
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="saxophone">🎷 Saxophone</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:saxophone"></div>
+
 tier: specific
 
 Saxophone leads with a warm, breathy reed tone, from Hawkins' big tenor to Parker's fast alto lines.
@@ -266,6 +298,8 @@ Saxophone leads with a warm, breathy reed tone, from Hawkins' big tenor to Parke
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="string">🎻 String</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:string"></div>
 
 tier: generic
 
@@ -280,6 +314,8 @@ Generic family covering guitar-, violin-, and banjo-led tracks.
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="trombone">📯 Trombone</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:trombone"></div>
+
 tier: specific
 
 Trombone leads with a smooth, sliding brass voice in the lower-middle register, capable of growls, glissandos, and singing ballads.
@@ -292,6 +328,8 @@ Trombone leads with a smooth, sliding brass voice in the lower-middle register, 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="trumpet">🎺 Trumpet</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:trumpet"></div>
 
 tier: specific
 
@@ -306,6 +344,8 @@ Trumpet (or cornet) leads with a bright, piercing brass voice that cuts through 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="tuba">🎺 Tuba</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:tuba"></div>
+
 tier: specific
 
 Tuba (or sousaphone) supplies the walking bass line in a brass band or early-jazz rhythm section.
@@ -319,6 +359,8 @@ Tuba (or sousaphone) supplies the walking bass line in a brass band or early-jaz
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="vibraphone">🔔 Vibraphone</h3></summary>
 
+<div class="sdts-graph" data-tag="instrument:vibraphone"></div>
+
 tier: specific
 
 Vibraphone (vibes) leads with a shimmering, metallic, mallet-struck tone, often with a slow tremolo.
@@ -331,6 +373,8 @@ Vibraphone (vibes) leads with a shimmering, metallic, mallet-struck tone, often 
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="violin">🎻 Violin</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:violin"></div>
 
 tier: specific
 
@@ -357,6 +401,8 @@ Generic family for vocal-led tracks where the voice is the lead instrument.
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="washboard">🥁 Washboard</h3></summary>
+
+<div class="sdts-graph" data-tag="instrument:washboard"></div>
 
 tier: specific
 

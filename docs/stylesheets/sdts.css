@@ -600,3 +600,179 @@
     font-size: 0.55rem;
   }
 }
+
+/* The graph of connected tags (docs/javascripts/sdts-graph.js). The height is fixed, so the page does not jump. */
+.sdts-graph {
+  --sdts-dances: #c2410c;
+  --sdts-genre: #3f51b5;
+  --sdts-feel: #0f766e;
+  --sdts-form: #7e22ce;
+  --sdts-sound: #a16207;
+  --sdts-on: #fff;
+  min-height: 16.8rem;
+  margin: 0.6rem 0 0.8rem;
+}
+
+[data-md-color-scheme="slate"] .sdts-graph {
+  --sdts-dances: #ffb27a;
+  --sdts-genre: #9fb0ff;
+  --sdts-feel: #5eead4;
+  --sdts-form: #d8b4fe;
+  --sdts-sound: #fcd34d;
+  --sdts-on: #1a1d24;
+}
+
+.sdts-graph--dances { --c: var(--sdts-dances); }
+.sdts-graph--genre { --c: var(--sdts-genre); }
+.sdts-graph--rhythmic_feel { --c: var(--sdts-feel); }
+.sdts-graph--song_form { --c: var(--sdts-form); }
+.sdts-graph--instrumentation, .sdts-graph--instrument { --c: var(--sdts-sound); }
+
+.sdts-graph__box {
+  position: relative;
+  height: 12.2rem;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+  background: var(--md-code-bg-color);
+}
+
+.sdts-graph__box svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sdts-graph__box path {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 1.5;
+  opacity: 0.55;
+}
+
+.sdts-graph__box path.sdts-graph__side {
+  stroke-dasharray: 3 4;
+  opacity: 0;
+}
+
+.sdts-graph__box path.sdts-graph__on {
+  stroke-width: 2.2;
+  opacity: 1;
+}
+
+.sdts-graph__tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: 7rem;
+  padding: 0.2rem 0.55rem;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--c);
+  color: var(--sdts-on);
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.sdts-graph__tag:hover, .sdts-graph__tag:focus-visible {
+  outline: 2px solid var(--md-default-fg-color);
+  outline-offset: 1px;
+}
+
+.sdts-graph__centre {
+  max-width: 11rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 1.4rem;
+  box-shadow: 0 0 0 3px var(--md-code-bg-color), 0 0 0 5px var(--c);
+  font-size: 0.8rem;
+  text-align: center;
+  cursor: default;
+}
+
+.sdts-graph__centre small {
+  display: block;
+  overflow: hidden;
+  font-size: 0.6rem;
+  font-weight: 400;
+  text-overflow: ellipsis;
+}
+
+.sdts-graph__dim {
+  background: color-mix(in srgb, var(--c) 22%, var(--md-code-bg-color));
+  color: var(--md-default-fg-color--light);
+}
+
+.sdts-graph__label {
+  position: absolute;
+  left: 0.4rem;
+  padding: 0 0.2rem;
+  background: var(--md-code-bg-color);
+  color: var(--c);
+  font-size: 0.6rem;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.sdts-graph__label[data-side="right"] {
+  right: 0.4rem;
+  left: auto;
+}
+
+.sdts-graph__relation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0 0.35rem;
+  border-radius: 0.2rem;
+  background: var(--md-default-fg-color);
+  color: var(--md-default-bg-color);
+  font-size: 0.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.sdts-graph__hint {
+  min-height: 4.4rem;
+  padding-top: 0.2rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.65rem;
+  line-height: 1.5;
+}
+
+.sdts-graph__back {
+  color: var(--md-typeset-a-color);
+  cursor: pointer;
+}
+
+@media (max-width: 44rem) {
+  .sdts-graph {
+    min-height: 29.6rem;
+  }
+
+  .sdts-graph__box {
+    height: 25rem;
+  }
+
+  .sdts-graph__tag {
+    max-width: 5.6rem;
+    padding: 0.2rem 0.4rem;
+    font-size: 0.6rem;
+  }
+
+  .sdts-graph__centre {
+    max-width: 7.6rem;
+    padding: 0.35rem 0.6rem;
+    font-size: 0.7rem;
+  }
+
+  .sdts-graph__centre small {
+    white-space: normal;
+  }
+}

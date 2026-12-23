@@ -1,5 +1,7 @@
 # Slow Drag
 
+<div class="sdts-graph" data-tag="dances:slow-drag"></div>
+
 Partners hold each other close, shift their weight slowly and let their feet drag over the floor. Wikipedia: [Slow drag (dance)](https://en.wikipedia.org/wiki/Slow_drag_%28dance%29).
 
 <div class="sdts-videos" markdown="1">

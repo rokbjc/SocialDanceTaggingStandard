@@ -1,5 +1,7 @@
 # NOLA Rhumba
 
+<div class="sdts-graph" data-tag="rhythmic_feel:nola-rhumba"></div>
+
 New Orleans piano blues with a Cuban accent, also called rhumba boogie. The left hand plays three uneven notes in each bar, and the right hand rolls over them.
 
 ## Hear and see the rhythm

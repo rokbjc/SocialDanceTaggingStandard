@@ -1,5 +1,7 @@
 # Hustle
 
+<div class="sdts-graph" data-tag="dances:hustle"></div>
+
 A partner dance to disco music. Partners keep changing places, fast and smooth, and the follower spins a lot. Wikipedia: [Hustle (dance)](https://en.wikipedia.org/wiki/Hustle_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)

@@ -1,5 +1,7 @@
 # Lindy Hop
 
+<div class="sdts-graph" data-tag="dances:lindy-hop"></div>
+
 A lively partner dance to swing music. Partners swing away from each other and back, and each of them improvises to the band. Wikipedia: [Lindy Hop](https://en.wikipedia.org/wiki/Lindy_Hop).
 
 <div class="sdts-videos" markdown="1">

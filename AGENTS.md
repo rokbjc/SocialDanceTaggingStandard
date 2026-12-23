@@ -12,7 +12,7 @@ cd dotnet && dotnet test SocialDanceTaggingStandard.slnx
 dotnet format dotnet/SocialDanceTaggingStandard.slnx --verify-no-changes
 python scripts/validate_data.py                  # data/ against schemas/ + vocabulary cross-checks
 python scripts/gen_field_docs.py                 # data/fields.yaml -> docs/standard/fields/ + docs/images/scales/ + docs/images/one-field.svg
-python scripts/gen_vocab_docs.py                 # data/vocabulary/ + origins.yaml -> docs/model/vocabulary/ + BaselineVocabulary.g.cs
+python scripts/gen_vocab_docs.py                 # data/vocabulary/ + origins.yaml + dance-pages.yaml + feel-pages.yaml -> docs/model/vocabulary/ + docs/javascripts/sdts-relations.json + BaselineVocabulary.g.cs
 python scripts/gen_start_page.py                # data/example-tracks.yaml + fields + vocabulary -> docs/README.md (marked parts), docs/images/, docs/model/typical-tracks.md
 python scripts/gen_dance_pages.py               # data/dance-pages.yaml + dance-links.yaml + dance-evenings.yaml + dance-contests.yaml + origins.yaml + example tracks + vocabulary -> docs/model/dances/ + docs/model/social-and-contests.md (marked parts)
 python scripts/gen_feel_pages.py                # data/feel-pages.yaml + vocabulary -> docs/model/feels/ + docs/images/feels/
@@ -27,7 +27,8 @@ dotnet run --project dotnet/samples/SocialDanceTaggingStandard.Samples
 
 After an edit under `data/` or to `schemas/sdvo.schema.json.in`, run all eight generators and commit their
 output. `.github/workflows/ci.yml` regenerates and fails on `git diff`. Never hand-edit generated output:
-`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, the marked parts of `docs/README.md`,
+`docs/standard/fields/`, `docs/model/vocabulary/`, `docs/model/dances/`, `docs/model/feels/`, `docs/images/`, `docs/javascripts/sdts-relations.json`,
+the marked parts of `docs/README.md`,
 `conformance/vectors/validation/`,
 `schemas/sdvo.schema.json`, `dotnet/src/*/Generated/`.
 

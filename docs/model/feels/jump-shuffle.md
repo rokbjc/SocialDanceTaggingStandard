@@ -1,5 +1,7 @@
 # Jump Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:jump-shuffle"></div>
+
 A fast, driving shuffle with short horn calls over a walking bass. It is the sound between swing and early rock 'n' roll.
 
 ## Hear and see the rhythm

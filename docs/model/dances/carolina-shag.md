@@ -1,5 +1,7 @@
 # Carolina Shag
 
+<div class="sdts-graph" data-tag="dances:carolina-shag"></div>
+
 A smooth partner dance done to beach music. Partners move forward and back along a line, keep the upper body quiet and show their skill in the feet. Wikipedia: [Carolina shag](https://en.wikipedia.org/wiki/Carolina_shag).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/carolina-shag/index.md#expert-review-pending)

@@ -1,5 +1,7 @@
 # Discofox
 
+<div class="sdts-graph" data-tag="dances:discofox"></div>
+
 A partner dance for parties and weddings. Partners stay mostly on the spot and turn under their joined hands. Wikipedia: [Discofox](https://en.wikipedia.org/wiki/Discofox).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/disco/index.md#expert-review-pending)

@@ -1,5 +1,7 @@
 # Merengue
 
+<div class="sdts-graph" data-tag="rhythmic_feel:merengue"></div>
+
 A fast two-beat march from the Dominican Republic. A metal scraper gallops without a break, and a two-sided drum adds a short roll that pulls you into the next strong beat.
 
 ## Hear and see the rhythm

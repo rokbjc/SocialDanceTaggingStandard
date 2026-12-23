@@ -1,5 +1,7 @@
 # NOLA Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:nola-shuffle"></div>
+
 A loose, rolling shuffle with the swagger of a New Orleans street parade. The short notes often fall somewhere between even and uneven.
 
 ## Hear and see the rhythm

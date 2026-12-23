@@ -1,5 +1,7 @@
 # Tango Síncopa
 
+<div class="sdts-graph" data-tag="rhythmic_feel:tango-sincopa"></div>
+
 A short break in the even tango walk. The orchestra strikes on 1 and again half a beat later, holds that note over beat 2, and lands on 3.
 
 ## Hear and see the rhythm

@@ -1,5 +1,7 @@
 # Struttin'
 
+<div class="sdts-graph" data-tag="dances:struttin"></div>
+
 Partners lean towards each other in a close hold, step on every beat, and each plays with their own footwork. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

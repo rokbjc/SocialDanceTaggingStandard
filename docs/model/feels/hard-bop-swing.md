@@ -1,5 +1,7 @@
 # Hard Bop Swing
 
+<div class="sdts-graph" data-tag="rhythmic_feel:hard-bop"></div>
+
 Small band jazz with the weight of blues and gospel. The cymbal swings as in bebop, but the drummer digs in harder and 2 and 4 are strong.
 
 ## Hear and see the rhythm

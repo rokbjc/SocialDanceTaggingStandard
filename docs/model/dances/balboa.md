@@ -1,5 +1,7 @@
 # Balboa
 
+<div class="sdts-graph" data-tag="dances:balboa"></div>
+
 A close partner dance for fast swing music. Partners stand chest to chest, keep their feet near the floor and take very small steps. Wikipedia: [Balboa (dance)](https://en.wikipedia.org/wiki/Balboa_%28dance%29).
 
 <div class="sdts-videos" markdown="1">

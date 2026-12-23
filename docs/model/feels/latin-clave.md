@@ -1,5 +1,7 @@
 # Latin Clave
 
+<div class="sdts-graph" data-tag="rhythmic_feel:latin-clave"></div>
+
 An Afro-Cuban pattern of five strokes over two bars. The whole band arranges itself around it.
 
 ## Hear and see the rhythm

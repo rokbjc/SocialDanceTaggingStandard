@@ -1,5 +1,7 @@
 # Tango (Intl)
 
+<div class="sdts-graph" data-tag="dances:tango-international"></div>
+
 Couples move in a close hold with sharp steps and sudden stops, and they do not rise and sink. Wikipedia: [Ballroom tango](https://en.wikipedia.org/wiki/Ballroom_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

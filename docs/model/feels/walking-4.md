@@ -1,5 +1,7 @@
 # Walking 4
 
+<div class="sdts-graph" data-tag="rhythmic_feel:walking-4"></div>
+
 The double bass plays one note on every beat and moves up and down like somebody walking. Four even steps in every bar carry the dancers forward.
 
 ## Hear and see the rhythm

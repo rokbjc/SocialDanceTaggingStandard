@@ -1,5 +1,7 @@
 # Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:shuffle"></div>
+
 A heavy, bouncing groove: every beat is split into a long and a short part. It is the backbone of jump blues and Chicago blues.
 
 ## Hear and see the rhythm

@@ -17,6 +17,7 @@ import yaml
 from _contests import CONTEST_PAGE, check_dances, contest_section, rules_table, tempo_table
 from _origins import TITLE as ORIGIN_TITLE
 from _origins import origin_section
+from _relations import graph
 from _vocabulary import is_current_dance, load, pack_file
 from _vocabulary import slug as term_slug
 from gen_field_docs import ROOT
@@ -344,6 +345,7 @@ def dance_page(dance: dict, pack: str, entry: dict, example: dict | None, dances
     rule = load("selection_rules.yaml")["rules"].get(dance["id"])
     return "\n".join([
         f"# {dance['canonical']}", "",
+        *graph("dances", dance),
         *introduction(dance, entry, pack),
         *overview_and_listening(entry, facts(dance, pack, with_music=rule is None)),
         *origin(dance),

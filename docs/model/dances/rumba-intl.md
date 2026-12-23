@@ -1,5 +1,7 @@
 # Rumba (Intl)
 
+<div class="sdts-graph" data-tag="dances:rumba-ballroom"></div>
+
 A slow and romantic dance. Partners stay almost in one place, and the hips move as the weight settles after each step. Wikipedia: [Ballroom rumba](https://en.wikipedia.org/wiki/Ballroom_rumba).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

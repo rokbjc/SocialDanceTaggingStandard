@@ -1,5 +1,7 @@
 # Piedmont Triple
 
+<div class="sdts-graph" data-tag="dances:piedmont-triple"></div>
+
 A relaxed blues dance, danced to acoustic guitar. The couple stays on one spot while the feet keep up a small, shuffling triple step. Wikipedia: [Blues dance](https://en.wikipedia.org/wiki/Blues_dance).
 
 <div class="sdts-videos" markdown="1">

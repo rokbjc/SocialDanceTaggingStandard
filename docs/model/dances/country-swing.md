@@ -1,5 +1,7 @@
 # Country Swing
 
+<div class="sdts-graph" data-tag="dances:country-swing"></div>
+
 Swing danced to country songs. Instead of travelling around the room, the couple stays in one spot, rocks back, steps in triples and spins through turns, wraps and dips. Wikipedia: [East Coast Swing](https://en.wikipedia.org/wiki/East_Coast_Swing).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)

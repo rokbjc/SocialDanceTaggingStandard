@@ -33,6 +33,7 @@ from _csharp_emit import cs_string, header, pascal_case, write_cs, xml_escape, x
 from _field_dimensions import backing_field
 from _origins import TITLE as ORIGIN_TITLE
 from _origins import origin_section
+from _relations import graph, write_relations
 from _vocabulary import VOCAB, dimension_file, is_current_dance, load, pack_file, slug, value_page
 from gen_field_docs import first_sentence, folder_for
 
@@ -255,7 +256,7 @@ def trait_table(trait: str) -> tuple[str, list]:
 # ── Entry layout (rich dimensions) ──────────────────────────────────────────────────────────────
 def entry_body(v: dict, dim: str) -> list[str]:
     """What a closed description shows once it is open."""
-    out: list[str] = []
+    out = [] if v.get("deprecated") or dim == "rhythmic_feel" else graph(dim, v)
     chips = [c for c in (chip_md(v, dim, k) for k in CHIP_AXES.get(dim, [])) if c]
     if chips:
         out += [" · ".join(chips), ""]
@@ -1621,6 +1622,7 @@ def main() -> None:
     nb = emit_baseline_vocabulary(manifest)
     print(f"Wrote compiled baseline vocabulary: BaselineVocabulary.g.cs ({nb} terms)")
     print(f"Wrote compiled selection rules: BaselineSelectionRules.g.cs ({emit_selection_rules()} dances)")
+    print(f"Wrote the graph of connected tags ({write_relations()} connections)")
     print(f"Wrote vocabulary browser to {OUT.relative_to(ROOT)} "
           f"({len(manifest.get('packs', []))} packs, "
           f"{len(manifest.get('core', {}).get('dimensions', []))} dimensions)")

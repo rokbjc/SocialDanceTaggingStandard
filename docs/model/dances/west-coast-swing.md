@@ -1,5 +1,7 @@
 # West Coast Swing
 
+<div class="sdts-graph" data-tag="dances:west-coast-swing"></div>
+
 A partner dance with a stretchy, elastic connection. The follower moves back and forth along a line called the slot, and people dance it to many kinds of music. Wikipedia: [West Coast Swing](https://en.wikipedia.org/wiki/West_Coast_Swing).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/west-coast-swing/index.md#expert-review-pending)

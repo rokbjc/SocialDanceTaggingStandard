@@ -1,5 +1,7 @@
 # Country Two-Step
 
+<div class="sdts-graph" data-tag="dances:country-two-step"></div>
+
 The best-known dance of the country dance hall. Couples walk counterclockwise around the floor in a close hold, with two quick steps and two slow ones, and turn under joined hands as they travel. Wikipedia: [Country-western two-step](https://en.wikipedia.org/wiki/Country-western_two-step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)

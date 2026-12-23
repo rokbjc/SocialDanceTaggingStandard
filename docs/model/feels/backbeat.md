@@ -1,5 +1,7 @@
 # Backbeat
 
+<div class="sdts-graph" data-tag="rhythmic_feel:backbeat"></div>
+
 The basic beat of rock, soul and pop: four even beats with a loud snare on 2 and 4. The notes between the beats are even, not long and short.
 
 ## Hear and see the rhythm

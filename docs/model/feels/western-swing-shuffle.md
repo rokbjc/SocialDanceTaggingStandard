@@ -1,5 +1,7 @@
 # Western Swing Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:western-swing-shuffle"></div>
+
 Dance band swing with a cowboy hat. A swinging cymbal and a relaxed 2 and 4 on the snare drum carry fiddles and steel guitar.
 
 ## Hear and see the rhythm

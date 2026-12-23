@@ -1,5 +1,7 @@
 # Triple Two-Step
 
+<div class="sdts-graph" data-tag="dances:triple-two-step"></div>
+
 A two-step for slower country songs. Where the ordinary two-step takes two slow walking steps, the couple fits a small triple step, so they keep moving when the beat is slower. Wikipedia: [Country-western two-step](https://en.wikipedia.org/wiki/Country-western_two-step).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)

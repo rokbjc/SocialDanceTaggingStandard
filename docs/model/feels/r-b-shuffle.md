@@ -1,5 +1,7 @@
 # R&B Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:rb-shuffle"></div>
+
 The easy, bouncing shuffle of 1950s rhythm and blues. The singer is in front and the clap on 2 and 4 is strong, which makes it simple to dance to.
 
 ## Hear and see the rhythm

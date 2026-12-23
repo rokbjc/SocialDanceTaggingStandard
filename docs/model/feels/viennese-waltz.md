@@ -1,5 +1,7 @@
 # Viennese Waltz
 
+<div class="sdts-graph" data-tag="rhythmic_feel:viennese-waltz"></div>
+
 A fast waltz with three beats in a bar, but the body feels only one: the strong first beat, which drives the turn.
 
 ## Hear and see the rhythm

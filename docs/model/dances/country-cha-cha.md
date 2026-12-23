@@ -1,5 +1,7 @@
 # Country Cha-Cha
 
+<div class="sdts-graph" data-tag="dances:country-cha-cha"></div>
+
 A slow, playful cha-cha danced to country songs. Couples take a small triple step, cha-cha-cha, in every bar and add turns. Wikipedia: [Country–western dance](https://en.wikipedia.org/wiki/Country%E2%80%93western_dance).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/country/index.md#expert-review-pending)

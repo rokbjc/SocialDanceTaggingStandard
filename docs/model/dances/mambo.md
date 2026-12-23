@@ -1,5 +1,7 @@
 # Mambo
 
+<div class="sdts-graph" data-tag="dances:mambo"></div>
+
 A sharp partner dance to big band mambo. Partners change direction on the second beat and often let go to dance fast steps alone. Wikipedia: [Mambo (dance)](https://en.wikipedia.org/wiki/Mambo_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/street-latin/index.md#expert-review-pending)

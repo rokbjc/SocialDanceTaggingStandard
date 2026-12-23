@@ -1,5 +1,7 @@
 # Blues Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:blues-shuffle"></div>
+
 The everyday shuffle of the blues, at an easy walking tempo. Use this name when nothing points to one city or region.
 
 ## Hear and see the rhythm

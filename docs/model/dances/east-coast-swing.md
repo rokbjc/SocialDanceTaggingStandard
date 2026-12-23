@@ -1,5 +1,7 @@
 # East Coast Swing
 
+<div class="sdts-graph" data-tag="dances:east-coast-swing"></div>
+
 An easy American swing dance and a common first dance for beginners. The couple turns around one spot, and a short pattern of six beats repeats. Wikipedia: [East Coast Swing](https://en.wikipedia.org/wiki/East_Coast_Swing).
 
 <div class="sdts-videos" markdown="1">

@@ -1,5 +1,7 @@
 # Samba (Batucada)
 
+<div class="sdts-graph" data-tag="rhythmic_feel:samba-batucada"></div>
+
 The drum music of the Brazilian carnival. Big, deep drums mark two beats, the second one stronger, and many small instruments fill all the space between.
 
 ## Hear and see the rhythm

@@ -1,5 +1,7 @@
 # Slow Foxtrot
 
+<div class="sdts-graph" data-tag="dances:foxtrot-slow"></div>
+
 A smooth, slow ballroom dance. Couples glide around the floor in long steps, and one movement runs into the next. Wikipedia: [Foxtrot](https://en.wikipedia.org/wiki/Foxtrot).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)

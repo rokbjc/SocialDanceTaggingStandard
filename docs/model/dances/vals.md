@@ -1,5 +1,7 @@
 # Vals
 
+<div class="sdts-graph" data-tag="dances:vals"></div>
+
 The waltz of the tango family, danced to tango orchestras that play in three. Partners keep the tango embrace and the tango walk, but they turn more and stop less. Wikipedia: [Argentine tango](https://en.wikipedia.org/wiki/Argentine_tango).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/tango/index.md#expert-review-pending)

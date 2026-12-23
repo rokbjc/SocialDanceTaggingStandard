@@ -1,5 +1,7 @@
 # Compound Triplet
 
+<div class="sdts-graph" data-tag="rhythmic_feel:compound-triplet"></div>
+
 Every slow beat is filled with three equal notes, so the music rolls and sways. You know it from 1950s ballads, gospel and slow blues.
 
 ## Hear and see the rhythm

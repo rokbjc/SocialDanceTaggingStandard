@@ -1,5 +1,7 @@
 # Piedmont Shuffle
 
+<div class="sdts-graph" data-tag="rhythmic_feel:piedmont-shuffle"></div>
+
 A light, bouncing shuffle from the blues of the American East Coast. One fingerpicked guitar does two jobs: the thumb plays the bass and the fingers play the tune.
 
 ## Hear and see the rhythm

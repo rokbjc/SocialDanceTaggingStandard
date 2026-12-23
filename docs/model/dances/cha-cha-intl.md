@@ -1,5 +1,7 @@
 # Cha-Cha (Intl)
 
+<div class="sdts-graph" data-tag="dances:cha-cha-ballroom"></div>
+
 A lively competition dance, also danced at ballroom evenings. Partners stay mostly on the spot, with sharp hip movement and three quick steps at the end of each bar. Wikipedia: [Cha-cha-cha (dance)](https://en.wikipedia.org/wiki/Cha-cha-cha_%28dance%29).
 
 ⚠ No expert has confirmed the tags of this dance yet. [What this means](../../model/vocabulary/dances/ballroom/index.md#expert-review-pending)
