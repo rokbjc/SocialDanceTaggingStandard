@@ -231,7 +231,7 @@
     var actions = add(controls, 'div', 'sdts-rhythm__row sdts-rhythm__actions');
     var play = add(actions, 'button', 'md-button md-button--primary', '▶ Play');
     play.type = 'button';
-    var tryIt = add(actions, 'button', 'md-button', '🎯 GrooveCatch ');
+    var tryIt = add(actions, 'button', 'md-button', '🎯 Try it yourself ');
     add(tryIt, 'kbd', 'sdts-key', 'T');
     tryIt.type = 'button';
     tryIt.setAttribute('aria-haspopup', 'dialog');
