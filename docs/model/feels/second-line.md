@@ -31,7 +31,7 @@ Two bars (8 beats) are drawn, because the snare pattern needs both. It starts on
 
 **Usual tempo:** 100–160 beats per minute
 
-**Genres:** [New Orleans Jazz](../../model/vocabulary/genre.md#new-orleans-jazz "The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat &#x27;second line&#x27; feel.") · [NOLA Jazz Revival](../../model/vocabulary/genre.md#nola-jazz-revival "Contemporary (2000+) bands, mostly American and often from the New Orleans Frenchmen Street scene, playing traditional collective-improvisation NOLA jazz.")
+**Genres:** [New Orleans Jazz](../../model/vocabulary/genre/jazz.md#new-orleans-jazz "The birthplace of jazz, collective improvisation of cornet, clarinet and trombone over a rhythm section with a marching 2-beat &#x27;second line&#x27; feel.") · [NOLA Jazz Revival](../../model/vocabulary/genre/jazz.md#nola-jazz-revival "Contemporary (2000+) bands, mostly American and often from the New Orleans Frenchmen Street scene, playing traditional collective-improvisation NOLA jazz.")
 
 ## In the tag
 

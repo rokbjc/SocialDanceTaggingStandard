@@ -48,7 +48,7 @@ France
 
 <div class="sdts-recipe" markdown="1">
 
-- **Start with** <span>[Paso Doble (music)](../../model/vocabulary/genre.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).")<br>Spanish march music, later also played at bullfights.</span>
+- **Start with** <span>[Paso Doble (music)](../../model/vocabulary/genre/world.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).")<br>Spanish march music, later also played at bullfights.</span>
 - **Mix** <span><span class="sdts-recipe__when">early 1920s</span><br>French dance books describe a simple walking dance to it, with short steps, one to every beat.</span>
 - **Add** <span><span class="sdts-recipe__outside">Bullfight shows</span> <span class="sdts-recipe__when">by the 1930s</span><br>French teachers and dancers turn it into a drama. The leader is the bullfighter, the follower his cape.</span>
 - **Add** <span><span class="sdts-recipe__outside">English dance teachers</span> <span class="sdts-recipe__when">1947</span><br>Pierre brings it from Paris to Britain. He and colleagues put it on the first English list of Latin dances.</span>
@@ -86,7 +86,7 @@ A recording that shows what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/XBkzLXlip6A?start=0" title="Real Orquesta Sinfónica de Sevilla: España cañí" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Real Orquesta Sinfónica de Sevilla: España cañí**<br>This two-beat march drives proud, straight walks, and its strong accents show when to stamp or hold a pose. Competition dancers usually fit their steps to the phrases and accents of this tune.<br>[Paso Doble](../../model/vocabulary/genre.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).") · [Paso Doble March](../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.")</figcaption>
+<figcaption markdown="span">**Real Orquesta Sinfónica de Sevilla: España cañí**<br>This two-beat march drives proud, straight walks, and its strong accents show when to stamp or hold a pose. Competition dancers usually fit their steps to the phrases and accents of this tune.<br>[Paso Doble](../../model/vocabulary/genre/world.md#paso-doble "A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador&#x27;s cape-and-charge in the arena (the near-universal competition tune is &quot;España Cañí&quot;).") · [Paso Doble March](../../model/feels/paso-doble-march.md "A Spanish 2/4 military-march feel (the &#x27;España cañí&#x27; cadence) for the ballroom Paso Doble.")</figcaption>
 </figure>
 </div>
 

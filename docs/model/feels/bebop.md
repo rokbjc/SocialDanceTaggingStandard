@@ -31,7 +31,7 @@ Two bars (8 beats) are drawn. The cymbal pattern fits into them four times. The 
 
 **Usual tempo:** 140–280 beats per minute
 
-**Genres:** [Jazz Blues](../../model/vocabulary/genre.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Bebop](../../model/vocabulary/genre.md#bebop "An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), very fast tempos, complex harmony and virtuosic improvisation, a reaction against commercial swing.")
+**Genres:** [Jazz Blues](../../model/vocabulary/genre/blues.md#jazz-blues "A crossover classification for tunes that are simultaneously jazz and blues, the 12-bar form played with jazz harmony, improvisation, and swing feel.") · [Bebop](../../model/vocabulary/genre/jazz.md#bebop "An intellectual jazz revolution of the 1940s (Charlie Parker, Dizzy Gillespie), very fast tempos, complex harmony and virtuosic improvisation, a reaction against commercial swing.")
 
 ## In the tag
 

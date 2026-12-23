@@ -47,7 +47,7 @@ United States
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span><span class="sdts-recipe__outside">West African dance</span> <span class="sdts-recipe__outside">European dance</span><br>Enslaved Africans keep parts of their own dancing. On the plantations it mixes with European dance.</span>
-- **Add** <span>[Jazz](../../model/vocabulary/genre.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Black dancers answer the new music with footwork of their own, alone or with a partner.</span>
+- **Add** <span>[Jazz](../../model/vocabulary/genre/jazz.md#jazz "Improvised African-American music born in New Orleans in the early 20th century and the umbrella for swing, bebop and beyond, defined by swing feel and improvisation.")<br>Black dancers answer the new music with footwork of their own, alone or with a partner.</span>
 - **Add** <span>[Charleston](../../model/dances/charleston.md "The iconic 1920s dance recognizable by &#x27;kicked-back&#x27; steps with knees together, feet swiveling out, and swinging kicks front and back; exists in solo and partner forms and is built into Lindy Hop as core technique.") <span class="sdts-recipe__when">1920s</span><br>You can dance it without holding anyone. The jazz steps of the 1930s work the same way.</span>
 - **Mix** <span><span class="sdts-recipe__when">1980s</span><br>New dancers learn from the old Savoy dancers. Frankie Manning gives them the Shim Sham, an old tap routine, without the taps.</span>
 - **Result** <span><span class="sdts-recipe__result">Solo Jazz</span><br>Jazz dancing without a partner, improvised or in a known routine.</span>
@@ -64,7 +64,7 @@ United States
 
 - **Tempo decides.** About 120 to 200 beats a minute. This is an estimate.
 - **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") or [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") or [Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.").
+- **Genre helps.** [Swing](../../model/vocabulary/genre/swing.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") or [Big Band](../../model/vocabulary/genre/swing.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -84,7 +84,7 @@ A recording that shows what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/IVuMZDDicjM?start=0" title="Jimmie Lunceford: &#x27;Tain&#x27;t What You Do" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Jimmie Lunceford: &#x27;Tain&#x27;t What You Do**<br>The swing is lively but not rushed, so a dancer without a partner can finish every kick, slide and stamp. Swing dancers often use this recording for the Shim Sham, a group routine.<br>[Big Band](../../model/vocabulary/genre.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
+<figcaption markdown="span">**Jimmie Lunceford: &#x27;Tain&#x27;t What You Do**<br>The swing is lively but not rushed, so a dancer without a partner can finish every kick, slide and stamp. Swing dancers often use this recording for the Shim Sham, a group routine.<br>[Big Band](../../model/vocabulary/genre/swing.md#big-band "The large ensemble format (12-25 players) organized into sax, trumpet, trombone and rhythm sections that defined the Swing Era.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
 

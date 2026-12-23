@@ -31,7 +31,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Usual tempo:** 80–130 beats per minute
 
-**Genres:** [Retro Soul](../../model/vocabulary/genre.md#retro-soul "Modern soul that revives the warm, analog vintage soul sound, plus the neo-soul lineage (Amy Winehouse, Sharon Jones).")
+**Genres:** [Retro Soul](../../model/vocabulary/genre/rnb-soul-gospel.md#retro-soul "Modern soul that revives the warm, analog vintage soul sound, plus the neo-soul lineage (Amy Winehouse, Sharon Jones).")
 
 ## In the tag
 

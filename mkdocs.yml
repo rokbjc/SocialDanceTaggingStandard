@@ -53,149 +53,96 @@ extra:
 nav:
   - Home: README.md
   - Help us get it right: contribute.md
-  - Dances and music:
-      - Overview: model/index.md
-      - Field reference:
-          - standard/fields/README.md
-          - "Which dance, and when":
-              - Dance: standard/fields/sdts/dance.md
-              - Theme: standard/fields/sdts/theme.md
-              - Routine: standard/fields/sdts/routine.md
-          - Tempo & groove:
-              - BPM: standard/fields/id3/bpm.md
-              - Rhythmic Feel: standard/fields/sdts/rhythmic_feel.md
-              - Meter: standard/fields/sdts/meter.md
-              - Tempo Stability: standard/fields/sdts/tempo_stability.md
-          - Mood & energy:
-              - Mood: standard/fields/id3/mood.md
-              - Energy: standard/fields/sdts/energy.md
-              - Valence: standard/fields/sdts/valence.md
-              - Danceability: standard/fields/sdts/danceability.md
-          - Sound & ensemble:
-              - Genre: standard/fields/id3/genre.md
-              - Vocality: standard/fields/sdts/vocality.md
-              - Lead Vocal: standard/fields/sdts/lead_vocal.md
-              - Instrumentation: standard/fields/sdts/instrumentation.md
-              - Instrument-Led: standard/fields/sdts/instrument_led.md
-          - Recording character:
-              - Recording Context: standard/fields/sdts/recording_context.md
-              - Recording Quality Era: standard/fields/sdts/recording_quality_era.md
-              - Recording Origin: standard/fields/sdts/recording_origin.md
-              - Relation to Original: standard/fields/sdts/relation_to_original.md
-              - Original Title: standard/fields/sdts/original_title.md
-              - Matrix and Take: standard/fields/sdts/matrix_number.md
-              - AI Involvement: standard/fields/sdts/ai_involvement.md
-              - Lyric Language: standard/fields/id3/lyric_language.md
-              - Artist Country: standard/fields/sdts/artist_country.md
-          - Structure & cueing:
-              - Song Form: standard/fields/sdts/song_form.md
-              - Intro Duration: standard/fields/sdts/intro_duration.md
-              - Outro Duration: standard/fields/sdts/outro_duration.md
-              - Ending Type: standard/fields/sdts/ending_type.md
-              - Playback Start: standard/fields/sdts/playback_start.md
-              - Playback Stop: standard/fields/sdts/playback_stop.md
-              - Fade-in: standard/fields/sdts/fade_in_duration.md
-              - Fade-out: standard/fields/sdts/fade_out_duration.md
-              - Regions: standard/fields/sdts/regions.md
-          - Workflow & trust:
-              - Rating: standard/fields/id3/rating.md
-              - Confirmation gates: standard/fields/sdts/confirmation_gates.md
-              - SDTS schema version: standard/fields/sdts/sdts_version.md
-          - Standard ID3 frames:
-              - Title: standard/fields/id3/tit2.md
-              - Artist: standard/fields/id3/tpe1.md
-              - Album: standard/fields/id3/talb.md
-              - Album Artist: standard/fields/id3/tpe2.md
-              - Record Label: standard/fields/id3/tpub.md
-              - Composer: standard/fields/id3/tcom.md
-              - Lyricist: standard/fields/id3/text.md
-              - Comment: standard/fields/id3/comm.md
-              - Grouping: standard/fields/id3/tit1.md
-              - Original Artist: standard/fields/id3/tope.md
-              - Original Album: standard/fields/id3/toal.md
-              - Original Release Date: standard/fields/id3/tdor.md
-              - Source Link: standard/fields/id3/woas.md
-              - Involved People List: standard/fields/id3/tipl.md
-              - Musician Credits List: standard/fields/id3/tmcl.md
-      - Vocabulary: model/vocabulary/README.md
+  - Dances:
+      - model/vocabulary/dances/index.md
       - Typical tracks: model/typical-tracks.md
-      - A song through time: model/song-through-time.md
       - Social dancing and contests: model/social-and-contests.md
-      - Dances:
-          - model/vocabulary/dances/index.md
-          - Swing:
-              - model/vocabulary/dances/swing/index.md
-              - Lindy Hop: model/dances/lindy-hop.md
-              - Balboa: model/dances/balboa.md
-              - Slow Balboa: model/dances/slow-balboa.md
-              - Laminu: model/dances/laminu.md
-              - Collegiate Shag: model/dances/collegiate-shag.md
-              - St. Louis Shag: model/dances/st-louis-shag.md
-              - East Coast Swing: model/dances/east-coast-swing.md
-              - Boogie Woogie: model/dances/boogie-woogie.md
-              - Rockabilly Jive: model/dances/rockabilly-jive.md
-              - Solo Jazz: model/dances/solo-jazz.md
-              - Charleston: model/dances/charleston.md
-              - Tap Dance: model/dances/tap-dance.md
-              - Electro Swing: model/dances/electro-swing.md
-          - Blues:
-              - model/vocabulary/dances/blues/index.md
-              - Blues: model/dances/blues.md
-              - Slow Drag: model/dances/slow-drag.md
-              - Struttin': model/dances/struttin.md
-              - Savoy Walk: model/dances/savoy-walk.md
-              - Texas Shuffle: model/dances/texas-shuffle.md
-              - Chicago Triple: model/dances/chicago-triple.md
-              - Piedmont Triple: model/dances/piedmont-triple.md
-              - Funky Butt: model/dances/funky-butt.md
-          - Tango (Argentine):
-              - model/vocabulary/dances/tango/index.md
-              - Tango (Argentino): model/dances/tango-argentino.md
-              - Vals: model/dances/vals.md
-              - Milonga: model/dances/milonga.md
-              - Canyengue: model/dances/canyengue.md
-          - Ballroom (International):
-              - model/vocabulary/dances/ballroom/index.md
-              - Slow Waltz: model/dances/slow-waltz.md
-              - Tango (Intl): model/dances/tango-intl.md
-              - Viennese Waltz: model/dances/viennese-waltz.md
-              - Slow Foxtrot: model/dances/slow-foxtrot.md
-              - Quickstep: model/dances/quickstep.md
-              - Cha-Cha (Intl): model/dances/cha-cha-intl.md
-              - Samba (Intl): model/dances/samba-intl.md
-              - Rumba (Intl): model/dances/rumba-intl.md
-              - Paso Doble: model/dances/paso-doble.md
-              - Jive (Intl): model/dances/jive-intl.md
-          - Street Latin:
-              - model/vocabulary/dances/street-latin/index.md
-              - Salsa: model/dances/salsa.md
-              - Bachata: model/dances/bachata.md
-              - Merengue: model/dances/merengue.md
-              - Kizomba: model/dances/kizomba.md
-              - Zouk: model/dances/zouk.md
-              - Son Cubano: model/dances/son-cubano.md
-              - Cha-Cha-Cha: model/dances/cha-cha-cha.md
-              - Mambo: model/dances/mambo.md
-          - West Coast Swing: model/dances/west-coast-swing.md
-          - Carolina Shag: model/dances/carolina-shag.md
-          - Disco:
-              - model/vocabulary/dances/disco/index.md
-              - Hustle: model/dances/hustle.md
-              - Discofox: model/dances/discofox.md
-          - Early Social Dances:
-              - model/vocabulary/dances/early/index.md
-              - One-Step: model/dances/one-step.md
-              - Polka: model/dances/polka.md
-              - Fox Trot: model/dances/fox-trot.md
-          - Country Western:
-              - model/vocabulary/dances/country/index.md
-              - Country Two-Step: model/dances/country-two-step.md
-              - Triple Two-Step: model/dances/triple-two-step.md
-              - Country Waltz: model/dances/country-waltz.md
-              - Country Cha-Cha: model/dances/country-cha-cha.md
-              - Country Swing: model/dances/country-swing.md
-              - Nightclub Two-Step: model/dances/nightclub-two-step.md
-              - Line Dance: model/dances/line-dance.md
+      - Swing:
+          - model/vocabulary/dances/swing/index.md
+          - Lindy Hop: model/dances/lindy-hop.md
+          - Balboa: model/dances/balboa.md
+          - Slow Balboa: model/dances/slow-balboa.md
+          - Laminu: model/dances/laminu.md
+          - Collegiate Shag: model/dances/collegiate-shag.md
+          - St. Louis Shag: model/dances/st-louis-shag.md
+          - East Coast Swing: model/dances/east-coast-swing.md
+          - Boogie Woogie: model/dances/boogie-woogie.md
+          - Rockabilly Jive: model/dances/rockabilly-jive.md
+          - Solo Jazz: model/dances/solo-jazz.md
+          - Charleston: model/dances/charleston.md
+          - Tap Dance: model/dances/tap-dance.md
+          - Electro Swing: model/dances/electro-swing.md
+      - Blues:
+          - model/vocabulary/dances/blues/index.md
+          - Blues: model/dances/blues.md
+          - Slow Drag: model/dances/slow-drag.md
+          - Struttin': model/dances/struttin.md
+          - Savoy Walk: model/dances/savoy-walk.md
+          - Texas Shuffle: model/dances/texas-shuffle.md
+          - Chicago Triple: model/dances/chicago-triple.md
+          - Piedmont Triple: model/dances/piedmont-triple.md
+          - Funky Butt: model/dances/funky-butt.md
+      - Tango (Argentine):
+          - model/vocabulary/dances/tango/index.md
+          - Tango (Argentino): model/dances/tango-argentino.md
+          - Vals: model/dances/vals.md
+          - Milonga: model/dances/milonga.md
+          - Canyengue: model/dances/canyengue.md
+      - Ballroom (International):
+          - model/vocabulary/dances/ballroom/index.md
+          - Slow Waltz: model/dances/slow-waltz.md
+          - Tango (Intl): model/dances/tango-intl.md
+          - Viennese Waltz: model/dances/viennese-waltz.md
+          - Slow Foxtrot: model/dances/slow-foxtrot.md
+          - Quickstep: model/dances/quickstep.md
+          - Cha-Cha (Intl): model/dances/cha-cha-intl.md
+          - Samba (Intl): model/dances/samba-intl.md
+          - Rumba (Intl): model/dances/rumba-intl.md
+          - Paso Doble: model/dances/paso-doble.md
+          - Jive (Intl): model/dances/jive-intl.md
+      - Street Latin:
+          - model/vocabulary/dances/street-latin/index.md
+          - Salsa: model/dances/salsa.md
+          - Bachata: model/dances/bachata.md
+          - Merengue: model/dances/merengue.md
+          - Kizomba: model/dances/kizomba.md
+          - Zouk: model/dances/zouk.md
+          - Son Cubano: model/dances/son-cubano.md
+          - Cha-Cha-Cha: model/dances/cha-cha-cha.md
+          - Mambo: model/dances/mambo.md
+      - West Coast Swing: model/dances/west-coast-swing.md
+      - Carolina Shag: model/dances/carolina-shag.md
+      - Disco:
+          - model/vocabulary/dances/disco/index.md
+          - Hustle: model/dances/hustle.md
+          - Discofox: model/dances/discofox.md
+      - Early Social Dances:
+          - model/vocabulary/dances/early/index.md
+          - One-Step: model/dances/one-step.md
+          - Polka: model/dances/polka.md
+          - Fox Trot: model/dances/fox-trot.md
+      - Country Western:
+          - model/vocabulary/dances/country/index.md
+          - Country Two-Step: model/dances/country-two-step.md
+          - Triple Two-Step: model/dances/triple-two-step.md
+          - Country Waltz: model/dances/country-waltz.md
+          - Country Cha-Cha: model/dances/country-cha-cha.md
+          - Country Swing: model/dances/country-swing.md
+          - Nightclub Two-Step: model/dances/nightclub-two-step.md
+          - Line Dance: model/dances/line-dance.md
+  - Music:
+      - Genres:
+          - model/vocabulary/genre/index.md
+          - Swing: model/vocabulary/genre/swing.md
+          - Jazz: model/vocabulary/genre/jazz.md
+          - Blues: model/vocabulary/genre/blues.md
+          - R&B, soul & gospel: model/vocabulary/genre/rnb-soul-gospel.md
+          - Latin: model/vocabulary/genre/latin.md
+          - Country & folk: model/vocabulary/genre/country-folk.md
+          - Rock: model/vocabulary/genre/rock.md
+          - Pop & electronic: model/vocabulary/genre/pop-electronic.md
+          - World: model/vocabulary/genre/world.md
+          - Other: model/vocabulary/genre/other.md
       - Rhythmic feels:
           - model/vocabulary/rhythmic_feel/index.md
           - Swing:
@@ -254,21 +201,81 @@ nav:
               - Tango Marcato: model/feels/tango-marcato.md
               - Tango Síncopa: model/feels/tango-sincopa.md
               - Tango Vals: model/feels/tango-vals.md
-      - Musical dimensions:
-          - Musical character:
-              - Genre: model/vocabulary/genre.md
-              - Mood: model/vocabulary/mood.md
-          - Ensemble & voice:
-              - Vocality: model/vocabulary/vocality.md
-              - Lead vocal: model/vocabulary/lead_vocal.md
-              - Instrumentation: model/vocabulary/instrumentation.md
-              - Instrument: model/vocabulary/instrument.md
-          - Song form: model/vocabulary/song_form.md
-          - Recording metadata:
-              - Recording context: model/vocabulary/recording_context.md
-              - Recording quality era: model/vocabulary/recording_quality_era.md
-              - Credit role: model/vocabulary/credit_role.md
-          - Theme: model/vocabulary/theme.md
+      - Mood: model/vocabulary/mood.md
+      - Song form: model/vocabulary/song_form.md
+      - Instruments: model/vocabulary/instrument.md
+      - Line-ups: model/vocabulary/instrumentation.md
+      - How much is sung: model/vocabulary/vocality.md
+      - Who sings: model/vocabulary/lead_vocal.md
+      - Theme: model/vocabulary/theme.md
+      - Where it was recorded: model/vocabulary/recording_context.md
+      - Sound of the era: model/vocabulary/recording_quality_era.md
+      - A song through time: model/song-through-time.md
+  - Fields:
+      - standard/fields/README.md
+      - What the tags say: model/index.md
+      - "Which dance, and when":
+          - Dance: standard/fields/sdts/dance.md
+          - Theme: standard/fields/sdts/theme.md
+          - Routine: standard/fields/sdts/routine.md
+      - Tempo & groove:
+          - BPM: standard/fields/id3/bpm.md
+          - Rhythmic Feel: standard/fields/sdts/rhythmic_feel.md
+          - Meter: standard/fields/sdts/meter.md
+          - Tempo Stability: standard/fields/sdts/tempo_stability.md
+      - Mood & energy:
+          - Mood: standard/fields/id3/mood.md
+          - Energy: standard/fields/sdts/energy.md
+          - Valence: standard/fields/sdts/valence.md
+          - Danceability: standard/fields/sdts/danceability.md
+      - Sound & ensemble:
+          - Genre: standard/fields/id3/genre.md
+          - Vocality: standard/fields/sdts/vocality.md
+          - Lead Vocal: standard/fields/sdts/lead_vocal.md
+          - Instrumentation: standard/fields/sdts/instrumentation.md
+          - Instrument-Led: standard/fields/sdts/instrument_led.md
+      - Recording character:
+          - Recording Context: standard/fields/sdts/recording_context.md
+          - Recording Quality Era: standard/fields/sdts/recording_quality_era.md
+          - Recording Origin: standard/fields/sdts/recording_origin.md
+          - Relation to Original: standard/fields/sdts/relation_to_original.md
+          - Original Title: standard/fields/sdts/original_title.md
+          - Matrix and Take: standard/fields/sdts/matrix_number.md
+          - AI Involvement: standard/fields/sdts/ai_involvement.md
+          - Lyric Language: standard/fields/id3/lyric_language.md
+          - Artist Country: standard/fields/sdts/artist_country.md
+      - Structure & cueing:
+          - Song Form: standard/fields/sdts/song_form.md
+          - Intro Duration: standard/fields/sdts/intro_duration.md
+          - Outro Duration: standard/fields/sdts/outro_duration.md
+          - Ending Type: standard/fields/sdts/ending_type.md
+          - Playback Start: standard/fields/sdts/playback_start.md
+          - Playback Stop: standard/fields/sdts/playback_stop.md
+          - Fade-in: standard/fields/sdts/fade_in_duration.md
+          - Fade-out: standard/fields/sdts/fade_out_duration.md
+          - Regions: standard/fields/sdts/regions.md
+      - Workflow & trust:
+          - Rating: standard/fields/id3/rating.md
+          - Confirmation gates: standard/fields/sdts/confirmation_gates.md
+          - SDTS schema version: standard/fields/sdts/sdts_version.md
+      - Standard ID3 frames:
+          - Title: standard/fields/id3/tit2.md
+          - Artist: standard/fields/id3/tpe1.md
+          - Album: standard/fields/id3/talb.md
+          - Album Artist: standard/fields/id3/tpe2.md
+          - Record Label: standard/fields/id3/tpub.md
+          - Composer: standard/fields/id3/tcom.md
+          - Lyricist: standard/fields/id3/text.md
+          - Comment: standard/fields/id3/comm.md
+          - Grouping: standard/fields/id3/tit1.md
+          - Original Artist: standard/fields/id3/tope.md
+          - Original Album: standard/fields/id3/toal.md
+          - Original Release Date: standard/fields/id3/tdor.md
+          - Source Link: standard/fields/id3/woas.md
+          - Involved People List: standard/fields/id3/tipl.md
+          - Musician Credits List: standard/fields/id3/tmcl.md
+      - All values: model/vocabulary/README.md
+      - Credit roles: model/vocabulary/credit_role.md
   - Build with it:
       - Usage scenarios: standard/usage-scenarios.md
       - Sync strategy: sync/sync-strategy.md

@@ -47,8 +47,8 @@ American South
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span><span class="sdts-recipe__when">1890s to 1900s</span><br>People dance it all over Louisiana. The musician Charlie Love remembers couples who hang on to each other and move back and forth in one spot all night.</span>
-- **Add** <span>[Ragtime](../../model/vocabulary/genre.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.")<br>Love plays a "more raggy" music for the less fashionable people in town. It is one of their favorite dances.</span>
-- **Add** <span>[Blues](../../model/vocabulary/genre.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>In the juke joints, small bars of the South, people dance it to slow blues.</span>
+- **Add** <span>[Ragtime](../../model/vocabulary/genre/jazz.md#ragtime "Composed piano music with a syncopated right-hand melody over a steady march-like &#x27;oom-pah&#x27; bass, the pre-jazz parlour style of Scott Joplin.")<br>Love plays a "more raggy" music for the less fashionable people in town. It is one of their favorite dances.</span>
+- **Add** <span>[Blues](../../model/vocabulary/genre/blues.md#blues "The foundational African-American form born in the US South from work songs and spirituals, marked by the 12-bar structure, blue notes, and lyrics about real life.")<br>In the juke joints, small bars of the South, people dance it to slow blues.</span>
 - **Mix** <span><span class="sdts-recipe__when">1929</span><br>The Broadway play Harlem puts it on stage, and white critics are shocked.</span>
 - **Result** <span><span class="sdts-recipe__result">Slow Drag</span><br>A very close and slow couple dance, with dragging feet and moving hips.</span>
 
@@ -64,7 +64,7 @@ American South
 
 - **Tempo decides.** About 40 to 70 beats a minute. This is an estimate.
 - **Rhythm must fit too.** [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials."), [Compound Triplet](../../model/feels/compound-triplet.md "A slow rolling 12/8 feel where each of the 4 felt beats divides into three even 8ths, giving a long, swaying, smooth character (slow blues ballads, doo-wop, gospel).") or [Delta Shuffle](../../model/feels/delta-shuffle.md "A triplet shuffle in the Mississippi Delta acoustic-blues tradition, raw and often loosely metered around a droning slide or fingerpicked guitar (Son House, Robert Johnson lineage)."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Soul Blues](../../model/vocabulary/genre.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.").
+- **Genre helps.** [Delta Blues](../../model/vocabulary/genre/blues.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Soul Blues](../../model/vocabulary/genre/blues.md#soul-blues "A fusion of blues with gospel/soul vocals, more polished and melodic than raw Chicago Blues but deeper in the blues than general R&amp;B (Bobby &#x27;Blue&#x27; Bland, Z.Z.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -84,7 +84,7 @@ A recording that shows what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/XRJt1LFEPVI?start=0" title="Alberta Hunter: Chirpin&#x27; the Blues" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Alberta Hunter: Chirpin&#x27; the Blues**<br>The slow beat with soft accents leaves a long time between steps. Partners stay in close hold, let their feet drag and hardly travel across the floor.<br>[Classic Vaudeville Blues](../../model/vocabulary/genre.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.")</figcaption>
+<figcaption markdown="span">**Alberta Hunter: Chirpin&#x27; the Blues**<br>The slow beat with soft accents leaves a long time between steps. Partners stay in close hold, let their feet drag and hardly travel across the floor.<br>[Classic Vaudeville Blues](../../model/vocabulary/genre/blues.md#classic-vaudeville-blues "Stage blues from 1920s African-American vaudeville shows, powerhouse female vocalists (Bessie Smith, Ma Rainey) backed by a jazz band.") · [Slow Drag](../../model/feels/slow-drag.md "A very slow triplet/shuffle feel (roughly 40-75 BPM) with soft, held-back accents, the signature blues-dance feel for intimate slow socials.")</figcaption>
 </figure>
 </div>
 

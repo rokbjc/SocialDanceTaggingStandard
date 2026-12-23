@@ -33,7 +33,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Dances:** [Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.") · [Chicago Triple](../../model/dances/chicago-triple.md "A blues idiom created in Chicago to electric Chicago blues with a shuffle rhythm, built on a triple-step basic that dancers leave and return to, with stretch, compression and a swinging feel; suited to mid- and up-tempo tunes.")
 
-**Genres:** [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")
+**Genres:** [Chicago Blues](../../model/vocabulary/genre/blues.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")
 
 ## In the tag
 

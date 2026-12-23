@@ -66,7 +66,7 @@ New York and Cuba
 
 - **Tempo decides.** 160 to 220 beats a minute.
 - **Rhythm must fit too.** [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.").
+- **Genre helps.** [Salsa](../../model/vocabulary/genre/world.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -86,11 +86,11 @@ Recordings that show what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/EOWhqYD0ueM?start=0" title="Dimensión Latina: Llorarás" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Dimensión Latina: Llorarás**<br>Salsa dancers take three steps in every four beats, and the middle speed here leaves time to finish each turn. The clave, a repeating two-bar rhythm, holds the band and the dancers together.<br>[Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</figcaption>
+<figcaption markdown="span">**Dimensión Latina: Llorarás**<br>Salsa dancers take three steps in every four beats, and the middle speed here leaves time to finish each turn. The clave, a repeating two-bar rhythm, holds the band and the dancers together.<br>[Salsa](../../model/vocabulary/genre/world.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</figcaption>
 </figure>
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/7Ho86ggAVrY?start=0" title="Celia Cruz: La vida es un carnaval" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Celia Cruz: La vida es un carnaval**<br>At this speed the three steps and the short pause follow each other quickly, so dancers keep their steps small and turn without stopping. It is faster than "Llorarás", but still comfortable for social dancing.<br>[Salsa](../../model/vocabulary/genre.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</figcaption>
+<figcaption markdown="span">**Celia Cruz: La vida es un carnaval**<br>At this speed the three steps and the short pause follow each other quickly, so dancers keep their steps small and turn without stopping. It is faster than "Llorarás", but still comfortable for social dancing.<br>[Salsa](../../model/vocabulary/genre/world.md#salsa "Energetic Afro-Cuban dance music built on the clave, montuno piano and a full horn section, codified in 1970s New York.") · [Latin Clave](../../model/feels/latin-clave.md "An Afro-Cuban 5-note rhythmic pattern spanning a 2-bar cycle (son/rumba clave) that organizes the whole band, the foundation of son, salsa, mambo and Latin jazz.")</figcaption>
 </figure>
 </div>
 

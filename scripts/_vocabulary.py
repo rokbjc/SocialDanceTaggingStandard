@@ -5,11 +5,20 @@ import functools
 import html
 import pathlib
 import re
+import sys
 import unicodedata
+from typing import NamedTuple
 
 import yaml
 
 VOCAB = pathlib.Path(__file__).resolve().parent.parent / "data" / "vocabulary"
+GENRE_PAGES = VOCAB.parent / "genre-pages.yaml"
+
+
+class GenrePage(NamedTuple):
+    page: str
+    title: str
+    families: list[str]
 
 
 def load(rel: str) -> dict:
@@ -47,18 +56,35 @@ def value_groups(dimension: str) -> list[tuple[str, list[dict]]]:
     return [(label, values) for label, values in groups if values]
 
 
+@functools.cache
+def genre_pages() -> list[GenrePage]:
+    pages = [GenrePage(**entry) for entry in yaml.safe_load(GENRE_PAGES.read_text(encoding="utf-8"))]
+    listed = [family for page in pages for family in page.families]
+    used = {genre["family"] for genre in load("core/genre.yaml")["values"]}
+    if len(listed) != len(set(listed)) or set(listed) != used:
+        twice = {family for family in listed if listed.count(family) > 1}
+        sys.exit(f"{GENRE_PAGES.name}: unknown, missing or repeated: {', '.join(sorted(twice | (set(listed) ^ used)))}")
+    return pages
+
+
+def genre_page(genre: dict) -> GenrePage:
+    return next(page for page in genre_pages() if genre["family"] in page.families)
+
+
 def value_page(dimension: str, value: dict) -> str:
     """The place that explains a value, relative to docs/model/."""
     if dimension == "dances":
         return f"dances/{slug(value['canonical'])}.md"
     if dimension == "rhythmic_feel":
         return f"feels/{slug(value['canonical'])}.md"
+    if dimension == "genre":
+        return f"vocabulary/genre/{genre_page(value).page}.md#{slug(value['canonical'])}"
     return f"vocabulary/{dimension}.md#{slug(value['canonical'])}"
 
 
 def dimension_file(dimension: str) -> str:
     """The page of a dimension under vocabulary/. A menu section opens its page only when the file is an index."""
-    return f"{dimension}/index.md" if dimension in ("dances", "rhythmic_feel") else f"{dimension}.md"
+    return f"{dimension}/index.md" if dimension in ("dances", "genre", "rhythmic_feel") else f"{dimension}.md"
 
 
 def pack_file(pack: str) -> str:

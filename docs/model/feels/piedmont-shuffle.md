@@ -31,7 +31,7 @@ One bar (4 beats) is drawn. The thumb pattern fits into it twice, and the tune o
 
 **Usual tempo:** 80–140 beats per minute
 
-**Genres:** [Jug Band](../../model/vocabulary/genre.md#jug-band "A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments, ceramic jug as bass, washboard, kazoo, harmonica, banjo.") · [Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") · [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
+**Genres:** [Jug Band](../../model/vocabulary/genre/blues.md#jug-band "A 1920s-30s Memphis/Louisville folk-blues hybrid played on homemade instruments, ceramic jug as bass, washboard, kazoo, harmonica, banjo.") · [Piedmont Blues](../../model/vocabulary/genre/blues.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") · [Country Blues](../../model/vocabulary/genre/blues.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.")
 
 ## In the tag
 

@@ -34,7 +34,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Dances:** [Country Two-Step](../../model/dances/country-two-step.md "The national dance of the Texas dance hall: a couple travels counterclockwise in closed hold with quick, quick, slow, slow steps, the leader walking forward, with turns and wraps worked into the travel.")
 
-**Genres:** [Western Swing](../../model/vocabulary/genre.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Country](../../model/vocabulary/genre.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [String Band](../../model/vocabulary/genre.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.")
+**Genres:** [Western Swing](../../model/vocabulary/genre/swing.md#western-swing "A fusion of country and swing jazz born in 1930s Texas/Oklahoma dance halls (Bob Wills), with fiddle, steel guitar and jazz improvisation.") · [Country](../../model/vocabulary/genre/country-folk.md#country "American folk music with European roots (Irish/Scottish/English ballads) and African-American influence (blues, the African-derived banjo); first called &#x27;hillbilly&#x27; in the 1920s.") · [String Band](../../model/vocabulary/genre/country-folk.md#string-band "Early acoustic ensembles of fiddle, banjo and guitar playing old-time American dance and folk tunes.")
 
 ## In the tag
 

@@ -47,7 +47,7 @@ Memphis, Tennessee
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span><span class="sdts-recipe__outside">Beale Street bars</span><br>Dance teachers say that it comes from the clubs of Memphis and was danced in small bars on Beale Street.</span>
-- **Add** <span>[Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") <span class="sdts-recipe__when">1930s or 1940s to 1950s</span><br>People dance it to fast blues. A museum names the blues of the Mississippi Delta.</span>
+- **Add** <span>[Delta Blues](../../model/vocabulary/genre/blues.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") <span class="sdts-recipe__when">1930s or 1940s to 1950s</span><br>People dance it to fast blues. A museum names the blues of the Mississippi Delta.</span>
 - **Result** <span><span class="sdts-recipe__result">Struttin&#x27;</span><br>The partners lean towards each other, and each has room for their own fancy footwork.</span>
 
 </div>
@@ -60,18 +60,18 @@ Memphis, Tennessee
 
 - **Tempo is open.** This standard has no tempo for this dance yet.
 - **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
-- **Genre decides.** [Delta Blues](../../model/vocabulary/genre.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Country Blues](../../model/vocabulary/genre.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.").
+- **Genre decides.** [Delta Blues](../../model/vocabulary/genre/blues.md#delta-blues "The oldest, rawest blues form, a lone singer with acoustic (often slide) guitar from the Mississippi Delta, intimate and hypnotic.") or [Country Blues](../../model/vocabulary/genre/blues.md#country-blues "Early acoustic, rural blues played by a solo singer-guitarist in the pre-1940 South, the broad acoustic-blues family.").
 
 Recordings that show what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/uYntzGLiEWI?start=0" title="Jimmy Reed: Shame, Shame, Shame" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Jimmy Reed: Shame, Shame, Shame**<br>The beat is steady and quicker than in a slow blues, so the couple can take a small step on every beat. The guitar figure hardly changes, and dancers can stay with one footwork idea.<br>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Blues Shuffle](../../model/feels/blues-shuffle.md "The unmarked mid-tempo triplet shuffle with a backbeat that underpins most twelve-bar blues, the default blues-dance shuffle feel.")</figcaption>
+<figcaption markdown="span">**Jimmy Reed: Shame, Shame, Shame**<br>The beat is steady and quicker than in a slow blues, so the couple can take a small step on every beat. The guitar figure hardly changes, and dancers can stay with one footwork idea.<br>[Chicago Blues](../../model/vocabulary/genre/blues.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Blues Shuffle](../../model/feels/blues-shuffle.md "The unmarked mid-tempo triplet shuffle with a backbeat that underpins most twelve-bar blues, the default blues-dance shuffle feel.")</figcaption>
 </figure>
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/dmAcl9xjxrI?start=0" title="Memphis Minnie: Kissing in the Dark" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Memphis Minnie: Kissing in the Dark**<br>Guitar, piano and drums keep a firm beat for the small steps. The short answers between the sung lines leave room for footwork of one partner.<br>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Blues Shuffle](../../model/feels/blues-shuffle.md "The unmarked mid-tempo triplet shuffle with a backbeat that underpins most twelve-bar blues, the default blues-dance shuffle feel.")</figcaption>
+<figcaption markdown="span">**Memphis Minnie: Kissing in the Dark**<br>Guitar, piano and drums keep a firm beat for the small steps. The short answers between the sung lines leave room for footwork of one partner.<br>[Chicago Blues](../../model/vocabulary/genre/blues.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Blues Shuffle](../../model/feels/blues-shuffle.md "The unmarked mid-tempo triplet shuffle with a backbeat that underpins most twelve-bar blues, the default blues-dance shuffle feel.")</figcaption>
 </figure>
 </div>
 

@@ -32,7 +32,7 @@ Two bars are drawn, because the orange pattern takes 8 beats: three strokes in t
 
 **Usual tempo:** 100–160 beats per minute
 
-**Genres:** [Latin Jazz](../../model/vocabulary/genre.md#latin-jazz "The fusion of Afro-Cuban rhythms (clave, son, rumba) with jazz harmony and improvisation (Dizzy Gillespie with Chano Pozo, Machito).") · [Bossa Nova](../../model/vocabulary/genre.md#bossa-nova "A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, Antonio Carlos Jobim; &#x27;new trend&#x27; in Portuguese).") · [Latin](../../model/vocabulary/genre.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
+**Genres:** [Latin Jazz](../../model/vocabulary/genre/latin.md#latin-jazz "The fusion of Afro-Cuban rhythms (clave, son, rumba) with jazz harmony and improvisation (Dizzy Gillespie with Chano Pozo, Machito).") · [Bossa Nova](../../model/vocabulary/genre/latin.md#bossa-nova "A Brazilian genre fusing cool-jazz harmony with samba rhythm (João Gilberto, Antonio Carlos Jobim; &#x27;new trend&#x27; in Portuguese).") · [Latin](../../model/vocabulary/genre/world.md#latin "A broad marker for Latin American popular and dance music, salsa, mambo, cha-cha, merengue and related Afro-Caribbean styles.")
 
 ## In the tag
 

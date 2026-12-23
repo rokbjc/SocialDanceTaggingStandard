@@ -15,6 +15,9 @@ All notable changes are documented here. Format follows
   It also counts moves in a graph, played rhythms and clicks on a video.
 
 ### Changed
+- The menu has the parts Dances, Music and Fields, and every kind of music value stands directly under Music.
+- The genres have ten pages, one for each group, and an index by name and by dance (`data/genre-pages.yaml`). Old links to a
+  genre still work.
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
   page does. The descriptions are closed until the reader selects a name.
 - The page of a dance without a video asks dancers to suggest one, and "Help us get it right" says what a good video shows.

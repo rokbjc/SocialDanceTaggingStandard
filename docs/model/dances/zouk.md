@@ -66,7 +66,7 @@ Brazil
 
 - **Tempo decides.** 70 to 100 beats a minute.
 - **Rhythm must fit too.** [Zouk-Lambada](../../model/feels/zouk-lambada.md "A Brazilian-zouk 4/4 with a slow, syncopated tum-tchi-tchi spread across the bar for flowing body-wave movement."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Brazilian Zouk](../../model/vocabulary/genre.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27;, with the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.").
+- **Genre helps.** [Brazilian Zouk](../../model/vocabulary/genre/world.md#brazilian-zouk "The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav&#x27;, with the body-wave &quot;tum-tchi-tchi&quot; groove dancers ride today.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
