@@ -107,8 +107,10 @@ A new dance pack is a directory `data/vocabulary/packs/<name>/` listed in `manif
   `dotnet/src/SocialDanceTaggingStandard.MediaMonkey` (LIB-F-10).
 - A change of the public API is recorded in the project's `PublicAPI.Unshipped.txt` (a removed member as
   `*REMOVED*<line>`); a release moves the lines to `PublicAPI.Shipped.txt`.
-- A breaking API change in the `dotnet/src` projects breaks downstream consumers that build them from
-  source. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
+- A path that the code opens, reads or writes is a `FileInfo` or `DirectoryInfo` in the public API, not a `string`. A path
+  pattern that is only parsed (`PathIngest`, `PathParser`) stays a `string`: `FileInfo` would resolve it against the
+  current directory.
+- Consumers use the published packages, so a breaking API change reaches them with the next release. Concurrent builds of one checkout share `bin/` and `obj/` unless they pass
   `-p:SdtsArtifactsPath=<dir>` (`dotnet/Directory.Build.props`).
 - The root `.editorconfig` is the shared editor configuration; `dotnet/.editorconfig` adds analyzer
   severities for `dotnet/`.
