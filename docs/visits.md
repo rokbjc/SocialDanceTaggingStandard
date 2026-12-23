@@ -10,6 +10,7 @@ Cloudflare.
 - your country, region and city, worked out from your IP address
 - your browser, system, type of device, screen size and language
 - which tag you move to, or open, in a graph
+- which rhythm you play, and which YouTube video you click
 
 To tell one visitor from another, our server makes a mark from your IP address and your browser. The mark changes every month.
 The IP address itself is not in the statistics.
@@ -20,6 +21,8 @@ The IP address itself is not in the statistics.
 - keep the words you search for on this site
 - record your screen, your mouse or what you type
 - show advertising, use the statistics for it, or give them to anyone
+
+The videos come from YouTube. When you play one, YouTube has its own rules about your data.
 
 ## You do not want to be counted?
 

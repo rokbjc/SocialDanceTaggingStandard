@@ -14,9 +14,8 @@
   const UNLIKE_HELP = ' The sign ≠ marks a similar rhythm that is not the same.';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Umami is absent when the reader or an ad blocker turned it off.
   function report(event, from, to) {
-    if (window.umami) window.umami.track(event, { from: from.id, to: to.id });
+    if (window.sdtsCount) window.sdtsCount(event, { from: from.id, to: to.id });
   }
 
   let request = null;
