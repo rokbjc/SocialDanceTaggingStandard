@@ -20,6 +20,17 @@ public sealed class NewDanceResolutionTests
     public void Resolve_FindsTheDance(string pack, string token, string canonical) =>
         Assert.Equal(canonical, Vocab.Packs[new PackId(pack)].Dances.Resolve(token)?.Canonical);
 
+    [Theory]
+    [InlineData("Two-Step")]
+    [InlineData("Two Step")]
+    public void Resolve_BareTwoStep_IsOneDanceAcrossAllPacks_AndStaysARhythm(string token)
+    {
+        var dances = Vocab.Packs.Values.Select(pack => pack.Dances.Resolve(token)?.Canonical).OfType<string>();
+
+        Assert.Equal(["Country Two-Step"], dances);
+        Assert.Equal("Two-step", Vocab.Core[new DimensionId("rhythmic_feel")].Resolve(token)?.Canonical);
+    }
+
     [Fact]
     public void LineDance_HasNoTempoBand_AndCountryDancesSitUnderTheGroup()
     {
