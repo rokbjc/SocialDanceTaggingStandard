@@ -6,6 +6,11 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Changed
+- The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
+  page does. The descriptions are closed until the reader selects a name.
+- The page of a dance without a video asks dancers to suggest one, and "Help us get it right" says what a good video shows.
+
 ## [0.6.0-beta.1] - 2026-12-23
 
 ### Added

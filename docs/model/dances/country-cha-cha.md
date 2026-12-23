@@ -14,6 +14,8 @@ A slow, playful cha-cha danced to country songs. Couples take a small triple ste
 </div>
 </div>
 
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Country+Cha-Cha%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">

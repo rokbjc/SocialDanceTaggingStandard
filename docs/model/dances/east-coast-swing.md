@@ -12,6 +12,8 @@ An easy American swing dance and a common first dance for beginners. The couple 
 </div>
 </div>
 
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=East+Coast+Swing%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">

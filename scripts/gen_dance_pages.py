@@ -66,6 +66,21 @@ def video_frame(video: dict, kind: str) -> list[str]:
             "</figure>"]
 
 
+@functools.cache
+def comment_form() -> str:
+    """The address of the comment form, from the settings of the site."""
+    settings = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    if not (found := re.search(r"^  comment_form: (\S+\{page\})$", settings, re.MULTILINE)):
+        sys.exit("mkdocs.yml: extra.comment_form with {page} is missing")
+    return found[1]
+
+
+def video_wanted(dance: str) -> list[str]:
+    form = comment_form().replace("{page}", quote_plus(f"{dance}: video"))
+    return [f"**No video yet.** Do you dance it? [Suggest one]({form}) that shows it on a social dance floor. "
+            f"[What we look for]({DOCS_ROOT}contribute.md#a-video-for-a-dance)", ""]
+
+
 def tempo_chart(dance: dict, compared: list[dict]) -> list[str]:
     """The tempo band of the dance above the bands of the dances it is compared with."""
     low, high = TEMPO_SCALE
@@ -160,6 +175,8 @@ def overview_and_listening(entry: dict, overview: list[str]) -> list[str]:
         sys.exit(f"{DANCE_PAGES.name}: {entry['dance']} has unknown videos: {', '.join(sorted(unknown))}")
     frames = [line for kind in VIDEO_KINDS if kind in videos for line in video_frame(videos[kind], kind)]
     out = ['<div class="sdts-videos" markdown="1">', *overview, *frames, "</div>", ""]
+    if not frames:
+        out += video_wanted(entry["dance"])
     out += ["## What to listen for", "", '<div class="grid cards" markdown="1">', ""]
     for point in entry["listen"]:
         require(point, {"hear", "dance"}, f"a listening point of {entry['dance']}")

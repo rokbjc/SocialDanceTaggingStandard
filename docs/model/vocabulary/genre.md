@@ -201,7 +201,7 @@ Genres that belong to no dance scene, ordered by family.
 
 ## Descriptions
 
-Select a genre to open it.
+Select a name to open it.
 
 <details class="sdts-term" markdown="1">
 <summary markdown="0"><h3 id="adult-contemporary">💕 Adult Contemporary</h3></summary>
@@ -284,7 +284,7 @@ family: [latin](#fam-latin) · era: 1960– · dance: [high](#ax-dance_relevance
 
 Dominican guitar-based dance music descended from bolero and son, defined by a lead requinto guitar playing high, arpeggiated melodic licks over rhythm guitar, bass, bongó and the scraping güira; long looked down on, and later also called "música de amargue", before Juan Luis Guerra and later Aventura/Romeo Santos carried it worldwide. Its four-beat cycle ends on a syncopated hip-accent ("pop") on the fourth count that the partner dance mirrors with a tap. A core street-latin social-floor genre, often shared on salsa social floors and ranging from traditional acoustic to modern sensual and urban bachata.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -458,7 +458,7 @@ family: [latin](#fam-latin) · era: 1885– · dance: [high](#ax-dance_relevance
 
 A slow, romantic Latin-American ballad born in late-19th-century Santiago de Cuba and spread across the Hispanic world by the guitar trios romanticos and orchestral crooners. Set in 4/4 over a syncopated cinquillo-derived pulse, it foregrounds a lush, sentimental melody and lyrics of love and longing, sung over guitars or a string-and-rhythm orchestra at a languid tempo. As a slow Cuban partner-dance music it underlies the bolero social dance and the codified International and American ballroom Rumba.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -526,7 +526,7 @@ family: [world](#fam-world) · era: 1980– · dance: [high](#ax-dance_relevance
 
 The music of the Brazilian Zouk floor: a slow, syncopated 4/4 in the zouk lineage, descended from the Antillean zouk of Kassav', with the body-wave "tum-tchi-tchi" groove dancers ride today. Its half-time backbeat and floating, melodic phrasing invite long flowing body movement, head rolls and elastic lead-follow connection rather than quick footwork, and modern floors stretch it across zouk-pop and slowed-down R&B and pop remixes at the same tempo.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -604,7 +604,7 @@ family: [latin](#fam-latin) · era: 1953– · dance: [high](#ax-dance_relevance
 
 A Cuban dance-music genre created by violinist Enrique Jorrín in the early 1950s as a slower, squarer offshoot of danzón-mambo, played by charanga ensembles (flute, strings, piano, güiro, timbales). Its name is often said to copy the sound of the shuffled triple-step the dancers land on the 4-and-1, marked by the güiro and a strong on-beat pulse. It anchors social Cuban/casino floors and is also a codified International Latin ballroom dance.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1428,7 +1428,7 @@ family: [world](#fam-world) · era: 1984– · dance: [high](#ax-dance_relevance
 
 An Angolan popular genre with smooth electronic production, sung mostly in Portuguese. It rides a slow, grounded 4/4 around 80-110 BPM with a soft, romantic groove built for the close-embrace partner dance of the same name. Its steady, unhurried pulse and warm synth-and-bass texture make it a central pillar of the street-latin social floor.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1503,7 +1503,7 @@ family: [latin](#fam-latin) · era: 1940– · dance: [high](#ax-dance_relevance
 
 Fast, brass-driven Cuban big-band dance music that grew out of the danzón-mambo of the late 1930s and exploded into the orchestral mambo craze of the late 1940s-50s (Pérez Prado, and the New York Afro-Cuban bands of Machito and Tito Puente). It locks a horn-section riff and montuno piano vamp over the clave and a tumbao bass, with punchy syncopated brass accents and call-and-response between sections driving the floor. As the dance that established the "on 2" break-step timing, it is the direct forerunner of New York salsa and a foundational genre of the mambo/salsa floor.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1538,7 +1538,7 @@ family: [latin](#fam-latin) · era: 1850– · dance: [high](#ax-dance_relevance
 
 The national dance music of the Dominican Republic, a fast, driving 2/4 march built on the tambora drum and the scraping güira, led first by string instruments, then by the accordion (perico ripiao), and later expanded into horn-driven orquesta and big-band merengue. It carries an even, relentless two-step pulse with marcado bass and saxophone jaleo riffs, made for the simplest and most accessible of the Latin social dances. A floor staple across street-latin nights, played in sets alongside salsa and bachata.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1584,7 +1584,7 @@ family: [regional](#fam-regional) · era: 1930– · dance: [high](#ax-dance_rel
 
 The fast, playful member of the Rioplatense tango family, built on the syncopated habanera bass cell in a brisk 2/4, earthier and more rhythmic than tango, with a teasing, ground-hugging bounce (Sebastián Piana, Francisco Canaro, Aníbal Troilo). Its double-time subdivision invites the traspié contratiempo double-steps that define the dance, and it shares the Golden-Age orquesta sound with its tango sibling. Note: "milonga" also names the tango social event itself; here it denotes the music/dance genre.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1769,7 +1769,7 @@ family: [regional](#fam-regional) · era: 1920– · dance: [high](#ax-dance_rel
 
 A dramatic Spanish two-step march in brisk 2/4, rooted in military and bullfight band music and evoking the matador's cape-and-charge in the arena (the near-universal competition tune is "España Cañí"). Built on a steady on-beat march cadence with flamenco-tinged melodies, brass fanfares, and theatrical accents and halts that cue the dancers' poses.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -1971,7 +1971,7 @@ family: [latin](#fam-latin) · era: 1880– · dance: [medium](#ax-dance_relevan
 
 Secular Afro-Cuban folkloric music from the dockside solares of Havana and Matanzas, built entirely on layered congas/cajón, claves, palitos and call-and-response vocals with no melodic instruments. Its three sub-forms drive distinct dances: the flirtatious couple guaguancó, the slow elder yambú, and the acrobatic solo male columbia. Danced socially in rumba gatherings and as the percussive root feeding casino/Afro-Cuban movement.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -2021,7 +2021,7 @@ family: [latin](#fam-latin) · era: 1916– · dance: [high](#ax-dance_relevance
 
 Brazil's signature Afro-Brazilian dance music, born in early-20th-century Rio de Janeiro and inseparable from Carnival, built on a fast 2/4 pulse driven by a surdo-and-tamborim percussion battery with a strong "two" and busy sixteenth-note syncopation. The buoyant, bouncing groove carries social samba no pé and partnered samba de gafieira on the street-latin floor and underpins the codified International Latin ballroom samba. Vocal and pandeiro-led variants (pagode, partido alto) and the percussion-only batucada all share its swinging, springy momentum.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -2086,7 +2086,7 @@ family: [latin](#fam-latin) · era: 1900– · dance: [high](#ax-dance_relevance
 
 The foundational Afro-Cuban genre from eastern Cuba's Oriente, built on the son clave, the tres guitar's syncopated guajeo, and a two-part form that opens with a sung verse and breaks into an open call-and-response montuno over anticipated tumbao bass and bongó/clave percussion (Trío Matamoros, Sexteto Habanero, Arsenio Rodríguez, later Buena Vista Social Club). It is a main root of mambo and salsa, and it remains a living social-floor music in the casino/salsa world, danced grounded on the contratiempo.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|
@@ -2419,7 +2419,7 @@ family: [regional](#fam-regional) · era: 1900– · dance: [high](#ax-dance_rel
 
 The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1. It is one of the three core tanda types spun at every milonga, ranging from lyrical Fresedo/De Angelis valses to fast, driving D'Arienzo/Biagi readings. Dancers cross-step and turn on the accented beats, gliding around the bar rather than marking each beat.
 
-**Distinguishing trait**, 
+**Distinguishing trait:**
 
 | vs | how it differs |
 |---|---|

@@ -14,6 +14,8 @@ A fast waltz for couples. They turn almost without a break while they travel aro
 </div>
 </div>
 
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Viennese+Waltz%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">

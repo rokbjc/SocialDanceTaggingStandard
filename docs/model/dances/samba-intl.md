@@ -14,6 +14,8 @@ Couples travel around the floor, and a soft bend and stretch of the knees gives 
 </div>
 </div>
 
+**No video yet.** Do you dance it? [Suggest one](https://github.com/rokbjc/SocialDanceTaggingStandard/issues/new?template=comment.yml&page=Samba+%28Intl%29%3A+video) that shows it on a social dance floor. [What we look for](../../contribute.md#a-video-for-a-dance)
+
 ## What to listen for
 
 <div class="grid cards" markdown="1">
