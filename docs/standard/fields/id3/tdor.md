@@ -2,7 +2,7 @@
 
 `ID3 standard frame` · Standard music frames · origin: **ID3 standard**
 
-> Set on reissues / remasters / covers so the original date survives.
+> Set on reissues and remasters so the first date survives.
 
 | | |
 |---|---|
@@ -10,9 +10,9 @@
 | **Concept** | Original Release Date |
 | **Origin** | ID3 standard (pass-through; SDTS does not redefine it) |
 
-The ORIGINAL release date of the work (ID3v2.4; v2.3 used TORY, year-only). Distinct from TDRC, which is THIS release's date.
+The date on which THIS RECORDING was first released (ID3v2.4; v2.3 used TORY, year-only). Distinct from TDRC, which is THIS release's date. For a cover it is the first release of the cover: the year of the original is read from the original.
 
-**When to use.** Set on reissues / remasters / covers so the original date survives. Feeds the 'is this period-original?' judgement (see recording_origin). A full date or a bare year both work.
+**When to use.** Set on reissues and remasters so the first date survives. Feeds the 'is this period-original?' judgement (see recording_origin). A full date or a bare year both work.
 
 **Examples (valid).** `1938` · `1938-08-16`
 

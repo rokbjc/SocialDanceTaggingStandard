@@ -62,8 +62,12 @@ public static class SdtsFrames
     public static readonly Id3UserTextDescription Danceability = new("SDTS_DANCEABILITY");
     /// <summary><c>TXXX:SDTS_RECORDING_ORIGIN</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.RecordingOrigin"/> field (Recording Origin).</summary>
     public static readonly Id3UserTextDescription RecordingOrigin = new("SDTS_RECORDING_ORIGIN");
+    /// <summary><c>TXXX:SDTS_RELATION_TO_ORIGINAL</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.RelationToOriginal"/> field (Relation to Original).</summary>
+    public static readonly Id3UserTextDescription RelationToOriginal = new("SDTS_RELATION_TO_ORIGINAL");
     /// <summary><c>TXXX:SDTS_ORIGINAL_TITLE</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalTitle"/> field (Original Title).</summary>
     public static readonly Id3UserTextDescription OriginalTitle = new("SDTS_ORIGINAL_TITLE");
+    /// <summary><c>TXXX:SDTS_MATRIX_NUMBER</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.MatrixNumber"/> field (Matrix and Take).</summary>
+    public static readonly Id3UserTextDescription MatrixNumber = new("SDTS_MATRIX_NUMBER");
     /// <summary><c>TXXX:SDTS_ARTIST_COUNTRY</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.ArtistCountry"/> field (Artist Country).</summary>
     public static readonly Id3UserTextDescription ArtistCountry = new("SDTS_ARTIST_COUNTRY");
     /// <summary><c>TXXX:SDTS_REGIONS</c>, the portable SDTS home for the <see cref="SocialDanceTaggingStandard.FieldIds.Regions"/> field (Regions).</summary>

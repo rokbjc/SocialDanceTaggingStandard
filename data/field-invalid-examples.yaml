@@ -137,19 +137,27 @@ danceability:
   - "`danceable`: it's a number, not a word"
   - "a high number for a floor-filler full of breaks: danceability rates how predictable the beat and phrase are; floor pull is `rating`"
 # --- Proposed: content & provenance ---
+relation_to_original:
+  - "`tribute`: an imitation of the original is a `cover` too"
+  - "`original` because the recording is old: a cover from 1936 is a `cover`"
+  - "`re-recording` when a band records its own cover again: the work is still somebody else's, so `cover`"
+  - "another value for a new release: a CD of an old cover stays a `cover`"
+matrix_number:
+  - "`Columbia 2926-D`: the catalogue number names the release"
+  - "`take 2`: the take alone names no recording"
 original_title:
   - "the same string as TIT2: leave it EMPTY when this recording IS the work; a consumer falls back to TIT2"
   - "`Stormy Monday (T-Bone Walker)`: the performer goes in TOPE, not in the title"
   - "`Call It Stormy Monday (cover)`: no decorations; the work's title only"
   - "the original ALBUM: that is TOAL, a different frame and a different fact"
-  - "filling it on an original-era recording, like TOPE, it stays empty unless this performs someone else's work"
+  - "filling it on the original recording of the work: like TOPE, it stays empty unless this performs someone else's work"
 lyric_language:
   - "`English` or `en`: use the ISO 639-2 code `eng`"
   - "`eng, fra`: wrong delimiter; `eng; fra`"
   - "`eng` on an instrumental: use `zxx` (and it must agree with Vocality=Instrumental)"
 recording_origin:
   - "`original`: use the canonical `period-original`"
-  - "`period-original; reissue`: single-valued"
+  - "`reissue`: a re-release is the same recording; TDRC and TDOR show it"
   - "`Digital Era`: that's recording_quality_era, a different axis"
 artist_country:
   - "`France` or `French`: use the ISO code `FR`"
@@ -172,7 +180,7 @@ tit1:
   - "treating it as a portable SDTS field: it's a frozen pass-through"
   - "inventing new tokens: the vocabulary is catalog-owned (`workflow_tags`)"
 tope:
-  - "mirroring TPE1 on an original-era recording: leave TOPE empty unless it's a cover/tribute"
+  - "mirroring TPE1 on the original recording of the work: leave TOPE empty unless it's a cover"
   - "the composer: TOPE is the original PERFORMER (composer is TCOM)"
 toal:
   - "this reissue's album: that's TALB; TOAL is the ORIGINAL album"

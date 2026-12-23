@@ -1,1 +1,12 @@
 #nullable enable
+SocialDanceTaggingStandard.Containers.SdtsRecord.MatrixNumber.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.MatrixNumber.set -> void
+SocialDanceTaggingStandard.Containers.SdtsRecord.RelationToOriginal.get -> string?
+SocialDanceTaggingStandard.Containers.SdtsRecord.RelationToOriginal.set -> void
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.MatrixNumber -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.Containers.SdtsKeys.RelationToOriginal -> SocialDanceTaggingStandard.TagKey
+static readonly SocialDanceTaggingStandard.FieldIds.MatrixNumber -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.MusicbrainzWorkId -> SocialDanceTaggingStandard.FieldId
+static readonly SocialDanceTaggingStandard.FieldIds.RelationToOriginal -> SocialDanceTaggingStandard.FieldId
+*REMOVED*const SocialDanceTaggingStandard.SdtsStandard.Version = "0.3.0-draft" -> string!
+const SocialDanceTaggingStandard.SdtsStandard.Version = "0.4.0-draft" -> string!

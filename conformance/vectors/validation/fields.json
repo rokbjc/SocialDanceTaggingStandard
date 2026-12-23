@@ -1,5 +1,5 @@
 {
-  "suite_version": "0.3.0-draft",
+  "suite_version": "0.4.0-draft",
   "doc": "../../README.md",
   "fields": {
     "bpm": {
@@ -453,8 +453,7 @@
         "cardinality": "single",
         "values": [
           "period-original",
-          "faithful-revival",
-          "reissue"
+          "faithful-revival"
         ]
       },
       "cases": [
@@ -469,12 +468,50 @@
           "error": null
         },
         {
+          "value": "original",
+          "valid": false,
+          "error": "not_in_enum"
+        },
+        {
           "value": "reissue",
+          "valid": false,
+          "error": "not_in_enum"
+        }
+      ]
+    },
+    "relation_to_original": {
+      "constraints": {
+        "type": "enum",
+        "cardinality": "single",
+        "values": [
+          "original",
+          "re-recording",
+          "cover"
+        ]
+      },
+      "cases": [
+        {
+          "value": "original",
           "valid": true,
           "error": null
         },
         {
-          "value": "original",
+          "value": "re-recording",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "cover",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "tribute",
+          "valid": false,
+          "error": "not_in_enum"
+        },
+        {
+          "value": "canonical",
           "valid": false,
           "error": "not_in_enum"
         }
@@ -522,6 +559,24 @@
         },
         {
           "value": "Sing Sing Sing",
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    "matrix_number": {
+      "constraints": {
+        "type": "string",
+        "cardinality": "single"
+      },
+      "cases": [
+        {
+          "value": "W 152740-2",
+          "valid": true,
+          "error": null
+        },
+        {
+          "value": "W 152740",
           "valid": true,
           "error": null
         }

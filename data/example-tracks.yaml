@@ -32,6 +32,7 @@ featured:
     recording_context: Studio
     recording_quality_era: Electrical Mono
     recording_origin: original of its time
+    relation_to_original: original
     lyric_language: no words
     artist_country: United States
     intro_duration: 6 seconds
@@ -42,7 +43,7 @@ featured:
     fade_out_duration: 2 seconds
     rating: "★★★★★"
   # Fields that say nothing to a reader here; a new field goes into one of the two lists.
-  left_out: [lead_vocal, theme, routine, original_title, fade_in_duration, regions, confirmation_gates, sdts_version]
+  left_out: [lead_vocal, theme, routine, original_title, matrix_number, fade_in_duration, regions, confirmation_gates, sdts_version]
   # `form`: the letters of the 8-bar sections; `loudness`: half the height of the drawn wave.
   sections:
   - {name: Intro, detail: piano, bars: 4, loudness: 14}

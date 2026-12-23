@@ -28,7 +28,7 @@ Every tag has one of three origins: a plain **standard ID3** frame, an **SDTS-de
 
 `genre` → `TCON`, `mood` → `TMOO` (v2.4-only; a bare `TXXX:MOOD` would shadow it), `bpm` → `TBPM` (integer; set it to the danced pulse if the detector mis-locks on a subdivision), `rating` → `POPM` (owner `no@email`; 0-10 half-stars, 0 = unrated), `lyric_language` → align with `TLAN` (ISO 639-2, do **not** mint `SDTS_LYRIC_LANGUAGE`). Title / Artist / Album / Comment are written as-is.
 
-`TIT1` (Grouping) is the catalog `workflow_tags` bag: **not a portable SDTS field**. It is being decomposed: intrinsic bits migrate (Medley → `song_form`, Cover/Tribute → `recording_origin`, recording-meta → quality flags) pending catalog ratification; Canonical/Duplicate and personal/triage markers stay non-portable.
+`TIT1` (Grouping) is the catalog `workflow_tags` bag: **not a portable SDTS field**. It is being decomposed: intrinsic bits migrate (Medley → `song_form`, Canonical/Cover/Tribute → `relation_to_original`, recording-meta → quality flags) pending catalog ratification; Canonical/Duplicate and personal/triage markers stay non-portable.
 
 ### SDTS-defined: reused MediaMonkey slots → portable `TXXX:SDTS_*`
 

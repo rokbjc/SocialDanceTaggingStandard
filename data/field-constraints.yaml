@@ -45,13 +45,17 @@ ending_type:     { type: enum, cardinality: single,
                    values: [definitive, fade, cold-stop],
                    bad_examples: [ { value: "fade-out", error: not_in_enum }, { value: "big-finish", error: not_in_enum } ] }
 recording_origin: { type: enum, cardinality: single,
-                    values: [period-original, faithful-revival, reissue],
-                    bad_examples: [ { value: "original", error: not_in_enum } ] }
+                    values: [period-original, faithful-revival],
+                    bad_examples: [ { value: "original", error: not_in_enum }, { value: "reissue", error: not_in_enum } ] }
+relation_to_original: { type: enum, cardinality: single,
+                        values: [original, re-recording, cover],
+                        bad_examples: [ { value: "tribute", error: not_in_enum }, { value: "canonical", error: not_in_enum } ] }
 
 # --- patterned strings ---
 sdts_version:  { type: string, cardinality: single, pattern: "\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?",
                  bad_examples: [ { value: "v1", error: no_match }, { value: "1.0", error: no_match } ] }
 original_title: { type: string, cardinality: single }   # free text: a work title, no pattern to check
+matrix_number:  { type: string, cardinality: single }   # free text: every record company wrote its numbers its own way
 lyric_language: { type: string, cardinality: multi, delimiter: "; ", pattern: "[a-z]{3}",
                   bad_examples: [ { value: "English", error: no_match }, { value: "en", error: no_match } ] }
 confirmation_gates: { type: composite, cardinality: multi, delimiter: "; ",

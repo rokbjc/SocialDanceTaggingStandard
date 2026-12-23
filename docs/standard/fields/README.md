@@ -56,8 +56,10 @@ Generated from [`data/fields.yaml`](https://github.com/rokbjc/SocialDanceTagging
 |---|---|---|
 | [Recording Context](sdts/recording_context.md) `recording_context` | `TXXX:SDTS_RECORDING_CONTEXT` | Avoid dropping a talky live/applause track where you need a tight transition; choose studio vs live deliberately. |
 | [Recording Quality Era](sdts/recording_quality_era.md) `recording_quality_era` | `TXXX:SDTS_RECORDING_QUALITY_ERA` | Rank duplicate versions and judge whether a lo-fi acoustic-era recording suits the room and PA. |
-| [Recording Origin](sdts/recording_origin.md) `recording_origin` | `TXXX:SDTS_RECORDING_ORIGIN` | Choose period-original vs revival/cover vs reissue, Herrang wants vintage, a modern crowd may prefer a clean revival. · _proposed_ |
-| [Original Title](sdts/original_title.md) `original_title` | `TXXX:SDTS_ORIGINAL_TITLE` | Group performances of one work, pull every version of 'Stormy Monday', or avoid programming the same work twice in a set. · _proposed_ |
+| [Recording Origin](sdts/recording_origin.md) `recording_origin` | `TXXX:SDTS_RECORDING_ORIGIN` | Choose period originals or modern revivals: Herräng wants vintage, a modern crowd may prefer a clean revival. · _proposed_ |
+| [Relation to Original](sdts/relation_to_original.md) `relation_to_original` | `TXXX:SDTS_RELATION_TO_ORIGINAL` | Find the original of a song, play a cover beside it, or avoid the same song twice in one night. |
+| [Original Title](sdts/original_title.md) `original_title` | `TXXX:SDTS_ORIGINAL_TITLE` | Group performances of one work, pull every version of 'Stormy Monday', or avoid programming the same work twice in a set. |
+| [Matrix and Take](sdts/matrix_number.md) `matrix_number` | `TXXX:SDTS_MATRIX_NUMBER` | Tell an alternate take from a second copy of the same recording. |
 | [Lyric Language](id3/lyric_language.md) `lyric_language` | `TLAN` | Filter by sung language for language-specific rooms or sing-along sets. · _proposed_ |
 | [Artist Country](sdts/artist_country.md) `artist_country` | `TXXX:SDTS_ARTIST_COUNTRY` | Pull a country / region set, 'only French', 'US-only', for geographic theming. |
 

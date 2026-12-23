@@ -6,11 +6,24 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Added
+- The field `relation_to_original` (`SDTS_RELATION_TO_ORIGINAL`): original, re-recording or cover.
+- The field `matrix_number` (`SDTS_MATRIX_NUMBER`): the matrix number of a 78 rpm side, with the take.
+- The standard-library field `musicbrainz_work_id`, under the names that Picard uses.
+- The page "A song through time" shows how these fields change when a song is covered, recorded again or released again.
+
+### Removed
+- The value `reissue` of the proposed field `recording_origin`: the release year beside the original release date shows it.
+
 ### Fixed
 - The documentation site knows its own address (`site_url`), so `sitemap.xml` lists the pages and each page names its
   canonical address.
 
 ### Changed
+- **The spec version is 0.4.0-draft** (it was 0.3.0-draft): new fields, a removed value and the meaning of `TDOR` below.
+- `original_title` is active, so programs may write it.
+- `TDOR` is the first release of this recording, as ID3v2.4 defines it, also for a cover. The old text gave it the date of the
+  work.
 - East Coast Swing is a current dance again, with a page, a selection rule, sources and the aliases `Eastern Swing` and
   `Triple Swing`. It was deprecated in favour of Boogie Woogie, which is a different, European dance.
 - The drawing of a track with its choruses moved from the start page to the page of `song_form`, which says that the tag

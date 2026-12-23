@@ -42,6 +42,8 @@ public static class VorbisFields
     public static readonly VorbisFieldName Label = new("LABEL");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.Isrc"/> field.</summary>
     public static readonly VorbisFieldName Isrc = new("ISRC");
+    /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.MusicbrainzWorkId"/> field.</summary>
+    public static readonly VorbisFieldName MusicbrainzWorkId = new("MUSICBRAINZ_WORKID");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalArtist"/> field.</summary>
     public static readonly VorbisFieldName OriginalArtist = new("ORIGINALARTIST");
     /// <summary>The home of the <see cref="SocialDanceTaggingStandard.FieldIds.OriginalAlbum"/> field.</summary>

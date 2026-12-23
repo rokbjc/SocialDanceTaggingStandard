@@ -75,8 +75,8 @@ satisfies all of the following:
   2024 deletes `PERFORMER` from `.opus` files when it saves them; in `.flac` files it joins the values into one field.
 - **Record label.** The label is stored in `TPUB` (Vorbis `LABEL`, MP4 `LABEL`). A writer MUST NOT put it in `TALB`,
   which holds the album title.
-- **Original release.** The original performer, album and release date of the work are stored in `TOPE`, `TOAL` and
-  `TDOR` (in ID3v2.3 `TORY`, a year only), in Vorbis comments as `ORIGINALARTIST`, `ORIGINALALBUM` and
+- **Original release.** The original performer and album of the work and the date on which this recording was first
+  released are stored in `TOPE`, `TOAL` and `TDOR` (in ID3v2.3 `TORY`, a year only), in Vorbis comments as `ORIGINALARTIST`, `ORIGINALALBUM` and
   `ORIGINALDATE`, and in MP4 as the freeform items `----:com.apple.iTunes:ORIGINAL ARTIST`, `ORIGINAL ALBUM` and
   `ORIGINAL DATE`, the names MediaMonkey 2024 writes. A writer MUST use these names. A reader MUST also accept the
   names in `read_aliases` of
@@ -86,6 +86,15 @@ satisfies all of the following:
   the original *title* into `TOAL` and into MP4 `ORIGINAL ALBUM`; a reader cannot tell it from an album title, and a
   tool that copies such a value to another container carries the ambiguity with it. The original title has its own
   field, `original_title`.
+- **Relation to the original.** `relation_to_original` describes the performance, so a writer MUST NOT change it because
+  the recording is released again. A writer that sets `cover` SHOULD also fill `TOPE`; with `original` and
+  `re-recording`, `TOPE` SHOULD stay empty. A validator SHOULD report a file that differs as a warning, and MUST NOT
+  reject it. A program MAY suggest a value, but SHOULD NOT write `original` until a person has confirmed it.
+- **MusicBrainz work.** The id of the work is stored under the names that Picard uses: ID3 `TXXX:MusicBrainz Work Id`, Vorbis
+  `MUSICBRAINZ_WORKID`, MP4 `----:com.apple.iTunes:MusicBrainz Work Id`. Two files with the same id perform the same work.
+  A reader MUST NOT conclude from two different ids that the works differ.
+- **Work title of other programs.** When `original_title` is empty and the file holds a `WORK` field, a program MAY offer
+  that value, but MUST NOT copy it without the user.
 - **Confirmation gates.** A writer MUST use field ids as the tokens of `confirmation_gates` (`bpm:1; genre:2`). A reader
   MUST also accept the tokens `BPM`, `Key`, `Genres`, `Moods` and `Occasions`, which older files carry, as `bpm`, `key`,
   `genre`, `mood` and `dance`; when both spellings of one field are present, the field id wins. Every other token MUST

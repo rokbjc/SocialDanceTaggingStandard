@@ -63,7 +63,8 @@ QUESTION_GROUPS = [
     ("Mood & energy", ["mood", "energy", "valence", "danceability"]),
     ("Sound & ensemble", ["genre", "vocality", "lead_vocal", "instrumentation", "instrument_led"]),
     ("Recording character",
-     ["recording_context", "recording_quality_era", "recording_origin", "original_title", "lyric_language",
+     ["recording_context", "recording_quality_era", "recording_origin", "relation_to_original",
+      "original_title", "matrix_number", "lyric_language",
       "artist_country"]),
     ("Structure & cueing",
      ["song_form", "intro_duration", "outro_duration", "ending_type",
@@ -104,10 +105,17 @@ RELATED = {
     "routine": ["dance", "song_form"],
     "danceability": ["energy", "rating"],
     "lyric_language": ["vocality", "lead_vocal"],
-    "recording_origin": ["recording_quality_era", "recording_context", "artist_country"],
-    "original_title": ["recording_origin", "recording_context"],
+    "recording_origin": ["relation_to_original", "recording_quality_era", "recording_context", "artist_country"],
+    "relation_to_original": ["original_title", "recording_origin", "matrix_number"],
+    "original_title": ["relation_to_original", "recording_origin"],
+    "matrix_number": ["relation_to_original"],
     "artist_country": ["recording_origin"],
 }
+
+# A page that explains a field together with its neighbours, relative to docs/standard/fields/<folder>/.
+GUIDES = dict.fromkeys(
+    ("relation_to_original", "original_title", "matrix_number", "recording_origin"),
+    "[A song through time](../../../model/song-through-time.md)")
 
 HOW_MANY = {"single": "one value", "multi": "one or more values, separated by `; `"}
 
@@ -261,6 +269,8 @@ def field_doc(f: dict, by_id: dict, invalid: dict) -> str:
         *([legacy_note, ""] if legacy_note else []),
         "</details>",
     ]
+    if guide := GUIDES.get(fid):
+        lines += ["", f"**With an example:** {guide}"]
     if rel_md:
         lines += ["", f"**Related:** {rel_md}"]
     lines += [
