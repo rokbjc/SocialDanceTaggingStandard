@@ -159,7 +159,7 @@
       add(pad, 'kbd', '', hand.key);
       pad.onpointerdown = function (event) {
         event.preventDefault();
-        tap(i, event.timeStamp);
+        tap(i, event.timeStamp, event.pointerType === 'mouse' ? 'mouse' : 'touch');
       };
       pad.oncontextmenu = function (event) { event.preventDefault(); };   // A long touch would open the menu of the phone.
       return { lane: lane, fall: fall, said: said, pad: pad, name: add(pad, 'span') };
@@ -502,6 +502,7 @@
         hands: both ? 'both' : HANDS[lesson.hands[0]].name.toLowerCase(), level: lesson.level, step: step ? step.id : 'practice',
         tempo: lesson.tempo, round: done.rounds + 1, hit_percent: Math.round(share * 10) * 10,
         caught: played.hits, missed: played.all - played.hits, extra: played.extra,
+        input: lesson.input, offset_ms: Math.round(1000 * played.offsets.reduce(function (sum, one) { return sum + one; }, 0) / (played.offsets.length || 1)),
       }));
       if (step && !both) {   // One hand in the guide: go on whatever the result, nothing is counted.
         nextStep(pause, percent + report(played));
@@ -576,8 +577,9 @@
       showSetup();
     }
 
-    function tap(hand, stamp) {
+    function tap(hand, stamp, input) {
       if (!round || !round.hands.includes(hand)) return;
+      lesson.input = input;
       // What the reader hears left the page earlier, and the event waited until now.
       var waited = Math.min(Math.max((performance.now() - stamp) / 1000, 0), 0.2);
       round.tap(hand, player.heard() - waited);
@@ -633,7 +635,7 @@
       ate = event.code === 'Space';
       event.stopPropagation();   // The theme listens for keys on the whole window.
       if (event.repeat) return;
-      if (hand >= 0) tap(hand, event.timeStamp);
+      if (hand >= 0) tap(hand, event.timeStamp, 'keys');
       else if (!lesson || waiting || isListening()) go.onclick();   // While tapping, Space does nothing: a slip must not stop the round.
     };
     dialog.onkeyup = function (event) {
@@ -711,6 +713,8 @@
       points.textContent = combo.textContent = message.textContent = '';
       dialog.showModal();
       openVisit();
+      // The first step of a funnel; returning says only whether this browser holds results.
+      track('groovecatch: open', { returning: Object.keys(saved()).length ? 'yes' : 'no' });
       showHelp(!wasHelped());   // focuses a button: the window would focus its close button, and Space would close it
     };
     close.onclick = function () { dialog.close(); };

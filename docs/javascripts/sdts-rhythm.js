@@ -363,6 +363,7 @@
         ready(me);
       }, function (error) {
         console.error('The sounds of the rhythm did not load.', error);
+        if (window.sdtsCount) window.sdtsCount('rhythm: load error', { rhythm: rhythm.name, error: String(error).slice(0, 100) });
         if (playing !== me) return;
         stop();
         button.textContent = 'No sound. Try again';
