@@ -47,7 +47,7 @@ Chicago
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
-- **Add** <span>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")<br>The dance is made in Chicago for the more electric blues of the city, which has a shuffle beat.</span>
+- **Add** <span>[Chicago Blues](../../model/vocabulary/genre/blues.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.")<br>The dance is made in Chicago for the more electric blues of the city, which has a shuffle beat.</span>
 - **Result** <span><span class="sdts-recipe__result">Chicago Triple</span><br>A dance built on a basic step in three quick parts, which dancers leave and come back to.</span>
 
 </div>
@@ -60,14 +60,14 @@ Chicago
 
 - **Tempo is open.** This standard has no tempo for this dance yet.
 - **Rhythm decides.** [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter)."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.").
+- **Genre helps.** [Chicago Blues](../../model/vocabulary/genre/blues.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.").
 
 A recording that shows what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/dkbfvLYxgXc?start=0" title="Little Walter: My Babe" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Little Walter: My Babe**<br>Brushes on the drums drive a long-short shuffle, and the basic triple step of this dance fits that uneven pulse. This is its quick side: the three steps must stay small to keep up.<br>[Chicago Blues](../../model/vocabulary/genre.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter).")</figcaption>
+<figcaption markdown="span">**Little Walter: My Babe**<br>Brushes on the drums drive a long-short shuffle, and the basic triple step of this dance fits that uneven pulse. This is its quick side: the three steps must stay small to keep up.<br>[Chicago Blues](../../model/vocabulary/genre/blues.md#chicago-blues "The electrified evolution of Delta Blues, brought north during the Great Migration by Muddy Waters and Howlin&#x27; Wolf and amplified for loud city bars.") · [Chicago Shuffle](../../model/feels/chicago-shuffle.md "A medium-tempo electric-blues shuffle with triplet 8ths and a hard backbeat, the band-tight ensemble groove of post-war Chicago blues (Muddy Waters, Little Walter).")</figcaption>
 </figure>
 </div>
 

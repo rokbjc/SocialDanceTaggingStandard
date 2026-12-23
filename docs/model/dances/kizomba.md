@@ -49,7 +49,7 @@ Angola
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span><span class="sdts-recipe__outside">Semba</span> <span class="sdts-recipe__when">from the 1950s</span><br>An older Angolan partner dance. It gives the steps.</span>
-- **Add** <span>[Kizomba (music)](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") <span class="sdts-recipe__when">1980s</span><br>New music from Luanda. It is slower than the music for semba.</span>
+- **Add** <span>[Kizomba (music)](../../model/vocabulary/genre/world.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") <span class="sdts-recipe__when">1980s</span><br>New music from Luanda. It is slower than the music for semba.</span>
 - **Mix** <span><span class="sdts-recipe__when">1990s</span><br>The new music becomes popular. Dancers fit their semba steps to its slower beat.</span>
 - **Mix** <span>Teachers in Lisbon set the steps, so that other people can learn them too.</span>
 - **Result** <span><span class="sdts-recipe__result">Kizomba</span><br>Semba steps on a slower beat, with some movements of its own.</span>
@@ -66,7 +66,7 @@ Angola
 
 - **Tempo decides.** 80 to 100 beats a minute.
 - **Rhythm must fit too.** [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.").
+- **Genre helps.** [Kizomba](../../model/vocabulary/genre/world.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -86,11 +86,11 @@ Recordings that show what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/ealTdaqt8bU?start=0" title="Nelson Freitas: Bo Tem Mel" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Nelson Freitas: Bo Tem Mel**<br>A slow, even beat lets the couple walk in close hold and put their full weight on each foot. This is in the faster half of the kizomba range, so the walk keeps flowing.<br>[Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") · [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</figcaption>
+<figcaption markdown="span">**Nelson Freitas: Bo Tem Mel**<br>A slow, even beat lets the couple walk in close hold and put their full weight on each foot. This is in the faster half of the kizomba range, so the walk keeps flowing.<br>[Kizomba](../../model/vocabulary/genre/world.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") · [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</figcaption>
 </figure>
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/v22ik-fmxGs?start=0" title="Irmãos Verdades: Yolanda" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Irmãos Verdades: Yolanda**<br>Partners need a smooth, regular pulse to move as one, because kizomba is led with the chest and not with the arms. Here they can use simple walking steps and small hip movements.<br>[Kizomba](../../model/vocabulary/genre.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") · [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</figcaption>
+<figcaption markdown="span">**Irmãos Verdades: Yolanda**<br>Partners need a smooth, regular pulse to move as one, because kizomba is led with the chest and not with the arms. Here they can use simple walking steps and small hip movements.<br>[Kizomba](../../model/vocabulary/genre/world.md#kizomba "An Angolan popular genre with smooth electronic production, sung mostly in Portuguese.") · [Kizomba](../../model/feels/kizomba.md "A slow Angolan 4/4 (~80-110 BPM) that grew from semba and zouk, a smooth, grounded pulse emphasising connection over subdivision.")</figcaption>
 </figure>
 </div>
 

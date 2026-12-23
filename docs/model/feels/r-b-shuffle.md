@@ -32,7 +32,7 @@ One bar (4 beats) is drawn. The orange pattern fits into it twice. Orange stroke
 
 **Usual tempo:** 90–140 beats per minute
 
-**Genres:** [Rhythm & Blues](../../model/vocabulary/genre.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.")
+**Genres:** [Rhythm & Blues](../../model/vocabulary/genre/rnb-soul-gospel.md#rhythm-blues "An umbrella term coined by Billboard in 1949 (replacing &#x27;race music&#x27;) for African-American popular music combining blues, jazz and gospel with a stronger backbeat and electric instruments.")
 
 ## In the tag
 

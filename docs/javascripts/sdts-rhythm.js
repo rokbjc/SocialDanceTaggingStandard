@@ -224,7 +224,14 @@
       play.textContent = '■ Stop';
     }
 
-    play.onclick = function () { if (playing && playing.clear === clear) stop(); else start(); };
+    play.onclick = function () {
+      if (playing && playing.clear === clear) {
+        stop();
+        return;
+      }
+      start();
+      if (window.sdtsCount) window.sdtsCount('rhythm: play', { rhythm: rhythm.name });
+    };
     clear();
   }
 

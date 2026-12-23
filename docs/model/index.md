@@ -1,4 +1,4 @@
-# Dances and music
+# What the tags say
 
 Every [dance](vocabulary/dances/index.md) and every [rhythmic feel](vocabulary/rhythmic_feel/index.md) has a page that explains it
 through its music. This page shows the questions that the standard answers about a track. The **values** come from the [vocabulary](vocabulary/README.md); *how*

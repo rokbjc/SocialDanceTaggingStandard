@@ -6,9 +6,7 @@ A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/r
 
 [Swing](#scene-swing) · [Blues](#scene-blues) · [Tango (Argentine)](#scene-tango) · [Ballroom (International)](#scene-ballroom) · [Street Latin](#scene-street-latin) · [Country](#scene-country) · [Cross-genre & listening](#cross-genre-listening) · [Descriptions](#descriptions)
 
-<a id="scene-swing"></a>
-
-## Swing
+## Swing {#scene-swing}
 
 | Rhythmic Feel | Code | Pulse | Subdivision | Accent | Listen |
 |---|---|---|---|---|---|
@@ -25,9 +23,7 @@ A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/r
 | [Bebop](#bebop) | `BOP` | 4 | triplet | off-beat | [🔊 Listen](../../feels/bebop.md) |
 | [Hard Bop Swing](#hard-bop-swing) | `HBP` | 4 | triplet | off-beat | [🔊 Listen](../../feels/hard-bop-swing.md) |
 
-<a id="scene-blues"></a>
-
-## Blues
+## Blues {#scene-blues}
 
 | Rhythmic Feel | Code | Pulse | Subdivision | Accent | Listen |
 |---|---|---|---|---|---|
@@ -46,9 +42,7 @@ A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/r
 | [Rock Shuffle](#rock-shuffle) | `RCK` | 4 | triplet | backbeat | [🔊 Listen](../../feels/rock-shuffle.md) |
 | [Swamp Shuffle](#swamp-shuffle) | `SWP` | 4 | triplet | backbeat | [🔊 Listen](../../feels/swamp-shuffle.md) |
 
-<a id="scene-tango"></a>
-
-## Tango (Argentine)
+## Tango (Argentine) {#scene-tango}
 
 | Rhythmic Feel | Code | Pulse | Subdivision | Accent | Listen |
 |---|---|---|---|---|---|
@@ -59,9 +53,7 @@ A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/r
 | [Tango Síncopa](#tango-sincopa) | `TSC` | 2 | straight | off-beat | [🔊 Listen](../../feels/tango-sincopa.md) |
 | [Waltz](#waltz) | `WLZ` | 3 | straight | on-beat | [🔊 Listen](../../feels/waltz.md) |
 
-<a id="scene-ballroom"></a>
-
-## Ballroom (International)
+## Ballroom (International) {#scene-ballroom}
 
 | Rhythmic Feel | Code | Pulse | Subdivision | Accent | Listen |
 |---|---|---|---|---|---|
@@ -81,9 +73,7 @@ A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/r
 | [Walking 4](#walking-4) | `WLK` | 4 | bass-feel | on-beat | [🔊 Listen](../../feels/walking-4.md) |
 | [Bossa Nova](#bossa-nova) | `BSA` | 4 | straight | clave | [🔊 Listen](../../feels/bossa-nova.md) |
 
-<a id="scene-street-latin"></a>
-
-## Street Latin
+## Street Latin {#scene-street-latin}
 
 | Rhythmic Feel | Code | Pulse | Subdivision | Accent | Listen |
 |---|---|---|---|---|---|
@@ -97,9 +87,7 @@ A track stores them in the field [Rhythmic Feel](../../../standard/fields/sdts/r
 | [Bolero-Rumba](#bolero-rumba) | `BLR` | 4 | straight | off-beat | [🔊 Listen](../../feels/bolero-rumba.md) |
 | [Habanera](#habanera) | `HAB` | 2 | straight | on-beat | [🔊 Listen](../../feels/habanera.md) |
 
-<a id="scene-country"></a>
-
-## Country
+## Country {#scene-country}
 
 | Rhythmic Feel | Code | Pulse | Subdivision | Accent | Listen |
 |---|---|---|---|---|---|

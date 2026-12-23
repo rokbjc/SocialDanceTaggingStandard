@@ -1,0 +1,13 @@
+# The pages of the genres under docs/model/vocabulary/genre/, in the order of the menu (mkdocs.yml). Presentation only: a tag
+# stores the genre and never its page. Read by scripts/_vocabulary.py; every `family` of data/vocabulary/core/genre.yaml stands
+# on exactly one page. A small family shares a page with its closest neighbours.
+- {page: swing, title: "Swing", families: [swing]}
+- {page: jazz, title: "Jazz", families: [jazz, ragtime]}
+- {page: blues, title: "Blues", families: [blues]}
+- {page: rnb-soul-gospel, title: "R&B, soul & gospel", families: [rnb, soul, r-and-b, gospel]}
+- {page: latin, title: "Latin", families: [latin]}
+- {page: country-folk, title: "Country & folk", families: [country, folk]}
+- {page: rock, title: "Rock", families: [rock]}
+- {page: pop-electronic, title: "Pop & electronic", families: [pop, dance, electro, electronic, urban]}
+- {page: world, title: "World", families: [world, regional, classical]}
+- {page: other, title: "Other", families: [novelty, misc]}

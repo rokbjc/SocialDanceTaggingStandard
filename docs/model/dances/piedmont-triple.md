@@ -47,7 +47,7 @@ Foothills of the Appalachian Mountains
 <div class="sdts-recipe" markdown="1">
 
 - **Start with** <span>[Blues](../../model/dances/blues.md "A partner dance to blues music in close embrace built on improvisation and emotional expression, revived at the end of the 20th century within the swing community out of African-American juke-joint traditions.")<br>Black Americans dance to blues in their own ways, often in juke joints: small, crowded bars with live music.</span>
-- **Add** <span>[Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") <span class="sdts-recipe__when">1920s</span><br>Dance teachers say that the dance comes from the foothills of the Appalachians, alongside the music.</span>
+- **Add** <span>[Piedmont Blues](../../model/vocabulary/genre/blues.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") <span class="sdts-recipe__when">1920s</span><br>Dance teachers say that the dance comes from the foothills of the Appalachians, alongside the music.</span>
 - **Result** <span><span class="sdts-recipe__result">Piedmont Triple</span><br>A relaxed but fast, shuffling step in three quick parts. It goes with the finger-picked guitar blues of the Piedmont, the land between the Atlantic coast and the Appalachian Mountains.</span>
 
 </div>
@@ -60,14 +60,14 @@ Foothills of the Appalachian Mountains
 
 - **Tempo is open.** This standard has no tempo for this dance yet.
 - **No single rhythm decides.** Leave out [Waltz](../../model/feels/waltz.md "A 3-beats-per-bar pulse (&#x27;ONE-two-three&#x27;) with a strong downbeat, drawn from European ballroom tradition and adopted into jazz from the 1940s onward."), [Viennese Waltz](../../model/feels/viennese-waltz.md "A fast rotary 3/4 (~58 mpm) felt one-per-bar, driving continuous natural/reverse turns.") and [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
-- **Genre decides.** [Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).").
+- **Genre decides.** [Piedmont Blues](../../model/vocabulary/genre/blues.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).").
 
 A recording that shows what dancers look for:
 
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/cT8CwDsdpK4?start=0" title="Cephas &amp; Wiggins: The Blues Will Do Your Heart Good" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Cephas &amp; Wiggins: The Blues Will Do Your Heart Good**<br>Fingers pick a light long-short bounce on the guitar, and the dancers shuffle three small steps to every two beats. The feet stay under the hips, so the couple can dance on one spot.<br>[Piedmont Blues](../../model/vocabulary/genre.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") · [Piedmont Shuffle](../../model/feels/piedmont-shuffle.md "A triplet shuffle tied to the East Coast Piedmont blues tradition, built around fingerpicked acoustic guitar with an alternating-bass ragtime lilt (Blind Boy Fuller, Rev.")</figcaption>
+<figcaption markdown="span">**Cephas &amp; Wiggins: The Blues Will Do Your Heart Good**<br>Fingers pick a light long-short bounce on the guitar, and the dancers shuffle three small steps to every two beats. The feet stay under the hips, so the couple can dance on one spot.<br>[Piedmont Blues](../../model/vocabulary/genre/blues.md#piedmont-blues "An East Coast acoustic blues defined by ragtime-influenced fingerpicking with an &#x27;alternating bass&#x27; (thumb plays bass strings while fingers play melody).") · [Piedmont Shuffle](../../model/feels/piedmont-shuffle.md "A triplet shuffle tied to the East Coast Piedmont blues tradition, built around fingerpicked acoustic guitar with an alternating-bass ragtime lilt (Blind Boy Fuller, Rev.")</figcaption>
 </figure>
 </div>
 

@@ -64,7 +64,7 @@ St. Louis, Missouri
 
 - **Tempo decides.** 180 to 220 beats a minute.
 - **Rhythm must fit too.** [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.") or [Walking 4](../../model/feels/walking-4.md "A 4-beat bass feel where the bass line plays a melodic note on every beat (four quarter notes per bar), often with chromatic walk-ups, rather than skipping beats."). If the rhythm is not tagged, look at the genre.
-- **Genre helps.** [Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.").
+- **Genre helps.** [Swing](../../model/vocabulary/genre/swing.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it.
 
@@ -85,7 +85,7 @@ A recording that shows what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/jyPkmEqg0oA?start=0" title="Benny Goodman: Benny&#x27;s Bugle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Benny Goodman: Benny&#x27;s Bugle**<br>A small swing band plays short phrases that repeat. The couple can keep one kick pattern for a phrase and change it with the next.<br>[Swing](../../model/vocabulary/genre.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
+<figcaption markdown="span">**Benny Goodman: Benny&#x27;s Bugle**<br>A small swing band plays short phrases that repeat. The couple can keep one kick pattern for a phrase and change it with the next.<br>[Swing](../../model/vocabulary/genre/swing.md#swing "The golden age of jazz and dance music (~1935-1946), defined by the 4-beat swing feel with its &#x27;lilting&#x27; long-short eighth notes.") · [Jazz Swing 8ths](../../model/feels/jazz-swing-8ths.md "The 8th notes are swung in a triplet feel (first 8th ~2/3, second ~1/3 of a triplet), giving a light bouncing pulse over 4 beats per bar; it is the foundational feel of the swing era.")</figcaption>
 </figure>
 </div>
 

@@ -12,8 +12,12 @@ All notable changes are documented here. Format follows
 - A graph on the page of every dance and rhythmic feel, and in the description of every genre, song form, ensemble and
   instrument, shows the connected tags, why they are connected and which one came from the other.
 - The site can count visits with Umami, without cookies. The page "What we count" says what is kept and has a button to opt out.
+  It also counts moves in a graph, played rhythms and clicks on a video.
 
 ### Changed
+- The menu has the parts Dances, Music and Fields, and every kind of music value stands directly under Music.
+- The genres have ten pages, one for each group, and an index by name and by dance (`data/genre-pages.yaml`). Old links to a
+  genre still work.
 - The pages of rhythmic feels, moods, song forms, ensembles and instruments start with an overview to scan, as the genre
   page does. The descriptions are closed until the reader selects a name.
 - The page of a dance without a video asks dancers to suggest one, and "Help us get it right" says what a good video shows.

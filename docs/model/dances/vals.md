@@ -50,7 +50,7 @@ Buenos Aires and Montevideo
 
 - **Start with** <span><span class="sdts-recipe__outside">European waltz</span> <span class="sdts-recipe__when">early 1800s</span><br>People dance the waltz from Europe, most of all the richer ones.</span>
 - **Add** <span>[Tango (Argentino)](../../model/dances/tango-argentino.md "The Argentine social tango (tango de salón): an improvised close-embrace walking dance that grew up in late-19th-century Buenos Aires and Montevideo, led through the torso and danced counter-clockwise around the floor (the ronda) to Golden Age orquestas.") <span class="sdts-recipe__when">early 1900s</span><br>The city's young street men dance everything in the tango way, even the waltz.</span>
-- **Add** <span>[Vals (music)](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")<br>Tango musicians write and play waltzes too. One local kind is made for dancing.</span>
+- **Add** <span>[Vals (music)](../../model/vocabulary/genre/world.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.")<br>Tango musicians write and play waltzes too. One local kind is made for dancing.</span>
 - **Result** <span><span class="sdts-recipe__result">Vals</span><br>A waltz danced with the steps of tango. The dancers turn more and pause less.</span>
 
 </div>
@@ -65,7 +65,7 @@ Buenos Aires and Montevideo
 
 - **Tempo helps.** 180 to 240 beats a minute.
 - **Rhythm decides when the genre is not clear.** [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.").
-- **Genre decides.** [Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.").
+- **Genre decides.** [Vals](../../model/vocabulary/genre/world.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.").
 
 Beats per minute on a social floor, beside dances that share music or dancers with it. For Viennese Waltz and Slow Waltz, the numbers are those in ballroom competitions.
 
@@ -86,7 +86,7 @@ A recording that shows what dancers look for:
 <div class="sdts-videos" markdown="1">
 <figure markdown="1">
 <iframe src="https://www.youtube-nocookie.com/embed/ZCVocgVXdhg?start=0" title="Francisco Canaro: Desde el alma" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<figcaption markdown="span">**Francisco Canaro: Desde el alma**<br>Every bar has three beats, and the strong first one carries the main step. Because this pulse keeps rolling forward, the tango walk loses its long pauses and curves into continuous turns.<br>[Vals](../../model/vocabulary/genre.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.") · [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")</figcaption>
+<figcaption markdown="span">**Francisco Canaro: Desde el alma**<br>Every bar has three beats, and the strong first one carries the main step. Because this pulse keeps rolling forward, the tango walk loses its long pauses and curves into continuous turns.<br>[Vals](../../model/vocabulary/genre/world.md#vals "The Rioplatense tango waltz, a 3/4 tango-family form (vals criollo) played by the same Golden-Age orquestas as tango and milonga, with a continuously flowing, circular lilt felt one-per-bar over a strong beat 1.") · [Tango Vals](../../model/feels/tango-vals.md "A continuously-flowing 3/4 tango-waltz lilt felt one-per-bar with a strong beat 1, tied to Golden-Age valses.")</figcaption>
 </figure>
 </div>
 
