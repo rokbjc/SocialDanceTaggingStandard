@@ -319,6 +319,7 @@ extra_javascript:
   - javascripts/sdts-graph.js
   - javascripts/sdts-player.js
   - javascripts/sdts-rhythm.js
+  - javascripts/sdts-game.js
   - javascripts/sdts-visits.js
 
 extra_css:

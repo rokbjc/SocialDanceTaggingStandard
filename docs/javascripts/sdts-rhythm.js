@@ -176,11 +176,14 @@
   function stop() {
     if (!playing) return;
     playing.clear();
-    var isLoading = !playing.timer;
+    var isLoading = playing.isLoading;
     clearInterval(playing.timer);
     cancelAnimationFrame(playing.frame);
     playing = null;
-    if (isLoading) return;
+    if (isLoading) {
+      audio.suspend();
+      return;
+    }
     var stopped = output;
     stopped.gain.setValueAtTime(1, audio.currentTime);
     stopped.gain.linearRampToValueAtTime(0, audio.currentTime + FADE);
@@ -236,6 +239,13 @@
     tempo.oninput = function () { shown.textContent = tempo.value + ' BPM'; };
     var metronome = choice(controls, 'checkbox', 'Metronome', false);
     metronome.parentElement.title = 'A click on every beat, higher on the first beat of a bar.';
+    var icon = document.createElement('span');
+    icon.className = 'sdts-rhythm__metronome';
+    metronome.after(icon);
+    var tryIt = add(controls, 'button', 'md-button', '🎯 Try it yourself ');
+    add(tryIt, 'kbd', 'sdts-key', 'T');
+    tryIt.type = 'button';
+    tryIt.setAttribute('aria-haspopup', 'dialog');
 
     var onlyFeel = null;
     if (rhythm.lanes.some(function (lane) { return !lane.key; })) {
@@ -286,37 +296,77 @@
       head.style.left = percent(position);
     }
 
-    function start(me) {
+    // With a game (sdts-game.js), the player leaves out the instruments of the reader, counts in and ends by itself.
+    function heardTime() {
+      return audio.currentTime - (audio.outputLatency || 0);
+    }
+
+    function start(me, game) {
       var limiter = audio.createDynamicsCompressor(), volume = audio.createGain();
       volume.gain.value = 0.85;   // The limiter lets short peaks through; this keeps them below full scale.
       output = audio.createGain();
       output.connect(limiter).connect(volume).connect(audio.destination);
-      var step = 0, next = audio.currentTime + 0.08, queue = [], current = null;
+      var step = game ? -game.lead : 0, end = game ? game.steps : Infinity, next = audio.currentTime + 0.08, queue = [], current = null;
+      me.isLoading = false;
+      var pace = function () { return 60 / (game ? game.tempo : tempo.value) / rhythm.stepsPerBeat; };
+      if (game) game.begin(next + game.lead * pace(), pace());
+      function heardLanes() {
+        // A game has the whole band behind the reader, whatever "Choose what you hear" says.
+        return rhythm.lanes.filter(function (lane) { return game ? !game.lanes.includes(lane) : lane.key || !onlyFeel.checked; });
+      }
       me.timer = setInterval(function () {
-        if (next < audio.currentTime) next = audio.currentTime;   // A throttled background tab must not play the missed steps at once.
-        while (next < audio.currentTime + LOOKAHEAD) {
-          var stepSeconds = 60 / tempo.value / rhythm.stepsPerBeat;
-          rhythm.lanes.forEach(function (lane) {
-            if (!lane.key && onlyFeel.checked) return;
-            lane.strokes.forEach(function (stroke) {
-              if (stroke.step === step) sound(lane.voice, next, stroke.loud, stroke.notes, stroke.length * stepSeconds);
+        if (step < end && next < audio.currentTime) {   // A throttled background tab must not play the missed steps at once.
+          if (game) game.delay(audio.currentTime - next);
+          next = audio.currentTime;
+        }
+        while (next < audio.currentTime + LOOKAHEAD && step < end) {
+          var stepSeconds = pace();
+          var place = (step + steps * rhythm.beatsPerBar) % steps, lanes = heardLanes();
+          if (step >= 0) {
+            lanes.forEach(function (lane) {
+              lane.strokes.forEach(function (stroke) {
+                if (stroke.step === place) sound(lane.voice, next, stroke.loud, stroke.notes, stroke.length * stepSeconds);
+              });
             });
-          });
-          if (metronome.checked && step % rhythm.stepsPerBeat === 0) {
+          }
+          var isClicked = game ? step < 0 || !lanes.length : metronome.checked;   // a game clicks to count in, or when alone
+          if (isClicked && step % rhythm.stepsPerBeat === 0) {
             sound(step % (rhythm.beatsPerBar * rhythm.stepsPerBeat) ? 'click' : 'clickFirst', next, true, [], 0);
           }
-          queue.push([next, step, stepSeconds]);
-          step = (step + 1) % steps;
+          queue.push([next, step < 0 ? step : place, stepSeconds]);
+          step = game ? step + 1 : place + 1;
           next += stepSeconds;
         }
       }, TIMER_MS);
       (function draw() {
-        var heard = audio.currentTime - (audio.outputLatency || 0);
+        var heard = heardTime();
         while (queue.length && queue[0][0] <= heard) current = queue.shift();
-        if (current) mark(current[1] + Math.min((heard - current[0]) / current[2], 0.999));
+        if (game) {
+          var beatsLeft = current && current[1] < 0 ? Math.ceil(-current[1] / rhythm.stepsPerBeat) : 0;
+          if (game.frame(heard, beatsLeft, step === end && heard > next + game.tail)) return;
+        } else if (current) {
+          mark(current[1] + Math.min((heard - current[0]) / current[2], 0.999));
+        }
         me.frame = requestAnimationFrame(draw);
       })();
-      play.textContent = '■ Stop';
+    }
+
+    // One sound at a time on the whole page. What ends it, another click or another player, calls ended.
+    function begin(button, ended, ready) {
+      stop();
+      context().resume();
+      var me = playing = { clear: ended, isLoading: true };
+      button.textContent = 'Loading…';
+      load(rhythm).then(function () {
+        if (playing !== me) return;
+        button.textContent = '■ Stop';
+        ready(me);
+      }, function (error) {
+        console.error('The sounds of the rhythm did not load.', error);
+        if (playing !== me) return;
+        stop();
+        button.textContent = 'No sound. Try again';
+      });
     }
 
     play.onclick = function () {
@@ -324,21 +374,34 @@
         stop();
         return;
       }
-      stop();
-      context().resume();
-      var me = playing = { clear: clear };
-      play.textContent = 'Loading…';
-      load(rhythm).then(function () {
-        if (playing === me) start(me);
-      }, function (error) {
-        console.error('The sounds of the rhythm did not load.', error);
-        if (playing !== me) return;
-        stop();
-        play.textContent = 'No sound. Try again';
-      });
+      begin(play, clear, function (me) { start(me, null); });
       if (window.sdtsCount) window.sdtsCount('rhythm: play', { rhythm: rhythm.name });
     };
     clear();
+
+    window.sdtsGame({
+      root: root,
+      rhythm: rhythm,
+      begin: begin,
+      start: start,
+      stop: stop,
+      heard: heardTime,
+      sound: function (lane, stroke, seconds) { sound(lane.voice, audio.currentTime, stroke.loud, stroke.notes, seconds); },
+      // Between two rounds of a game: the sounds ring out, and the page still counts as playing.
+      hold: function (ended) {
+        var rung = output;
+        clearInterval(playing.timer);
+        cancelAnimationFrame(playing.frame);
+        setTimeout(function () { rung.disconnect(); }, 1500);
+        return playing = { clear: ended };
+      },
+      // Ends such a pause; false when something else has ended it before.
+      release: function (pause) {
+        if (pause && playing !== pause) return false;
+        playing = null;
+        return true;
+      },
+    }, tryIt);
   }
 
   document.addEventListener('DOMContentLoaded', function () {
