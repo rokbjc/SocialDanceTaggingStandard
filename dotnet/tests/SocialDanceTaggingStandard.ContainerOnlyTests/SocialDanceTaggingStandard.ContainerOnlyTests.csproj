@@ -9,9 +9,9 @@
   <!-- A consumer that knows only ISdtsContainer: core, Files and MediaMonkey. Files brings the bindings in transitively,
        so NamesNoBindingTypeTests reads this assembly's metadata to prove that no test names one of their types. -->
   <ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="xunit" Version="2.9.3" />
-    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
 
   <ItemGroup>
